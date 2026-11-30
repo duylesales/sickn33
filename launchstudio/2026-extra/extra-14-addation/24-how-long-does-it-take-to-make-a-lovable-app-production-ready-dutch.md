@@ -186,7 +186,7 @@ Engineers voegden Row Level Security toe per kantoor en per woning, maakten het 
 
 **Kosten & Doorlooptijd:** €3.900 (uitgebreid Launch Ready-pakket: rollen, atomair boeken, herinneringen en deployment) - afgerond in 14 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan een Lovable-app in één week productierijp zijn?
 

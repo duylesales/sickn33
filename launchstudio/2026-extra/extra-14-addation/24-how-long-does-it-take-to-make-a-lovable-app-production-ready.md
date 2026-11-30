@@ -186,7 +186,7 @@ Engineers added Row Level Security per office and listing, made slot booking ato
 
 **Cost & Timeline:** €3,900 (Launch Ready package extended: roles, atomic booking, reminders and deployment) - completed in 14 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can a Lovable app be production ready in one week?
 
