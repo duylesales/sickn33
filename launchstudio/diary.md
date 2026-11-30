@@ -3,7 +3,32 @@
 ## 2026
 
 ### Tháng 11
+#### Ngày 30
+
+- **Làm lại hình ảnh siêu thực 16:9 cụm `extra-15-addation` (từ Bài 25 đến 32) - Loại bỏ hoàn toàn cảm giác AI, không phần cứng, đa dạng hóa bố cục**:
+  - **Mục tiêu**: Thay thế toàn bộ các hình ảnh render kiến trúc trống trải, người ngồi thơ thẩn hoặc đồ vật tĩnh bằng ảnh phóng sự tài liệu 35mm sống động, chân thực, bám sát các hoạt động kỹ thuật phần mềm và pháp lý SaaS tại Hà Lan.
+  - **Danh sách 8 bài viết đã làm lại và Geotag**:
+    - **25 (`25-records-of-processing-for-small-saas-gdpr-article-30`)**: *Side-Angle Candid Medium Shot* - Nữ chuyên viên tuân thủ dữ liệu Hà Lan ngồi tại bàn gỗ sồi bên cửa sổ kênh đào Amsterdam, chăm chú ghi chú lên bản in ma trận xử lý dữ liệu GDPR Điều 30.
+    - **26 (`26-dpia-for-an-ai-feature-when-you-need-one`)**: *Collaborative Glass Whiteboard* - Kỹ sư AI vẽ sơ đồ luồng dữ liệu và ranh giới rủi ro bằng bút dạ đen lên vách kính trong phòng sprint Utrecht, nữ founder cầm sổ tay thảo luận.
+    - **27 (`27-gdpr-data-breach-response-the-72-hours-for-a-small-saas`)**: *Over-the-Shoulder Incident Response* - Kỹ sư hệ thống gõ bàn phím không dây rà soát checklist sự cố trên màn hình kép lúc chạng vạng xanh ở Rotterdam, sổ tay playbook 72 giờ có ghi mốc thời gian.
+    - **28 (`28-us-ai-apis-and-eu-data-transfers-what-founders-need-to-know`)**: *Architectural Medium-Wide Lounge* - Hai nhà sáng lập đứng thảo luận bản đồ phân vùng máy chủ châu Âu tại sảnh atrium công nghệ Eindhoven nhiều cây xanh.
+    - **29 (`29-saas-sla-what-to-promise-b2b-customers`)**: *Candid Tactile Tabletop Action* - Đôi bàn tay lật mở và rà soát hợp đồng Service Level Agreement (cam kết uptime 99.9%) trên bàn gỗ sồi tối màu tại văn phòng Amsterdam.
+    - **30 (`30-cyber-insurance-for-small-saas-in-the-netherlands`)**: *First-Person POV Walking Perspective* - Góc nhìn thứ nhất bước dọc hành lang kính campus công nghệ Delft, nhìn vào phòng tư vấn nơi chuyên viên bảo hiểm và founder đang thẩm định bảng câu hỏi an ninh IT.
+    - **31 (`31-load-testing-an-ai-built-app-before-launch`)**: *3/4 Angle Workstation Review* - Nữ kỹ sư DevOps và nam kỹ sư backend ngồi cạnh nhau phân tích biểu đồ xung lượng tải k6 trên màn hình kép tại xưởng công nghệ tường gạch Amsterdam.
+    - **32 (`32-sentry-error-monitoring-for-lovable-and-supabase-apps`)**: *Low-Angle Upward Architectural Shot* - Nữ kỹ sư full-stack đứng tại bàn nâng hạ trong không gian loft Rotterdam trần bê tông cao, nghiên cứu stack trace lỗi Sentry trên màn hình dọc.
+  - **Xử lý kỹ thuật**:
+    - Tự động crop tâm và xuất chuẩn `1024x576` PNG (16:9).
+    - Geotagging GPS trụ sở Amsterdam (`52.366841, 4.887593`) và nhúng Title, Description, Keywords vào EXIF/PNG metadata.
+  - **Ghi chú hạn mức**: Model tạo ảnh Gemini chạm giới hạn HTTP 429 (`RESOURCE_EXHAUSTED`, hạn mức sẽ reset sau ~4h50m). Các bài còn lại (từ bài 33 trở đi) sẽ tiếp tục sau khi quota reset hoặc khi có API key bổ sung.
+
 #### Ngày 27
+
+- **Viết 60 bài viết tiếng Anh mới cho thư mục [`launchstudio/2027/jan-2027/`](file:///Users/duyle/sickn33/launchstudio/2027/jan-2027/)** (chuẩn SEO/GEO, chưa có bản Dutch/social):
+  - **Chọn chủ đề**: đối chiếu 1.900 tiêu đề EN hiện có trong `2026/` và `2026-extra/`, loại các chủ đề đã viết (IDOR, idempotency, Lovable Cloud vs Supabase, custom domain, CORS...). Keyword chính lấy từ `keyword_ideas_round2.csv`, `keyword_ai_app_*.csv` và các chủ đề mới (EU Data Act, CRA, Product Liability Directive, AI Act Art. 50, DSA, DAC7...). Keyword chính có trong Title, H1 và đoạn đầu.
+  - **Nhóm bài**: Lovable/Bolt/Figma Make (01-12), bảo mật OWASP (13-26), thanh toán & hóa đơn (27-32), pháp lý EU/NL (33-41), hạ tầng & vận hành (42-55), dịch vụ/thuê người (56-60).
+  - **Chuẩn**: thân bài 2.002-2.341 từ (không tính FAQ/JSON-LD), `## Real example` + `### An AI-Native Founder in Action`, 5 FAQ + JSON-LD Article (citation) + FAQPage, 0 em dash, nhắc Manifera + Herengracht 420 / Pho Quang / Tras Street, link LaunchStudio + Manifera. 60 nhân vật case study mới, không trùng tên với bài cũ.
+  - **Xác minh nguồn**: dữ kiện mới tra cứu web (Lovable TanStack Start 13/05/2026, Paddle 5% + 50c, Stripe Managed Payments, Data Act cấm phí chuyển đổi từ 12/01/2027, CRA báo cáo từ 11/09/2026, PLD 2024/2853 từ 09/12/2026, AI Act Art. 50 từ 02/08/2026, Shai-Hulud npm 23/09/2025, Veracode 45%, METR 19%...). 206 URL trích dẫn đã kiểm tra; sửa link hỏng/chuyển hướng (Belastingdienst factuureisen, OWASP WSTG, Cursor rules, Supabase, HubSpot).
+  - **Cập nhật**: thêm mục `## Tháng: January 2027` vào [`content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md).
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 17 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/17-ai-software-development-arnhem.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/17-ai-software-development-arnhem.md)
