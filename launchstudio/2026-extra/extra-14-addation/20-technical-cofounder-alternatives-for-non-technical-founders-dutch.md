@@ -181,7 +181,7 @@ LaunchStudio voegde toegangscontrole op bedrijfsniveau toe met Row Level Securit
 
 **Kosten & Doorlooptijd:** €4.300 (uitgebreid Launch Ready-pakket: toegangscontrole, atomair boeken, e-mail, auditlog en deployment) - afgerond in 12 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik een startup bouwen zonder technische medeoprichter?
 

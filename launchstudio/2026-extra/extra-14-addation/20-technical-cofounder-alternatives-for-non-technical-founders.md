@@ -181,7 +181,7 @@ LaunchStudio added company-level access control with Row Level Security, a datab
 
 **Cost & Timeline:** €4,300 (Launch Ready package extended: access control, atomic booking, email, audit log and deployment) - completed in 12 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can I build a startup without a technical co-founder?
 
