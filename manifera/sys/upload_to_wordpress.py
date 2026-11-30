@@ -865,6 +865,18 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
 
     if categories:
         payload["categories"] = [int(c.strip()) for c in str(categories).split(",") if c.strip().isdigit()]
+    elif site == "manifera":
+        # Smart category auto-detection for Manifera to avoid falling into Uncategorized (ID: 1)
+        text_check = f"{slug} {title} {raw_keywords}".lower()
+        if any(w in text_check for w in ["ai ", "ai-", "-ai", "artificial intelligence", "machine learning", "llm", "prompt", "copilot", "wrapper"]):
+            payload["categories"] = [2400, 12]  # AI + Outsourcing
+        elif any(w in text_check for w in ["mobile", "app-cost", "app cost", "ios", "android", "app-making", "app-building", "app-creation"]):
+            payload["categories"] = [7, 12]     # Mobile Apps + Outsourcing
+        elif any(w in text_check for w in ["ecommerce", "e-commerce", "shopify", "woocommerce", "magento"]):
+            payload["categories"] = [228, 12]   # eCommerce + Outsourcing
+        else:
+            payload["categories"] = [12, 25]    # Outsourcing + Web Apps
+        print(f"[*] Auto-assigned Manifera categories: {payload['categories']}")
 
     # Assign tags (explicit IDs or auto-extracted from keywords)
     if tags:

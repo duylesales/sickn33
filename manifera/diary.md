@@ -4,12 +4,24 @@
 
 ### Tháng 11
 
+#### Ngày 30
+
+- **Chuẩn hóa danh mục (Category) và dọn dẹp triệt để Uncategorized cho toàn bộ bài viết Manifera**:
+  - **Mục tiêu**: Loại bỏ 100% bài viết rơi vào danh mục mặc định `Uncategorized` (ID: 1), tự động ánh xạ và cập nhật vào đúng các danh mục chuyên môn của Manifera.
+  - **Phân loại danh mục chuyên môn**:
+    - AI & Machine Learning: Category `[2400, 12]` (`AI`, `Outsourcing / Offshoring / Remote teams`).
+    - Mobile Apps: Category `[7, 12]` (`Mobile Apps`, `Outsourcing / Offshoring / Remote teams`).
+    - eCommerce: Category `[228, 12]` (`eCommerce`, `Outsourcing / Offshoring / Remote teams`).
+    - Web Apps / Kiến trúc phần mềm / Quản trị IT: Category `[12, 25]` (`Outsourcing / Offshoring / Remote teams`, `Web Apps`).
+  - **Nâng cấp hệ thống (`manifera/sys/upload_to_wordpress.py`)**: Tích hợp module tự động nhận diện danh mục thông minh theo slug, title và keywords cho website Manifera. Mọi bài viết từ nay trở đi khi đăng tải tự động sẽ luôn được gán đúng danh mục, không bao giờ mặc định rơi vào `Uncategorized`.
+  - **Kết quả rà soát & cập nhật**: Đã quét và cập nhật thành công 135 bài viết (bao gồm toàn bộ tháng 09/2026, tháng 10/2026 và các bài viết trước đó). Xác nhận kiểm tra thực tế: Số lượng bài viết còn lại trong Uncategorized (ID: 1) = `0`.
+
 #### Ngày 27
 
 - **Đăng tải bài viết 60 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/october-2026/60-outsourcing-software-developers.md`](./manifera/2026/october-2026/60-outsourcing-software-developers.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
+  - **Tiêu đề**: *The IP Black Hole: How to Secure Source Code When Outsourcing Software Developers*
+  - **Slug**: `the-ip-black-hole-how-to-secure-source-code-when-outsourcing-software-developers`
   - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
@@ -18,34 +30,16 @@
     - Đảm bảo 0 em dash `—` và 0 en dash `–`.
   - **Thao tác kỹ thuật**:
     - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
-    - Tạo bài viết: Post ID `25889`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
-    - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
-  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25889. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
-
-- **Đăng tải bài viết 60 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
-  - **Bài viết**: [`manifera/2026/october-2026/60-outsourcing-software-developers.md`](./manifera/2026/october-2026/60-outsourcing-software-developers.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
-  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
-  - **Chuẩn hóa nội dung**:
-    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
-    - Số lượng FAQ: Chuẩn hóa đúng 5 FAQs theo quy định hệ thống.
-    - Thẻ tình huống FAQ: Chuẩn hóa `[Scenario: ...]` theo quy định hệ thống.
-    - Đảm bảo 0 em dash `—` và 0 en dash `–`.
-  - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Upload media qua GitHub Raw URL: Attachment ID `25886`.
     - Tạo bài viết: Post ID `25887`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
+    - Yoast SEO: Focus Keyword `outsourcing software developers`, Meta Description được đồng bộ đầy đủ.
     - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25887. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
 
 - **Đăng tải bài viết 59 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/october-2026/59-outsourcing-development-company.md`](./manifera/2026/october-2026/59-outsourcing-development-company.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
+  - **Tiêu đề**: *The "Yes" Culture Threat: Why Your Outsourcing Development Company Must Tell You "No"*
+  - **Slug**: `the-yes-culture-threat-why-your-outsourcing-development-company-must-tell-you-no`
   - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
@@ -54,34 +48,16 @@
     - Đảm bảo 0 em dash `—` và 0 en dash `–`.
   - **Thao tác kỹ thuật**:
     - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
-    - Tạo bài viết: Post ID `25884`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
-    - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
-  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25884. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
-
-- **Đăng tải bài viết 59 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
-  - **Bài viết**: [`manifera/2026/october-2026/59-outsourcing-development-company.md`](./manifera/2026/october-2026/59-outsourcing-development-company.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
-  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
-  - **Chuẩn hóa nội dung**:
-    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
-    - Số lượng FAQ: Chuẩn hóa đúng 5 FAQs theo quy định hệ thống.
-    - Thẻ tình huống FAQ: Chuẩn hóa `[Scenario: ...]` theo quy định hệ thống.
-    - Đảm bảo 0 em dash `—` và 0 en dash `–`.
-  - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Upload media qua GitHub Raw URL: Attachment ID `25881`.
     - Tạo bài viết: Post ID `25882`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
+    - Yoast SEO: Focus Keyword `outsourcing development company`, Meta Description được đồng bộ đầy đủ.
     - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25882. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
 
 - **Đăng tải bài viết 58 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/october-2026/58-outsourcing-developers.md`](./manifera/2026/october-2026/58-outsourcing-developers.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
+  - **Tiêu đề**: *The OpEx Illusion: How "Outsourcing Developers" Can Secretly Inflate Enterprise CapEx*
+  - **Slug**: `the-opex-illusion-how-outsourcing-developers-can-secretly-inflate-enterprise-capex`
   - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
@@ -90,34 +66,16 @@
     - Đảm bảo 0 em dash `—` và 0 en dash `–`.
   - **Thao tác kỹ thuật**:
     - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
-    - Tạo bài viết: Post ID `25880`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
-    - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
-  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25880. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
-
-- **Đăng tải bài viết 58 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
-  - **Bài viết**: [`manifera/2026/october-2026/58-outsourcing-developers.md`](./manifera/2026/october-2026/58-outsourcing-developers.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
-  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
-  - **Chuẩn hóa nội dung**:
-    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
-    - Số lượng FAQ: Chuẩn hóa đúng 5 FAQs theo quy định hệ thống.
-    - Thẻ tình huống FAQ: Chuẩn hóa `[Scenario: ...]` theo quy định hệ thống.
-    - Đảm bảo 0 em dash `—` và 0 en dash `–`.
-  - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Upload media qua GitHub Raw URL: Attachment ID `25877`.
     - Tạo bài viết: Post ID `25878`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
+    - Yoast SEO: Focus Keyword `outsourcing developers`, Meta Description được đồng bộ đầy đủ.
     - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25878. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
 
 - **Đăng tải bài viết 57 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/october-2026/57-outsourcing-company-in-vietnam.md`](./manifera/2026/october-2026/57-outsourcing-company-in-vietnam.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
+  - **Tiêu đề**: *Beyond Staff Augmentation: Why Procuring an "Outsourcing Company in Vietnam" Requires the Pod Model*
+  - **Slug**: `beyond-staff-augmentation-why-procuring-an-outsourcing-company-in-vietnam-requires-the-pod-model`
   - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
@@ -126,27 +84,9 @@
     - Đảm bảo 0 em dash `—` và 0 en dash `–`.
   - **Thao tác kỹ thuật**:
     - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
-    - Tạo bài viết: Post ID `25876`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
-    - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
-  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25876. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
-
-- **Đăng tải bài viết 57 (tháng 10/2026) lên website Manifera qua upload_to_wordpress.py**:
-  - **Bài viết**: [`manifera/2026/october-2026/57-outsourcing-company-in-vietnam.md`](./manifera/2026/october-2026/57-outsourcing-company-in-vietnam.md)
-  - **Tiêu đề**: **
-  - **Slug**: ``
-  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
-  - **Chuẩn hóa nội dung**:
-    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`.
-    - Số lượng FAQ: Chuẩn hóa đúng 5 FAQs theo quy định hệ thống.
-    - Thẻ tình huống FAQ: Chuẩn hóa `[Scenario: ...]` theo quy định hệ thống.
-    - Đảm bảo 0 em dash `—` và 0 en dash `–`.
-  - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào metadata EXIF.
-    - Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Upload media qua GitHub Raw URL: Attachment ID `25873`.
     - Tạo bài viết: Post ID `25874`, trạng thái Bản nháp (Draft), tự động gắn tags từ keywords.
-    - Yoast SEO: Focus Keyword ``, Meta Description được đồng bộ đầy đủ.
+    - Yoast SEO: Focus Keyword `outsourcing company in vietnam`, Meta Description được đồng bộ đầy đủ.
     - Post Meta: Tọa độ địa lý Amsterdam (`geo_latitude: 52.366841`, `geo_longitude: 4.887593`, `geo_city: Amsterdam`, `geo_address: Herengracht 420, 1017 BZ Amsterdam, Netherlands`).
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25874. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
 
