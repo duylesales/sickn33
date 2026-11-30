@@ -95,7 +95,7 @@ LaunchStudio implemented a proper consent-management layer that genuinely blocke
 
 ---
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do all AI website builders skip GDPR compliance, or just some?
 Most AI website builders generate generic cookie banners and template privacy text that doesn't reflect actual data handling, regardless of which platform is used - this is a near-universal gap, not specific to one tool.

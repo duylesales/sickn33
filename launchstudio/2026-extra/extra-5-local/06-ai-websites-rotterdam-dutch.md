@@ -95,7 +95,7 @@ LaunchStudio heeft een deugdelijke toestemmingsbeheerlaag geïmplementeerd die n
 
 ---
 
-## Veelgestelde vragen
+## FAQs
 
 ### Slaan alle AI-websitebuilders AVG-compliance over, of slechts enkele?
 De meeste AI-websitebuilders genereren generieke cookiebanners en sjabloon-privacyteksten die de daadwerkelijke gegevensverwerking niet weerspiegelen, ongeacht welk platform wordt gebruikt - dit is een vrijwel universeel gat, niet specifiek voor één tool.
