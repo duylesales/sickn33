@@ -72,5 +72,5 @@ To avoid Web Application Firewall (WAF/Wordfence/ModSecurity) `403 Forbidden` er
 - **Polylang Translation Linking Prompt (LaunchStudio - Mandatory):** After uploading both language versions (EN and NL) of an article to LaunchStudio, ALWAYS provide the user with the direct WordPress Admin edit link for the English post (`https://launchstudio.eu/wp-admin/post.php?post=<EN_POST_ID>&action=edit`) and clear instructions to connect the Dutch translation:
   1. Open the post edit URL: `https://launchstudio.eu/wp-admin/post.php?post=<EN_POST_ID>&action=edit`
   2. In the right sidebar under **Languages (Taal)** -> **Translations (Vertalingen)**, find the Dutch (**Nederlands**) row.
-  3. Specify the exact title keyword or Post ID to search and select: MUST prominently highlight the Dutch title in bold or code block for easy copying and searching: e.g., `**<NL_TITLE>**` (Post ID `<NL_POST_ID>`).
+  3. Specify the exact title keyword or Post ID to search and select: e.g., `<NL_TITLE>` (Post ID `<NL_POST_ID>`).
   4. Click **Update (Bijwerken)** to save and complete the bidirectional Polylang translation link.

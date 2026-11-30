@@ -161,7 +161,7 @@ LaunchStudio trok de sleutel in en verving hem, verplaatste AI-aanroepen naar ee
 
 **Kosten & Doorlooptijd:** €2.300 (Launch Ready-pakket: vervanging van de sleutel, edge function, controles op eigendom, quota, dataminimalisatie en inrichting van de verwerker) - afgerond in 7 werkdagen.
 
-## FAQs
+## Veelgestelde Vragen
 
 ### Kan ik de API van OpenAI of Claude rechtstreeks vanuit mijn Lovable-frontend aanroepen?
 

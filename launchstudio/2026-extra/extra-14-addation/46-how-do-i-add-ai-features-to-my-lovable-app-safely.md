@@ -161,7 +161,7 @@ LaunchStudio revoked and rotated the key, moved AI calls into an edge function t
 
 **Cost & Timeline:** €2,300 (Launch Ready package: key rotation, edge function, ownership checks, quotas, data minimisation and processor setup) - completed in 7 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I call the OpenAI or Claude API directly from my Lovable frontend?
 

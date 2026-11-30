@@ -165,7 +165,7 @@ Hugo koos de Lovable-versie vanwege de interface en de databasis. LaunchStudio n
 
 **Kosten & Doorlooptijd:** €4.200 (Launch & Grow-pakket: overname van logica, RLS, Mollie met Bancontact en machtigingen, leeftijdsbevestiging en hosting) - afgerond in 12 werkdagen, plus €49 per maand voor beheerde hosting.
 
-## FAQs
+## Veelgestelde Vragen
 
 ### Is Lovable productierijper dan Bolt?
 

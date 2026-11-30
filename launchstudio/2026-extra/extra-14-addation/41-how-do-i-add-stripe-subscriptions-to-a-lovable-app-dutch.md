@@ -191,7 +191,7 @@ LaunchStudio voegde een tabel met abonnementen toe die alleen door een geverifie
 
 **Kosten & Doorlooptijd:** €2.700 (Launch & Grow-pakket: webhook, tabel met abonnementen, dunning, portaal en reconciliatie) - afgerond in 8 werkdagen, plus €49 per maand voor beheerde hosting.
 
-## FAQs
+## Veelgestelde Vragen
 
 ### Kan Lovable zelf Stripe-abonnementen inrichten?
 

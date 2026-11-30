@@ -167,7 +167,7 @@ LaunchStudio added Netlify rewrites, configured environment variables per enviro
 
 **Cost & Timeline:** €1,600 (Launch Ready package: rewrites, environment configuration, auth URLs, CDN audio, offline caching and deploy checks) - completed in 6 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Why does my Bolt app show a blank page after deployment?
 

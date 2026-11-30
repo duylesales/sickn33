@@ -90,7 +90,7 @@ Tijdens de pilot voerde het IT-team van een van de adviesbureaus een basisbeveil
 
 ---
 
-## FAQs
+## Veelgestelde vragen
 
 ### Ik heb geen engineeringachtergrond - kan ik toch een AI-product maken met een solide backend?
 Ja. U hoeft de backend-verharding niet zelf te bouwen. De engineers van LaunchStudio voegen authenticatie, gegevensintegriteit en beveiliging toe aan wat u al heeft gebouwd in tools zoals Cursor of Lovable.
