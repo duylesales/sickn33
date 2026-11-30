@@ -90,7 +90,7 @@ During the pilot, one consultancy's IT team ran a basic security check as part o
 
 ---
 
-## Frequently Asked Questions
+## FAQs
 
 ### I have no engineering background - can I still make an AI product with a solid backend?
 Yes. You don't need to build the backend hardening yourself. LaunchStudio's engineers add authentication, data integrity, and security to what you've already built in tools like Cursor or Lovable.
