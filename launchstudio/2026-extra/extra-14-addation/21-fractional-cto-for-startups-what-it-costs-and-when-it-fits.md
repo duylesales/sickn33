@@ -179,7 +179,7 @@ Esther paused the retainer and brought the architecture document to LaunchStudio
 
 **Cost & Timeline:** €4,900 (Launch Ready package extended: RLS, video tokens, Stripe credits, AI edge functions and deployment) - completed in 13 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### How much does a fractional CTO cost in the Netherlands?
 

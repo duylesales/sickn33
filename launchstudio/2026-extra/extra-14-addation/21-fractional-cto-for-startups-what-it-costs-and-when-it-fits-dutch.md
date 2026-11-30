@@ -179,7 +179,7 @@ Esther zette de retainer stop en bracht het architectuurdocument naar LaunchStud
 
 **Kosten & Doorlooptijd:** €4.900 (uitgebreid Launch Ready-pakket: RLS, videotokens, Stripe-tegoed, AI edge functions en deployment) - afgerond in 13 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat kost een fractional CTO in Nederland?
 
