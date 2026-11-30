@@ -5,6 +5,22 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 07 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag-dutch.md)
+  - **Tiêu đề EN**: *How to Make an AI Product in Den Haag Without Getting Stuck at the Backend*
+  - **Tiêu đề NL**: *Een AI-product maken in Den Haag zonder vast te lopen op de backend*
+  - **Slug Full Title EN / NL**: `how-to-make-an-ai-product-in-den-haag-without-getting-stuck-at-the-backend` / `een-ai-product-maken-in-den-haag-zonder-vast-te-lopen-op-de-backend`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Den Haag (`52.0705 N, 4.3007 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2334`).
+    - **Đăng tải bản EN (Post ID: 2335)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2334`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2336)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2334`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Cập nhật Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 07 (extra-5-local) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-to-make-an-ai-product-in-den-haag-without-getting-stuck-at-the-backend/](https://launchstudio.eu/how-to-make-an-ai-product-in-den-haag-without-getting-stuck-at-the-backend/) (Post ID: `2335`)
+    - NL: [https://launchstudio.eu/een-ai-product-maken-in-den-haag-zonder-vast-te-lopen-op-de-backend/](https://launchstudio.eu/een-ai-product-maken-in-den-haag-zonder-vast-te-lopen-op-de-backend/) (Post ID: `2336`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 06 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam-dutch.md)
