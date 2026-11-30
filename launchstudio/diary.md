@@ -5,6 +5,51 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Tạo loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 14 Addation (Bài 89 - 98)**:
+  - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Tuyệt đối không có phần cứng/USB/tủ rack/dây cáp/máy móc thiết bị; loại bỏ hoàn toàn các lỗi AI (hologram, màn hình lơ lửng, bàn làm việc laptop nằm phẳng); luân phiên luân chuyển góc máy và không gian tương phản giữa các bài viết kế tiếp ($N$ và $N+1$).
+  - **Bài 89** (*Amsterdam* - [`89-stripe-checkout-vs-payment-links-vs-embedded-payments.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments.md)):
+    - **File ảnh**: [`89-stripe-checkout-vs-payment-links-vs-embedded-payments_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments_pic.png)
+    - **Góc chụp**: Nhìn qua vai (*Over-the-shoulder action*) kiến trúc sư phần mềm đứng cạnh đồng nghiệp đang ngồi rà soát telemetry webhook thanh toán trên màn hình chống chói nghiêng 35 độ; studio nhà phố cổ Amsterdam với tường gạch quét trắng và dầm gỗ sồi.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 90** (*Rotterdam* - [`90-launchstudio-vs-doing-production-yourself-with-ai.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai.md)):
+    - **File ảnh**: [`90-launchstudio-vs-doing-production-yourself-with-ai_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai_pic.png)
+    - **Góc chụp**: Góc cao từ tầng lửng (*High-Angle Mezzanine View*) từ hành lang catwalk thép đen nhìn xuống sàn bê tông đánh bóng của nhà kho vận hành phần mềm Rotterdam; hai chuyên gia đứng cạnh bàn đứng gỗ phong rà soát các cổng kiểm thử CI/CD pipeline.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 91** (*Utrecht* - [`91-launchstudio-vs-a-dutch-development-agency.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency.md)):
+    - **File ảnh**: [`91-launchstudio-vs-a-dutch-development-agency_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency_pic.png)
+    - **Góc chụp**: Góc rộng kiến trúc (*Architectural Wide-Angle*) bên trong vườn ươm công nghệ kính và bê tông tại Utrecht; founder và đối tác kỹ thuật ngồi trên ghế bành da Scandinavian đàm đạo hợp đồng và tài liệu kỹ thuật bên cửa kính chạm trần nhìn ra rặng cây ven kênh.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 92** (*Delft* - [`92-vercel-and-supabase-vs-aws-for-an-early-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas.md)):
+    - **File ảnh**: [`92-vercel-and-supabase-vs-aws-for-an-early-saas_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas_pic.png)
+    - **Góc chụp**: Cận cảnh xúc giác (*Tactile Macro / Candid Human Hands*) đôi bàn tay kỹ sư kiến trúc đám mây gõ trên bàn phím cơ tối giản bên tách gốm thủ công cạnh cửa sổ vòm đón nắng sớm Delft; hậu cảnh bokeh mờ của sơ đồ định tuyến đám mây.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 93** (*Eindhoven* - [`93-rebuild-vs-refactor-an-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app.md)):
+    - **File ảnh**: [`93-rebuild-vs-refactor-an-ai-built-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app_pic.png)
+    - **Góc chụp**: Góc nhìn ngôi thứ nhất đang bước đi (*First-person POV / Walking Perspective*) qua cửa kính khung thép vào lab công nghệ phần mềm Eindhoven; qua khung cửa là 2 lập trình viên kỳ cựu đang thảo luận sơ đồ cây phụ thuộc git trên màn hình dọc gắn tường.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 94** (*Haarlem* - [`94-single-tenant-vs-multi-tenant-for-b2b-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas.md)):
+    - **File ảnh**: [`94-single-tenant-vs-multi-tenant-for-b2b-saas_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas_pic.png)
+    - **Góc chụp**: Góc thấp kiến trúc nhìn lên (*Low-Angle Upward Architectural*) bên trong xưởng kho vòm gỗ cổ tại Haarlem với dầm xà lộ thiên và cửa sổ cao; hai kiến trúc sư cơ sở dữ liệu đứng thảo luận cơ chế cô lập dữ liệu multi-tenant.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 95** (*Leiden* - [`95-build-vs-buy-for-saas-features-auth-billing-email.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email.md)):
+    - **File ảnh**: [`95-build-vs-buy-for-saas-features-auth-billing-email_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email_pic.png)
+    - **Góc chụp**: Chụp qua vai rà soát kiến trúc (*Over-the-shoulder / Code Review*) kỹ sư trưởng chỉ bút vào màn hình hiển thị cổng API gateway dark-mode trong khi founder chăm chú lắng nghe trong studio gạch trắng tại Leiden.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 96** (*Amsterdam* - [`96-prototype-vs-mvp-vs-production-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app.md)):
+    - **File ảnh**: [`96-prototype-vs-mvp-vs-production-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app_pic.png)
+    - **Góc chụp**: Không gian phòng chiến lược thư giãn (*Non-Desk Discussion Lounge*) tại Herengracht Amsterdam; trần cao hai tầng, hai chuyên gia ngồi trên ghế da Scandinavian thảo luận lộ trình kiến trúc hệ thống bên bàn đá travertine tròn.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 97** (*Groningen* - [`97-mollie-vs-stripe-for-subscriptions-in-the-netherlands.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands.md)):
+    - **File ảnh**: [`97-mollie-vs-stripe-for-subscriptions-in-the-netherlands_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands_pic.png)
+    - **Góc chụp**: Cận cảnh xúc giác bàn tay phác thảo (*Tactile Macro / Hands in Motion*) kỹ sư thanh toán vẽ sơ đồ định tuyến thanh toán bằng bút chì vào sổ tay kỹ thuật trên mặt bàn gỗ tần bì tại Groningen; hậu cảnh bokeh mờ của biểu đồ webhook định kỳ.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 98** (*Arnhem* - [`98-magic-links-vs-passwords-vs-social-login.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login.md)):
+    - **File ảnh**: [`98-magic-links-vs-passwords-vs-social-login_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login_pic.png)
+    - **Góc chụp**: Góc rộng kiến trúc (*Architectural Wide-Angle*) bên trong studio phần mềm ngập nắng tại Arnhem với cửa kính khung thép mở ra sân vườn trong; chuyên gia UX và kỹ sư xác thực thảo luận hành trình đăng nhập trên điện thoại cầm tay tại bàn đảo đứng bằng gỗ.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Kỹ thuật**: Chuẩn tỷ lệ 16:9 (`1024x576`), định dạng PNG, nhúng đầy đủ tọa độ GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF & PNG metadata text chunks.
+
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 43 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/43-why-are-my-supabase-signup-emails-not-arriving.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/43-why-are-my-supabase-signup-emails-not-arriving.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/43-why-are-my-supabase-signup-emails-not-arriving-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/43-why-are-my-supabase-signup-emails-not-arriving-dutch.md)
