@@ -5,6 +5,22 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 21 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits-dutch.md)
+  - **Tiêu đề EN**: *Fractional CTO for Startups: What It Costs and When It Fits*
+  - **Tiêu đề NL**: *Fractional CTO voor Startups: Wat Het Kost en Wanneer Het Past*
+  - **Slug Full Title EN / NL**: `fractional-cto-for-startups-what-it-costs-and-when-it-fits` / `fractional-cto-voor-startups-wat-het-kost-en-wanneer-het-past`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2352`).
+    - **Đăng tải bản EN (Post ID: 2353)**: Trạng thái `publish`, danh mục `[26, 28]` (*Strategy*, *Comparison*), banner ID `2352`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2354)**: Trạng thái `publish`, danh mục `[43, 59]` (*Strategie*, *Vergelijking*), kế thừa banner ID `2352`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 21 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/fractional-cto-for-startups-what-it-costs-and-when-it-fits/](https://launchstudio.eu/fractional-cto-for-startups-what-it-costs-and-when-it-fits/) (Post ID: `2353`)
+    - NL: [https://launchstudio.eu/fractional-cto-voor-startups-wat-het-kost-en-wanneer-het-past/](https://launchstudio.eu/fractional-cto-voor-startups-wat-het-kost-en-wanneer-het-past/) (Post ID: `2354`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 20 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/20-technical-cofounder-alternatives-for-non-technical-founders.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/20-technical-cofounder-alternatives-for-non-technical-founders.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/20-technical-cofounder-alternatives-for-non-technical-founders-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/20-technical-cofounder-alternatives-for-non-technical-founders-dutch.md)
