@@ -5,6 +5,17 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Kiểm tra Pre-Flight Duplicate Check & Xác nhận trạng thái xuất bản Bài 39 (Cụm Extra 14 Addation)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders-dutch.md)
+  - **Tiêu đề EN**: *No-Code vs AI Code Builders: What Changes When You Own the Code*
+  - **Tiêu đề NL**: *No-Code versus AI-Codebuilders: Wat Verandert Er als U de Code Bezit*
+  - **Kết quả Pre-Flight**: Bài viết đã được đăng tải hoàn tất trước đó vào ngày **10/11/2026**, đã liên kết song ngữ Polylang hai chiều hoàn chỉnh:
+    - **Bản EN (Post ID: 1739)**: Trạng thái `publish`, ngày đăng `2026-11-10T11:03:28`, URL: [https://launchstudio.eu/en/no-code-vs-ai-code-builders-what-changes-when-you-own-the-code/](https://launchstudio.eu/en/no-code-vs-ai-code-builders-what-changes-when-you-own-the-code/)
+    - **Bản NL (Post ID: 1742)**: Trạng thái `publish`, ngày đăng `2026-11-10T11:08:29`, URL: [https://launchstudio.eu/no-code-versus-ai-codebuilders-wat-verandert-er-als-u-de-code-bezit/](https://launchstudio.eu/no-code-versus-ai-codebuilders-wat-verandert-er-als-u-de-code-bezit/)
+    - **Polylang Translation**: Đã liên kết `{ 'en': 1739, 'nl': 1742 }`.
+  - **Tuân thủ quy tắc AGENTS.md**: Dừng ngay lập tức, không tạo bài trùng lặp, không bump publication date để bảo toàn ngày đăng gốc; đồng thời cập nhật đánh dấu `✅` vào file kiểm kê [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 37 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship-dutch.md)
