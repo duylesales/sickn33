@@ -167,7 +167,7 @@ LaunchStudio voegde rewrites toe op Netlify, stelde omgevingsvariabelen per omge
 
 **Kosten & Doorlooptijd:** €1.600 (Launch Ready-pakket: rewrites, configuratie van omgevingen, URL's voor authenticatie, audio via CDN, offline caching en controles bij deployment) - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Waarom toont mijn Bolt-app na deployment een lege pagina?
 
