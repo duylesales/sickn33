@@ -87,7 +87,7 @@ When one of the pilot labs' data protection officers reviewed LabLoop as part of
 
 ---
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does my product need this level of data protection if it's not strictly biotech?
 Only if it handles sensitive personal, health, or research data. Many products don't need this level of hardening - but any founder unsure should get a specific assessment rather than assume either way.

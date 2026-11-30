@@ -87,7 +87,7 @@ Toen een van de functionarissen voor gegevensbescherming van de pilotlabs LabLoo
 
 ---
 
-## Veelgestelde vragen
+## FAQs
 
 ### Heeft mijn product dit niveau van gegevensbescherming nodig als het niet strikt biotech is?
 Alleen als het gevoelige persoonlijke, gezondheids- of onderzoeksdata verwerkt. Veel producten hebben dit niveau van verharding niet nodig - maar elke oprichter die twijfelt kan beter een specifieke beoordeling laten doen in plaats van het aan te nemen.
