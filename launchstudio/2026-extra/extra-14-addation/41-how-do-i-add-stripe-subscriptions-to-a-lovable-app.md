@@ -191,7 +191,7 @@ LaunchStudio added a subscriptions table updated only by a verified webhook, han
 
 **Cost & Timeline:** €2,700 (Launch & Grow package: webhook, subscriptions table, dunning, portal and reconciliation) - completed in 8 business days, plus €49/month managed hosting.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can Lovable set up Stripe subscriptions by itself?
 
