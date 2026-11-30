@@ -5,6 +5,22 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 08 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/08-ai-development-leiden.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/08-ai-development-leiden.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-5-local/08-ai-development-leiden-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/08-ai-development-leiden-dutch.md)
+  - **Tiêu đề EN**: *AI Development in Leiden: What University-Town Founders Get Right (and Wrong)*
+  - **Tiêu đề NL**: *AI-ontwikkeling in Leiden: Wat universiteitsstad-oprichters goed doen (en fout)*
+  - **Slug Full Title EN / NL**: `ai-development-in-leiden-what-university-town-founders-get-right-and-wrong` / `ai-ontwikkeling-in-leiden-wat-universiteitsstad-oprichters-goed-doen-en-fout`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Leiden (`52.1601 N, 4.497 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2339`).
+    - **Đăng tải bản EN (Post ID: 2340)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2339`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2341)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2339`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Cập nhật Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 08 (extra-5-local) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/ai-development-in-leiden-what-university-town-founders-get-right-and-wrong/](https://launchstudio.eu/ai-development-in-leiden-what-university-town-founders-get-right-and-wrong/) (Post ID: `2340`)
+    - NL: [https://launchstudio.eu/ai-ontwikkeling-in-leiden-wat-universiteitsstad-oprichters-goed-doen-en-fout/](https://launchstudio.eu/ai-ontwikkeling-in-leiden-wat-universiteitsstad-oprichters-goed-doen-en-fout/) (Post ID: `2341`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 07 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/07-make-a-ai-den-haag-dutch.md)
