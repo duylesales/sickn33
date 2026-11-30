@@ -5,6 +5,23 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 37 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/37-bolt-vs-lovable-which-prototype-is-easier-to-ship-dutch.md)
+  - **Tiêu đề EN**: *Bolt vs Lovable: Which Prototype Is Easier to Ship?*
+  - **Tiêu đề NL**: *Bolt versus Lovable: Welk Prototype Is Makkelijker Uit te Brengen?*
+  - **Slug Full Title EN / NL**: `bolt-vs-lovable-which-prototype-is-easier-to-ship` / `bolt-versus-lovable-welk-prototype-is-makkelijker-uit-te-brengen`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2377`).
+    - **Đăng tải bản EN (Post ID: 2378)**: Trạng thái `publish`, danh mục `[28, 4]` (*Comparison*, *Technical*), banner ID `2377`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2379)**: Trạng thái `publish`, danh mục `[59, 41]` (*Vergelijking*, *Technisch*), kế thừa banner ID `2377`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 37 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/bolt-vs-lovable-which-prototype-is-easier-to-ship/](https://launchstudio.eu/bolt-vs-lovable-which-prototype-is-easier-to-ship/) (Post ID: `2378`)
+    - NL: [https://launchstudio.eu/bolt-versus-lovable-welk-prototype-is-makkelijker-uit-te-brengen/](https://launchstudio.eu/bolt-versus-lovable-welk-prototype-is-makkelijker-uit-te-brengen/) (Post ID: `2379`)
+
+
 - **Tạo loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 14 Addation (Bài 89 - 98)**:
   - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Tuyệt đối không có phần cứng/USB/tủ rack/dây cáp/máy móc thiết bị; loại bỏ hoàn toàn các lỗi AI (hologram, màn hình lơ lửng, bàn làm việc laptop nằm phẳng); luân phiên luân chuyển góc máy và không gian tương phản giữa các bài viết kế tiếp ($N$ và $N+1$).
   - **Bài 89** (*Amsterdam* - [`89-stripe-checkout-vs-payment-links-vs-embedded-payments.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments.md)):
