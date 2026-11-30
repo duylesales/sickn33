@@ -5,6 +5,22 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 46 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/46-how-do-i-add-ai-features-to-my-lovable-app-safely.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/46-how-do-i-add-ai-features-to-my-lovable-app-safely.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/46-how-do-i-add-ai-features-to-my-lovable-app-safely-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/46-how-do-i-add-ai-features-to-my-lovable-app-safely-dutch.md)
+  - **Tiêu đề EN**: *How Do I Add AI Features Like ChatGPT to My Lovable App Safely?*
+  - **Tiêu đề NL**: *Hoe Voeg Ik Veilig AI-Functies Zoals ChatGPT Toe aan Mijn Lovable-App?*
+  - **Slug Full Title EN / NL**: `how-do-i-add-ai-features-like-chatgpt-to-my-lovable-app-safely` / `hoe-voeg-ik-veilig-ai-functies-zoals-chatgpt-toe-aan-mijn-lovable-app`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2383`).
+    - **Đăng tải bản EN (Post ID: 2384)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2383`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2385)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2383`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 46 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-do-i-add-ai-features-like-chatgpt-to-my-lovable-app-safely/](https://launchstudio.eu/how-do-i-add-ai-features-like-chatgpt-to-my-lovable-app-safely/) (Post ID: `2384`)
+    - NL: [https://launchstudio.eu/hoe-voeg-ik-veilig-ai-functies-zoals-chatgpt-toe-aan-mijn-lovable-app/](https://launchstudio.eu/hoe-voeg-ik-veilig-ai-functies-zoals-chatgpt-toe-aan-mijn-lovable-app/) (Post ID: `2385`)
+
 - **Kiểm tra Pre-Flight Duplicate Check & Xác nhận trạng thái xuất bản Bài 39 (Cụm Extra 14 Addation)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/39-no-code-vs-ai-code-builders-dutch.md)
