@@ -5,6 +5,23 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 24 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/24-how-long-does-it-take-to-make-a-lovable-app-production-ready.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/24-how-long-does-it-take-to-make-a-lovable-app-production-ready.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/24-how-long-does-it-take-to-make-a-lovable-app-production-ready-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/24-how-long-does-it-take-to-make-a-lovable-app-production-ready-dutch.md)
+  - **Tiêu đề EN**: *How Long Does It Take to Make a Lovable App Production Ready?*
+  - **Tiêu đề NL**: *Hoe Lang Duurt het om een Lovable-App Productierijp te Maken?*
+  - **Slug Full Title EN / NL**: `how-long-does-it-take-to-make-a-lovable-app-production-ready` / `hoe-lang-duurt-het-om-een-lovable-app-productierijp-te-maken`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2357`).
+    - **Đăng tải bản EN (Post ID: 2358)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2357`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2359)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2357`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 24 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-long-does-it-take-to-make-a-lovable-app-production-ready/](https://launchstudio.eu/how-long-does-it-take-to-make-a-lovable-app-production-ready/) (Post ID: `2358`)
+    - NL: [https://launchstudio.eu/hoe-lang-duurt-het-om-een-lovable-app-productierijp-te-maken/](https://launchstudio.eu/hoe-lang-duurt-het-om-een-lovable-app-productierijp-te-maken/) (Post ID: `2359`)
+
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 21 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/21-fractional-cto-for-startups-what-it-costs-and-when-it-fits-dutch.md)
