@@ -5,6 +5,22 @@
 ### Tháng 11
 #### Ngày 30
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 06 - Cụm Extra 5 Local) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/06-ai-websites-rotterdam-dutch.md)
+  - **Tiêu đề EN**: *AI Websites in Rotterdam: Why a Fast Build Still Needs a Compliance Pass*
+  - **Tiêu đề NL**: *AI-websites in Rotterdam: Waarom een snelle build nog steeds een compliance-ronde nodig heeft*
+  - **Slug Full Title EN / NL**: `ai-websites-in-rotterdam-why-a-fast-build-still-needs-a-compliance-pass` / `ai-websites-in-rotterdam-waarom-een-snelle-build-nog-steeds-een-compliance-ronde-nodig-heeft`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Rotterdam (`51.9244 N, 4.4777 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2328`).
+    - **Đăng tải bản EN (Post ID: 2329)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2328`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case` (`## Real example`), và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2330)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2328`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case` (`## Echt voorbeeld`), và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Cập nhật Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 06 (extra-5-local) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/ai-websites-in-rotterdam-why-a-fast-build-still-needs-a-compliance-pass/](https://launchstudio.eu/ai-websites-in-rotterdam-why-a-fast-build-still-needs-a-compliance-pass/) (Post ID: `2329`)
+    - NL: [https://launchstudio.eu/ai-websites-in-rotterdam-waarom-een-snelle-build-nog-steeds-een-compliance-ronde-nodig-heeft/](https://launchstudio.eu/ai-websites-in-rotterdam-waarom-een-snelle-build-nog-steeds-een-compliance-ronde-nodig-heeft/) (Post ID: `2330`)
+
 - **Làm lại hình ảnh siêu thực 16:9 cụm `extra-15-addation` (từ Bài 25 đến 32) - Loại bỏ hoàn toàn cảm giác AI, không phần cứng, đa dạng hóa bố cục**:
   - **Mục tiêu**: Thay thế toàn bộ các hình ảnh render kiến trúc trống trải, người ngồi thơ thẩn hoặc đồ vật tĩnh bằng ảnh phóng sự tài liệu 35mm sống động, chân thực, bám sát các hoạt động kỹ thuật phần mềm và pháp lý SaaS tại Hà Lan.
   - **Danh sách 8 bài viết đã làm lại và Geotag**:
