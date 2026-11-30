@@ -745,6 +745,17 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
             existing_posts = []
             seen_ids = set()
 
+            # Direct check by slug
+            try:
+                for s_to_check in [clean_slug, f"{clean_slug}-2"]:
+                    slug_res = call_mcp(endpoint, token, "wp_list_posts", {"slug": s_to_check, "status": "any"}, site_key=site)
+                    for p in slug_res.get("posts", []):
+                        if p.get("id") not in seen_ids:
+                            seen_ids.add(p.get("id"))
+                            existing_posts.append(p)
+            except Exception as se:
+                print(f"[*] Note: slug query check: {se}")
+
             # Query recent posts and search by safe primary keyword
             first_keyword = [w for w in re.findall(r"[a-zA-Z0-9]+", title) if w.lower() not in ["or", "and", "the", "a", "an", "with", "for", "in", "of", "to", "framer"]][:1]
             kw_to_search = first_keyword[0] if first_keyword else ""
