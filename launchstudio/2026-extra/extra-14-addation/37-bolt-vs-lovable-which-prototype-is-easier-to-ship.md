@@ -165,7 +165,7 @@ Hugo chose the Lovable version for its interface and data foundation. LaunchStud
 
 **Cost & Timeline:** €4,200 (Launch & Grow package: logic port, RLS, Mollie with Bancontact and mandates, age confirmation and hosting) - completed in 12 business days, plus €49/month managed hosting.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is Lovable more production ready than Bolt?
 
