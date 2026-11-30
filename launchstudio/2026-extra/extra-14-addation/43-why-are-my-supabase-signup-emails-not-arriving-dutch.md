@@ -192,7 +192,7 @@ LaunchStudio stelde eigen SMTP in via een provider voor transactionele e-mail in
 
 **Kosten & Doorlooptijd:** €850 (Launch Ready-pakket: SMTP, DNS-authenticatie, redirects, Nederlandse sjablonen, OTP en opschonen van accounts) - afgerond in 3 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Beperkt Supabase hoeveel authenticatiemails ik kan versturen?
 

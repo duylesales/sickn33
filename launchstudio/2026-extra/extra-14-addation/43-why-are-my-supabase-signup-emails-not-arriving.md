@@ -192,7 +192,7 @@ LaunchStudio configured custom SMTP through an EU-region transactional provider,
 
 **Cost & Timeline:** €850 (Launch Ready package: SMTP, DNS authentication, redirects, Dutch templates, OTP and account clean-up) - completed in 3 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does Supabase limit how many auth emails I can send?
 
