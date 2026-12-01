@@ -198,9 +198,9 @@ LaunchStudio connected the repository to Netlify with staging and production bra
 > *"Every release depended on me remembering five manual steps. Now the pipeline remembers them for me."*
 > - **Wouter van Rossum, Founder, Keuringsapp (Den Helder)**
 
-**Cost & Timeline:** €1,500 (Launch Ready package: Netlify branches, migrations, GitHub Actions checks, edge function deployment and rollback documentation) - completed in 4 business days.
+**Cost & Timeline:** €1,500 [Launch Ready package: Netlify branches, migrations, GitHub Actions checks, edge function deployment and rollback documentation] - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I need CI/CD for a small Lovable or Bolt app?
 

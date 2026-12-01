@@ -198,9 +198,9 @@ LaunchStudio koppelde de repository aan Netlify met staging- en productiebranche
 > *"Elke release hing ervan af dat ik vijf handmatige stappen onthield. Nu onthoudt de pipeline ze voor me."*
 > - **Wouter van Rossum, Oprichter, Keuringsapp (Den Helder)**
 
-**Kosten & Doorlooptijd:** €1.500 (Launch Ready-pakket: Netlify-branches, migraties, controles in GitHub Actions, deployment van edge functions en documentatie voor terugdraaien) - afgerond in 4 werkdagen.
+**Kosten & Doorlooptijd:** €1.500 [Launch Ready-pakket: Netlify-branches, migraties, controles in GitHub Actions, deployment van edge functions en documentatie voor terugdraaien] - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Heb ik CI/CD nodig voor een kleine Lovable- of Bolt-app?
 
