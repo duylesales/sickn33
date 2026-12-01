@@ -146,6 +146,18 @@ For a data scientist who is new to the region, this means visibility matters. At
 - **How closely will I work with chemists and biologists?** Daily contact with experimental scientists is the strongest predictor of useful models.
 - **What happens to my work if a programme is stopped?** Portfolio decisions are frequent; understanding how the company handles them shows how resilient the role is.
 
+## A Portfolio Project for Life Sciences Data Roles
+
+Candidates without a pharmaceutical background can still show relevant skill through a well-designed project on public chemistry or biology data.
+
+**Use an established public resource.** Open bioactivity databases such as ChEMBL contain measured activities of compounds against biological targets, with documented sources. Choose one target and predict activity from molecular structure.
+
+**Split by chemical series, not at random.** Random splits let near-identical molecules appear in both training and test sets, which inflates performance. A scaffold-based split, where structurally related compounds stay together, is closer to the real question: will the model work on chemistry it has not seen?
+
+**Clean before you model.** Public bioactivity data contains duplicates, inconsistent units and measurements from different assay types. Documenting how you handled these mirrors the data integrity work described earlier and is often more impressive to interviewers than the model itself.
+
+**Interpret the result for a chemist.** Show which structural features the model associates with activity and discuss whether that is chemically plausible. Life sciences teams value data scientists who can hold a conversation with medicinal chemists, and a project that ends with that conversation demonstrates it.
+
 ## Key Takeaways
 
 - Oss's pharmaceutical history continues through Pivot Park, the Pivot Park Screening Centre, Organon's manufacturing activities and Aspen Oss.

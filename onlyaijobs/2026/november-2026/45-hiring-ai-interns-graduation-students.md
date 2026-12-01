@@ -1,18 +1,18 @@
 ---
-Title: "Hiring AI and Data Interns and Graduation Students in the Netherlands: A Practical Guide for Employers"
+Title: "Data Science Internships for Employers in the Netherlands: Hiring AI Interns and Graduation Students"
 Keywords: data science internship employer netherlands, afstudeerstage data science, hiring ai interns, stagevergoeding data, graduation project company ai, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Hiring AI and Data Interns and Graduation Students in the Netherlands: A Practical Guide for Employers
+# Data Science Internships for Employers in the Netherlands: Hiring AI Interns and Graduation Students
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hiring AI and Data Interns and Graduation Students in the Netherlands: A Practical Guide for Employers",
+  "headline": "Data Science Internships for Employers in the Netherlands: Hiring AI Interns and Graduation Students",
   "description": "Internships and graduation projects are one of the most effective ways for Dutch employers to explore AI use cases and build a talent pipeline. A guide to internship types, agreements, allowances, supervision, intellectual property, data access and converting interns into hires.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -160,6 +160,24 @@ The company assigns the planning manager as supervisor, arranges access to anony
 ## A Common Misconception
 
 A frequent misconception is that interns are a cheap way to get AI projects done. In reality, successful AI internships require significant supervision, preparation and access to data, and their primary value lies in exploration and recruitment rather than delivering production systems. Another misconception is that only large companies can attract strong interns. Clear projects, good supervision and a fair allowance allow SMEs to attract excellent students, especially in regions near universities.
+
+## A Week-by-Week Outline for a Graduation Project
+
+A clear outline helps students and supervisors align expectations. Many AI graduation projects run for around twenty weeks, although the exact length depends on the programme.
+
+**Weeks one to three: orientation.** The student learns the organisation, gets access to data and systems and refines the research question with both supervisors. Delays in data access are the most common cause of later problems, so arrange access before the start date.
+
+**Weeks four to seven: data understanding.** Exploring and cleaning data, documenting quality issues and setting up a simple baseline.
+
+**Weeks eight to thirteen: modelling and experiments.** The core technical work, with regular check-ins on progress and direction.
+
+**Weeks fourteen to sixteen: evaluation.** Testing results with users or experts and assessing whether the solution is useful in practice.
+
+**Weeks seventeen to twenty: reporting and handover.** Writing the thesis, presenting results and documenting code so the company can continue the work.
+
+Agree at the start which deliverables belong to the school and which to the company.
+
+Write this outline into the internship agreement or project plan, and review it together at the midpoint. A student who knows what is expected in each phase works more independently, and a company that follows the outline is far more likely to end up with a result it can actually use.
 
 ## Key Takeaways
 

@@ -143,6 +143,20 @@ Regions do not have to finance this work alone.
 4. **Month 4–5: Reach.** Integrate those vacancies into graduation communication, career events and alumni channels.
 5. **Month 6: Measure and report.** Track visible vacancies, employer participation, student reach and local applications, and report honestly on what the modest first cycle achieved.
 
+## Common Failure Modes When Regions Copy Brainport
+
+Regions that try to reproduce Brainport tend to fail in recognisable ways. Naming them in advance makes them easier to avoid.
+
+**Branding before substance.** A new name, logo and website are launched before companies, education institutions and government have agreed on anything concrete. The brand then has nothing to point at, and stakeholders lose interest when the launch energy fades.
+
+**Too many tables, too few decisions.** Coordination becomes a series of meetings where every party presents its own agenda. Brainport's coordination worked because it produced joint decisions on investment, education and talent; meetings without decisions are networking, not coordination.
+
+**Copying the anchor sector.** A region without a semiconductor or high-tech base announces a high-tech ambition anyway, competing for the same talent and funding as the region it admires, from a weaker position.
+
+**Measuring announcements instead of outcomes.** Signed covenants, press releases and event attendance are easy to count and say little. Whether more graduates find a local job, whether more companies make their vacancies visible, and whether firms report finding candidates faster are harder to measure and far more meaningful.
+
+**Depending on one champion.** Initiatives built around a single energetic official or executive often stall when that person moves on. Spreading ownership across institutions is slower at the start and far more durable.
+
 ## Key Takeaways
 
 - Brainport grew from a century-old Philips anchor, spin-offs like ASML and NXP, a 1990s crisis that forced cooperation, and national investment such as Project Beethoven.

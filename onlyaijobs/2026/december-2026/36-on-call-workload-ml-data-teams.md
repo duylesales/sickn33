@@ -1,18 +1,18 @@
 ---
-Title: "On-Call, Night Batches and Burnout in ML and Data Teams: Questions to Ask Before You Accept"
+Title: "On-Call as a Data Engineer in the Netherlands: Night Batches, Burnout and Questions to Ask Before You Accept"
 Keywords: on call data engineer netherlands, standby compensation cao, burnout data teams, production ml operations, workload machine learning jobs, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# On-Call, Night Batches and Burnout in ML and Data Teams: Questions to Ask Before You Accept
+# On-Call as a Data Engineer in the Netherlands: Night Batches, Burnout and Questions to Ask Before You Accept
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "On-Call, Night Batches and Burnout in ML and Data Teams: Questions to Ask Before You Accept",
+  "headline": "On-Call as a Data Engineer in the Netherlands: Night Batches, Burnout and Questions to Ask Before You Accept",
   "description": "As models move into production, data teams inherit operational duty without always inheriting the practices that make it sustainable - and Dutch rules on standby, working time and workload apply.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -145,13 +145,19 @@ There is an honest trade-off here that is worth naming. Operational roles typica
 
 Neither choice is more serious than the other, and treating on-call as a badge of commitment is a cultural failure rather than a professional standard. Ask early, choose deliberately, and be sceptical of any employer that treats the question itself as a lack of dedication.
 
-## Key Takeaways
+## Negotiating On-Call Terms Before You Sign
 
-- Data teams have inherited operational duty as models and pipelines became business-critical, often without the accompanying practices.
-- Dutch law regulates working time, standby and rest, and treats work pressure as an occupational health risk.
-- Collective agreements frequently entitle you to standby compensation that employers do not always mention.
-- A rotation of two is not a rotation; healthy arrangements have five or six people, runbooks, alert hygiene and protected reliability time.
-- Measure the load before raising it, and raise it as a team - a structural problem framed individually reads as personal capacity.
+On-call duties are easier to shape before you sign than after you start.
+
+**Ask how often you will be on call.** Rota size determines frequency.
+
+**Ask about compensation.** Some employers pay a standby allowance plus pay for actual work; others offer time off.
+
+**Ask about recovery.** Agree whether a night incident allows a later start the next day.
+
+**Get it in writing.** Include agreed terms in your contract or confirmation.
+
+Candidates who ask these questions calmly and specifically come across as experienced professionals, not as people trying to avoid work. Good employers expect them and will usually have clear answers ready.
 
 ## What Good Employers Do Differently
 
@@ -162,6 +168,14 @@ They treat reliability as a product requirement rather than an engineering prefe
 They also make failure discussable. Post-incident reviews look at the system rather than the person, alerts that fire without action are deleted rather than tolerated, and someone senior says out loud that a 3 a.m. page is a design failure, not a normal cost of doing business.
 
 Candidates can detect most of this in one interview question: "Tell me about the last incident and what changed afterwards." An employer with healthy practice will describe a concrete change to the system. One without will describe how quickly someone fixed it - which tells you exactly what your nights will look like.
+
+## Key Takeaways
+
+- Data teams have inherited operational duty as models and pipelines became business-critical, often without the accompanying practices.
+- Dutch law regulates working time, standby and rest, and treats work pressure as an occupational health risk.
+- Collective agreements frequently entitle you to standby compensation that employers do not always mention.
+- A rotation of two is not a rotation; healthy arrangements have five or six people, runbooks, alert hygiene and protected reliability time.
+- Measure the load before raising it, and raise it as a team - a structural problem framed individually reads as personal capacity.
 
 ## Where to Start
 

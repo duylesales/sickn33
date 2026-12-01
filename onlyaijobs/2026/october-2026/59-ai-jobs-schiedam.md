@@ -159,6 +159,34 @@ Schiedam suits data professionals who like tangible products and close collabora
 
 Before applying, spend an afternoon mapping employers within a short radius of Schiedam Centrum: distilleries and beverage producers, food companies, the health insurer, the hospital and logistics firms. Then search by category for data-related vacancies at each type of employer. That mapping exercise often reveals more relevant roles than a keyword search for "AI" or "data scientist" in Rotterdam.
 
+## A Portfolio Project in Product Consistency
+
+Beverage and food producers in Schiedam care about product consistency. A small project can demonstrate your understanding of this challenge.
+
+**Use public chemical or sensory data.** Research datasets on wine, spirits or other beverages often include chemical measurements and quality ratings.
+
+**Predict quality or classify products.** Build a model that predicts quality scores or identifies product types.
+
+**Analyse variation.** Show which measurements vary most and how they relate to quality.
+
+**Explain practical use.** Describe how producers could use the model to adjust blends or monitor production.
+
+**Discuss limitations.** Sensory quality is partly subjective, and natural ingredients vary. Explain how this affects model reliability.
+
+A project like this demonstrates that you understand the practical goals of quality control in food and beverage production.
+
+## Questions Worth Asking Before Joining
+
+**How are quality decisions made?** Ask whether master blenders, quality staff or production managers make decisions.
+
+**What data is collected?** Ask about laboratory measurements and production data.
+
+**How large is the data team?** Many companies have small teams or a single analyst.
+
+Even short answers to these questions reveal whether you would be building a data function from scratch or joining an established team, which makes a large difference to the type of work and support you can expect.
+
+Heritage brands in Schiedam increasingly combine traditional craftsmanship with data, but they move carefully. Candidates who respect existing expertise, such as that of master blenders and quality staff, and who present data as support rather than replacement, are usually received much more positively in interviews and in their first months on the job.
+
 ## Key Takeaways
 
 - Schiedam's jenever heritage continues in distilleries such as Nolet Distillery and De Kuyper Royal Distillers.

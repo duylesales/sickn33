@@ -1,5 +1,19 @@
 # Diary
 
+## 2026-12-01
+
+- Rà và sửa [`onlyaijobs/2026/september-2026/`](./2026/september-2026/) (100 bài EN + 100 bài NL) theo tiêu chí ≥ 2.000 từ (không tính schema + FAQ) và từ khoá chính có trong title:
+  - **Title**: viết lại 57 title (EN + NL) để chứa từ khoá chính; đổi đồng bộ cả `Title`, H1 và `headline` trong schema. Riêng NL 86–94, 97 thêm "in Nederland". JSON-LD vẫn hợp lệ.
+  - **Độ dài**: thêm 1 mục H2 (~200 từ) trước Key Takeaways cho 18 bài EN đang ở mức 1.900–1.999 từ (13, 21, 22, 25, 29, 30, 33, 34, 35, 36, 37, 38, 41, 50, 72, 74, 92, 94) → nay 2.108–2.217 từ. Bài EN đạt chuẩn: 47 → 65/100.
+  - **Còn tồn**: 35 bài EN vẫn dưới 2.000 từ (1.712–1.899); toàn bộ 100 bài NL đều dưới 2.000 từ (trung bình ~1.000) và 40 bài NL không có FAQ; EN 16/18/19 có từ khoá chính tiếng Hà Lan (`… vacature`); EN 31 và EN 96 có từ khoá chồng nhau. Chưa commit.
+- Áp dụng cùng quy trình cho [`october-2026/`](./2026/october-2026/), [`november-2026/`](./2026/november-2026/), [`december-2026/`](./2026/december-2026/) (175 bài EN + 12 bài NL `ai-vacatures-*` ở tháng 10):
+  - **Title**: viết lại 74 title (19 tháng 10, 25 tháng 11, 30 tháng 12) để chứa từ khoá chính, đổi đồng bộ `Title`, H1 và `headline` schema. Với bài EN có từ khoá chính tiếng Hà Lan (tháng 12), thêm thuật ngữ Hà Lan vào title (ví dụ "Counteroffer (Tegenbod)", "Job Architecture (Functiehuis)", "ZZP Inhuren"). Bài EN có từ khoá chính trong title: tháng 10 60/60, tháng 11 53/60, tháng 12 52/55 (phần còn lại chỉ lệch số ít/số nhiều).
+  - **Độ dài**: thêm mục H2 mới (1–3 mục mỗi bài, đặt trước Key Takeaways) cho 137 bài EN dưới chuẩn. Bài EN ≥ 2.000 từ (không tính schema + FAQ): tháng 10 23 → 60/60, tháng 11 5 → 60/60, tháng 12 10 → 55/55. Không bịa số liệu thị trường; không dùng em dash.
+  - **Sửa cấu trúc có sẵn**: tháng 12 bài 35, 36, 38 có một mục nằm giữa Key Takeaways và Where to Start; đã chuyển lên trước Key Takeaways.
+  - **Kiểm định**: toàn bộ JSON-LD hợp lệ; thứ tự Key Takeaways → Where to Start → FAQ đúng ở mọi bài.
+  - **Còn tồn**: 12 bài NL `ai-vacatures-*` tháng 10 chưa xử lý (329–1.178 từ, không có Key Takeaways). Chưa commit.
+- Cập nhật kế hoạch marketing lên **v2** ([`digital_marketing_plan_brief.md`](./digital_marketing_plan_brief.md), [`digital_marketing_plan_full.md`](./digital_marketing_plan_full.md)) sau khi kiểm tra lại site ngày 01/12: 1.050 tin (NL 338), 295 công ty (NL 145); 5 phát hiện mới (Apply bắt đăng nhập, blog nằm trong iframe, thiếu `BlogPosting`, 0 tin có `baseSalary`, S1/S2/S4/S5 chưa sửa); thứ tự dev tháng 12: S1 → S7 → S8 → S2 → S4 → S11 → S9 → S10 → S5; thêm persona E (người chuyển ngành). Đã soát lại cho khớp số liệu giữa brief và full. Chưa commit.
+
 ## 2026-09-17 (Sáng)
 
 - **10:30**: Viết tiếp **20 bài Decision (81–100)** cho [`onlyaijobs/extra-2026/extra-1-decision/`](file:///Users/duyle/sickn33/onlyaijobs/extra-2026/extra-1-decision/), nâng cụm này lên **100 bài**. Giữ nguyên chuẩn và **CTA miễn phí** (không có gói trả phí cho người tìm việc).

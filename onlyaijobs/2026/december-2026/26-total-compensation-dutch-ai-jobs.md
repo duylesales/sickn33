@@ -1,18 +1,18 @@
 ---
-Title: "Total Compensation in Dutch AI Jobs: Why the Gross Salary Is Only Half the Offer"
+Title: "Total Compensation in the Netherlands for AI Jobs: Why the Gross Salary Is Only Half the Offer"
 Keywords: total compensation netherlands, dutch salary package ai jobs, holiday allowance 13th month, pension ai professionals netherlands, evaluating job offer netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Total Compensation in Dutch AI Jobs: Why the Gross Salary Is Only Half the Offer
+# Total Compensation in the Netherlands for AI Jobs: Why the Gross Salary Is Only Half the Offer
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Total Compensation in Dutch AI Jobs: Why the Gross Salary Is Only Half the Offer",
+  "headline": "Total Compensation in the Netherlands for AI Jobs: Why the Gross Salary Is Only Half the Offer",
   "description": "Holiday allowance, thirteenth month, pension contributions, leave, mobility and training budgets can differ by a fifth or more between two Dutch offers with identical monthly salaries.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -150,6 +150,26 @@ Dutch employment carries entitlements that rarely surface in a salary negotiatio
 **Working time flexibility.** Employees have a legal route to request changes in hours and, subject to conditions, to work part-time or adjust their schedule. Four-day weeks are normal in the Netherlands in a way they are not in most countries, and this genuinely shapes how people build their careers.
 
 Together these make the Dutch employment relationship more secure and more flexible than most, which is a real part of compensation - and something international candidates consistently underweight when comparing offers on salary alone.
+
+## A Worked Comparison Template
+
+Comparing two Dutch offers is easier with a consistent template. Filling in the same lines for each offer turns a vague impression into a clear comparison.
+
+**Fixed annual pay.** Monthly gross salary multiplied by twelve, plus the holiday allowance (at least eight percent by law), plus a thirteenth month or end-of-year payment if it applies.
+
+**Variable pay.** Expected bonus, stated as a realistic figure rather than the maximum, and any profit-sharing or equity.
+
+**Pension.** The employer's contribution and your own contribution. Differences here can be substantial.
+
+**Allowances.** Travel allowance, home-working allowance, phone and internet, and any mobility budget or lease car.
+
+**Time.** Number of holiday days above the legal minimum, working hours per week and any additional leave arrangements.
+
+**Development.** Training budget, conference attendance and study time.
+
+**Commute.** Door-to-door travel time and costs, multiplied by the expected number of office days.
+
+Once both columns are filled in, the comparison often looks very different from the gross salary alone.
 
 ## Key Takeaways
 

@@ -1,18 +1,18 @@
 ---
-Title: "Van stage naar vaste baan in een AI-team: wat het verschil maakt"
+Title: "Van afstudeerstage AI naar vaste baan in een AI-team: wat het verschil maakt"
 Keywords: afstudeerstage ai, stage machine learning, traineeship data science, werkstudent ai, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student of recent afgestudeerde AI/Data)
 Content Format: Career Guide
 ---
 
-# Van stage naar vaste baan in een AI-team: wat het verschil maakt
+# Van afstudeerstage AI naar vaste baan in een AI-team: wat het verschil maakt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Van stage naar vaste baan in een AI-team: wat het verschil maakt",
+  "headline": "Van afstudeerstage AI naar vaste baan in een AI-team: wat het verschil maakt",
   "description": "Niet elke AI-stage leidt tot een aanbod. Een analyse van wat stagiairs die wél worden aangenomen anders doen dan stagiairs die alleen hun scriptie afronden.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

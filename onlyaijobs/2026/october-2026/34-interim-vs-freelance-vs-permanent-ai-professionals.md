@@ -1,18 +1,18 @@
 ---
-Title: "Interim Through an Agency, Freelance or Permanent: Three Routes for AI Professionals Compared"
+Title: "Interim AI Professional Through an Agency, Freelance or Permanent: Three Routes Compared"
 Keywords: interim ai professional, freelance or interim, permanent contract ai comparison, freelance through agency, secondment netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Interim Through an Agency, Freelance or Permanent: Three Routes for AI Professionals Compared
+# Interim AI Professional Through an Agency, Freelance or Permanent: Three Routes Compared
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Interim Through an Agency, Freelance or Permanent: Three Routes for AI Professionals Compared",
+  "headline": "Interim AI Professional Through an Agency, Freelance or Permanent: Three Routes Compared",
   "description": "Besides freelancing and a permanent contract, there is a third route for AI professionals: working interim through an agency. A comparison of what actually makes each route different.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -135,6 +135,24 @@ A permanent job develops organisational skills - navigating internal relationshi
 5. **Is there a non-solicitation clause, and for how long?** What happens if a client wants to hire me directly?
 6. **What training budget and development support do you offer?**
 7. **Can I speak with professionals you currently place?** Their experience is the most reliable reference.
+
+## Moving Between Routes Without Burning Bridges
+
+Many AI professionals move between interim, freelance and permanent work during their careers. Doing so carefully protects relationships and future opportunities.
+
+**Check your contracts.** Agency contracts and employment contracts may contain non-compete or non-solicitation clauses. Read them carefully before discussing new arrangements with clients.
+
+**Be open with your agency.** If you want to continue working for a client directly, discuss it with the agency. There may be a buy-out arrangement.
+
+**Finish assignments properly.** Leaving mid-project damages your reputation in a small market.
+
+**Keep in touch.** Former clients and colleagues are often the source of future assignments.
+
+**Explain your choices in interviews.** Employers understand career moves when you can explain what you learned and why you are changing route.
+
+In the Dutch AI market, where many professionals know each other and clients often move between organisations, the way you leave one route is remembered for a long time. A careful transition keeps every option open for the next stage of your career.
+
+If you are unsure which route to take next, talk to people who have recently made the same move. Their experience with contracts, clients and agencies is often more useful than general advice, and it helps you avoid the most common mistakes.
 
 ## Key Takeaways
 

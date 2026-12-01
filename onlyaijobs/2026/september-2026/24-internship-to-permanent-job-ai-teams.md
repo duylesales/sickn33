@@ -1,18 +1,18 @@
 ---
-Title: "From Internship to Permanent Job in an AI Team: What Makes the Difference"
+Title: "From AI Graduation Internship to Permanent Job: What Makes the Difference"
 Keywords: ai graduation internship, machine learning internship, data science traineeship, ai working student, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# From Internship to Permanent Job in an AI Team: What Makes the Difference
+# From AI Graduation Internship to Permanent Job: What Makes the Difference
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "From Internship to Permanent Job in an AI Team: What Makes the Difference",
+  "headline": "From AI Graduation Internship to Permanent Job: What Makes the Difference",
   "description": "Not every AI internship leads to an offer. An analysis of what interns who do get hired do differently from interns who only finish their thesis.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

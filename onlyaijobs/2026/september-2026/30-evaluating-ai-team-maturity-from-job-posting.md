@@ -1,18 +1,18 @@
 ---
-Title: "How to Judge an AI Team's Maturity From the Job Posting Alone"
+Title: "How to Evaluate an AI Team's Maturity From the Job Posting Alone"
 Keywords: evaluate ai team, ai job posting red flags, ai team maturity, choosing an ai employer, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# How to Judge an AI Team's Maturity From the Job Posting Alone
+# How to Evaluate an AI Team's Maturity From the Job Posting Alone
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How to Judge an AI Team's Maturity From the Job Posting Alone",
+  "headline": "How to Evaluate an AI Team's Maturity From the Job Posting Alone",
   "description": "A job posting reveals more about how prepared a company actually is for AI work than most candidates realize, before a single interview happens.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -142,6 +142,16 @@ Score each posting from 0 to 2 on six dimensions, then use the total to decide h
 | Outside evidence | None found | Some mentions | Blog, talks, repositories or clear strategy |
 
 A score of 9 to 12 suggests a clearly defined role; 5 to 8 calls for targeted questions; 0 to 4 means you should treat the first conversation as discovery of whether a real role exists yet.
+
+## When the Posting and the Interview Disagree
+
+Reading a posting carefully produces a hypothesis about the team. The interview is where that hypothesis gets tested - and sometimes the two do not match. How you handle the mismatch matters more than the mismatch itself.
+
+**A strong posting followed by a weak interview** is the more worrying pattern. It can mean the posting was written by someone who has left, copied from another company, or polished by a recruiter without technical input. Ask directly who wrote the technical section and whether it still describes the work. The answer usually resolves the question within a minute.
+
+**A weak posting followed by a strong interview** is common and often harmless. Small teams in particular write vague postings because nobody has time, not because nobody knows what they are doing. If the engineers you meet can describe their deployment process, their evaluation practice and their biggest current problem concretely, trust the conversation over the document.
+
+**When the signals stay mixed**, ask to speak with someone who would be your peer rather than your manager. Peers describe daily reality with fewer incentives to sell it. A team that refuses this request for a permanent role has told you something about how it handles transparency in general.
 
 ## Key Takeaways
 

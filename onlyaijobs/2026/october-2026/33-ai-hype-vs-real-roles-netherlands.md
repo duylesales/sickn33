@@ -1,18 +1,18 @@
 ---
-Title: "AI Hype vs. Real Roles: How to Tell the Difference Before You Apply"
+Title: "AI Hype vs. Real Roles: How to Spot an AI Hype Job Posting Before You Apply"
 Keywords: ai hype job posting, real ai jobs vs hype, evaluating ai job postings netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# AI Hype vs. Real Roles: How to Tell the Difference Before You Apply
+# AI Hype vs. Real Roles: How to Spot an AI Hype Job Posting Before You Apply
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI Hype vs. Real Roles: How to Tell the Difference Before You Apply",
+  "headline": "AI Hype vs. Real Roles: How to Spot an AI Hype Job Posting Before You Apply",
   "description": "Some AI job postings describe genuine, funded technical work. Others describe a company's aspiration to seem AI-forward with no real budget or plan behind it. The signals that separate them are consistent.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

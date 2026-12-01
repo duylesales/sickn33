@@ -150,6 +150,18 @@ Workforce-related data also needs care. Labour planning and productivity measure
 - **What role do experienced growers or breeders play in development?** Close collaboration usually leads to better products.
 - **How international is the customer base?** Many Westland companies sell worldwide, which affects travel and the variety of projects.
 
+## A Portfolio Project With Greenhouse Data
+
+Horticultural technology employers are often open to candidates from other fields, but they want evidence that you can handle the specific character of greenhouse data.
+
+**Look for published greenhouse competition and research data.** International greenhouse challenges organised in the Netherlands, in which teams control a real greenhouse remotely with algorithms, have published climate, control and yield data. University research groups also release crop and climate datasets.
+
+**Model the relationship between climate and crop, not just the climate.** Predicting temperature inside a greenhouse is useful, but employers are more interested in the link between climate decisions, energy use and crop growth. Even a simple model that captures part of that relationship is a stronger signal.
+
+**Respect the time scales.** Climate changes in minutes, crop development in weeks and yield over a season. Show that your approach handles those different time scales rather than treating everything as one time series.
+
+**Discuss energy costs explicitly.** Since energy prices became volatile, greenhouse growers make decisions that trade production against heating and lighting costs. A project that includes this trade-off speaks directly to the problems Westland companies face today.
+
 ## Key Takeaways
 
 - Westland is the core of Greenport West-Holland, one of the world's most intensive greenhouse horticulture regions.

@@ -1,18 +1,18 @@
 ---
-Title: "Startup of enterprise: wat écht verandert in je dagelijkse AI-werk"
+Title: "AI-carrière bij een startup of enterprise: wat écht verandert in je dagelijkse AI-werk"
 Keywords: ai carriere startup, ai werk enterprise, scale-up ai team, machine learning engineer carriere, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# Startup of enterprise: wat écht verandert in je dagelijkse AI-werk
+# AI-carrière bij een startup of enterprise: wat écht verandert in je dagelijkse AI-werk
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Startup of enterprise: wat écht verandert in je dagelijkse AI-werk",
+  "headline": "AI-carrière bij een startup of enterprise: wat écht verandert in je dagelijkse AI-werk",
   "description": "De keuze tussen een AI-baan bij een startup en bij een groot bedrijf wordt vaak romantisch voorgesteld. Wat concreet verandert in je werkdag is minder romantisch en veel bruikbaarder om te weten.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

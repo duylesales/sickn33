@@ -142,6 +142,24 @@ The industrial area is located near the A16 and A17 motorways and is close to Br
 
 Experience in process industry analytics is valuable across the Netherlands' large industrial clusters: Rotterdam, Terneuzen, Sittard-Geleen, Delfzijl and Amsterdam. Engineers who combine process understanding with data skills can grow into advanced process control, reliability leadership, process safety or digital transformation roles. Because the chemical industry faces major investments in decarbonisation over the coming decades, people who can use data to optimise new and transitioning processes will remain in demand.
 
+## Working With Operators in a Control Room
+
+Most data work on an industrial site eventually reaches the control room, where operators monitor and control the process around the clock. Their acceptance determines whether a model is used.
+
+**Operators are experts in the process.** They know how the plant behaves in normal conditions, during start-up and shutdown, and in unusual situations. Their knowledge is essential input for any model.
+
+**Trust is earned slowly.** A model that generates false alarms will quickly be ignored. Start with advisory tools that support operators rather than automatic actions, and show reliability over time.
+
+**Respect alarm management principles.** Adding more alerts to an already busy screen can make situations less safe, not more. Coordinate new alerts with alarm management specialists.
+
+**Design for shift work.** Information must be clear to operators across all shifts, including at night. Shift handovers are a moment when information can be lost, so consider how your tool supports them.
+
+**Involve operators in design.** Show prototypes early and adapt them based on feedback. Operators who help design a tool are more likely to use it.
+
+**Explain, do not just predict.** Operators need to understand why a model signals a problem, so they can decide what to do.
+
+Candidates who show respect for operator expertise and safety culture are valued highly by industrial employers.
+
 ## Key Takeaways
 
 - Moerdijk combines a large Shell chemical complex, an Attero waste-to-energy plant, a seaport and an extensive logistics park between Rotterdam and Antwerp.

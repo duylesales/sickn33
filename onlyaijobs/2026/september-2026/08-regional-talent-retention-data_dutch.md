@@ -1,18 +1,18 @@
 ---
-Title: "Wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan"
+Title: "Talentbehoud in Noord-Brabant: wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan"
 Keywords: talentbehoud noord-brabant, brainport talent, regionale economische ontwikkeling nederland, afgestudeerden behouden regio, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regionale overheid, techhub of brancheorganisatie)
 Content Format: Policy Brief
 ---
 
-# Wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan
+# Talentbehoud in Noord-Brabant: wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan",
+  "headline": "Talentbehoud in Noord-Brabant: wat een vacaturebank een regio kan vertellen wat een statistiekbureau niet kan",
   "description": "Regionaal talentbehoud wordt meestal achteraf gemeten. Een analyse van waarom zichtbaarheid op het beslismoment een ander probleem is dan werkgelegenheid, en wat dat betekent voor regionaal beleid.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

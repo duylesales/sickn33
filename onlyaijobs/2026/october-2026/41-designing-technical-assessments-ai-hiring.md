@@ -1,18 +1,18 @@
 ---
-Title: "Designing a Technical Assessment for AI Hiring That Actually Predicts Job Performance"
+Title: "AI Technical Assessment Design: Building a Hiring Test That Actually Predicts Job Performance"
 Keywords: ai technical assessment design, take home test data science, ml hiring test design, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Designing a Technical Assessment for AI Hiring That Actually Predicts Job Performance
+# AI Technical Assessment Design: Building a Hiring Test That Actually Predicts Job Performance
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Designing a Technical Assessment for AI Hiring That Actually Predicts Job Performance",
+  "headline": "AI Technical Assessment Design: Building a Hiring Test That Actually Predicts Job Performance",
   "description": "Many AI hiring assessments test skills that have little to do with the actual job, mainly because the assessment was copied from a template rather than designed around the role.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

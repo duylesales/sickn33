@@ -152,6 +152,18 @@ The Dutch market rewards different things in different sectors, and knowing this
 
 Candidates moving between these sectors should expect the mathematics to transfer easily and the organisational context to take a year to learn - which is precisely the opposite of what most people assume before they make the move.
 
+## Communicating Forecast Uncertainty to Planners
+
+A forecast is only useful if planners understand how much to trust it. Communicating uncertainty clearly is one of the most valued skills in forecasting roles.
+
+**Show ranges, not single numbers.** Prediction intervals or scenarios help planners decide how much safety stock or capacity to keep.
+
+**Explain in business terms.** "There is a one in ten chance that demand exceeds this level" is easier to act on than a statistical description.
+
+**Highlight when uncertainty is unusual.** Flag periods such as promotions, holidays or new product launches where the forecast is less reliable.
+
+**Review together.** Regular sessions with planners build trust and reveal information the model does not have.
+
 ## Key Takeaways
 
 - Forecasting roles exist in retail, energy, transport, manufacturing, healthcare and finance across the Netherlands, usually under planning or analyst titles.

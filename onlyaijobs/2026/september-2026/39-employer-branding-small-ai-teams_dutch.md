@@ -1,18 +1,18 @@
 ---
-Title: "Employer branding voor kleine AI-teams zonder marketingbudget"
+Title: "Employer branding voor een klein bedrijf met een AI-team en zonder marketingbudget"
 Keywords: employer branding klein bedrijf, ai team werven zonder budget, vacature aantrekkelijk maken, kleine startup werven, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Employer branding voor kleine AI-teams zonder marketingbudget
+# Employer branding voor een klein bedrijf met een AI-team en zonder marketingbudget
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Employer branding voor kleine AI-teams zonder marketingbudget",
+  "headline": "Employer branding voor een klein bedrijf met een AI-team en zonder marketingbudget",
   "description": "Een klein AI-team hoeft geen employer branding-budget te hebben om aantrekkelijk over te komen bij kandidaten. Wat daadwerkelijk overtuigt, kost vooral tijd, geen geld.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

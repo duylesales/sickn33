@@ -1,18 +1,18 @@
 ---
-Title: "Funding an AI Team With R&D Tax Credit: What Dutch Employers Should Know Before Hiring"
+Title: "WBSO for AI Development: Funding an AI Team With the Dutch R&D Tax Credit"
 Keywords: wbso ai development, rd tax credit netherlands hiring, innovatiebox software, funding data team netherlands, rvo subsidie ai project, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Owner, director or hiring manager at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Funding an AI Team With R&D Tax Credit: What Dutch Employers Should Know Before Hiring
+# WBSO for AI Development: Funding an AI Team With the Dutch R&D Tax Credit
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Funding an AI Team With R&D Tax Credit: What Dutch Employers Should Know Before Hiring",
+  "headline": "WBSO for AI Development: Funding an AI Team With the Dutch R&D Tax Credit",
   "description": "Dutch R&D tax relief can reduce the wage cost of technical staff substantially, but it applies to development work with technical novelty - and the administration has to be built into how the team works.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -134,6 +134,26 @@ You, as the person who understands the work, must supply the substance: what tec
 The practical arrangement that works is a short annual conversation between the technical lead and the adviser, plus one person internally who owns the hour administration and checks it quarterly rather than annually. The cost is a few hours a year; the benefit is a claim that holds up and a team that knows what it is doing and why.
 
 For an employer planning to hire, this conversation belongs before the vacancy is posted, because the answer affects both the budget and the honest description of the role.
+
+## Record-Keeping That Makes Claims Defensible
+
+The R&D tax credit depends on proper administration. Employers who neglect record-keeping risk losing benefits even when the work itself qualifies.
+
+**Register hours per project.** RVO requires a project administration showing who worked on which R&D project and for how many hours. Time registration should be done regularly, not reconstructed at the end of the year.
+
+**Describe the technical problem.** Record what was technically new, which uncertainties existed and how the team approached them. Generic descriptions such as "developing an AI model" are not enough.
+
+**Document progress and results.** Short notes on experiments, design decisions and outcomes support the claim that research and development took place.
+
+**Keep costs and expenses traceable.** If you claim costs and expenses in addition to wages, keep invoices and explain how they relate to the project.
+
+**Align with the application.** The work carried out should match what was described in the approved application. Significant changes may need to be reported.
+
+**Make it part of the workflow.** Integrating time registration and short project notes into existing tools, such as issue trackers, reduces administrative burden.
+
+Good record-keeping protects the benefit and also improves project management.
+
+Employers who set up these habits from the first project find later applications and reviews much easier, because the evidence already exists when RVO asks for it.
 
 ## Key Takeaways
 

@@ -158,6 +158,32 @@ For candidates, that has three practical consequences:
 
 Searching by category - for example Machine Learning, Infrastructure or Development - rather than only by "Zeeland" helps candidates see the full range of offshore wind data roles, wherever the employer happens to be based.
 
+## Questions Worth Asking Before Joining
+
+Offshore wind employers in Zeeland include wind farm operators, maintenance companies, port organisations, vessel operators and consultancies. Asking targeted questions helps you understand the role.
+
+**How close is the work to operations?** Some roles support daily maintenance planning; others focus on long-term analysis. Ask how your time is divided.
+
+**Will you go offshore?** Some roles involve occasional offshore visits, which require safety training and medical certification.
+
+**What data is available?** Ask about turbine data, met-ocean data and vessel data, as well as how long data has been collected.
+
+**How is the team organised?** Many offshore wind companies have headquarters abroad. Ask where decisions are made.
+
+**What is the growth outlook?** Ask about new projects and long-term plans.
+
+## Public Data for an Offshore Wind Portfolio
+
+**Met-ocean data.** Public reanalysis datasets provide historical wind and wave conditions for the North Sea.
+
+**Weather window analysis.** A project that estimates how often conditions allow maintenance work shows relevant understanding.
+
+**Explain operational impact.** Translate results into days available for maintenance.
+
+Combined with the questions above, a project like this gives you a strong basis for conversations with offshore wind employers, even if you have never worked in the energy sector before.
+
+Offshore wind is a fast-growing sector with relatively few experienced data professionals. Candidates who show they understand weather windows, maintenance logistics and the constraints of working at sea can stand out quickly, even when they come from other industries.
+
 ## Key Takeaways
 
 - The Borssele Wind Farm Zone and TenneT's Borssele Alpha and Beta platforms make Zeeland a centre of Dutch offshore wind.

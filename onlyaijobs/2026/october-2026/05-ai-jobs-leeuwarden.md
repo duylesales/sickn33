@@ -163,6 +163,26 @@ Neither route closes the other off. Researchers regularly move into operational 
 
 A useful question to ask yourself is whether you are more motivated by answering a question thoroughly or by seeing a plant run better next month. Your answer usually points to the right starting route.
 
+## Questions Worth Asking Before Joining
+
+Leeuwarden's water technology cluster brings together research institutes, universities of applied sciences, technology companies and water utilities. Asking the right questions helps you understand which part of the cluster you are joining.
+
+**Is the work research or operations?** Research roles focus on experiments and new technologies; operational roles focus on improving existing treatment plants and networks. Ask how your time is divided and what success looks like.
+
+**How is the role funded?** Positions linked to research programmes or European projects may be temporary. Ask about the funding period and the prospects afterwards.
+
+**Who are your colleagues?** Water technology combines chemistry, biology, engineering and data. Ask how the team is composed and how data specialists collaborate with domain experts.
+
+**What data will you work with?** Sensor data from pilot installations, laboratory measurements and operational data from utilities all have different quality and availability. Ask about access, quality and volume.
+
+**How are international partners involved?** Many projects involve partners from other countries. Ask about travel, working language and collaboration tools.
+
+**What is the long-term perspective?** Ask whether the organisation expects to grow, how often people move between research and industry, and whether there are opportunities to work for water utilities or engineering companies later.
+
+**How does the organisation support relocation?** Many staff in the cluster come from other parts of the Netherlands or abroad. Ask about help with housing and integration.
+
+Clear answers help you judge whether a position in Leeuwarden fits your career plans and whether the niche will remain a stable base for the coming years.
+
 ## Key Takeaways
 
 - Wetsus and WaterCampus Leeuwarden make the city an international centre for water technology research.

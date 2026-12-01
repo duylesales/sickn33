@@ -141,6 +141,18 @@ Doetinchem is connected by train to Arnhem, and the Zutphen–Winterswijk railwa
 
 Careers in the Achterhoek often combine breadth and responsibility. A data professional at a mid-sized manufacturer may work on quality, maintenance, planning and reporting within a few years - broad experience that is valuable when moving to a larger organisation or into leadership. At technology companies with international products, careers can become more specialised. And because many companies in the region share similar challenges, experience at one employer is directly relevant at another.
 
+## Building a Network in a Region Without a Tech Scene
+
+The Achterhoek has strong companies but few of the meetups and tech events found in larger cities. Building a professional network therefore takes a different approach.
+
+**Use the nearest city scenes.** Enschede and Arnhem-Nijmegen host data and AI meetups, university events and industry days within reasonable travel distance. Attending a few each year keeps you connected with peers.
+
+**Join regional business networks.** Regional development organisations and industry associations regularly organise company visits and knowledge sessions. Data professionals are rare at these events, which makes it easier to be remembered.
+
+**Attend open days and company tours.** Many family-owned manufacturers open their doors for students and job seekers. These visits often lead to direct conversations with decision makers.
+
+**Stay connected online.** A modest presence on professional networks, with occasional posts about your work, helps regional employers find you when a vacancy appears.
+
 ## Key Takeaways
 
 - The Achterhoek has a strong manufacturing base, many family-owned technology companies and Nedap, a listed technology company in Groenlo.

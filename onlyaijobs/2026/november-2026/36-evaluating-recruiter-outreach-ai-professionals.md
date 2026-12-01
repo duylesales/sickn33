@@ -1,18 +1,18 @@
 ---
-Title: "Evaluating Recruiter Messages as an AI Professional: How to Separate Real Opportunities From Noise and Scams"
+Title: "Recruiter Messages on LinkedIn for Data Scientists and AI Professionals: Separating Real Opportunities From Noise and Scams"
 Keywords: recruiter messages linkedin data scientist, recruiter spam ai jobs, evaluating recruiter outreach, recruitment agency netherlands data, fake job offers tech, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Evaluating Recruiter Messages as an AI Professional: How to Separate Real Opportunities From Noise and Scams
+# Recruiter Messages on LinkedIn for Data Scientists and AI Professionals: Separating Real Opportunities From Noise and Scams
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Evaluating Recruiter Messages as an AI Professional: How to Separate Real Opportunities From Noise and Scams",
+  "headline": "Recruiter Messages on LinkedIn for Data Scientists and AI Professionals: Separating Real Opportunities From Noise and Scams",
   "description": "Experienced AI and data professionals receive a constant flow of recruiter messages. A practical guide to judging which messages are worth answering, how Dutch recruitment agencies work, what your rights are regarding your data and how to spot fake job offers.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -148,6 +148,26 @@ The engineer ignores the first message after asking for the company name and rec
 ## A Common Misconception About Recruiter Outreach
 
 A common misconception is that responding to a recruiter commits you to a process or harms your relationship with your current employer. A short, polite conversation to learn about an opportunity is normal professional practice, and good recruiters respect confidentiality. Another misconception is that recruiter messages reflect the whole job market. Many excellent roles - particularly at smaller companies without large recruitment budgets - are never promoted through outreach at all and can only be found through direct searches or specialist platforms.
+
+## Questions to Ask a Recruiter in the First Call
+
+A short call with a recruiter can save you hours of wasted effort, provided you ask the right questions. These questions quickly reveal whether an opportunity is real and relevant.
+
+**Who is the employer?** An agency recruiter may not name the client at first, but should be willing to do so before sending your CV anywhere. Never allow your CV to be sent without your explicit consent for a specific vacancy.
+
+**Is the vacancy open now, and is it exclusive?** Ask whether the role is actively being filled, how long it has been open and whether other agencies are working on it.
+
+**What is the salary range?** Under upcoming pay transparency rules, salary information should increasingly be shared before the interview stage. A recruiter who cannot give any indication may not have a real mandate.
+
+**What does the team actually do?** Ask about the main problems, the team size and the technical environment. Vague answers suggest the recruiter knows little about the role.
+
+**What is the process?** Ask how many interview rounds there are, whether there is an assignment and how long the process usually takes.
+
+**How did you find me, and what happens to my data?** Recruiters must handle your personal data lawfully. Ask how long they keep your CV and whether you can request deletion.
+
+**Why might I fit?** A good recruiter can explain why your profile matches. A generic answer suggests a mass approach.
+
+Write down the answers after each call. Over time, you will see which recruiters provide useful information and which waste your time, and you can focus your attention accordingly.
 
 ## Key Takeaways
 

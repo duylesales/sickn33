@@ -1,18 +1,18 @@
 ---
-Title: "Universiteiten en niche-vacaturebanken: een samenwerking die weinig kost en direct nut heeft"
+Title: "Universiteit, carrièreservice en AI-vacaturebanken: een samenwerking die weinig kost en direct nut heeft"
 Keywords: universiteit carrièreservice ai, samenwerking vacaturebank universiteit, studenten regionaal werk, career center ai, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Universiteit, carrièreservice of onderwijsinstelling)
 Content Format: Policy Brief
 ---
 
-# Universiteiten en niche-vacaturebanken: een samenwerking die weinig kost en direct nut heeft
+# Universiteit, carrièreservice en AI-vacaturebanken: een samenwerking die weinig kost en direct nut heeft
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Universiteiten en niche-vacaturebanken: een samenwerking die weinig kost en direct nut heeft",
+  "headline": "Universiteit, carrièreservice en AI-vacaturebanken: een samenwerking die weinig kost en direct nut heeft",
   "description": "Carrièreservices adviseren studenten vaak om 'lokaal te kijken' zonder een concreet instrument om dat advies te ondersteunen. Een gespecialiseerde, adresniveau-vacaturebank kan dat gat vullen.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

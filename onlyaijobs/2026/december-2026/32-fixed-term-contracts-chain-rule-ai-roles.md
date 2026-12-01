@@ -1,18 +1,18 @@
 ---
-Title: "Fixed-Term Contracts and the Chain Rule: How Dutch Job Security Works in AI Roles"
+Title: "Tijdelijk Contract and the Ketenregeling: How the Dutch Chain Rule Shapes Job Security in AI Roles"
 Keywords: tijdelijk contract ketenregeling, fixed term contract netherlands rules, permanent contract vast contract, employment security data jobs, transition payment netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Fixed-Term Contracts and the Chain Rule: How Dutch Job Security Works in AI Roles
+# Tijdelijk Contract and the Ketenregeling: How the Dutch Chain Rule Shapes Job Security in AI Roles
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Fixed-Term Contracts and the Chain Rule: How Dutch Job Security Works in AI Roles",
+  "headline": "Tijdelijk Contract and the Ketenregeling: How the Dutch Chain Rule Shapes Job Security in AI Roles",
   "description": "Temporary contracts, the chain rule, probation periods, notice and the transition payment determine how secure a Dutch AI job actually is - and candidates routinely misread the offer in front of them.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -139,6 +139,16 @@ None of this is an argument against taking a fixed-term role - often it is the o
 - **Notice periods**, especially if a long employer notice is paired with a short one for you.
 - **Probation length**, verifying it is legally valid for the contract duration.
 - **What happens if the project ends early**, particularly in consultancy and secondment arrangements.
+
+## Questions to Ask About a Fixed-Term Offer
+
+Before accepting a fixed-term contract, ask a few direct questions.
+
+**Why is the contract temporary?** Project funding, a probation-like arrangement or company policy each imply different prospects.
+
+**How often have temporary contracts become permanent?** Past practice is the best predictor.
+
+**What happens at the end?** Ask when a decision is usually made.
 
 ## Key Takeaways
 

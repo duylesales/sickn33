@@ -148,6 +148,36 @@ Making the decision at month nine gives the employee time to plan and the employ
 
 A candidate who receives this level of clarity is far more likely to accept a contract-to-hire offer - and far less likely to feel misled if the outcome is not a permanent contract.
 
+## Communicating the Decision at the End of the Trial Period
+
+The end of a contract-to-hire period is a decisive moment for both employer and candidate. Handling it well protects relationships, regardless of the outcome.
+
+**Decide on time.** Make the decision well before the contract ends, so the candidate has time to plan. Last-minute decisions damage trust.
+
+**Base the decision on agreed criteria.** Refer to the criteria discussed at the start, and explain how the candidate met or did not meet them.
+
+**Discuss in person.** A face-to-face conversation is more respectful than an email.
+
+**If you convert:** Explain the terms of the permanent contract, including salary, level and development plans.
+
+**If you do not convert:** Explain the reasons clearly and constructively. Offer feedback and, where appropriate, a reference.
+
+**Consider alternatives.** Sometimes a different role, an extended contract or a freelance arrangement may be suitable.
+
+**Document the outcome.** Record the decision and reasons for future reference.
+
+**Learn from the process.** Review whether the criteria and support were appropriate.
+
+Clear communication at the end of the trial period strengthens your reputation as an employer, which matters in a small AI labour market.
+
+Candidates talk to each other, especially in specialised fields such as AI and data. An employer known for clear, fair decisions at the end of contract-to-hire periods will find it easier to attract strong candidates to the next trial arrangement.
+
+Finally, remember that a candidate who is not converted may still become a future employee, client or partner. A respectful ending keeps that door open.
+
+It also helps to agree in advance what the candidate will hear and when, for example a formal evaluation two months before the end of the contract and a decision one month before. Fixed moments reduce uncertainty and prevent the decision from being postponed until the last week.
+
+Candidates who know exactly when and how a decision will be made can focus on their work instead of worrying about their future, which usually leads to better performance during the trial period itself.
+
 ## Key Takeaways
 
 - Contract-to-hire suits roles with uncertain scope and first AI hires, not every vacancy.

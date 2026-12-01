@@ -147,6 +147,30 @@ Sittard has direct train connections to Maastricht, Heerlen, Roermond and Eindho
 
 Sittard-Geleen suits data professionals who enjoy working close to physical processes and specialists in chemistry and engineering, who value long-term industrial stability, and who are comfortable with rigorous safety and change procedures. It is less suited to candidates looking for fast product iterations or a large, urban tech scene. For candidates who fit, the combination of a large industrial site, research institutes on the same campus and cross-border collaboration makes the region one of the most substantive places in the Netherlands for industrial and materials data work.
 
+## Questions Worth Asking Before Joining a Company on a Shared Campus
+
+Chemelot hosts many companies, from large chemical producers to startups and research organisations. Working on a shared campus raises specific questions.
+
+**Which company employs you, and which facilities do you use?** Some services, such as safety, utilities and IT infrastructure, may be shared. Ask how this affects your work.
+
+**How is data shared between companies?** Process data may flow between companies on the site. Ask about agreements and restrictions.
+
+**What safety rules apply?** Shared sites have common safety rules and training. Ask what is required before you can work on site.
+
+**How do teams collaborate across companies?** Some projects involve several companies or research institutes. Ask how collaboration works in practice.
+
+**What is the career outlook?** A shared campus offers opportunities to move between employers. Ask whether this is common.
+
+**How does the circularity transition affect projects?** Ask which projects focus on recycling, bio-based materials or energy efficiency.
+
+**Is cross-border cooperation part of the role?** Ask about collaborations with Belgian or German partners.
+
+These questions help you understand both your employer and the wider campus environment.
+
+Working on a shared campus can offer a wider professional network than a single-company site, but only if you know how the campus is organised and how much interaction between companies is encouraged in practice.
+
+The more of these answers you collect before accepting, the easier it becomes to compare a campus role with offers elsewhere in Limburg, Belgium or Germany.
+
 ## Key Takeaways
 
 - Chemelot in Sittard-Geleen grew from Limburg's mining history into one of Western Europe's largest chemical sites, with companies such as SABIC and OCI Nitrogen.

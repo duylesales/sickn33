@@ -1,18 +1,18 @@
 ---
-Title: "Diversifying Sourcing Channels for Niche AI Roles: Why One Job Board Is Never Enough"
+Title: "Sourcing AI Talent for Niche Roles: Why One Job Board Is Never Enough"
 Keywords: sourcing ai talent, ai recruitment channels, hiring niche ai roles, ai talent pipeline netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Diversifying Sourcing Channels for Niche AI Roles: Why One Job Board Is Never Enough
+# Sourcing AI Talent for Niche Roles: Why One Job Board Is Never Enough
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Diversifying Sourcing Channels for Niche AI Roles: Why One Job Board Is Never Enough",
+  "headline": "Sourcing AI Talent for Niche Roles: Why One Job Board Is Never Enough",
   "description": "For a narrow AI specialization, relying on a single sourcing channel structurally caps how many qualified candidates you can reach, regardless of how good that channel is.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

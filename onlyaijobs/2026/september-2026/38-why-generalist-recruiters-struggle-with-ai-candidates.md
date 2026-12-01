@@ -1,18 +1,18 @@
 ---
-Title: "Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead"
+Title: "Recruiting AI Talent: Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead"
 Keywords: recruiting ai talent, vetting ml candidates, technical recruiter ai, hiring data scientist netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead
+# Recruiting AI Talent: Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead",
+  "headline": "Recruiting AI Talent: Why Generalist Recruiters Struggle to Vet AI Candidates, and What to Do Instead",
   "description": "A generalist recruiter screening AI candidates often relies on keyword matching that misses the signals that actually separate a strong candidate from a weak one.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -129,6 +129,18 @@ Many Dutch employers hiring for AI roles work with external recruitment or staff
 4. **Technical interview.** Only candidates who pass steps 2 and 3 enter the full technical process.
 
 This flow keeps technical colleagues' time focused where it adds the most value, while ensuring no candidate reaches a full interview loop on the strength of keywords alone.
+
+## Calibrating the Rubric After the First Hires
+
+A screening rubric is only as good as the outcomes it predicts. After the first few hires through the new process, spend an hour checking whether the rubric actually separated good candidates from weaker ones.
+
+**Compare screening notes with later performance.** Take the recruiter's notes and scores for each hire and set them beside the hiring manager's assessment after three to six months. Look for questions where strong scores coincided with strong performance, and questions where the score told you nothing.
+
+**Look at who you rejected, too.** Where possible, note which rejected candidates were later hired elsewhere for similar roles. A pattern of rejecting people who succeed elsewhere suggests a question is filtering on style rather than substance - for example, penalising candidates who explain things less fluently in English.
+
+**Adjust one thing at a time.** Replace or reword the least predictive question rather than rewriting the whole rubric. Keep the previous version so you can compare.
+
+**Write down what a good answer sounded like.** Recruiters improve fastest when they have real examples of strong and weak answers from previous rounds, anonymised and stored with the rubric. Over time this becomes the most valuable asset in your AI hiring process, because it encodes technical judgment in a form non-technical colleagues can use.
 
 ## Key Takeaways
 

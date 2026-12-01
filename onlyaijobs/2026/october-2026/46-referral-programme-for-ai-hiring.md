@@ -1,18 +1,18 @@
 ---
-Title: "A Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone"
+Title: "An Employee Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone"
 Keywords: employee referral programme, referral bonus ai hiring, ai talent through network, recruiting ai specialists netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# A Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone
+# An Employee Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "A Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone",
+  "headline": "An Employee Referral Programme for AI Hiring: Why It Works Better Than a Bonus Alone",
   "description": "A referral bonus alone rarely produces the best candidates. What actually makes a referral programme effective for specialised AI roles.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -143,6 +143,32 @@ Even a basic tracking sheet makes feedback and evaluation possible:
 | Outcome and recognition | Records hire, bonus or other appreciation |
 
 Delete candidate details in line with retention guidance once the procedure ends, keeping only anonymised counts for evaluating the programme.
+
+## Referral Rewards: Money, Recognition and Timing
+
+The reward attached to a referral programme influences behaviour, but not always in the way employers expect.
+
+**Monetary bonuses.** A bonus can encourage employees to refer candidates. However, a high bonus may also encourage referrals of people who are not a good fit.
+
+**Timing of payment.** Many employers pay the bonus after the new hire has completed probation or a set period. This encourages employees to refer people who will stay.
+
+**Tax treatment.** Referral bonuses are generally treated as taxable income. Check how they are processed in payroll.
+
+**Non-monetary recognition.** Public thanks, small gifts or extra development opportunities can motivate employees as much as money.
+
+**Equal opportunity.** Make sure the programme does not exclude candidates without connections, for example by combining referrals with other recruitment channels.
+
+**Transparency.** Explain clearly how rewards work and when they are paid.
+
+**Evaluation.** Review whether the rewards lead to good hires and adjust if necessary.
+
+Rewards work best when they support the main goal: finding candidates who fit the role and the team.
+
+A good rule of thumb is to keep the reward meaningful but modest, and to make the recognition visible. Employees are often more motivated by seeing that their referral led to a good colleague than by the amount of the bonus itself.
+
+Review the programme at least once a year. Look at how many referrals were made, how many led to hires and how those hires performed, and adjust the rewards and communication based on what you find.
+
+Finally, make sure that the people who make referrals receive updates. Hearing nothing after recommending a friend or former colleague discourages future referrals, even when the candidate was not hired. A short message about the outcome keeps employees engaged and maintains trust in the programme.
 
 ## Key Takeaways
 

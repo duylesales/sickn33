@@ -1,18 +1,18 @@
 ---
-Title: "Should You Hire an ML Engineer or a Data Scientist First? Matching the Role to Your Real Bottleneck"
+Title: "ML Engineer vs. Data Scientist: Which to Hire First? Matching the Role to Your Real Bottleneck"
 Keywords: ml engineer vs data scientist hire, which ai role to hire first, building ai team netherlands, mlops engineer hiring, ai engineer role llm, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Should You Hire an ML Engineer or a Data Scientist First? Matching the Role to Your Real Bottleneck
+# ML Engineer vs. Data Scientist: Which to Hire First? Matching the Role to Your Real Bottleneck
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Should You Hire an ML Engineer or a Data Scientist First? Matching the Role to Your Real Bottleneck",
+  "headline": "ML Engineer vs. Data Scientist: Which to Hire First? Matching the Role to Your Real Bottleneck",
   "description": "Many employers hire a data scientist when they need an ML engineer, or the other way around. A decision guide to identifying your actual bottleneck, understanding how roles differ, including the newer AI engineer role, and sequencing hires for an effective AI team.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -152,6 +152,22 @@ The company reassesses its bottleneck. It hires an ML engineer who builds an aut
 ## A Common Misconception
 
 A common misconception is that a sufficiently talented data scientist can cover every AI role. Some individuals are genuinely versatile, particularly in small organisations, but expecting one person to handle problem definition, modelling, data engineering, deployment, monitoring and governance leads to burnout and fragile systems. Another misconception is that generative AI has made data scientists unnecessary. Evaluating model outputs, designing experiments and measuring business impact remain core data science skills - even when the underlying model comes from an API.
+
+## Using Interim or Freelance Support While You Decide
+
+If you are unsure whether your bottleneck requires a data scientist or an ML engineer, a temporary arrangement can help you find out before committing to a permanent hire.
+
+**Start with a short diagnostic.** An experienced freelancer or consultant can spend a few weeks reviewing your data, infrastructure and use cases, and give an independent view of where the bottleneck lies.
+
+**Use interim capacity to deliver a first result.** A short project, such as deploying an existing model or building a first prototype, shows which skills are missing in practice.
+
+**Ensure knowledge transfer.** Require documentation and handover sessions, so that your future permanent hire can build on the work.
+
+**Watch the classification rules.** When engaging freelancers in the Netherlands, make sure the arrangement fits the rules on self-employment and does not resemble disguised employment.
+
+**Do not let temporary become permanent by default.** Agree an end date and decide in advance when you will make the permanent hiring decision.
+
+Temporary support costs more per hour than a permanent hire, but it can prevent a costly mismatch in the first and most important role of your data team.
 
 ## Key Takeaways
 

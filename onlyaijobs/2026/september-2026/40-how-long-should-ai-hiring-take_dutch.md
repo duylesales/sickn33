@@ -1,18 +1,18 @@
 ---
-Title: "Hoe lang mag AI-werving duren, en waarom kandidaten afhaken voordat je beslist"
+Title: "Duur van het wervingsproces voor AI: hoe lang het mag duren, en waarom kandidaten afhaken voordat je beslist"
 Keywords: duur wervingsproces ai, kandidaten haken af, hoe lang duurt data scientist werven, ai wervingstijdlijn, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data-rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Hoe lang mag AI-werving duren, en waarom kandidaten afhaken voordat je beslist
+# Duur van het wervingsproces voor AI: hoe lang het mag duren, en waarom kandidaten afhaken voordat je beslist
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hoe lang mag AI-werving duren, en waarom kandidaten afhaken voordat je beslist",
+  "headline": "Duur van het wervingsproces voor AI: hoe lang het mag duren, en waarom kandidaten afhaken voordat je beslist",
   "description": "Elke ronde lijkt op zichzelf redelijk; het probleem is cumulatief. Een analyse van wat uitval daadwerkelijk drijft en hoe je een gegroeid wervingsproces doorlicht.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -136,6 +136,18 @@ The honest trade-off is depth of market. If a role in Deventer ends, the number 
 
 Two paths recur. The first is depth in a domain: becoming the person who understands both the model and the mortgage, the model and the water system, the model and the production line. That combination is scarce nationally and travels well to larger employers. The second is breadth in delivery: moving from analysis into architecture, product ownership or project leadership, where the value is in getting data work adopted by organisations that are cautious by design. Regional markets tend to offer that second step earlier than large cities do, simply because teams are smaller and visibility is higher.
 
+## Questions Worth Asking Before Joining
+
+Employers in and around Deventer are often engineering firms, software houses or public organisations rather than technology companies, so a few direct questions help you understand what the data role really involves.
+
+**Who uses the models, and how?** Ask whether your work feeds an engineering decision, a client product or an internal process. The answer tells you how close you will be to real impact.
+
+**Who reviews technical work?** In smaller data teams you may be the only specialist. Ask whether there is a peer, a partner company or an external reviewer.
+
+**How much is client work?** Many regional firms work on projects for clients. Ask how projects are scoped, how long they last and whether you will maintain what you build.
+
+**What does growth look like here?** Ask whether people have moved into lead or specialist roles before, and how that happened.
+
 ## Key Takeaways
 
 - Deventer hosts the software company Topicus, the engineering consultancy Witteveen+Bos, a Saxion campus, a regional hospital and a manufacturing base.

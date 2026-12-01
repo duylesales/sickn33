@@ -154,6 +154,22 @@ Before accepting an offer, ask questions that reveal what the day-to-day work wi
 
 Asking these questions doesn't come across as difficult - in organisations where responsible data use is a daily concern, it shows exactly the mindset they are looking for.
 
+## A Portfolio Project for Insurance and Government Data Roles
+
+Employers in Apeldoorn, from insurers to national government organisations, look for candidates who understand how data supports decisions affecting many people. A focused portfolio project can show that you think in those terms.
+
+**Use public Dutch data.** Statistics Netherlands publishes detailed regional statistics, and national registers such as the address and buildings register are available as open data. Combining them allows you to study, for example, how building age, location and household composition relate to risks such as energy poverty or flood exposure.
+
+**Choose transparent models first.** Generalised linear models remain standard in insurance pricing and many government applications because they are explainable. Start with one, then compare it with a more flexible machine learning model and discuss whether the gain in accuracy justifies the loss in transparency.
+
+**Check fairness explicitly.** Show how predictions differ between groups and regions, and discuss whether differences could be problematic. Insurers and government organisations are increasingly accountable for this.
+
+**Document decisions.** Explain why you chose certain variables, how you handled missing data and which limitations remain. This mirrors the documentation expected under supervision and algorithm registers.
+
+**Write a summary for decision makers.** End with a one-page explanation of what the results mean and how they could be used responsibly.
+
+This kind of project demonstrates both technical skills and the judgement that regulated, large-scale employers value most. It also gives you concrete material to discuss in interviews, where many candidates can only talk about generic exercises.
+
 ## Key Takeaways
 
 - Apeldoorn combines insurance (Centraal Beheer, Achmea) with national government agencies (Kadaster, the Tax Administration) and the Police Academy.

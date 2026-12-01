@@ -142,6 +142,20 @@ Two behaviours help consistently. Spend time on the plant floor before proposing
 
 Two behaviours reliably fail. Presenting model output as authoritative when it conflicts with operator experience, without investigating why they disagree, destroys credibility quickly. And treating the sensor data as ground truth when the people who installed and maintain those sensors know its limitations means your first confident conclusion will be embarrassingly wrong.
 
+## Questions to Ask a Food Manufacturer Before Accepting
+
+Industrial data roles vary more between employers than their titles suggest. A handful of direct questions in the interview reveals whether the role will be productive or frustrating.
+
+**How do I get data from the production line?** Ask whether process data is already historised, who manages the systems that collect it, and how long it typically takes to get access. In many plants the operational technology network is deliberately separated from office IT, which is sensible for safety but can slow data work considerably.
+
+**Who owns the cameras and sensors?** For vision work, ask whether you can influence camera placement, lighting and hardware choices, or whether you inherit a fixed installation. The answer determines how much of the problem you can actually solve.
+
+**What happens when a model affects production?** Ask who decides whether a model may reject product or adjust a process, and how changes are validated. A clear change procedure is a sign of maturity, not bureaucracy.
+
+**Will I be expected on the floor, and when?** Production runs in shifts, and problems do not wait for office hours. Clarify whether you are expected to attend line trials, early shifts or incidents.
+
+**Who reviews my work?** As elsewhere in industrial data roles, this is the question that matters most if you would be the first or only data specialist.
+
 ## Key Takeaways
 
 - Food processing data work is distinct: biologically variable inputs, multidimensional and partly sensory quality targets, non-negotiable safety constraints and legally required traceability.

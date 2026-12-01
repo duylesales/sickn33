@@ -1,18 +1,18 @@
 ---
-Title: "Provinces and Regional AI Talent Retention: Why Visible Local Vacancies Belong in Economic Policy"
+Title: "Provincial Talent Retention Policy for AI: Why Visible Local Vacancies Belong in Economic Policy"
 Keywords: provincial talent retention policy, regional brain drain netherlands, ai talent region, provincie arbeidsmarktbeleid tech, regional development agency talent, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Provincial government or regional development agency)
 Content Format: Policy Brief
 ---
 
-# Provinces and Regional AI Talent Retention: Why Visible Local Vacancies Belong in Economic Policy
+# Provincial Talent Retention Policy for AI: Why Visible Local Vacancies Belong in Economic Policy
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Provinces and Regional AI Talent Retention: Why Visible Local Vacancies Belong in Economic Policy",
+  "headline": "Provincial Talent Retention Policy for AI: Why Visible Local Vacancies Belong in Economic Policy",
   "description": "Dutch provinces invest in innovation, clusters and knowledge institutions, yet many graduates leave their region without knowing which employers nearby need AI and data talent. A policy brief on how provinces and regional development agencies can improve retention through visibility, internships, mobility and partnerships.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -143,6 +143,24 @@ Provinces regularly publish economic monitors and labour market reports. Adding 
 ## What This Is Not
 
 Improving visibility of regional vacancies is not a substitute for broader economic, housing and education policy. It will not keep every graduate in the region, nor should it: mobility is valuable for individuals and the economy. The goal is that graduates make informed choices - and that those who would prefer to stay are not pushed away by a lack of information.
+
+## Designing a One-Year Visibility Pilot
+
+Provinces that want to test whether vacancy visibility improves talent retention can start with a focused pilot. A clear design makes it easier to learn and to decide whether to scale up.
+
+**Define the scope.** Choose one region within the province and one sector or role family, such as AI and data roles in manufacturing or agrifood.
+
+**Set measurable objectives.** For example, the number of regional employers with visible vacancies, the number of applications from regional graduates and the share of internships converted into jobs.
+
+**Agree on governance.** Decide who owns the pilot, how employers, educational institutions and regional development organisations are involved, and how often progress is reviewed.
+
+**Budget realistically.** Include staff time for employer outreach, communication towards students and evaluation. Visibility does not happen by itself.
+
+**Evaluate honestly.** Compare results with the starting situation and with comparable regions where possible. Report what did not work as well as what did.
+
+**Plan the next step in advance.** Agree on the criteria for continuing, adjusting or ending the pilot.
+
+A well-designed pilot produces evidence that can support broader provincial policy and investment decisions.
 
 ## Key Takeaways
 

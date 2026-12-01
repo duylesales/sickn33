@@ -1,18 +1,18 @@
 ---
-Title: "Counteroffers and Resigning Well: How to Leave a Dutch AI Job Without Burning the Bridge"
+Title: "Counteroffer (Tegenbod) in the Netherlands: How to Resign Well and Leave a Dutch AI Job Without Burning the Bridge"
 Keywords: tegenbod counteroffer netherlands, resigning notice period dutch job, how to resign professionally, handover data scientist, leaving a job netherlands rules, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Counteroffers and Resigning Well: How to Leave a Dutch AI Job Without Burning the Bridge
+# Counteroffer (Tegenbod) in the Netherlands: How to Resign Well and Leave a Dutch AI Job Without Burning the Bridge
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Counteroffers and Resigning Well: How to Leave a Dutch AI Job Without Burning the Bridge",
+  "headline": "Counteroffer (Tegenbod) in the Netherlands: How to Resign Well and Leave a Dutch AI Job Without Burning the Bridge",
   "description": "Notice periods, handovers, counteroffers and references work differently in a small labour market where you will meet these people again - here is how to handle the last six weeks.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -138,6 +138,34 @@ A Dutch hiring manager considering you will frequently know someone who worked w
 Practical steps: ask a former manager or senior colleague directly whether they would be willing to act as a reference, and do so while your work is fresh in their memory rather than three years later. Keep in touch lightly - a message when they change roles, a question occasionally, attendance at the same meetup.
 
 And be a good reference for others. In a market this small, the person you helped find a job in 2026 is on the hiring panel in 2031. That is not cynicism; it is simply how a professional community of this size functions.
+
+## Resigning During Probation or Shortly After Joining
+
+Sometimes a new job turns out to be the wrong fit within weeks or months. Resigning early is uncomfortable, but it can be handled professionally.
+
+**Check the probation terms.** During a valid probation period, both employer and employee can usually end the contract with immediate effect. Read your contract to confirm whether a probation period applies and when it ends.
+
+**Be honest and brief.** Explain that the role does not match your expectations or that another opportunity fits better. Avoid blaming individuals.
+
+**Offer a reasonable handover.** Even if you can leave immediately, offering a short handover protects your reputation in a small market.
+
+**Reflect before the next move.** An early exit is easier to explain once, not repeatedly. Use what you learned to choose your next role more carefully.
+
+**Explain it in interviews.** A short, factual explanation and what you learned is usually accepted by future employers.
+
+## Coordinating Notice, Start Date and Holiday
+
+Practical details often cause more stress than the resignation itself. Planning them early avoids conflicts.
+
+**Know your notice period.** Under Dutch law, the statutory notice period for an employee is one month, unless your contract or collective agreement states otherwise. Notice usually ends at the end of a calendar month.
+
+**Agree a start date that respects it.** Tell your new employer your notice period before signing, and avoid promising a start date you cannot keep.
+
+**Check remaining holiday days.** Unused statutory holiday days are generally paid out at the end of employment, but you can also agree to take them during your notice period.
+
+**Plan a short break if possible.** A week between jobs helps you start fresh.
+
+**Settle final details in writing.** Confirm the end date, holiday balance, return of equipment and final payment by email.
 
 ## Key Takeaways
 

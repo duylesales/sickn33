@@ -157,6 +157,28 @@ If a role genuinely requires strong Dutch or English communication, assess that 
 4. **Brief all interviewers** in thirty minutes on the questions, anchors and debrief rules.
 5. **Review after five candidates** whether questions discriminate between candidates and adjust.
 
+## Handling Exceptions Without Breaking the Structure
+
+Structured interviews work best when they are consistent, but real interviews do not always go as planned. Interviewers need guidance on handling exceptions.
+
+**Follow-up questions.** Allow interviewers to ask follow-up questions to clarify answers, but keep them focused on the same competencies for every candidate.
+
+**Reasonable accommodations.** Candidates with disabilities may need adjustments, such as extra time or a different format. These adjustments support fairness.
+
+**Candidates who struggle with nerves.** Give candidates time to think and repeat questions if needed.
+
+**Unexpected expertise.** If a candidate demonstrates valuable skills not covered by the questions, note them separately rather than changing the scores.
+
+**Technical problems.** In online interviews, technical issues can disrupt answers. Allow candidates to repeat or continue.
+
+**Document deviations.** Record any changes to the standard process and the reasons.
+
+Guidance on exceptions helps interviewers remain fair while responding to real situations.
+
+Recording how exceptions were handled also helps when you review the interview process later. Patterns in exceptions often show where the standard questions or format need improvement, which makes the structure stronger for future candidates.
+
+Interviewers who know how to handle exceptions feel more confident using the structure, which increases the chance that structured interviews are applied consistently across the organisation rather than only by a few enthusiastic hiring managers.
+
 ## Key Takeaways
 
 - Unstructured interviews introduce inconsistency that feels like thoroughness but acts like noise.

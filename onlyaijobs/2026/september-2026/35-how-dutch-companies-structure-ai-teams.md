@@ -140,6 +140,20 @@ The more of these roles there are, the further an organisation has moved towards
 
 None of these signals has to be a reason to drop out, but each deserves an explicit question in the interview.
 
+## Mapping the Structure From Public Information
+
+You can often sketch a company's AI team structure before the first interview, using only what is publicly visible. It takes half an hour and makes your interview questions considerably sharper.
+
+**Count the people and look at their titles.** Professional networking profiles of current employees show roughly how many people work in data, analytics or machine learning, and under which departments they sit. Ten data people who all list the same department suggest a central team; the same ten spread across product teams suggest an embedded model.
+
+**Look for platform and governance roles.** A company that employs ML platform engineers, a data protection officer and someone with AI governance in their title has invested in the supporting structure that mature teams need. Their absence in a large organisation is equally informative.
+
+**Read what the team publishes.** Engineering blogs, conference talks and meetup presentations describe tooling, team rituals and sometimes reporting lines more candidly than vacancy texts do.
+
+**Check the company's size and form.** The KVK register and annual reports tell you whether you are looking at an independent company, a subsidiary of a larger group or a public body, which strongly predicts the structure you will meet.
+
+Bring your sketch to the interview and ask them to correct it. Interviewers usually appreciate the preparation, and the corrections are exactly the information you need.
+
 ## Key Takeaways
 
 - Team size (generalist, small team, department) and organisational model (central, hub-and-spoke, embedded) together determine your daily work.

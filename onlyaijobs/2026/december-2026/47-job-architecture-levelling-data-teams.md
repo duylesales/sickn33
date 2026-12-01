@@ -1,18 +1,18 @@
 ---
-Title: "Job Architecture for Data Teams: Defining Levels Before Pay Transparency Forces You To"
+Title: "Job Architecture (Functiehuis) for a Data Team: Defining Levels Before Pay Transparency Forces You To"
 Keywords: functiehuis data team, job levelling framework netherlands, salary bands data science, career ladder ai team, pay transparency employers, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager, HR lead or director at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Job Architecture for Data Teams: Defining Levels Before Pay Transparency Forces You To
+# Job Architecture (Functiehuis) for a Data Team: Defining Levels Before Pay Transparency Forces You To
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Job Architecture for Data Teams: Defining Levels Before Pay Transparency Forces You To",
+  "headline": "Job Architecture (Functiehuis) for a Data Team: Defining Levels Before Pay Transparency Forces You To",
   "description": "Most Dutch employers grade data roles against frameworks written for other professions, then wonder why they lose people - and European pay transparency rules are about to make the gaps visible.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -160,6 +160,32 @@ Expect to find people who are paid above their level and people paid below. The 
 The first group is harder. The standard approach is to protect current salary rather than reduce it, while limiting future increases until the level and the pay align. Communicating that honestly is better than pretending the anomaly does not exist, because the person usually knows.
 
 Two further principles help. Apply the framework to new hires immediately, so that the anomalies stop growing. And be explicit that the placement of a role reflects the work rather than a judgement of the person - a distinction that sounds pedantic and turns out to matter enormously in how the conversation lands.
+
+## Communicating Levels to Candidates
+
+A job architecture becomes most valuable when candidates can understand it. Clear communication reduces confusion and improves trust.
+
+**Publish level descriptions where possible.** Short descriptions of what each level means help candidates judge which roles fit their experience.
+
+**Link levels to salary ranges.** With pay transparency, candidates expect to see how levels relate to pay.
+
+**Explain how levelling happens in the process.** Tell candidates when and how their level will be decided, for example after the technical interview.
+
+**Be consistent.** Recruiters, hiring managers and interviewers should describe levels in the same way.
+
+**Explain progression.** Show what it takes to move from one level to the next and how often this is reviewed.
+
+**Handle disagreements openly.** If a candidate disagrees with the proposed level, explain the reasoning and the evidence used.
+
+**Update descriptions as roles change.** Data roles evolve quickly. Review the architecture regularly so it stays accurate.
+
+**Use the same framework internally.** Candidates who join later meet colleagues who use the same language, which builds credibility.
+
+Clear communication about levels helps candidates make informed decisions and supports fair, transparent pay.
+
+Employers that invest in this kind of communication often find that candidates arrive at interviews better prepared and that fewer offers are declined because of misunderstandings about level or pay. It also makes internal promotions easier to explain.
+
+In short, a job architecture only creates trust when candidates and employees can understand it and see it applied consistently.
 
 ## Key Takeaways
 

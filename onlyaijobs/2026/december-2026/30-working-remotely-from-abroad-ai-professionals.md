@@ -1,18 +1,18 @@
 ---
-Title: "Working Remotely From Abroad in a Dutch AI Job: The Rules Your Employer Is Worried About"
+Title: "Working From Abroad for a Netherlands Employer in AI: The Rules Your Employer Is Worried About"
 Keywords: working from abroad netherlands employer, remote work another country rules, a1 certificate social security, tax residence remote work, workation policy netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Working Remotely From Abroad in a Dutch AI Job: The Rules Your Employer Is Worried About
+# Working From Abroad for a Netherlands Employer in AI: The Rules Your Employer Is Worried About
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Working Remotely From Abroad in a Dutch AI Job: The Rules Your Employer Is Worried About",
+  "headline": "Working From Abroad for a Netherlands Employer in AI: The Rules Your Employer Is Worried About",
   "description": "Working a few weeks from another country sounds simple and is not: social security, tax residence, permanent establishment risk and security rules all shape what a Dutch employer can allow.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -135,6 +135,22 @@ The country's geography makes this decisive. A two-day-per-week office requireme
 It also interacts with housing. Many people who cannot afford a Randstad rent can afford a house in a regional city, and a hybrid arrangement is what makes the combination viable. This is one of the quiet structural shifts in the Dutch labour market since remote work normalised, and it benefits regional employers as much as employees.
 
 Before accepting a role, get the actual expectation in writing: number of days, whether they are fixed or flexible, whether team-wide anchor days exist, and whether the policy is set centrally or by your manager. Policies stated as "hybrid" mean anything from one day a month to four days a week, and the difference determines where you can live.
+
+## Questions to Ask HR Before Booking
+
+Before planning to work from another country, even for a short period, ask a few concrete questions. The answers determine whether your plan is realistic.
+
+**Is there a written policy?** Many employers have a policy on working abroad, with limits on the number of days and allowed countries.
+
+**Who needs to approve the request?** Approval may involve your manager, HR, payroll and sometimes the IT security team.
+
+**What about social security and tax?** Ask whether the employer will check the consequences for the specific country and period.
+
+**Can I use company equipment and data there?** Security policies sometimes prohibit access to certain systems from outside the EU.
+
+**What happens if I need to stay longer?** Agree in advance how unexpected extensions are handled.
+
+Clear answers protect both you and your employer from surprises.
 
 ## Key Takeaways
 

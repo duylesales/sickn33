@@ -171,6 +171,20 @@ A candidate who can discuss this map credibly stands out immediately, because it
 
 Candidates should choose deliberately: these five environments differ more from each other than most job seekers expect, and a mismatch between expectations and reality is the usual cause of an early departure.
 
+## Data Sharing Between Farms, Cooperatives and Processors
+
+Agri-food data work often depends on data that belongs to many different parties. Understanding how data sharing works in the sector is essential.
+
+**Farmers own much of the source data.** Data from farms, such as production, feed and animal health records, is often controlled by the farmer. Using it requires permission.
+
+**Sector platforms facilitate consent.** Dutch initiatives such as JoinData help farmers manage who may use their data and for what purpose.
+
+**Cooperatives and processors aggregate data.** Dairy cooperatives, feed suppliers and processors collect data from many farms and use it for quality, sustainability and advice.
+
+**Trust is essential.** Farmers are cautious about sharing data that could be used against them. Transparent use and clear benefits are needed.
+
+Candidates who understand these relationships can design projects that actually get the data they need.
+
 ## Key Takeaways
 
 - Dutch agri-food is a technology sector with global reach and a shortage of data professionals at every link of the chain.

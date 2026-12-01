@@ -149,6 +149,18 @@ Two things differ from general technology hiring and are worth preparing for.
 
 The corollary is that these employers are frequently short of modern data capability and know it. An engineer who can bridge modern methods and practical maritime engineering is genuinely scarce, and the roles carry more influence than their titles suggest because you are often establishing the function rather than joining one.
 
+## Skills That Transfer Into Water and Maritime Data Work
+
+Candidates without a maritime or hydraulic background often assume these roles are closed to them. In practice, several general data skills transfer directly, and the domain knowledge can be built deliberately.
+
+**Time series with physical meaning.** Water levels, discharges, tides and vessel movements are time series, but with seasonality, extremes and physical relationships between them. Experience with forecasting and anomaly detection is directly relevant, provided you are willing to respect the physics rather than treat the data as abstract numbers.
+
+**Spatial data.** Waterways, dikes, flood zones and shipping routes are geographic. Familiarity with GIS tools, coordinate systems and spatial joins is valued and often scarce among data scientists.
+
+**Probabilistic thinking.** Flood risk and safety assessments are about rare events and uncertainty. Statistics on extremes, Bayesian reasoning and honest uncertainty quantification matter more here than in most commercial roles.
+
+**A route into the domain.** Public data from Rijkswaterstaat, including water levels and discharges, makes it possible to build a credible portfolio project on Dutch rivers before you apply. Combined with a basic understanding of how inland navigation and flood defences work, that is often enough to be taken seriously by employers who struggle to find data people with any domain awareness at all.
+
 ## Key Takeaways
 
 - Dordrecht's technical economy rests on the surrounding maritime and shipbuilding cluster plus a national role in flood risk and water safety.

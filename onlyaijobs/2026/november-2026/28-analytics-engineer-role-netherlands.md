@@ -148,6 +148,26 @@ Analytics engineers can grow into senior and lead analytics engineering roles, d
 - **How close is the team to business stakeholders?** Proximity determines impact.
 - **What is the split between building new models and maintaining existing ones?** Maintenance load varies widely.
 
+## Tools Analytics Engineers Use
+
+Analytics engineering vacancies often mention a set of tools that may be unfamiliar to analysts or data scientists. Knowing what each category does helps you read vacancies and prepare for interviews.
+
+**Transformation frameworks.** dbt is the most widely mentioned tool for transforming data inside the warehouse using SQL, with built-in testing, documentation and version control. Some organisations use alternatives or their own frameworks, but the principles are similar.
+
+**Cloud data warehouses and lakehouses.** Snowflake, BigQuery, Databricks and Microsoft Fabric are common platforms in Dutch organisations. Each has its own features, but strong SQL skills transfer between them.
+
+**Orchestration.** Tools such as Airflow and Dagster schedule and monitor data pipelines. Analytics engineers do not always own orchestration, but they need to understand how their models run.
+
+**Version control and code review.** Git and pull requests are standard. Analytics engineering brings software engineering practices to analytics, and employers expect candidates to use them comfortably.
+
+**Data quality testing.** Tests for uniqueness, completeness and accepted values are part of daily work. Being able to explain how you prevent bad data from reaching dashboards is a strong signal.
+
+**Business intelligence tools.** Power BI, Tableau and Looker are common consumers of the models analytics engineers build. Understanding how they use the data helps you design better models.
+
+**Semantic layers.** Defining metrics once and reusing them across tools is becoming more common, and it matters for AI assistants that answer business questions.
+
+Focus on principles rather than individual tools. Employers know tools change and value candidates who understand why good data modelling matters.
+
 ## Key Takeaways
 
 - Analytics engineers transform raw data into clean, tested, documented data models and metrics that analysts, data scientists and AI systems can trust.

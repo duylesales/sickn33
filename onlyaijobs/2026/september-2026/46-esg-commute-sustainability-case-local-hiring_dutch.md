@@ -1,18 +1,18 @@
 ---
-Title: "Het duurzaamheidsargument voor lokaal werven: wat reisafstand met ESG-rapportage te maken heeft"
+Title: "Het duurzaamheidsargument voor lokaal werven: wat reistijd met ESG-rapportage te maken heeft"
 Keywords: esg reistijd duurzaamheid, lokaal werven emissies, duurzaam forenzen nederland, ai vacatures dichtbij milieu, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regionale overheid, techhub of brancheorganisatie)
 Content Format: Policy Brief
 ---
 
-# Het duurzaamheidsargument voor lokaal werven: wat reisafstand met ESG-rapportage te maken heeft
+# Het duurzaamheidsargument voor lokaal werven: wat reistijd met ESG-rapportage te maken heeft
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Het duurzaamheidsargument voor lokaal werven: wat reisafstand met ESG-rapportage te maken heeft",
+  "headline": "Het duurzaamheidsargument voor lokaal werven: wat reistijd met ESG-rapportage te maken heeft",
   "description": "Woon-werkverkeer is een minder zichtbare emissiecategorie omdat niemand zich er direct verantwoordelijk voor voelt. Een analyse van hoe vacaturezichtbaarheid dat gat gedeeltelijk dicht.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -1,18 +1,18 @@
 ---
-Title: "AI Hiring KPIs Beyond Time-to-Hire: What Actually Predicts a Good Long-Term Result"
+Title: "AI Hiring Metrics Beyond Time-to-Hire: Which KPIs Actually Predict a Good Long-Term Result"
 Keywords: ai hiring metrics, recruitment kpis data science, hiring quality metrics netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# AI Hiring KPIs Beyond Time-to-Hire: What Actually Predicts a Good Long-Term Result
+# AI Hiring Metrics Beyond Time-to-Hire: Which KPIs Actually Predict a Good Long-Term Result
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI Hiring KPIs Beyond Time-to-Hire: What Actually Predicts a Good Long-Term Result",
+  "headline": "AI Hiring Metrics Beyond Time-to-Hire: Which KPIs Actually Predict a Good Long-Term Result",
   "description": "Time-to-hire is easy to measure and often the only metric a hiring process tracks, even though it says little about whether the hire actually worked out.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

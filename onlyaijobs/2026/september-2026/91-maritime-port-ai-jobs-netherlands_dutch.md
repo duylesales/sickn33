@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in maritiem en haven: de grootste logistieke machine van Europa"
+Title: "AI-vacatures in maritiem en haven in Nederland: de grootste logistieke machine van Europa"
 Keywords: maritiem ai vacatures nederland, haven data science rotterdam, scheepvaart machine learning, offshore ai carriere, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in maritiem en haven: de grootste logistieke machine van Europa
+# AI-vacatures in maritiem en haven in Nederland: de grootste logistieke machine van Europa
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in maritiem en haven: de grootste logistieke machine van Europa",
+  "headline": "AI-vacatures in maritiem en haven in Nederland: de grootste logistieke machine van Europa",
   "description": "Nederlandse maritieme AI-werkgelegenheid loopt van havenoperaties en scheepvaart tot bagger- en offshore-aannemers, binnenvaart, scheepsbouw en marinesystemen, met fysieke schaal en coördinatie tussen onafhankelijke partijen als bepalende kenmerken.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

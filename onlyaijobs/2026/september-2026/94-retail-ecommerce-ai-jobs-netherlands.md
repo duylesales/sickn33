@@ -163,6 +163,20 @@ Senior problems in retail are largely about systems and causality rather than in
 
 These are genuinely hard, and the people who can do them are scarce. The ceiling in retail is lower than in semiconductor or quantitative finance on compensation, but the technical ceiling is higher than the sector's reputation suggests, and it is reached through breadth and systems thinking rather than through depth in one method.
 
+## A Portfolio Project That Mirrors Real Retail Work
+
+Because retail and e-commerce data problems are well understood, a portfolio project can come unusually close to the real job - provided it tackles the hard parts rather than the familiar ones.
+
+**Forecast many sparse series, not one smooth one.** Public competition datasets with daily sales for thousands of product-store combinations are far closer to real retail than a single aggregated sales curve. Show how you handle products that sell zero units on most days.
+
+**Evaluate with asymmetric costs.** Overstock and stockouts do not cost the same. Define a simple cost function - for example, a lost margin for every unit short and a holding cost for every unit left over - and compare models on that, not only on a symmetric error metric.
+
+**Include an honest baseline.** A seasonal naive forecast is difficult to beat for intermittent demand. Showing where your model beats it and where it does not is more convincing than a single headline improvement.
+
+**Add an experimentation component.** Analyse a public or simulated A/B test, including a power calculation and a discussion of what could invalidate the result. This addresses the competence that, as described above, distinguishes candidates most.
+
+Write the README as a short business memo: the decision the model supports, the cost of being wrong in each direction and the limits of the analysis. That is how retail data teams communicate internally.
+
 ## Key Takeaways
 
 - Retail and e-commerce is the most accessible sector for entering machine learning work: unrestricted data, well-understood problems, portfolio-buildable, and teams large enough to include juniors.

@@ -139,6 +139,18 @@ Design your portfolio for that sequence:
 4. **Mention the Dutch context** when relevant, for example "using CBS and KNMI data to forecast neighbourhood energy demand".
 5. **Prepare to explain one decision in depth**, such as why you chose a particular validation strategy.
 
+## A Four-Week Schedule for One Portfolio Project
+
+Most portfolio projects fail not because they are too simple but because they never finish. A fixed schedule protects against that, and it also gives you a realistic story to tell in an interview about how you manage your own work.
+
+**Week one: question and data.** Write the question in one sentence, find one Dutch open dataset that answers it, and document its licence, its gaps and how it was collected. Stop exploring when you can explain what the data cannot tell you.
+
+**Week two: baseline first.** Build the simplest reasonable approach - a seasonal average, a logistic regression, a rules-based filter - and measure it honestly. Many projects skip this, and it is exactly what reviewers look for.
+
+**Week three: improve and evaluate.** Try one or two stronger models and compare them against the baseline on a split that reflects how the model would really be used, such as a time-based split for anything involving dates.
+
+**Week four: ship and write.** Wrap the model in a small API or demo, write a README that leads with the result and its limits, and publish it. Then stop. A finished, modest project is worth more than an ambitious one that remains a notebook.
+
 ## Key Takeaways
 
 - Self-defined and deployed projects signal more than familiar competition projects.

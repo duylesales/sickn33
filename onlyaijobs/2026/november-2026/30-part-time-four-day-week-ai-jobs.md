@@ -138,6 +138,24 @@ Candidates would benefit from clearer vacancies. Employers can state whether par
 - **Are 4×9 arrangements available under the collective agreement or company policy?**
 - **How is performance evaluated?** Results-based evaluation supports fair treatment of part-time employees.
 
+## Part-Time Work in Senior and Lead Roles
+
+Part-time work is widely accepted in Dutch teams, but it raises particular questions for senior engineers, tech leads and managers. Addressing them openly makes part-time arrangements more likely to succeed.
+
+**Decision-making and availability.** Senior roles often involve decisions that others wait for. Agree in advance which decisions can wait for your working days, which can be delegated and who acts in your absence.
+
+**Delegation as a strength.** Working fewer days forces clearer delegation. Many part-time leads find their teams become more independent, which is a sign of good leadership rather than a compromise.
+
+**Meetings and rituals.** Schedule recurring team meetings on days you work, and keep a written record of decisions so nobody depends on your presence.
+
+**Incidents and on-call.** If your role includes on-call duties, agree how they fit with your working pattern. Some teams rotate responsibility differently for part-time members.
+
+**Career progression.** Discuss openly whether part-time work affects promotion criteria. Good employers assess impact rather than hours, but it helps to make this explicit.
+
+**Management roles.** People managers working four days can be effective, but their teams need predictable availability. A deputy or senior team member can cover urgent issues.
+
+Senior candidates who propose a concrete plan for these points in negotiations are more likely to get a part-time arrangement approved.
+
 ## Key Takeaways
 
 - Part-time work is common in the Netherlands, and four-day weeks are increasingly accepted in AI and data roles.

@@ -1,18 +1,18 @@
 ---
-Title: "Writing a CV for AI and Data Jobs in the Netherlands: What Dutch Employers and Screening Systems Look For"
+Title: "Writing a Data Scientist CV for the Netherlands: What Dutch AI Employers and Screening Systems Look For"
 Keywords: cv data scientist netherlands, cv for ai jobs, dutch cv format tech, junior data scientist cv, cv machine learning engineer, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# Writing a CV for AI and Data Jobs in the Netherlands: What Dutch Employers and Screening Systems Look For
+# Writing a Data Scientist CV for the Netherlands: What Dutch AI Employers and Screening Systems Look For
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Writing a CV for AI and Data Jobs in the Netherlands: What Dutch Employers and Screening Systems Look For",
+  "headline": "Writing a Data Scientist CV for the Netherlands: What Dutch AI Employers and Screening Systems Look For",
   "description": "A practical guide to writing a CV for AI, machine learning and data roles in the Netherlands - Dutch conventions, structure, projects, education terms, language levels, privacy, applicant tracking systems and the AI Act's rules on recruitment AI.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -172,6 +172,18 @@ The most common misconception is that listing more tools and technologies makes 
 - **No unnecessary personal data; photo optional.**
 - **Terminology aligned with the vacancy where accurate.**
 - **Every statement is true and explainable in an interview.**
+
+## Describing Confidential Work on Your CV
+
+Many AI professionals work on projects they cannot fully describe because of confidentiality agreements. That does not mean the work has to disappear from your CV.
+
+**Describe the problem type, not the client.** "Built a demand forecasting model for a national retailer" conveys the experience without revealing confidential details.
+
+**Use relative rather than absolute numbers.** "Reduced forecast error by a third" is often acceptable where exact figures are not. When in doubt, check with your employer.
+
+**Focus on your contribution and methods.** Explain what you did, which tools you used and what decisions you made. That is what interviewers care about most.
+
+**Prepare to discuss it carefully in interviews.** Interviewers understand confidentiality. Saying that you cannot share certain details is acceptable, as long as you can still explain your approach.
 
 ## Key Takeaways
 

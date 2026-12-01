@@ -1,18 +1,18 @@
 ---
-Title: "Rejecting AI Candidates Well: Why Candidate Experience Matters in a Small Talent Market"
+Title: "Rejecting Candidates Respectfully in AI Hiring: Why Candidate Experience Matters in a Small Talent Market"
 Keywords: rejecting candidates respectfully, candidate experience ai hiring, afwijzing sollicitant, candidate feedback employer netherlands, talent pool gdpr consent, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Rejecting AI Candidates Well: Why Candidate Experience Matters in a Small Talent Market
+# Rejecting Candidates Respectfully in AI Hiring: Why Candidate Experience Matters in a Small Talent Market
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Rejecting AI Candidates Well: Why Candidate Experience Matters in a Small Talent Market",
+  "headline": "Rejecting Candidates Respectfully in AI Hiring: Why Candidate Experience Matters in a Small Talent Market",
   "description": "Most candidates in any hiring process are rejected, and in the Dutch AI and data community they talk to each other. A guide for employers on timely, respectful and legally careful rejections, useful feedback, talent pools and turning rejected candidates into future hires.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -190,6 +190,18 @@ Standardising these message types in the applicant tracking system - while leavi
 - **Consent-based talent pool with clear retention periods.**
 - **Special care for internal candidates.**
 - **Measurement of candidate experience.**
+
+## Training Interviewers to Deliver Rejections
+
+Rejections are often delivered by hiring managers or technical interviewers, not recruiters. Many have never been trained to do this, and the result is inconsistent candidate experience.
+
+**Provide a short guideline.** Explain what can and cannot be said, and how to keep feedback factual and respectful.
+
+**Practise difficult conversations.** A short role-play helps interviewers handle disappointed candidates calmly.
+
+**Agree on feedback content.** Before calling a candidate, the interview panel should agree on the main reasons and the feedback to share.
+
+**Review regularly.** Ask candidates about their experience and use the results to improve.
 
 ## Key Takeaways
 

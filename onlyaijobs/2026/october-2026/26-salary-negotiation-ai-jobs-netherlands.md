@@ -1,18 +1,18 @@
 ---
-Title: "Negotiating an AI Job Offer in the Netherlands: What Actually Moves, and What Doesn't"
+Title: "Salary Negotiation for AI Jobs in the Netherlands: What Actually Moves, and What Doesn't"
 Keywords: salary negotiation ai jobs, ai engineer salary netherlands, negotiate tech offer netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Negotiating an AI Job Offer in the Netherlands: What Actually Moves, and What Doesn't
+# Salary Negotiation for AI Jobs in the Netherlands: What Actually Moves, and What Doesn't
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Negotiating an AI Job Offer in the Netherlands: What Actually Moves, and What Doesn't",
+  "headline": "Salary Negotiation for AI Jobs in the Netherlands: What Actually Moves, and What Doesn't",
   "description": "Negotiating an AI job offer in the Netherlands works differently than in a bidding-war US tech market, and treating it the same way often backfires.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -146,6 +146,18 @@ Waalwijk has no railway station, but it lies on the A59 between Den Bosch and th
 
 Logistics data experience is widely transferable: the same forecasting, optimisation and simulation skills are valued in retail, manufacturing, healthcare logistics and transport. Within the region, the concentration of distribution centres means professionals can change employers without moving. Leisure analytics experience is less common and therefore distinctive, with applications in hospitality, events, travel and public venues. For data professionals in Brabant who assume that interesting operational data work requires moving to Rotterdam or Amsterdam, the Langstraat is a strong counterexample.
 
+## A Portfolio Project for Fulfilment and Leisure Data
+
+Employers around Waalwijk work on peak planning, returns and visitor flows. A small project can show you understand these problems.
+
+**Forecast a peak.** Using public retail or visitor data, forecast demand around a promotional or holiday period and compare it with a normal week.
+
+**Model returns separately.** Show how returns change the workload after peak periods.
+
+**Simulate a queue.** Model queues at a pick station or an attraction, and test how capacity changes affect waiting times.
+
+**Explain operational impact.** Translate results into staffing or capacity decisions.
+
 ## Key Takeaways
 
 - Waalwijk evolved from a centre of the Dutch shoe and leather industry into one of the country's busiest logistics locations along the A59.

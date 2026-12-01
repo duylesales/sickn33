@@ -1,18 +1,18 @@
 ---
-Title: "Open Source and Your Dutch AI Career: Who Owns the Code You Write at Night"
+Title: "Open Source Contributions and Your Dutch AI Career: Who Owns the Code You Write at Night"
 Keywords: open source contributions career, ip clause dutch employment contract, github portfolio ai jobs, contributing to open source netherlands, side project code ownership, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Open Source and Your Dutch AI Career: Who Owns the Code You Write at Night
+# Open Source Contributions and Your Dutch AI Career: Who Owns the Code You Write at Night
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Open Source and Your Dutch AI Career: Who Owns the Code You Write at Night",
+  "headline": "Open Source Contributions and Your Dutch AI Career: Who Owns the Code You Write at Night",
   "description": "Open source contributions can be the strongest evidence in a Dutch job application - but employment contracts, employer policies and licence obligations shape what you may publish and what it is worth.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -144,6 +144,28 @@ The workplace relevance is immediate. Incorporating a copyleft-licensed componen
 For your own projects, choosing a licence deliberately matters too: publishing without one leaves others legally unable to use your work, which defeats the purpose of publishing it.
 
 Being the person on a team who understands this is a small, cheap differentiator - and with supply chain expectations tightening, it is increasingly asked about in interviews.
+
+## Building a Contribution Habit Alongside a Full-Time Job
+
+Many engineers want to contribute to open source but struggle to find time next to a full-time job. A sustainable habit matters more than occasional bursts.
+
+**Start with what you already use.** Contribute to libraries you depend on at work or in personal projects. You already understand their problems.
+
+**Begin small.** Fix documentation, improve tests or reproduce bug reports. These contributions are valued and help you learn the project.
+
+**Set a modest rhythm.** An hour or two a week is sustainable. Consistency builds visibility over time.
+
+**Choose projects with welcoming maintainers.** Look for projects with contribution guidelines, labelled beginner issues and responsive reviewers.
+
+**Ask your employer about work-time contributions.** Some employers allow or encourage contributions during working hours, especially when they benefit the company's tools.
+
+**Track your contributions.** A short overview on your profile helps recruiters and interviewers see your work.
+
+**Protect your rest.** Open source should support your career, not replace your recovery time.
+
+A steady habit of modest contributions creates a public record of skills that is valuable in the Dutch AI job market.
+
+Over a year or two, this kind of steady contribution becomes a portfolio in its own right, and it often leads to conversations with engineers at companies you would like to work for.
 
 ## Key Takeaways
 

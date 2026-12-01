@@ -1,18 +1,18 @@
 ---
-Title: "Generalist or Specialist? Choosing Your Shape in the Dutch AI Market"
+Title: "Generalist vs. Specialist in Data Science and AI: Choosing Your Shape in the Dutch Market"
 Keywords: generalist vs specialist data science, ai career strategy netherlands, t shaped data professional, niche specialisation ai jobs, career choices machine learning, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Generalist or Specialist? Choosing Your Shape in the Dutch AI Market
+# Generalist vs. Specialist in Data Science and AI: Choosing Your Shape in the Dutch Market
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Generalist or Specialist? Choosing Your Shape in the Dutch AI Market",
+  "headline": "Generalist vs. Specialist in Data Science and AI: Choosing Your Shape in the Dutch Market",
   "description": "In a labour market of fifty thousand data professionals rather than five million, the trade-off between breadth and depth works differently - and the Dutch answer is not the same as the American one.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -126,13 +126,23 @@ The costs are equally real. You rarely see the long-term consequences of your ow
 
 For many Dutch data professionals, the effective pattern is alternation: a period in-house to build depth and see consequences, a period consulting to build breadth and network, then back. Anyone considering independence should also understand the classification rules around self-employment in the Dutch market, which have become a significant compliance topic for both contractors and their clients.
 
-## Key Takeaways
+## Signals That Your Specialism Is Becoming Crowded or Scarce
 
-- Advice about specialisation written for large markets does not transfer directly to a country this size.
-- Useful generalists are not shallow; they take problems end to end, which is what most Dutch teams need.
-- Specialisation works when the niche is scarce, durable and attached to a domain rather than a tool.
-- Frame your depth as a transferable competence rather than as one application in one industry.
-- Sequence rather than choose: breadth first, depth second, domain anchoring third.
+Deciding whether to deepen or broaden is easier when you watch a few concrete signals in the market.
+
+**Vacancy volume and wording.** Track how often your specialism appears in vacancies and whether it moves from a requirement to a nice-to-have.
+
+**Salary trends.** Rising offers and frequent recruiter contact suggest scarcity; stagnant offers suggest the opposite.
+
+**Tool commoditisation.** When a specialism becomes available as a managed service or a standard library function, the market for manual expertise usually shrinks.
+
+**Training supply.** A surge of courses and bootcamps on a topic often signals that the market will soon be more crowded.
+
+**Employer types.** If only a few employers need your specialism, your risk is higher, even if pay is good.
+
+Review these signals once or twice a year and adjust your development plan accordingly.
+
+Writing these observations down each time makes it easier to see a trend rather than reacting to a single job advert or a single conversation with a recruiter, and it turns an anxious question into a regular, calm review.
 
 ## Questions Worth Asking Yourself Every Two Years
 
@@ -145,6 +155,14 @@ Career shape is not decided once. A short review, roughly every two years, keeps
 - Could I explain my value to someone outside my industry in one sentence? If not, your profile is defined by your employer rather than by you.
 
 The people who navigate this market well are rarely the ones with the most impressive skill lists. They are the ones who noticed, early enough, when their shape had stopped matching the work they wanted.
+
+## Key Takeaways
+
+- Advice about specialisation written for large markets does not transfer directly to a country this size.
+- Useful generalists are not shallow; they take problems end to end, which is what most Dutch teams need.
+- Specialisation works when the niche is scarce, durable and attached to a domain rather than a tool.
+- Frame your depth as a transferable competence rather than as one application in one industry.
+- Sequence rather than choose: breadth first, depth second, domain anchoring third.
 
 ## Where to Start
 

@@ -1,18 +1,18 @@
 ---
-Title: "How Long Should AI Hiring Take, and Why Candidates Drop Out Before You Decide"
+Title: "AI Hiring Process Length: How Long It Should Take, and Why Candidates Drop Out Before You Decide"
 Keywords: ai hiring process length, candidate drop off recruitment, how long to hire data scientist, ai recruitment timeline, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# How Long Should AI Hiring Take, and Why Candidates Drop Out Before You Decide
+# AI Hiring Process Length: How Long It Should Take, and Why Candidates Drop Out Before You Decide
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How Long Should AI Hiring Take, and Why Candidates Drop Out Before You Decide",
+  "headline": "AI Hiring Process Length: How Long It Should Take, and Why Candidates Drop Out Before You Decide",
   "description": "AI hiring processes often run long because every stakeholder wants a technical assessment, and the cumulative length is what actually drives strong candidates to withdraw.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

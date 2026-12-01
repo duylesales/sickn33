@@ -139,6 +139,24 @@ Check current travel times in the NS journey planner. Searching by distance from
 
 Given the emphasis on physical systems and engineering rigour, a strong application benefits from explicitly foregrounding any project where you had to reconcile a model's theoretical performance against real-world physical or operational constraints, even if that project wasn't in robotics or water engineering specifically. Demonstrating that you understand the difference between "the model works" and "the system works reliably under real conditions" is a framing that resonates strongly with hiring managers here.
 
+## Questions Worth Asking Before Joining
+
+Delft employers range from large knowledge institutes and engineering consultancies to university spin-offs and small software companies. The same job title can mean very different work, so a few direct questions in the interview are worth more than any amount of research beforehand.
+
+**Is the work research, consultancy or product?** At a knowledge institute you may contribute to long research programmes. At an engineering consultancy you will work on client projects with deadlines and budgets. At a spin-off you may build a product that has to survive in a market. Ask which one you are joining and how your time is typically divided.
+
+**How are physical models and data models combined?** Many Delft roles involve hybrid work, where machine learning complements simulation models built on physics. Ask who owns the physical models, how often you will work with domain engineers and whether data-driven results are expected to replace or support existing methods.
+
+**Who reviews technical work?** In larger organisations there is usually peer review and formal quality control. In smaller companies you may be the only data specialist. Ask how quality is ensured and who you can learn from.
+
+**How is the work funded?** Projects funded by government programmes or European grants often come with fixed-term positions. Ask how long the funding runs and what happens afterwards.
+
+**What does progression look like?** Ask whether people move into specialist, project leadership or management roles, and how long that typically takes.
+
+**How much do you work with clients or the public sector?** Water authorities, Rijkswaterstaat and municipalities are common clients. Their procedures and timelines shape the rhythm of the work.
+
+These questions help you understand whether a role fits your preferred mix of research, engineering and delivery, which matters more in Delft than in most markets.
+
 ## Key Takeaways
 
 - Delft's AI market is shaped by TU Delft, Deltares, TNO, IHE Delft and the YES!Delft incubator, not by consumer platforms.

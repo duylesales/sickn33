@@ -1,18 +1,18 @@
 ---
-Title: "The Cost of a Mis-Hire in AI Recruitment: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly"
+Title: "The Cost of a Bad AI Hire: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly"
 Keywords: bad ai hire, mis-hire data scientist, cost of a bad hire, ai recruitment netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# The Cost of a Mis-Hire in AI Recruitment: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly
+# The Cost of a Bad AI Hire: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Cost of a Mis-Hire in AI Recruitment: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly",
+  "headline": "The Cost of a Bad AI Hire: Why Hiring the Wrong Person Fast Costs More Than Hiring the Right One Slowly",
   "description": "A wrong AI hire costs more than the salary paid while the person was employed. A look at where those costs come from in practice, and how Dutch employment law raises the stakes.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -141,6 +141,18 @@ An explicit onboarding plan makes expectations measurable and prevents a mis-hir
 - **Day 90:** a defined result delivered and discussed with stakeholders outside the team.
 
 If the first two milestones are not met, that is the signal to adjust - with extra supervision, an adapted assignment or an honest conversation about fit.
+
+## Separating a Mis-Hire From a Failed Onboarding
+
+Not every new AI hire who struggles is a mis-hire. A considerable share of early problems in data roles come from onboarding conditions rather than the person, and the distinction matters both for fairness and for cost.
+
+**Check access before judging output.** Data and machine learning work depends on access to data, compute, repositories and environments. A new hire who waited four weeks for database permissions has not had a fair start, and their output reflects your process rather than their ability.
+
+**Check whether the first assignment was clear.** "Explore what we could do with AI" is not an assignment. If the first months had no defined problem, success criteria or reviewer, unfocused output is predictable.
+
+**Check who reviewed the work.** A first AI hire in a team without technical peers receives no feedback and no correction. Problems that would have been fixed in week three in a mature team surface only at the probation evaluation.
+
+Only when access, assignment and review were reasonable does weak performance say something reliable about the hire. Running through these three checks before the evaluation conversation prevents a costly termination of someone who would have succeeded with a better start - and prevents the same failure repeating with the next hire.
 
 ## Key Takeaways
 

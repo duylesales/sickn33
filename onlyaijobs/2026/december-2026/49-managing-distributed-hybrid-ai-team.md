@@ -1,18 +1,18 @@
 ---
-Title: "Managing a Hybrid Data Team: What Actually Breaks and How to Fix It"
+Title: "Hybrid Werken in a Data Team: What Actually Breaks and How to Fix It"
 Keywords: hybrid werken data team, managing remote data scientists, hybrid policy netherlands employer, distributed team collaboration, kantoordagen beleid, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or team lead at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Managing a Hybrid Data Team: What Actually Breaks and How to Fix It
+# Hybrid Werken in a Data Team: What Actually Breaks and How to Fix It
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Managing a Hybrid Data Team: What Actually Breaks and How to Fix It",
+  "headline": "Hybrid Werken in a Data Team: What Actually Breaks and How to Fix It",
   "description": "Hybrid working is the Dutch norm rather than a concession, and for data teams it is a genuine recruitment advantage - provided you fix the three things it reliably breaks.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -128,6 +128,56 @@ This is a mistake on three levels. It measures the wrong thing, since visible ac
 The alternative is unglamorous: define what a person is responsible for, agree what done looks like, and have a regular conversation about progress. Managers who find remote performance management difficult usually had unclear expectations before the arrangement changed; hybrid working exposed the problem rather than creating it.
 
 One practical addition helps considerably: make work visible by default. Shared documents, open channels, demos, written decisions. Visibility achieved through the work itself removes the temptation to monitor the person - and it happens to be exactly what the knowledge-transfer problem described above also requires.
+
+## Written Practices That Hold a Hybrid Team Together
+
+Hybrid teams depend more on written communication than office-based teams. Good writing practices prevent knowledge from being lost between office and home days.
+
+**Write decisions down.** Record important technical and project decisions in a shared place, with the reasoning behind them.
+
+**Use design documents.** Before building something substantial, write a short proposal that colleagues can comment on asynchronously.
+
+**Keep documentation close to code.** README files, notebooks with explanations and architecture notes help new and remote colleagues understand systems.
+
+**Summarise meetings.** Short notes with decisions and actions help colleagues who were not present.
+
+**Make status visible.** Shared boards and regular written updates reduce the need for status meetings.
+
+**Agree on response times.** Clear expectations about how quickly messages should be answered reduce stress.
+
+These habits benefit everyone, including colleagues in the office.
+
+## Fairness Between Office and Remote Workers
+
+Hybrid working can create unequal opportunities if managers are not careful.
+
+**Visibility bias.** Colleagues who are in the office more often may receive more attention and better assignments. Managers should check whether this happens.
+
+**Equal access to information.** Important discussions should not take place only in the office.
+
+**Consistent evaluation.** Evaluate performance on results, not presence.
+
+**Inclusive meetings.** In hybrid meetings, make sure remote participants can contribute equally.
+
+**Fair allocation of interesting work.** Track who receives which projects.
+
+Paying attention to fairness keeps hybrid teams cohesive and retains talent.
+
+## Onboarding Juniors in a Hybrid Team
+
+Junior team members learn most from observing and asking questions, which is harder when colleagues are not in the same place. Hybrid teams need explicit structures to compensate.
+
+**Align office days.** Schedule juniors' office days to coincide with those of their mentors and senior colleagues.
+
+**Pair programming and reviews.** Regular pair sessions, in person or remote, replace the informal learning that happens at a shared desk.
+
+**Low-threshold questions.** Create a channel or daily moment where juniors can ask questions without feeling they are interrupting.
+
+**Clear first assignments.** Small, well-defined tasks with quick feedback build confidence.
+
+**Regular check-ins.** Short weekly conversations help managers spot problems early.
+
+These measures cost little, but they make the difference between juniors who grow quickly and juniors who quietly struggle and leave within their first year.
 
 ## Key Takeaways
 

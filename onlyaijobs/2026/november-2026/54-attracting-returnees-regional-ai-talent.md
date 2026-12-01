@@ -1,18 +1,18 @@
 ---
-Title: "Attracting Returnees: How Regions Can Win Back AI and Data Professionals Who Moved Away"
+Title: "Attracting Returnees to the Region: How to Win Back AI and Data Professionals Who Moved Away"
 Keywords: attracting returnees region, terugkeerders regio talent, regional talent return netherlands, bring back tech talent region, returnee campaign data professionals, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Municipality, province or regional marketing organisation)
 Content Format: Policy Brief
 ---
 
-# Attracting Returnees: How Regions Can Win Back AI and Data Professionals Who Moved Away
+# Attracting Returnees to the Region: How to Win Back AI and Data Professionals Who Moved Away
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Attracting Returnees: How Regions Can Win Back AI and Data Professionals Who Moved Away",
+  "headline": "Attracting Returnees to the Region: How to Win Back AI and Data Professionals Who Moved Away",
   "description": "Many professionals who left their home region for study or work in the Randstad later consider moving back. A policy brief on why returnees are a valuable and often overlooked talent group for regional AI and data employment, and how municipalities, provinces and regional partners can reach them.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -153,6 +153,18 @@ Decisions to move back often develop over months or years. Many returnees start 
 ## What This Is Not
 
 Returnee attraction is not about persuading people to move against their interests. It is about giving former residents accurate information about opportunities in their home region, so they can make informed choices when they consider moving back.
+
+## Using Alumni Networks to Reach Returnees
+
+Many potential returners are easiest to reach through the institutions they attended. Alumni networks are an underused channel for regional talent attraction.
+
+**Secondary schools and universities of applied sciences.** Regional schools and universities of applied sciences often keep contact with former students, who may now work elsewhere.
+
+**Regional universities.** University alumni associations organise events and newsletters that can feature regional employers and vacancies.
+
+**Targeted messages.** Alumni respond better to concrete opportunities than to general campaigns.
+
+Alumni events in the region, such as reunions or informal network evenings around the holidays, are natural moments to show former students which local employers are now hiring AI and data professionals.
 
 ## Key Takeaways
 

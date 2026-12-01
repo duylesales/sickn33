@@ -1,18 +1,18 @@
 ---
-Title: "Screening, VOG and Clearance: What Dutch Employers Check Before You Start an AI Job"
+Title: "VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job"
 Keywords: vog aanvragen werk, pre employment screening netherlands, security clearance data jobs, vertrouwensfunctie veiligheidsonderzoek, background check netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Screening, VOG and Clearance: What Dutch Employers Check Before You Start an AI Job
+# VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Screening, VOG and Clearance: What Dutch Employers Check Before You Start an AI Job",
+  "headline": "VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job",
   "description": "From a certificate of conduct to a full security investigation, Dutch pre-employment screening has rules - including limits on what employers may ask - and data roles increasingly fall inside its scope.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -143,6 +143,18 @@ Many data roles are designed with far more access than the work requires, usuall
 Proposing the narrower arrangement serves everyone. It lowers the screening burden, reduces the organisation's exposure, and makes your own position more comfortable - you cannot accidentally misuse data you cannot reach. It also demonstrates exactly the judgement employers look for in senior data staff.
 
 In practice this means asking, early: what access does this role actually require, can sensitive work be done on pseudonymised or synthetic data, and is there a process for temporary elevated access when it is genuinely needed? Employers who have thought about insider risk will recognise the question immediately. Those who have not may be persuaded to improve their arrangements - which is a good contribution to make in your first months.
+
+## A Timeline Checklist for Candidates
+
+Screening can delay a start date if it is not planned. A simple checklist helps.
+
+**When applying:** check the vacancy for screening requirements and ask about them in the first conversation.
+
+**After the offer:** apply for the certificate of conduct immediately, or complete the screening forms the same week.
+
+**Before resigning:** confirm whether the offer is conditional and how long screening usually takes.
+
+**During waiting:** keep your employer informed of any delays.
 
 ## Key Takeaways
 

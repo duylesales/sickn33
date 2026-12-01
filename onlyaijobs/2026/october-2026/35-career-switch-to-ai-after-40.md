@@ -1,18 +1,18 @@
 ---
-Title: "Switching to AI Work After 40: What Does and Doesn't Count Against You"
+Title: "Career Switch to AI at 40 Plus: What Does and Doesn't Count Against You"
 Keywords: career switch ai 40 plus, second career data science, switching to tech later in life, retraining ai netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Professional with work experience switching to AI)
 Content Format: Career Guide
 ---
 
-# Switching to AI Work After 40: What Does and Doesn't Count Against You
+# Career Switch to AI at 40 Plus: What Does and Doesn't Count Against You
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Switching to AI Work After 40: What Does and Doesn't Count Against You",
+  "headline": "Career Switch to AI at 40 Plus: What Does and Doesn't Count Against You",
   "description": "A career switch to AI or data work later in life is often judged on the wrong criteria. What actually counts for employers, and which worries are unfounded.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -138,6 +138,26 @@ A recurring pattern is that expectations beforehand differ systematically from e
 | 10–12 | Networking and targeted applications | Two or three conversations with practitioners and applications to sector-relevant roles |
 
 A plan like this makes progress visible - to yourself and to future employers - and prevents the common trap of endlessly following courses without producing evidence.
+
+## Using Your Previous Network
+
+Career switchers over forty often have a valuable asset that younger candidates lack: a professional network built over many years. Using it well can shorten the path to a first AI or data role considerably.
+
+**Start with your current sector.** Former colleagues, clients and suppliers know your work and reliability. Companies in your sector may need someone who understands both the domain and data.
+
+**Tell people what you are doing.** Many people in your network do not know you are retraining. A short message explaining your new direction can lead to unexpected opportunities.
+
+**Ask for conversations, not jobs.** Requesting advice or insight into how a company uses data is easier for contacts to accept than a direct request for a position.
+
+**Combine domain and data.** Roles such as data analyst in healthcare, logistics or finance often value domain experience as much as technical skills.
+
+**Look for internal moves.** If your current employer is building data capabilities, an internal transfer may be the fastest route.
+
+**Use professional associations.** Sector associations often have digital or data working groups where you can meet people with similar interests.
+
+A strong network combined with new skills is often the deciding factor for career switchers.
+
+Many career switchers find their first data role not through a job board but through a conversation with someone who already knew and trusted them, which is why this step deserves time early in the transition.
 
 ## Key Takeaways
 

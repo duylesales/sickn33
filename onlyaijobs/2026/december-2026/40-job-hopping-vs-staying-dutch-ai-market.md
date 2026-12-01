@@ -1,18 +1,18 @@
 ---
-Title: "Job Hopping or Staying Put: What Tenure Actually Does to a Dutch AI Career"
+Title: "Job Hopping in the Netherlands Tech Market: What Tenure Actually Does to a Dutch AI Career"
 Keywords: job hopping netherlands tech, how long to stay in a job, tenure data science career, internal promotion vs switching, dutch labour market ai careers, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Job Hopping or Staying Put: What Tenure Actually Does to a Dutch AI Career
+# Job Hopping in the Netherlands Tech Market: What Tenure Actually Does to a Dutch AI Career
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Job Hopping or Staying Put: What Tenure Actually Does to a Dutch AI Career",
+  "headline": "Job Hopping in the Netherlands Tech Market: What Tenure Actually Does to a Dutch AI Career",
   "description": "Switching employers raises salary faster; staying builds the depth that senior roles require. In the Dutch market, where reputation circulates and teams are small, the calculation differs from the American default.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -129,6 +129,40 @@ Whatever pattern your CV shows, you will be asked about it, and the answer is a 
 **If there is a gap**, say what it was. Illness, caring responsibilities, burnout recovery, study, a deliberate break. Dutch employers are considerably more relaxed about gaps than candidates fear, and evasiveness is what raises concern rather than the gap itself.
 
 The underlying principle is the same in all four cases: interviewers are not scoring your history, they are assessing whether you have thought about it clearly.
+
+## Reading the Market Before You Move
+
+A switch is most valuable when the market supports it. A few signals help you judge whether this is the right moment.
+
+**Recruiter contact.** Frequent, relevant approaches suggest demand for your profile. Silence may indicate that your profile is less in demand than you think, or that it is not visible.
+
+**Vacancy volume in your specialism and region.** Search for roles that match your experience and note how many appear each month.
+
+**Salary information.** Published ranges, under pay transparency rules, make it easier to compare your current pay with the market.
+
+**Your learning curve.** If you are still learning quickly in your current role, staying another year may add more to your career than a switch.
+
+**The state of your current employer.** Reorganisations, funding problems or the departure of key people are signals to explore options, even if you do not leave immediately.
+
+Combining these signals gives you a more objective basis for a decision than frustration on a difficult day.
+
+## Benefits That Build Up With Tenure
+
+Some advantages of staying are invisible on a payslip but matter in the Dutch context.
+
+**Notice protection.** The employer's notice period increases with the length of employment, which gives longer-serving employees more time to adjust if their job ends.
+
+**Transition payment.** The statutory transition payment upon dismissal builds up from the first day and grows with tenure.
+
+**Salary steps.** Under many collective agreements, annual steps within a salary scale reward continued employment.
+
+**Equity and bonus vesting.** Share or option schemes often vest over several years. Leaving early can mean giving up value.
+
+**Trust and influence.** Long-serving employees often have more influence over projects and priorities.
+
+Weigh these against the gains of switching before making a decision.
+
+Writing down which of these benefits apply to you, and roughly what they are worth, often changes the comparison between staying and leaving. A higher salary elsewhere may still be the right choice, but it should be a deliberate one rather than a reaction to a single frustrating week.
 
 ## Key Takeaways
 

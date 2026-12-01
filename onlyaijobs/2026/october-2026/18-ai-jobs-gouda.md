@@ -133,6 +133,26 @@ Medium-sized employers in food and regional logistics generally have a more prag
 | Healthcare | BI specialist, data analyst healthcare |
 | Regional services | Data analyst, BI developer |
 
+## Skills and Tools That Stand Out
+
+Employers in Gouda's food production and logistics sectors look for a combination of practical data skills and understanding of operations.
+
+**SQL and data extraction.** Much of the data sits in production systems, laboratory systems and warehouse management systems. Being able to extract and combine data is essential.
+
+**Statistical process control.** Quality control in food production relies on control charts and process capability analysis. Familiarity with these methods helps you speak the language of quality teams.
+
+**Forecasting.** Demand forecasting for food products and logistics planning requires handling seasonality, promotions and perishability.
+
+**Image analysis.** Some quality checks use cameras. Basic computer vision skills can be valuable.
+
+**Dashboarding.** Production and logistics staff use dashboards daily. Being able to build clear, reliable dashboards with tools such as Power BI is often expected.
+
+**Communication.** Explaining results to production staff, quality managers and logistics planners is as important as the analysis itself.
+
+**Understanding food safety.** Knowledge of food safety principles and traceability requirements is a strong advantage.
+
+Candidates who combine these skills with an interest in operations are well positioned for data roles in this region.
+
 ## Key Takeaways
 
 - Gouda combines a food heritage - the Cheese Market, the Gouda Holland PGI and stroopwafel production - with a central logistics location on the A12 and A20.

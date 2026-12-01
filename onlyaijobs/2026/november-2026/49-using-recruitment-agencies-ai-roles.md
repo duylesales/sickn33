@@ -1,18 +1,18 @@
 ---
-Title: "Using Recruitment Agencies for AI Roles: Fees, Exclusivity and When a Specialist Channel Works Better"
+Title: "Recruitment Agencies for AI Roles in the Netherlands: Fees, Exclusivity and When a Specialist Channel Works Better"
 Keywords: recruitment agency ai roles netherlands, recruitment fees data scientist, werving en selectiebureau data, agency vs direct hiring ai, labour provider registration netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Using Recruitment Agencies for AI Roles: Fees, Exclusivity and When a Specialist Channel Works Better
+# Recruitment Agencies for AI Roles in the Netherlands: Fees, Exclusivity and When a Specialist Channel Works Better
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Using Recruitment Agencies for AI Roles: Fees, Exclusivity and When a Specialist Channel Works Better",
+  "headline": "Recruitment Agencies for AI Roles in the Netherlands: Fees, Exclusivity and When a Specialist Channel Works Better",
   "description": "Recruitment agencies can speed up hiring for scarce AI and data roles, but fees, exclusivity arrangements and quality vary widely. A guide for Dutch employers on agency models, contract terms, legal requirements, data protection and when direct or specialist channels are more effective.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -165,6 +165,24 @@ For the next vacancy, the manufacturer changes approach. It publishes the role o
 ## A Common Misconception
 
 A common misconception is that agencies always find better candidates than employers can reach directly. For scarce senior roles, good agencies often do. For many junior and medior AI roles, the same candidates are actively searching and applying directly - and are sometimes approached by several agencies at once. Another misconception is that using more agencies increases the chance of success. In practice, multiple agencies often compete for the same candidates, causing duplicates, confusion and a poor candidate experience.
+
+## Combining Agencies With Your Own Channels Without Conflict
+
+Most employers recruit through several channels at once: agencies, their own website, specialist job boards and referrals. Without clear rules, this leads to disputes about who introduced a candidate.
+
+**Define candidate ownership in the contract.** Agree that an agency only earns a fee for candidates it introduces first, with the candidate's consent, for a specific vacancy.
+
+**Keep a central candidate record.** Log every candidate with the date and channel of first contact. This makes disputes easy to resolve.
+
+**Ask candidates directly.** When a candidate comes through several channels, ask how they first learned about the role and whether they authorised an agency to represent them.
+
+**Inform agencies about direct applicants.** If a candidate already applied directly, tell the agency promptly.
+
+**Set a time limit on claims.** Agency contracts usually include a period during which a fee is due if a previously introduced candidate is hired. Check that this period is reasonable.
+
+**Use the right channel for the right role.** Agencies are often most valuable for hard-to-fill senior roles, while specialist job boards and your own network may be more cost-effective for other positions.
+
+Clear agreements prevent unnecessary fees and protect relationships with both agencies and candidates.
 
 ## Key Takeaways
 

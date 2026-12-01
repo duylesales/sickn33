@@ -151,6 +151,18 @@ Every simulation eventually faces the question of whether it resembles the real 
 
 None of this is glamorous, and all of it is what distinguishes a model that informs a hundred-million-euro decision from an animation that impresses a meeting.
 
+## Tools Used in Dutch Simulation Work
+
+Simulation vacancies frequently mention specific software. Knowing what each category does helps you read job descriptions and prepare.
+
+**Commercial simulation packages.** Tools such as AnyLogic, Siemens Plant Simulation, Simio and FlexSim are common in logistics, manufacturing and port projects. Many consultancies specialise in one or two of them.
+
+**Open-source and programming-based tools.** Python libraries for discrete-event simulation are increasingly used for flexible models and integration with data pipelines.
+
+**Visualisation and game engines.** Some digital twin projects use game engines for 3D visualisation, especially when models are shown to operators or clients.
+
+**Data integration.** Real digital twins require connections to operational data, which means SQL, APIs and data engineering skills are often as important as the simulation tool itself.
+
 ## Key Takeaways
 
 - Simulation jobs exist across ports, manufacturing, water, maritime, healthcare, energy and mobility in the Netherlands.

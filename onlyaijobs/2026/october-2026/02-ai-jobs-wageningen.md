@@ -144,6 +144,26 @@ For PhD and postdoc positions, it also helps to read recent publications of the 
 
 **Timing matters too.** Many research positions are tied to grant funding with fixed start dates, and vacancies may be open for only a few weeks. Following the vacancy pages of WUR and the institutes directly, alongside a specialist job board, prevents missing them.
 
+## Questions Worth Asking Before Joining
+
+Wageningen and Ede combine university research groups, applied research institutes, food companies and agritech startups. The work environment differs considerably between them, so ask the following questions before you accept.
+
+**Is the position funded by a project or by the organisation?** Research positions are frequently tied to specific grants or contract research. Ask how long the funding lasts and whether there is a realistic chance of continuation.
+
+**How much of the work is field or lab based?** Agri-food data often comes from trials in fields, greenhouses, barns or laboratories. Ask whether you will be involved in data collection, how often you will be on site and how seasonal timing affects your workload.
+
+**Who owns the data?** Data from farms, breeding programmes or industry partners may come with restrictions. Ask how quickly you can access it and what you are allowed to publish.
+
+**Who will you work with daily?** Many roles involve close collaboration with biologists, agronomists or food scientists. Ask how teams are composed and how data specialists are integrated.
+
+**How are results used?** Some projects lead to publications, others to advice for farmers or products for companies. Ask what success looks like for your role.
+
+**What is the career path?** At research institutes, progression often depends on acquiring projects. In companies, it may follow a more traditional ladder. Ask how people have progressed in the past.
+
+**How does the organisation handle commuting and housing?** Housing in Wageningen is tight, so ask about hybrid working and whether colleagues commute from Arnhem, Ede or Utrecht.
+
+The answers will show whether the role offers the stability, autonomy and type of impact you are looking for.
+
 ## Key Takeaways
 
 - Wageningen University & Research, its applied institutes, NPEC, ISRIC, KeyGene and StartLife form the core of the local data market.

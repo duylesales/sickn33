@@ -157,6 +157,24 @@ Aviation faces increasing pressure to reduce its climate impact, which adds new 
 
 For data professionals, these topics combine operational optimisation with regulatory reporting - and they are likely to grow in importance in the coming years.
 
+## Questions Worth Asking Before Joining
+
+Aviation-related employers around Hoofddorp include airlines, ground handlers, cargo companies, airport organisations, technology suppliers and consultancies. The following questions help you understand what a specific role involves.
+
+**Is the work operational or analytical?** Operational roles support decisions in real time, such as gate planning or disruption management. Analytical roles focus on longer-term planning and reporting. Ask which applies and whether you will be involved in operational shifts or on-call duties.
+
+**How is data shared between partners?** Aviation involves many organisations, including airlines, the airport, air traffic control and handlers. Ask which data you can access and how data sharing agreements work.
+
+**Is security screening required?** Roles with access to airport areas or sensitive systems may require background checks. Ask early how long this takes.
+
+**How are models used in practice?** Ask whether operational staff use the models directly, whether decisions are automated and how feedback from users is collected.
+
+**How is the sector's future affecting priorities?** Capacity limits, sustainability goals and changing demand all influence projects. Ask which developments shape the data agenda.
+
+**What does progression look like?** Ask whether people move between operations, analytics and management, and whether there are opportunities at other aviation employers.
+
+These questions help you judge whether a role suits your interests and how it fits into the complex aviation ecosystem around Schiphol.
+
 ## Key Takeaways
 
 - Hoofddorp, the main town of Haarlemmermeer, is an economic centre in its own right because of Schiphol.

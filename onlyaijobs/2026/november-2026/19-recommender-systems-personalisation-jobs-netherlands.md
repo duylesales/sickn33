@@ -160,6 +160,20 @@ Recommendation careers can progress towards senior ML engineer or scientist role
 - **How are sponsored and organic results separated?**
 - **What is the balance between research, engineering and experimentation?**
 
+## Offline Evaluation Pitfalls in Recommendation
+
+Most recommendation work starts with offline evaluation on historical data, and most interview discussions probe whether you understand its limits.
+
+**Historical data reflects the old system.** Users could only click on what the previous recommender showed them. A new model evaluated on that data is judged partly on how similar it is to the old one, which biases results towards the status quo.
+
+**Popularity bias inflates metrics.** Recommending the most popular items often scores well offline but adds little value, because users would have found those items anyway. Report performance separately for popular and long-tail items.
+
+**Position bias distorts clicks.** Items shown at the top receive more clicks regardless of relevance. Without correcting for position, a model may learn to reproduce the old ranking.
+
+**Leakage through time.** Random splits allow the model to learn from future interactions. Use time-based splits that mirror how the model would be used.
+
+**Offline gains do not guarantee online gains.** The final judge is a controlled experiment with real users. Employers value candidates who treat offline metrics as a filter, not a verdict.
+
 ## Key Takeaways
 
 - Recommendation and search determine what users discover on platforms, making them among the most valuable ML applications.

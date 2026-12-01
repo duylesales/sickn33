@@ -1,18 +1,18 @@
 ---
-Title: "Wervingskanalen spreiden voor nichewervingen in AI: waarom één vacaturebank nooit genoeg is"
+Title: "AI-talent sourcen voor nicherollen: waarom één vacaturebank nooit genoeg is"
 Keywords: ai talent sourcen, ai wervingskanalen, niche ai rollen werven, ai talentpijplijn nederland, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data-rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Wervingskanalen spreiden voor nichewervingen in AI: waarom één vacaturebank nooit genoeg is
+# AI-talent sourcen voor nicherollen: waarom één vacaturebank nooit genoeg is
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Wervingskanalen spreiden voor nichewervingen in AI: waarom één vacaturebank nooit genoeg is",
+  "headline": "AI-talent sourcen voor nicherollen: waarom één vacaturebank nooit genoeg is",
   "description": "Bij een werkelijk smalle AI-specialisatie bereikt geen enkel kanaal de hele realistische kandidatenpool. Een raamwerk om kanaalinspanning te verdelen bij zeldzame rollen.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

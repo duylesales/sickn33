@@ -1,18 +1,18 @@
 ---
-Title: "Take-Home Assignments for AI and Data Candidates: What Is Reasonable, What Is Not and How to Deliver Well"
+Title: "Take-Home Assignments for Data Scientist and AI Candidates: What Is Reasonable, What Is Not and How to Deliver Well"
 Keywords: take home assignment data scientist, data science case study interview, ml engineer take home test, thuisopdracht sollicitatie data, unpaid assignment job application netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Take-Home Assignments for AI and Data Candidates: What Is Reasonable, What Is Not and How to Deliver Well
+# Take-Home Assignments for Data Scientist and AI Candidates: What Is Reasonable, What Is Not and How to Deliver Well
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Take-Home Assignments for AI and Data Candidates: What Is Reasonable, What Is Not and How to Deliver Well",
+  "headline": "Take-Home Assignments for Data Scientist and AI Candidates: What Is Reasonable, What Is Not and How to Deliver Well",
   "description": "Take-home assignments are common in AI and data hiring. A candidate's guide to recognising reasonable and unreasonable assignments, understanding ownership and data rules in the Netherlands, using AI tools appropriately and delivering work that stands out.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -171,6 +171,18 @@ Many candidates believe that investing more time always improves their chances. 
 - **Will there be a follow-up discussion of my submission?**
 - **Is the data synthetic or anonymised?**
 - **Will I receive feedback?**
+
+## Managing Several Assignments at Once
+
+During an active job search, you may receive more than one take-home assignment in the same week. Handling them well requires planning and honest communication.
+
+**Ask for realistic deadlines.** Most employers are flexible when you explain that you are in several processes. Ask for a deadline that gives you enough time to do good work.
+
+**Prioritise by interest, not by order.** Spend the most time on the role you want most, while still delivering acceptable work for the others.
+
+**Keep the scope under control.** Stick to the suggested time limit. Explain what you would do with more time rather than extending the work indefinitely.
+
+**Be honest if you withdraw.** If you decide not to complete an assignment, tell the employer promptly. That is better than silence.
 
 ## Key Takeaways
 

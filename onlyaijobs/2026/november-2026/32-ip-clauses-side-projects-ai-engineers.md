@@ -1,18 +1,18 @@
 ---
-Title: "Who Owns Your Side Project? IP, Open Source and AI Models for Engineers Employed in the Netherlands"
+Title: "Side Project Ownership in the Netherlands: IP, Open Source and AI Models for Employed Engineers"
 Keywords: side project ownership netherlands, intellectual property employee software, open source contribution employer, ai model ownership employee, ip clause data scientist, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Who Owns Your Side Project? IP, Open Source and AI Models for Engineers Employed in the Netherlands
+# Side Project Ownership in the Netherlands: IP, Open Source and AI Models for Employed Engineers
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Who Owns Your Side Project? IP, Open Source and AI Models for Engineers Employed in the Netherlands",
+  "headline": "Side Project Ownership in the Netherlands: IP, Open Source and AI Models for Employed Engineers",
   "description": "Many AI engineers build tools, models and open-source projects outside their job. A guide to how Dutch copyright, patent and trade secret rules, employment contracts and open-source licences determine who owns that work.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -136,6 +136,22 @@ A widespread misconception is that anything created outside working hours automa
 - **What is the company's policy on open-source contributions?**
 - **Are side activities allowed, and under which conditions?**
 - **Is there a policy on using AI coding assistants for work and personal projects?**
+
+## Side Projects Using Employer Tools or Equipment
+
+A frequent source of ownership disputes is not the idea itself but the resources used to build it. Using employer-provided tools for personal work can blur the line between private and employer property.
+
+**Laptops and hardware.** Developing a side project on a company laptop creates ambiguity about ownership and may breach IT policies. Use your own equipment for private work.
+
+**Cloud accounts and compute.** Running personal experiments on company cloud accounts or GPUs is almost always prohibited and can be treated as misuse of company resources.
+
+**Software licences and AI assistants.** Company licences for tools or coding assistants are usually restricted to work use. Check the terms before using them for private projects.
+
+**Working hours.** Working on a side project during paid hours strengthens an employer's claim, especially if the project relates to your duties.
+
+**Company data.** Never use company data, even anonymised, for personal work without explicit permission.
+
+Keeping a clean separation between private and work resources is the simplest protection for side projects you want to own.
 
 ## Key Takeaways
 

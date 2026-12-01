@@ -1,18 +1,18 @@
 ---
-Title: "AI Ethics and Governance Careers in the Netherlands: A New Category Building Itself in Real Time"
+Title: "AI Ethics Jobs and Governance Careers in the Netherlands: A New Category Building Itself in Real Time"
 Keywords: ai ethics jobs netherlands, ai governance careers, eu ai act jobs, responsible ai netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# AI Ethics and Governance Careers in the Netherlands: A New Category Building Itself in Real Time
+# AI Ethics Jobs and Governance Careers in the Netherlands: A New Category Building Itself in Real Time
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI Ethics and Governance Careers in the Netherlands: A New Category Building Itself in Real Time",
+  "headline": "AI Ethics Jobs and Governance Careers in the Netherlands: A New Category Building Itself in Real Time",
   "description": "AI ethics and governance roles are one of the newest categories in the Dutch job market, shaped directly by EU AI Act compliance requirements, and still lack a settled job title or hiring pattern.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

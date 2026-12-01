@@ -1,18 +1,18 @@
 ---
-Title: "Evaluating a Startup's Funding Stability Before You Join Its AI Team"
+Title: "Joining an AI Startup? How to Evaluate Its Funding Stability Before You Sign"
 Keywords: joining an ai startup, startup funding stability check, evaluate startup before joining, ai job security netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Evaluating a Startup's Funding Stability Before You Join Its AI Team
+# Joining an AI Startup? How to Evaluate Its Funding Stability Before You Sign
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Evaluating a Startup's Funding Stability Before You Join Its AI Team",
+  "headline": "Joining an AI Startup? How to Evaluate Its Funding Stability Before You Sign",
   "description": "A compelling AI product and an exciting technical challenge don't tell you whether a startup can fund your role for more than a few months. A look at what's actually checkable before accepting an offer.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

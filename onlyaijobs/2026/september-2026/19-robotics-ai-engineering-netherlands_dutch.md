@@ -1,18 +1,18 @@
 ---
-Title: "Robotica-engineering en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet"
+Title: "Robotics engineer-vacatures en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet"
 Keywords: robotics engineer vacature, ai robotica vacatures nederland, robotica engineer nederland, computer vision robotica, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# Robotica-engineering en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet
+# Robotics engineer-vacatures en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Robotica-engineering en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet",
+  "headline": "Robotics engineer-vacatures en AI in Nederland: waar perceptie fysieke randvoorwaarden ontmoet",
   "description": "Roboticarollen zijn een van de kleinste categorieën in de Nederlandse AI-arbeidsmarkt en ook een van de meest onderscheidende. Een analyse van wat dit werk anders maakt en waarom algemene ML-ervaring niet volstaat.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -1,18 +1,18 @@
 ---
-Title: "Consultancy or In-House AI Role? How Secondment, Projects and Ownership Shape Your Career in the Netherlands"
+Title: "Consultancy vs. In-House Data Scientist Roles: How Secondment, Projects and Ownership Shape Your AI Career in the Netherlands"
 Keywords: consultancy vs in-house data scientist, detachering data science, ai consultant netherlands, in-house ml engineer, data consultancy jobs, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Consultancy or In-House AI Role? How Secondment, Projects and Ownership Shape Your Career in the Netherlands
+# Consultancy vs. In-House Data Scientist Roles: How Secondment, Projects and Ownership Shape Your AI Career in the Netherlands
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Consultancy or In-House AI Role? How Secondment, Projects and Ownership Shape Your Career in the Netherlands",
+  "headline": "Consultancy vs. In-House Data Scientist Roles: How Secondment, Projects and Ownership Shape Your AI Career in the Netherlands",
   "description": "A large share of Dutch AI and data professionals work for consultancies and secondment firms rather than directly for the organisation whose problems they solve. A guide to how both models work, what they mean for learning, pay and ownership, and how to choose.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -146,6 +146,18 @@ Many professionals believe consultancy is a temporary stage before a "real" in-h
 - **Is there a client non-solicitation clause, and for how long?** Understand future restrictions before signing.
 - **For secondment: how are placements chosen, and can I decline one?** Influence over placements matters for career direction.
 - **For in-house roles: who maintains models after deployment?** Clear ownership shows maturity.
+
+## Moving Between Consultancy and In-House
+
+Few careers stay in one model permanently. Many AI professionals start in consultancy and move in-house later, and some move back. Knowing how each transition works makes it easier to plan.
+
+**From consultancy to in-house.** Breadth of experience is your main asset. Present it as exposure to many data environments and stakeholder types, but also show depth: pick one or two projects where you took responsibility over a longer period. In-house employers worry that consultants leave when the work becomes routine, so explain why you want ownership now.
+
+**From in-house to consultancy.** Depth in one domain is your main asset. Consultancies value people who know an industry from the inside, especially in regulated sectors such as finance, healthcare and energy. Be prepared for a faster pace, changing clients and billability targets.
+
+**Timing matters.** Moving in-house after two to four years of consultancy is common and well understood. Moving into consultancy after several years in-house works best when you bring domain expertise that clients pay for.
+
+**Check your contract.** Non-compete and non-solicitation clauses may restrict you from joining a client of your consultancy. Read them before you start conversations.
 
 ## Key Takeaways
 

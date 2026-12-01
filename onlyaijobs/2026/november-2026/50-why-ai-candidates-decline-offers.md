@@ -156,6 +156,24 @@ Many employers believe that declined offers are mainly about salary and therefor
 - **Relocation and housing support** for international candidates.
 - **Offer declines recorded and analysed.**
 
+## Making the Offer Conversation Itself Better
+
+Many declines are influenced by the way an offer is made, not just its content. Improving the offer conversation is one of the cheapest ways to increase acceptance rates.
+
+**Make the first offer verbally, then send it in writing quickly.** A phone or video call from the hiring manager shows personal interest. The written offer should follow within a day or two, with no differences from what was discussed.
+
+**Explain the package, not just the salary.** Walk through pension, holiday allowance, thirteenth month if applicable, training budget, travel arrangements and working-from-home allowances. Candidates often underestimate the value of benefits that are not explained.
+
+**Explain where the offer sits in the range.** With pay transparency becoming the norm, candidates expect to understand how their offer relates to the published range and why.
+
+**Invite questions and allow time.** Give candidates a reasonable period to decide and offer a follow-up call with a future colleague or team lead.
+
+**Address known concerns directly.** If the candidate raised doubts during the process, such as commute or growth opportunities, address them explicitly in the offer conversation.
+
+**Prepare for negotiation.** Decide in advance what flexibility you have, so the hiring manager can respond quickly instead of postponing.
+
+A well-prepared offer conversation signals professionalism and respect, which matters to AI candidates choosing between several employers.
+
 ## Key Takeaways
 
 - Declined offers are costly and often predictable; common causes include pay surprises, slow processes, counteroffers, flexibility, data maturity, contract terms, commute and relocation.

@@ -156,6 +156,20 @@ Universities of applied sciences are increasingly asked to demonstrate their reg
 
 Combining these indicators with qualitative stories - a lectorate helping a company deploy its first model, or an alumnus leading data work at a regional employer - gives policymakers and partners a convincing picture of the institution's role in regional AI adoption.
 
+## Teaching Capacity as a Bottleneck
+
+The ambition of universities of applied sciences to train more AI and data professionals is often limited by a less visible factor: the availability of lecturers with current practical experience.
+
+**Competition for the same people.** Lecturers with AI and data expertise are attractive to employers, who often pay more. Institutions struggle to hire and retain them.
+
+**Hybrid lecturers.** Some institutions work with professionals who teach part-time while working in industry. This keeps teaching connected to practice and gives employers a direct link to students.
+
+**Guest lectures and projects.** Practitioners can contribute through guest lectures, client projects and assessment of student work, without a formal appointment.
+
+**Keeping knowledge current.** Lecturers need time to update their skills as tools and methods change.
+
+Institutions that treat regional employers as partners in teaching, rather than only as hosts for internships, are better able to keep their AI curricula current and relevant to the regional labour market.
+
 ## Key Takeaways
 
 - Universities of applied sciences are central to regional AI adoption through their scale, practice orientation and SME connections.

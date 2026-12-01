@@ -142,6 +142,24 @@ The trade-off is a thin professional market: a handful of large employers and ma
 
 Both sectors are in structural growth. Energy flexibility, congestion management and network planning are hiring across the country as electrification accelerates, and experience gained on real congestion problems is scarce and portable. Horticultural technology is a Dutch export specialism: someone who understands greenhouse control and data can work for suppliers, research institutes or growers internationally. Data centre operations experience transfers to any critical infrastructure environment, and the discipline around uptime is respected everywhere.
 
+## Questions Worth Asking Before Joining
+
+Hollands Kroon combines data centres, large-scale greenhouse horticulture and energy infrastructure, so employers range from global operators to family-owned growers. A few questions help you understand which kind of role you are being offered.
+
+**Is the role local or remote-managed?** At data centres in particular, technical leadership may sit abroad while local staff handle operations. Ask where decisions are made and who your manager will be.
+
+**What data do I actually have access to?** Energy, climate and equipment data are valuable but sometimes restricted. Ask how quickly you can work with real data and whether you can influence what is measured.
+
+**How does the energy situation affect priorities?** Grid congestion and energy prices drive many projects in this region. Ask which projects relate to energy optimisation and how much budget they have.
+
+**What does growth look like?** Ask whether there are other data professionals nearby, whether the employer supports training and how people have progressed before.
+
+**What is the commuting reality?** Public transport options in rural areas are limited. Ask about car arrangements, travel allowances and hybrid working.
+
+**Who else works on data?** At growers and smaller companies, you may be working with suppliers, consultants or research institutes rather than internal colleagues.
+
+These questions help you judge whether a role offers the support, data access and stability you need.
+
 ## Key Takeaways
 
 - Hollands Kroon combines hyperscale data centres at Middenmeer, the Agriport A7 glasshouse cluster and a large onshore wind farm.

@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures bij de overheid: werken nadat het vertrouwen is beschaamd"
+Title: "AI-vacatures bij de overheid in Nederland: werken nadat het vertrouwen is beschaamd"
 Keywords: overheid ai vacatures nederland, publieke sector data science, algoritmische verantwoording, machine learning overheid, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures bij de overheid: werken nadat het vertrouwen is beschaamd
+# AI-vacatures bij de overheid in Nederland: werken nadat het vertrouwen is beschaamd
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures bij de overheid: werken nadat het vertrouwen is beschaamd",
+  "headline": "AI-vacatures bij de overheid in Nederland: werken nadat het vertrouwen is beschaamd",
   "description": "AI-werkgelegenheid bij de Nederlandse overheid loopt van landelijke diensten en gemeenten tot statistiek, registers en inspecties, beslissend gevormd door institutioneel geheugen van geautomatiseerde besluitvorming die ernstige schade veroorzaakte.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

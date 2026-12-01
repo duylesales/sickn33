@@ -138,6 +138,22 @@ Candidates arrive in RSE roles from several directions: PhD graduates who enjoye
 - **What computing infrastructure and tooling are available?** Access to national or cloud resources shapes what is possible.
 - **How much time is available for maintaining existing software versus new projects?** Sustainable software requires maintenance time.
 
+## Communities and Events for Research Software Engineers
+
+Research software engineering is still a relatively young profession, and its communities are an important source of learning, recognition and job opportunities.
+
+**The Dutch RSE community.** NL-RSE brings together research software engineers from universities, research institutes and other organisations, and organises meetings where people share practices and discuss career recognition.
+
+**National expertise centres.** The Netherlands eScience Center and similar organisations connect research software engineers with research projects and publish guidance on sustainable research software.
+
+**Training communities.** Initiatives such as the Carpentries teach researchers basic programming and data skills. Becoming an instructor is a good way to build teaching experience and a network.
+
+**Conferences and workshops.** International RSE conferences and domain-specific workshops are places to present tools and learn from others.
+
+Participating in these communities helps make your work visible, which matters in a profession where recognition is still developing.
+
+For someone moving into research software engineering, these communities are also the fastest way to learn which institutions are hiring, which groups take software seriously and which practices are expected. Many RSE vacancies are shared first within these networks, so active participation often leads to opportunities before they are widely advertised.
+
 ## Key Takeaways
 
 - Research software engineers build and maintain the software, pipelines and ML tools that research depends on.

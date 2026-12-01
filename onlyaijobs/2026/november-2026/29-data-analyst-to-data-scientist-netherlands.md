@@ -143,6 +143,20 @@ Data scientist roles generally pay more than analyst roles at comparable experie
 - **Do I want to stay in my current domain?** If yes, the internal route may be most effective.
 - **What type of data science do I want to do?** Forecasting, experimentation, customer analytics and computer vision require different skills.
 
+## A Twelve-Month Transition Plan
+
+The move from analyst to data scientist is easier with a plan that combines learning, practice and visibility.
+
+**Months one to three: strengthen foundations.** Focus on Python, statistics and the basics of machine learning. Apply each concept to data from your current work where possible.
+
+**Months four to six: deliver one modelling project at work.** Find a problem your team cares about, such as forecasting, churn or classification. Agree with your manager that you can try a model alongside existing reporting.
+
+**Months seven to nine: learn deployment basics.** Learn how models are monitored and maintained, even if you do not deploy them yourself. This closes a gap that many transitioning analysts leave open.
+
+**Months ten to twelve: make the transition visible.** Update your CV, present your project internally and decide whether to pursue an internal move or an external role.
+
+Review progress every quarter and adjust. A realistic plan prevents both stagnation and burnout.
+
 ## Key Takeaways
 
 - Analysts have strong starting advantages: data handling, business context and communication.

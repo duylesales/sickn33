@@ -1,18 +1,18 @@
 ---
-Title: "Why Your AI Vacancy Is Invisible on a Generalist Job Board"
+Title: "How to Hire AI Talent in the Netherlands When a Generalist Job Board Makes Your Vacancy Invisible"
 Keywords: hire ai talent netherlands, vacature plaatsen, gratis vacature plaatsen, ai specialist werven, niche vacaturebank, post ai job free, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Why Your AI Vacancy Is Invisible on a Generalist Job Board
+# How to Hire AI Talent in the Netherlands When a Generalist Job Board Makes Your Vacancy Invisible
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Why Your AI Vacancy Is Invisible on a Generalist Job Board",
+  "headline": "How to Hire AI Talent in the Netherlands When a Generalist Job Board Makes Your Vacancy Invisible",
   "description": "A hiring manager's look at why posting an AI, ML or Data role on a general job board mostly buys you irrelevant applications, and what a specialist board does structurally differently.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

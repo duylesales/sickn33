@@ -142,6 +142,28 @@ Drenthe has large areas of arable farming, dairy farming and protected nature, i
 
 Provinces and municipalities follow public-sector collective agreements with published salary scales, which makes offers easy to compare. They typically offer structured hybrid working, training budgets and good pension arrangements. The pace of decision-making is slower than in commercial companies, but the direct link between analysis and public decisions is a strong motivator for many data professionals. For candidates from outside the north, a combination of lower housing costs and access to Groningen's larger labour market makes Assen a practical base.
 
+## Questions Worth Asking Before Joining a Regional Public Organisation
+
+Many data roles in Assen are at provincial, municipal or other public organisations. Their working methods differ from private employers in several ways.
+
+**Where does the data team sit?** Some organisations have a central information management department, while others place data specialists in policy teams. Ask how close you will be to policy decisions.
+
+**What is the current data maturity?** Ask about data platforms, dashboards, data quality and how analyses are currently used.
+
+**How are algorithms governed?** Public organisations increasingly register algorithms and assess their impact. Ask how this works and who is responsible.
+
+**How much cooperation is there with other organisations?** Provinces, municipalities, water authorities and national agencies often share data and projects.
+
+**What are the working conditions?** Public employers usually follow collective agreements with published salary scales. Ask about the scale, step and development opportunities.
+
+**How stable are priorities?** Elections and policy changes can shift priorities. Ask how the organisation handles this.
+
+**What training is available?** Many public organisations invest in data and AI training for staff.
+
+**How hybrid is the work?** Ask about office days and whether colleagues work from elsewhere in the northern Netherlands.
+
+Answers to these questions help you understand whether the role offers the influence and stability you are looking for.
+
 ## Key Takeaways
 
 - Assen is the provincial capital of Drenthe and home to the head office of NAM.

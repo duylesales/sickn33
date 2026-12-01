@@ -140,6 +140,22 @@ For data professionals, this has advantages and disadvantages. On the positive s
 - **How is privacy handled for connected product data?** Mature practices indicate a responsible approach to consumer data.
 - **What career paths exist beyond the Drachten site?** Some roles open doors to international positions within the group.
 
+## Learning From Engineers Who Think in Tolerances
+
+Data professionals who join a manufacturing site like Drachten work alongside engineers who have spent careers thinking in tolerances, process windows and failure modes. Learning their way of thinking makes data work considerably more effective.
+
+**Statistical process control is the shared language.** Control charts, capability indices and process windows are standard tools on a production floor. If you can discuss them fluently, engineers will take your more advanced methods more seriously.
+
+**Designed experiments beat observational data.** Engineers often prefer a small, well-designed experiment over a large historical dataset, because it separates cause from coincidence. Learning the basics of design of experiments lets you propose tests rather than only analyse what happened.
+
+**Root cause matters more than prediction.** A model that predicts defects is useful; an explanation of why defects occur is more useful, because it allows the process to be fixed. Expect engineers to ask "why" after every prediction.
+
+**Physical constraints are not negotiable.** Material properties, machine limits and safety rules define what can change. A recommendation that ignores them will be dismissed, however accurate.
+
+**Respect the floor.** Spend time at the machines, ask operators what they see, and learn the names of the steps in the process. Engineers notice which data people make that effort, and it shapes how much trust your work receives.
+
+Candidates who show this mindset in interviews, for example by asking how process changes are validated, stand out from those who talk only about algorithms.
+
 ## Key Takeaways
 
 - Drachten hosts a major Philips site for personal care product development and highly automated manufacturing.

@@ -1,18 +1,18 @@
 ---
-Title: "Competing With Big Tech Salaries as a Smaller Dutch Employer: What Actually Works"
+Title: "How to Compete With Big Tech Salary Offers as a Smaller Dutch Employer: What Actually Works"
 Keywords: compete with big tech salary, small company hiring ai talent, ai talent smaller employer netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Competing With Big Tech Salaries as a Smaller Dutch Employer: What Actually Works
+# How to Compete With Big Tech Salary Offers as a Smaller Dutch Employer: What Actually Works
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Competing With Big Tech Salaries as a Smaller Dutch Employer: What Actually Works",
+  "headline": "How to Compete With Big Tech Salary Offers as a Smaller Dutch Employer: What Actually Works",
   "description": "A smaller employer can't win a pure salary bidding war against a large tech company, but salary isn't the only variable candidates weigh, and the other variables are genuinely competitive.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

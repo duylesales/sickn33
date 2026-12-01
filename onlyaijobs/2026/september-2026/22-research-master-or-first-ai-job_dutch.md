@@ -1,18 +1,18 @@
 ---
-Title: "Onderzoeksmaster of eerste baan in AI: hoe je die keuze eigenlijk maakt"
+Title: "Onderzoeksmaster of eerste AI-baan in Nederland: hoe je die keuze eigenlijk maakt"
 Keywords: ai master netherlands, onderzoeksmaster of baan, traineeship ai, data science master, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student of recent afgestudeerde AI/Data)
 Content Format: Career Guide
 ---
 
-# Onderzoeksmaster of eerste baan in AI: hoe je die keuze eigenlijk maakt
+# Onderzoeksmaster of eerste AI-baan in Nederland: hoe je die keuze eigenlijk maakt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Onderzoeksmaster of eerste baan in AI: hoe je die keuze eigenlijk maakt",
+  "headline": "Onderzoeksmaster of eerste AI-baan in Nederland: hoe je die keuze eigenlijk maakt",
   "description": "Een praktische kijk op de keuze tussen een onderzoeksmaster en direct een baan in AI, zonder de aanname dat een van de twee objectief beter is.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

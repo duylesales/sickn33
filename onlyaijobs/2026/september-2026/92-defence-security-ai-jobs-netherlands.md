@@ -152,6 +152,20 @@ For a candidate this has practical implications.
 
 **Expectations about pace differ.** Programme timelines are long, which suits some engineers and frustrates others, as described in the automotive analysis.
 
+## Preparing for a Screening Process Before You Apply
+
+Because security screening takes months and depends on verifiable history, preparation before you apply shortens the process and reduces the risk of avoidable delays.
+
+**Reconstruct your history accurately.** Screening forms typically ask for addresses, employers, education and stays abroad over a period of years. Gather dates and addresses before you need them. Gaps and inconsistencies are rarely disqualifying in themselves, but they slow the process while they are investigated.
+
+**Be complete rather than selective.** The purpose of screening for a position of trust in the Netherlands, which results in a *Verklaring van geen bezwaar*, is to assess reliability. Omissions that come to light later tend to weigh more heavily than the underlying facts would have. When in doubt, disclose and explain.
+
+**Ask about the process early.** Find out which level of screening the role requires, roughly how long it currently takes, and whether you can start on unclassified work while it runs. Some employers can offer that; others cannot.
+
+**Plan your notice period around it.** Resigning from a current job before screening is completed is a risk. Discuss with the employer whether the offer is conditional on screening and what happens if it takes longer than expected.
+
+Candidates who treat screening as an administrative step they prepare for, rather than an obstacle, generally experience it as considerably less stressful.
+
 ## Key Takeaways
 
 - Screening depends on verifiable history as much as nationality, is conducted by a national authority rather than the employer, takes months, and is worth raising in the first conversation.

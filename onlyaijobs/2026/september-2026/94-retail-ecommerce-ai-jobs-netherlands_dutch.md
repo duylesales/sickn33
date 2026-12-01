@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in retail en e-commerce: het toegankelijkste instappunt"
+Title: "AI-vacatures in retail en e-commerce in Nederland: het toegankelijkste instappunt"
 Keywords: retail ai vacatures nederland, ecommerce data science, aanbevelingssystemen nederland, prijsanalytics carriere, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: A (Startende of overstappende kandidaat)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in retail en e-commerce: het toegankelijkste instappunt
+# AI-vacatures in retail en e-commerce in Nederland: het toegankelijkste instappunt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in retail en e-commerce: het toegankelijkste instappunt",
+  "headline": "AI-vacatures in retail en e-commerce in Nederland: het toegankelijkste instappunt",
   "description": "Nederlandse AI-werkgelegenheid in retail en e-commerce loopt van marktplaatsen en supermarkten tot mode en bezorging, en is de toegankelijkste sector voor wie machine learning-werk instapt.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

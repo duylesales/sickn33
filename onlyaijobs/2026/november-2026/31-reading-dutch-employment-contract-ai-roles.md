@@ -1,18 +1,18 @@
 ---
-Title: "Reading a Dutch Employment Contract for an AI Role: The Clauses That Matter Before You Sign"
+Title: "Dutch Employment Contracts for AI and Tech Jobs: The Clauses That Matter Before You Sign"
 Keywords: dutch employment contract tech jobs, arbeidsovereenkomst data scientist, probation period netherlands, non-compete clause netherlands, employment contract checklist ai, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Reading a Dutch Employment Contract for an AI Role: The Clauses That Matter Before You Sign
+# Dutch Employment Contracts for AI and Tech Jobs: The Clauses That Matter Before You Sign
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Reading a Dutch Employment Contract for an AI Role: The Clauses That Matter Before You Sign",
+  "headline": "Dutch Employment Contracts for AI and Tech Jobs: The Clauses That Matter Before You Sign",
   "description": "A practical guide to the clauses in a Dutch employment contract that matter most for AI and data professionals - contract type, probation, non-compete and non-solicitation clauses, intellectual property, side activities, training costs, pension and more.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

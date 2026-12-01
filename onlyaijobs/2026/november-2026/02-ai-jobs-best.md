@@ -150,6 +150,18 @@ Engineers who expect to spend most of their time training models are often surpr
 - **Am I employed by the manufacturer or by a service company placed on the project?** Both are common around a large site; the difference affects career path, benefits and continuity.
 - **What happened with the last algorithm that did not make it to market, and why?** A candid answer tells you a lot about the team's culture.
 
+## A Portfolio Project That Speaks to Imaging Employers
+
+Clinical data is hard to obtain, but a credible imaging portfolio does not require access to a hospital. Public research datasets and challenge data are enough to demonstrate the skills healthtech employers look for, provided the project reflects how medical software is actually built.
+
+**Choose a public dataset with a documented origin.** Many imaging research datasets are released with clear licences and descriptions of how images were acquired. Note the acquisition details and the population covered, because that is the first question a regulatory or clinical reviewer would ask.
+
+**Split data the way a clinical study would.** Make sure images from the same patient never appear in both training and test sets. This single detail separates candidates who understand medical data from those who do not.
+
+**Report more than accuracy.** Include sensitivity and specificity, show where the model fails, and discuss what an acceptable error rate would mean for a radiologist using it.
+
+**Write it up as a short technical file.** Describe the intended use, the data, the evaluation and the known limitations. That structure mirrors the documentation expected under the Medical Device Regulation and shows you can work in a regulated environment from day one.
+
 ## Key Takeaways
 
 - Best hosts a large Philips healthcare site historically focused on medical imaging systems.

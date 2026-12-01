@@ -1,18 +1,18 @@
 ---
-Title: "Employer Branding for Small AI Teams Without a Marketing Budget"
+Title: "Employer Branding for a Small Company With an AI Team and No Marketing Budget"
 Keywords: employer branding small company, hire ai team without budget, make vacancy attractive, small startup hiring, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Employer Branding for Small AI Teams Without a Marketing Budget
+# Employer Branding for a Small Company With an AI Team and No Marketing Budget
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Employer Branding for Small AI Teams Without a Marketing Budget",
+  "headline": "Employer Branding for a Small Company With an AI Team and No Marketing Budget",
   "description": "A small AI team doesn't need an employer branding budget to come across as attractive to candidates. What actually convinces costs mainly time, not money.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -133,6 +133,18 @@ The trade-off is that the market is concentrated. A few large employers dominate
 
 A data professional who starts at a statistics office or pension administrator often grows along one of two paths. The first is technical depth: becoming a methodologist or lead data scientist who designs how new data sources and models enter production statistics or core administration. The second is governance: moving into data management, model risk or data protection roles, which are in growing demand as regulation increases. Both paths build a type of experience - accountable, audited, large-scale data work - that is valued by banks, insurers and government bodies elsewhere in the country.
 
+## A Portfolio Project Built on Official Statistics
+
+Institutional employers in Heerlen value candidates who already understand how official data behaves. The most direct way to show that is a small project built on public statistical data rather than a generic competition dataset.
+
+**Start from a published table, not a scraped one.** Statistics Netherlands publishes thousands of open tables through StatLine, with documented definitions, revision histories and regional breakdowns. Pick a question that a policy maker might actually ask, such as how labour participation differs between municipalities in Parkstad and comparable regions.
+
+**Handle the parts that make official data difficult.** Definitions change between years, municipalities merge, and small areas are suppressed for confidentiality. Document how you dealt with each. These are exactly the issues institutional teams spend their time on, and showing that you noticed them signals more than a sophisticated model would.
+
+**Explain uncertainty in plain language.** Write a short summary for a non-technical reader that states what the figures do and do not support. Statistical and pension organisations care deeply about not overstating conclusions.
+
+**Keep the code reproducible.** A script that downloads the data, transforms it and produces the result from scratch reflects the reproducibility standards these employers work under, and it gives an interviewer something concrete to discuss.
+
 ## Key Takeaways
 
 - Heerlen hosts a major office of Statistics Netherlands (CBS), the pension administrator APG and the Brightlands Smart Services Campus.

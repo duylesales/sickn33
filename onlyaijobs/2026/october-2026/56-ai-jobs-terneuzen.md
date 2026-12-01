@@ -151,6 +151,30 @@ Terneuzen lies in Zeeuws-Vlaanderen, south of the Western Scheldt. The **Western
 
 Several developments make Terneuzen and the canal zone more interesting for data professionals than in the past. The New Lock has increased port capacity, North Sea Port continues to integrate operations across the border, and industrial companies are investing in energy transition projects that require detailed modelling of energy, hydrogen and CO2 flows. At the same time, the region competes for technical talent with larger urban areas, which gives candidates who are willing to work here a strong position. For data scientists who want substantive industrial problems, influence on significant investment decisions and a less crowded labour market, the combination is hard to find elsewhere in the Netherlands.
 
+## Questions Worth Asking Before Joining
+
+Industrial employers around Terneuzen, from chemical plants to port companies and suppliers, differ in data maturity and working culture. The following questions help you assess a role.
+
+**How do I access process data?** Process control systems are often separated from office networks. Ask how data is extracted and how long access takes.
+
+**How much time will I spend on site?** Data work in the chemical industry often requires presence at the plant. Ask about safety training, protective equipment and site access.
+
+**Who uses the results?** Ask whether operators, engineers or management use the analyses and how decisions are made.
+
+**What is the role of the energy transition?** Many projects focus on reducing energy use and emissions. Ask which projects are planned and how they are funded.
+
+**How is the team organised?** Ask whether there is a central data team, perhaps abroad, or whether you will be part of a local engineering team.
+
+**What does living in the region involve?** Ask where colleagues live. Some live in Zeeland, others commute from Belgium, especially the Ghent area.
+
+**Is cross-border work involved?** North Sea Port spans the Netherlands and Belgium. Ask whether the role involves cooperation across the border.
+
+These questions help you understand whether the role offers the data access, support and stability you need.
+
+Industrial employers in the Canal Zone appreciate candidates who ask practical questions about safety, data access and operations, because it shows realistic expectations about working in a chemical environment.
+
+Taking the time to ask these questions also helps you compare offers between Dutch and Belgian employers in the wider Ghent and Terneuzen region, which many candidates consider together.
+
 ## Key Takeaways
 
 - Terneuzen combines large chemical and fertiliser production - including Dow Benelux and Yara Sluiskil - with North Sea Port, a cross-border port authority.

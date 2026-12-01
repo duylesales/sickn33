@@ -1,18 +1,18 @@
 ---
-Title: "Voorbij de gratis eerste plaatsing: hoe je denkt over een tweede of derde AI-vacature"
+Title: "Meerdere AI-vacatures plaatsen: hoe je verder denkt dan de gratis eerste plaatsing"
 Keywords: meerdere ai vacatures plaatsen, tweede vacature plaatsen, ai werving op volume, wervingsbudget ai, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data-rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Voorbij de gratis eerste plaatsing: hoe je denkt over een tweede of derde AI-vacature
+# Meerdere AI-vacatures plaatsen: hoe je verder denkt dan de gratis eerste plaatsing
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Voorbij de gratis eerste plaatsing: hoe je denkt over een tweede of derde AI-vacature",
+  "headline": "Meerdere AI-vacatures plaatsen: hoe je verder denkt dan de gratis eerste plaatsing",
   "description": "Een gratis eerste vacature beantwoordt één vraag goedkoop. Daarna volgt een andere vraag: wat gebeurt er als je voor meerdere rollen werft, of herhaaldelijk voor hetzelfde type rol.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

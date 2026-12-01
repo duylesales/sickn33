@@ -139,6 +139,28 @@ Each message is short, specific, easy to answer and shows that you've done your 
 
 Experienced professionals who mentor others tend to name the same qualities in mentees they enjoy helping: they come prepared, they ask focused questions, they follow up on advice, and they respect the mentor's time. None of these depend on experience level or background - which means every student can offer them from the very first conversation.
 
+## Peer Mentoring and Study Groups
+
+Mentoring does not always need to come from someone more senior. Peers at a similar stage can also help you learn and stay motivated.
+
+**Study groups.** Working through a course, book or project with a few others keeps you accountable and exposes you to different approaches.
+
+**Peer code reviews.** Reviewing each other's projects helps you learn to read code critically and give feedback.
+
+**Shared job search.** Exchanging tips about applications, interviews and companies helps everyone in the group.
+
+**Mutual introductions.** Peers can introduce each other to contacts in their networks.
+
+**Regular meetings.** A short meeting every two weeks keeps the group active.
+
+**Combine with senior mentors.** Peer groups work best alongside occasional advice from experienced professionals.
+
+Many students and early-career professionals find that peer support helps them through the difficult early stages of an AI career.
+
+Peer groups also make the job search less lonely. Sharing setbacks and small successes with people in the same situation helps you stay motivated during the months it can take to find a first AI role in the Netherlands.
+
+If you cannot find an existing group, start one. A short message in a course forum, a student association channel or a meetup group asking who wants to work through a project together is often enough to bring three or four motivated people together.
+
 ## Key Takeaways
 
 - Mentorship rarely starts with a formal request; it grows from small, specific questions and repeated, relevant contact.

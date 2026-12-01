@@ -1,18 +1,18 @@
 ---
-Title: "Hiring Internationally vs. Locally for AI Roles: A Trade-off Most Employers Don't Think Through"
+Title: "Hiring International AI Talent vs. Hiring Locally: A Trade-off Most Employers Don't Think Through"
 Keywords: hiring international ai talent, local vs international hiring netherlands, sponsor visa ai role, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Hiring Internationally vs. Locally for AI Roles: A Trade-off Most Employers Don't Think Through
+# Hiring International AI Talent vs. Hiring Locally: A Trade-off Most Employers Don't Think Through
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hiring Internationally vs. Locally for AI Roles: A Trade-off Most Employers Don't Think Through",
+  "headline": "Hiring International AI Talent vs. Hiring Locally: A Trade-off Most Employers Don't Think Through",
   "description": "Opening a search to international candidates widens the pool but adds real operational cost and time. A practical look at when that trade-off is worth it for a specific role.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

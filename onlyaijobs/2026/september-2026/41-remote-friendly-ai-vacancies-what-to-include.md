@@ -1,18 +1,18 @@
 ---
-Title: "Posting Remote-Friendly AI Vacancies: What to State Up Front to Save Time"
+Title: "How to Post a Remote Vacancy for an AI Role: What to State Up Front to Save Time"
 Keywords: post remote vacancy, hybrid work vacancy, remote ai team netherlands, writing a remote job ad, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Posting Remote-Friendly AI Vacancies: What to State Up Front to Save Time
+# How to Post a Remote Vacancy for an AI Role: What to State Up Front to Save Time
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Posting Remote-Friendly AI Vacancies: What to State Up Front to Save Time",
+  "headline": "How to Post a Remote Vacancy for an AI Role: What to State Up Front to Save Time",
   "description": "A vague remote-friendly job ad costs more screening time than it saves. What to state concretely to prevent mismatches, including the Dutch legal and tax context.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -149,6 +149,22 @@ Search engines and job platforms can only filter correctly if the work pattern i
 > **Documentation:** We record technical decisions in a shared wiki with decision documents.
 > **Data:** Work with customer data takes place exclusively in our secure cloud environment.
 > **Allowances:** Home-working allowance for days worked from home, full public transport reimbursement for office days, and a budget for your home workstation.
+
+## How Candidates Actually Read Remote Wording
+
+Employers write remote wording to keep options open. Candidates read the same wording as a signal, and the interpretations are often harsher than intended.
+
+**"Remote possible" or "flexible working"** is usually read as "mostly in the office, with some tolerance". Candidates who need a fixed home-working pattern often skip these postings entirely, because they have learnt that the flexibility disappears after the probation period.
+
+**"Hybrid" without a number** is read as "the manager decides". Experienced engineers will ask in the first call, which costs both sides time, or will assume the least favourable arrangement.
+
+**"Remote within the Netherlands"** is read correctly and positively, because it answers the tax and social security question that cross-border candidates otherwise have to raise.
+
+**"Two office days, Tuesday and Thursday"** is read as reliable. Concrete days signal that the arrangement is a team practice rather than an individual favour, which is what most candidates are really trying to find out.
+
+**A described collaboration pattern** - written design reviews, recorded demos, a shared on-call rota - is read as maturity. It tells candidates that remote work functions because it is organised, not because it is tolerated.
+
+The practical lesson is simple: whatever you leave vague, candidates will fill in with their worst previous experience.
 
 ## Key Takeaways
 

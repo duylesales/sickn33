@@ -143,6 +143,18 @@ Audit, tax and advisory firms work with large volumes of documents: contracts, f
 - **How is the data team positioned - central, embedded in business units, or both?** Positioning affects influence and career paths.
 - **What does the team do with generative AI, and under what confidentiality controls?** The answer reveals maturity and risk appetite.
 
+## A Portfolio Project That Speaks to Airline and Audit Employers
+
+Amstelveen's two largest data domains, aviation operations and audit analytics, both reward a specific kind of portfolio project: one that works with messy operational records and explains its findings to non-technical decision makers.
+
+**For aviation, model disruption, not averages.** Public flight schedule and delay data allows you to build a model that predicts knock-on delays through a day of operations. Focus on how a delay early in the morning propagates through aircraft and crew rotations, which is the problem operations teams actually care about.
+
+**For audit, analyse a full population.** Public financial or procurement datasets let you demonstrate full-population testing: identify duplicate payments, unusual timing, round amounts or suppliers that appear only once. Explain why each pattern might deserve follow-up and why many will turn out to be legitimate.
+
+**In both cases, write for the decision maker.** An operations controller or audit partner needs to know what to do differently, not which algorithm you chose. End each project with a one-page summary in plain language.
+
+These projects show both the technical skill and the communication habit that large professional employers screen for.
+
 ## Key Takeaways
 
 - Amstelveen hosts the headquarters of KLM, the Dutch head office of KPMG and Canon Europe, just south of Amsterdam.

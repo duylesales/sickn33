@@ -1,18 +1,18 @@
 ---
-Title: "Preparing for a Technical AI Interview: What Actually Gets Tested Beyond Algorithms"
+Title: "Technical Interview Prep for AI Jobs: What Actually Gets Tested Beyond Algorithms"
 Keywords: technical interview ai jobs, ml engineer interview prep, data science interview netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Preparing for a Technical AI Interview: What Actually Gets Tested Beyond Algorithms
+# Technical Interview Prep for AI Jobs: What Actually Gets Tested Beyond Algorithms
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Preparing for a Technical AI Interview: What Actually Gets Tested Beyond Algorithms",
+  "headline": "Technical Interview Prep for AI Jobs: What Actually Gets Tested Beyond Algorithms",
   "description": "Candidates often over-prepare for algorithmic puzzles and under-prepare for the judgment-based questions that actually decide most AI hiring outcomes.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

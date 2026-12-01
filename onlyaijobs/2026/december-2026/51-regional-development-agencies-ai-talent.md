@@ -1,18 +1,18 @@
 ---
-Title: "Regional Development Agencies and AI Talent: The Missing Link Between Funding and People"
+Title: "Regionale Ontwikkelingsmaatschappij (ROM) and AI Talent: The Missing Link Between Funding and People"
 Keywords: rom regionale ontwikkelingsmaatschappij, regional development agency netherlands, ai talent regional policy, innovation funding talent gap, brainport oost nl liof nom, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regional development agency, province or innovation organisation)
 Content Format: Policy Brief
 ---
 
-# Regional Development Agencies and AI Talent: The Missing Link Between Funding and People
+# Regionale Ontwikkelingsmaatschappij (ROM) and AI Talent: The Missing Link Between Funding and People
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Regional Development Agencies and AI Talent: The Missing Link Between Funding and People",
+  "headline": "Regionale Ontwikkelingsmaatschappij (ROM) and AI Talent: The Missing Link Between Funding and People",
   "description": "Dutch regional development organisations fund innovation projects that then fail to find staff. Treating talent visibility as infrastructure - not as a company's private problem - closes a gap nobody currently owns.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -132,6 +132,48 @@ Commuting tolerance in the Netherlands is real but bounded: many people will tra
 The practical implications are specific. An initiative based in the provincial capital may be irrelevant to companies an hour away. A traineeship requiring attendance at one location excludes participants from the far side of the province. A regional campaign aimed at returnees should name the towns people actually come from rather than the province, because identity attaches to places, not to administrative units.
 
 The fix is to map the region as candidates experience it: travel times, rail connections, housing costs and where the employers actually sit. Several Dutch regions that did this discovered that their real labour market extends across a provincial border - into Germany, into another province, into a neighbouring region's city - and that some of their coordination effort was being spent on the wrong geography entirely.
+
+## Example Programme Components
+
+Regional development agencies that want to address AI talent can combine several practical components. Not every region needs all of them, but together they illustrate what is possible.
+
+**Vacancy visibility.** Support companies in publishing AI and data vacancies on platforms where candidates search, including specialist job boards.
+
+**Shared traineeships.** Several SMEs share a trainee programme, giving graduates experience in different companies.
+
+**Internship matching.** Connect students from regional universities and universities of applied sciences with companies offering data projects.
+
+**Upskilling vouchers.** Co-fund training for existing employees in data and AI skills.
+
+**Talent events.** Organise company visits, hackathons and meetups that bring students, job seekers and employers together.
+
+**Advisory services.** Help SMEs assess whether they are ready for a first data hire and what profile they need.
+
+## Partnering With Education and Job Platforms
+
+Development agencies rarely need to build everything themselves. Partnerships extend their reach.
+
+**Education institutions.** Universities, universities of applied sciences and MBO schools can provide students, projects and training programmes.
+
+**Job platforms.** Specialist job boards make regional vacancies visible to candidates who are actively searching.
+
+**Industry associations.** Associations know company needs and can mobilise members.
+
+**Municipalities and provinces.** Public partners can align talent work with housing, mobility and economic policy.
+
+**Clear agreements.** Define roles, budgets and indicators for each partner.
+
+## A Realistic First Year for a Development Agency
+
+Development agencies that start working on AI talent often try to do too much at once. A focused first year produces better results.
+
+**Months one to three: listen.** Interview a sample of companies about their data plans, hiring difficulties and training needs.
+
+**Months four to six: choose two actions.** For example, making vacancies visible and setting up internship matching with a regional school.
+
+**Months seven to nine: run them.** Support a small group of companies closely and record what happens.
+
+**Months ten to twelve: evaluate and decide.** Measure the results, share them openly and decide what to scale up.
 
 ## Key Takeaways
 

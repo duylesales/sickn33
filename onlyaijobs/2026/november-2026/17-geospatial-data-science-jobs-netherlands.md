@@ -161,6 +161,20 @@ The Netherlands makes it easy to build a strong geospatial portfolio. Using PDOK
 - **What is the balance between GIS work and data science or software engineering?**
 - **How is location data involving individuals handled?**
 
+## Tools of the Geospatial Trade
+
+Geospatial vacancies in the Netherlands mention a recognisable set of tools. Familiarity with them shortens the learning curve in a new role considerably.
+
+**Desktop GIS.** QGIS, the open-source desktop GIS, is widely used in Dutch government and consultancy. ArcGIS remains common in some organisations. Being able to inspect and edit data visually is essential even for programmers.
+
+**Spatial databases.** PostGIS, the spatial extension for PostgreSQL, is a standard for storing and querying large geospatial datasets.
+
+**Python libraries.** GeoPandas, Shapely, Rasterio and the underlying GDAL library cover most vector and raster processing tasks.
+
+**Coordinate reference systems.** Dutch data frequently uses the national RD New system (EPSG:28992) rather than global latitude and longitude. Mistakes in coordinate systems are among the most common errors in geospatial projects, and interviewers often ask about them.
+
+**Web services and standards.** Many Dutch datasets are available through standard web services, so knowing how to consume them programmatically saves a lot of manual downloading.
+
 ## Key Takeaways
 
 - Geospatial data is central to Dutch water management, spatial planning, energy transition, climate adaptation and agriculture.

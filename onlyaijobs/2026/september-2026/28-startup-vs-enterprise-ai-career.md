@@ -1,18 +1,18 @@
 ---
-Title: "Startup or Enterprise: What Really Changes in Your Day-to-Day AI Work"
+Title: "AI Career at a Startup or an Enterprise: What Really Changes in Your Day-to-Day AI Work"
 Keywords: ai career startup, ai work enterprise, scale-up ai team, machine learning engineer career netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Startup or Enterprise: What Really Changes in Your Day-to-Day AI Work
+# AI Career at a Startup or an Enterprise: What Really Changes in Your Day-to-Day AI Work
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Startup or Enterprise: What Really Changes in Your Day-to-Day AI Work",
+  "headline": "AI Career at a Startup or an Enterprise: What Really Changes in Your Day-to-Day AI Work",
   "description": "The choice between an AI job at a startup and at a large company is often romanticised. What concretely changes in your working day is less romantic and far more useful to know.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

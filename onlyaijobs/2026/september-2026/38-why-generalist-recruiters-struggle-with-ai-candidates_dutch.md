@@ -1,18 +1,18 @@
 ---
-Title: "Waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt"
+Title: "AI-talent werven: waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt"
 Keywords: ai talent werven, ml kandidaten beoordelen, technisch recruiter ai, data scientist werven nederland, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data-rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt
+# AI-talent werven: waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt",
+  "headline": "AI-talent werven: waarom generalistische recruiters moeite hebben met het beoordelen van AI-kandidaten, en wat wel werkt",
   "description": "Trefwoordscreening mist bij AI-rollen precies wat een sterke aanstelling van een zwakke onderscheidt. Een praktisch raamwerk dat ook een niet-technische recruiter kan gebruiken.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

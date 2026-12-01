@@ -1,18 +1,18 @@
 ---
-Title: "Skills-Based Hiring for AI Roles: When the Degree Requirement Costs You Candidates"
+Title: "Skills-Based Hiring in the Netherlands for AI Roles: When the Degree Requirement Costs You Candidates"
 Keywords: skills based hiring netherlands, diploma requirement vacancy, wo hbo eis vacature, widening candidate pool ai roles, assessing ai candidates without degree, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Skills-Based Hiring for AI Roles: When the Degree Requirement Costs You Candidates
+# Skills-Based Hiring in the Netherlands for AI Roles: When the Degree Requirement Costs You Candidates
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Skills-Based Hiring for AI Roles: When the Degree Requirement Costs You Candidates",
+  "headline": "Skills-Based Hiring in the Netherlands for AI Roles: When the Degree Requirement Costs You Candidates",
   "description": "A university degree requirement filters out capable people in a market that cannot fill its vacancies - but removing it only works if you replace it with a defensible way of assessing capability.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -147,6 +147,46 @@ Structured interviews - the same questions for every candidate, scored against d
 Years of experience, by contrast, is a weak predictor once past a threshold, and educational attainment predicts less than most hiring managers assume - particularly for roles whose daily work is engineering rather than research.
 
 The practical implication for a Dutch employer is not to abandon judgement but to structure it. Most hiring processes in this market are unstructured conversations plus a degree filter, which is close to the least predictive combination available. Adding a rubric and a work sample costs little and improves outcomes measurably - and it is also the change that makes dropping a degree requirement safe rather than reckless.
+
+## Rewriting Requirements as Evidence
+
+Replacing a degree requirement starts with rewriting the vacancy. Each requirement should describe evidence a candidate can show.
+
+**From "Master's degree in computer science" to concrete abilities.** For example: "experience building and evaluating predictive models on real data, shown through work experience, projects or education".
+
+**Be specific about level.** Describe what a candidate should have done, not how long they studied.
+
+**Offer multiple routes.** State that relevant experience, a degree or demonstrable projects are all valid ways to meet a requirement.
+
+**Remove unnecessary filters.** Requirements that do not predict performance discourage good candidates.
+
+**Check consistency.** Make sure the selection process actually assesses the evidence you ask for.
+
+## Training Interviewers for Skills-Based Assessment
+
+Skills-based hiring only works if interviewers assess skills consistently.
+
+**Agree on criteria.** Define what good, adequate and weak answers look like before interviews start.
+
+**Use structured questions.** The same questions for every candidate make comparison fairer.
+
+**Separate evidence from background.** Train interviewers to focus on what candidates did, not where they studied.
+
+**Calibrate regularly.** Compare scores across interviewers and discuss differences.
+
+## Telling Candidates That the Route Does Not Matter
+
+Removing a degree requirement only widens the pool if candidates notice the change. Many people without a formal degree have learnt to skip vacancies that look academic, even when they would be strong hires.
+
+**Say it explicitly in the vacancy.** A sentence such as "we assess what you can do, not where you learnt it" signals openness more clearly than simply leaving the degree line out.
+
+**Show examples.** Mention that current team members came through different routes, such as vocational education, a career switch or self-study, if that is true.
+
+**Explain the assessment.** Candidates are more likely to apply when they know they will be judged on a work sample or a structured conversation rather than on their CV alone.
+
+**Reach different channels.** Share vacancies with bootcamps, vocational schools, career-switch communities and specialist job boards, not only university career services.
+
+**Track the results.** Record how many applicants and hires come through non-degree routes, so you can see whether the change works.
 
 ## Key Takeaways
 

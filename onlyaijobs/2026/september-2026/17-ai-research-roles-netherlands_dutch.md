@@ -1,18 +1,18 @@
 ---
-Title: "AI-onderzoeksrollen in Nederland: een kleine, stille markt die niet adverteert zoals de rest"
+Title: "AI-onderzoek vacatures in Nederland: een kleine, stille markt die niet adverteert zoals de rest"
 Keywords: ai onderzoek vacatures nederland, ai onderzoeker vacature, research scientist ai, promotieplek ai nederland, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# AI-onderzoeksrollen in Nederland: een kleine, stille markt die niet adverteert zoals de rest
+# AI-onderzoek vacatures in Nederland: een kleine, stille markt die niet adverteert zoals de rest
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-onderzoeksrollen in Nederland: een kleine, stille markt die niet adverteert zoals de rest",
+  "headline": "AI-onderzoek vacatures in Nederland: een kleine, stille markt die niet adverteert zoals de rest",
   "description": "Onderzoeksrollen zijn de kleinste categorie op vrijwel elke Nederlandse AI-vacaturebank, en die schaarste wordt makkelijk gelezen als afwezigheid. Een analyse van waarom het wervingsmodel hier anders werkt.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

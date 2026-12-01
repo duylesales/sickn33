@@ -1,18 +1,18 @@
 ---
-Title: "Wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace"
+Title: "Regionale ontwikkeling en AI: wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace"
 Keywords: regionale ontwikkeling ai, tweezijdige marketplace vacatures, brainport model, regionale samenwerking werkgevers, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regionale overheid, techhub of brancheorganisatie)
 Content Format: Policy Brief
 ---
 
-# Wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace
+# Regionale ontwikkeling en AI: wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace",
+  "headline": "Regionale ontwikkeling en AI: wat regionale organisaties kunnen leren van een tweezijdige AI-marketplace",
   "description": "Een marketplace die werkgevers en werkzoekenden verbindt, moet allebei tegelijk bedienen om te werken - een dynamiek die ook relevant is voor regionale economische ontwikkeling.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -159,6 +159,22 @@ Cloud adoption has been slower here than in commercial sectors, for a mixture of
 
 The practical consequence for a newcomer is that command-line fluency, job scheduling, and an instinct for what a computation will cost in wall-clock time and storage are daily skills rather than occasional ones. Candidates who can demonstrate that they reduced a pipeline's runtime or footprint materially will find that it lands better in interviews than a description of a model's architecture.
 
+## Workflow Tools and Reproducibility
+
+Bioinformatics work depends on long pipelines with many steps, tools and versions. Workflow management and reproducibility are therefore core skills.
+
+**Workflow managers.** Snakemake and Nextflow are widely used to define pipelines that can run on a laptop, a cluster or the cloud. Experience with at least one is a common requirement.
+
+**Containers and environments.** Docker, Apptainer and Conda environments make sure analyses run with the same software versions everywhere.
+
+**Version control for code and data.** Git for code, combined with clear documentation of data versions and parameters, allows others to reproduce results.
+
+**Community standards.** Shared pipelines and best practices from the bioinformatics community reduce duplicated work and improve quality.
+
+**Documentation.** Clear descriptions of inputs, outputs and assumptions help collaborators and reviewers.
+
+Candidates who can show reproducible pipelines in a portfolio demonstrate exactly the discipline research and clinical employers value.
+
 ## Key Takeaways
 
 - The Netherlands has a deep bioinformatics market across university medical centres, research institutes, universities and life sciences industry.

@@ -139,6 +139,26 @@ Bergen op Zoom has a railway station on the line between Roosendaal and Vlissing
 
 Experience in plastics and chemical process data is valued across the Netherlands' and Belgium's large chemical clusters, including Rotterdam, Antwerp, Terneuzen, Moerdijk, Sittard-Geleen and Delfzijl. Materials informatics skills also transfer to battery materials, coatings, pharmaceuticals and advanced manufacturing. As the chemical industry invests in circular and low-carbon production, professionals who can combine chemistry, process knowledge and data science will be increasingly sought after.
 
+## Working Safely and Effectively on a Chemical Site
+
+Data professionals at chemical companies often spend time on site, not only behind a desk. Knowing what to expect helps you work effectively and safely.
+
+**Safety training comes first.** Chemical sites require safety introductions before you can enter production areas. Contractors and employees often need a recognised safety certificate, such as VCA, depending on their role and the site's requirements.
+
+**Permits govern access to equipment.** Installing a sensor or connecting to equipment usually requires a work permit and coordination with operations.
+
+**Personal protective equipment is mandatory.** Helmets, safety glasses, protective clothing and sometimes gas detectors are standard in production areas.
+
+**Change management is strict.** Any change to a process or control system, including software changes, goes through a formal management of change procedure. This takes time but protects people and equipment.
+
+**IT and OT are separated.** Process control systems are usually isolated from office networks for security reasons. Getting data out of them may require dedicated infrastructure and security approval.
+
+**Build relationships on site.** Spending time with operators, maintenance staff and process engineers builds trust and gives you context you will not find in the data.
+
+**Respect the safety culture.** Stop work if something feels unsafe and report incidents. Safety culture is taken seriously and applies to everyone, including data professionals.
+
+Candidates who understand these realities adapt faster and are trusted sooner on industrial sites.
+
 ## Key Takeaways
 
 - Bergen op Zoom hosts a large SABIC site for engineering thermoplastics, originally established by General Electric in the early 1970s.

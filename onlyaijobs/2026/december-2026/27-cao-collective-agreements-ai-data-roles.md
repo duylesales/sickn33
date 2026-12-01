@@ -1,18 +1,18 @@
 ---
-Title: "Collective Labour Agreements and AI Jobs: Why Your CAO Decides More Than Your Manager Does"
+Title: "CAO Rules for AI and Data Jobs in the Netherlands: Why Your Collective Agreement Decides More Than Your Manager"
 Keywords: cao ai data jobs netherlands, collective labour agreement it, salary scales netherlands, cao rijk universiteiten umc, employment terms netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Collective Labour Agreements and AI Jobs: Why Your CAO Decides More Than Your Manager Does
+# CAO Rules for AI and Data Jobs in the Netherlands: Why Your Collective Agreement Decides More Than Your Manager
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Collective Labour Agreements and AI Jobs: Why Your CAO Decides More Than Your Manager Does",
+  "headline": "CAO Rules for AI and Data Jobs in the Netherlands: Why Your Collective Agreement Decides More Than Your Manager",
   "description": "Whether a Dutch employer falls under a collective labour agreement determines your salary scale, leave, pension and negotiating room - and most technology companies fall under none at all.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -153,6 +153,18 @@ Reading these sections is the single most efficient preparation available before
 - Does a works council exist, and has it been involved in systems this team builds?
 
 These questions are entirely normal in the Dutch context and a recruiter in a covered organisation will answer them without hesitation. If they cannot, ask to speak to someone in HR before you accept - the grading decision is far harder to change afterwards than before.
+
+## When No CAO Applies
+
+Many technology companies and startups have no collective labour agreement. In that case your employment terms are set by your individual contract, company regulations and Dutch law.
+
+**Statutory minimums still apply.** Minimum wage, minimum holiday entitlement, holiday allowance and protection against dismissal apply regardless of a CAO.
+
+**Company handbooks matter.** Policies on bonuses, pensions and leave are often described in an employee handbook. Ask for it before signing.
+
+**Salary structures may be informal.** Without published scales, ask how salaries are set and reviewed.
+
+**Pension is not always provided.** Check whether a pension scheme exists and how much the employer contributes.
 
 ## Key Takeaways
 

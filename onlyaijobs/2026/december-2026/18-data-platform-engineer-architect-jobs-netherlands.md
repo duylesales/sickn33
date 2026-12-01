@@ -151,6 +151,24 @@ There is a practical craft to this work that rarely appears in job descriptions 
 
 Engineers who internalise these habits become the people organisations promote, because they solve the social problem of data work and not only the technical one.
 
+## Cost Management as a Platform Skill
+
+Cloud data platforms make it easy to scale, and just as easy to overspend. Cost management has become a core part of the platform engineer's role, and interviewers increasingly ask about it.
+
+**Know where the money goes.** Storage, compute for transformations, interactive queries, machine learning workloads and data transfer each have different cost profiles. Platform engineers should be able to break down spending by team, workload and environment.
+
+**Design for cost from the start.** Partitioning, incremental processing, sensible retention periods and choosing the right storage tier reduce costs without affecting users.
+
+**Make costs visible to users.** Teams that see what their queries and pipelines cost tend to use resources more carefully. Dashboards and tagging help.
+
+**Set guardrails.** Budgets, alerts and limits on compute size prevent surprises, such as an experiment that runs over a weekend.
+
+**Balance cost against value.** The cheapest platform is not always the best. Explain trade-offs in terms of business value, for example faster reporting or more reliable models.
+
+**Watch AI workloads in particular.** Training models, running large language models and storing embeddings can increase costs quickly. Platform teams increasingly need policies specifically for these workloads.
+
+Candidates who can discuss cost management concretely show that they understand platforms as a business service, not just a technical system.
+
 ## Key Takeaways
 
 - Platform, engineering, analytics engineering and architecture roles are the steadiest part of the Dutch data market.

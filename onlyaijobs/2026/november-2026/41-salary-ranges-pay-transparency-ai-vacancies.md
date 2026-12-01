@@ -1,18 +1,18 @@
 ---
-Title: "Publishing Salary Ranges for AI Vacancies Under the EU Pay Transparency Directive: A Practical Guide for Dutch Employers"
+Title: "The Pay Transparency Directive for Employers in the Netherlands: Publishing Salary Ranges for AI Vacancies"
 Keywords: pay transparency directive employer netherlands, salary range ai vacancy, loontransparantie werkgever, gender neutral job evaluation, ai salary structure, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Publishing Salary Ranges for AI Vacancies Under the EU Pay Transparency Directive: A Practical Guide for Dutch Employers
+# The Pay Transparency Directive for Employers in the Netherlands: Publishing Salary Ranges for AI Vacancies
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Publishing Salary Ranges for AI Vacancies Under the EU Pay Transparency Directive: A Practical Guide for Dutch Employers",
+  "headline": "The Pay Transparency Directive for Employers in the Netherlands: Publishing Salary Ranges for AI Vacancies",
   "description": "The EU Pay Transparency Directive requires employers to give candidates pay information before interviews and to use objective, gender-neutral pay criteria. A practical guide for Dutch employers setting and publishing salary ranges for AI, machine learning and data roles.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -151,6 +151,18 @@ The insurer reviews the role definitions, adjusts the range and creates a plan t
 ## What Candidates Will Notice
 
 Transparent salary ranges influence who applies. Experienced AI professionals often receive many recruiter messages, and a vacancy with a clear, competitive range stands out. Candidates who might not have negotiated assertively - including many underrepresented groups in technology - are more likely to apply when pay is clear. For smaller employers competing with large technology companies, transparency about the total package, including development opportunities, flexibility and meaningful work, can offset lower base salaries.
+
+## Pay Compression Between New Hires and Existing Staff
+
+Publishing salary ranges often reveals an uncomfortable fact: new hires in AI roles may be offered more than colleagues who have been in the organisation for years. This is known as pay compression, and the Pay Transparency Directive makes it harder to ignore.
+
+**Why it happens.** Salaries for AI and data roles have risen quickly in the market, while internal salaries move slowly through annual increases. New hires are paid at market rate; existing staff are not.
+
+**Why it matters now.** Employees will be able to request information about average pay levels for comparable work. Large unexplained differences between new hires and existing staff may need to be justified with objective criteria.
+
+**What employers can do.** Review existing salaries before publishing ranges. Where gaps cannot be justified by experience or performance, plan corrections over time. Communicate openly that the organisation is aligning pay with the new ranges.
+
+**Budget for it.** Correcting compression has a cost, but losing experienced AI staff who discover the gap is usually more expensive.
 
 ## Key Takeaways
 

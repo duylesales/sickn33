@@ -1,18 +1,18 @@
 ---
-Title: "Regio Deals and Provincial Digitalisation Programmes: Turning Budgets Into Jobs People Can Find"
+Title: "The Regio Deal and Provincial Digitalisering Programmes: Turning Budgets Into AI Jobs People Can Find"
 Keywords: regio deal digitalisering, provinciale digitaliseringsagenda, regional funding ai skills, brede welvaart arbeidsmarkt, mkb digitalisering regio, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Province, municipality or regional programme manager)
 Content Format: Policy Brief
 ---
 
-# Regio Deals and Provincial Digitalisation Programmes: Turning Budgets Into Jobs People Can Find
+# The Regio Deal and Provincial Digitalisering Programmes: Turning Budgets Into AI Jobs People Can Find
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Regio Deals and Provincial Digitalisation Programmes: Turning Budgets Into Jobs People Can Find",
+  "headline": "The Regio Deal and Provincial Digitalisering Programmes: Turning Budgets Into AI Jobs People Can Find",
   "description": "Dutch regional funding instruments invest heavily in digitalisation and broad prosperity, yet rarely connect those budgets to the specific question of whether the resulting jobs are visible to candidates.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -138,6 +138,54 @@ Three approaches make this tractable.
 **Report intermediate outcomes honestly.** A traineeship that placed twelve people, of whom nine received permanent offers, is a result worth reporting even before regional statistics move. Overclaiming a causal effect on provincial employment figures is what damages credibility, not modest reporting.
 
 The broader point is that these programmes are usually evaluated against what is easy to count. Programme managers who choose better indicators at the design stage, rather than at the evaluation stage, get credit for the work that actually mattered.
+
+## Including Talent Indicators in Programme Design
+
+Many regional programmes measure investment and projects, but not whether they help people find jobs. Adding talent indicators from the start makes programmes more useful.
+
+**Define indicators early.** For example: number of AI and data vacancies created, number of internships, number of graduates hired regionally and number of employees trained.
+
+**Collect data from participants.** Ask companies and institutions to report on hires and training as part of funding conditions.
+
+**Use labour market data.** Vacancy data and graduate destination surveys show trends beyond the programme itself.
+
+**Report regularly.** Include talent indicators in progress reports, not only at the end.
+
+**Use the results.** Adjust the programme if talent indicators lag behind.
+
+**Keep it simple.** A small set of meaningful indicators is better than a long list nobody uses.
+
+Talent indicators make the link between digital investment and regional employment visible, which strengthens the case for future funding.
+
+## Involving SMEs, Not Only Large Employers
+
+Regional programmes often work most closely with large companies and knowledge institutions. SMEs, which employ many people, are easier to overlook.
+
+**Lower the threshold.** Simple application procedures and small project budgets make participation possible for SMEs.
+
+**Offer practical support.** SMEs often need help defining projects, finding data and writing vacancies.
+
+**Use intermediaries.** Industry associations and regional development agencies can reach SMEs more easily than provinces.
+
+**Share results.** Case studies from SMEs that succeeded encourage others.
+
+**Connect SMEs with talent.** Internships, traineeships and visible vacancies help SMEs attract their first data professionals.
+
+Including SMEs spreads the benefits of digitalisation programmes across the regional economy.
+
+## A Simple Monitoring Dashboard for Programme Owners
+
+Programme owners often receive long progress reports that say little about talent. A simple dashboard can keep attention on the outcomes that matter.
+
+**Vacancies.** The number of AI and data vacancies published by participating companies, and how many were filled.
+
+**Internships and traineeships.** The number of students and trainees placed, and how many stayed in the region afterwards.
+
+**Training.** The number of employees who completed data or AI training through the programme.
+
+**Hires.** The number of new data professionals hired by participating companies, split by local and external candidates.
+
+**Trends.** Changes compared with the previous period.
 
 ## Key Takeaways
 

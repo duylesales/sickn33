@@ -167,6 +167,18 @@ Industrial and medical devices are sold with support commitments that outlast mo
 
 The result is an engineering culture that values conservatism and traceability over novelty. Candidates who find that constraining should think carefully; those who find it reassuring will discover a field where craftsmanship is still rewarded.
 
+## Tools and Frameworks in Edge AI
+
+Edge AI vacancies list a recognisable set of tools. Familiarity with them shows that you understand deployment under constraints.
+
+**Model conversion and runtimes.** Frameworks such as TensorFlow Lite, ONNX Runtime and vendor-specific toolchains convert trained models into forms that run efficiently on devices.
+
+**Quantisation and pruning.** Reducing precision and removing unnecessary parts of a model are standard techniques for meeting memory and latency limits.
+
+**Embedded platforms.** Experience with embedded Linux, microcontrollers and real-time operating systems is valued, as is familiarity with hardware accelerators.
+
+**Profiling tools.** Measuring latency, memory and energy use on the actual device is essential. Results on a laptop rarely predict performance on the target hardware.
+
 ## Key Takeaways
 
 - Edge AI means inference on-device, driven by latency, connectivity, cost, privacy and power constraints.

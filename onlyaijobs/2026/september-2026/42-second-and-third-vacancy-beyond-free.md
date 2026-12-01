@@ -1,18 +1,18 @@
 ---
-Title: "Beyond the Free First Listing: How to Think About Posting a Second or Third AI Vacancy"
+Title: "How to Post Multiple AI Vacancies: Thinking Beyond the Free First Listing"
 Keywords: post multiple ai vacancies, second job posting, hiring at volume ai, ai recruitment budget, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Beyond the Free First Listing: How to Think About Posting a Second or Third AI Vacancy
+# How to Post Multiple AI Vacancies: Thinking Beyond the Free First Listing
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Beyond the Free First Listing: How to Think About Posting a Second or Third AI Vacancy",
+  "headline": "How to Post Multiple AI Vacancies: Thinking Beyond the Free First Listing",
   "description": "A first free vacancy is a low-risk way to test whether a specialist audience improves your applications. Here's how to think about what comes next once it works.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -135,6 +135,20 @@ For international career switchers, the credential question is not only about em
 5. **Choose employers that screen for applied skill**: consultancies, retailers, logistics companies and mid-sized firms often do; research groups and some enterprise data science teams often do not.
 6. **Apply within the momentum window** described above, and keep adding one small piece of visible work every month.
 
+## What to Check Before Paying for a Bootcamp
+
+If you decide a bootcamp is the right step, the quality range between programmes is wide, and most of the differences are visible before you pay.
+
+**Ask what graduates actually built.** Request links to final projects from a recent cohort. If every project uses the same tutorial dataset, the programme teaches tools rather than judgment, and employers will recognise it immediately.
+
+**Ask how outcomes are measured.** "Most graduates find a job" means little without a definition. Ask what share found a role involving data or machine learning, within what period, and whether people who dropped out are counted. A programme that cannot or will not answer is telling you something.
+
+**Check who teaches.** Instructors who currently work with models in production teach different things from instructors who only teach. Both can be good, but you should know which one you are getting.
+
+**Read the payment and refund terms.** Income-share agreements, deposits and cancellation clauses vary considerably. Understand what you owe if you stop halfway or if the job does not materialise.
+
+**Check recognition where it matters to you.** For most private employers it will not, but if you are aiming at public sector roles or an immigration route, confirm in advance whether the certificate is recognised for that purpose.
+
 ## Key Takeaways
 
 - The Dutch system offers WO, HBO, part-time, accredited switch programmes, private bootcamps and peer-learning schools - not just "bootcamp or degree".

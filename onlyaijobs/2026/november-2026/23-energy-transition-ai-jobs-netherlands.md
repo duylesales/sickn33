@@ -147,6 +147,20 @@ Energy companies actively recruit data professionals from finance, logistics and
 - **How does the team work with grid engineers and operators?** Collaboration determines impact.
 - **Which parts of the work count as critical infrastructure, and what does that mean for security?** This affects tooling and data access.
 
+## Forecasting Pitfalls in Energy Data
+
+Many energy AI roles involve forecasting load, generation or prices. The domain has some pitfalls that general forecasting experience does not prepare you for.
+
+**Weather forecasts are inputs, and they are uncertain.** Solar and wind generation depend on weather predictions that have their own errors. Training on observed weather and deploying on forecasted weather produces models that look better in testing than they perform in practice.
+
+**Structural change is constant.** Solar panels, heat pumps, electric vehicles and batteries change consumption patterns year by year. Historical data from a few years ago may describe a different grid.
+
+**Holidays and special days behave differently.** Public holidays, school vacations and large events shift demand in ways that standard seasonal models miss.
+
+**Point forecasts are not enough.** Grid operators and traders need to know the range of likely outcomes, not just the most likely value. Probabilistic forecasting and proper evaluation of uncertainty are increasingly expected.
+
+Discussing these points in an interview shows that you understand energy forecasting as a domain, not just as a time series exercise.
+
 ## Key Takeaways
 
 - Grid congestion and electrification make the Dutch energy transition one of the most data-intensive challenges in the country.

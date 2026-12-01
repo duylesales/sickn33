@@ -160,6 +160,30 @@ A digital skills programme that visibly connects participants to concrete local 
 
 Digital skills programmes often reach residents who face additional barriers to work: limited basic skills, language barriers, health limitations or long periods outside the labour market. For them, a list of data vacancies can feel distant or even discouraging if it is presented without context. Course leaders can prevent that by presenting vacancies as possible destinations over time, showing intermediate steps such as volunteer roles, work placements or further courses, and making clear that each step counts. The goal is to make the connection between learning and work visible for every participant, at whatever distance from the labour market they currently are - not only for those already close to a data role.
 
+## Partnering With Libraries and Community Organisations
+
+Municipal digital skills programmes are often delivered with libraries, community centres and adult education providers. These partners are well placed to connect participants with next steps towards data and AI work.
+
+**Libraries as entry points.** Many public libraries offer digital skills courses and help with digital government services. They reach people who might not visit an employment office.
+
+**Community centres.** Local organisations know their residents and can encourage participation.
+
+**Adult education providers.** They can offer follow-up courses for participants who want to go further.
+
+**Shared information.** Partners can share overviews of local vacancies, training options and employer events.
+
+**Referral routes.** Agree how participants can be referred to more advanced training or job support.
+
+**Training for staff.** Library and community staff benefit from basic information about data careers, so they can answer questions.
+
+**Clear roles.** Define what each partner does and how results are shared.
+
+Partnerships ensure that digital skills programmes lead to real opportunities, not only certificates.
+
+For municipalities, these partnerships also make programmes more efficient. Existing organisations already have trusted relationships with residents, so the municipality can focus its own effort on coordination, funding and connecting participants with local employers.
+
+Municipalities that review these partnerships each year, together with libraries, community organisations and employers, can adjust the programme to changes in the local labour market and make sure that participants continue to find realistic next steps after completing a course.
+
 ## Key Takeaways
 
 - Digital skills programmes often lack a concrete next step linking new skills to local jobs.

@@ -1,18 +1,18 @@
 ---
-Title: "Looking for an AI Internship or First Job in Noord-Brabant: Why Closer to Home Is Often Better"
+Title: "AI Internship or First Job in Noord-Brabant, Netherlands: Why Closer to Home Is Often Better"
 Keywords: ai internship netherlands, machine learning internship, ai graduation internship, data science internship, ai traineeship, junior data scientist jobs, ai jobs brabant
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# Looking for an AI Internship or First Job in Noord-Brabant: Why Closer to Home Is Often Better
+# AI Internship or First Job in Noord-Brabant, Netherlands: Why Closer to Home Is Often Better
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Looking for an AI Internship or First Job in Noord-Brabant: Why Closer to Home Is Often Better",
+  "headline": "AI Internship or First Job in Noord-Brabant, Netherlands: Why Closer to Home Is Often Better",
   "description": "Many students and graduates in Noord-Brabant automatically look for their first AI or data internship in the Randstad. An analysis of why that assumption is often wrong, and how to find opportunities closer to home.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

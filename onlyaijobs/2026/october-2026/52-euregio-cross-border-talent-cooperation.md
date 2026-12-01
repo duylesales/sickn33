@@ -158,6 +158,30 @@ Cross-border pilots often depend on support from Euregio boards, provinces or In
 
 Reporting the barriers is as valuable as reporting successes: it shows cooperation bodies where further work on rules or information is needed, and it builds a stronger case for follow-up funding.
 
+## Language and Culture in Cross-Border Teams
+
+Cross-border cooperation involves more than legal and administrative questions. Language and work culture affect whether candidates and employers succeed together.
+
+**Language requirements.** Many technical teams use English, but daily communication, customer contact and administration may require Dutch, German or French. State language requirements clearly in vacancies.
+
+**Different working styles.** Dutch, German and Belgian workplaces differ in hierarchy, decision-making and communication. Awareness of these differences prevents misunderstandings.
+
+**Language courses.** Employers can support new staff with language courses, which also improves integration in the team.
+
+**Practical information.** Candidates need information on commuting, tax, social security and healthcare across borders.
+
+**Mentoring.** Pairing new cross-border employees with colleagues who have similar experience helps them settle.
+
+**Mutual recognition of qualifications.** Explain how foreign diplomas and certificates are evaluated.
+
+Addressing language and culture openly makes cross-border recruitment more successful.
+
+Cross-border teams that address these points early tend to retain staff longer, because new employees feel welcome and understand what is expected of them.
+
+Euregio organisations can support this by collecting practical information, language resources and examples of good practice, and sharing them with employers on both sides of the border.
+
+Starting with practical steps, such as clear language requirements in vacancies and a short welcome guide for cross-border employees, often has more effect than large campaigns. These steps are cheap, quick to implement and immediately useful for both candidates and employers, and they show candidates that the employer has thought about their situation.
+
 ## Key Takeaways
 
 - Dutch border regions belong to named Euregios - EUREGIO, Ems Dollart Region, Euregio Rhine-Waal, Euregio Meuse-Rhine and Euregio Scheldemond - with decades of cooperation.

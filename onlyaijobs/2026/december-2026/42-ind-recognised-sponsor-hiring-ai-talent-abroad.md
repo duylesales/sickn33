@@ -1,18 +1,18 @@
 ---
-Title: "Hiring AI Talent From Outside the EU: Becoming a Sponsor and Making It Work"
+Title: "Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor"
 Keywords: ind erkend referent worden, highly skilled migrant hiring netherlands, sponsor ai talent abroad, relocating international hires, work permit data scientist netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or director at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Hiring AI Talent From Outside the EU: Becoming a Sponsor and Making It Work
+# Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hiring AI Talent From Outside the EU: Becoming a Sponsor and Making It Work",
+  "headline": "Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor",
   "description": "Recognised sponsor status opens a far larger candidate pool for Dutch employers, but it comes with salary thresholds, record-keeping duties and a practical obligation to help people actually settle.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -148,6 +148,24 @@ The second is career visibility. International employees sometimes find that pro
 The third is practical accommodation: flexibility for longer trips home, awareness that public holidays differ, and understanding that someone whose family is abroad has different constraints during a crisis.
 
 None of this is expensive. All of it is visible to candidates, who talk to each other - and in the specialised corners of the Dutch AI market, an employer's reputation among international professionals is established quickly and changed slowly.
+
+## Obligations That Continue After the Hire
+
+Recognised sponsor status brings obligations that continue throughout the employment of an international employee.
+
+**Duty to inform.** Sponsors must report relevant changes to the IND within the deadlines it sets, for example when employment ends or when the employee no longer meets the conditions of the residence permit.
+
+**Duty to keep records.** Sponsors must keep administration about the employee and the permit for a set period and be able to provide it if the IND requests it.
+
+**Salary requirements.** The salary must continue to meet the applicable threshold. Changes such as reduced hours or a pay cut can affect the permit.
+
+**Duty of care.** Sponsors are expected to select and recruit international employees carefully and inform them about relevant rules.
+
+**Consequences of non-compliance.** Failure to meet obligations can result in fines or loss of recognised sponsor status, which affects all international employees.
+
+Assign clear responsibility within HR for these obligations, and build reminders into your HR systems.
+
+Building these obligations into standard HR processes, such as onboarding checklists and exit procedures, makes compliance routine rather than dependent on one person remembering. It also reassures international hires that their residence status is being handled carefully, which supports retention.
 
 ## Key Takeaways
 

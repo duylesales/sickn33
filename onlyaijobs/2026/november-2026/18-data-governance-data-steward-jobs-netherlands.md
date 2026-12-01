@@ -165,6 +165,20 @@ Data governance careers can progress from data steward to data governance lead, 
 - **How does governance support AI projects in practice?**
 - **Who are the data owners, and how engaged are they?**
 
+## Measuring Whether Data Governance Is Working
+
+Data governance programmes are easy to start and hard to evaluate. Candidates who can explain how they would measure progress stand out, because many organisations struggle with exactly that question.
+
+**Coverage of ownership.** What share of critical datasets has a named owner and steward? This is a simple indicator, but it shows whether accountability actually exists.
+
+**Time to access.** How long does it take for an analyst or data scientist to get access to a dataset they need? Good governance should make access faster and safer, not slower.
+
+**Data quality incidents.** Track how often reports or models are affected by data quality problems and how quickly they are resolved.
+
+**Use of the catalogue.** A data catalogue that nobody searches is decoration. Usage figures show whether documentation is actually helping people.
+
+Present these indicators to management in plain language and over time. Governance roles gain influence when they can show progress in terms the organisation cares about.
+
 ## Key Takeaways
 
 - Data governance defines ownership, definitions, quality, access, lineage, compliance and lifecycle of data.

@@ -153,6 +153,18 @@ A specialist board can reduce this problem by classifying roles by the work itse
 
 Starting from the category and then reading responsibilities is faster, and less error-prone, than trying every title variant in two languages.
 
+## Building a Bilingual Search Set in Ten Minutes
+
+The practical answer to inconsistent titles is a fixed set of searches you run every time, rather than a new improvised query each week. Building one takes about ten minutes.
+
+**Start with the work, in both languages.** Write down three to five activities that describe the job you want - for example forecasting, model deployment, computer vision, data pipelines, experimentation. Add the Dutch equivalents you would see in a vacancy: *voorspelmodellen*, *datapijplijnen*, *beeldherkenning*.
+
+**Add the title family, not one title.** For model-building work that means Data Scientist, Machine Learning Engineer, AI Engineer, Applied Scientist and the Dutch *data-analist* or *onderzoeker*. For platform work it means MLOps Engineer, Data Engineer, Platform Engineer.
+
+**Combine with category and distance.** On a board that categorises vacancies, select the relevant category and your travel radius first, then use the keywords to rank rather than filter. That way a role with an unusual title still appears.
+
+**Save the set and review it monthly.** Each time you find a relevant vacancy that your searches missed, look at its title and wording and add the missing term. After a few months your search set reflects the actual language of your local market rather than the language you expected it to use.
+
 ## Key Takeaways
 
 - AI job titles are inconsistent because the field professionalised faster than conventions could form.

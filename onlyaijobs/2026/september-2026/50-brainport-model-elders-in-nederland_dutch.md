@@ -1,18 +1,18 @@
 ---
-Title: "Het Brainport-model toepassen buiten Eindhoven: wat overdraagbaar is en wat niet"
+Title: "Het Brainport-model elders in Nederland: wat overdraagbaar is buiten Eindhoven en wat niet"
 Keywords: brainport model nederland, regionaal tech-ecosysteem nederland, brainport kopieren, regionale ai-economie, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regionale overheid, techhub of brancheorganisatie)
 Content Format: Policy Brief
 ---
 
-# Het Brainport-model toepassen buiten Eindhoven: wat overdraagbaar is en wat niet
+# Het Brainport-model elders in Nederland: wat overdraagbaar is buiten Eindhoven en wat niet
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Het Brainport-model toepassen buiten Eindhoven: wat overdraagbaar is en wat niet",
+  "headline": "Het Brainport-model elders in Nederland: wat overdraagbaar is buiten Eindhoven en wat niet",
   "description": "Regio's proberen Brainport vaak te kopiëren via de zichtbare onderdelen, terwijl de delen die decennia kostten onaangeroerd blijven. Een raamwerk om het overdraagbare van het niet-overdraagbare te scheiden.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

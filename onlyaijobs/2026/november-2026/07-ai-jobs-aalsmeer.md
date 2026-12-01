@@ -140,6 +140,22 @@ This makes the work more interesting than it may seem. Designing a data product 
 - **How are commercially sensitive price insights shared?** The answer shows awareness of competition law and marketplace fairness.
 - **How do traders and planners use the models today?** Adoption by experienced professionals is the real test of value.
 
+## Skills From Other Sectors That Transfer Into Floriculture Data
+
+Few candidates arrive in Aalsmeer with a floriculture background, and employers know it. What they look for instead is experience with similar problems in other industries.
+
+**Revenue management and dynamic pricing.** Airlines, hotels and event ticketing all price products that become worthless after a fixed moment. Experience with demand forecasting under perishability and price-setting under uncertainty transfers almost directly to flowers and plants.
+
+**Parcel and cold-chain logistics.** Planning routes, consolidating shipments and managing time windows in parcel delivery or food distribution builds the operational intuition needed for moving fresh products across Europe within hours.
+
+**Image-based quality grading.** Computer vision work in food, agriculture or manufacturing inspection transfers to grading stems, buds and potted plants, where appearance determines price.
+
+**Marketplace and recommendation experience.** Digital trading platforms that connect many sellers with many buyers face the same matching and ranking challenges as any e-commerce marketplace.
+
+**Working with many small parties.** Experience in sectors with fragmented supply, such as agriculture cooperatives or franchise retail, helps with the data standards and data quality issues that arise when thousands of growers supply information.
+
+When you apply, name the parallel explicitly. A hiring manager in floriculture will rarely make the connection for you, but will recognise it immediately once you state it.
+
 ## Key Takeaways
 
 - Aalsmeer hosts the largest location of Royal FloraHolland, the world's largest flower and plant marketplace, next to Schiphol.

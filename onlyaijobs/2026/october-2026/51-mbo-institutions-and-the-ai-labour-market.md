@@ -160,6 +160,30 @@ Simple indicators help an institution judge the effect without a large research 
 
 For regional employers, MBO graduates with practical data skills are often the most realistic way to fill operational data roles. Many SMEs outside the Randstad struggle to attract university graduates, who frequently move to larger cities after graduation. MBO graduates more often stay in their region, know local companies from internships and bring hands-on process knowledge from day one. When MBO institutions actively connect students to data-related placements and vacancies, employers gain access to a talent pool that is both regionally rooted and increasingly digitally skilled. That shared interest makes the partnership easier to sustain: employers have a reason to offer placements, institutions have a reason to keep signalling opportunities, and students see a concrete path from their programme into growing roles in their own region.
 
+## Working With Recognised Training Companies
+
+In the Dutch vocational education system, students can only complete work placements at companies recognised as training companies. For MBO institutions that want to connect students with data and AI work, this recognition is an important practical step.
+
+**What recognition means.** SBB, the cooperation organisation for vocational education and the labour market, recognises companies that offer work placements and apprenticeships. Recognition confirms that the company can provide suitable learning tasks and supervision.
+
+**Why it matters for data roles.** Many companies with data work have never hosted MBO students. Without recognition, students cannot complete placements there.
+
+**Helping companies get recognised.** MBO institutions and SBB advisers can help companies apply and explain what supervision requires.
+
+**Matching tasks to qualifications.** Data-related tasks must fit the learning goals of the student's programme, for example in ICT, logistics or administration.
+
+**Supporting supervisors.** Company supervisors may need guidance on how to coach students in data tasks.
+
+**Building long-term relationships.** Companies that host students successfully often continue for many years.
+
+**Making placements visible.** Publishing placement opportunities alongside regular vacancies helps students find them.
+
+Working with recognised training companies turns general interest in data careers into concrete opportunities for MBO students.
+
+For regional employers, becoming a recognised training company is often the first concrete step towards a long-term talent pipeline in data work.
+
+MBO institutions can make this easier by keeping an up-to-date list of recognised companies with data-related tasks and sharing it with students and teachers each year.
+
 ## Key Takeaways
 
 - Applied data roles in logistics, manufacturing, agriculture and healthcare operations connect well to technical MBO programmes.

@@ -1,18 +1,18 @@
 ---
-Title: "AI in Quality Control: The Manufacturing Job Category Nobody Searches Under 'AI'"
+Title: "AI Quality Control Jobs in the Netherlands: The Manufacturing Job Category Nobody Searches Under 'AI'"
 Keywords: ai quality control jobs netherlands, machine vision inspection, manufacturing data science, defect detection ai, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# AI in Quality Control: The Manufacturing Job Category Nobody Searches Under 'AI'
+# AI Quality Control Jobs in the Netherlands: The Manufacturing Job Category Nobody Searches Under 'AI'
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI in Quality Control: The Manufacturing Job Category Nobody Searches Under 'AI'",
+  "headline": "AI Quality Control Jobs in the Netherlands: The Manufacturing Job Category Nobody Searches Under 'AI'",
   "description": "Automated defect detection and quality control in Dutch manufacturing is a genuine machine learning application, almost never advertised using AI vocabulary.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

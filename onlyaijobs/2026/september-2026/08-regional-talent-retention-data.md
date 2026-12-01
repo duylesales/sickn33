@@ -1,18 +1,18 @@
 ---
-Title: "What a Job Board Can Tell a Region That a Census Can't"
+Title: "Talent Retention in Noord-Brabant: What a Job Board Can Tell a Region That a Census Can't"
 Keywords: talent retention noord-brabant, brainport talent, regional economic development netherlands, keep graduates in the region, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regional government, tech hub, or business association)
 Content Format: Policy Brief
 ---
 
-# What a Job Board Can Tell a Region That a Census Can't
+# Talent Retention in Noord-Brabant: What a Job Board Can Tell a Region That a Census Can't
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "What a Job Board Can Tell a Region That a Census Can't",
+  "headline": "Talent Retention in Noord-Brabant: What a Job Board Can Tell a Region That a Census Can't",
   "description": "Regional development organizations track talent retention as a policy problem. A job board that shows every vacancy at address level surfaces something different: not how many people left, but how visible the reasons to stay actually were.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

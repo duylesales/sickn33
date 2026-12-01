@@ -152,6 +152,22 @@ OR careers often progress from analyst roles to lead optimisation engineer, plan
 - **How are forecasts and optimisation combined?**
 - **How is solution quality measured in practice, beyond objective values?**
 
+## Software and Solvers Used in Dutch OR Work
+
+Operations research job descriptions often list tools without explaining them. Knowing the main categories helps you read vacancies and prepare for interviews.
+
+**Commercial solvers.** Gurobi and CPLEX are widely used for mixed-integer and linear optimisation in industry. Many companies hold licences, and academic licences are available for learning. Experience with at least one of them is common in job requirements.
+
+**Open-source solvers and libraries.** HiGHS, CBC and Google's OR-Tools provide capable alternatives, and OR-Tools in particular is popular for routing and scheduling problems. Many startups and public organisations prefer open-source tools to avoid licence costs.
+
+**Modelling layers.** Pyomo, PuLP and AMPL let you write optimisation models in a readable form and switch between solvers. Employers value candidates who can write clean, maintainable models rather than solver-specific code.
+
+**Simulation tools.** Discrete-event simulation, both commercial packages and open-source Python libraries, is often used alongside optimisation to test plans under uncertainty.
+
+**General data tooling.** Python, SQL and version control are expected, because optimisation models depend on reliable input data and need to integrate with planning systems.
+
+When you prepare for an interview, focus less on the specific tool and more on modelling skill: how you formulate the problem, which constraints you include and how you validate a solution. Tools change; formulation skill transfers.
+
 ## Key Takeaways
 
 - Operations research uses mathematical optimisation to make decisions in scheduling, routing, allocation, network design, inventory and pricing.

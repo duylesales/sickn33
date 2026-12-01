@@ -1,18 +1,18 @@
 ---
-Title: "AI Research Roles in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest"
+Title: "AI Research Jobs in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest"
 Keywords: ai research jobs netherlands, ai researcher vacature, research scientist ai, phd ai jobs netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# AI Research Roles in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest
+# AI Research Jobs in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI Research Roles in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest",
+  "headline": "AI Research Jobs in the Netherlands: A Small, Quiet Market That Doesn't Advertise Like the Rest",
   "description": "AI research roles at Dutch universities, institutes and corporate research groups follow different hiring norms than product-company ML roles, which makes them easy to miss on a generalist job search.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

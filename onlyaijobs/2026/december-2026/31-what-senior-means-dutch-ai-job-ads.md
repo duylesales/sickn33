@@ -1,18 +1,18 @@
 ---
-Title: "What 'Senior' Actually Means in Dutch AI Job Ads: Decoding Levels Before You Apply"
+Title: "What 'Senior Data Scientist' Means in the Netherlands: Decoding AI Job Ad Levels Before You Apply"
 Keywords: senior data scientist netherlands, job levels ai roles, medior vacature betekenis, career levelling data teams, seniority requirements ai jobs, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# What "Senior" Actually Means in Dutch AI Job Ads: Decoding Levels Before You Apply
+# What 'Senior Data Scientist' Means in the Netherlands: Decoding AI Job Ad Levels Before You Apply
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "What 'Senior' Actually Means in Dutch AI Job Ads: Decoding Levels Before You Apply",
+  "headline": "What 'Senior Data Scientist' Means in the Netherlands: Decoding AI Job Ad Levels Before You Apply",
   "description": "Junior, medior, senior, lead and principal mean different things at every Dutch employer - and the mismatch between title and expectation is one of the most common causes of a bad hire on both sides.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -158,6 +158,16 @@ When moving between these worlds, expect to explain your level in terms of scope
 - Who depends on this role's output, and how many teams are affected?
 - What would make someone in this role ready for the next level, and how long does that typically take?
 - Is there an individual contributor track beyond senior, and who is on it?
+
+## Using Levels in Salary Negotiation
+
+Understanding the level an employer has in mind is the basis for a good salary negotiation.
+
+**Ask how the role is levelled.** If the employer uses a job architecture or salary scales, ask which level and scale apply.
+
+**Argue for the level, not just the number.** If your experience matches a higher level, discuss the level itself. Salary follows.
+
+**Check the range within the level.** With pay transparency, more employers will publish ranges. Ask where in the range the offer sits and why.
 
 ## Key Takeaways
 

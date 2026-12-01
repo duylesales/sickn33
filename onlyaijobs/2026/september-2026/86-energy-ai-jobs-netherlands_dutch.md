@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in de energiesector: werken in een net dat vol zit"
+Title: "AI-vacatures in de energiesector in Nederland: werken in een net dat vol zit"
 Keywords: energie ai vacatures nederland, netcongestie data science, energietransitie vacatures, machine learning energie, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in de energiesector: werken in een net dat vol zit
+# AI-vacatures in de energiesector in Nederland: werken in een net dat vol zit
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in de energiesector: werken in een net dat vol zit",
+  "headline": "AI-vacatures in de energiesector in Nederland: werken in een net dat vol zit",
   "description": "AI-werkgelegenheid in de Nederlandse energiesector loopt van netbeheerders en handelaren tot offshore wind, opslag, warmtenetten en industriële flexibiliteit, gedreven door een netcapaciteitstekort dat voorspellen en optimaliseren commercieel urgent maakte.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

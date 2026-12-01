@@ -1,18 +1,18 @@
 ---
-Title: "What Regional Organisations Can Learn From a Two-Sided AI Marketplace"
+Title: "Regional Development and AI: What Regional Organisations Can Learn From a Two-Sided AI Marketplace"
 Keywords: regional development ai, two-sided marketplace jobs, brainport model, regional employer collaboration, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regional government, tech hub or industry association)
 Content Format: Policy Brief
 ---
 
-# What Regional Organisations Can Learn From a Two-Sided AI Marketplace
+# Regional Development and AI: What Regional Organisations Can Learn From a Two-Sided AI Marketplace
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "What Regional Organisations Can Learn From a Two-Sided AI Marketplace",
+  "headline": "Regional Development and AI: What Regional Organisations Can Learn From a Two-Sided AI Marketplace",
   "description": "A marketplace connecting employers and job seekers has to serve both at once to work - a dynamic that is also relevant to regional economic development.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

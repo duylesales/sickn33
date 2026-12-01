@@ -1,18 +1,18 @@
 ---
-Title: "Science Parks and Campuses as AI Talent Hubs: Turning Co-Location Into a Visible Labour Market"
+Title: "Science Parks and Talent Attraction: Turning AI Campuses Into a Visible Labour Market"
 Keywords: science park talent attraction, campus ai talent netherlands, high tech campus vacancies, campus labour market visibility, innovation campus talent strategy, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Campus, science park or innovation district organisation)
 Content Format: Policy Brief
 ---
 
-# Science Parks and Campuses as AI Talent Hubs: Turning Co-Location Into a Visible Labour Market
+# Science Parks and Talent Attraction: Turning AI Campuses Into a Visible Labour Market
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Science Parks and Campuses as AI Talent Hubs: Turning Co-Location Into a Visible Labour Market",
+  "headline": "Science Parks and Talent Attraction: Turning AI Campuses Into a Visible Labour Market",
   "description": "Dutch science parks and campuses bring together companies, knowledge institutions and startups - but their combined job market is often invisible to talent. A policy brief on how campus organisations can make AI and data vacancies visible, strengthen internships and retain talent within their ecosystem.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -164,6 +164,28 @@ Campuses inevitably see companies relocate, downsize or close. These moments can
 ## How This Connects to Regional Policy
 
 Campuses are often part of regional innovation strategies supported by municipalities, provinces and regional development agencies. Making the campus labour market visible provides evidence of the ecosystem's economic value and helps align policies on housing, mobility and education with actual demand. It also supports broader regional goals of retaining graduates who might otherwise leave for the Randstad.
+
+## Funding Models for Campus Talent Activities
+
+Talent activities on science parks and campuses often start with enthusiasm and stop when funding runs out. A sustainable funding model is therefore as important as a good programme.
+
+**Park operators.** Some campus organisations fund talent activities from their own budget, seeing them as part of the value they offer to tenants.
+
+**Member or tenant contributions.** Companies on campus can contribute through a service fee or a dedicated talent budget. This works best when the benefits, such as access to students and shared recruitment events, are clear and measurable.
+
+**Knowledge institutions.** Universities and universities of applied sciences have an interest in internships, graduation projects and graduate employment, and can contribute staff time or facilities.
+
+**Public funding.** Provinces, municipalities and regional development organisations sometimes co-fund campus talent programmes as part of economic policy. This often requires clear objectives and reporting.
+
+**European programmes.** Regional development funds and cross-border programmes can support talent initiatives, especially when they involve several regions.
+
+**Combining sources.** The most stable programmes rely on several sources, so the loss of one does not end the activity.
+
+**Accountability.** Whatever the source, funders expect results. Agree in advance which indicators will be reported, such as the number of visible vacancies, internships arranged and hires made.
+
+A transparent funding model helps campus talent activities survive beyond the first enthusiastic years and become part of the campus infrastructure.
+
+Campus organisations that publish a short annual overview of how talent funds were spent, and what they achieved, find it easier to secure contributions for the following year.
 
 ## Key Takeaways
 

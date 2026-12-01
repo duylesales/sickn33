@@ -151,6 +151,38 @@ Working for a public broadcaster adds considerations that a commercial streaming
 
 Commercial media companies face different trade-offs, focused on engagement, subscriber retention and advertising revenue. Neither environment is better in itself - but knowing which trade-offs you prefer helps you choose where you will feel at home, and it gives you meaningful questions to ask during an interview.
 
+## Questions Worth Asking Before Joining a Media Organisation
+
+Media organisations in Hilversum vary from public broadcasters and archives to commercial channels, streaming services and production companies. The questions below help you understand the role behind the job title.
+
+**Is the data team central or embedded?** Some broadcasters have a central data team serving many channels and programmes, while others embed analysts in editorial or marketing teams. The difference shapes your daily work and colleagues.
+
+**How are editorial values protected?** Recommendation and personalisation in public media raise questions about diversity and independence. Ask how editorial staff are involved in algorithm design and who decides what is promoted.
+
+**What data is available?** Viewing data, streaming data, archive metadata and audience research all have different quality and restrictions. Ask how long it takes to get access and what privacy rules apply.
+
+**How stable is funding?** Public broadcasters depend on government funding and periodic reorganisations. Commercial media depend on advertising markets. Ask how this affects the data team.
+
+**What are the current priorities?** Archive digitisation, streaming growth and generative AI tools each lead to different types of work.
+
+## How Media Data Skills Transfer
+
+Media data work develops skills that are valuable well beyond Hilversum.
+
+**Recommendation and personalisation.** Experience with ranking content transfers to e-commerce, news, education and any platform with a large catalogue.
+
+**Audio, video and text analysis.** Working with archives builds skills in speech recognition, computer vision and natural language processing that are in demand across sectors.
+
+**Audience analytics and experimentation.** Measuring engagement and running experiments are core skills for any consumer-facing organisation.
+
+**Metadata and information management.** Structuring large collections is relevant to libraries, government archives and publishers.
+
+**Responsible AI.** Public media place high demands on transparency and diversity, which prepares you for governance roles elsewhere.
+
+When applying outside the media sector, describe your work in these broader terms.
+
+Candidates who can show these transferable skills, while also explaining what they learnt from working under public-service values and editorial oversight, are well placed for data roles in many other sectors later in their careers.
+
 ## Key Takeaways
 
 - Hilversum's Media Park hosts NPO, NOS, Sound & Vision, RTL Nederland, NEP and the Dutch Media Authority.

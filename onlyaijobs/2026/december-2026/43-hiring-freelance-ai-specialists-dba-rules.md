@@ -1,18 +1,18 @@
 ---
-Title: "Hiring Freelance AI Specialists in the Netherlands: Getting the Classification Right"
+Title: "ZZP Inhuren for AI Work: Hiring a Freelance AI Specialist in the Netherlands and Getting the Classification Right"
 Keywords: zzp inhuren ai specialist, wet dba handhaving, freelance data scientist netherlands, schijnzelfstandigheid risico, contractor vs employee netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or director at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Hiring Freelance AI Specialists in the Netherlands: Getting the Classification Right
+# ZZP Inhuren for AI Work: Hiring a Freelance AI Specialist in the Netherlands and Getting the Classification Right
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Hiring Freelance AI Specialists in the Netherlands: Getting the Classification Right",
+  "headline": "ZZP Inhuren for AI Work: Hiring a Freelance AI Specialist in the Netherlands and Getting the Classification Right",
   "description": "Independent contractors fill genuine gaps in scarce AI skills, but Dutch enforcement on false self-employment has tightened - and the risk sits with the client as much as with the contractor.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -152,6 +152,30 @@ A genuine independent business protects itself by maintaining several clients ov
 Contractors who have thought this through are easier clients to work with, because they will push back on arrangements that create risk - asking for a scoped deliverable rather than open-ended capacity, declining to be included in performance review cycles, keeping their own equipment.
 
 Employers occasionally experience this as inflexibility. It is the opposite: it is a sign of a professional who understands the framework both parties operate in, and it is a considerably better position than working with someone who will agree to anything and leave the client carrying the exposure.
+
+## Questions to Ask Before Engaging a Freelancer
+
+Before engaging a freelance AI specialist, a few questions help you check whether the arrangement fits the rules and your needs.
+
+**Is the work clearly defined?** A defined assignment with a result is more appropriate for a freelancer than open-ended work alongside employees.
+
+**Who directs the work?** If you plan to manage the freelancer like an employee, the arrangement may not fit.
+
+**How long will it last?** Long engagements that become part of daily operations deserve extra scrutiny.
+
+**Does the freelancer work for others?** Independent professionals usually have several clients.
+
+**Who provides tools and equipment?** Freelancers typically use their own resources, although access to company systems may be necessary.
+
+**What happens to intellectual property?** Agree in writing who owns models, code and documentation.
+
+**How is knowledge transferred?** Ensure your team can continue the work after the engagement ends.
+
+**Have you documented the assessment?** Record why you believe the engagement is genuine self-employment.
+
+Answering these questions protects both the company and the freelancer.
+
+Keeping the answers on file, and revisiting them when an engagement is extended or the work changes, gives you a clear record if the relationship is ever questioned. It also helps the freelancer, who has an equal interest in a clear and defensible arrangement.
 
 ## Key Takeaways
 

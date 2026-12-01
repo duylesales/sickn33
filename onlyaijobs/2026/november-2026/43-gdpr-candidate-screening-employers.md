@@ -1,18 +1,18 @@
 ---
-Title: "GDPR in Candidate Screening: What Dutch Employers Hiring AI Talent May and May Not Do With Applicant Data"
+Title: "GDPR in Recruitment in the Netherlands: What Employers Hiring AI Talent May and May Not Do With Applicant Data"
 Keywords: gdpr recruitment netherlands, applicant data retention, avg sollicitatie bewaartermijn, candidate screening privacy, pre-employment screening netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# GDPR in Candidate Screening: What Dutch Employers Hiring AI Talent May and May Not Do With Applicant Data
+# GDPR in Recruitment in the Netherlands: What Employers Hiring AI Talent May and May Not Do With Applicant Data
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "GDPR in Candidate Screening: What Dutch Employers Hiring AI Talent May and May Not Do With Applicant Data",
+  "headline": "GDPR in Recruitment in the Netherlands: What Employers Hiring AI Talent May and May Not Do With Applicant Data",
   "description": "Recruitment involves large amounts of personal data, and AI and data candidates notice privacy mistakes quickly. A practical guide for Dutch employers on lawful processing, retention, online screening, references, certificates of conduct, medical questions and international recruitment tools.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -151,6 +151,24 @@ Many employers assume that GDPR compliance in recruitment is mainly about having
 - **Processor agreements and transfer mechanisms** for vendors.
 - **Clear agreements with recruitment agencies.**
 - **Process for handling access and deletion requests.**
+
+## Data Protection When Interviewing Remotely
+
+Video interviews have become standard, and with them new data protection questions. Many employers now use tools that record, transcribe or summarise interviews, often without thinking through the privacy implications.
+
+**Recording requires a clear purpose.** Recording an interview creates personal data, including images and voices. Employers need a lawful basis and should only record when there is a clear reason, such as allowing an absent panel member to review the interview.
+
+**Inform candidates in advance.** Candidates should know before the interview whether it will be recorded or transcribed, why, how long the recording will be kept and who will have access.
+
+**Be careful with AI note-takers.** Automatic transcription and summary tools process sensitive information and may store data outside the European Economic Area. Check the vendor's terms and data location, and consider whether the tool is necessary.
+
+**Do not analyse facial expressions or emotions.** The AI Act prohibits AI systems that infer emotions in the workplace, except for medical or safety reasons, and the same concern applies in recruitment contexts. Tools that claim to assess personality or honesty from video should be avoided.
+
+**Limit access and retention.** Recordings should be accessible only to those involved in the decision and deleted once the purpose is fulfilled, in line with your normal retention period for applicant data.
+
+**Offer alternatives where possible.** Candidates who object to recording should be able to participate without being disadvantaged.
+
+Clear rules for remote interviews protect candidates and reduce the risk of complaints or supervisory action.
 
 ## Key Takeaways
 

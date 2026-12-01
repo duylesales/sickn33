@@ -1,18 +1,18 @@
 ---
-Title: "Onboarding New AI Hires: Why the First Two Weeks Matter More Than the CV"
+Title: "Onboarding a New Data Scientist or AI Hire: Why the First Two Weeks Matter More Than the CV"
 Keywords: onboarding data scientist, ai employee onboarding, new ai hire onboarding, onboarding checklist data team, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Onboarding New AI Hires: Why the First Two Weeks Matter More Than the CV
+# Onboarding a New Data Scientist or AI Hire: Why the First Two Weeks Matter More Than the CV
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Onboarding New AI Hires: Why the First Two Weeks Matter More Than the CV",
+  "headline": "Onboarding a New Data Scientist or AI Hire: Why the First Two Weeks Matter More Than the CV",
   "description": "A carefully selected AI hire can still leave early because of poor onboarding. What employers can concretely do differently in the first two weeks.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -123,6 +123,32 @@ The most valuable connection is with whoever knows the operational processes bes
 ## What a New Employee Can Do Themselves
 
 When onboarding falls short, a new hire can ask explicitly in the first week for a conversation with whoever knows the history of the data, ask for a small, well-defined first task if none is offered, and document what they run into and wish they had known. That last step gives the organisation exactly the material the next new hire will need.
+
+## Onboarding Remote and International Hires
+
+AI teams increasingly hire people who work partly remotely or who have recently moved to the Netherlands. Their onboarding needs extra attention.
+
+**Prepare equipment in advance.** Remote hires should receive laptops and access before their first day.
+
+**Schedule in-person time.** Even for remote roles, a few days in the office during the first weeks help build relationships.
+
+**Explain informal rules.** International hires may not know Dutch workplace norms, such as directness, consensus-oriented decision-making and lunch habits.
+
+**Support practical matters.** Registration with the municipality, bank accounts, health insurance and housing take time. Help with these reduces stress.
+
+**Assign a buddy.** A colleague who answers practical questions helps new hires settle quickly.
+
+**Use written onboarding materials.** Documentation helps remote hires find information without waiting for colleagues.
+
+**Check in regularly.** Short, frequent conversations reveal problems early.
+
+**Include them socially.** Invite remote and international hires to team events and informal meetings.
+
+Thoughtful onboarding helps remote and international hires become productive quickly and reduces early departures.
+
+Employers who invest in this kind of onboarding usually see the benefits quickly: remote and international hires contribute sooner, feel part of the team earlier and are less likely to leave in their first year, which is when early departures are most costly for a small AI team.
+
+A short evaluation conversation after the first three months, specifically about the onboarding experience, gives you concrete input to improve the process for the next remote or international hire. Ask what was missing, what was confusing and what helped most.
 
 ## Key Takeaways
 

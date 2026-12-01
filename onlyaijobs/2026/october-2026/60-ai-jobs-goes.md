@@ -153,6 +153,32 @@ Goes lies on the railway line between Roosendaal and Vlissingen, with Middelburg
 
 Goes suits data professionals who want their work to connect directly to food production, water and landscape, and who enjoy collaborating with growers, advisers and researchers. It rewards curiosity about agronomy and ecology and comfort with seasonal rhythms. Candidates seeking a dense urban tech community will find the region quiet; candidates seeking meaningful applied problems, space and a lower cost of living will find it an underrated option.
 
+## A Portfolio Project With Agricultural Open Data
+
+Agricultural employers in Zeeland value candidates who understand farm and field data. Dutch open data makes it possible to build a relevant project without access to company data.
+
+**Crop parcels.** The Dutch register of crop parcels shows which crops are grown on which fields each year.
+
+**Satellite imagery.** Public satellite imagery, such as Sentinel-2, allows you to monitor crop development over the season.
+
+**Weather data.** KNMI provides historical weather data for Dutch weather stations.
+
+**Combine them.** A project that estimates crop development or yield for onions, potatoes or grain in Zeeland, using satellite indices and weather, shows practical skills.
+
+**Validate carefully.** Test your model on years or regions not used for training.
+
+**Explain results for farmers.** Translate results into practical insights, such as when crops show stress or how weather affected growth.
+
+**Consider salinisation.** Zeeland faces increasing salt intrusion. Including soil or salinity information, where available, adds relevance.
+
+This kind of project shows initiative and an understanding of Zeeland's agricultural challenges.
+
+Agricultural data roles in Zeeland are often filled through regional networks, so bring a project like this to conversations with cooperatives, advisory firms and agritech companies. It gives you a concrete topic to discuss and shows that you understand the region's specific challenges.
+
+It also demonstrates that you can work with imperfect, public data, which is a realistic preparation for the data quality you will encounter in practice.
+
+Keep the project focused. A clear question about one crop and one area, answered carefully, is far more convincing than an ambitious model that tries to cover all of Zeeland's agriculture at once without clear validation.
+
 ## Key Takeaways
 
 - Goes is the centre of Zuid-Beveland, with arable farming, fruit growing and, nearby in Yerseke, Dutch shellfish farming.

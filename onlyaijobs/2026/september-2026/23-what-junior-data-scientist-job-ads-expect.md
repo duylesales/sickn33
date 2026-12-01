@@ -1,18 +1,18 @@
 ---
-Title: "What 'Junior Data Scientist' Job Ads Really Expect From You"
+Title: "What 'Junior Data Scientist' Jobs in the Netherlands Really Expect From You"
 Keywords: junior data scientist jobs netherlands, entry-level ai job, first data science job, data science internship, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# What 'Junior Data Scientist' Job Ads Really Expect From You
+# What 'Junior Data Scientist' Jobs in the Netherlands Really Expect From You
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "What 'Junior Data Scientist' Job Ads Really Expect From You",
+  "headline": "What 'Junior Data Scientist' Jobs in the Netherlands Really Expect From You",
   "description": "Junior data science job ads often list a long set of tools that no starter can realistically master. What employers weigh more heavily in practice.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

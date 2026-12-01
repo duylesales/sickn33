@@ -142,6 +142,20 @@ For many Dutch NLP roles, yes - at least at a good reading level. Evaluating whe
 - **How does the organisation handle AI Act transparency obligations?** This shows regulatory awareness.
 - **Is the work focused on building, adapting or governing language models?** Roles differ strongly in daily activities.
 
+## Evaluating Dutch Language Models Honestly
+
+Evaluation is one of the hardest and most valued skills in Dutch NLP work, because public benchmarks for Dutch are far fewer than for English.
+
+**Do not rely on translated English benchmarks alone.** Translated test sets contain translation errors and reflect English-language topics and culture. They are useful for comparison, but not sufficient to judge whether a model works for Dutch users.
+
+**Build a small, representative test set.** For a specific application, such as answering questions about municipal regulations, a few hundred carefully written examples with correct answers often say more than a large generic benchmark.
+
+**Include Dutch-specific difficulties.** Compound words, separable verbs, formal and informal address, and regional variation all affect performance. Check whether the model handles them.
+
+**Combine automatic and human evaluation.** Automatic scores are cheap and repeatable; human judgement from native speakers catches fluency and tone problems. Most serious teams use both.
+
+Candidates who can describe how they would evaluate a Dutch model are often more valuable than those who can only describe how to train one.
+
 ## Key Takeaways
 
 - Dutch-language organisations need NLP that works in legal, medical, government and financial Dutch, creating a specialist market.

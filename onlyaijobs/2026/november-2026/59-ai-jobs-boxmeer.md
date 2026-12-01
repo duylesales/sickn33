@@ -148,6 +148,20 @@ Boxmeer has a railway station on the Maaslijn between Nijmegen and Venlo, with N
 
 Experience in animal breeding and genomics opens paths to breeding companies worldwide, genetics research, plant breeding, human genetics and biotech. Quantitative genetics skills are rare and well valued, and the combination of statistics, biology and large-scale data engineering is transferable to many life science sectors. Within breeding companies, careers can move towards leading breeding programmes, genetics research or data and IT leadership.
 
+## A Portfolio Project in Genomic Prediction
+
+Breeding companies look for candidates who understand the statistics behind genomic prediction. A small project on public data can demonstrate that.
+
+**Use public genotype and phenotype data.** Research datasets for plants and animals are available through scientific publications and repositories.
+
+**Compare a classical approach with machine learning.** Genomic best linear unbiased prediction is the standard reference in breeding. Compare it with a machine learning method and discuss the differences.
+
+**Validate across families.** Related animals or plants in both training and test sets inflate results. Split by family or generation.
+
+**Explain the breeding implication.** Show how prediction accuracy would affect selection decisions.
+
+Breeding employers value candidates who can discuss these choices with geneticists and breeders, so make the reasoning behind your validation strategy and model comparison explicit in the write-up.
+
 ## Key Takeaways
 
 - Boxmeer, part of Land van Cuijk, hosts the headquarters of Hendrix Genetics, an international multi-species animal breeding company.

@@ -1,18 +1,18 @@
 ---
-Title: "Van academie naar industrie in AI: wat werkelijk overdraagt"
+Title: "Van academie naar industrie in AI in Nederland: wat werkelijk overdraagt"
 Keywords: academie naar industrie ai nederland, promotie data science loopbaan, wetenschap verlaten machine learning, postdoc overstap, OnlyAIJobs
 Buyer Stage: Consideration / Career Transition
 Target Persona: B (Onderzoeker die overstapt naar industrie)
 Content Format: Career Guide
 ---
 
-# Van academie naar industrie in AI: wat werkelijk overdraagt
+# Van academie naar industrie in AI in Nederland: wat werkelijk overdraagt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Van academie naar industrie in AI: wat werkelijk overdraagt",
+  "headline": "Van academie naar industrie in AI in Nederland: wat werkelijk overdraagt",
   "description": "Een praktische gids voor onderzoekers die overstappen naar Nederlandse machine learning-functies in de industrie, met welke vaardigheden overdragen, welke gewoonten schaden, en welke sectoren onderzoekstraining het meest waarderen.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

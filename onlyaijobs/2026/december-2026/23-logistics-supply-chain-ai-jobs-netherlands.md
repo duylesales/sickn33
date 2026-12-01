@@ -153,6 +153,22 @@ The analytical work that actually creates value is therefore triage rather than 
 
 Teams that measure their control tower by the number of exceptions detected are measuring the wrong thing. Teams that measure it by the share of customer-affecting problems caught in time to act are doing the job. Asking an employer which of these they measure is a fast way to assess how mature their operation really is - and it is a question that will mark you as someone who has thought about the problem seriously.
 
+## Working With Data From Carriers and Partners
+
+Supply chain analytics rarely relies only on internal data. Much of the important information comes from carriers, suppliers, customers and logistics partners, and its quality varies widely.
+
+**Data exchange standards.** Electronic data interchange, APIs and industry standards such as GS1 identifiers are common. Understanding these formats helps you work with external data.
+
+**Inconsistent quality.** Partners may send late, incomplete or incorrect data. Analysts spend much of their time checking and correcting it.
+
+**Agreements matter.** Contracts often define what data partners must provide and how quickly. Data teams can help improve these agreements.
+
+**Building trust.** Partners share more data when they see benefits for themselves, such as better planning or fewer disputes.
+
+**Visibility platforms.** Many companies use platforms that combine data from several carriers. Knowing their strengths and limitations is useful.
+
+Candidates who understand the challenges of external data are valuable in logistics roles.
+
 ## Key Takeaways
 
 - Dutch logistics offers one of Europe's densest markets for optimisation and planning work, spread across the whole country.

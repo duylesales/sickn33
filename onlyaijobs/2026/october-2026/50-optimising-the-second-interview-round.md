@@ -170,6 +170,30 @@ Track two simple numbers before and after introducing briefings: the average num
 
 Candidates for AI roles often compare notes - with friends, former colleagues and in online communities. They notice when two interviewers ask the same question, when nobody seems to know what happened in the previous round, and when a decision takes weeks without explanation. They also notice the opposite: interviewers who build on earlier conversations, a clear timeline that is kept, and a process that respects their time. In a small professional community, those impressions travel. A well-coordinated second round is therefore not only an efficiency gain, but part of how your organisation is perceived as an employer by the next candidates you want to attract.
 
+## Involving the Team Without Overloading the Candidate
+
+Many employers want future colleagues to meet candidates before a hiring decision. This is valuable, but adding more interviews can slow the process and tire candidates.
+
+**Combine meetings.** A single team session where several colleagues participate can replace multiple separate interviews.
+
+**Define the purpose.** Make clear whether the team meeting is for assessment or for the candidate to ask questions.
+
+**Prepare team members.** Brief colleagues on the role and the candidate's background.
+
+**Collect feedback quickly.** Ask participants for structured feedback on the same day.
+
+**Keep it short.** Thirty to sixty minutes is usually enough.
+
+**Offer informal contact.** A coffee or lunch with a colleague can give candidates insight without formal assessment.
+
+Involving the team in a focused way improves decisions and candidate experience at the same time.
+
+Candidates often say that meeting future colleagues was the moment they decided to accept an offer. A short, well-organised team session can therefore be one of the most effective parts of the second round, provided it adds information rather than repeating earlier interviews.
+
+Keep the overall number of contact moments under control, and tell candidates in advance who they will meet and why.
+
+A process that respects candidates' time while still giving them a real impression of the team is one of the clearest signals an employer can send about its culture.
+
 ## Key Takeaways
 
 - Most time in second rounds is lost to overlap with the first round, not to the number of rounds.

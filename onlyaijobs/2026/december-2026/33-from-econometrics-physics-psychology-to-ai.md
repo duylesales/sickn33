@@ -1,18 +1,18 @@
 ---
-Title: "From Econometrics, Physics or Psychology Into AI: The Adjacent Degrees That Transfer Best"
+Title: "Career Switch to Data Science in the Netherlands: From Econometrics, Physics or Psychology Into AI"
 Keywords: career switch to data science netherlands, econometrics to machine learning, physics phd industry netherlands, psychology methodology data career, transferable quantitative skills, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Quantitative professional considering a move into AI or data roles)
 Content Format: Career Guide
 ---
 
-# From Econometrics, Physics or Psychology Into AI: The Adjacent Degrees That Transfer Best
+# Career Switch to Data Science in the Netherlands: From Econometrics, Physics or Psychology Into AI
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "From Econometrics, Physics or Psychology Into AI: The Adjacent Degrees That Transfer Best",
+  "headline": "Career Switch to Data Science in the Netherlands: From Econometrics, Physics or Psychology Into AI",
   "description": "Dutch employers hire heavily from econometrics, physics, methodology and other quantitative disciplines - each arrives with different strengths and a different missing piece.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -150,6 +150,20 @@ The pattern to avoid is the indefinite preparation loop: another course, another
 People who enter from adjacent disciplines tend to progress well, for a reason worth understanding: after the initial gap closes, the depth of their training becomes an advantage rather than a handicap. The methodological instincts that made the transition awkward - insisting on identification, worrying about measurement validity, questioning whether an effect is real - are exactly the instincts that separate senior practitioners from junior ones.
 
 The pattern in the Dutch market is that such candidates start slightly behind their data science-trained peers and overtake them within a few years, particularly in roles where being wrong is expensive.
+
+## Portfolio Projects That Bridge Your Background
+
+A portfolio project is most convincing when it connects your existing expertise to AI and data work.
+
+**Econometrics.** A forecasting or causal inference project on public economic data shows how your statistical training applies to business problems.
+
+**Physics.** A project involving sensor data, simulation or physical modelling demonstrates your quantitative depth while adding modern machine learning tools.
+
+**Psychology.** A project on survey data, experimental design or behavioural analysis shows your understanding of measurement and bias.
+
+**Show engineering habits.** Whatever the topic, use version control, readable code and a clear README.
+
+A single, well-documented project that combines your original discipline with modern data tooling is usually more convincing to Dutch employers than several generic tutorials, because it shows both depth and the ability to apply it to new problems.
 
 ## Key Takeaways
 

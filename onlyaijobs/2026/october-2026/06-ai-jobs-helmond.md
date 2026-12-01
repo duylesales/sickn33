@@ -156,6 +156,36 @@ Many strong candidates for Helmond's mobility roles don't come from the automoti
 
 Hiring managers in this sector often say that domain knowledge about vehicles can be learned within months, while a disciplined approach to validation and safety takes years to develop. Candidates who can demonstrate that discipline from another field are therefore genuinely competitive, even without an automotive background.
 
+## Questions Worth Asking Before Joining
+
+Smart mobility employers around Helmond range from vehicle manufacturers and suppliers to test facilities, research organisations and startups. Asking specific questions helps you see what a role really involves.
+
+**How much work happens in simulation versus real vehicles?** Some roles are almost entirely simulation-based, while others involve regular testing on tracks or public roads. Ask how your time is divided.
+
+**What safety processes apply?** Automotive development follows strict safety standards. Ask how these affect daily work, documentation and release cycles.
+
+**Who owns the vehicle platform?** At suppliers, the customer often controls requirements and data. Ask how much influence your team has.
+
+**What data is available?** Ask about the size and diversity of driving datasets, labelling processes and data storage.
+
+**How is the team organised?** Perception, planning, control and validation teams work closely together. Ask where your role sits and how teams communicate.
+
+**What is the funding situation?** Startups and research projects depend on investors or grants. Ask about stability and runway.
+
+## A Portfolio Project in Perception
+
+Candidates without automotive experience can still show relevant skills with a perception project based on public data.
+
+**Use an open driving dataset.** Several public datasets contain camera, lidar or radar data with labelled objects.
+
+**Evaluate by condition.** Report performance separately for night, rain, occlusion and different object types. Automotive employers care most about rare and difficult situations.
+
+**Discuss failure modes.** Show examples where the model fails and explain the potential safety implications.
+
+**Consider runtime.** Measure how fast the model runs and discuss whether it could work on embedded hardware.
+
+A project like this shows awareness of the issues that define real automotive perception work.
+
 ## Key Takeaways
 
 - Automotive Campus Helmond, TNO and Siemens' simulation activities form the core of Helmond's mobility cluster.

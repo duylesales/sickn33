@@ -1,18 +1,18 @@
 ---
-Title: "The Expat Tax Ruling and AI Professionals: What Moving to the Netherlands Actually Costs"
+Title: "The 30 Percent Ruling in the Netherlands for AI Professionals: What Moving Here Actually Costs"
 Keywords: 30 percent ruling netherlands, expat tax ruling ai professionals, highly skilled migrant salary threshold, relocating to netherlands tech job, ind sponsor, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (International AI or ML professional considering the Netherlands)
 Content Format: Career Guide
 ---
 
-# The Expat Tax Ruling and AI Professionals: What Moving to the Netherlands Actually Costs
+# The 30 Percent Ruling in the Netherlands for AI Professionals: What Moving Here Actually Costs
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Expat Tax Ruling and AI Professionals: What Moving to the Netherlands Actually Costs",
+  "headline": "The 30 Percent Ruling in the Netherlands for AI Professionals: What Moving Here Actually Costs",
   "description": "The Dutch expat tax facility has been reduced and reformed repeatedly, and it is only one part of the arithmetic for an international AI professional weighing a move.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -150,6 +150,16 @@ The alternative deserves serious consideration. Eindhoven and the surrounding hi
 The country is also small and the rail network is dense: living in a regional city does not isolate you the way it might elsewhere in Europe. A Saturday in Amsterdam is a train ride, not an expedition.
 
 The practical suggestion is straightforward. Run your job search on the work rather than the postcode, then evaluate housing, commute and community for the specific location. Candidates who do this frequently find both a better role and a better standard of living than those competing for the same Randstad vacancies as everyone else.
+
+## Planning for When the Facility Ends
+
+The expat tax facility is temporary, with a maximum duration of five years. Many international employees are surprised by the drop in net income when it ends.
+
+**Calculate your net salary without the facility.** Know in advance what your income will be once it expires.
+
+**Plan housing and commitments accordingly.** Avoid fixed costs that only work with the higher net income.
+
+**Negotiate with the end in mind.** Salary reviews over five years should reflect the coming change.
 
 ## Key Takeaways
 

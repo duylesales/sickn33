@@ -1,18 +1,18 @@
 ---
-Title: "De prijs van een mismatch bij AI-werving: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste"
+Title: "De prijs van een verkeerde AI-aanname: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste"
 Keywords: verkeerde ai aanname, mismatch werving data scientist, kosten van een mishire, ai recruitment nederland, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# De prijs van een mismatch bij AI-werving: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste
+# De prijs van een verkeerde AI-aanname: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "De prijs van een mismatch bij AI-werving: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste",
+  "headline": "De prijs van een verkeerde AI-aanname: waarom snel de verkeerde persoon aannemen duurder is dan langzaam de juiste",
   "description": "Een verkeerde AI-aanname kost meer dan alleen het salaris van de periode dat iemand in dienst was. Een kijk op waar die kosten in de praktijk vandaan komen.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

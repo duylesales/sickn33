@@ -1,18 +1,18 @@
 ---
-Title: "Carrières in AI-ethiek en -governance in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt"
+Title: "AI-ethiek vacatures en governance-carrières in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt"
 Keywords: ai ethiek vacatures nederland, ai governance carriere, eu ai act vacatures, verantwoorde ai nederland, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# Carrières in AI-ethiek en -governance in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt
+# AI-ethiek vacatures en governance-carrières in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Carrières in AI-ethiek en -governance in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt",
+  "headline": "AI-ethiek vacatures en governance-carrières in Nederland: een nieuwe categorie die zichzelf in realtime uitvindt",
   "description": "AI-governancerollen bestaan omdat compliance-eisen een echte behoefte creëerden, maar titels en grenzen worden nog per bedrijf uitgevonden. Een analyse van hoe je in deze categorie zoekt en wat de rol werkelijk inhoudt.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

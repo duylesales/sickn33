@@ -1,18 +1,18 @@
 ---
-Title: "Je AI-markt kiezen in Nederland: een beslissingskader"
+Title: "Je AI-loopbaan en -markt kiezen in Nederland: een beslissingskader"
 Keywords: ai loopbaan kiezen nederland, ai arbeidsmarkt nederland overzicht, machine learning sectorvergelijking, loopbaanstrategie nederland, OnlyAIJobs
 Buyer Stage: Consideration / Career Strategy
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# Je AI-markt kiezen in Nederland: een beslissingskader
+# Je AI-loopbaan en -markt kiezen in Nederland: een beslissingskader
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Je AI-markt kiezen in Nederland: een beslissingskader",
+  "headline": "Je AI-loopbaan en -markt kiezen in Nederland: een beslissingskader",
   "description": "Een synthese van Nederlandse AI-werkgelegenheid over sectoren en regio's, met een kader om te kiezen waar je een loopbaan bouwt op basis van probleemtype, toegankelijkheid, onderscheidend vermogen en geografisch risico.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -1,18 +1,18 @@
 ---
-Title: "Upskilling Your Own Staff or Hiring AI Talent? A Decision Framework for Dutch Employers"
+Title: "Upskilling vs. Hiring Data Scientists and AI Talent: A Decision Framework for Dutch Employers"
 Keywords: upskilling vs hiring data scientists, reskilling employees ai netherlands, train employees data science, omscholing data medewerkers, ai literacy training employer, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Upskilling Your Own Staff or Hiring AI Talent? A Decision Framework for Dutch Employers
+# Upskilling vs. Hiring Data Scientists and AI Talent: A Decision Framework for Dutch Employers
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Upskilling Your Own Staff or Hiring AI Talent? A Decision Framework for Dutch Employers",
+  "headline": "Upskilling vs. Hiring Data Scientists and AI Talent: A Decision Framework for Dutch Employers",
   "description": "Employers facing a shortage of AI and data talent can hire externally, develop existing employees or combine both. A decision framework for Dutch organisations, covering suitable roles for upskilling, costs, funding, training repayment rules and how to make internal development succeed.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -185,6 +185,18 @@ How an upskilling programme is introduced affects both participation and the rea
 **Share progress.** Presenting results from participants' projects shows the value of the programme and encourages others to engage.
 
 Where a programme affects many employees or changes job structures, the works council can play a constructive role in shaping communication and selection criteria.
+
+## Choosing the First Upskilling Cohort
+
+The success of an upskilling programme depends heavily on who takes part first. The first cohort sets the tone for the rest of the organisation.
+
+**Select for motivation and starting point.** Participants who already work with data, such as analysts or engineers, and who want to learn tend to progress fastest.
+
+**Choose people with real problems to solve.** Participants who can apply new skills directly to their work learn more and produce visible results.
+
+**Mix departments.** A cohort drawn from several teams spreads knowledge and builds a network across the organisation.
+
+**Secure manager support.** Participants need time to learn. Agree with their managers in advance how much time is available.
 
 ## Key Takeaways
 

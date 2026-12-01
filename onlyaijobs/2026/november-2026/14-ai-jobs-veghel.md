@@ -147,6 +147,18 @@ Large companies in Veghel work with numerous suppliers and engineering service f
 
 Veghel has no railway station, so most commuters travel by car via the A50 or by bus. Den Bosch, Eindhoven, Uden and Oss are all within a reasonable drive, and many employees live in surrounding towns and villages in Meierijstad and beyond. Housing is more affordable than in the Randstad, and the location between several Brabant cities means professionals can often switch employers without moving house.
 
+## A Portfolio Project That Speaks to Logistics Automation Employers
+
+Warehouse automation and logistics employers around Veghel look for candidates who understand how physical systems behave. A small simulation project demonstrates that better than a typical prediction exercise.
+
+**Simulate a simple warehouse.** Using an open-source discrete-event simulation library, model a few picking stations, a conveyor and incoming orders. Even a basic model reveals queues, bottlenecks and the effect of order batching.
+
+**Add a decision and measure it.** Compare two strategies, such as picking orders in arrival sequence versus grouping by zone, and measure throughput and waiting times. This is the kind of question engineering teams answer every day.
+
+**Test the peak.** Increase order volume to simulate a seasonal peak and show where the system breaks. Employers care far more about peak behaviour than average performance.
+
+**Explain limitations honestly.** State which real-world effects the model ignores, such as equipment failures or staff variability. That shows the engineering judgment employers value as much as the simulation itself.
+
 ## Key Takeaways
 
 - Veghel hosts the headquarters of Vanderlande and Jumbo and a large Mars chocolate factory, within the Agrifood Capital region.

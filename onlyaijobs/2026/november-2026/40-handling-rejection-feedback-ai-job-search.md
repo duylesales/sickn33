@@ -1,18 +1,18 @@
 ---
-Title: "Handling Rejection in an AI Job Search: How to Ask for Feedback, Read It Correctly and Keep Going"
+Title: "Rejected for a Data Science Job? How to Ask for Feedback, Read It Correctly and Keep Your AI Job Search Going"
 Keywords: rejected data science job, ask for feedback after rejection, job search rejection ai, afwijzing sollicitatie feedback, junior data scientist job search, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# Handling Rejection in an AI Job Search: How to Ask for Feedback, Read It Correctly and Keep Going
+# Rejected for a Data Science Job? How to Ask for Feedback, Read It Correctly and Keep Your AI Job Search Going
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Handling Rejection in an AI Job Search: How to Ask for Feedback, Read It Correctly and Keep Going",
+  "headline": "Rejected for a Data Science Job? How to Ask for Feedback, Read It Correctly and Keep Your AI Job Search Going",
   "description": "Rejections are a normal part of looking for AI and data jobs, especially at junior level. A guide to why rejections happen, how to ask for useful feedback, which rights candidates have in the Netherlands and how to adjust your search without losing momentum.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -148,6 +148,20 @@ She asks three employers for feedback. Two mention that her models were strong b
 ## A Common Misconception About Rejection
 
 The most common misconception is that rejection reflects personal worth or overall ability. In reality, many rejections are driven by factors outside the candidate's control, and even strong candidates receive many. A second misconception is that asking for feedback is inappropriate or annoying. When done politely and briefly, it is professional and often appreciated - and it sometimes leads to future opportunities.
+
+## Keeping a Simple Application Log
+
+Patterns in rejections are only visible if you record your applications consistently. A simple log turns a frustrating search into something you can analyse.
+
+**Record the basics.** For each application, note the date, company, role, channel, the version of your CV and letter, and the stage you reached.
+
+**Record what you learned.** After each interview, write down which questions were difficult and what feedback you received.
+
+**Review every few weeks.** Look for patterns: rejections at the same stage, better results through certain channels or role types where you progress further.
+
+**Act on what you see.** If CV-stage rejections dominate, revise your CV. If final-round rejections dominate, practise interviews or ask for more specific feedback.
+
+A log also protects your motivation. Seeing that you reached the final round three times in a month shows progress that individual rejections hide, and it gives you concrete facts to discuss with a mentor, career coach or former colleague who is helping you review your search.
 
 ## Key Takeaways
 

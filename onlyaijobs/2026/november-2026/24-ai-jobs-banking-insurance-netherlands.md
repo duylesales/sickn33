@@ -1,18 +1,18 @@
 ---
-Title: "AI Jobs in Dutch Banking and Insurance: Model Risk, Financial Crime and High-Risk AI"
+Title: "AI Jobs in Banking and Insurance in the Netherlands: Model Risk, Financial Crime and High-Risk AI"
 Keywords: ai jobs banking netherlands, data science insurance jobs, model risk jobs netherlands, financial crime data science, ai act credit scoring, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# AI Jobs in Dutch Banking and Insurance: Model Risk, Financial Crime and High-Risk AI
+# AI Jobs in Banking and Insurance in the Netherlands: Model Risk, Financial Crime and High-Risk AI
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI Jobs in Dutch Banking and Insurance: Model Risk, Financial Crime and High-Risk AI",
+  "headline": "AI Jobs in Banking and Insurance in the Netherlands: Model Risk, Financial Crime and High-Risk AI",
   "description": "Dutch banks and insurers are among the largest employers of data scientists in the country. A guide to the types of AI work they do, the supervisors and rules that govern it, and what candidates should know before joining.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -140,6 +140,20 @@ Data professionals in banking and insurance can grow along several paths: senior
 - **How are explainability and fairness assessed?** Mature teams have concrete methods and standards.
 - **What data platform and tooling are used?** This affects productivity and learning.
 - **How do compliance and business teams collaborate with data scientists?** Collaboration determines whether models reach production.
+
+## Documentation as a Core Skill in Financial Services AI
+
+In banks and insurers, a model that is not properly documented cannot be used, however well it performs. Documentation is therefore a core skill, not an administrative task.
+
+**Model documentation covers the full life cycle.** It describes the purpose, data sources, assumptions, methodology, performance, limitations and monitoring plan. Validators and supervisors read it closely.
+
+**Write for a critical reader.** Independent model validation teams look for weaknesses. Clear explanations of why choices were made, and which alternatives were rejected, make reviews faster and smoother.
+
+**Keep documentation alive.** Models change, data changes and regulations change. Documentation that is not updated quickly becomes a compliance risk.
+
+**Make it reproducible.** Validators should be able to reproduce your results from the documented data and code. Version control and clear data lineage support this.
+
+Candidates who mention documentation and validation in interviews, and who can describe how they keep it up to date, signal readiness for regulated environments.
 
 ## Key Takeaways
 

@@ -154,6 +154,22 @@ Industrial employers vary enormously in data maturity. Before accepting an offer
 
 The maritime and process industries around Dordrecht are under pressure to cut emissions. Shipyards are building vessels with alternative fuels and electric propulsion, inland shipping companies are experimenting with battery containers and hydrogen, and chemical producers are electrifying processes. Each of these changes creates data questions: how to size batteries against real sailing profiles, how to schedule charging, how to verify emission reductions for reporting under the EU ETS, and how to redesign process control when energy sources change. For data professionals, the transition turns a traditional industrial region into a place where new, unsolved problems are appearing at a steady pace.
 
+## A Portfolio Project for Industrial Data Roles
+
+Industrial employers in the Drechtsteden look for candidates who understand process data. A small project built on a realistic industrial dataset demonstrates that better than a typical consumer data exercise.
+
+**Use a benchmark process dataset.** Simulated chemical process datasets, such as the widely used Tennessee Eastman process benchmark, contain sensor readings for normal operation and different fault scenarios. They are designed for research on process monitoring.
+
+**Detect and explain faults.** Build a model that detects when the process leaves normal operation, and show which sensors contribute to the detection. Engineers want to know why an alarm is raised, not just that it is.
+
+**Consider false alarms.** Report how often the model raises alarms during normal operation. In real plants, too many false alarms lead operators to ignore the system.
+
+**Respect time dependencies.** Process data is strongly autocorrelated. Show that your validation reflects this, for example by splitting data in time.
+
+**Explain the operational impact.** Write a short note describing how the model could be used in a control room and what operators would need to trust it.
+
+This project shows that you understand the practical constraints of industrial data work, which is exactly what employers in maritime, chemical and manufacturing companies around Dordrecht look for.
+
 ## Key Takeaways
 
 - Dordrecht is the heart of the Drechtsteden, a maritime and industrial region at the meeting point of several rivers.

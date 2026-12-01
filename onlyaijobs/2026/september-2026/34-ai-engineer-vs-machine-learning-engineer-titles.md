@@ -127,6 +127,18 @@ Because the underlying work differs, so do interview processes, even when the ti
 2. Do you enjoy working with training data, experimentation and model behaviour at the level of weights and metrics? You will likely enjoy model-building ML Engineer roles.
 3. Do you want to stay adaptable as the boundary shifts? Build one project in each layer - for example a retrieval assistant over Dutch public documents and a custom forecasting model on open data - and be able to discuss both.
 
+## Presenting Yourself When You Fit Both Titles
+
+Many engineers with a few years of experience genuinely qualify for both AI Engineer and ML Engineer roles. The risk is a CV that tries to be both and ends up reading as neither.
+
+**Keep one core CV and adjust the top third.** The profile summary, the order of your skills and the first two bullets of your most recent role are what screeners read. For integration-focused AI Engineer roles, lead with systems you built on top of foundation models, the evaluation approach you used and how you handled cost and latency. For ML Engineer roles, lead with models you trained or retrained, the data pipelines behind them and how you monitored them in production.
+
+**Describe the same project twice if necessary.** A retrieval system can be framed as an integration achievement - prompt design, retrieval quality, guardrails - or as an ML achievement - embedding fine-tuning, evaluation sets, drift monitoring. Both descriptions can be true; choose the one that matches the role.
+
+**Use the posting's own vocabulary in your application,** but only for work you actually did. Interviewers on both sides probe quickly, and a borrowed term without the experience behind it costs more than a missing keyword.
+
+**Say explicitly that you work across both layers.** That combination is increasingly what employers want, so it belongs in the summary rather than hidden in a skills list.
+
 ## Key Takeaways
 
 - The distinction between AI Engineer and ML Engineer is real at some employers but inconsistent across the market.

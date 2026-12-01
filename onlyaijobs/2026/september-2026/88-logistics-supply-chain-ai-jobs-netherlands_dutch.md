@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in logistiek en supply chain: operations research in vermomming"
+Title: "AI-vacatures in logistiek en supply chain in Nederland: operations research in vermomming"
 Keywords: logistiek ai vacatures nederland, supply chain data science, operations research nederland, warehouse optimalisatie, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in logistiek en supply chain: operations research in vermomming
+# AI-vacatures in logistiek en supply chain in Nederland: operations research in vermomming
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in logistiek en supply chain: operations research in vermomming",
+  "headline": "AI-vacatures in logistiek en supply chain in Nederland: operations research in vermomming",
   "description": "Nederlandse logistieke AI-werkgelegenheid loopt van havens en distributie tot binnenvaart, spoor, luchtvracht en retailketens, en de schaarste vaardigheid is operations research in plaats van machine learning.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

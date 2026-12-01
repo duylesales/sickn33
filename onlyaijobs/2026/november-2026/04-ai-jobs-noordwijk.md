@@ -137,6 +137,20 @@ A strong portfolio project for this market does not need to be large. It should 
 - **What is the processing cost per area or per customer?** Satellite data processing can be expensive; understanding unit economics shows whether the company has thought about scaling.
 - **Is the work subject to export control or security restrictions?** This affects who can join and what you can later discuss publicly.
 
+## How Space Data Skills Transfer to Other Sectors
+
+A common worry about specialised space work is that it narrows your options. In practice, the skills built around satellite data and mission systems transfer well beyond the space sector.
+
+**Earth observation skills transfer to agriculture, insurance and energy.** Analysing satellite imagery for crop monitoring, flood extent, land use or infrastructure condition is directly relevant to agritech companies, insurers, grid operators and government agencies across the Netherlands.
+
+**Onboard and edge processing transfers to embedded AI.** Working under strict limits on power, memory and bandwidth is the same discipline required in industrial sensors, vehicles and medical devices.
+
+**Reliability and verification transfer to any safety-critical domain.** Space projects demand rigorous testing, traceability and documentation. Those habits are valued in medical technology, aviation, defence and the energy sector.
+
+**Large-scale data handling transfers everywhere.** Processing and cataloguing very large volumes of sensor data builds data engineering skills that every data-intensive employer needs.
+
+This means a few years in the Noordwijk ecosystem are less of a gamble than they might appear. When you describe the work on a CV, translate it into these broader terms so that recruiters outside the sector recognise its value.
+
 ## Key Takeaways
 
 - ESA ESTEC in Noordwijk is ESA's largest establishment; much work around it is carried out by contractors and service companies.

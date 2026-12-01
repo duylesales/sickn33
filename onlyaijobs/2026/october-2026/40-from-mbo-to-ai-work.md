@@ -138,6 +138,28 @@ Consider a realistic path. A team lead in a distribution centre with an MBO leve
 
 That single, documented result becomes the centrepiece of an internal application for a junior supply chain analyst role. Their process knowledge - knowing how picking, receiving and counting actually work on the floor - lets them interpret the data faster than a newly hired graduate could. Two years later, with a Power BI certification and several more analyses behind them, they are a full supply chain analyst. Nothing about this path required a university degree; it required recent skills, a concrete result and explicit use of existing process knowledge.
 
+## Funding Further Training
+
+Additional training often makes the difference for MBO graduates moving into data work. Several funding options exist, although schemes change over time, so always check the current rules.
+
+**Employer funding.** Many employers pay for training that benefits the role. Ask about training budgets during interviews or in your current job.
+
+**Sector training funds.** Many sectors have training and development funds, financed by employers and employees, that support courses for workers in the sector.
+
+**Student finance and lifelong learning credit.** The Leven Lang Leren Krediet allows people to borrow for tuition fees for certain programmes, including part-time HBO studies.
+
+**UWV and municipalities.** People who are unemployed or at risk of unemployment may be eligible for support for retraining.
+
+**Collective agreements.** Some collective agreements include individual development budgets.
+
+**Free and low-cost courses.** Online courses, open university modules and public library programmes offer affordable starting points.
+
+Plan your training together with a realistic budget and a clear goal, such as a specific role or certificate.
+
+Many MBO graduates combine several of these options over time, for example starting with an employer-funded course and later continuing with a part-time HBO programme while working in a data-related role.
+
+Before choosing a course, ask an employer or a professional in the role you want which training they would recommend. Their answer often saves time and money, because it shows which programmes are actually recognised in your region and sector.
+
 ## Key Takeaways
 
 - Operational data analyst, quality-with-data and data infrastructure support roles are accessible from an MBO background.

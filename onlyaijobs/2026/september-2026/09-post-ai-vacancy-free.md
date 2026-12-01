@@ -1,18 +1,18 @@
 ---
-Title: "Posting an AI Vacancy for Free: What a Niche Job Board Does Differently From Indeed"
+Title: "Post a Job for Free in the Netherlands: What a Niche Job Board Does Differently From Indeed for AI Vacancies"
 Keywords: post a job for free netherlands, post ai vacancy, recruit ai specialist, hire data scientist netherlands, niche job board, find machine learning engineer
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Posting an AI Vacancy for Free: What a Niche Job Board Does Differently From Indeed
+# Post a Job for Free in the Netherlands: What a Niche Job Board Does Differently From Indeed for AI Vacancies
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Posting an AI Vacancy for Free: What a Niche Job Board Does Differently From Indeed",
+  "headline": "Post a Job for Free in the Netherlands: What a Niche Job Board Does Differently From Indeed for AI Vacancies",
   "description": "A recruiter's view of why an AI vacancy on a general platform mostly produces irrelevant applications, which free posting channels exist in the Netherlands, and what a specialist platform does structurally differently.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

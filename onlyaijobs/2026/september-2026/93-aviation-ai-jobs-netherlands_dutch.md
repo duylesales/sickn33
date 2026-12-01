@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in de luchtvaart: planning, veiligheid en een luchthaven die vol zit"
+Title: "AI-vacatures in de luchtvaart in Nederland: planning, veiligheid en een luchthaven die vol zit"
 Keywords: luchtvaart ai vacatures nederland, airline data science, schiphol machine learning, luchtverkeersleiding data, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in de luchtvaart: planning, veiligheid en een luchthaven die vol zit
+# AI-vacatures in de luchtvaart in Nederland: planning, veiligheid en een luchthaven die vol zit
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in de luchtvaart: planning, veiligheid en een luchthaven die vol zit",
+  "headline": "AI-vacatures in de luchtvaart in Nederland: planning, veiligheid en een luchthaven die vol zit",
   "description": "Nederlandse luchtvaart-AI-werkgelegenheid loopt van luchtvaartmaatschappijen en luchthavenoperaties tot luchtverkeersleiding, onderhoud en vracht, gevormd door een hubluchthaven die onder harde capaciteits- en milieurandvoorwaarden opereert.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

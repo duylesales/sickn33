@@ -154,6 +154,38 @@ For candidates, this means that logistics data roles increasingly overlap with r
 
 Logistics in Brabant faces a persistent shortage of both operational staff and specialists. For data professionals, that shortage has two consequences. First, employers value data work that directly reduces the need for scarce labour, such as better labour planning and automation support. Second, candidates with logistics data skills have a relatively strong negotiating position, especially outside the big cities where fewer specialists live. Ask about training budgets, hybrid working arrangements and development paths during negotiations - regional employers are often more flexible than candidates expect.
 
+## A Portfolio Project in Cross-Border Distribution
+
+Logistics employers around Roosendaal value candidates who understand distribution problems across borders. A small project can demonstrate this understanding.
+
+**Model a distribution network.** Using public location data, create a simple network of a distribution centre in West Brabant serving stores in the Netherlands and Belgium.
+
+**Include practical constraints.** Add delivery time windows, vehicle capacity and different holidays in both countries.
+
+**Optimise routes or allocation.** Use an open-source optimisation library to plan deliveries and compare different strategies.
+
+**Analyse the effect of differences.** Show how national holidays, different promotion calendars or regulations affect workload and planning.
+
+**Explain the business impact.** Translate your results into costs, service levels and staffing needs.
+
+Projects like this show that you can handle the operational details that make cross-border logistics distinctive.
+
+## Questions Worth Asking Before Joining
+
+**How mature is the data infrastructure?** Many logistics companies rely on warehouse management systems with limited data access. Ask how data is extracted and used.
+
+**Who uses the analyses?** Ask whether planners, operations managers or customers use your work.
+
+**How does the company handle peaks?** Peak periods affect workload for data teams too.
+
+**Is cross-border work part of the role?** Ask whether you will work with Belgian colleagues or customers.
+
+**What is the growth path?** Ask about opportunities in analytics, operations or management.
+
+Asking these questions early saves time for both sides. Logistics employers in West Brabant often have lean teams, and they appreciate candidates who show an interest in how the operation actually works rather than only in the tools.
+
+The answers also help you compare offers in Roosendaal with roles in Breda, Bergen op Zoom or across the border in the Antwerp region, which are often within the same commuting radius.
+
 ## Key Takeaways
 
 - Roosendaal sits between the ports of Rotterdam, Antwerp-Bruges and Moerdijk, with Borchwerf as a major logistics location.

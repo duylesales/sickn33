@@ -135,6 +135,22 @@ Data professionals from finance, retail or technology can transition successfull
 - **Could the tool qualify as a medical device?** This affects documentation and timelines.
 - **What secure research or analytics environment is available?** Infrastructure strongly influences productivity.
 
+## Working With Clinicians
+
+Clinicians determine whether healthcare AI is used, ignored or actively resisted. Data professionals who work well with them have far more impact than those who do not.
+
+**Their time is the scarcest resource in the hospital.** Ask for short, focused meetings with a clear question. Prepare examples rather than abstract explanations, and respect clinical schedules, including night and weekend shifts.
+
+**Start from their problem, not your method.** A cardiologist who wants fewer unnecessary follow-up visits cares about that outcome, not about which algorithm you use. Frame every proposal in terms of patient care or workload.
+
+**Involve them in defining the outcome.** Clinicians know which labels in the record are reliable and which are not. A diagnosis code recorded for billing purposes may not reflect the clinical reality.
+
+**Show errors openly.** Clinicians trust a model more when you show them where it fails. Present cases the model got wrong and discuss them together.
+
+**Respect professional responsibility.** In Dutch healthcare, clinicians remain responsible for decisions about patients. Design tools that support their judgment rather than replace it, and make the reasoning visible.
+
+Candidates who can describe a good working relationship with clinical colleagues stand out in hospital interviews, often more than those with the most advanced technical background.
+
 ## Key Takeaways
 
 - Healthcare AI in the Netherlands is driven by capacity pressure, administrative burden and national agreements on appropriate care.

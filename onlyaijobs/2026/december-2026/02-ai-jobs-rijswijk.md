@@ -133,6 +133,22 @@ The trade-off is character: this is an office and business-park environment, not
 
 Specialists in retrieval and multilingual NLP are scarce, and the experience transfers unusually well: legal tech, scientific publishing, e-discovery, enterprise search and any organisation trying to make sense of its own document archive all need the same skills. Within institutions, growth typically runs either towards technical leadership of a search or data platform, or towards the governance side - model documentation, quality assurance and the oversight functions that regulation is steadily making more important.
 
+## A Portfolio Project in Search Evaluation
+
+Search and retrieval roles in Rijswijk depend on one skill above all: measuring whether a search system actually helps the people who use it. A small project can demonstrate that skill far better than a demonstration of the latest model.
+
+**Pick a document collection with expert queries.** Public collections of patents, legal texts or scientific abstracts are available, and some come with queries and relevance judgements created for research evaluations. Choose one where the documents are long and technical.
+
+**Build two systems and compare them.** A classic keyword-based ranking such as BM25 and a semantic search system based on embeddings are a good pair. Many candidates assume the semantic system will win; often it does not, or only for certain query types.
+
+**Measure recall, not just precision.** Professional searchers, such as patent examiners, care about not missing relevant documents. Report recall at different cut-offs and discuss which documents each system missed.
+
+**Analyse failures by query type.** Group queries by length, technical vocabulary or language and show where each system performs well or poorly. This mirrors how institutional search teams make decisions.
+
+**Write for a professional user.** End with a short explanation of what the results would mean for an examiner's daily work, including time spent reviewing results.
+
+This project shows evaluation discipline and domain awareness, which are exactly the qualities institutional search employers struggle to find.
+
 ## Key Takeaways
 
 - Rijswijk hosts a major European Patent Office site, applied research facilities including TNO, and the large Plaspoelpolder business park.

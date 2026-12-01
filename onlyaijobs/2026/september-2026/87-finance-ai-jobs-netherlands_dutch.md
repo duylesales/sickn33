@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in financiën en verzekeren: modelleren onder toezicht"
+Title: "AI-vacatures in finance en verzekeren in Nederland: modelleren onder toezicht"
 Keywords: finance ai vacatures nederland, bank data science vacatures, verzekeren machine learning, fintech ai carriere, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in financiën en verzekeren: modelleren onder toezicht
+# AI-vacatures in finance en verzekeren in Nederland: modelleren onder toezicht
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in financiën en verzekeren: modelleren onder toezicht",
+  "headline": "AI-vacatures in finance en verzekeren in Nederland: modelleren onder toezicht",
   "description": "AI-werkgelegenheid in de Nederlandse financiële sector loopt van banken en verzekeraars tot pensioenuitvoerders, betaalbedrijven en vermogensbeheerders, waar toezichtverwachtingen over modelgovernance het technische werk meer vormen dan de technieken.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

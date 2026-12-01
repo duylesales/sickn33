@@ -1,18 +1,18 @@
 ---
-Title: "Writing and Speaking Publicly About Your AI Work: The Cheapest Career Investment in a Small Market"
+Title: "A Technical Blog for Your AI Career: Writing and Speaking Publicly as the Cheapest Investment in a Small Market"
 Keywords: technical blog ai career, speaking at meetups netherlands, personal brand data scientist, writing about machine learning work, professional visibility netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Writing and Speaking Publicly About Your AI Work: The Cheapest Career Investment in a Small Market
+# A Technical Blog for Your AI Career: Writing and Speaking Publicly as the Cheapest Investment in a Small Market
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Writing and Speaking Publicly About Your AI Work: The Cheapest Career Investment in a Small Market",
+  "headline": "A Technical Blog for Your AI Career: Writing and Speaking Publicly as the Cheapest Investment in a Small Market",
   "description": "In a country where the data community fits in a few hundred rooms, writing one good article or giving one honest talk changes who knows you - with confidentiality rules to respect along the way.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -139,13 +139,19 @@ It also demonstrates something about how you would represent the team. Data prof
 
 This is why a single thoughtful article frequently produces interview invitations that a polished CV does not. The CV asserts competence; the article demonstrates it. In a small market where the same hiring managers see the same candidates repeatedly, that difference compounds over a career in a way that is difficult to replicate by any other means.
 
-## Key Takeaways
+## Measuring Whether Writing Is Paying Off
 
-- The Dutch data community is small enough that one article or talk can make you visible in a niche.
-- Write about problems you solved, things that failed, and comparisons from real use - not tutorials.
-- Anonymise and generalise, ask your employer early, and have a colleague review before publishing.
-- Meetups are short of speakers and forgiving of first-timers; internal talks are good practice.
-- Dutch-language technical writing is underserved and can make you visible to local employers specifically.
+Public writing is a long-term investment, but you can still track whether it works.
+
+**Look at who contacts you.** Recruiters, hiring managers and peers who mention your posts are a strong signal.
+
+**Track interview conversations.** Note how often interviewers bring up your writing or talks.
+
+**Watch invitations.** Requests to speak at meetups or contribute to publications show growing visibility.
+
+**Ignore vanity metrics.** Page views matter less than the quality of the people reading.
+
+Review these signals every six months or so. If nothing has changed after a year of regular writing, adjust the topics, the audience or the format rather than giving up on public writing altogether, because the benefits often arrive later than expected.
 
 ## A Practical First Piece
 
@@ -162,6 +168,14 @@ Describe what did work, in enough detail that a competent reader could reproduce
 Close with what you would do differently and what remains unsolved. Admitting an open problem invites conversation, which is the entire point.
 
 Eight hundred to twelve hundred words is plenty. Longer is not better, and a piece that is finished and published beats a perfect draft that never leaves your machine.
+
+## Key Takeaways
+
+- The Dutch data community is small enough that one article or talk can make you visible in a niche.
+- Write about problems you solved, things that failed, and comparisons from real use - not tutorials.
+- Anonymise and generalise, ask your employer early, and have a colleague review before publishing.
+- Meetups are short of speakers and forgiving of first-timers; internal talks are good practice.
+- Dutch-language technical writing is underserved and can make you visible to local employers specifically.
 
 ## Where to Start
 

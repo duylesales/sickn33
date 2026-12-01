@@ -1,18 +1,18 @@
 ---
-Title: "Universities and Niche Job Boards: A Partnership That Costs Little and Pays Off Directly"
+Title: "University Career Services and AI Job Boards: A Partnership That Costs Little and Pays Off Directly"
 Keywords: university career service ai, job board university partnership, students regional jobs, career center ai, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (University, career service or educational institution)
 Content Format: Policy Brief
 ---
 
-# Universities and Niche Job Boards: A Partnership That Costs Little and Pays Off Directly
+# University Career Services and AI Job Boards: A Partnership That Costs Little and Pays Off Directly
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Universities and Niche Job Boards: A Partnership That Costs Little and Pays Off Directly",
+  "headline": "University Career Services and AI Job Boards: A Partnership That Costs Little and Pays Off Directly",
   "description": "Career services often advise students to 'look locally' without a concrete tool to support that advice. A specialist, address-level job board can fill that gap.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

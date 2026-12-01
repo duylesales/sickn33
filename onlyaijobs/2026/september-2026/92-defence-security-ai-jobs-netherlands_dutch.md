@@ -1,18 +1,18 @@
 ---
-Title: "AI-vacatures in defensie en veiligheid: screening, randvoorwaarden en gewetensvragen"
+Title: "AI-vacatures in defensie en veiligheid in Nederland: screening, randvoorwaarden en gewetensvragen"
 Keywords: defensie ai vacatures nederland, veiligheidsscreening data science, sensorfusie carriere, cybersecurity ai nederland, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Sector Analysis
 ---
 
-# AI-vacatures in defensie en veiligheid: screening, randvoorwaarden en gewetensvragen
+# AI-vacatures in defensie en veiligheid in Nederland: screening, randvoorwaarden en gewetensvragen
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "AI-vacatures in defensie en veiligheid: screening, randvoorwaarden en gewetensvragen",
+  "headline": "AI-vacatures in defensie en veiligheid in Nederland: screening, randvoorwaarden en gewetensvragen",
   "description": "Nederlandse AI-werkgelegenheid in defensie en veiligheid loopt van marinesensorsystemen en toegepaste onderzoeksinstituten tot cybersecurity, politie en grensbeheer, met screeningseisen en ethische overwegingen die kandidaten vooraf horen te begrijpen.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

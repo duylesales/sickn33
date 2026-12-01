@@ -133,6 +133,18 @@ For anyone living in Breda, the Belgian port city of Antwerp is not "abroad" in 
 
 **Language and work culture.** The games sector in Breda is strongly internationally oriented, and English is often the working language there. At logistics and agrifood companies in West Brabant, Dutch is more often a requirement.
 
+## A First-Month Search Plan for the Breda Region
+
+Knowing that the market is split between creative technology and agrifood-logistics data work is only useful if it changes how you search. A simple four-week plan turns the analysis into applications.
+
+**Week one: set the radius, not the city.** Enter your home address and decide on a realistic door-to-door limit - forty-five minutes is a sensible starting point. That radius usually covers Breda itself, Etten-Leur, Oosterhout, Roosendaal and Tilburg, and depending on where you live, parts of the Drechtsteden and the Belgian border area.
+
+**Week two: search by work, not by title.** Run searches on forecasting, planning, quality inspection, computer vision and analytics engineering as well as "machine learning". In this region the relevant vacancy is often called Data Analyst, Business Intelligence Specialist or Process Engineer.
+
+**Week three: pick a segment deliberately.** Decide whether your next two years should build creative-technology depth or operational data depth. Both are valid, but applying to both with the same CV weakens each application.
+
+**Week four: apply to fewer roles with more preparation.** Three well-researched applications to employers whose operations you understand beat fifteen generic ones, especially in a region where hiring managers often know each other.
+
 ## Key Takeaways
 
 - Breda combines creative technology and games (BUas) with agrifood, logistics and industrial data in West Brabant.

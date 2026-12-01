@@ -1,18 +1,18 @@
 ---
-Title: "Writing an AI Job Description That Filters for the Right Candidates, Not Just More of Them"
+Title: "How to Write an AI Job Description That Filters for the Right Candidates, Not Just More of Them"
 Keywords: write ai job description, ai job posting tips, hiring ml engineer, ai recruiting best practices, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Writing an AI Job Description That Filters for the Right Candidates, Not Just More of Them
+# How to Write an AI Job Description That Filters for the Right Candidates, Not Just More of Them
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Writing an AI Job Description That Filters for the Right Candidates, Not Just More of Them",
+  "headline": "How to Write an AI Job Description That Filters for the Right Candidates, Not Just More of Them",
   "description": "Most AI job descriptions are written to maximise applications. A look at what to write instead if the goal is fewer, better-matched applicants.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -137,6 +137,18 @@ For candidates, the practical benefit is that an exact address, salary range and
 - **Buzzword stacking.** "GenAI, LLMs, agents, computer vision and MLOps" in a single mid-level role suggests an unrealistic scope.
 - **Hiding the data reality.** Candidates discover it in the first week anyway; stating it upfront prevents early attrition.
 - **No mention of evaluation or governance** for roles affecting customers, credit, hiring or health - experienced candidates read this as immaturity.
+
+## Testing the Posting Before It Goes Live
+
+A rewritten posting is still a hypothesis about what candidates will understand. The cheapest way to test it is to show it to one or two people who match your target profile before you publish.
+
+**Choose the right readers.** Ideal test readers are engineers or data scientists at roughly the level you want to hire, ideally outside your own team so they do not fill gaps with inside knowledge. A former colleague or someone from a local meetup works well.
+
+**Ask three specific questions.** What do you think you would be doing in your first three months? Would you apply, and if not, what stopped you? What would you ask in a first call? Their answers show whether the posting communicates what you intended.
+
+**Look for the gap between intention and reading.** If you meant "production ML in a small team" and the reader describes "analytics with some modelling", the posting needs rewriting, not the reader. If the questions they would ask in a first call are all answerable in the text, add those answers to the posting.
+
+**Repeat for each new role type, not each posting.** Once a template has been tested for a role family, later postings in that family need only a quick check. The time investment is small, and it prevents a posting from attracting the wrong pipeline for weeks before anyone notices.
 
 ## Key Takeaways
 

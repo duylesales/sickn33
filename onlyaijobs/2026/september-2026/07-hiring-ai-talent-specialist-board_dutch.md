@@ -1,18 +1,18 @@
 ---
-Title: "Waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform"
+Title: "AI-talent werven in Nederland: waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform"
 Keywords: ai talent werven nederland, vacature plaatsen, gratis vacature plaatsen, ai specialist werven, niche vacaturebank, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager of recruiter voor AI/ML/Data-rollen)
 Content Format: Decision-Stage Guide
 ---
 
-# Waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform
+# AI-talent werven in Nederland: waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform",
+  "headline": "AI-talent werven in Nederland: waarom je AI-vacature onzichtbaar is op een algemeen vacatureplatform",
   "description": "Een AI-vacature op een algemeen platform levert vooral irrelevante sollicitaties op. Een analyse van het onderliggende mechanisme, wat het je kost, en wat een gespecialiseerd platform structureel anders doet.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

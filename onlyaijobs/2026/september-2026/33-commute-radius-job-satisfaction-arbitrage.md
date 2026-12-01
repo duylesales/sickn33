@@ -1,18 +1,18 @@
 ---
-Title: "The Commute Radius Arbitrage: Why Two Identical Offers Aren't Actually Identical"
+Title: "Commute and Job Satisfaction: Why Two Identical Offers Aren't Actually Identical"
 Keywords: commute and job satisfaction, ai jobs near me, distance from home job search, work life balance ai jobs, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# The Commute Radius Arbitrage: Why Two Identical Offers Aren't Actually Identical
+# Commute and Job Satisfaction: Why Two Identical Offers Aren't Actually Identical
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Commute Radius Arbitrage: Why Two Identical Offers Aren't Actually Identical",
+  "headline": "Commute and Job Satisfaction: Why Two Identical Offers Aren't Actually Identical",
   "description": "Two AI job offers with the same salary and similar teams can produce very different qualities of life once actual commute time enters the comparison - a variable most candidates weigh far too lightly.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -122,6 +122,18 @@ Two offers with identical gross salaries can therefore differ in both hours and 
 Hybrid arrangements reduce the number of commuting days, but they do not make the commute irrelevant. With two office days a week, a 60-minute daily round-trip difference still amounts to roughly 90 hours a year; with three office days, around 140 hours. The calculation simply uses office days rather than all working days.
 
 Hybrid policies also change over time. An employer that allows two office days today may ask for three or four later. When a commute is only acceptable under the current hybrid policy, it is worth asking how stable that policy is - and, where possible, getting the arrangement in writing.
+
+## Using the Commute Calculation in Negotiation
+
+Most people run the commute calculation only to decide whether to accept. It is also a negotiation tool, and employers in the Netherlands are often more flexible on commute-related terms than on base salary.
+
+**Ask for an extra home-working day.** If the calculation shows that one offer costs you two extra hours a week, one additional fixed home-working day can neutralise most of that difference. For the employer it often costs nothing; for you it changes the annual total substantially.
+
+**Ask about travel allowances and the mobility package.** Many employers have room to adjust the travel allowance, provide a public transport card, offer a bike scheme or switch you from car reimbursement to a train-based arrangement. Make the request specific: name the route and the cost.
+
+**Ask about start times.** Shifting your hours by thirty minutes to avoid the peak can shorten a congested car or train journey considerably and makes the commute more predictable.
+
+**Frame it as a reason to accept, not a complaint.** "This role is my first choice, and the commute is the main difference with my other offer - could we close that gap with an extra home-working day?" gives the employer a clear, cheap way to win you. Hiring managers generally prefer that to a salary discussion.
 
 ## Key Takeaways
 

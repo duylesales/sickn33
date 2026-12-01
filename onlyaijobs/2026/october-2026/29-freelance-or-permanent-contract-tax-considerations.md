@@ -1,18 +1,18 @@
 ---
-Title: "Freelance or Permanent Contract as an AI Professional: Tax Considerations You Shouldn't Estimate Yourself"
+Title: "Freelance or Permanent as an AI Professional in the Netherlands: Tax Considerations You Shouldn't Estimate Yourself"
 Keywords: freelance ai professional netherlands, zzp or permanent contract, dba act ai freelancer, freelance data scientist tax, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Freelance or Permanent Contract as an AI Professional: Tax Considerations You Shouldn't Estimate Yourself
+# Freelance or Permanent as an AI Professional in the Netherlands: Tax Considerations You Shouldn't Estimate Yourself
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Freelance or Permanent Contract as an AI Professional: Tax Considerations You Shouldn't Estimate Yourself",
+  "headline": "Freelance or Permanent as an AI Professional in the Netherlands: Tax Considerations You Shouldn't Estimate Yourself",
   "description": "The choice between freelancing and a permanent contract as an AI professional has tax and legal aspects that go beyond a net rate comparison and require specialist advice.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -126,6 +126,24 @@ Before you accept an assignment as a freelancer, go through these points - and b
 5. **What happens at the end?** Clear deliverables and an end date support a project relationship; an open-ended assignment extended repeatedly deserves periodic reassessment.
 6. **Which contract is used?** Ask whether the client or intermediary uses a model agreement assessed by the Tax Administration, and check whether the practical situation matches it.
 7. **How are your risks covered?** Arrange your own disability insurance, liability insurance and financial buffer before the assignment starts, not after.
+
+## Building a Financial Buffer and Planning Insurance
+
+Freelancers carry risks that employees do not. Planning for them is part of a realistic comparison between freelance and permanent work, regardless of tax details.
+
+**Income gaps.** Assignments do not always follow each other directly. Many freelancers keep a buffer covering several months of living costs.
+
+**Illness and disability.** Employees are protected by sick pay and employee insurance; freelancers must arrange their own cover. Disability insurance for the self-employed can be expensive, and policy terms vary, so get advice before deciding.
+
+**Pension.** Freelancers build up pension themselves. Without a plan, this is easy to postpone.
+
+**Liability.** Some clients require professional liability insurance, especially for advisory work.
+
+**Administration.** Bookkeeping, invoicing and tax returns take time and sometimes require an accountant.
+
+**Holidays and training.** Freelancers do not receive paid holidays or training budgets.
+
+Including these costs in your comparison gives a more realistic picture of the difference between freelance and permanent income.
 
 ## Key Takeaways
 

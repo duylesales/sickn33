@@ -165,6 +165,18 @@ Candidates can build portfolio projects by evaluating open speech recognition mo
 - **Does any feature analyse emotions or identify speakers?**
 - **How are synthetic voices labelled and protected against misuse?**
 
+## Datasets and Tools for Dutch Speech Work
+
+Candidates who want to work on Dutch speech technology can build relevant experience with resources that are publicly available.
+
+**Dutch speech corpora.** The Spoken Dutch Corpus (Corpus Gesproken Nederlands) contains recordings of Dutch and Flemish speech in many styles, from read text to spontaneous conversation, and has been used in Dutch speech research for many years. Crowd-sourced datasets such as Common Voice also include Dutch recordings with varied speakers.
+
+**Open-source models and toolkits.** Large multilingual speech recognition models can be fine-tuned or evaluated on Dutch, and toolkits such as ESPnet and Kaldi remain in use in research and industry.
+
+**Evaluation on your own data.** Record or collect a small test set that reflects a specific use case, such as a regional accent or a domain vocabulary, and measure how a general model performs. That kind of focused evaluation is what employers do internally.
+
+A project combining these elements shows practical familiarity with Dutch speech and with the gap between general models and real deployments.
+
 ## Key Takeaways
 
 - Speech and audio AI is growing in healthcare documentation, media, customer contact, accessibility, automotive and industrial monitoring.

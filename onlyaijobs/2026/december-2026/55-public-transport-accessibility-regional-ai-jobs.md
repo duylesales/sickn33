@@ -1,18 +1,18 @@
 ---
-Title: "The Forty-Five Minute Rule: How Transport Accessibility Decides Which Regional Jobs Get Filled"
+Title: "Bereikbaarheid of a Bedrijventerrein by OV: The Forty-Five Minute Rule That Decides Which Regional AI Jobs Get Filled"
 Keywords: bereikbaarheid bedrijventerrein ov, public transport accessibility jobs, commuting radius netherlands, last mile bedrijventerrein, regional labour market accessibility, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Municipality, province or regional mobility and economic policy adviser)
 Content Format: Policy Brief
 ---
 
-# The Forty-Five Minute Rule: How Transport Accessibility Decides Which Regional Jobs Get Filled
+# Bereikbaarheid of a Bedrijventerrein by OV: The Forty-Five Minute Rule That Decides Which Regional AI Jobs Get Filled
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Forty-Five Minute Rule: How Transport Accessibility Decides Which Regional Jobs Get Filled",
+  "headline": "Bereikbaarheid of a Bedrijventerrein by OV: The Forty-Five Minute Rule That Decides Which Regional AI Jobs Get Filled",
   "description": "A vacancy's real candidate pool is everyone who can reach it in about forty-five minutes. In the Netherlands that number is set by rail frequency, the last kilometre from station to business park, and whether the person owns a car.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -104,6 +104,106 @@ Accessibility policy is usually justified in terms of congestion, emissions or e
 A region that makes its employment locations reachable within forty-five minutes by public transport and bicycle expands the effective labour pool of every employer within it, without building anything new or spending money on recruitment. It also retains people who would otherwise move closer to a more accessible job elsewhere, and it makes the regional labour market function as one market rather than several disconnected ones.
 
 For a province weighing a mobility investment against a talent attraction campaign, the accessibility measure is frequently the better purchase - and unlike a campaign, it keeps working after the budget ends.
+
+## Measuring Accessibility for Your Own Site
+
+Employers often assume their location is accessible without checking. Measuring accessibility gives a factual basis for decisions.
+
+**Use journey planners.** Calculate door-to-door travel times by public transport, bike and car from nearby towns and cities at peak hours.
+
+**Draw travel-time zones.** Maps showing which areas are within thirty, forty-five and sixty minutes illustrate the potential labour market.
+
+**Check timetables.** Note frequency of service, last connections and weekend service, especially for shift workers.
+
+**Ask employees.** Surveys reveal how people actually travel and where problems occur.
+
+**Compare with competitors.** Accessible competitors can attract candidates more easily.
+
+**Repeat after changes.** Timetable changes, new bus lines or road works affect accessibility.
+
+Measured accessibility helps employers decide on travel support, hybrid policies or even location choices.
+
+## Shared Mobility Solutions for Business Parks
+
+Business parks are often poorly served by public transport. Shared solutions can close the gap.
+
+**Shuttle buses.** Employers on a business park can jointly operate shuttles between the park and a nearby station.
+
+**Shared bikes and e-bikes.** Bike schemes for the last kilometre from the station to the workplace are relatively cheap and popular.
+
+**Mobility hubs.** Locations where public transport, shared bikes and parking come together improve connections.
+
+**Carpooling.** Digital platforms can match employees who live in the same area.
+
+**Cooperation with transport authorities.** Business park associations can negotiate better bus services with provinces and transport operators.
+
+**Cost-sharing.** Agreements between employers spread costs and make solutions viable.
+
+Shared solutions are often more effective than individual employer initiatives.
+
+## Showing Travel Times in Vacancies
+
+Candidates decide quickly whether a job is within reach. Clear travel information in vacancies helps them decide.
+
+**Give the exact address.** Candidates can calculate their own travel time.
+
+**Mention public transport connections.** Name the nearest station and bus lines.
+
+**Include travel times from key cities.** For example, the travel time from the nearest major city by train and bike.
+
+**Describe travel support.** Mention shuttles, bike schemes and travel allowances.
+
+**State hybrid options.** Fewer office days make longer journeys more acceptable.
+
+Clear information widens the pool of candidates who consider a vacancy realistic.
+
+## Timing, Shifts and Evening Connections
+
+Accessibility is not only about whether a bus or train exists, but whether it runs when people need to travel. For many regional employers, timing is the real problem.
+
+**Shift work.** Production, logistics and healthcare often start early or end late, when public transport runs less frequently or not at all.
+
+**Flexible office hours.** Office-based AI and data roles are more flexible, but late meetings or on-call duties can still create problems.
+
+**Weekend service.** Some regional connections run less often on weekends, which matters for roles with weekend work.
+
+**Reliability.** Long waits after a missed connection discourage public transport use.
+
+**Employer options.** Adjusting start and end times to timetables, organising carpooling or providing shuttle services can solve timing problems.
+
+Checking timetables against working hours reveals problems that average travel times hide.
+
+## Accessibility as a Factor in Location Decisions
+
+Companies choosing a new location or expanding an existing site often focus on cost and space. Accessibility deserves equal weight.
+
+**Labour market reach.** Calculate how many potential employees live within forty-five minutes by public transport and bike.
+
+**Future development.** Planned transport investments can improve or worsen accessibility over time.
+
+**Talent profile.** AI and data professionals often live in or near cities. Locations far from stations limit the candidate pool.
+
+**Total cost.** Savings on rent can be outweighed by higher recruitment costs and longer vacancies.
+
+**Regional cooperation.** Provinces and municipalities can provide accessibility analyses and advice.
+
+## Including Accessibility in Regional Labour Market Policy
+
+Transport and labour market policy are usually made by different departments. Bringing them together helps regions fill vacancies.
+
+**Joint analysis.** Combine vacancy data with accessibility maps to see where hard-to-fill jobs coincide with poor connections.
+
+**Prioritise investments.** Use labour market effects as one criterion when deciding on new bus lines, bike routes or station improvements.
+
+**Involve employers.** Business park associations and large employers can co-finance or co-design solutions.
+
+**Experiment and evaluate.** Pilot shuttles or on-demand transport, measure use and decide whether to continue.
+
+**Communicate options.** Many employees do not know about existing connections or schemes. Clear information increases use.
+
+**Think long term.** Accessibility affects where companies settle and grow, which shapes regional employment for decades.
+
+For regions competing for scarce AI and data professionals, accessibility is one of the few factors that public policy can influence directly. A faster connection, a reliable shuttle or a safe bike route can make a vacancy realistic for hundreds of additional candidates. Measuring that effect, and reporting it alongside more traditional transport indicators such as passenger numbers and travel times, helps decision makers see the economic value of investments that might otherwise look modest on paper.
 
 ## Key Takeaways
 

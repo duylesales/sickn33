@@ -1,18 +1,18 @@
 ---
-Title: "Choosing Your AI Market in the Netherlands: A Decision Framework"
+Title: "Choosing Your AI Career and Market in the Netherlands: A Decision Framework"
 Keywords: choosing ai career netherlands, ai job market netherlands overview, machine learning sector comparison, career strategy netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Strategy
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Choosing Your AI Market in the Netherlands: A Decision Framework
+# Choosing Your AI Career and Market in the Netherlands: A Decision Framework
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Choosing Your AI Market in the Netherlands: A Decision Framework",
+  "headline": "Choosing Your AI Career and Market in the Netherlands: A Decision Framework",
   "description": "A synthesis of Dutch AI employment across sectors and regions, with a framework for choosing where to build a career based on problem type, accessibility, differentiation and geographic risk.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

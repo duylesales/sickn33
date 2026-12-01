@@ -1,18 +1,18 @@
 ---
-Title: "De reistijdarbitrage: waarom twee identieke aanbiedingen niet echt identiek zijn"
+Title: "Reistijd en werkplezier: waarom twee identieke aanbiedingen niet echt identiek zijn"
 Keywords: reistijd en werkplezier, ai vacatures bij mij in de buurt, afstand tot huis zoeken, werk-privebalans ai, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# De reistijdarbitrage: waarom twee identieke aanbiedingen niet echt identiek zijn
+# Reistijd en werkplezier: waarom twee identieke aanbiedingen niet echt identiek zijn
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "De reistijdarbitrage: waarom twee identieke aanbiedingen niet echt identiek zijn",
+  "headline": "Reistijd en werkplezier: waarom twee identieke aanbiedingen niet echt identiek zijn",
   "description": "Twee aanbiedingen met hetzelfde salaris zijn niet hetzelfde aanbod als de een negentig minuten per dag toevoegt. Een methode om die verborgen variabele zichtbaar te maken voordat je tekent.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

@@ -1,18 +1,18 @@
 ---
-Title: "The Motivation Letter for AI and Data Roles in the Netherlands: Still Read, Often Misused"
+Title: "The Motivation Letter for Data Scientist and AI Roles in the Netherlands: Still Read, Often Misused"
 Keywords: motivation letter data scientist, motivatiebrief data science, cover letter ai job netherlands, open sollicitatie data, application letter tech netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# The Motivation Letter for AI and Data Roles in the Netherlands: Still Read, Often Misused
+# The Motivation Letter for Data Scientist and AI Roles in the Netherlands: Still Read, Often Misused
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Motivation Letter for AI and Data Roles in the Netherlands: Still Read, Often Misused",
+  "headline": "The Motivation Letter for Data Scientist and AI Roles in the Netherlands: Still Read, Often Misused",
   "description": "Many Dutch employers still ask for a motivation letter, especially in the public sector, research and smaller companies. A guide to when it matters, how to structure it, how to write an open application and how to use AI tools without producing a generic letter.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -164,6 +164,18 @@ A common misconception is that motivation letters are a formality nobody reads. 
 - **One page, clear language, no generic phrases.**
 - **Salary only mentioned if requested; residence status briefly clarified if relevant.**
 - **Written in the language of the vacancy and checked for errors.**
+
+## Following Up After You Apply
+
+A motivation letter is not the last step in the process. A short and appropriate follow-up can keep your application visible without becoming a nuisance.
+
+**Wait for the stated deadline.** If the vacancy mentions a closing date or timeline, wait until it has passed before following up.
+
+**Send one short message.** Confirm your interest, mention one relevant point from your letter and ask about the next steps. Keep it to a few sentences.
+
+**Use the right channel.** If the vacancy names a contact person, use their email or phone number. Avoid contacting multiple people in the organisation at once.
+
+**Accept the outcome gracefully.** If you are rejected, thank them and ask briefly for feedback. Small Dutch AI teams remember professional behaviour.
 
 ## Key Takeaways
 

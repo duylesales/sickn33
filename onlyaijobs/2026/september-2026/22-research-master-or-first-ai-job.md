@@ -1,18 +1,18 @@
 ---
-Title: "Research Master or First Job in AI: How to Actually Make That Choice"
+Title: "Research Master or First AI Job in the Netherlands: How to Actually Make That Choice"
 Keywords: ai master netherlands, research master or job, ai traineeship, data science master netherlands, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student or recent graduate in AI/Data)
 Content Format: Career Guide
 ---
 
-# Research Master or First Job in AI: How to Actually Make That Choice
+# Research Master or First AI Job in the Netherlands: How to Actually Make That Choice
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Research Master or First Job in AI: How to Actually Make That Choice",
+  "headline": "Research Master or First AI Job in the Netherlands: How to Actually Make That Choice",
   "description": "A practical look at the choice between a research master and going straight into an AI job, without assuming that either option is objectively better.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -130,6 +130,16 @@ For each programme, look at the graduation project: is it carried out in a resea
 ## For International Students: the Orientation Year
 
 International students from outside the EU who graduate in the Netherlands can, under conditions, apply to the **IND** for a residence permit for the **orientation year for highly educated persons** (*zoekjaar hoogopgeleiden*). During that year you may work freely and look for a job; in addition, a lower salary threshold applies to highly skilled migrants who start work directly after the orientation year or their studies. That makes the choice between further study and work also a choice about the timing of residence rights for international students. Always check the current conditions with the IND.
+
+## Writing Down the Decision So You Can Revisit It
+
+Whichever route you choose, write a short decision record before you commit. It sounds bureaucratic, but it is the single most useful habit for a choice that feels large and turns out to be revisable.
+
+The record needs only four parts. **What you chose and when.** **The two or three reasons that actually decided it** - not every factor you considered, just the ones that tipped the balance. **What you expected to happen in the first year**, for example "I expect to work on production models within six months" or "I expect to know by the end of the first semester whether research suits me". **The signal that would make you reconsider**, written down in advance so you cannot rationalise it away later.
+
+Put a date in your calendar twelve months out and reread it. If the expectations held, you can stop second-guessing. If they did not, you have a concrete basis for changing course rather than a vague sense of regret.
+
+This matters because both routes generate their own justifications once you are inside them. Students tend to find reasons to continue studying; employees tend to find reasons the master can wait. A record written before either pressure applies is the most honest advice you will get - and it comes from you.
 
 ## Key Takeaways
 

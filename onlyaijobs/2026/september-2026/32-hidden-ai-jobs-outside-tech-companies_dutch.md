@@ -1,18 +1,18 @@
 ---
-Title: "De verborgen AI-arbeidsmarkt: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen"
+Title: "Verborgen vacatures in AI: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen"
 Keywords: verborgen vacatures ai, ai werk buiten tech, data scientist niet-tech bedrijf, machine learning traditionele sector, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
 ---
 
-# De verborgen AI-arbeidsmarkt: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen
+# Verborgen vacatures in AI: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "De verborgen AI-arbeidsmarkt: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen",
+  "headline": "Verborgen vacatures in AI: modelwerk binnen bedrijven die zichzelf geen tech-bedrijf noemen",
   "description": "Een groot deel van het meest interessante toegepaste AI-werk in Nederland zit bij bedrijven die zichzelf niet als tech-bedrijf presenteren, en dat werk is daardoor structureel moeilijker te vinden.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

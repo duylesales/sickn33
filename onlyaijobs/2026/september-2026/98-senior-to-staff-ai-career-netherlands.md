@@ -1,18 +1,18 @@
 ---
-Title: "From Senior to Staff in Dutch AI Teams: What Changes and What Does Not"
+Title: "From Senior to Staff Engineer in the Netherlands: What Changes in Dutch AI Teams and What Does Not"
 Keywords: staff engineer netherlands, senior data scientist progression, principal machine learning career, technical leadership netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Progression
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# From Senior to Staff in Dutch AI Teams: What Changes and What Does Not
+# From Senior to Staff Engineer in the Netherlands: What Changes in Dutch AI Teams and What Does Not
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "From Senior to Staff in Dutch AI Teams: What Changes and What Does Not",
+  "headline": "From Senior to Staff Engineer in the Netherlands: What Changes in Dutch AI Teams and What Does Not",
   "description": "A practical guide to progressing beyond senior level in Dutch machine learning roles, covering whether a senior technical track exists, what the work actually becomes, and how the Dutch context differs from other markets.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

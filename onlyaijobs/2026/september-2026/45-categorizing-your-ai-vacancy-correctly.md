@@ -1,18 +1,18 @@
 ---
-Title: "Categorizing Your AI Vacancy Correctly: Why 'Software Engineer' Undersells an ML Role"
+Title: "How to Categorize an AI Job Posting Correctly: Why 'Software Engineer' Undersells an ML Role"
 Keywords: categorize ai job posting, job posting category, ai vacancy title, ml role categorization, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Categorizing Your AI Vacancy Correctly: Why 'Software Engineer' Undersells an ML Role
+# How to Categorize an AI Job Posting Correctly: Why 'Software Engineer' Undersells an ML Role
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Categorizing Your AI Vacancy Correctly: Why 'Software Engineer' Undersells an ML Role",
+  "headline": "How to Categorize an AI Job Posting Correctly: Why 'Software Engineer' Undersells an ML Role",
   "description": "A vacancy that involves genuine machine learning work but gets filed under a generic engineering category misses the specialist candidates who filter by category rather than title.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

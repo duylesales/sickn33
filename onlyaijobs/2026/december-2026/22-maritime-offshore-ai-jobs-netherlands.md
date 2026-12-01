@@ -151,6 +151,22 @@ The analytical questions are genuinely interesting. How do you estimate soil pro
 
 Coastal protection adds a public dimension: sand nourishment to maintain the Dutch coastline is an ongoing national programme, and understanding how nourished sand moves requires survey data, morphological modelling and long-term monitoring. For candidates who want work that combines heavy industry, environmental science and national interest, dredging is one of the few fields that delivers all three.
 
+## Public Data for a Maritime Portfolio
+
+Candidates without maritime experience can still build relevant projects using public data.
+
+**Vessel position data.** AIS messages broadcast by ships provide positions, speeds and courses. Historical AIS data is available from several public and research sources.
+
+**Weather and sea state.** Reanalysis datasets, such as those from the Copernicus programme, provide historical wind and wave data.
+
+**Combine them.** A project that estimates how weather affects vessel speed, or identifies suitable weather windows for offshore operations, speaks directly to the problems employers face.
+
+**Explain limitations.** AIS data has gaps and errors. Discuss how you handled them.
+
+Projects like this show initiative and an understanding of the maritime data reality.
+
+Even a simple analysis of this kind gives you something concrete to discuss in an interview, and it shows that you understand why maritime data needs careful cleaning and context before any model can be trusted by operations staff or vessel crews.
+
 ## Key Takeaways
 
 - Dutch maritime and offshore work spans dredging, offshore wind, shipping, shipbuilding, survey and hydraulic engineering.

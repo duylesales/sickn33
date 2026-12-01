@@ -1,18 +1,18 @@
 ---
-Title: "The First 90 Days in a Junior AI Role: What Actually Determines How It Goes"
+Title: "Your First 90 Days in a New AI Job: What Actually Determines How a Junior Role Goes"
 Keywords: first 90 days new job ai, junior data scientist onboarding, starting a new ai job, OnlyAIJobs
 Buyer Stage: Awareness / Career Exploration
 Target Persona: A (Student or recent graduate starting a first AI role)
 Content Format: Career Guide
 ---
 
-# The First 90 Days in a Junior AI Role: What Actually Determines How It Goes
+# Your First 90 Days in a New AI Job: What Actually Determines How a Junior Role Goes
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The First 90 Days in a Junior AI Role: What Actually Determines How It Goes",
+  "headline": "Your First 90 Days in a New AI Job: What Actually Determines How a Junior Role Goes",
   "description": "The first three months in a junior AI role are judged less on technical output and more on a smaller set of behaviors that are easy to overlook when you're focused on proving your technical skill.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

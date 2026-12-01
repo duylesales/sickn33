@@ -162,6 +162,34 @@ Building such a model requires combining time series, lab measurements with meas
 
 Alkmaar has direct train connections to Amsterdam (roughly 30–35 minutes), Den Helder, Hoorn and Haarlem. A realistic search radius includes Heerhugowaard (part of Dijk en Waard), Schagen, Warmenhuizen, Castricum, Hoorn and Enkhuizen - which brings much of Seed Valley within reach. Some breeding companies are located in rural areas better reached by car or bike. Check current travel times in the NS journey planner.
 
+## A Portfolio Project With Food Quality Data
+
+Food producers in North Holland North look for candidates who understand quality and production data. A small project can demonstrate this.
+
+**Use public food quality data.** Research datasets on food composition, sensory evaluation or spectroscopic measurements are available through scientific publications and repositories.
+
+**Predict a quality characteristic.** For example, predict ripeness, fat content or taste scores from measurements.
+
+**Respect variability.** Natural products vary by season, origin and batch. Show how you account for this in validation, for instance by testing on batches or seasons not seen during training.
+
+**Explain results for production staff.** Translate model results into practical guidance, such as which measurements best predict quality and how often they should be taken.
+
+**Discuss implementation.** Explain how the model could be used on a production line and what would be needed to trust it.
+
+Projects like this show that you understand the variability and practical constraints of food production, which is what employers value.
+
+## Questions Worth Asking Before Joining
+
+**How are quality decisions made today?** Understanding current processes shows where data can help.
+
+**Who will you work with?** Ask about production managers, quality staff and engineers.
+
+**What data is collected?** Ask about sensors, laboratory measurements and data storage.
+
+**How seasonal is the work?** Production peaks affect timing of projects.
+
+Asking these questions shows genuine interest in the production process, which food producers value highly. It also helps you judge whether the company is ready to act on data, or whether your first months would mostly be spent collecting it.
+
 ## Key Takeaways
 
 - Alkmaar combines a historic dairy and food heritage with proximity to Seed Valley, Agriport A7 and a large hospital group.

@@ -1,18 +1,18 @@
 ---
-Title: "Robotics Engineering and AI in the Netherlands: Where Perception Meets Physical Constraints"
+Title: "Robotics Engineer Jobs and AI in the Netherlands: Where Perception Meets Physical Constraints"
 Keywords: robotics engineer vacature, ai robotics jobs netherlands, robotics engineer netherlands, computer vision robotics, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# Robotics Engineering and AI in the Netherlands: Where Perception Meets Physical Constraints
+# Robotics Engineer Jobs and AI in the Netherlands: Where Perception Meets Physical Constraints
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Robotics Engineering and AI in the Netherlands: Where Perception Meets Physical Constraints",
+  "headline": "Robotics Engineer Jobs and AI in the Netherlands: Where Perception Meets Physical Constraints",
   "description": "Robotics roles combine machine learning with mechanical and control-systems constraints that most AI job postings never mention, which makes them one of the smallest but most distinct categories in the Dutch AI market.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

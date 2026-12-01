@@ -1,18 +1,18 @@
 ---
-Title: "Using AI in Your Own Recruitment: What the EU AI Act Requires From Dutch Employers"
+Title: "AI Act Obligations in Recruitment: What Dutch Employers Must Do When Using AI in Their Own Hiring"
 Keywords: ai act recruitment obligations, ai in hiring netherlands, high-risk ai recruitment, ai screening tools employer, ai act werving en selectie, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide
 ---
 
-# Using AI in Your Own Recruitment: What the EU AI Act Requires From Dutch Employers
+# AI Act Obligations in Recruitment: What Dutch Employers Must Do When Using AI in Their Own Hiring
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Using AI in Your Own Recruitment: What the EU AI Act Requires From Dutch Employers",
+  "headline": "AI Act Obligations in Recruitment: What Dutch Employers Must Do When Using AI in Their Own Hiring",
   "description": "AI tools that filter applications, rank candidates or analyse interviews are high-risk under the EU AI Act, and some practices are prohibited. A practical guide for Dutch employers using AI in recruitment - obligations, vendor questions, works council involvement and GDPR.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
@@ -140,6 +140,20 @@ Many employers believe that because a tool is bought from a reputable vendor, co
 7. **Train recruiters** in AI literacy and meaningful human oversight.
 8. **Update candidate information** to explain the use of AI.
 9. **Monitor outcomes** and keep logs.
+
+## Keeping Records That Show Compliance
+
+AI Act compliance in recruitment depends not only on what you do but on whether you can show it. Supervisors and candidates may ask how a tool was used and what safeguards were in place.
+
+**Keep vendor documentation.** Store the information and instructions for use provided by the supplier, and record which version of the tool you used and when.
+
+**Retain logs where required.** Deployers of high-risk systems must keep automatically generated logs under their control for an appropriate period. Agree with the vendor how this works in practice.
+
+**Document human oversight.** Record who reviews the system's output, how decisions are taken and how often recruiters overrule the tool.
+
+**Record training.** The AI literacy obligation means staff using AI must have sufficient knowledge. Keep a record of training and guidance provided to recruiters.
+
+**Connect to your GDPR file.** Your data protection impact assessment and records of processing should refer to the same tools and processes.
 
 ## Key Takeaways
 

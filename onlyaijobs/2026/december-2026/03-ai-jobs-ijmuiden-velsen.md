@@ -140,6 +140,20 @@ The market is concentrated in a handful of large employers plus a substantial su
 
 Industrial data experience compounds. Someone who has taken a model from prototype to production on a line where downtime costs thousands of euros an hour can work in any manufacturing, energy or infrastructure organisation in Europe. Growth paths run towards specialist roles - process modelling, reliability engineering, digital twin development - or towards leading the operational technology and data platform that everything else depends on. Marine and environmental work opens a parallel route into research institutes, consultancies and public agencies.
 
+## Questions Worth Asking Before Joining
+
+Industrial employers in the IJmond differ considerably in how mature their data work is. A few questions in the interview reveal what the role will be like day to day.
+
+**How do I access process data?** Ask whether data from production systems is already historised and accessible, and how long it typically takes to get access. Operational systems are often separated from office IT for safety and security reasons.
+
+**Who decides whether a model is used?** Ask how recommendations from data teams reach operations and who has the final say. A clear path from model to decision is a sign of maturity.
+
+**How is safety handled for data work?** Ask whether you will need site safety training, how changes to control systems are managed and how much time you will spend on site.
+
+**Who reviews my work?** In a large industrial company there may be a central data team; in a supplier there may be no one. The answer shapes your learning.
+
+**How is decarbonisation affecting the data agenda?** Ask which projects are linked to the energy transition, because these often have the most investment and visibility.
+
 ## Key Takeaways
 
 - The IJmond hosts Tata Steel Netherlands, the IJmuiden sea lock, an offshore wind service port, Wageningen Marine Research and the Techport manufacturing cluster.

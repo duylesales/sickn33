@@ -157,6 +157,22 @@ The most persistent misconception is that leaving academia means abandoning rese
 - **Who will I work with daily - researchers, engineers, product teams?**
 - **What does career progression look like for specialists who do not want to become managers?**
 
+## Keeping One Foot in Research After Leaving
+
+Leaving academia does not have to mean leaving research entirely. Many industry professionals stay connected to research in ways that benefit both their careers and their employers.
+
+**Guest or part-time academic positions.** Some industry professionals hold a part-time appointment or guest affiliation at a university, often supervising students or contributing to a research group.
+
+**Supervising students.** Companies frequently host master's students for graduation projects. Supervising these projects keeps you close to current research and builds connections with universities.
+
+**Industry-funded PhD positions.** Some employers fund PhD candidates working on topics relevant to the company. Being involved as a co-supervisor is a natural bridge.
+
+**Publishing from industry.** Research-oriented teams in industry publish at conferences and in journals, although review of confidential information is required. Ask about publication policies when interviewing.
+
+**Conferences and reviewing.** Attending conferences and reviewing papers maintains your scientific network.
+
+Discuss these options with potential employers. Many value research connections, but not all actively support them.
+
 ## Key Takeaways
 
 - Most PhD graduates in the Netherlands build careers outside academia, and industry values their expertise, rigour and problem-solving.

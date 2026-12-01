@@ -151,6 +151,22 @@ Practically, this means retail data teams invest heavily in things that never ap
 
 Candidates should ask about all of this, and should be honest with themselves about whether they want it. Operating a system that the business depends on daily is deeply satisfying for some people and a source of constant low-level stress for others. The teams that handle it well share the load, document the runbooks and treat a 3 a.m. failure as a system design problem rather than an individual's mistake.
 
+## A Portfolio Project in Causal Retail Analytics
+
+Retail employers increasingly look for candidates who can separate correlation from causation. A small project can demonstrate this skill.
+
+**Choose a question about impact.** For example: did a promotion increase sales, or would those sales have happened anyway?
+
+**Use a comparison group.** Methods such as difference-in-differences compare stores or products with and without the intervention.
+
+**Check assumptions.** Show that the groups behaved similarly before the intervention.
+
+**Discuss what could go wrong.** Cannibalisation, stockpiling and competitor activity can distort results.
+
+**Present for decision makers.** Explain what the result means for future promotions.
+
+A project like this demonstrates the causal reasoning that separates senior retail analysts from juniors, and it gives interviewers a realistic business question to explore with you in depth during the technical conversation.
+
 ## Key Takeaways
 
 - Dutch retail and e-commerce run some of the country's largest production machine learning systems.
