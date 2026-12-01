@@ -196,7 +196,7 @@ LaunchStudio added TOTP enrolment and challenge screens, enforced aal2 in RLS po
 
 **Cost & Timeline:** €2,050 (Launch Ready package: MFA enrolment and challenge, RLS enforcement, organisation requirement, reset rate limits and recovery process) - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does Supabase support two-factor authentication?
 

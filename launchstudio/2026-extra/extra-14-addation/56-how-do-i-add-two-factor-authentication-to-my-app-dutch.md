@@ -196,7 +196,7 @@ LaunchStudio voegde schermen voor TOTP-inschrijving en -controle toe, dwong aal2
 
 **Kosten & Doorlooptijd:** €2.050 (Launch Ready-pakket: MFA-inschrijving en -controle, afdwinging in RLS, verplichting per organisatie, rate limits op resets en herstelproces) - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Ondersteunt Supabase tweestapsverificatie?
 
