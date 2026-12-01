@@ -2,6 +2,21 @@
 
 ## 2026
 
+### Tháng 12
+#### Ngày 01
+
+- **Hoàn tất loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 14 Addation (Bài 99 - 100)**:
+  - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Không phần cứng/USB/tủ rack/dây cáp; không dùng bố cục laptop phẳng trên bàn; tương phản góc máy rõ rệt giữa Bài 98 (*Architectural Wide-Angle*), Bài 99 (*Over-the-Shoulder Collaboration*), và Bài 100 (*High-Angle Mezzanine View*).
+  - **Bài 99** (*Utrecht* - [`99-lovable-cloud-vs-your-own-supabase-which-to-start-with.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/99-lovable-cloud-vs-your-own-supabase-which-to-start-with.md)):
+    - **File ảnh**: [`99-lovable-cloud-vs-your-own-supabase-which-to-start-with_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/99-lovable-cloud-vs-your-own-supabase-which-to-start-with_pic.png)
+    - **Góc chụp**: Nhìn qua vai cận cảnh (*Over-the-Shoulder Collaboration*, ống kính 50mm f/2.0) trong studio gạch trắng và gỗ sồi tại Utrecht; kỹ sư backend đứng chỉ bút vào màn hình chống chói hiển thị cấu trúc bảng cơ sở dữ liệu PostgreSQL, thiết lập EU Region và Daily Backup cùng startup founder.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Bài 100** (*Rotterdam* - [`100-lovable-vs-retool-for-internal-tools.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools.md)):
+    - **File ảnh**: [`100-lovable-vs-retool-for-internal-tools_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools_pic.png)
+    - **Góc chụp**: Góc cao từ tầng lửng thép đen (*High-Angle Mezzanine Architectural View*, ống kính 35mm) nhìn xuống không gian studio công nghiệp ngập nắng tại Rotterdam; nhóm 3 chuyên gia phần mềm và vận hành đang phác thảo lưu đồ công cụ nội bộ và luồng duyệt đơn trên vách kính lớn cạnh bàn gỗ sồi.
+    - **Geotagging**: Amsterdam HQ (`52.366841 N, 4.887593 E`).
+  - **Kỹ thuật**: Chuẩn tỷ lệ 16:9 (`1024x576`), định dạng PNG, nhúng đầy đủ tọa độ GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF & PNG metadata text chunks.
+
 ### Tháng 11
 #### Ngày 30
 
