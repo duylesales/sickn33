@@ -27,7 +27,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
 }
 </script>
 
-**Short answer:** do the search in the database, not in the browser. For simple needs, use filtered queries with indexes. For searching text such as descriptions or notes, use Postgres full-text search with the right language configuration (Dutch, English or both). For typo-tolerant name search, add the `pg_trgm` extension. For "find things that mean the same", use `pgvector` embeddings. All of these run in Supabase and respect Row Level Security when called correctly.
+**Short answer:** do the search in the database, not in the browser. For simple needs, use filtered queries with indexes. For searching text such as descriptions or notes, use Postgres full-text search with the right language configuration [Dutch, English or both]. For typo-tolerant name search, add the `pg_trgm` extension. For "find things that mean the same", use `pgvector` embeddings. All of these run in Supabase and respect Row Level Security when called correctly.
 
 ## Key Takeaways
 
@@ -180,9 +180,9 @@ LaunchStudio split public and private fields into separate tables with distinct 
 > *"Search was slow, which I noticed. It was also leaking every shop's purchase prices, which I didn't."*
 > - **Pauline Smeets, Founder, Boekenspoor (Maastricht)**
 
-**Cost & Timeline:** €1,850 (Launch Ready package: schema split, RLS, full-text and trigram search, pagination and search function) - completed in 6 business days.
+**Cost & Timeline:** €1,850 [Launch Ready package: schema split, RLS, full-text and trigram search, pagination and search function] - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does Supabase support full-text search?
 

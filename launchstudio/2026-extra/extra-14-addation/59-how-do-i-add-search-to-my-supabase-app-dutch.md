@@ -27,7 +27,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
 }
 </script>
 
-**Kort antwoord:** zoek in de database, niet in de browser. Gebruik voor eenvoudige behoeften gefilterde queries met indexen. Gebruik voor het doorzoeken van tekst, zoals beschrijvingen of notities, de full-text search van Postgres met de juiste taalconfiguratie (Nederlands, Engels of beide). Voeg voor zoeken op namen dat tegen typfouten kan de extensie `pg_trgm` toe. Gebruik voor "vind dingen die hetzelfde betekenen" embeddings met `pgvector`. Al deze technieken draaien in Supabase en respecteren Row Level Security als ze correct worden aangeroepen.
+**Kort antwoord:** zoek in de database, niet in de browser. Gebruik voor eenvoudige behoeften gefilterde queries met indexen. Gebruik voor het doorzoeken van tekst, zoals beschrijvingen of notities, de full-text search van Postgres met de juiste taalconfiguratie [Nederlands, Engels of beide]. Voeg voor zoeken op namen dat tegen typfouten kan de extensie `pg_trgm` toe. Gebruik voor "vind dingen die hetzelfde betekenen" embeddings met `pgvector`. Al deze technieken draaien in Supabase en respecteren Row Level Security als ze correct worden aangeroepen.
 
 ## Belangrijkste Punten
 
@@ -180,9 +180,9 @@ LaunchStudio splitste openbare en privévelden in aparte tabellen met eigen poli
 > *"Zoeken was traag, dat merkte ik. Het lekte ook de inkoopprijzen van elke winkel, en dat merkte ik niet."*
 > - **Pauline Smeets, Oprichter, Boekenspoor (Maastricht)**
 
-**Kosten & Doorlooptijd:** €1.850 (Launch Ready-pakket: splitsing van het schema, RLS, full-text en trigramzoeken, paginering en zoekfunctie) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €1.850 [Launch Ready-pakket: splitsing van het schema, RLS, full-text en trigramzoeken, paginering en zoekfunctie] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Ondersteunt Supabase full-text search?
 
