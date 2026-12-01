@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 57 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch-dutch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch-dutch.md)
+  - **Tiêu đề EN**: *How Do I Test My AI-Built App Before Launch?*
+  - **Tiêu đề NL**: *Hoe Test Ik Mijn AI-Gebouwde App Vóór de Lancering?*
+  - **Slug Full Title EN / NL**: `how-do-i-test-my-ai-built-app-before-launch` / `hoe-test-ik-mijn-ai-gebouwde-app-voor-de-lancering`
+  - **Yoast SEO Focus Keyphrase**: EN: `test ai-built app` / NL: `ai-gebouwde app testen` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra trên `launchstudio.eu` (`wp_list_posts` với `status="any"`), xác nhận chưa có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `57-how-do-i-test-my-ai-built-app-before-launch_pic.png` và tải lên thư viện media (Attachment ID: `2417`).
+    - **Đăng tải bản EN (Post ID: 2418)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2417`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, card case study `.article-case`, và 5 câu hỏi FAQs accordion `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2419)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2417`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, card case study `.article-case`, và 5 câu hỏi FAQs accordion `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 57 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-do-i-test-my-ai-built-app-before-launch/](https://launchstudio.eu/en/how-do-i-test-my-ai-built-app-before-launch/) (Post ID: `2418`)
+    - NL: [https://launchstudio.eu/hoe-test-ik-mijn-ai-gebouwde-app-voor-de-lancering/](https://launchstudio.eu/hoe-test-ik-mijn-ai-gebouwde-app-voor-de-lancering/) (Post ID: `2419`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 55 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable-dutch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable-dutch.md)
