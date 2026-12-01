@@ -5,6 +5,14 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 59 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
+  - **Pre-Flight Check**: Quét trên WordPress qua `wp_list_posts` (slug EN/NL + `search="supabase search"`) xác nhận chưa tồn tại bài viết trùng lặp trước khi đăng.
+  - **Geotagging & Upload Media**: Nhúng tọa độ Amsterdam HQ (`52.366841`, `4.887593`), Title, Description và Keywords vào file `59-how-do-i-add-search-to-my-supabase-app_pic.png`, push lên GitHub và tải lên WordPress thành công (**Media ID 2427**).
+  - **Chuẩn hóa & Upload**: Chuẩn hóa heading FAQ (`## FAQs`) và các cụm ngoặc đơn chứa dấu phẩy sang `[...]` trong cả hai file markdown EN & NL, compile HTML chuẩn `.article-case` và `.faq-accordion` 5 câu hỏi (`<h3>FAQs</h3>`, không em-dash, không `<script>`), xuất bản với full-title slugs:
+    - **EN Post ID 2428**: *How Do I Add Search to My Supabase App?* (`https://launchstudio.eu/en/how-do-i-add-search-to-my-supabase-app/`, Categories `[26, 4]` Strategy & Technical, Language `en`, Yoast Focus KW `"supabase search"` + Meta Description).
+    - **NL Post ID 2429**: *Hoe Voeg Ik Zoeken Toe aan Mijn Supabase-App?* (`https://launchstudio.eu/hoe-voeg-ik-zoeken-toe-aan-mijn-supabase-app/`, Categories `[43, 41]` Strategie & Technisch, Language `nl`, Yoast Focus KW `"supabase zoeken"` + Meta Description).
+  - **Kiểm tra & Nhật ký**: Đánh dấu ✅ vào dòng 59 trong `extra_content_inventory.md`, kiểm tra live HTTP 200 cho cả hai URL EN & NL, gửi hướng dẫn liên kết Polylang cho người dùng.
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 58 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
   - **Pre-Flight Check**: Quét trên WordPress qua `wp_list_posts` (slug EN/NL + `search="automatic deployments"`) xác nhận chưa tồn tại bài viết trùng lặp trước khi đăng.
   - **Geotagging & Upload Media**: Nhúng tọa độ Amsterdam HQ (`52.366841`, `4.887593`), Title, Description và Keywords vào file `58-how-do-i-set-up-automatic-deployments-for-a-lovable-or-bolt-app_pic.png`, push lên GitHub và tải lên WordPress thành công (**Media ID 2422**).
