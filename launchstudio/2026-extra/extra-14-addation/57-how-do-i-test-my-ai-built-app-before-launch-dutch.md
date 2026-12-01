@@ -199,9 +199,9 @@ Marloes stelde de lancering een week uit. LaunchStudio herstelde de RLS op ingel
 > *"Ik heb mijn app een maand getest. Alleen nooit als iemand anders dan degene die hem had gebouwd."*
 > - **Marloes Vink, Oprichter, Lichtlessen (Haarlem)**
 
-**Kosten & Doorlooptijd:** €2.400 (Launch Ready-pakket: RLS-herstel, toegang op de server, betaalwebhooks, videoherstel voor Safari en geautomatiseerde tests) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €2.400 [Launch Ready-pakket: RLS-herstel, toegang op de server, betaalwebhooks, videoherstel voor Safari en geautomatiseerde tests] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat moet ik als eerste testen in een AI-gebouwde app?
 

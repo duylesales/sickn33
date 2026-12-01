@@ -199,9 +199,9 @@ Marloes postponed by a week. LaunchStudio fixed RLS on submissions and lesson pr
 > *"I tested my app for a month. I just never tested it as anyone other than the person who built it."*
 > - **Marloes Vink, Founder, Lichtlessen (Haarlem)**
 
-**Cost & Timeline:** €2,400 (Launch Ready package: RLS fixes, server-side access, payment webhooks, Safari video fix and automated tests) - completed in 6 business days.
+**Cost & Timeline:** €2,400 [Launch Ready package: RLS fixes, server-side access, payment webhooks, Safari video fix and automated tests] - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What should I test first in an AI-built app?
 
