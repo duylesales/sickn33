@@ -5,6 +5,34 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Tạo loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 15 Addation (Bài 33, 35, 36, 37, 39, 40, 41, 42)**:
+  - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Tương phản góc máy rõ rệt với Bài 32 (*Standing Desk Side Profile*) và luân phiên không gian - góc chụp liên tiếp giữa các bài; không phần cứng/USB/tủ rack/hologram; loại bỏ Bài 34 nháp do có lỗi bảng chữ AI (`EHNOHOVEN`) và dây cáp bàn làm việc để tạo lại cùng Bài 38 sau khi quota ảnh reset (~4h50m).
+  - **Bài 33** (*Amsterdam* - [`33-posthog-product-analytics-for-ai-built-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas.md)):
+    - **File ảnh**: [`33-posthog-product-analytics-for-ai-built-saas_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas_pic.png)
+    - **Góc chụp**: *Non-Desk Architectural Lounge Discussion* - hai trưởng nhóm sản phẩm ngồi trên ghế da cognac trong phòng khách studio ven kênh Amsterdam, thảo luận biểu đồ phễu kích hoạt và đường cong giữ chân người dùng phác thảo trong sổ tay bên bàn đá travertine.
+  - **Bài 35** (*Utrecht* - [`35-realtime-features-in-supabase-chat-presence-and-live-updates.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/35-realtime-features-in-supabase-chat-presence-and-live-updates.md)):
+    - **File ảnh**: [`35-realtime-features-in-supabase-chat-presence-and-live-updates_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/35-realtime-features-in-supabase-chat-presence-and-live-updates_pic.png)
+    - **Góc chụp**: *Over-the-Shoulder Team Huddle* - chụp qua vai nhóm kỹ sư trong studio gạch trắng tại Utrecht rà soát sơ đồ đồng bộ trạng thái hiện diện trực tuyến (*presence & channel nodes*) trên màn hình chống chói dark-mode.
+  - **Bài 36** (*Rotterdam* - [`36-offline-mode-for-pwas-built-with-ai-tools.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/36-offline-mode-for-pwas-built-with-ai-tools.md)):
+    - **File ảnh**: [`36-offline-mode-for-pwas-built-with-ai-tools_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/36-offline-mode-for-pwas-built-with-ai-tools_pic.png)
+    - **Góc chụp**: *Outdoor Architectural Courtyard Walk* - hai kỹ sư sản phẩm vừa đi bộ vừa kiểm thử ứng dụng PWA trên điện thoại cầm tay giữa sân trong kính và thép hiện đại tại Rotterdam.
+  - **Bài 37** (*Delft* - [`37-pwa-or-react-native-for-an-ai-built-product.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/37-pwa-or-react-native-for-an-ai-built-product.md)):
+    - **File ảnh**: [`37-pwa-or-react-native-for-an-ai-built-product_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/37-pwa-or-react-native-for-an-ai-built-product_pic.png)
+    - **Góc chụp**: *Candid Tactile Macro Hands* (85mm f/1.8) - cận cảnh bàn tay kiến trúc sư di động dùng bút máy đen phác thảo wireframe ứng dụng trong sổ lưới bên tách espresso cạnh cửa sổ đón nắng Delft.
+  - **Bài 39** (*Den Haag* - [`39-cloudflare-in-front-of-your-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/39-cloudflare-in-front-of-your-ai-built-app.md)):
+    - **File ảnh**: [`39-cloudflare-in-front-of-your-ai-built-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/39-cloudflare-in-front-of-your-ai-built-app_pic.png)
+    - **Góc chụp**: *Architectural Glass Atrium Gallery* - hai kiến trúc sư hạ tầng đám mây đứng cạnh lan can kính tầng trên trong sảnh giếng trời dầm gỗ cao tại Den Haag, thảo luận sơ đồ biên mạng in trên bìa da.
+  - **Bài 40** (*Groningen* - [`40-hetzner-vs-vercel-for-eu-founders.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/40-hetzner-vs-vercel-for-eu-founders.md)):
+    - **File ảnh**: [`40-hetzner-vs-vercel-for-eu-founders_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/40-hetzner-vs-vercel-for-eu-founders_pic.png)
+    - **Góc chụp**: *First-Person POV Walking Corridor* - góc nhìn bước đi dọc hành lang kính khung thép và sàn gỗ sồi tại Groningen nhìn vào phòng họp nơi hai technical founder thảo luận sơ đồ kiến trúc hosting trên bảng trắng.
+  - **Bài 41** (*Leiden* - [`41-docker-for-founders-when-your-app-needs-a-container.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/41-docker-for-founders-when-your-app-needs-a-container.md)):
+    - **File ảnh**: [`41-docker-for-founders-when-your-app-needs-a-container_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/41-docker-for-founders-when-your-app-needs-a-container_pic.png)
+    - **Góc chụp**: *Over-the-Shoulder Wall Display Review* - chụp qua vai kỹ sư DevOps chỉ bút vào màn hình treo tường tối giản hiển thị cấu trúc khối container xếp lớp cùng founder trong studio ven kênh tại Leiden.
+  - **Bài 42** (*Arnhem* - [`42-prisma-or-drizzle-in-an-ai-written-nextjs-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/42-prisma-or-drizzle-in-an-ai-written-nextjs-app.md)):
+    - **File ảnh**: [`42-prisma-or-drizzle-in-an-ai-written-nextjs-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/42-prisma-or-drizzle-in-an-ai-written-nextjs-app_pic.png)
+    - **Góc chụp**: *Non-Desk Outdoor Terrace Discussion* - hai kỹ sư TypeScript ngồi trên băng ghế gỗ sồi ngoài ban công hướng ra sân gạch xanh tại Arnhem, trao đổi bản in lược đồ migration cơ sở dữ liệu.
+  - **Kỹ thuật**: Chuẩn tỷ lệ 16:9 (`1024x576`), định dạng PNG, nhúng đầy đủ tọa độ GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF & PNG metadata text chunks.
+
 - **Hoàn tất loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 14 Addation (Bài 99 - 100)**:
   - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Không phần cứng/USB/tủ rack/dây cáp; không dùng bố cục laptop phẳng trên bàn; tương phản góc máy rõ rệt giữa Bài 98 (*Architectural Wide-Angle*), Bài 99 (*Over-the-Shoulder Collaboration*), và Bài 100 (*High-Angle Mezzanine View*).
   - **Bài 99** (*Utrecht* - [`99-lovable-cloud-vs-your-own-supabase-which-to-start-with.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/99-lovable-cloud-vs-your-own-supabase-which-to-start-with.md)):
