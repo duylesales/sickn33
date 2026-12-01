@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 51 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging & Metadata (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/51-how-do-i-delete-a-users-data-in-supabase-for-gdpr.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/51-how-do-i-delete-a-users-data-in-supabase-for-gdpr.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/51-how-do-i-delete-a-users-data-in-supabase-for-gdpr-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/51-how-do-i-delete-a-users-data-in-supabase-for-gdpr-dutch.md)
+  - **Tiêu đề EN**: *How Do I Delete a User's Data in Supabase for a GDPR Request?*
+  - **Tiêu đề NL**: *Hoe Verwijder Ik de Gegevens van een Gebruiker in Supabase bij een AVG-Verzoek?*
+  - **Slug Full Title EN / NL**: `how-do-i-delete-a-users-data-in-supabase-for-a-gdpr-request` / `hoe-verwijder-ik-de-gegevens-van-een-gebruiker-in-supabase-bij-een-avg-verzoek`
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2390`).
+    - **Đăng tải bản EN (Post ID: 2391)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2390`, gán ngôn ngữ Polylang `en`, định dạng case study `.article-case`, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2392)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2390`, gán ngôn ngữ Polylang `nl`, định dạng case study `.article-case`, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 51 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-do-i-delete-a-users-data-in-supabase-for-a-gdpr-request/](https://launchstudio.eu/how-do-i-delete-a-users-data-in-supabase-for-a-gdpr-request/) (Post ID: `2391`)
+    - NL: [https://launchstudio.eu/hoe-verwijder-ik-de-gegevens-van-een-gebruiker-in-supabase-bij-een-avg-verzoek/](https://launchstudio.eu/hoe-verwijder-ik-de-gegevens-van-een-gebruiker-in-supabase-bij-een-avg-verzoek/) (Post ID: `2392`)
+
 - **Tạo loạt ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 15 Addation (Bài 33, 35, 36, 37, 39, 40, 41, 42)**:
   - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Tương phản góc máy rõ rệt với Bài 32 (*Standing Desk Side Profile*) và luân phiên không gian - góc chụp liên tiếp giữa các bài; không phần cứng/USB/tủ rack/hologram; loại bỏ Bài 34 nháp do có lỗi bảng chữ AI (`EHNOHOVEN`) và dây cáp bàn làm việc để tạo lại cùng Bài 38 sau khi quota ảnh reset (~4h50m).
   - **Bài 33** (*Amsterdam* - [`33-posthog-product-analytics-for-ai-built-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas.md)):
