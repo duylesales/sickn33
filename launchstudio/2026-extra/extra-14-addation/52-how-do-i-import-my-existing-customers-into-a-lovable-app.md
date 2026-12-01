@@ -197,7 +197,7 @@ LaunchStudio cleaned and deduplicated the spreadsheets, separated current from f
 
 **Cost & Timeline:** €1,800 (Launch Ready package: data cleaning, mapping, staging imports, account creation, invitations and reconciliation) - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can I import a CSV directly into my Lovable app?
 

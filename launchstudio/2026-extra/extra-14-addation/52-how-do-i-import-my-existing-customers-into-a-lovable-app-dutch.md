@@ -197,7 +197,7 @@ LaunchStudio schoonde de spreadsheets op en verwijderde dubbelingen, scheidde hu
 
 **Kosten & Doorlooptijd:** €1.800 (Launch Ready-pakket: gegevens opschonen, koppelen, imports in staging, accounts aanmaken, uitnodigingen en afstemming) - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik een CSV direct in mijn Lovable-app importeren?
 
