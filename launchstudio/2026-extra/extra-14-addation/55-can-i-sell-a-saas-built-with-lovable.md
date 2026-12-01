@@ -183,9 +183,9 @@ Nicole asked for eight weeks. LaunchStudio consolidated all accounts under the c
 > *"The buyer didn't care that AI wrote the code. They cared that I couldn't prove anyone had checked it."*
 > - **Nicole Verbruggen, Founder, Feestdraaiboek (Amsterdam)**
 
-**Cost & Timeline:** €6,900 (account consolidation, key rotation, RLS fixes, processor documentation, deployment pipeline, restore test, audit summary and operating document) - completed in 18 business days.
+**Cost & Timeline:** €6,900 [account consolidation, key rotation, RLS fixes, processor documentation, deployment pipeline, restore test, audit summary and operating document] - completed in 18 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do buyers pay less for AI-built SaaS products?
 

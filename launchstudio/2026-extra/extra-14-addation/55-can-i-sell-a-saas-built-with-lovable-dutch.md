@@ -183,9 +183,9 @@ Nicole vroeg om acht weken. LaunchStudio bracht alle accounts onder het bedrijf,
 > *"Het kon de koper niet schelen dat AI de code had geschreven. Het ging hen erom dat ik niet kon bewijzen dat iemand het had gecontroleerd."*
 > - **Nicole Verbruggen, Oprichter, Feestdraaiboek (Amsterdam)**
 
-**Kosten & Doorlooptijd:** €6.900 (samenbrengen van accounts, roteren van sleutels, RLS-herstel, documentatie van verwerkers, deploymentpipeline, hersteltest, auditsamenvatting en beheersdocument) - afgerond in 18 werkdagen.
+**Kosten & Doorlooptijd:** €6.900 [samenbrengen van accounts, roteren van sleutels, RLS-herstel, documentatie van verwerkers, deploymentpipeline, hersteltest, auditsamenvatting en beheersdocument] - afgerond in 18 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Betalen kopers minder voor AI-gebouwde SaaS-producten?
 
