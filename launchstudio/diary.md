@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 55 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable-dutch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/55-can-i-sell-a-saas-built-with-lovable-dutch.md)
+  - **Tiêu đề EN**: *Can I Sell a SaaS Built With Lovable? What Buyers Check*
+  - **Tiêu đề NL**: *Kan Ik een SaaS Verkopen die met Lovable Is Gebouwd? Wat Kopers Controleren*
+  - **Slug Full Title EN / NL**: `can-i-sell-a-saas-built-with-lovable-what-buyers-check` / `kan-ik-een-saas-verkopen-die-met-lovable-is-gebouwd-wat-kopers-controleren`
+  - **Yoast SEO Focus Keyphrase**: EN: `sell saas built with lovable` / NL: `saas verkopen gebouwd met lovable` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra trên `launchstudio.eu` (`wp_list_posts` với `status="any"`), xác nhận chưa có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `55-can-i-sell-a-saas-built-with-lovable_pic.png` và tải lên thư viện media (Attachment ID: `2412`).
+    - **Đăng tải bản EN (Post ID: 2413)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2412`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, card case study `.article-case`, và 5 câu hỏi FAQs accordion `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2414)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2412`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, card case study `.article-case`, và 5 câu hỏi FAQs accordion `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 55 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/can-i-sell-a-saas-built-with-lovable-what-buyers-check/](https://launchstudio.eu/en/can-i-sell-a-saas-built-with-lovable-what-buyers-check/) (Post ID: `2413`)
+    - NL: [https://launchstudio.eu/kan-ik-een-saas-verkopen-die-met-lovable-is-gebouwd-wat-kopers-controleren/](https://launchstudio.eu/kan-ik-een-saas-verkopen-die-met-lovable-is-gebouwd-wat-kopers-controleren/) (Post ID: `2414`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 56 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/56-how-do-i-add-two-factor-authentication-to-my-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/56-how-do-i-add-two-factor-authentication-to-my-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/56-how-do-i-add-two-factor-authentication-to-my-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/56-how-do-i-add-two-factor-authentication-to-my-app-dutch.md)
