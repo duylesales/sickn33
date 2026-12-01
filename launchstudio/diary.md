@@ -5,6 +5,21 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Tạo ảnh siêu thực (16:9, `1024x576` PNG, chuẩn studio phần mềm châu Âu + geotag Amsterdam HQ) cho cụm `extra-15-addation` từ bài 43 trở đi**:
+  - **Hoàn thành & gắn geotag 11 ảnh (`43` - `50`, `52` - `54`)**:
+    - `43`: `43-zero-downtime-database-migrations-in-supabase_pic.png` (Over-the-shoulder bảng kính Expand/Contract trong studio Amsterdam)
+    - `44`: `44-supabase-connection-pooling-and-limits-explained_pic.png` (High-angle từ tầng lửng mezzanine xuống studio glass pods)
+    - `45`: `45-slow-supabase-queries-how-to-find-and-fix-them_pic.png` (Tactile close-up ghi chú SQL execution plan & tách espresso)
+    - `46`: `46-supabase-storage-costs-and-cdn-for-user-files_pic.png` (Outdoor tracking shot 2 kỹ sư đi bộ dọc kênh đào Amsterdam)
+    - `47`: `47-stripe-connect-for-marketplaces-built-with-ai_pic.png` (Architectural wide-angle phòng họp kính nhìn ra mái nhà Amsterdam)
+    - `48`: `48-mollie-connect-for-dutch-marketplaces_pic.png` (First-person POV hành lang studio nhìn vào phòng kính OAuth diagram)
+    - `49`: `49-preventing-double-bookings-in-a-booking-app_pic.png` (Low-angle từ sân trong courtyard nhìn lên ban công studio & cầu kính thép)
+    - `50`: `50-usage-based-billing-for-ai-features-with-stripe-meters_pic.png` (Over-the-shoulder màn hình dọc AI usage metering trên tường gỗ sồi)
+    - `52`: `52-outgoing-webhooks-for-your-saas-customers_pic.png` (Wide-angle nội thất nhà kho công nghiệp Amsterdam trần gỗ cao)
+    - `53`: `53-saml-sso-implementation-for-b2b-saas_pic.png` (Standing portrait cạnh cửa kính sát trần nhìn ra kênh đào)
+    - `54`: `54-audit-logs-for-b2b-saas_pic.png` (First-person POV bước vào compliance nook ốp gỗ sồi bên cửa sổ sáng)
+  - **Tạm dừng do hết quota model tạo ảnh**: Đến bài **51** (`51-plan-limits-and-entitlements-in-saas`), model trả về lỗi `RESOURCE_EXHAUSTED (code 429)` (quota dự kiến reset sau ~`4h55m39s`). Các bài còn lại cần tạo tiếp ở lượt sau: **51** và **55 - 100** (47 bài).
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 59 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
   - **Pre-Flight Check**: Quét trên WordPress qua `wp_list_posts` (slug EN/NL + `search="supabase search"`) xác nhận chưa tồn tại bài viết trùng lặp trước khi đăng.
   - **Geotagging & Upload Media**: Nhúng tọa độ Amsterdam HQ (`52.366841`, `4.887593`), Title, Description và Keywords vào file `59-how-do-i-add-search-to-my-supabase-app_pic.png`, push lên GitHub và tải lên WordPress thành công (**Media ID 2427**).
