@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 54 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/54-what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/54-what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/54-what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/54-what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down-dutch.md)
+  - **Tiêu đề EN**: *What Happens to My App if Lovable Changes Pricing or Shuts Down?*
+  - **Tiêu đề NL**: *Wat Gebeurt er met Mijn App als Lovable de Prijzen Wijzigt of Stopt?*
+  - **Slug Full Title EN / NL**: `what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down` / `wat-gebeurt-er-met-mijn-app-als-lovable-de-prijzen-wijzigt-of-stopt`
+  - **Yoast SEO Focus Keyphrase**: EN: `lovable shuts down` / NL: `lovable stopt` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2401`).
+    - **Đăng tải bản EN (Post ID: 2402)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2401`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2403)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2401`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 54 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down/](https://launchstudio.eu/what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down/) (Post ID: `2402`)
+    - NL: [https://launchstudio.eu/wat-gebeurt-er-met-mijn-app-als-lovable-de-prijzen-wijzigt-of-stopt/](https://launchstudio.eu/wat-gebeurt-er-met-mijn-app-als-lovable-de-prijzen-wijzigt-of-stopt/) (Post ID: `2403`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 52 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/52-how-do-i-import-my-existing-customers-into-a-lovable-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/52-how-do-i-import-my-existing-customers-into-a-lovable-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/52-how-do-i-import-my-existing-customers-into-a-lovable-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/52-how-do-i-import-my-existing-customers-into-a-lovable-app-dutch.md)
