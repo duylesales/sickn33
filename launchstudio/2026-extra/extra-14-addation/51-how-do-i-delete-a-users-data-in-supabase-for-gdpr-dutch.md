@@ -191,7 +191,7 @@ LaunchStudio bracht de persoonsgegevens in kaart over elf tabellen en twee verwe
 
 **Kosten & Doorlooptijd:** €1.650 (Launch Ready-pakket: gegevens in kaart brengen, functie voor verwijderen en anonimiseren, opruimen bij verwerkers, export en selfservice) - afgerond in 5 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Verwijdert het verwijderen van een gebruiker in Supabase al hun gegevens?
 

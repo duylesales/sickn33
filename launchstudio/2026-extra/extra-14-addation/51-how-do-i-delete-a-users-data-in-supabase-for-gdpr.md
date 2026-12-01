@@ -191,7 +191,7 @@ LaunchStudio mapped personal data across eleven tables and two processors, built
 
 **Cost & Timeline:** €1,650 (Launch Ready package: data mapping, deletion and anonymisation function, processor clean-up, export and self-service) - completed in 5 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does deleting a user in Supabase delete all their data?
 
