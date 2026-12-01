@@ -172,7 +172,7 @@ LaunchStudio koppelde GitHub opnieuw onder een bedrijfsorganisatie, migreerde de
 
 **Kosten & Doorlooptijd:** €4.400 (opnieuw koppelen van GitHub, migratie van de backend, onafhankelijke deployment, logica eruit halen, tests en documentatie) - afgerond in 12 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Stopt mijn app met werken als Lovable stopt?
 

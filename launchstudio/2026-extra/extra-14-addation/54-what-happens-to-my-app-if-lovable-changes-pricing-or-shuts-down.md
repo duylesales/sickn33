@@ -172,7 +172,7 @@ LaunchStudio reconnected GitHub under a company organisation, migrated the backe
 
 **Cost & Timeline:** €4,400 (GitHub reconnection, backend migration, independent deployment, logic extraction, tests and documentation) - completed in 12 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Will my app stop working if Lovable shuts down?
 
