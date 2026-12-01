@@ -5,6 +5,14 @@
 ### Tháng 12
 #### Ngày 01
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 58 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
+  - **Pre-Flight Check**: Quét trên WordPress qua `wp_list_posts` (slug EN/NL + `search="automatic deployments"`) xác nhận chưa tồn tại bài viết trùng lặp trước khi đăng.
+  - **Geotagging & Upload Media**: Nhúng tọa độ Amsterdam HQ (`52.366841`, `4.887593`), Title, Description và Keywords vào file `58-how-do-i-set-up-automatic-deployments-for-a-lovable-or-bolt-app_pic.png`, push lên GitHub và tải lên WordPress thành công (**Media ID 2422**).
+  - **Chuẩn hóa & Upload**: Chuẩn hóa heading FAQ (`## FAQs`) và dấu ngoặc đơn có dấu phẩy sang `[...]` trong cả hai file markdown EN & NL, compile HTML chuẩn `.article-case` và `.faq-accordion` 5 câu hỏi (`<h3>FAQs</h3>`, không em-dash, không `<script>`), xuất bản với full-title slugs:
+    - **EN Post ID 2423**: *How Do I Set Up Automatic Deployments for a Lovable or Bolt App?* (`https://launchstudio.eu/en/how-do-i-set-up-automatic-deployments-for-a-lovable-or-bolt-app/`, Categories `[26, 4]` Strategy & Technical, Language `en`, Yoast Focus KW `"ci/cd lovable app"` + Meta Description).
+    - **NL Post ID 2424**: *Hoe Richt Ik Automatische Deployments In voor een Lovable- of Bolt-App?* (`https://launchstudio.eu/hoe-richt-ik-automatische-deployments-in-voor-een-lovable-of-bolt-app/`, Categories `[43, 41]` Strategie & Technisch, Language `nl`, Yoast Focus KW `"ci/cd lovable-app"` + Meta Description).
+  - **Kiểm tra & Nhật ký**: Đánh dấu ✅ vào dòng 58 trong `extra_content_inventory.md`, kiểm tra live HTTP 200 cho cả hai URL EN & NL, gửi hướng dẫn liên kết Polylang cho người dùng.
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 57 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch-dutch.md`](file:///Users/mac/Library/Mobile%20Documents/com~apple~CloudDocs/sickn33/launchstudio/2026-extra/extra-14-addation/57-how-do-i-test-my-ai-built-app-before-launch-dutch.md)
