@@ -195,7 +195,7 @@ LaunchStudio designed organisations, memberships and invitations, added `organis
 
 **Cost & Timeline:** €4,700 (Launch Ready package extended: organisations, memberships, invitations, policy rewrite, per-seat billing and user migration) - completed in 13 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can I add teams to my Lovable app with prompts?
 

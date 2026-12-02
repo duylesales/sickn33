@@ -195,7 +195,7 @@ LaunchStudio ontwierp organisaties, lidmaatschappen en uitnodigingen, voegde `or
 
 **Kosten & Doorlooptijd:** €4.700 (uitgebreid Launch Ready-pakket: organisaties, lidmaatschappen, uitnodigingen, herschreven policies, facturering per plaats en migratie van gebruikers) - afgerond in 13 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik teams met prompts aan mijn Lovable-app toevoegen?
 
