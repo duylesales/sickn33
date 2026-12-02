@@ -1,5 +1,6 @@
 ---
 Titel: "Sendcloud-Verzendintegratie voor AI-Gebouwde Webshops"
+Beschrijving: "Nederlandse webshops gebouwd met Lovable of Bolt regelen verzending vaak handmatig. Lees hoe u uw AI-gebouwde shop koppelt aan Sendcloud voor labels, PostNL en DHL, track-and-trace, retouren en servicepunten."
 Trefwoorden: sendcloud integratie, verzendlabels webshop api, postnl dhl webshop app, lovable webshop verzending, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-29",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/sendcloud-shipping-integration-for-ai-built-webshops" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/sendcloud-verzendintegratie-voor-ai-gebouwde-webshops/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Sendcloud API documentation", "url": "https://api.sendcloud.dev/" },
     { "@type": "CreativeWork", "name": "GDPR Article 28: Processor", "url": "https://gdpr-info.eu/art-28-gdpr/" },
@@ -52,7 +53,7 @@ Een Nederlandse webshop die in Lovable is gebouwd, kan er net zo goed uitzien al
 
 - **Trigger:** uw betaalwebhook markeert een bestelling als betaald
 - **Edge function:** maakt een zending aan in Sendcloud met adres, gewicht en bestelreferentie, met API-sleutels die als geheimen zijn opgeslagen
-- **Webhook van Sendcloud:** statusupdates (label aangemaakt, onderweg, bezorgd) werken de bestelling in uw database bij
+- **Webhook van Sendcloud:** statusupdates [label aangemaakt, onderweg, bezorgd] werken de bestelling in uw database bij
 - **Meldingen aan klanten:** track-and-trace-mails vanuit uw app of de meldingen van Sendcloud in uw huisstijl
 - **Beheerscherm:** bestellingen die klaar zijn voor verzending, met een link om labels te printen
 
@@ -182,9 +183,9 @@ LaunchStudio koppelde de shop aan Sendcloud: betaalde bestellingen maakten autom
 > *"Ik begon een kaarsenbedrijf, geen bedrijf in gegevensinvoer. December had er bijna een van gemaakt."*
 > - **Joyce Lambregts, Oprichter, Kaarsenhuisje (Tilburg)**
 
-**Kosten & Doorlooptijd:** €2.050 (integratie met Sendcloud, verzendregels, servicepunten, postcodecheck, synchronisatie van track-and-trace en retouren) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €2.050 [integratie met Sendcloud, verzendregels, servicepunten, postcodecheck, synchronisatie van track-and-trace en retouren] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik Sendcloud koppelen aan een webshop die met Lovable is gebouwd?
 
