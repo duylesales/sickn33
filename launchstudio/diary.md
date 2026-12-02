@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 62 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer-dutch.md)
+  - **Tiêu đề EN**: *How Do I Hand My AI-Built App to a Developer?*
+  - **Tiêu đề NL**: *Hoe Draag Ik Mijn AI-Gebouwde App Over aan een Ontwikkelaar?*
+  - **Slug Full Title EN / NL**: `how-do-i-hand-my-ai-built-app-to-a-developer` / `hoe-draag-ik-mijn-ai-gebouwde-app-over-aan-een-ontwikkelaar`
+  - **Yoast SEO Focus Keyphrase**: EN: `hand over ai-built app` / NL: `ai-gebouwde app overdragen` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2438`).
+    - **Đăng tải bản EN (Post ID: 2439)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2438`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2440)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2438`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 62 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-do-i-hand-my-ai-built-app-to-a-developer/](https://launchstudio.eu/how-do-i-hand-my-ai-built-app-to-a-developer/) (Post ID: `2439`)
+    - NL: [https://launchstudio.eu/hoe-draag-ik-mijn-ai-gebouwde-app-over-aan-een-ontwikkelaar/](https://launchstudio.eu/hoe-draag-ik-mijn-ai-gebouwde-app-over-aan-een-ontwikkelaar/) (Post ID: `2440`)
+
 - **Tạo loạt 9 ảnh minh họa siêu thực phong cách phóng sự tài liệu (Documentary Realism) cho Cụm Extra 15 Addation (Bài 55 - 59, 61 - 64)**:
   - **Quy chuẩn mỹ thuật & Tuân thủ AGENTS.md**: Tương phản góc máy rõ rệt với Bài 54 (*Seated Oak Alcove Profile*) và luân phiên liên tục 9 góc chụp - không gian khác biệt (Rotterdam, Utrecht, Amsterdam, Delft, Eindhoven, Haarlem, Groningen, Leiden, Arnhem); không phần cứng/USB/tủ rack/hologram; không dùng bố cục laptop phẳng trên bàn. Bài 60 chạm giới hạn quota tuần (`HTTP 429 RESOURCE_EXHAUSTED`, reset sau ~118h16m) nên dừng lại không dùng Pollinations.
   - **Bài 55** (*Rotterdam* - [`55-customer-data-export-csv-and-api-for-saas_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/55-customer-data-export-csv-and-api-for-saas_pic.png)): *High-Angle Mezzanine View* nhìn xuống nhóm 3 kỹ sư vẽ lưu đồ xuất dữ liệu hình học trên vách kính mờ trong studio công nghiệp Rotterdam.
