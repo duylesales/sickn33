@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 63 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/63-how-do-i-add-teams-and-invites-to-my-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/63-how-do-i-add-teams-and-invites-to-my-saas.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/63-how-do-i-add-teams-and-invites-to-my-saas-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/63-how-do-i-add-teams-and-invites-to-my-saas-dutch.md)
+  - **Tiêu đề EN**: *How Do I Add Teams and Invitations to My AI-Built SaaS?*
+  - **Tiêu đề NL**: *Hoe Voeg Ik Teams en Uitnodigingen Toe aan Mijn AI-Gebouwde SaaS?*
+  - **Slug Full Title EN / NL**: `how-do-i-add-teams-and-invitations-to-my-ai-built-saas` / `hoe-voeg-ik-teams-en-uitnodigingen-toe-aan-mijn-ai-gebouwde-saas`
+  - **Yoast SEO Focus Keyphrase**: EN: `add teams to saas` / NL: `teams toevoegen aan saas` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2444`).
+    - **Đăng tải bản EN (Post ID: 2445)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2444`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2446)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2444`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 63 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-do-i-add-teams-and-invitations-to-my-ai-built-saas/](https://launchstudio.eu/how-do-i-add-teams-and-invitations-to-my-ai-built-saas/) (Post ID: `2445`)
+    - NL: [https://launchstudio.eu/hoe-voeg-ik-teams-en-uitnodigingen-toe-aan-mijn-ai-gebouwde-saas/](https://launchstudio.eu/hoe-voeg-ik-teams-en-uitnodigingen-toe-aan-mijn-ai-gebouwde-saas/) (Post ID: `2446`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 62 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/62-how-do-i-hand-my-ai-built-app-to-a-developer-dutch.md)
