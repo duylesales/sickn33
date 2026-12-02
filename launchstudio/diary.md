@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 74 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/74-wbso-and-ai-built-software-what-dutch-founders-should-check.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/74-wbso-and-ai-built-software-what-dutch-founders-should-check.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/74-wbso-and-ai-built-software-what-dutch-founders-should-check-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/74-wbso-and-ai-built-software-what-dutch-founders-should-check-dutch.md)
+  - **Tiêu đề EN**: *WBSO and AI-Built Software: What Dutch Founders Should Check*
+  - **Tiêu đề NL**: *WBSO en AI-Gebouwde Software: Wat Nederlandse Oprichters Moeten Controleren*
+  - **Slug Full Title EN / NL**: `wbso-and-ai-built-software-what-dutch-founders-should-check` / `wbso-en-ai-gebouwde-software-wat-nederlandse-oprichters-moeten-controleren`
+  - **Yoast SEO Focus Keyphrase**: EN: `wbso software development` / NL: `wbso softwareontwikkeling` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2477`).
+    - **Đăng tải bản EN (Post ID: 2478)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2477`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2479)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2477`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 74 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/wbso-and-ai-built-software-what-dutch-founders-should-check/](https://launchstudio.eu/wbso-and-ai-built-software-what-dutch-founders-should-check/) (Post ID: `2478`)
+    - NL: [https://launchstudio.eu/wbso-en-ai-gebouwde-software-wat-nederlandse-oprichters-moeten-controleren/](https://launchstudio.eu/wbso-en-ai-gebouwde-software-wat-nederlandse-oprichters-moeten-controleren/) (Post ID: `2479`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 72 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/72-how-much-does-it-cost-to-run-an-ai-built-app-per-month.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/72-how-much-does-it-cost-to-run-an-ai-built-app-per-month.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/72-how-much-does-it-cost-to-run-an-ai-built-app-per-month-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/72-how-much-does-it-cost-to-run-an-ai-built-app-per-month-dutch.md)
