@@ -14,7 +14,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26021`.
     - Tạo bài viết: Post ID `26022`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai app development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26022. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -27,7 +27,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26019`.
     - Tạo bài viết: Post ID `26020`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `custom app development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26020. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -40,7 +40,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26017`.
     - Tạo bài viết: Post ID `26018`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `mobile app development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26018. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -53,7 +53,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26014`.
     - Tạo bài viết: Post ID `26015`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `software development team`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26015. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -66,7 +66,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26012`.
     - Tạo bài viết: Post ID `26013`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `dedicated software developers`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26013. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -79,7 +79,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26010`.
     - Tạo bài viết: Post ID `26011`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `custom software development solutions`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26011. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -92,7 +92,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26008`.
     - Tạo bài viết: Post ID `26009`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `offshore software developers`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26009. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -105,7 +105,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26006`.
     - Tạo bài viết: Post ID `26007`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `saas app development`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26007. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -118,7 +118,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26004`.
     - Tạo bài viết: Post ID `26005`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `saas development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26005. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -131,7 +131,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26002`.
     - Tạo bài viết: Post ID `26003`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai app development services`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26003. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -144,7 +144,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `26000`.
     - Tạo bài viết: Post ID `26001`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `custom software application development`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26001. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -157,7 +157,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25998`.
     - Tạo bài viết: Post ID `25999`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `software at scale`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25999. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -170,7 +170,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25996`.
     - Tạo bài viết: Post ID `25997`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `offshore software solutions`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25997. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -183,7 +183,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25994`.
     - Tạo bài viết: Post ID `25995`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `dedicated software development team`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25995. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -196,7 +196,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25990`.
     - Tạo bài viết: Post ID `25991`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `cloud software development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25991. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -209,7 +209,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25988`.
     - Tạo bài viết: Post ID `25989`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `devops software development`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25989. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -222,7 +222,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25986`.
     - Tạo bài viết: Post ID `25987`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai software developer`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25987. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -235,7 +235,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25984`.
     - Tạo bài viết: Post ID `25985`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `custom software company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25985. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -248,7 +248,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25982`.
     - Tạo bài viết: Post ID `25983`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `mobile application development cost`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25983. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -261,7 +261,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25980`.
     - Tạo bài viết: Post ID `25981`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `software outsourcing`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25981. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -274,7 +274,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25978`.
     - Tạo bài viết: Post ID `25979`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai software development companies`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25979. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -287,7 +287,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25976`.
     - Tạo bài viết: Post ID `25977`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `development in cloud`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25977. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -300,7 +300,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25974`.
     - Tạo bài viết: Post ID `25975`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `mobile app development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25975. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -313,7 +313,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25972`.
     - Tạo bài viết: Post ID `25973`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `custom software development firms`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25973. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -326,7 +326,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25970`.
     - Tạo bài viết: Post ID `25971`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai app development company`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25971. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -339,7 +339,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25968`.
     - Tạo bài viết: Post ID `25969`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `devops software`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25969. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -352,7 +352,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25966`.
     - Tạo bài viết: Post ID `25967`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `application development outsourcing`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25967. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -365,7 +365,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25964`.
     - Tạo bài viết: Post ID `25965`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `ai driven software development`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25965. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
@@ -378,7 +378,7 @@
   - **Chuẩn hóa nội dung**:
     - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
   - **Thao tác kỹ thuật**:
-    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID `25962`.
     - Tạo bài viết: Post ID `25963`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
     - Yoast SEO: Focus Keyword `offshore mobile app development`, Meta Description được đồng bộ đầy đủ.
   - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=25963. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
