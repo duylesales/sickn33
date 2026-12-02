@@ -6,6 +6,71 @@
 
 #### Ngày 02
 
+- **Đăng tải bài viết 25 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/25-dedicated-software-developers.md`](./manifera/2026/november-2026/25-dedicated-software-developers.md)
+  - **Tiêu đề**: *The Onboarding Abyss: Why Dedicated Software Developers Drain Your Budget Before Writing a Line of Code*
+  - **Slug**: `the-onboarding-abyss-why-dedicated-software-developers-drain-your-budget-before-writing-a-line-of-code`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26013`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `dedicated software developers`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26013. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 24 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/24-custom-software-development-solutions.md`](./manifera/2026/november-2026/24-custom-software-development-solutions.md)
+  - **Tiêu đề**: *The Integration Nightmare: Why Custom Software Development Solutions Fail in the Enterprise*
+  - **Slug**: `the-integration-nightmare-why-custom-software-development-solutions-fail-in-the-enterprise`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26011`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `custom software development solutions`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26011. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 23 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/23-offshore-software-developers.md`](./manifera/2026/november-2026/23-offshore-software-developers.md)
+  - **Tiêu đề**: *The Spaghetti Code Crisis: Why Offshore Software Developers Inject Lethal Technical Debt*
+  - **Slug**: `the-spaghetti-code-crisis-why-offshore-software-developers-inject-lethal-technical-debt`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26009`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `offshore software developers`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26009. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 22 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/22-saas-app-development-subscription-monetization.md`](./manifera/2026/november-2026/22-saas-app-development-subscription-monetization.md)
+  - **Tiêu đề**: *The Subscription Deadlock: Why Your SaaS App Development Fails at Monetization*
+  - **Slug**: `the-subscription-deadlock-why-your-saas-app-development-fails-at-monetization`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26007`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `saas app development`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26007. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 21 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/21-saas-development-company.md`](./manifera/2026/november-2026/21-saas-development-company.md)
+  - **Tiêu đề**: *The Multi-Tenant Minefield: Why Your SaaS Development Company is Building a Data Breach*
+  - **Slug**: `the-multi-tenant-minefield-why-your-saas-development-company-is-building-a-data-breach`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26005`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `saas development company`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26005. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
 - **Đăng tải bài viết 20 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/november-2026/20-ai-app-development-services.md`](./manifera/2026/november-2026/20-ai-app-development-services.md)
   - **Tiêu đề**: *The Token Hemorrhage: Why Naive AI App Development Services Destroy Cloud Budgets*
