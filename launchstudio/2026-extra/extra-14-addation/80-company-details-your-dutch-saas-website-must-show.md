@@ -1,5 +1,6 @@
 ---
 Title: "Company Details Your Dutch SaaS Website Must Show"
+Description: "AI-built websites often launch without required Dutch and EU company details: legal name, address, KvK number, VAT number, contact info, privacy statement, and cookie consent. See what to show and where."
 Keywords: kvk nummer website, verplichte gegevens website, dutch website legal requirements, saas website imprint netherlands, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-28",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/company-details-your-dutch-saas-website-must-show" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/company-details-your-dutch-saas-website-must-show/" },
   "citation": [
     { "@type": "CreativeWork", "name": "KVK", "url": "https://www.kvk.nl/en/" },
     { "@type": "CreativeWork", "name": "Google: Creating helpful, reliable, people-first content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
@@ -190,9 +191,9 @@ LaunchStudio added a footer and contact page with company details, KvK and VAT n
 > *"My product was professional. My website looked like it came from nobody in particular."*
 > - **Niels Postma, Founder, Kappersagenda (Assen)**
 
-**Cost & Timeline:** €950 (company details, contact page, policy structure, cookie consent, pricing clarity and structured data) - completed in 3 business days.
+**Cost & Timeline:** €950 [company details, contact page, policy structure, cookie consent, pricing clarity and structured data] - completed in 3 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I have to show my KvK number on my website?
 

@@ -1,5 +1,6 @@
 ---
 Titel: "Bedrijfsgegevens die Uw Nederlandse SaaS-Website Moet Tonen"
+Beschrijving: "AI-gebouwde websites gaan vaak live zonder verplichte bedrijfsgegevens: naam, adres, KvK-nummer, btw-nummer, contactgegevens, privacyverklaring en cookietoestemming. Bekijk wat u waar toont."
 Trefwoorden: kvk nummer website, verplichte gegevens website, wettelijke eisen website nederland, bedrijfsgegevens saas-website nederland, LaunchStudio, Manifera
 Koperfase: Bewustwording
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-28",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/company-details-your-dutch-saas-website-must-show" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/bedrijfsgegevens-die-uw-nederlandse-saas-website-moet-tonen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "KVK", "url": "https://www.kvk.nl/en/" },
     { "@type": "CreativeWork", "name": "Google: Creating helpful, reliable, people-first content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
@@ -190,9 +191,9 @@ LaunchStudio voegde een footer en contactpagina toe met bedrijfsgegevens, KvK- e
 > *"Mijn product was professioneel. Mijn website zag eruit alsof die van niemand in het bijzonder kwam."*
 > - **Niels Postma, Oprichter, Kappersagenda (Assen)**
 
-**Kosten & Doorlooptijd:** €950 (bedrijfsgegevens, contactpagina, structuur van beleidspagina's, toestemming voor cookies, duidelijke prijzen en gestructureerde data) - afgerond in 3 werkdagen.
+**Kosten & Doorlooptijd:** €950 [bedrijfsgegevens, contactpagina, structuur van beleidspagina's, toestemming voor cookies, duidelijke prijzen en gestructureerde data] - afgerond in 3 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Moet ik mijn KvK-nummer op mijn website tonen?
 
