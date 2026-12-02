@@ -6,6 +6,58 @@
 
 #### Ngày 02
 
+- **Đăng tải bài viết 29 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/29-ai-app-development-company-fine-tuning-cost.md`](./manifera/2026/november-2026/29-ai-app-development-company-fine-tuning-cost.md)
+  - **Tiêu đề**: *The Fine-Tuning Fallacy: Why Your AI App Development Company is Burning Your Capital*
+  - **Slug**: `the-fine-tuning-fallacy-why-your-ai-app-development-company-is-burning-your-capital`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26022`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `ai app development company`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26022. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 28 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/28-custom-app-development-company.md`](./manifera/2026/november-2026/28-custom-app-development-company.md)
+  - **Tiêu đề**: *The Legacy Migration Trap: Why Your Custom App Development Company Failed the Cloud Transition*
+  - **Slug**: `the-legacy-migration-trap-why-your-custom-app-development-company-failed-the-cloud-transition`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26020`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `custom app development company`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26020. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 27 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/27-mobile-app-development-company-native-code-extortion.md`](./manifera/2026/november-2026/27-mobile-app-development-company-native-code-extortion.md)
+  - **Tiêu đề**: *The Native Code Extortion: Why Your Mobile App Development Company is Doubling Your Bill*
+  - **Slug**: `the-native-code-extortion-why-your-mobile-app-development-company-is-doubling-your-bill`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26018`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `mobile app development company`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26018. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
+- **Đăng tải bài viết 26 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
+  - **Bài viết**: [`manifera/2026/november-2026/26-software-development-team.md`](./manifera/2026/november-2026/26-software-development-team.md)
+  - **Tiêu đề**: *The '10x Developer' Trap: Why Hero Culture is Destroying Your Software Development Team*
+  - **Slug**: `the-10x-developer-trap-why-hero-culture-is-destroying-your-software-development-team`
+  - **Pre-flight check**: Kiểm tra slug và tiêu đề với `status=any`. Không trùng lặp trên manifera.com.
+  - **Chuẩn hóa nội dung**:
+    - Tiêu đề FAQ: Chuẩn hóa `## FAQs`, đúng 5 FAQs theo quy định, nhãn `[Scenario: ...]`, 0 em dash / en dash.
+  - **Thao tác kỹ thuật**:
+    - Ảnh đại diện: Geotag tọa độ HQ Amsterdam (`52.366841, 4.887593`) kèm Title và Keywords vào EXIF. Upload media qua GitHub Raw URL: Attachment ID ``.
+    - Tạo bài viết: Post ID `26015`, trạng thái Bản nháp (Draft), tự động phân loại danh mục chuyên môn và gắn tags từ keywords.
+    - Yoast SEO: Focus Keyword `software development team`, Meta Description được đồng bộ đầy đủ.
+  - **Trạng thái**: Bản nháp (Draft) tại https://www.manifera.com/?p=26015. Đã đánh dấu ✅ ở cột "Đã Post lên" trong `manifera/content_inventory.md`.
+
 - **Đăng tải bài viết 25 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
   - **Bài viết**: [`manifera/2026/november-2026/25-dedicated-software-developers.md`](./manifera/2026/november-2026/25-dedicated-software-developers.md)
   - **Tiêu đề**: *The Onboarding Abyss: Why Dedicated Software Developers Drain Your Budget Before Writing a Line of Code*
