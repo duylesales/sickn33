@@ -1,5 +1,6 @@
 ---
 Title: "Dutch and English Versions of Your AI-Built App: Doing i18n Right"
+Description: "Many Dutch SaaS products need both Dutch and English. Learn how to do i18n right in AI-built apps: translation files, language detection, emails, dates and currency, database content, and hreflang."
 Keywords: dutch english app translation, i18n lovable app, meertalige app, hreflang dutch english, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-27",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/dutch-and-english-versions-of-your-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/dutch-and-english-versions-of-your-ai-built-app-doing-i18n-right/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google: Tell Google about localized versions of your page", "url": "https://developers.google.com/search/docs/specialty/international/localized-versions" },
     { "@type": "CreativeWork", "name": "Supabase: Custom SMTP", "url": "https://supabase.com/docs/guides/auth/auth-smtp" },
@@ -42,7 +43,7 @@ Dutch customers expect Dutch. International employees at Dutch companies expect 
 | --- | --- |
 | Interface labels and buttons | No |
 | Error and validation messages | Yes |
-| Transactional emails (confirmation, reset, receipts) | Yes |
+| Transactional emails [confirmation, reset, receipts] | Yes |
 | Auth emails from Supabase | Yes |
 | PDF documents such as invoices | Yes |
 | Push notifications and SMS | Yes |
@@ -51,7 +52,7 @@ Dutch customers expect Dutch. International employees at Dutch companies expect 
 
 ## Step 1: Move Text Into Translation Files
 
-Use an i18n library for React, such as i18next or similar, and move every visible string into translation files (`nl.json`, `en.json`) with keys. AI tools can help extract strings, but review the result: keys should be meaningful and nothing should be missed.
+Use an i18n library for React, such as i18next or similar, and move every visible string into translation files [`nl.json`, `en.json`] with keys. AI tools can help extract strings, but review the result: keys should be meaningful and nothing should be missed.
 
 ## Step 2: Choose the Language
 
@@ -188,9 +189,9 @@ LaunchStudio extracted all strings into Dutch and English translation files, sto
 > *"My app was for people who didn't speak Dutch yet. Half of it only spoke Dutch."*
 > - **Kim Verhoef, Founder, Inwerkplein (Amsterdam)**
 
-**Cost & Timeline:** €2,800 (string extraction, i18n framework, user and organisation language, localisation, multilingual emails, content translations and hreflang) - completed in 8 business days.
+**Cost & Timeline:** €2,800 [string extraction, i18n framework, user and organisation language, localisation, multilingual emails, content translations and hreflang] - completed in 8 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can Lovable or Bolt translate my app automatically?
 

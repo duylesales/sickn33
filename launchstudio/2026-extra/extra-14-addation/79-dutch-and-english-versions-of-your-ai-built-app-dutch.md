@@ -1,5 +1,6 @@
 ---
 Titel: "Nederlandse en Engelse Versies van Uw AI-Gebouwde App: i18n Goed Aanpakken"
+Beschrijving: "Veel Nederlandse SaaS-producten hebben Nederlands en Engels nodig. Deze gids behandelt i18n in AI-gebouwde apps: vertaalbestanden, taaldetectie, e-mails, datums en valuta, databasecontent en hreflang."
 Trefwoorden: app vertalen nederlands engels, i18n lovable-app, meertalige app, hreflang nederlands engels, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-27",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/dutch-and-english-versions-of-your-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nederlandse-en-engelse-versies-van-uw-ai-gebouwde-app-i18n-goed-aanpakken/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google: Tell Google about localized versions of your page", "url": "https://developers.google.com/search/docs/specialty/international/localized-versions" },
     { "@type": "CreativeWork", "name": "Supabase: Custom SMTP", "url": "https://supabase.com/docs/guides/auth/auth-smtp" },
@@ -42,7 +43,7 @@ Nederlandse klanten verwachten Nederlands. Internationale medewerkers bij Nederl
 | --- | --- |
 | Labels en knoppen in de interface | Nee |
 | Fout- en validatiemeldingen | Ja |
-| Transactionele e-mails (bevestiging, herstel, bonnetjes) | Ja |
+| Transactionele e-mails [bevestiging, herstel, bonnetjes] | Ja |
 | Authenticatiemails van Supabase | Ja |
 | PDF-documenten zoals facturen | Ja |
 | Pushmeldingen en sms'jes | Ja |
@@ -51,7 +52,7 @@ Nederlandse klanten verwachten Nederlands. Internationale medewerkers bij Nederl
 
 ## Stap 1: Zet Tekst in Vertaalbestanden
 
-Gebruik een i18n-bibliotheek voor React, zoals i18next of vergelijkbaar, en zet elke zichtbare tekst met sleutels in vertaalbestanden (`nl.json`, `en.json`). AI-tools kunnen helpen teksten eruit te halen, maar controleer het resultaat: sleutels moeten betekenisvol zijn en er mag niets worden overgeslagen.
+Gebruik een i18n-bibliotheek voor React, zoals i18next of vergelijkbaar, en zet elke zichtbare tekst met sleutels in vertaalbestanden [`nl.json`, `en.json`]. AI-tools kunnen helpen teksten eruit te halen, maar controleer het resultaat: sleutels moeten betekenisvol zijn en er mag niets worden overgeslagen.
 
 ## Stap 2: Kies de Taal
 
@@ -188,9 +189,9 @@ LaunchStudio zette alle teksten in Nederlandse en Engelse vertaalbestanden, sloe
 > *"Mijn app was voor mensen die nog geen Nederlands spraken. De helft ervan sprak alleen Nederlands."*
 > - **Kim Verhoef, Oprichter, Inwerkplein (Amsterdam)**
 
-**Kosten & Doorlooptijd:** €2.800 (teksten eruit halen, i18n-framework, taal per gebruiker en organisatie, lokalisatie, meertalige e-mails, vertaling van content en hreflang) - afgerond in 8 werkdagen.
+**Kosten & Doorlooptijd:** €2.800 [teksten eruit halen, i18n-framework, taal per gebruiker en organisatie, lokalisatie, meertalige e-mails, vertaling van content en hreflang] - afgerond in 8 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan Lovable of Bolt mijn app automatisch vertalen?
 
