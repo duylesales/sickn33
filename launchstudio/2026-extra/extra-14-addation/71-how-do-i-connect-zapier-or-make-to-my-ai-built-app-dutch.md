@@ -1,5 +1,6 @@
 ---
 Titel: "Hoe Koppel Ik Zapier of Make aan Mijn AI-Gebouwde App?"
+Beschrijving: "Met automatiseringsplatforms zoals Zapier en Make koppelt u een AI-gebouwde app aan honderden tools. Lees hoe u dat veilig doet met uitgaande webhooks en afgebakende inkomende endpoints."
 Trefwoorden: zapier ai-gebouwde app, make.com supabase, webhooks lovable-app, automatisering integratie saas, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-19",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-do-i-connect-zapier-or-make-to-my-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/hoe-koppel-ik-zapier-of-make-aan-mijn-ai-gebouwde-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Zapier: Trigger Zaps from webhooks", "url": "https://help.zapier.com/hc/en-us/articles/8496288690317-Trigger-Zaps-from-webhooks" },
     { "@type": "CreativeWork", "name": "Supabase: Database webhooks", "url": "https://supabase.com/docs/guides/database/webhooks" },
@@ -28,11 +29,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
 }
 </script>
 
-**Kort antwoord:** stuur voor gebeurtenissen die uit uw app vertrekken (nieuwe bestelling, nieuwe registratie) ondertekende webhooks vanuit een edge function of een databasewebhook naar een webhook-URL van Zapier of Make. Stel voor acties die binnenkomen (een record aanmaken vanuit een formuliertool) een klein, geauthenticeerd endpoint beschikbaar met een eigen sleutel en beperkte rechten. Plak nooit uw Supabase service role key in een automatiseringstool, en koppel automatiseringen niet direct met ruime toegang aan uw productiedatabase.
+**Kort antwoord:** stuur voor gebeurtenissen die uit uw app vertrekken [nieuwe bestelling, nieuwe registratie] ondertekende webhooks vanuit een edge function of een databasewebhook naar een webhook-URL van Zapier of Make. Stel voor acties die binnenkomen [een record aanmaken vanuit een formuliertool] een klein, geauthenticeerd endpoint beschikbaar met een eigen sleutel en beperkte rechten. Plak nooit uw Supabase service role key in een automatiseringstool, en koppel automatiseringen niet direct met ruime toegang aan uw productiedatabase.
 
 ## Belangrijkste Punten
 
-- **Gebruik uitgaande webhooks voor gebeurtenissen die uw app verlaten** (nieuwe bestelling, nieuwe registratie) en **een afgebakend inkomend endpoint voor acties die binnenkomen** vanuit automatiseringstools.
+- **Gebruik uitgaande webhooks voor gebeurtenissen die uw app verlaten** [nieuwe bestelling, nieuwe registratie] en **een afgebakend inkomend endpoint voor acties die binnenkomen** vanuit automatiseringstools.
 - **Plak uw Supabase service role key nooit in Zapier of Make;** die omzeilt alle toegangsregels.
 - **Automatiseringsplatforms zijn verwerkers onder de AVG** wanneer ze persoonsgegevens verwerken; documenteer ze en stuur alleen de gegevens die elke automatisering nodig heeft.
 - **Maak inkomende endpoints idempotent,** zodat automatiseringen die het opnieuw proberen geen dubbelingen aanmaken.
@@ -55,7 +56,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
 
 ## Inkomend: Een Klein Endpoint
 
-Maak een edge function zoals `/hooks/create-lead` die een eigen sleutel in een header vereist, de invoer valideert en het record met de juiste organisatie toevoegt. Geef elke integratie een eigen sleutel die u kunt intrekken. Dit is een lichte versie van een API voor klanten, uitgelegd in onze gids over [een API aanbieden aan SaaS-klanten](https://launchstudio.eu/nl/blog/how-do-i-offer-an-api-to-my-saas-customers).
+Maak een edge function zoals `/hooks/create-lead` die een eigen sleutel in een header vereist, de invoer valideert en het record met de juiste organisatie toevoegt. Geef elke integratie een eigen sleutel die u kunt intrekken. Dit is een lichte versie van een API voor klanten, uitgelegd in onze gids over [een API aanbieden aan SaaS-klanten](https://launchstudio.eu/hoe-bied-ik-een-api-aan-aan-mijn-saas-klanten/).
 
 ## Wat U Niet Moet Doen
 
@@ -175,9 +176,9 @@ LaunchStudio roteerde de sleutel, verving de databasekoppeling van Make door uit
 > *"De automatisering werkte prachtig. Hij had alleen de sleutels tot alles, in handen van iemand die niet meer voor me werkte."*
 > - **Tamara Brands, Oprichter, Ontwerpdossier ('s-Hertogenbosch)**
 
-**Kosten & Doorlooptijd:** €1.350 (roteren van de sleutel, uitgaande webhooks, afgebakend inkomend endpoint, overdracht van het account en documentatie van verwerkers) - afgerond in 4 werkdagen.
+**Kosten & Doorlooptijd:** €1.350 [roteren van de sleutel, uitgaande webhooks, afgebakend inkomend endpoint, overdracht van het account en documentatie van verwerkers] - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik Zapier direct aan mijn Supabase-database koppelen?
 

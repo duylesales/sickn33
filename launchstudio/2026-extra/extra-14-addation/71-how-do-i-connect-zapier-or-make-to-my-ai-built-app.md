@@ -1,5 +1,6 @@
 ---
 Title: "How Do I Connect Zapier or Make to My AI-Built App?"
+Description: "Automation platforms like Zapier and Make let founders and customers connect an AI-built app to hundreds of tools. Learn safe ways to connect them using outgoing webhooks and scoped inbound endpoints."
 Keywords: zapier ai-built app, make.com supabase, webhooks lovable app, automation integration saas, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -28,11 +29,11 @@ Target Persona: AI-Native Founder (Non-Technical)
 }
 </script>
 
-**Short answer:** for events going out of your app (new order, new sign-up), send signed webhooks from an edge function or a database webhook to a Zapier or Make webhook URL. For actions coming in (create a record from a form tool), expose a small, authenticated endpoint with its own key and limited permissions. Never paste your Supabase service role key into an automation tool, and avoid connecting automations directly to your production database with broad access.
+**Short answer:** for events going out of your app [new order, new sign-up], send signed webhooks from an edge function or a database webhook to a Zapier or Make webhook URL. For actions coming in [create a record from a form tool], expose a small, authenticated endpoint with its own key and limited permissions. Never paste your Supabase service role key into an automation tool, and avoid connecting automations directly to your production database with broad access.
 
 ## Key Takeaways
 
-- **Use outgoing webhooks for events leaving your app** (new order, new sign-up) and **a scoped inbound endpoint for actions coming in** from automation tools.
+- **Use outgoing webhooks for events leaving your app** [new order, new sign-up] and **a scoped inbound endpoint for actions coming in** from automation tools.
 - **Never paste your Supabase service role key into Zapier or Make;** it bypasses all access rules.
 - **Automation platforms are processors under the GDPR** when they handle personal data; document them and send only the data each automation needs.
 - **Make inbound endpoints idempotent** so retried automations do not create duplicates.
@@ -55,7 +56,7 @@ Target Persona: AI-Native Founder (Non-Technical)
 
 ## Incoming: A Small Endpoint
 
-Create an edge function such as `/hooks/create-lead` that requires a dedicated key in a header, validates the input and inserts the record with the right organisation. Give each integration its own key you can revoke. This is a lightweight version of a customer API, explained in our guide to [offering an API to SaaS customers](https://launchstudio.eu/en/blog/how-do-i-offer-an-api-to-my-saas-customers).
+Create an edge function such as `/hooks/create-lead` that requires a dedicated key in a header, validates the input and inserts the record with the right organisation. Give each integration its own key you can revoke. This is a lightweight version of a customer API, explained in our guide to [offering an API to SaaS customers](https://launchstudio.eu/how-do-i-offer-an-api-to-my-saas-customers/).
 
 ## What Not to Do
 
@@ -175,9 +176,9 @@ LaunchStudio rotated the key, replaced the Make database connection with outgoin
 > *"The automation worked beautifully. It just had the keys to everything, held by someone who no longer worked for me."*
 > - **Tamara Brands, Founder, Ontwerpdossier ('s-Hertogenbosch)**
 
-**Cost & Timeline:** €1,350 (key rotation, outgoing webhooks, scoped inbound endpoint, account transfer and processor documentation) - completed in 4 business days.
+**Cost & Timeline:** €1,350 [key rotation, outgoing webhooks, scoped inbound endpoint, account transfer and processor documentation] - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can I connect Zapier directly to my Supabase database?
 
