@@ -174,7 +174,7 @@ LaunchStudio verwijderde het eigen formulier en de tabel, wiste de opgeslagen ge
 
 **Kosten & Doorlooptijd:** €1.700 (Launch Ready-pakket: verwijderen van kaartopslag, veilige verwijdering, roteren van sleutels, gehoste checkout, webhooks en opschonen van logs) - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Mag ik creditcardnummers opslaan in Supabase?
 
