@@ -1,5 +1,6 @@
 ---
 Title: "WBSO and AI-Built Software: What Dutch Founders Should Check"
+Description: "The Dutch WBSO scheme can reduce R&D software costs. Learn what WBSO is, why routine AI-assisted building rarely qualifies, what might, and how outsourced work is treated."
 Keywords: wbso software development, wbso ai app, rd tax credit netherlands startup, wbso eligibility software, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-22",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/wbso-and-ai-built-software-what-dutch-founders-should-check" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/wbso-and-ai-built-software-what-dutch-founders-should-check/" },
   "citation": [
     { "@type": "CreativeWork", "name": "RVO: WBSO", "url": "https://www.rvo.nl/subsidies-financiering/wbso" },
     { "@type": "CreativeWork", "name": "KVK", "url": "https://www.kvk.nl/en/" },
@@ -160,7 +161,7 @@ Rules and rates change; always check RVO's current WBSO pages before relying on 
 
 ## Where LaunchStudio Fits
 
-LaunchStudio handles the production layer of AI-built apps: security, payments, data and deployment, which is typically routine engineering rather than R&D. That leaves founders free to focus their own time on the parts of their product that may be genuinely innovative. LaunchStudio is powered by Manifera, a Dutch-founded software company with 11+ years of experience and offices in Amsterdam, Singapore and Ho Chi Minh City; see [Manifera's about page](https://www.manifera.com/about-us/). For official WBSO information, visit [RVO's WBSO pages](https://www.rvo.nl/subsidies-financiering/wbso). For overall budgeting, see our [MVP cost guide](https://launchstudio.eu/en/blog/mvp-development-cost-in-the-netherlands-2026).
+LaunchStudio handles the production layer of AI-built apps: security, payments, data and deployment, which is typically routine engineering rather than R&D. That leaves founders free to focus their own time on the parts of their product that may be genuinely innovative. LaunchStudio is powered by Manifera, a Dutch-founded software company with 11+ years of experience and offices in Amsterdam, Singapore and Ho Chi Minh City; see [Manifera's about page](https://www.manifera.com/about-us/). For official WBSO information, visit [RVO's WBSO pages](https://www.rvo.nl/subsidies-financiering/wbso). For overall budgeting, see our [MVP cost guide](https://launchstudio.eu/mvp-development-cost-in-the-netherlands-2026/).
 
 ## Real example
 
@@ -177,9 +178,9 @@ He used LaunchStudio for the production layer, separately: securing the Lovable 
 > *"Separating the hard technical problem from the routine building made everything clearer, the product, the budget and the paperwork."*
 > - **Lars Hendriksen, Founder, Bezorgslim (Ede)**
 
-**Cost & Timeline:** €3,700 (LaunchStudio production work: security, API connection to the routing service, Mollie and hosting) - completed in 11 business days.
+**Cost & Timeline:** €3,700 [LaunchStudio production work: security, API connection to the routing service, Mollie and hosting] - completed in 11 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does building an app with Lovable qualify for WBSO?
 
