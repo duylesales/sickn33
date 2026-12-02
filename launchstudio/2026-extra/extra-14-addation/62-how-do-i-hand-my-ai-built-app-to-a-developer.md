@@ -199,7 +199,7 @@ LaunchStudio moved the repository to a company organisation, reconciled the data
 
 **Cost & Timeline:** €2,250 (repository transfer, migration reconciliation, staging, README, operating document and access setup) - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What should I give a developer who joins my Lovable project?
 

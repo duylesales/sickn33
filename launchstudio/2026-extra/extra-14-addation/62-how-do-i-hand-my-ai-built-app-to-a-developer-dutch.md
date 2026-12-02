@@ -199,7 +199,7 @@ LaunchStudio verplaatste de repository naar een bedrijfsorganisatie, bracht de d
 
 **Kosten & Doorlooptijd:** €2.250 (overdracht van de repository, migraties in lijn brengen, staging, README, beheersdocument en inrichting van toegang) - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat geef ik een ontwikkelaar die instapt in mijn Lovable-project?
 
