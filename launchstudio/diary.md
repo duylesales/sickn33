@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 80 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/80-company-details-your-dutch-saas-website-must-show.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/80-company-details-your-dutch-saas-website-must-show.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/80-company-details-your-dutch-saas-website-must-show-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/80-company-details-your-dutch-saas-website-must-show-dutch.md)
+  - **Tiêu đề EN**: *Company Details Your Dutch SaaS Website Must Show*
+  - **Tiêu đề NL**: *Bedrijfsgegevens die Uw Nederlandse SaaS-Website Moet Tonen*
+  - **Slug Full Title EN / NL**: `company-details-your-dutch-saas-website-must-show` / `bedrijfsgegevens-die-uw-nederlandse-saas-website-moet-tonen`
+  - **Yoast SEO Focus Keyphrase**: EN: `kvk nummer website` / NL: `kvk nummer website` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2485`).
+    - **Đăng tải bản EN (Post ID: 2486)**: Trạng thái `publish`, danh mục `[26, 34]` (*Strategy*, *Security*), banner ID `2485`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2487)**: Trạng thái `publish`, danh mục `[43, 45]` (*Strategie*, *Beveiliging*), kế thừa banner ID `2485`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 80 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/company-details-your-dutch-saas-website-must-show/](https://launchstudio.eu/company-details-your-dutch-saas-website-must-show/) (Post ID: `2486`)
+    - NL: [https://launchstudio.eu/bedrijfsgegevens-die-uw-nederlandse-saas-website-moet-tonen/](https://launchstudio.eu/bedrijfsgegevens-die-uw-nederlandse-saas-website-moet-tonen/) (Post ID: `2487`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 79 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/79-dutch-and-english-versions-of-your-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/79-dutch-and-english-versions-of-your-ai-built-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/79-dutch-and-english-versions-of-your-ai-built-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/79-dutch-and-english-versions-of-your-ai-built-app-dutch.md)
