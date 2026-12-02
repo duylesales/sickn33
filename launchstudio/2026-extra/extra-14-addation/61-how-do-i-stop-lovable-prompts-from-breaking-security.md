@@ -197,7 +197,7 @@ LaunchStudio removed the policy, added project rules forbidding policy changes, 
 
 **Cost & Timeline:** €1,300 (policy fix, project rules, database function, automated permission test and migration alerts) - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can Lovable undo security fixes made by a developer?
 

@@ -197,7 +197,7 @@ LaunchStudio verwijderde de policy, voegde projectregels toe die het wijzigen va
 
 **Kosten & Doorlooptijd:** €1.300 (herstel van de policy, projectregels, databasefunctie, geautomatiseerde rechtentest en meldingen bij migraties) - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan Lovable beveiligingsoplossingen van een ontwikkelaar ongedaan maken?
 
