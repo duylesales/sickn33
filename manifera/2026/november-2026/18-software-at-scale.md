@@ -66,7 +66,7 @@ As MO Batteries' co-founder and CTO, Paul Booij, described the collaboration:
 | Scaling Metric | The 'MVP' Monolith | Manifera Scalable Pod |
 | :--- | :--- | :--- |
 | **Data Processing** | Synchronous (High Latency) | Asynchronous (Event-Driven / Kafka) |
-| **Scaling Strategy** | Vertical (Buy bigger, expensive servers) | Horizontal (Spin up cheap microservices) |
+| **Scaling Strategy** | Vertical [Buy bigger, expensive servers] | Horizontal (Spin up cheap microservices) |
 | **Concurrency Limit** | Fails under heavy simultaneous load | Infinite (Queue-based buffering) |
 | **Database Architecture** | Single massive SQL database | Sharded / Read-Replicas / NoSQL |
 | **Cloud OpEx** | Astronomical during traffic spikes | Highly optimized (Auto-scaling compute) |
@@ -75,7 +75,7 @@ As MO Batteries' co-founder and CTO, Paul Booij, described the collaboration:
 
 An Event-Driven Architecture on a whiteboard is a theory. The only way to know whether it actually holds under real concurrency is to break it deliberately, in a controlled environment, weeks before your actual users get the chance to break it in production.
 
-**Synthetic Load Testing.** Before any production release, our pods script realistic traffic simulations using tools like k6, Locust, or Gatling - not a simple ping test, but a weighted simulation of your actual user journeys (browsing, checkout, search) ramped from baseline to 3x your projected peak concurrency. We watch three numbers obsessively: p95 latency (the experience of your slowest-but-still-typical users), error rate under load, and the point at which autoscaling triggers actually fire relative to when they should.
+**Synthetic Load Testing.** Before any production release, our pods script realistic traffic simulations using tools like k6, Locust, or Gatling - not a simple ping test, but a weighted simulation of your actual user journeys [browsing, checkout, search] ramped from baseline to 3x your projected peak concurrency. We watch three numbers obsessively: p95 latency (the experience of your slowest-but-still-typical users), error rate under load, and the point at which autoscaling triggers actually fire relative to when they should.
 
 **Chaos Engineering as Standard Practice.** Netflix popularized the idea that the only way to trust a distributed system is to attack it yourself before an outage does. We run "Game Day" exercises where we deliberately kill random microservice pods, inject artificial network latency between services, and force message broker failovers - all inside a staging environment that mirrors production. If the system self-heals within the expected window (typically under 30 seconds for a stateless service replacement), the architecture passes. If it doesn't, we found the weak point for the cost of a staging exercise instead of a public outage.
 
@@ -99,25 +99,21 @@ Stop risking your enterprise launch on fragile, unscalable MVP architecture. If 
 
 **Take Action:** Schedule a Scalability Load Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will review your current architecture, simulate extreme concurrent user loads, and provide a blueprint for decoupling your system into a highly scalable, Event-Driven powerhouse.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO analyzing database crashes) Why does our database lock up when we hit 5,000 concurrent users?
+## FAQs
+### [Scenario: CTO analyzing database crashes] Why does our database lock up when we hit 5,000 concurrent users?
 Monolithic architectures suffer from write-contention. When thousands of users try to write to a single database table simultaneously, the database locks the rows to prevent data corruption, causing a massive queue. We solve this by implementing asynchronous message brokers (Kafka) that buffer the writes and process them smoothly.
 
-### (Scenario: VP of Engineering managing cloud costs) Why is 'Vertical Scaling' (buying bigger servers) a bad financial strategy?
+### [Scenario: VP of Engineering managing cloud costs] Why is 'Vertical Scaling' (buying bigger servers) a bad financial strategy?
 Vertical scaling has a physical and financial limit. Once you rent the largest AWS instance, you cannot scale further, and you are paying an exorbitant hourly rate even when traffic is low. Horizontal scaling (adding many small, cheap servers via Kubernetes) allows the system to expand and contract dynamically based on exact load, slashing OpEx.
 
-### (Scenario: Lead Architect designing APIs) What is the advantage of stateless microservices?
+### [Scenario: Lead Architect designing APIs] What is the advantage of stateless microservices?
 If a microservice holds 'state' (user session data) in its local memory, you cannot easily copy it. By engineering 'stateless' microservices (storing sessions externally in Redis), Kubernetes can instantly replicate the service 100 times to handle a traffic spike, and instantly kill them when the spike ends.
 
-### (Scenario: Product Manager dealing with slow UIs) How does an Event-Driven Architecture improve the user experience?
+### [Scenario: Product Manager dealing with slow UIs] How does an Event-Driven Architecture improve the user experience?
 In a synchronous system, a user must wait 5 seconds staring at a spinner while a complex report generates. In an Event-Driven Architecture, the UI instantly confirms the request and moves the user forward, while the heavy processing happens invisibly in the background, making the app feel incredibly fast.
 
-### (Scenario: IT Director planning global expansion) How do you scale a database across multiple geographical regions?
+### [Scenario: IT Director planning global expansion] How do you scale a database across multiple geographical regions?
 We implement Database Sharding and strategic Read-Replicas. By partitioning the data (e.g., European users on an EU shard, Asian users on an Asian shard), we ensure that the database remains extremely fast and locally compliant (GDPR), regardless of global concurrent load.
-
-### (Scenario: CTO preparing for a major launch) How do you actually verify the architecture will hold before real users arrive?
-We run synthetic load tests with tools like k6 or Gatling simulating 3x projected peak concurrency, tracking p95 latency and autoscaling trigger points. We also run chaos engineering 'Game Day' exercises, deliberately killing pods and injecting network failures in staging, to confirm the system self-heals within roughly 30 seconds before it ever faces production traffic.
 
 <script type="application/ld+json">
 {
@@ -126,7 +122,7 @@ We run synthetic load tests with tools like k6 or Gatling simulating 3x projecte
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO analyzing database crashes) Why does our database lock up when we hit 5,000 concurrent users?",
+      "name": "[Scenario: CTO analyzing database crashes] Why does our database lock up when we hit 5,000 concurrent users?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Monolithic architectures suffer from write-contention. When thousands of users try to write to a single database table simultaneously, the database locks the rows to prevent data corruption, causing a massive queue. We solve this by implementing asynchronous message brokers (Kafka) that buffer the writes and process them smoothly."
@@ -134,7 +130,7 @@ We run synthetic load tests with tools like k6 or Gatling simulating 3x projecte
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing cloud costs) Why is 'Vertical Scaling' (buying bigger servers) a bad financial strategy?",
+      "name": "[Scenario: VP of Engineering managing cloud costs] Why is 'Vertical Scaling' (buying bigger servers) a bad financial strategy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Vertical scaling has a physical and financial limit. Once you rent the largest AWS instance, you cannot scale further, and you are paying an exorbitant hourly rate even when traffic is low. Horizontal scaling (adding many small, cheap servers via Kubernetes) allows the system to expand and contract dynamically based on exact load, slashing OpEx."
@@ -142,7 +138,7 @@ We run synthetic load tests with tools like k6 or Gatling simulating 3x projecte
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Architect designing APIs) What is the advantage of stateless microservices?",
+      "name": "[Scenario: Lead Architect designing APIs] What is the advantage of stateless microservices?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If a microservice holds 'state' (user session data) in its local memory, you cannot easily copy it. By engineering 'stateless' microservices (storing sessions externally in Redis), Kubernetes can instantly replicate the service 100 times to handle a traffic spike, and instantly kill them when the spike ends."
@@ -150,7 +146,7 @@ We run synthetic load tests with tools like k6 or Gatling simulating 3x projecte
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager dealing with slow UIs) How does an Event-Driven Architecture improve the user experience?",
+      "name": "[Scenario: Product Manager dealing with slow UIs] How does an Event-Driven Architecture improve the user experience?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a synchronous system, a user must wait 5 seconds staring at a spinner while a complex report generates. In an Event-Driven Architecture, the UI instantly confirms the request and moves the user forward, while the heavy processing happens invisibly in the background, making the app feel incredibly fast."
@@ -158,18 +154,10 @@ We run synthetic load tests with tools like k6 or Gatling simulating 3x projecte
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director planning global expansion) How do you scale a database across multiple geographical regions?",
+      "name": "[Scenario: IT Director planning global expansion] How do you scale a database across multiple geographical regions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We implement Database Sharding and strategic Read-Replicas. By partitioning the data (e.g., European users on an EU shard, Asian users on an Asian shard), we ensure that the database remains extremely fast and locally compliant (GDPR), regardless of global concurrent load."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO preparing for a major launch) How do you actually verify the architecture will hold before real users arrive?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We run synthetic load tests with tools like k6 or Gatling simulating 3x projected peak concurrency, tracking p95 latency and autoscaling trigger points. We also run chaos engineering 'Game Day' exercises, deliberately killing pods and injecting network failures in staging, to confirm the system self-heals within roughly 30 seconds before it ever faces production traffic."
       }
     }
   ]

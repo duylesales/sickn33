@@ -65,7 +65,7 @@ For a CISO evaluating whether a vendor's security claims are marketing or method
 | **Security Phase** | End of project (Pen-test phase) | "Shift-Left" (Architected from Day 1) |
 | **Code Vulnerabilities** | Caught late, requiring massive rewrites | Blocked instantly by SAST in CI/CD |
 | **Authentication** | Basic Session IDs (Easily spoofed) | Cryptographic JWT / OAuth 2.0 / OIDC |
-| **Internal Networking** | Open Trust (If breached, everything falls) | Zero Trust (mTLS between microservices) |
+| **Internal Networking** | Open Trust [If breached, everything falls] | Zero Trust (mTLS between microservices) |
 | **Secret Management** | Hardcoded or static .env files | Dynamic injection via HashiCorp Vault |
 
 ## The Hidden Attack Surface: Securing the Software Supply Chain
@@ -98,7 +98,7 @@ This is not just an architectural preference; the published data on both breach 
 
 Picture two engagements building the same authentication module for a fintech client.
 
-**Team A** treats security testing as a final-phase activity. The flaw - a JWT validation gap that allows token replay - is discovered during the pre-launch penetration test, six months into the project, after the authentication logic has already been consumed by fourteen other services. Fixing it means touching every service that assumed the old token behavior, re-running full regression suites across the platform, and delaying launch. Industry rules of thumb on defect-cost escalation (a finding echoed across decades of software engineering research, from Barry Boehm's original studies onward) put the cost of fixing a defect found in production or late-stage testing at many multiples of the cost of fixing the same defect at the point it was introduced.
+**Team A** treats security testing as a final-phase activity. The flaw - a JWT validation gap that allows token replay - is discovered during the pre-launch penetration test, six months into the project, after the authentication logic has already been consumed by fourteen other services. Fixing it means touching every service that assumed the old token behavior, re-running full regression suites across the platform, and delaying launch. Industry rules of thumb on defect-cost escalation [a finding echoed across decades of software engineering research, from Barry Boehm's original studies onward] put the cost of fixing a defect found in production or late-stage testing at many multiples of the cost of fixing the same defect at the point it was introduced.
 
 **Team B** runs SAST and dependency scanning on every pull request from week one. The same category of JWT validation gap is flagged by an automated policy check the moment a developer opens the pull request that introduces it - before it merges, before any other service has a chance to depend on the flawed behavior. The fix is a same-day code review comment, not a six-month fire drill.
 
@@ -110,25 +110,21 @@ Stop risking your enterprise's reputation and facing catastrophic launch delays 
 
 **Take Action:** Schedule a DevSecOps Architecture Audit with our [Amsterdam security team](https://www.manifera.com/contact-us/). We will analyze your current development pipeline and provide a blueprint to implement Shift-Left automated security, ensuring your next product is mathematically immune to foundational vulnerabilities.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CISO auditing vendor practices) What is 'Shift-Left' security, and why is it mandatory?
+## FAQs
+### [Scenario: CISO auditing vendor practices] What is 'Shift-Left' security, and why is it mandatory?
 Shift-Left means moving security testing to the earliest possible phase of development. Instead of waiting months for a manual penetration test, our CI/CD pipelines automatically scan every single code commit for vulnerabilities and exposed secrets. This prevents insecure code from ever entering the main branch.
 
-### (Scenario: Lead Architect designing APIs) How do you secure communication between internal microservices?
+### [Scenario: Lead Architect designing APIs] How do you secure communication between internal microservices?
 We enforce a Zero Trust architecture. Even inside the private cloud perimeter, no microservice implicitly trusts another. We utilize Service Meshes (like Istio) to enforce Mutual TLS (mTLS), meaning every service cryptographically authenticates itself, preventing lateral movement if one node is compromised.
 
-### (Scenario: VP of Engineering managing credentials) How do you prevent developers from leaking API keys?
+### [Scenario: VP of Engineering managing credentials] How do you prevent developers from leaking API keys?
 We completely eradicate static credentials. Our Pods utilize Secret Management solutions like HashiCorp Vault or AWS Secrets Manager. Developers never see production database passwords; the CI/CD pipeline dynamically injects short-lived, encrypted credentials at runtime.
 
-### (Scenario: Data Privacy Officer ensuring GDPR) How do you protect PII (Personally Identifiable Information) at the database layer?
+### [Scenario: Data Privacy Officer ensuring GDPR] How do you protect PII (Personally Identifiable Information) at the database layer?
 Governed by Amsterdam, we enforce strict Encryption-at-Rest using AES-256 and implement robust data segregation. We also engineer application-level Role-Based Access Control (RBAC), ensuring that even internal admins cannot query decrypted PII without explicit cryptographic authorization.
 
-### (Scenario: CTO frustrated by launch delays) Why do security audits always delay software launches by months?
+### [Scenario: CTO frustrated by launch delays] Why do security audits always delay software launches by months?
 Because generic agencies build the entire house before checking the foundation. When a late-stage audit reveals a flaw in the authentication logic, the entire app must be torn down. By utilizing DevSecOps, Manifera fixes micro-vulnerabilities daily, ensuring the final security audit is a formality, not a crisis.
-
-### (Scenario: CTO evaluating vendor supply chain risk) How do you protect against vulnerabilities in third-party open-source packages?
-We generate a full Software Bill of Materials (SBOM) on every build and run Software Composition Analysis (SCA) against live CVE databases on every pull request. Every build artifact is cryptographically signed via Sigstore/cosign, and new package versions pass through a quarantine window on a private registry before any engineer can use them. This means we can identify and patch exposure to an incident like Log4Shell within hours, not weeks.
 
 <script type="application/ld+json">
 {
@@ -137,7 +133,7 @@ We generate a full Software Bill of Materials (SBOM) on every build and run Soft
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CISO auditing vendor practices) What is 'Shift-Left' security, and why is it mandatory?",
+      "name": "[Scenario: CISO auditing vendor practices] What is 'Shift-Left' security, and why is it mandatory?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Shift-Left means moving security testing to the earliest possible phase of development. Instead of waiting months for a manual penetration test, our CI/CD pipelines automatically scan every single code commit for vulnerabilities and exposed secrets. This prevents insecure code from ever entering the main branch."
@@ -145,7 +141,7 @@ We generate a full Software Bill of Materials (SBOM) on every build and run Soft
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Architect designing APIs) How do you secure communication between internal microservices?",
+      "name": "[Scenario: Lead Architect designing APIs] How do you secure communication between internal microservices?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We enforce a Zero Trust architecture. Even inside the private cloud perimeter, no microservice implicitly trusts another. We utilize Service Meshes (like Istio) to enforce Mutual TLS (mTLS), meaning every service cryptographically authenticates itself, preventing lateral movement if one node is compromised."
@@ -153,7 +149,7 @@ We generate a full Software Bill of Materials (SBOM) on every build and run Soft
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing credentials) How do you prevent developers from leaking API keys?",
+      "name": "[Scenario: VP of Engineering managing credentials] How do you prevent developers from leaking API keys?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We completely eradicate static credentials. Our Pods utilize Secret Management solutions like HashiCorp Vault or AWS Secrets Manager. Developers never see production database passwords; the CI/CD pipeline dynamically injects short-lived, encrypted credentials at runtime."
@@ -161,7 +157,7 @@ We generate a full Software Bill of Materials (SBOM) on every build and run Soft
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Data Privacy Officer ensuring GDPR) How do you protect PII (Personally Identifiable Information) at the database layer?",
+      "name": "[Scenario: Data Privacy Officer ensuring GDPR] How do you protect PII (Personally Identifiable Information) at the database layer?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Governed by Amsterdam, we enforce strict Encryption-at-Rest using AES-256 and implement robust data segregation. We also engineer application-level Role-Based Access Control (RBAC), ensuring that even internal admins cannot query decrypted PII without explicit cryptographic authorization."
@@ -169,18 +165,10 @@ We generate a full Software Bill of Materials (SBOM) on every build and run Soft
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO frustrated by launch delays) Why do security audits always delay software launches by months?",
+      "name": "[Scenario: CTO frustrated by launch delays] Why do security audits always delay software launches by months?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because generic agencies build the entire house before checking the foundation. When a late-stage audit reveals a flaw in the authentication logic, the entire app must be torn down. By utilizing DevSecOps, Manifera fixes micro-vulnerabilities daily, ensuring the final security audit is a formality, not a crisis."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO evaluating vendor supply chain risk) How do you protect against vulnerabilities in third-party open-source packages?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We generate a full Software Bill of Materials (SBOM) on every build and run Software Composition Analysis (SCA) against live CVE databases on every pull request. Every build artifact is cryptographically signed via Sigstore/cosign, and new package versions pass through a quarantine window on a private registry before any engineer can use them. This means we can identify and patch exposure to an incident like Log4Shell within hours, not weeks."
       }
     }
   ]

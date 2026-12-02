@@ -43,7 +43,7 @@ A legitimate [offshore software development](https://www.manifera.com/services/o
 ### CI/CD Quality Gates and AST Analysis
 Elite engineering teams enforce code quality through "Shift-Left" automated pipelines. Before a developer can even request a human review, their code is subjected to Abstract Syntax Tree (AST) linting and deep static analysis (using enterprise tools like SonarQube). 
 
-These systems mathematically measure the code against strict thresholds: maximum cyclomatic complexity, minimum automated test coverage (e.g., 85%), and code smell detection. If an offshore developer pushes spaghetti code that violates the mathematical threshold, the CI/CD pipeline physically blocks the commit. The code is rejected back to the developer automatically, ensuring that garbage code never reaches your internal senior engineers.
+These systems mathematically measure the code against strict thresholds: maximum cyclomatic complexity, minimum automated test coverage [e.g., 85%], and code smell detection. If an offshore developer pushes spaghetti code that violates the mathematical threshold, the CI/CD pipeline physically blocks the commit. The code is rejected back to the developer automatically, ensuring that garbage code never reaches your internal senior engineers.
 
 ## The Hybrid Hub: Engineering Automated Quality
 
@@ -97,25 +97,21 @@ Stop forcing your highly paid senior engineers to clean up the toxic code of che
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: VP of Engineering fighting spaghetti code) What is 'Cyclomatic Complexity' and why do you limit it?
+## FAQs
+### [Scenario: VP of Engineering fighting spaghetti code] What is 'Cyclomatic Complexity' and why do you limit it?
 Cyclomatic complexity measures the number of linearly independent paths through a program's source code (essentially, how many nested `if/else` and `switch` statements exist). High complexity means the code is impossible to read, test, or maintain. Our CI/CD pipelines automatically calculate this metric; if a developer writes a function that is too complex, the pipeline physically rejects the code and forces them to refactor it into clean, modular functions.
 
-### (Scenario: CTO frustrated by regressions) How does 'Shift-Left' automated testing stop bugs from reaching production?
+### [Scenario: CTO frustrated by regressions] How does 'Shift-Left' automated testing stop bugs from reaching production?
 In a standard agency, code is written, deployed to a staging server, and then a human QA tester clicks around trying to break it. This is slow and error-prone. 'Shift-Left' means the automated unit and integration tests are run by the CI/CD server the moment the developer clicks 'commit'. If a test fails, the code is blocked from merging into the main repository, physically preventing regressions.
 
-### (Scenario: Lead Developer reviewing Pull Requests) Why is an embedded SDET more effective than a separate QA team?
+### [Scenario: Lead Developer reviewing Pull Requests] Why is an embedded SDET more effective than a separate QA team?
 When QA is a separate department, developers throw code "over the wall" and take no responsibility for its quality. An SDET (Software Development Engineer in Test) sits directly inside the Autonomous Pod. They are a highly skilled programmer who writes testing frameworks in parallel with feature development, ensuring a culture of quality is baked into the daily workflow, not added as an afterthought.
 
-### (Scenario: IT Director managing vendor costs) Doesn't enforcing 80% test coverage slow down feature delivery?
+### [Scenario: IT Director managing vendor costs] Doesn't enforcing 80% test coverage slow down feature delivery?
 It slows down the *first* feature by about 10%, but it massively accelerates all subsequent features. Without automated tests, every new feature requires exponentially more manual QA time to ensure nothing old broke (the regression tax). By enforcing strict test coverage, our Pods can deploy complex updates in minutes with absolute mathematical confidence, drastically increasing long-term engineering velocity.
 
-### (Scenario: CPO tired of delays) What happens when the CI/CD pipeline blocks an offshore developer's code?
+### [Scenario: CPO tired of delays] What happens when the CI/CD pipeline blocks an offshore developer's code?
 The system provides immediate, granular feedback. SonarQube highlights the exact line of code that violated the security or complexity rule. The developer receives this feedback in seconds, allowing them to fix the issue immediately without waiting 24 hours for a human Lead Engineer to review the PR, drastically tightening the feedback loop.
-
-### (Scenario: CTO worried about AI-assisted offshore coding) Do automated quality gates still work now that offshore developers use AI coding assistants?
-Yes - the gates are architecture-agnostic about where code comes from. AST linting, cyclomatic complexity limits, and mandatory test coverage thresholds evaluate the code itself, not its origin, so a plausible-looking but subtly incorrect AI suggestion is blocked exactly like flawed human-written code would be. Given that Stack Overflow's 2025 Developer Survey found 84% of developers now use or plan to use AI coding tools, this governance layer matters more today than it did before AI-assisted coding became routine.
 
 <script type="application/ld+json">
 {
@@ -124,7 +120,7 @@ Yes - the gates are architecture-agnostic about where code comes from. AST linti
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering fighting spaghetti code) What is 'Cyclomatic Complexity' and why do you limit it?",
+      "name": "[Scenario: VP of Engineering fighting spaghetti code] What is 'Cyclomatic Complexity' and why do you limit it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Cyclomatic complexity measures the number of linearly independent paths through a program's source code (essentially, how many nested `if/else` and `switch` statements exist). High complexity means the code is impossible to read, test, or maintain. Our CI/CD pipelines automatically calculate this metric; if a developer writes a function that is too complex, the pipeline physically rejects the code and forces them to refactor it into clean, modular functions."
@@ -132,7 +128,7 @@ Yes - the gates are architecture-agnostic about where code comes from. AST linti
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO frustrated by regressions) How does 'Shift-Left' automated testing stop bugs from reaching production?",
+      "name": "[Scenario: CTO frustrated by regressions] How does 'Shift-Left' automated testing stop bugs from reaching production?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a standard agency, code is written, deployed to a staging server, and then a human QA tester clicks around trying to break it. This is slow and error-prone. 'Shift-Left' means the automated unit and integration tests are run by the CI/CD server the moment the developer clicks 'commit'. If a test fails, the code is blocked from merging into the main repository, physically preventing regressions."
@@ -140,7 +136,7 @@ Yes - the gates are architecture-agnostic about where code comes from. AST linti
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer reviewing Pull Requests) Why is an embedded SDET more effective than a separate QA team?",
+      "name": "[Scenario: Lead Developer reviewing Pull Requests] Why is an embedded SDET more effective than a separate QA team?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When QA is a separate department, developers throw code \"over the wall\" and take no responsibility for its quality. An SDET (Software Development Engineer in Test) sits directly inside the Autonomous Pod. They are a highly skilled programmer who writes testing frameworks in parallel with feature development, ensuring a culture of quality is baked into the daily workflow, not added as an afterthought."
@@ -148,7 +144,7 @@ Yes - the gates are architecture-agnostic about where code comes from. AST linti
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing vendor costs) Doesn't enforcing 80% test coverage slow down feature delivery?",
+      "name": "[Scenario: IT Director managing vendor costs] Doesn't enforcing 80% test coverage slow down feature delivery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It slows down the *first* feature by about 10%, but it massively accelerates all subsequent features. Without automated tests, every new feature requires exponentially more manual QA time to ensure nothing old broke (the regression tax). By enforcing strict test coverage, our Pods can deploy complex updates in minutes with absolute mathematical confidence, drastically increasing long-term engineering velocity."
@@ -156,18 +152,10 @@ Yes - the gates are architecture-agnostic about where code comes from. AST linti
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CPO tired of delays) What happens when the CI/CD pipeline blocks an offshore developer's code?",
+      "name": "[Scenario: CPO tired of delays] What happens when the CI/CD pipeline blocks an offshore developer's code?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The system provides immediate, granular feedback. SonarQube highlights the exact line of code that violated the security or complexity rule. The developer receives this feedback in seconds, allowing them to fix the issue immediately without waiting 24 hours for a human Lead Engineer to review the PR, drastically tightening the feedback loop."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO worried about AI-assisted offshore coding) Do automated quality gates still work now that offshore developers use AI coding assistants?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes - the gates are architecture-agnostic about where code comes from. AST linting, cyclomatic complexity limits, and mandatory test coverage thresholds evaluate the code itself, not its origin, so a plausible-looking but subtly incorrect AI suggestion is blocked exactly like flawed human-written code would be. Given that Stack Overflow's 2025 Developer Survey found 84% of developers now use or plan to use AI coding tools, this governance layer matters more today than it did before AI-assisted coding became routine."
       }
     }
   ]

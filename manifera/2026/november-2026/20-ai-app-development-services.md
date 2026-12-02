@@ -78,7 +78,7 @@ Deloitte's 2025 survey of enterprise AI executives found a similar pattern: only
 
 Take the scenario from this article's opening: a projected $1,000/month token budget that blows out to $45,000/month within weeks of launch. Here is an illustrative, order-of-magnitude breakdown of what typically drives that blowout, and roughly what each optimization layer claws back, for a mid-sized deployment handling on the order of 500,000 queries per month. These ranges are planning-level illustrations based on typical enterprise RAG patterns, not a quote for any specific workload - actual figures depend on query repetition rate, document size, and model choice.
 
-| Optimization Layer (illustrative, cumulative) | Mechanism | Approx. Monthly Spend |
+| Optimization Layer [illustrative, cumulative] | Mechanism | Approx. Monthly Spend |
 | :--- | :--- | :--- |
 | Naive integration (baseline) | Full source documents stuffed into every call; 0% cache hit rate | ~$45,000 |
 | + Retrieval-based chunking (RAG) | Only the top-k relevant passages are sent, not entire documents | ~$18,000-22,000 |
@@ -96,9 +96,9 @@ Fixing the token bill and the hallucination rate solves the launch-day problem. 
 ### Building the Evaluation Harness
 Elite AI engineering treats prompt and model changes exactly like code changes: nothing ships without a regression test.
 
-*   **Golden Datasets:** We curate a fixed set of 100-300 real production queries, each paired with a validated "ideal" answer, covering the edge cases that matter most to your business (ambiguous phrasing, adversarial inputs, out-of-scope questions).
+*   **Golden Datasets:** We curate a fixed set of 100-300 real production queries, each paired with a validated "ideal" answer, covering the edge cases that matter most to your business [ambiguous phrasing, adversarial inputs, out-of-scope questions].
 *   **LLM-as-Judge Scoring:** Before any prompt, model version, or retrieval parameter change reaches production, it is run against the entire golden dataset. A separate, more powerful "judge" model scores each response on faithfulness, relevance, and tone against a defined rubric, producing a single aggregate quality score.
-*   **Automated Regression Gates:** If the aggregate score drops below a defined threshold (for example, more than 3% below the current production baseline), the CI/CD pipeline blocks the deployment automatically - the exact same mathematical gate we apply to security vulnerabilities.
+*   **Automated Regression Gates:** If the aggregate score drops below a defined threshold [for example, more than 3% below the current production baseline], the CI/CD pipeline blocks the deployment automatically - the exact same mathematical gate we apply to security vulnerabilities.
 *   **Production Drift Monitoring:** Once live, we sample a percentage of real user interactions daily and re-score them, so a silent model provider update or a slow creep in retrieval quality is caught within a day, not discovered three weeks later through angry support tickets.
 
 This turns "the AI feels less accurate lately" from an unfalsifiable complaint into a quantified metric your engineering team can act on immediately.
@@ -109,25 +109,21 @@ Stop paying OpenAI for your vendor's inefficient, unoptimized architecture. If y
 
 **Take Action:** Schedule an AI Token Optimization Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will analyze your current LLM integration and present a technical blueprint for implementing Advanced RAG and Semantic Caching to drastically lower your latency and cloud costs.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CDO auditing AI bills) Why are our LLM API costs so much higher than we projected?
+## FAQs
+### [Scenario: CDO auditing AI bills] Why are our LLM API costs so much higher than we projected?
 Naive AI architectures send massive, unoptimized blocks of text to the LLM for every single query, maximizing the context window and burning expensive tokens. By implementing Advanced RAG (Retrieval-Augmented Generation), we only send the mathematically relevant text chunks, drastically reducing your token consumption per query.
 
-### (Scenario: Lead Architect optimizing performance) How exactly does Semantic Caching work?
+### [Scenario: Lead Architect optimizing performance] How exactly does Semantic Caching work?
 Traditional caching requires an exact keyword match. Semantic Caching uses Vector Embeddings to measure the 'intent' (Cosine Similarity) of a query. Even if a user words a question differently than a previous user, the cache recognizes the identical intent and returns the stored answer in 20ms, completely bypassing the LLM.
 
-### (Scenario: VP of Engineering dealing with hallucinations) Why does dumping all our documents into the LLM cause it to hallucinate?
+### [Scenario: VP of Engineering dealing with hallucinations] Why does dumping all our documents into the LLM cause it to hallucinate?
 LLMs suffer from the 'Lost in the Middle' phenomenon. When you overwhelm the context window with massive, loosely related documents, the AI loses focus and hallucinates connections. Our Data Engineering Pods ensure only the top 3 most mathematically relevant paragraphs are provided, forcing the LLM to be hyper-accurate.
 
-### (Scenario: CISO managing AI risks) Can Semantic Caching inadvertently leak sensitive data to the wrong user?
+### [Scenario: CISO managing AI risks] Can Semantic Caching inadvertently leak sensitive data to the wrong user?
 It can if the agency doesn't understand architecture. Governed by our Amsterdam security protocols, our caching layers are strictly partitioned with Role-Based Access Control (RBAC) metadata. A cached answer generated for a CEO will mathematically never be served to a junior employee, ensuring absolute data segregation.
 
-### (Scenario: IT Director evaluating AI tools) Should we just fine-tune an open-source model instead of using OpenAI?
+### [Scenario: IT Director evaluating AI tools] Should we just fine-tune an open-source model instead of using OpenAI?
 Fine-tuning is excellent for teaching a model *how* to behave, but terrible for teaching it *facts* (because fine-tuned facts become stale immediately). For enterprise knowledge retrieval, Advanced RAG with an optimized API model is vastly superior, cheaper, and easier to update than constantly retraining an open-source model.
-
-### (Scenario: CTO worried about silent AI quality decay) How do you catch it when our AI assistant's quality degrades after a prompt or model change?
-We build a continuous evaluation pipeline around a curated 'golden dataset' of real production queries with validated ideal answers. Every prompt, model version, or retrieval change is automatically scored against this dataset by an LLM-as-judge before deployment, and the pipeline blocks any release that drops quality below a defined threshold. In production, we continuously re-score sampled interactions to catch silent drift within a day instead of weeks.
 
 <script type="application/ld+json">
 {
@@ -136,7 +132,7 @@ We build a continuous evaluation pipeline around a curated 'golden dataset' of r
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CDO auditing AI bills) Why are our LLM API costs so much higher than we projected?",
+      "name": "[Scenario: CDO auditing AI bills] Why are our LLM API costs so much higher than we projected?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Naive AI architectures send massive, unoptimized blocks of text to the LLM for every single query, maximizing the context window and burning expensive tokens. By implementing Advanced RAG (Retrieval-Augmented Generation), we only send the mathematically relevant text chunks, drastically reducing your token consumption per query."
@@ -144,7 +140,7 @@ We build a continuous evaluation pipeline around a curated 'golden dataset' of r
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Architect optimizing performance) How exactly does Semantic Caching work?",
+      "name": "[Scenario: Lead Architect optimizing performance] How exactly does Semantic Caching work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Traditional caching requires an exact keyword match. Semantic Caching uses Vector Embeddings to measure the 'intent' (Cosine Similarity) of a query. Even if a user words a question differently than a previous user, the cache recognizes the identical intent and returns the stored answer in 20ms, completely bypassing the LLM."
@@ -152,7 +148,7 @@ We build a continuous evaluation pipeline around a curated 'golden dataset' of r
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering dealing with hallucinations) Why does dumping all our documents into the LLM cause it to hallucinate?",
+      "name": "[Scenario: VP of Engineering dealing with hallucinations] Why does dumping all our documents into the LLM cause it to hallucinate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "LLMs suffer from the 'Lost in the Middle' phenomenon. When you overwhelm the context window with massive, loosely related documents, the AI loses focus and hallucinates connections. Our Data Engineering Pods ensure only the top 3 most mathematically relevant paragraphs are provided, forcing the LLM to be hyper-accurate."
@@ -160,7 +156,7 @@ We build a continuous evaluation pipeline around a curated 'golden dataset' of r
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO managing AI risks) Can Semantic Caching inadvertently leak sensitive data to the wrong user?",
+      "name": "[Scenario: CISO managing AI risks] Can Semantic Caching inadvertently leak sensitive data to the wrong user?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It can if the agency doesn't understand architecture. Governed by our Amsterdam security protocols, our caching layers are strictly partitioned with Role-Based Access Control (RBAC) metadata. A cached answer generated for a CEO will mathematically never be served to a junior employee, ensuring absolute data segregation."
@@ -168,18 +164,10 @@ We build a continuous evaluation pipeline around a curated 'golden dataset' of r
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating AI tools) Should we just fine-tune an open-source model instead of using OpenAI?",
+      "name": "[Scenario: IT Director evaluating AI tools] Should we just fine-tune an open-source model instead of using OpenAI?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Fine-tuning is excellent for teaching a model *how* to behave, but terrible for teaching it *facts* (because fine-tuned facts become stale immediately). For enterprise knowledge retrieval, Advanced RAG with an optimized API model is vastly superior, cheaper, and easier to update than constantly retraining an open-source model."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO worried about silent AI quality decay) How do you catch it when our AI assistant's quality degrades after a prompt or model change?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We build a continuous evaluation pipeline around a curated 'golden dataset' of real production queries with validated ideal answers. Every prompt, model version, or retrieval change is automatically scored against this dataset by an LLM-as-judge before deployment, and the pipeline blocks any release that drops quality below a defined threshold. In production, we continuously re-score sampled interactions to catch silent drift within a day instead of weeks."
       }
     }
   ]

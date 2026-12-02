@@ -43,7 +43,7 @@ The fundamental vulnerability of traditional [software outsourcing](https://www.
 ### Security Must Be Structural, Not Peripheral
 Elite engineering dictates that security cannot be an afterthought. It must be "Shifted Left" - integrated directly into the CI/CD pipeline. If your offshore vendor does not natively employ Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) before every pull request is merged, your architecture is vulnerable by default.
 
-The correlation between disciplined delivery process and security outcomes is not just intuition - it shows up in the data. Google Cloud's 2024 DORA State of DevOps Report found that "elite" performing engineering teams (those with mature CI/CD, trunk-based development, and automated testing) run a change failure rate of roughly 5%, about eight times lower than low-performing teams. A body shop that treats security scanning as optional is, by definition, operating in the high-failure-rate cluster - and every failed change is a fresh opportunity for a vulnerability to reach production.
+The correlation between disciplined delivery process and security outcomes is not just intuition - it shows up in the data. Google Cloud's 2024 DORA State of DevOps Report found that "elite" performing engineering teams [those with mature CI/CD, trunk-based development, and automated testing] run a change failure rate of roughly 5%, about eight times lower than low-performing teams. A body shop that treats security scanning as optional is, by definition, operating in the high-failure-rate cluster - and every failed change is a fresh opportunity for a vulnerability to reach production.
 
 ## The Hybrid Hub: Mathematical Security and European Governance
 
@@ -80,7 +80,7 @@ Most IT Managers evaluate outsourcing risk in the abstract. It becomes concrete 
 | Cost Component | Illustrative Range | Basis |
 | :--- | :--- | :--- |
 | Detection & containment | Weeks to months of exposure before discovery | IBM's 2025 Cost of a Data Breach Report puts the global mean time to identify and contain a breach at 241 days - the fastest in nine years, but still not fast |
-| Incident response & forensics | $75,000 – $300,000 | Typical range for external forensics, legal counsel, and remediation on a mid-sized SaaS breach |
+| Incident response & forensics | $75,000  -  $300,000 | Typical range for external forensics, legal counsel, and remediation on a mid-sized SaaS breach |
 | Regulatory exposure (EU customers) | Up to 4% of global annual turnover | GDPR Article 83 maximum administrative fine tier for serious infringements |
 | Realized fine risk | Non-trivial and rising | DLA Piper's GDPR Fines and Data Breach Survey (January 2026) puts cumulative EU fines since May 2018 at roughly €7.1 billion, and recorded personal data breach notifications across Europe at an average of 443 per day - a 22% year-on-year increase |
 | Total breach cost, if realized | $4.44 million global average; $10.22 million in the US | IBM's 2025 report, based on 600 breached organizations studied between March 2024 and February 2025 |
@@ -102,9 +102,9 @@ Eighteen months in, the enterprise decides to switch vendors or bring developmen
 Before signing any application development outsourcing agreement, an IT Manager or CISO should require:
 
 1. **Source code escrow with continuous sync** - not a one-time deposit at project end, but a running mirror of the repository (including infrastructure-as-code) held in an account the client controls, updated on every merge to main.
-2. **Mandatory Architecture Decision Records (ADRs)** - every significant technical decision (why RAG over fine-tuning, why this database, why this queueing system) documented in a lightweight, versioned format inside the repository itself, not in a vendor's private wiki.
+2. **Mandatory Architecture Decision Records (ADRs)** - every significant technical decision [why RAG over fine-tuning, why this database, why this queueing system] documented in a lightweight, versioned format inside the repository itself, not in a vendor's private wiki.
 3. **A defined offboarding SLA** - a contractual commitment (Manifera commits to 30 days) during which the outgoing team runs paired handoff sessions, transfers all credentials to client-owned vaults, and walks a receiving team or vendor through the full deployment runbook.
-4. **Infrastructure-as-Code ownership** - all provisioning (Terraform, Pulumi, CloudFormation) committed to a client-owned repository from day one, so infrastructure is never a black box locked inside a vendor's private tooling.
+4. **Infrastructure-as-Code ownership** - all provisioning [Terraform, Pulumi, CloudFormation] committed to a client-owned repository from day one, so infrastructure is never a black box locked inside a vendor's private tooling.
 
 ### Why This Matters More Than the Rate Card
 
@@ -116,28 +116,21 @@ Stop handing the keys to your enterprise architecture to unvetted body shops. If
 
 **Take Action:** Schedule a strict Security & Architecture Audit with our [Amsterdam leadership team](https://www.manifera.com/contact-us/). Let us prove how our Autonomous Pods in Vietnam can accelerate your roadmap while remaining mathematically bulletproof.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CISO evaluating vendor risk) How does Manifera protect our proprietary source code?
+## FAQs
+### [Scenario: CISO evaluating vendor risk] How does Manifera protect our proprietary source code?
 Protection is guaranteed legally through our Dutch headquarters under EU law, and technically through our execution pods in Vietnam. We utilize strict Role-Based Access Control (RBAC), multi-factor authentication, and secure endpoint management to ensure your IP never leaves the secure development environment.
 
-### (Scenario: IT Manager reviewing QA processes) How do you prevent security vulnerabilities from reaching production?
+### [Scenario: IT Manager reviewing QA processes] How do you prevent security vulnerabilities from reaching production?
 We enforce 'Shift-Left' security. Our CI/CD pipelines automatically run Static Application Security Testing (SAST) and dependency vulnerability scans on every pull request. A Senior Tech Lead must mathematically approve the architecture before any merge is permitted.
 
-### (Scenario: CTO dealing with compliance) Can your offshore teams handle GDPR compliant applications?
+### [Scenario: CTO dealing with compliance] Can your offshore teams handle GDPR compliant applications?
 Absolutely. Because our governance stems from Amsterdam, GDPR compliance is our default posture. Our Vietnamese pods develop using entirely anonymized or synthetic mock data, ensuring that no real European citizen PII is ever exposed during the development lifecycle.
 
-### (Scenario: Product Owner scaling a team) Why is high attrition in body shops a security risk?
+### [Scenario: Product Owner scaling a team] Why is high attrition in body shops a security risk?
 When a body shop suffers 40% attrition, multiple unvetted individuals continuously cycle through your codebase, leaving orphaned access credentials and fragmented domain knowledge. Our Autonomous Pods consist of highly retained, career engineers, eliminating this churn-based vulnerability.
 
-### (Scenario: VP of Engineering planning a migration) How do you securely migrate legacy systems to the cloud?
+### [Scenario: VP of Engineering planning a migration] How do you securely migrate legacy systems to the cloud?
 We utilize the Strangler Fig pattern. Instead of a risky 'big bang' migration, we incrementally decouple microservices from the legacy monolith, securing each new API gateway via OAuth2 and ensuring zero downtime or data loss during the transition.
-
-### (Scenario: IT Manager negotiating a contract) What should we require in the exit clause of an outsourcing contract?
-Require continuous source code escrow (not a one-time deposit), mandatory Architecture Decision Records documented in the repository, a defined offboarding SLA with paired handoff sessions, and client-owned Infrastructure-as-Code from day one. Manifera builds all four into the standard engagement, ensuring you can leave cleanly at any time.
-
-### (Scenario: CFO quantifying vendor risk) What does a security failure with an unvetted outsourcing vendor actually cost?
-Based on published industry research rather than a single incident, the exposure stacks up quickly: IBM's 2025 Cost of a Data Breach Report puts the global average breach cost at $4.44 million ($10.22 million in the US), with a mean detection-and-containment time of 241 days. DLA Piper's January 2026 GDPR Fines and Data Breach Survey records roughly €7.1 billion in cumulative EU fines since 2018, against a regulatory maximum of 4% of global annual turnover under GDPR Article 83. Weighed against these figures, the money saved by skipping RBAC, mock data policies, and CI/CD security gates is negligible.
 
 <script type="application/ld+json">
 {
@@ -146,7 +139,7 @@ Based on published industry research rather than a single incident, the exposure
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CISO evaluating vendor risk) How does Manifera protect our proprietary source code?",
+      "name": "[Scenario: CISO evaluating vendor risk] How does Manifera protect our proprietary source code?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Protection is guaranteed legally through our Dutch headquarters under EU law, and technically through our execution pods in Vietnam. We utilize strict Role-Based Access Control (RBAC), multi-factor authentication, and secure endpoint management to ensure your IP never leaves the secure development environment."
@@ -154,7 +147,7 @@ Based on published industry research rather than a single incident, the exposure
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Manager reviewing QA processes) How do you prevent security vulnerabilities from reaching production?",
+      "name": "[Scenario: IT Manager reviewing QA processes] How do you prevent security vulnerabilities from reaching production?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We enforce 'Shift-Left' security. Our CI/CD pipelines automatically run Static Application Security Testing (SAST) and dependency vulnerability scans on every pull request. A Senior Tech Lead must mathematically approve the architecture before any merge is permitted."
@@ -162,7 +155,7 @@ Based on published industry research rather than a single incident, the exposure
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO dealing with compliance) Can your offshore teams handle GDPR compliant applications?",
+      "name": "[Scenario: CTO dealing with compliance] Can your offshore teams handle GDPR compliant applications?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absolutely. Because our governance stems from Amsterdam, GDPR compliance is our default posture. Our Vietnamese pods develop using entirely anonymized or synthetic mock data, ensuring that no real European citizen PII is ever exposed during the development lifecycle."
@@ -170,7 +163,7 @@ Based on published industry research rather than a single incident, the exposure
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Owner scaling a team) Why is high attrition in body shops a security risk?",
+      "name": "[Scenario: Product Owner scaling a team] Why is high attrition in body shops a security risk?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When a body shop suffers 40% attrition, multiple unvetted individuals continuously cycle through your codebase, leaving orphaned access credentials and fragmented domain knowledge. Our Autonomous Pods consist of highly retained, career engineers, eliminating this churn-based vulnerability."
@@ -178,26 +171,10 @@ Based on published industry research rather than a single incident, the exposure
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering planning a migration) How do you securely migrate legacy systems to the cloud?",
+      "name": "[Scenario: VP of Engineering planning a migration] How do you securely migrate legacy systems to the cloud?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We utilize the Strangler Fig pattern. Instead of a risky 'big bang' migration, we incrementally decouple microservices from the legacy monolith, securing each new API gateway via OAuth2 and ensuring zero downtime or data loss during the transition."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: IT Manager negotiating a contract) What should we require in the exit clause of an outsourcing contract?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Require continuous source code escrow (not a one-time deposit), mandatory Architecture Decision Records documented in the repository, a defined offboarding SLA with paired handoff sessions, and client-owned Infrastructure-as-Code from day one. Manifera builds all four into the standard engagement, ensuring you can leave cleanly at any time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CFO quantifying vendor risk) What does a security failure with an unvetted outsourcing vendor actually cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Based on published industry research rather than a single incident, the exposure stacks up quickly: IBM's 2025 Cost of a Data Breach Report puts the global average breach cost at $4.44 million ($10.22 million in the US), with a mean detection-and-containment time of 241 days. DLA Piper's January 2026 GDPR Fines and Data Breach Survey records roughly €7.1 billion in cumulative EU fines since 2018, against a regulatory maximum of 4% of global annual turnover under GDPR Article 83. Weighed against these figures, the money saved by skipping RBAC, mock data policies, and CI/CD security gates is negligible."
       }
     }
   ]

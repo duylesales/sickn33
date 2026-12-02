@@ -558,7 +558,7 @@ def markdown_to_clean_html(content, site="manifera"):
             html_parts.append(bq_html)
 
         # Markdown Table
-        elif "|" in p and ("|---" in p or "| ---" in p):
+        elif "|" in p and re.search(r"\|\s*:?-{3,}", p):
             table_lines = [l.strip() for l in p.split("\n") if l.strip() and l.replace("|", "").replace("-", "").replace(":", "").strip() != ""]
             header_cols = [c.strip() for c in table_lines[0].strip("|").split("|")]
             table_html = [

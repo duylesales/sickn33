@@ -78,9 +78,9 @@ The financial consequence of that waste compounds over time as technical debt. M
 
 Preventing new bloat is only half the battle. Most enterprises we onboard already have an existing Feature Factory legacy sitting in production - dozens or hundreds of features nobody asked to remove because nobody could prove they were safe to remove. Here is the framework we run during the first 30 days of any engagement to reverse the damage.
 
-**Step 1: Instrument Before You Judge.** Before removing anything, we deploy lightweight usage telemetry (via tools like PostHog, Mixpanel, or a custom event pipeline) across every major feature surface for a minimum 30-day observation window. Opinions about which features are "obviously unused" are frequently wrong; data is not.
+**Step 1: Instrument Before You Judge.** Before removing anything, we deploy lightweight usage telemetry [via tools like PostHog, Mixpanel, or a custom event pipeline] across every major feature surface for a minimum 30-day observation window. Opinions about which features are "obviously unused" are frequently wrong; data is not.
 
-**Step 2: Apply the 5% Threshold.** Any feature touched by fewer than 5% of active users in a rolling 30-day window is flagged for review. This is not an automatic deletion trigger - some low-usage features (compliance exports, admin-only tooling) are mission-critical despite low traffic - but it forces an explicit business justification for every feature that survives.
+**Step 2: Apply the 5% Threshold.** Any feature touched by fewer than 5% of active users in a rolling 30-day window is flagged for review. This is not an automatic deletion trigger - some low-usage features [compliance exports, admin-only tooling] are mission-critical despite low traffic - but it forces an explicit business justification for every feature that survives.
 
 **Step 3: Sunset Behind a Flag, Not a Deletion.** Flagged features are wrapped in a feature flag and hidden from new users for a two-week soft-deprecation window, with a visible in-app notice for existing users. This produces a real signal - support ticket volume - before any code is deleted, catching edge cases the telemetry missed.
 
@@ -98,12 +98,12 @@ Scope governance is easier to accept in the abstract than in a planning meeting,
 
 | Cost Line | Illustrative Estimate |
 | :--- | :--- |
-| Initial build (design, backend, frontend, QA) | 120–160 engineering hours |
-| New database tables and indexes to maintain | 3–5 tables, ongoing schema debt |
-| Additional CI/CD pipeline and test coverage | 15–20 hours to build, then recurring per release |
-| Cloud infrastructure (extra queries, caching, storage) | Recurring monthly OpEx increase |
-| Support and documentation overhead | 5–10 hours per quarter, indefinitely |
-| Year-one total cost of ownership (build + maintain) | Often 2.5–3x the original build estimate |
+| Initial build [design, backend, frontend, QA] | 120 - 160 engineering hours |
+| New database tables and indexes to maintain | 3 - 5 tables, ongoing schema debt |
+| Additional CI/CD pipeline and test coverage | 15 - 20 hours to build, then recurring per release |
+| Cloud infrastructure [extra queries, caching, storage] | Recurring monthly OpEx increase |
+| Support and documentation overhead | 5 - 10 hours per quarter, indefinitely |
+| Year-one total cost of ownership (build + maintain) | Often 2.5 - 3x the original build estimate |
 
 The build estimate is the number that gets approved in the meeting. The total cost of ownership is the number that shows up in next year's infrastructure budget, and it is rarely revisited once the feature ships - which is exactly how a codebase accumulates the kind of unused complexity the Standish Group and McKinsey data above describe. Running this same cost model against every feature request before it is greenlit, rather than after it has shipped, is the single highest-leverage habit a Lean engineering partner brings to the table.
 
@@ -113,25 +113,21 @@ Stop paying vendors to bloat your codebase. If you are a CPO or CTO who demands 
 
 **Take Action:** Schedule a Product Scope Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will review your current backlog and identify the technical debt hidden within your feature requests, providing a blueprint for a Lean, high-ROI architecture.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CPO dealing with scope creep) Why does saying 'yes' to every feature destroy the software?
+## FAQs
+### [Scenario: CPO dealing with scope creep] Why does saying 'yes' to every feature destroy the software?
 Every new feature adds architectural complexity, new database relations, and compounding maintenance costs. When vendors blindly build edge-cases, the codebase becomes a tangled monolith, destroying the performance and usability of the core features that actually drive revenue.
 
-### (Scenario: CTO optimizing databases) How does Domain-Driven Design (DDD) keep software fast?
+### [Scenario: CTO optimizing databases] How does Domain-Driven Design (DDD) keep software fast?
 DDD forces architects to break down the software into strictly bounded contexts. Instead of one massive, slow database where everything is connected, we build decoupled microservices with dedicated, optimized databases for specific tasks, ensuring lightning-fast query times.
 
-### (Scenario: VP of Engineering managing vendors) What happens when Manifera disagrees with a feature we request?
+### [Scenario: VP of Engineering managing vendors] What happens when Manifera disagrees with a feature we request?
 Our Amsterdam architects will present you with the Total Cost of Ownership (TCO) data for that feature. We will show you the exact technical debt it introduces versus its projected value, and propose a leaner, more elegant technical alternative to achieve the same business goal.
 
-### (Scenario: Product Owner launching an MVP) How do Autonomous Pods accelerate Time to Market?
+### [Scenario: Product Owner launching an MVP] How do Autonomous Pods accelerate Time to Market?
 By enforcing a Minimum Viable Architecture (MVA) and stripping away low-ROI feature requests, our Pods are not distracted by edge-cases. They pour 100% of their engineering velocity into perfecting the core loop of your product, getting you to market months faster.
 
-### (Scenario: IT Director concerned about dead code) How do you prevent 'dead code' from accumulating?
+### [Scenario: IT Director concerned about dead code] How do you prevent 'dead code' from accumulating?
 Our CI/CD pipelines include automated code coverage and static analysis tools. Furthermore, our strict Agile governance ensures we only build what is actively validated by users, mathematically minimizing the amount of unused code that enters the repository.
-
-### (Scenario: CTO inheriting a bloated legacy product) How do you safely remove features that already exist in production?
-We run a five-step Feature Deprecation Framework: instrument usage telemetry for 30 days, flag anything below a 5% engagement threshold, soft-deprecate behind a feature flag to catch missed edge cases, map and delete the full dependency graph rather than just the UI, and report the OpEx recovered so the cleanup is measurable.
 
 <script type="application/ld+json">
 {
@@ -140,7 +136,7 @@ We run a five-step Feature Deprecation Framework: instrument usage telemetry for
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CPO dealing with scope creep) Why does saying 'yes' to every feature destroy the software?",
+      "name": "[Scenario: CPO dealing with scope creep] Why does saying 'yes' to every feature destroy the software?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Every new feature adds architectural complexity, new database relations, and compounding maintenance costs. When vendors blindly build edge-cases, the codebase becomes a tangled monolith, destroying the performance and usability of the core features that actually drive revenue."
@@ -148,7 +144,7 @@ We run a five-step Feature Deprecation Framework: instrument usage telemetry for
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO optimizing databases) How does Domain-Driven Design (DDD) keep software fast?",
+      "name": "[Scenario: CTO optimizing databases] How does Domain-Driven Design (DDD) keep software fast?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "DDD forces architects to break down the software into strictly bounded contexts. Instead of one massive, slow database where everything is connected, we build decoupled microservices with dedicated, optimized databases for specific tasks, ensuring lightning-fast query times."
@@ -156,7 +152,7 @@ We run a five-step Feature Deprecation Framework: instrument usage telemetry for
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing vendors) What happens when Manifera disagrees with a feature we request?",
+      "name": "[Scenario: VP of Engineering managing vendors] What happens when Manifera disagrees with a feature we request?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Our Amsterdam architects will present you with the Total Cost of Ownership (TCO) data for that feature. We will show you the exact technical debt it introduces versus its projected value, and propose a leaner, more elegant technical alternative to achieve the same business goal."
@@ -164,7 +160,7 @@ We run a five-step Feature Deprecation Framework: instrument usage telemetry for
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Owner launching an MVP) How do Autonomous Pods accelerate Time to Market?",
+      "name": "[Scenario: Product Owner launching an MVP] How do Autonomous Pods accelerate Time to Market?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "By enforcing a Minimum Viable Architecture (MVA) and stripping away low-ROI feature requests, our Pods are not distracted by edge-cases. They pour 100% of their engineering velocity into perfecting the core loop of your product, getting you to market months faster."
@@ -172,18 +168,10 @@ We run a five-step Feature Deprecation Framework: instrument usage telemetry for
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director concerned about dead code) How do you prevent 'dead code' from accumulating?",
+      "name": "[Scenario: IT Director concerned about dead code] How do you prevent 'dead code' from accumulating?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Our CI/CD pipelines include automated code coverage and static analysis tools. Furthermore, our strict Agile governance ensures we only build what is actively validated by users, mathematically minimizing the amount of unused code that enters the repository."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO inheriting a bloated legacy product) How do you safely remove features that already exist in production?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We run a five-step Feature Deprecation Framework: instrument usage telemetry for 30 days, flag anything below a 5% engagement threshold, soft-deprecate behind a feature flag to catch missed edge cases, map and delete the full dependency graph rather than just the UI, and report the OpEx recovered so the cleanup is measurable."
       }
     }
   ]

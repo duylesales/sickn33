@@ -102,25 +102,21 @@ Stop paying for software that you aren't allowed to see until it's too late. If 
 
 **Take Action:** Schedule an Agile Transparency Audit with our [Amsterdam leadership team](https://www.manifera.com/contact-us/). We will review your current vendor's delivery metrics and present a GitOps blueprint that guarantees you 100% visibility and control over your offshore engineering pipeline.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CPO tired of bad demos) Why do offshore agencies hide their code until the end of the month?
+## FAQs
+### [Scenario: CPO tired of bad demos] Why do offshore agencies hide their code until the end of the month?
 Because their code quality is poor, or they are severely behind schedule. By hiding the codebase in a 'Black Box', they can manipulate the optics and delay the inevitable. Manifera enforces Trunk-Based Development, meaning our code is merged, tested, and visible to you every single day.
 
-### (Scenario: CTO auditing engineering speed) How does GitOps improve the speed of software delivery?
+### [Scenario: CTO auditing engineering speed] How does GitOps improve the speed of software delivery?
 GitOps removes human bottlenecks. When a developer pushes code, the CI/CD system automatically reads the infrastructure configuration from Git, runs the automated test suite, and provisions the staging environment. This zero-touch deployment means you can review features instantly, not days later.
 
-### (Scenario: Agile Coach managing sprints) What happens when we need to change a requirement mid-sprint?
+### [Scenario: Agile Coach managing sprints] What happens when we need to change a requirement mid-sprint?
 True Agile embraces change. Governed by our Amsterdam Product Owners, our Autonomous Pods utilize highly decoupled architecture. If a requirement shifts, we instantly reprioritize the backlog. Because our architecture is modular, pivoting a feature does not require a catastrophic rewrite of the entire system.
 
-### (Scenario: VP of Engineering ensuring quality) How can we trust the quality of the code if we aren't reviewing every line?
+### [Scenario: VP of Engineering ensuring quality] How can we trust the quality of the code if we aren't reviewing every line?
 You don't need to manually review every line because the CI/CD pipeline does it for you. We provide you with real-time access to SonarQube (or similar) dashboards that mathematically prove the code's health, test coverage percentage, and security posture, ensuring objective quality.
 
-### (Scenario: CFO reviewing contracts) Do you charge 'Change Request' fees when we alter the product scope?
+### [Scenario: CFO reviewing contracts] Do you charge 'Change Request' fees when we alter the product scope?
 No. In a dedicated Pod model, you are paying for the continuous engineering velocity of an elite team, not a fixed-bid scope. As long as the changes fit within the Pod's capacity and the Sprint backlog, you can pivot the product direction freely without triggering predatory financial penalties.
-
-### (Scenario: CPO worried about timezone gaps) Doesn't the time difference between Amsterdam and Vietnam slow communication down?
-No, when structured correctly it accelerates delivery. We reserve the daily overlap window for synchronous decisions only, and use a strict written handoff ritual (Decision / Blocker / Next Action) so work continues almost 16 hours a day without anyone working overnight, eliminating the dead zone a single-timezone team has every evening.
 
 <script type="application/ld+json">
 {
@@ -129,7 +125,7 @@ No, when structured correctly it accelerates delivery. We reserve the daily over
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CPO tired of bad demos) Why do offshore agencies hide their code until the end of the month?",
+      "name": "[Scenario: CPO tired of bad demos] Why do offshore agencies hide their code until the end of the month?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because their code quality is poor, or they are severely behind schedule. By hiding the codebase in a 'Black Box', they can manipulate the optics and delay the inevitable. Manifera enforces Trunk-Based Development, meaning our code is merged, tested, and visible to you every single day."
@@ -137,7 +133,7 @@ No, when structured correctly it accelerates delivery. We reserve the daily over
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing engineering speed) How does GitOps improve the speed of software delivery?",
+      "name": "[Scenario: CTO auditing engineering speed] How does GitOps improve the speed of software delivery?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "GitOps removes human bottlenecks. When a developer pushes code, the CI/CD system automatically reads the infrastructure configuration from Git, runs the automated test suite, and provisions the staging environment. This zero-touch deployment means you can review features instantly, not days later."
@@ -145,7 +141,7 @@ No, when structured correctly it accelerates delivery. We reserve the daily over
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Agile Coach managing sprints) What happens when we need to change a requirement mid-sprint?",
+      "name": "[Scenario: Agile Coach managing sprints] What happens when we need to change a requirement mid-sprint?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "True Agile embraces change. Governed by our Amsterdam Product Owners, our Autonomous Pods utilize highly decoupled architecture. If a requirement shifts, we instantly reprioritize the backlog. Because our architecture is modular, pivoting a feature does not require a catastrophic rewrite of the entire system."
@@ -153,7 +149,7 @@ No, when structured correctly it accelerates delivery. We reserve the daily over
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering ensuring quality) How can we trust the quality of the code if we aren't reviewing every line?",
+      "name": "[Scenario: VP of Engineering ensuring quality] How can we trust the quality of the code if we aren't reviewing every line?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You don't need to manually review every line because the CI/CD pipeline does it for you. We provide you with real-time access to SonarQube (or similar) dashboards that mathematically prove the code's health, test coverage percentage, and security posture, ensuring objective quality."
@@ -161,18 +157,10 @@ No, when structured correctly it accelerates delivery. We reserve the daily over
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CFO reviewing contracts) Do you charge 'Change Request' fees when we alter the product scope?",
+      "name": "[Scenario: CFO reviewing contracts] Do you charge 'Change Request' fees when we alter the product scope?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. In a dedicated Pod model, you are paying for the continuous engineering velocity of an elite team, not a fixed-bid scope. As long as the changes fit within the Pod's capacity and the Sprint backlog, you can pivot the product direction freely without triggering predatory financial penalties."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CPO worried about timezone gaps) Doesn't the time difference between Amsterdam and Vietnam slow communication down?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No, when structured correctly it accelerates delivery. We reserve the daily overlap window for synchronous decisions only, and use a strict written handoff ritual (Decision / Blocker / Next Action) so work continues almost 16 hours a day without anyone working overnight, eliminating the dead zone a single-timezone team has every evening."
       }
     }
   ]

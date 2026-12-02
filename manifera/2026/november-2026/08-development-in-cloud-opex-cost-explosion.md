@@ -113,25 +113,21 @@ Stop paying AWS for your vendor's inefficient code. If your enterprise requires 
 
 **Take Action:** Schedule a 45-minute Cloud TCO Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will analyze your current infrastructure spend and present a Cloud-Native blueprint that guarantees scalability while slashing your monthly OpEx.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing AWS bills) Why did our cloud costs triple after migrating from on-premise servers?
+## FAQs
+### [Scenario: CTO auditing AWS bills] Why did our cloud costs triple after migrating from on-premise servers?
 Because your vendor executed a 'Lift and Shift'. They moved a monolithic architecture designed for static servers into the cloud. Since a monolith cannot scale its heavy components independently, you are forced to provision massive, expensive cloud instances that sit idle 80% of the time.
 
-### (Scenario: Cloud Architect evaluating vendors) How does Manifera optimize cloud OpEx?
+### [Scenario: Cloud Architect evaluating vendors] How does Manifera optimize cloud OpEx?
 We architect Cloud-Native systems. By decomposing monoliths into microservices and utilizing Serverless computing (like AWS Lambda) for unpredictable workloads, we ensure you only pay for exact compute milliseconds used, mathematically minimizing waste.
 
-### (Scenario: CISO reviewing cloud security) How do you secure data perimeters in a multi-cloud environment?
+### [Scenario: CISO reviewing cloud security] How do you secure data perimeters in a multi-cloud environment?
 Security is governed by our Amsterdam headquarters. We enforce Infrastructure-as-Code (Terraform/Pulumi) to deploy strict Virtual Private Clouds (VPCs), private subnets, and IAM Role-Based Access Controls, ensuring zero public exposure of sensitive databases.
 
-### (Scenario: VP of Engineering planning a migration) Do we have to rewrite our entire platform to move to the cloud?
+### [Scenario: VP of Engineering planning a migration] Do we have to rewrite our entire platform to move to the cloud?
 No. We utilize the Strangler Fig pattern. Instead of a risky 'big bang' rewrite, our Autonomous Pods incrementally decouple features from your legacy system, moving them to cloud microservices one API at a time, ensuring zero downtime.
 
-### (Scenario: IT Director managing deployments) How do you manage deployments without causing downtime?
+### [Scenario: IT Director managing deployments] How do you manage deployments without causing downtime?
 Our engineering pods utilize advanced Kubernetes orchestration and automated CI/CD pipelines to execute Blue/Green or Canary deployments. This allows us to route traffic to new cloud features gradually, ensuring absolute stability during updates.
-
-### (Scenario: CFO questioning recurring overages) How do you catch cloud cost overruns before the monthly invoice arrives?
-We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner, data-classification) on every resource at the Terraform level, then wire AWS Cost Anomaly Detection into the same alerting channel as engineering incidents. A 15% deviation from the 30-day spend average triggers an alert within hours, not at month-end, and hard budget caps can automatically throttle non-critical workloads before a spike becomes an invoice.
 
 <script type="application/ld+json">
 {
@@ -140,7 +136,7 @@ We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing AWS bills) Why did our cloud costs triple after migrating from on-premise servers?",
+      "name": "[Scenario: CTO auditing AWS bills] Why did our cloud costs triple after migrating from on-premise servers?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because your vendor executed a 'Lift and Shift'. They moved a monolithic architecture designed for static servers into the cloud. Since a monolith cannot scale its heavy components independently, you are forced to provision massive, expensive cloud instances that sit idle 80% of the time."
@@ -148,7 +144,7 @@ We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Cloud Architect evaluating vendors) How does Manifera optimize cloud OpEx?",
+      "name": "[Scenario: Cloud Architect evaluating vendors] How does Manifera optimize cloud OpEx?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We architect Cloud-Native systems. By decomposing monoliths into microservices and utilizing Serverless computing (like AWS Lambda) for unpredictable workloads, we ensure you only pay for exact compute milliseconds used, mathematically minimizing waste."
@@ -156,7 +152,7 @@ We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO reviewing cloud security) How do you secure data perimeters in a multi-cloud environment?",
+      "name": "[Scenario: CISO reviewing cloud security] How do you secure data perimeters in a multi-cloud environment?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Security is governed by our Amsterdam headquarters. We enforce Infrastructure-as-Code (Terraform/Pulumi) to deploy strict Virtual Private Clouds (VPCs), private subnets, and IAM Role-Based Access Controls, ensuring zero public exposure of sensitive databases."
@@ -164,7 +160,7 @@ We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering planning a migration) Do we have to rewrite our entire platform to move to the cloud?",
+      "name": "[Scenario: VP of Engineering planning a migration] Do we have to rewrite our entire platform to move to the cloud?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. We utilize the Strangler Fig pattern. Instead of a risky 'big bang' rewrite, our Autonomous Pods incrementally decouple features from your legacy system, moving them to cloud microservices one API at a time, ensuring zero downtime."
@@ -172,18 +168,10 @@ We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing deployments) How do you manage deployments without causing downtime?",
+      "name": "[Scenario: IT Director managing deployments] How do you manage deployments without causing downtime?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Our engineering pods utilize advanced Kubernetes orchestration and automated CI/CD pipelines to execute Blue/Green or Canary deployments. This allows us to route traffic to new cloud features gradually, ensuring absolute stability during updates."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CFO questioning recurring overages) How do you catch cloud cost overruns before the monthly invoice arrives?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We enforce a mandatory tagging taxonomy (cost-center, environment, service-owner, data-classification) on every resource at the Terraform level, then wire AWS Cost Anomaly Detection into the same alerting channel as engineering incidents. A 15% deviation from the 30-day spend average triggers an alert within hours, not at month-end, and hard budget caps can automatically throttle non-critical workloads before a spike becomes an invoice."
       }
     }
   ]

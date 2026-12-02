@@ -78,7 +78,7 @@ Every Manifera engagement includes a written offboarding procedure, executed reg
 *   **Access revocation within 24 hours:** Every engineer's VDI session, VPN credential, repository permission, and cloud IAM role is programmatically revoked the moment the engagement concludes - not "within the billing cycle."
 *   **Repository custody transfer:** Full commit history, branches, and CI/CD pipeline configurations are transferred to a repository under your organization's exclusive ownership, with cryptographic checksums proving no divergent fork exists elsewhere.
 *   **Signed destruction attestations:** Every engineer who touched the codebase signs a formal attestation confirming no local copies, personal backups, or exported snippets remain on personal hardware, countersigned by our Amsterdam legal team.
-*   **Source code escrow (optional, contractually available):** For clients in regulated industries, we support depositing a verified copy of the source code and build documentation with an independent third-party escrow agent, releasable to you under pre-agreed trigger conditions such as insolvency or breach of contract.
+*   **Source code escrow [optional, contractually available]:** For clients in regulated industries, we support depositing a verified copy of the source code and build documentation with an independent third-party escrow agent, releasable to you under pre-agreed trigger conditions such as insolvency or breach of contract.
 
 ### Why This Matters More Than the NDA Itself
 
@@ -124,25 +124,21 @@ Stop treating your enterprise's Intellectual Property as an afterthought. If you
 
 **Take Action:** Schedule a strict Security & IP Audit with our [Amsterdam leadership team](https://www.manifera.com/contact-us/). We will prove how our Hybrid Hub model guarantees the legal and technical protection of your proprietary algorithms while accelerating your product roadmap.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: General Counsel auditing vendor risk) Why are standard offshore NDAs essentially useless?
+## FAQs
+### [Scenario: General Counsel auditing vendor risk] Why are standard offshore NDAs essentially useless?
 An NDA is only as strong as the jurisdiction governing it. Attempting to enforce IP theft in a developing nation's court system is incredibly expensive and almost never successful. Manifera solves this by contracting exclusively through our Netherlands headquarters, ensuring you are protected by stringent European Union laws.
 
-### (Scenario: CISO evaluating access controls) How do you technically prevent offshore developers from stealing source code?
+### [Scenario: CISO evaluating access controls] How do you technically prevent offshore developers from stealing source code?
 We mandate a Zero Trust Architecture. Developers do not clone sensitive repositories to local, unencrypted hardware. We enforce the use of secure Virtual Desktop Infrastructure (VDI), disabling USB transfers and clipboard access, so your IP mathematically cannot leave our secure perimeter.
 
-### (Scenario: IT Director managing QA) Do your offshore teams need access to our production database to test the software?
+### [Scenario: IT Director managing QA] Do your offshore teams need access to our production database to test the software?
 Absolutely not. Giving offshore developers access to production data is a catastrophic security failure. Our pods engineer automated data sanitization pipelines that generate synthetic, anonymized mock data for all local and staging environments.
 
-### (Scenario: VP of Engineering worried about churn) How does developer attrition impact our IP security?
+### [Scenario: VP of Engineering worried about churn] How does developer attrition impact our IP security?
 In a standard 'body shop', high turnover means dozens of unvetted strangers constantly cycle through your codebase, taking fragments of your proprietary knowledge with them. Our Autonomous Pods consist of highly compensated, career-driven engineers with near-zero attrition, locking in your domain knowledge securely.
 
-### (Scenario: CTO planning a cloud migration) How do you secure API keys in the CI/CD pipeline?
+### [Scenario: CTO planning a cloud migration] How do you secure API keys in the CI/CD pipeline?
 We utilize Secret Management tools (like HashiCorp Vault or AWS Secrets Manager) natively within our CI/CD pipelines. Offshore developers never see the actual API keys or database passwords; they only reference environment variables, ensuring production credentials are never compromised.
-
-### (Scenario: General Counsel vetting a new vendor) What documentation should we demand before trusting a vendor with sensitive IP?
-Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certificate against the issuing body's public registry, ask for a summary of their most recent independent penetration test, and demand full disclosure of every sub-processor or subcontracted engineer touching your data. A vendor unwilling to produce these is signaling a gap in their actual security posture.
 
 <script type="application/ld+json">
 {
@@ -151,7 +147,7 @@ Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certifi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: General Counsel auditing vendor risk) Why are standard offshore NDAs essentially useless?",
+      "name": "[Scenario: General Counsel auditing vendor risk] Why are standard offshore NDAs essentially useless?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An NDA is only as strong as the jurisdiction governing it. Attempting to enforce IP theft in a developing nation's court system is incredibly expensive and almost never successful. Manifera solves this by contracting exclusively through our Netherlands headquarters, ensuring you are protected by stringent European Union laws."
@@ -159,7 +155,7 @@ Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certifi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO evaluating access controls) How do you technically prevent offshore developers from stealing source code?",
+      "name": "[Scenario: CISO evaluating access controls] How do you technically prevent offshore developers from stealing source code?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We mandate a Zero Trust Architecture. Developers do not clone sensitive repositories to local, unencrypted hardware. We enforce the use of secure Virtual Desktop Infrastructure (VDI), disabling USB transfers and clipboard access, so your IP mathematically cannot leave our secure perimeter."
@@ -167,7 +163,7 @@ Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certifi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing QA) Do your offshore teams need access to our production database to test the software?",
+      "name": "[Scenario: IT Director managing QA] Do your offshore teams need access to our production database to test the software?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absolutely not. Giving offshore developers access to production data is a catastrophic security failure. Our pods engineer automated data sanitization pipelines that generate synthetic, anonymized mock data for all local and staging environments."
@@ -175,7 +171,7 @@ Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certifi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering worried about churn) How does developer attrition impact our IP security?",
+      "name": "[Scenario: VP of Engineering worried about churn] How does developer attrition impact our IP security?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a standard 'body shop', high turnover means dozens of unvetted strangers constantly cycle through your codebase, taking fragments of your proprietary knowledge with them. Our Autonomous Pods consist of highly compensated, career-driven engineers with near-zero attrition, locking in your domain knowledge securely."
@@ -183,18 +179,10 @@ Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certifi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning a cloud migration) How do you secure API keys in the CI/CD pipeline?",
+      "name": "[Scenario: CTO planning a cloud migration] How do you secure API keys in the CI/CD pipeline?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We utilize Secret Management tools (like HashiCorp Vault or AWS Secrets Manager) natively within our CI/CD pipelines. Offshore developers never see the actual API keys or database passwords; they only reference environment variables, ensuring production credentials are never compromised."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: General Counsel vetting a new vendor) What documentation should we demand before trusting a vendor with sensitive IP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Request a SOC 2 Type II report (not just Type I), verify their ISO 27001 certificate against the issuing body's public registry, ask for a summary of their most recent independent penetration test, and demand full disclosure of every sub-processor or subcontracted engineer touching your data. A vendor unwilling to produce these is signaling a gap in their actual security posture."
       }
     }
   ]

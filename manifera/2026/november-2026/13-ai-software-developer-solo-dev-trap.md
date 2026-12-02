@@ -81,10 +81,10 @@ Security compounds the risk. IBM's 2025 Cost of a Data Breach Report found that 
 
 None of this needs to stay abstract. Below is an illustrative, order-of-magnitude comparison of what a mid-sized RAG deployment (roughly a few thousand queries a day) tends to cost across its first year, depending on which staffing path a company takes. These are planning-level figures for illustration, not a quote for any specific project - actual costs vary by scope, region, and vendor.
 
-| Cost Driver (Year 1, illustrative) | Solo Developer Path | Autonomous Pod Path |
+| Cost Driver [Year 1, illustrative] | Solo Developer Path | Autonomous Pod Path |
 | :--- | :--- | :--- |
 | Base engineering cost | 1 FTE salary | Pod day-rate, scaled to feature velocity |
-| Token/API spend | Often 3-5x higher (brute-force prompts, no semantic caching) | Reduced via caching and retrieval tuning |
+| Token/API spend | Often 3-5x higher [brute-force prompts, no semantic caching] | Reduced via caching and retrieval tuning |
 | Rework after a silent quality regression | Frequently a full re-architecture, 4-8 weeks lost | Caught pre-deploy by an automated regression gate |
 | Security incident exposure | Ungoverned (matches the IBM 97%-no-access-controls finding above) | RBAC and guardrails enforced from day one |
 | Bus-factor risk | 1 (single point of failure) | Distributed across the pod |
@@ -93,7 +93,7 @@ The point of the table isn't the exact dollar figures - those move with scope an
 
 ## The Evaluation Gap: Why Prompt Regression Testing Prevents Silent Failures
 
-Here is what most solo developers never build, and what quietly destroys enterprise AI deployments six months after launch: a regression testing harness for the model itself. Traditional software has unit tests that fail loudly. LLM-powered features do not. A prompt tweak, a foundation model upgrade (say, moving from one model version to a newer one), or a silent change in the vendor's API can shift output quality by 15-20% without a single error being thrown. Nothing crashes. The answers just get worse, subtly enough that nobody notices until a customer complains.
+Here is what most solo developers never build, and what quietly destroys enterprise AI deployments six months after launch: a regression testing harness for the model itself. Traditional software has unit tests that fail loudly. LLM-powered features do not. A prompt tweak, a foundation model upgrade [say, moving from one model version to a newer one], or a silent change in the vendor's API can shift output quality by 15-20% without a single error being thrown. Nothing crashes. The answers just get worse, subtly enough that nobody notices until a customer complains.
 
 A solo developer manually eyeballs a handful of test queries before shipping and calls it "good enough." That is not evaluation; it is a coin flip.
 
@@ -120,25 +120,21 @@ Stop risking your enterprise AI strategy on fragile, solo-developer prototypes. 
 
 **Take Action:** Schedule an MLOps Architecture Audit with our [Amsterdam leadership team](https://www.manifera.com/contact-us/). We will analyze your current AI prototypes and provide a mathematical blueprint for transitioning them into a secure, production-grade RAG pipeline powered by an Autonomous Pod.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: VP of AI dealing with hallucinations) Why does our AI prototype work perfectly locally but hallucinate in production?
+## FAQs
+### [Scenario: VP of AI dealing with hallucinations] Why does our AI prototype work perfectly locally but hallucinate in production?
 Prototypes use static, clean data. In production, your data streams are messy and unstructured. A solo developer lacks the Data Engineering bandwidth to build robust ingestion and cleansing pipelines, causing the LLM to process garbage data and hallucinate. Our Pods build automated sanitation pipelines.
 
-### (Scenario: CTO reviewing API bills) How does an engineering pod lower our OpenAI/Anthropic costs?
+### [Scenario: CTO reviewing API bills] How does an engineering pod lower our OpenAI/Anthropic costs?
 Solo developers often brute-force prompts, sending massive payloads for every query. Our Pods engineer Semantic Caching and strict Vector similarity searches. By only sending the mathematically precise context required, we slash token consumption by up to 80%.
 
-### (Scenario: Security Architect evaluating vendors) How do you secure RAG pipelines from prompt injection attacks?
+### [Scenario: Security Architect evaluating vendors] How do you secure RAG pipelines from prompt injection attacks?
 Security cannot be an afterthought. Governed by Amsterdam, our Pods deploy specialized middleware (like NeMo Guardrails) that intercepts and sanitizes user inputs before they ever reach the LLM, physically blocking prompt injection and data exfiltration attempts.
 
-### (Scenario: HR Director managing tech talent) Isn't it cheaper to just hire one in-house AI developer?
+### [Scenario: HR Director managing tech talent] Isn't it cheaper to just hire one in-house AI developer?
 Only on a spreadsheet. When that solo developer burns out or leaves, your entire AI infrastructure becomes unmaintainable legacy code. Contracting an Autonomous Pod gives you a pre-calibrated team with near-zero attrition risk and institutional knowledge continuity.
 
-### (Scenario: IT Manager deploying AI) What is MLOps and why is it mandatory?
+### [Scenario: IT Manager deploying AI] What is MLOps and why is it mandatory?
 MLOps (Machine Learning Operations) is the equivalent of CI/CD for AI. It involves automated monitoring for model drift, continuous data re-embedding, and scalable infrastructure management. Without MLOps - which requires dedicated DevOps engineers - your AI model will silently degrade over time.
-
-### (Scenario: Product Owner worried about quality regressions) How do you catch AI quality regressions before customers do?
-We build a golden dataset of 150-300 real production queries with human-approved answers, then automatically re-run every prompt or model change against that full dataset using semantic similarity scoring. If quality drops below roughly 92% of baseline, the deploy is blocked automatically, the same way a failing unit test blocks a code merge.
 
 <script type="application/ld+json">
 {
@@ -147,7 +143,7 @@ We build a golden dataset of 150-300 real production queries with human-approved
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: VP of AI dealing with hallucinations) Why does our AI prototype work perfectly locally but hallucinate in production?",
+      "name": "[Scenario: VP of AI dealing with hallucinations] Why does our AI prototype work perfectly locally but hallucinate in production?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Prototypes use static, clean data. In production, your data streams are messy and unstructured. A solo developer lacks the Data Engineering bandwidth to build robust ingestion and cleansing pipelines, causing the LLM to process garbage data and hallucinate. Our Pods build automated sanitation pipelines."
@@ -155,7 +151,7 @@ We build a golden dataset of 150-300 real production queries with human-approved
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO reviewing API bills) How does an engineering pod lower our OpenAI/Anthropic costs?",
+      "name": "[Scenario: CTO reviewing API bills] How does an engineering pod lower our OpenAI/Anthropic costs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Solo developers often brute-force prompts, sending massive payloads for every query. Our Pods engineer Semantic Caching and strict Vector similarity searches. By only sending the mathematically precise context required, we slash token consumption by up to 80%."
@@ -163,7 +159,7 @@ We build a golden dataset of 150-300 real production queries with human-approved
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Security Architect evaluating vendors) How do you secure RAG pipelines from prompt injection attacks?",
+      "name": "[Scenario: Security Architect evaluating vendors] How do you secure RAG pipelines from prompt injection attacks?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Security cannot be an afterthought. Governed by Amsterdam, our Pods deploy specialized middleware (like NeMo Guardrails) that intercepts and sanitizes user inputs before they ever reach the LLM, physically blocking prompt injection and data exfiltration attempts."
@@ -171,7 +167,7 @@ We build a golden dataset of 150-300 real production queries with human-approved
     },
     {
       "@type": "Question",
-      "name": "(Scenario: HR Director managing tech talent) Isn't it cheaper to just hire one in-house AI developer?",
+      "name": "[Scenario: HR Director managing tech talent] Isn't it cheaper to just hire one in-house AI developer?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only on a spreadsheet. When that solo developer burns out or leaves, your entire AI infrastructure becomes unmaintainable legacy code. Contracting an Autonomous Pod gives you a pre-calibrated team with near-zero attrition risk and institutional knowledge continuity."
@@ -179,18 +175,10 @@ We build a golden dataset of 150-300 real production queries with human-approved
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Manager deploying AI) What is MLOps and why is it mandatory?",
+      "name": "[Scenario: IT Manager deploying AI] What is MLOps and why is it mandatory?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "MLOps (Machine Learning Operations) is the equivalent of CI/CD for AI. It involves automated monitoring for model drift, continuous data re-embedding, and scalable infrastructure management. Without MLOps - which requires dedicated DevOps engineers - your AI model will silently degrade over time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: Product Owner worried about quality regressions) How do you catch AI quality regressions before customers do?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We build a golden dataset of 150-300 real production queries with human-approved answers, then automatically re-run every prompt or model change against that full dataset using semantic similarity scoring. If quality drops below roughly 92% of baseline, the deploy is blocked automatically, the same way a failing unit test blocks a code merge."
       }
     }
   ]

@@ -78,7 +78,7 @@ A deployment pipeline tells you code shipped. It does not tell you the code is b
 
 We treat observability as a deliverable with the same priority as the CI/CD pipeline itself, structured around three non-negotiable pillars:
 
-*   **Metrics.** Every service ships with Prometheus-compatible instrumentation from its first commit - request rate, error rate, and latency percentiles (p50, p95, p99) are visualized in Grafana before the feature is considered "done," not bolted on after a customer complains.
+*   **Metrics.** Every service ships with Prometheus-compatible instrumentation from its first commit - request rate, error rate, and latency percentiles [p50, p95, p99] are visualized in Grafana before the feature is considered "done," not bolted on after a customer complains.
 *   **Logs.** Structured, machine-parsable JSON logs are shipped to a centralized aggregator (such as the ELK stack or Loki), tagged with a request ID that follows a transaction across every microservice it touches. No more grepping through SSH sessions on individual boxes.
 *   **Traces.** Distributed tracing (OpenTelemetry) reconstructs the full lifecycle of a single request across services, so when checkout is slow, we know within minutes whether the bottleneck is the payment gateway, the database, or a downstream API call - instead of guessing.
 
@@ -110,25 +110,21 @@ Stop holding your breath every time your vendor pushes code to production. If yo
 
 **Take Action:** Schedule a DevOps Pipeline Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will review your current deployment bottlenecks and present a Terraform-backed CI/CD blueprint that guarantees resilient, automated releases.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO diagnosing downtime) Why do our deployments constantly break production when they worked in staging?
+## FAQs
+### [Scenario: CTO diagnosing downtime] Why do our deployments constantly break production when they worked in staging?
 This is caused by environment drift. Traditional agencies manually configure staging and production servers, leading to subtle differences in dependencies. We eradicate this by using Docker containers and Infrastructure-as-Code, ensuring your local, staging, and production environments are mathematically identical.
 
-### (Scenario: VP of Engineering demanding velocity) Doesn't building CI/CD pipelines upfront slow down feature development?
+### [Scenario: VP of Engineering demanding velocity] Doesn't building CI/CD pipelines upfront slow down feature development?
 Only in the first week. By week three, the ROI is massive. Instead of spending days manually testing and fixing broken deployments, our developers push code that is automatically tested and safely deployed in minutes, dramatically increasing long-term feature velocity.
 
-### (Scenario: CISO auditing security) How does CI/CD improve our security posture?
+### [Scenario: CISO auditing security] How does CI/CD improve our security posture?
 We integrate Shift-Left Security (DevSecOps). Our pipelines automatically run Static Application Security Testing (SAST) and dependency vulnerability scans on every single pull request. Code with known vulnerabilities is physically blocked from being merged.
 
-### (Scenario: IT Director managing risk) How do you achieve 'Zero-Downtime' deployments?
+### [Scenario: IT Director managing risk] How do you achieve 'Zero-Downtime' deployments?
 We utilize Blue/Green or Canary deployment strategies via Kubernetes. The new code is deployed to an idle 'Green' environment. Once automated health checks confirm it is stable, the load balancer instantly switches traffic from the old 'Blue' environment, resulting in zero dropped connections.
 
-### (Scenario: Cloud Architect optimizing costs) How does Infrastructure as Code (IaC) save money?
+### [Scenario: Cloud Architect optimizing costs] How does Infrastructure as Code (IaC) save money?
 Manual 'ClickOps' leads to 'zombie servers' - instances left running that no one remembers creating. Terraform defines your exact infrastructure in code, meaning you can automatically spin down expensive staging environments at night and recreate them instantly in the morning, slashing AWS OpEx.
-
-### (Scenario: SRE Lead assessing incident readiness) How do you prevent alert fatigue from causing missed incidents?
-We define a Service Level Objective and error budget for every production system, then tune alerts to fire only when that budget is genuinely at risk, not on every minor fluctuation. Every alert is paired with a written runbook specifying diagnostic steps and rollback triggers, so on-call engineers respond to signal instead of noise.
 
 <script type="application/ld+json">
 {
@@ -137,7 +133,7 @@ We define a Service Level Objective and error budget for every production system
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO diagnosing downtime) Why do our deployments constantly break production when they worked in staging?",
+      "name": "[Scenario: CTO diagnosing downtime] Why do our deployments constantly break production when they worked in staging?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is caused by environment drift. Traditional agencies manually configure staging and production servers, leading to subtle differences in dependencies. We eradicate this by using Docker containers and Infrastructure-as-Code, ensuring your local, staging, and production environments are mathematically identical."
@@ -145,7 +141,7 @@ We define a Service Level Objective and error budget for every production system
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering demanding velocity) Doesn't building CI/CD pipelines upfront slow down feature development?",
+      "name": "[Scenario: VP of Engineering demanding velocity] Doesn't building CI/CD pipelines upfront slow down feature development?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only in the first week. By week three, the ROI is massive. Instead of spending days manually testing and fixing broken deployments, our developers push code that is automatically tested and safely deployed in minutes, dramatically increasing long-term feature velocity."
@@ -153,7 +149,7 @@ We define a Service Level Objective and error budget for every production system
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO auditing security) How does CI/CD improve our security posture?",
+      "name": "[Scenario: CISO auditing security] How does CI/CD improve our security posture?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We integrate Shift-Left Security (DevSecOps). Our pipelines automatically run Static Application Security Testing (SAST) and dependency vulnerability scans on every single pull request. Code with known vulnerabilities is physically blocked from being merged."
@@ -161,7 +157,7 @@ We define a Service Level Objective and error budget for every production system
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing risk) How do you achieve 'Zero-Downtime' deployments?",
+      "name": "[Scenario: IT Director managing risk] How do you achieve 'Zero-Downtime' deployments?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We utilize Blue/Green or Canary deployment strategies via Kubernetes. The new code is deployed to an idle 'Green' environment. Once automated health checks confirm it is stable, the load balancer instantly switches traffic from the old 'Blue' environment, resulting in zero dropped connections."
@@ -169,18 +165,10 @@ We define a Service Level Objective and error budget for every production system
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Cloud Architect optimizing costs) How does Infrastructure as Code (IaC) save money?",
+      "name": "[Scenario: Cloud Architect optimizing costs] How does Infrastructure as Code (IaC) save money?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Manual 'ClickOps' leads to 'zombie servers' - instances left running that no one remembers creating. Terraform defines your exact infrastructure in code, meaning you can automatically spin down expensive staging environments at night and recreate them instantly in the morning, slashing AWS OpEx."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: SRE Lead assessing incident readiness) How do you prevent alert fatigue from causing missed incidents?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We define a Service Level Objective and error budget for every production system, then tune alerts to fire only when that budget is genuinely at risk, not on every minor fluctuation. Every alert is paired with a written runbook specifying diagnostic steps and rollback triggers, so on-call engineers respond to signal instead of noise."
       }
     }
   ]

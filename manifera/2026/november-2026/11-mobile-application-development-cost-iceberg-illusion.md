@@ -63,7 +63,7 @@ That workflow has to keep working reliably across device replacements, OS update
 | **Initial Quote (CapEx)** | Artificially Low ($) | Realistic ($$) |
 | **Code Architecture** | Tightly coupled (Brittle) | Decoupled State Management |
 | **OS Update Response** | App crashes / Emergency Billing | Automated Regression Testing |
-| **3-Year TCO (OpEx)** | Astronomical (70% of budget wasted on fixing bugs & OS patches) | Highly Predictable (Automated CI/CD prevents breakage, slashing OpEx) |
+| **3-Year TCO (OpEx)** | Astronomical (70% of budget wasted on fixing bugs & OS patches) | Highly Predictable [Automated CI/CD prevents breakage, slashing OpEx] |
 
 *The "3-Year TCO" is the true metric of engineering quality. A cheap initial CapEx always guarantees an exploding OpEx when OS updates inevitably break a brittle architecture.*
 
@@ -73,9 +73,9 @@ Before you can evaluate whether a quote is fair, you need to understand which sp
 
 **Tier 1: Single-Platform MVP.** A single-platform app (iOS or Android only) with basic CRUD screens, standard authentication, and no backend complexity is the cheapest tier to build, but it is also the tier most vulnerable to the Iceberg Illusion described above - a low quote here often signals corners cut on testing and architecture, not genuine efficiency.
 
-**Tier 2: Cross-Platform with Integrations.** Costs climb meaningfully once you introduce: (1) real-time features requiring WebSocket infrastructure (chat, live tracking), (2) payment processing requiring PCI-compliant integrations (Stripe, Adyen), (3) push notification infrastructure at scale, and (4) offline-first data sync requiring conflict resolution logic. Each of these is not a checkbox - it is a distinct architectural subsystem with its own testing surface.
+**Tier 2: Cross-Platform with Integrations.** Costs climb meaningfully once you introduce: (1) real-time features requiring WebSocket infrastructure [chat, live tracking], (2) payment processing requiring PCI-compliant integrations [Stripe, Adyen], (3) push notification infrastructure at scale, and (4) offline-first data sync requiring conflict resolution logic. Each of these is not a checkbox - it is a distinct architectural subsystem with its own testing surface.
 
-**Tier 3: Enterprise-Grade with Admin Infrastructure.** The steepest cost jump comes from what users never see: a dedicated admin backend/CMS for content and user management, Role-Based Access Control across multiple user tiers, analytics and observability dashboards, and integration with existing enterprise systems (ERP, CRM, SSO/SAML). Agencies that quote a "simple" number for an enterprise app are almost always excluding this invisible half of the build entirely - and it resurfaces later as unplanned change orders.
+**Tier 3: Enterprise-Grade with Admin Infrastructure.** The steepest cost jump comes from what users never see: a dedicated admin backend/CMS for content and user management, Role-Based Access Control across multiple user tiers, analytics and observability dashboards, and integration with existing enterprise systems [ERP, CRM, SSO/SAML]. Agencies that quote a "simple" number for an enterprise app are almost always excluding this invisible half of the build entirely - and it resurfaces later as unplanned change orders.
 
 **The Diagnostic Question for Any Quote:** Ask every vendor to itemize their estimate by these four categories: UI/UX build, core business logic, third-party integrations, and QA/DevOps infrastructure. A vendor who cannot break down their number this way has not actually scoped the work - they have guessed at a round figure and will discover the real complexity at your expense, mid-project, in the form of scope-change invoices.
 
@@ -89,18 +89,18 @@ The pattern is worse, not better, at the enterprise end of the market. Research 
 
 ### Worked Example: Two Three-Year TCO Curves
 
-To make the abstraction concrete, model two identical apps - a mid-complexity Tier 2 app (real-time features, payments, push notifications) - quoted at the same $150,000 initial build cost, tracked over three years.
+To make the abstraction concrete, model two identical apps - a mid-complexity Tier 2 app [real-time features, payments, push notifications] - quoted at the same $150,000 initial build cost, tracked over three years.
 
 | Year | Body Shop (Tightly Coupled) | Autonomous Pod (Decoupled) |
 | :--- | :--- | :--- |
 | Year 0 (Build) | $150,000 | $150,000 |
 | Year 1 (Maintenance + 2 OS-breakage incidents) | $95,000 | $42,000 |
 | Year 2 (Maintenance + 1 major refactor) | $130,000 | $45,000 |
-| Year 3 (Maintenance, stabilizing) | $80,000 | $48,000 |
+| Year 3 [Maintenance, stabilizing] | $80,000 | $48,000 |
 | **3-Year TCO** | **$455,000** | **$285,000** |
 | **Cost as multiple of initial build** | **3.0x** | **1.9x** |
 
-The build cost is identical in both scenarios - the entire $170,000 gap is architecture, not talent cost or hourly rate. In the body-shop column, Year 1's spike comes from two separate OS-breakage incidents (an iOS point release and an Android target-SDK bump, each requiring emergency patches because UI and business logic were never separated), and Year 2's spike is the state-management rewrite that inevitably follows once the original vendor's shortcuts compound past the point of incremental fixing. In the Autonomous Pod column, maintenance spend stays roughly flat year over year, because the automated regression suite catches OS-compatibility breaks in staging before they ever reach a production user. This is the number a CFO should be asking every vendor to model before signing, not after the first emergency retainer invoice arrives.
+The build cost is identical in both scenarios - the entire $170,000 gap is architecture, not talent cost or hourly rate. In the body-shop column, Year 1's spike comes from two separate OS-breakage incidents [an iOS point release and an Android target-SDK bump, each requiring emergency patches because UI and business logic were never separated], and Year 2's spike is the state-management rewrite that inevitably follows once the original vendor's shortcuts compound past the point of incremental fixing. In the Autonomous Pod column, maintenance spend stays roughly flat year over year, because the automated regression suite catches OS-compatibility breaks in staging before they ever reach a production user. This is the number a CFO should be asking every vendor to model before signing, not after the first emergency retainer invoice arrives.
 
 This also explains why Dutch and broader EU enterprises increasingly weight vendor selection toward demonstrated engineering process over headline day-rate: a lower quoted rate that carries a higher architectural-rework probability is not actually the cheaper option once it is priced across a realistic multi-year ownership horizon, which is the only horizon that matters for a production application.
 
@@ -110,25 +110,21 @@ Stop signing blank checks to agencies for basic app maintenance. If you are a CF
 
 **Take Action:** Schedule a Mobile TCO Audit with our [Amsterdam architectural team](https://www.manifera.com/contact-us/). We will analyze your current app's dependency graph and present a roadmap to decouple your architecture, slashing your maintenance costs permanently.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CFO reviewing vendor invoices) Why does the vendor charge so much just to update the app for a new iOS version?
+## FAQs
+### [Scenario: CFO reviewing vendor invoices] Why does the vendor charge so much just to update the app for a new iOS version?
 Because their code is tightly coupled. If the UI, database, and network layers are all intertwined, a change in how iOS renders a button requires the developer to rewrite the entire data fetching logic. We prevent this by enforcing strict architectural decoupling.
 
-### (Scenario: VP of Engineering planning a roadmap) Does cross-platform development (Flutter/React Native) actually lower costs?
+### [Scenario: VP of Engineering planning a roadmap] Does cross-platform development (Flutter/React Native) actually lower costs?
 Yes, dramatically. Instead of paying two separate teams (Swift and Kotlin) to build the exact same feature, a single Autonomous Pod writes the core logic once. This halves your initial CapEx and significantly reduces long-term bug fixing and QA OpEx.
 
-### (Scenario: Mobile Architect managing technical debt) How do you prevent third-party libraries from breaking the app?
+### [Scenario: Mobile Architect managing technical debt] How do you prevent third-party libraries from breaking the app?
 We enforce strict dependency governance. Our Amsterdam architects audit every package for community support, security, and update frequency. We never allow "orphan" packages into the codebase, guaranteeing long-term stability.
 
-### (Scenario: Product Manager dealing with crashes) How do we stop finding out about bugs from angry user reviews?
+### [Scenario: Product Manager dealing with crashes] How do we stop finding out about bugs from angry user reviews?
 We implement "Shift-Left" Quality Assurance. Our pods utilize Fastlane to run automated UI and Unit tests on every single code commit. The CI/CD pipeline physically blocks bad code from ever reaching the App Store, eliminating user-facing regressions.
 
-### (Scenario: IT Director evaluating total costs) What is the real cost ratio of building vs. maintaining a mobile app?
+### [Scenario: IT Director evaluating total costs] What is the real cost ratio of building vs. maintaining a mobile app?
 Industry standard shows that the initial build is only 30% of the Total Cost of Ownership (TCO); 70% is maintenance. By investing slightly more CapEx in elite architecture upfront, Manifera mathematically shrinks that 70% OpEx burden over the app's lifetime.
-
-### (Scenario: CFO comparing vendor quotes) Why do two vendor quotes for the 'same' app differ by so much?
-The number is meaningless without an itemized breakdown. Ask every vendor to split their estimate into UI/UX, core business logic, third-party integrations (payments, push, offline sync), and QA/DevOps infrastructure. Wide gaps almost always mean one vendor is excluding an entire enterprise-grade cost driver, like an admin backend or RBAC, that will resurface later as change orders.
 
 <script type="application/ld+json">
 {
@@ -137,7 +133,7 @@ The number is meaningless without an itemized breakdown. Ask every vendor to spl
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CFO reviewing vendor invoices) Why does the vendor charge so much just to update the app for a new iOS version?",
+      "name": "[Scenario: CFO reviewing vendor invoices] Why does the vendor charge so much just to update the app for a new iOS version?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because their code is tightly coupled. If the UI, database, and network layers are all intertwined, a change in how iOS renders a button requires the developer to rewrite the entire data fetching logic. We prevent this by enforcing strict architectural decoupling."
@@ -145,7 +141,7 @@ The number is meaningless without an itemized breakdown. Ask every vendor to spl
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering planning a roadmap) Does cross-platform development (Flutter/React Native) actually lower costs?",
+      "name": "[Scenario: VP of Engineering planning a roadmap] Does cross-platform development (Flutter/React Native) actually lower costs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, dramatically. Instead of paying two separate teams (Swift and Kotlin) to build the exact same feature, a single Autonomous Pod writes the core logic once. This halves your initial CapEx and significantly reduces long-term bug fixing and QA OpEx."
@@ -153,7 +149,7 @@ The number is meaningless without an itemized breakdown. Ask every vendor to spl
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Mobile Architect managing technical debt) How do you prevent third-party libraries from breaking the app?",
+      "name": "[Scenario: Mobile Architect managing technical debt] How do you prevent third-party libraries from breaking the app?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We enforce strict dependency governance. Our Amsterdam architects audit every package for community support, security, and update frequency. We never allow 'orphan' packages into the codebase, guaranteeing long-term stability."
@@ -161,7 +157,7 @@ The number is meaningless without an itemized breakdown. Ask every vendor to spl
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager dealing with crashes) How do we stop finding out about bugs from angry user reviews?",
+      "name": "[Scenario: Product Manager dealing with crashes] How do we stop finding out about bugs from angry user reviews?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We implement 'Shift-Left' Quality Assurance. Our pods utilize Fastlane to run automated UI and Unit tests on every single code commit. The CI/CD pipeline physically blocks bad code from ever reaching the App Store, eliminating user-facing regressions."
@@ -169,18 +165,10 @@ The number is meaningless without an itemized breakdown. Ask every vendor to spl
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating total costs) What is the real cost ratio of building vs. maintaining a mobile app?",
+      "name": "[Scenario: IT Director evaluating total costs] What is the real cost ratio of building vs. maintaining a mobile app?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Industry standard shows that the initial build is only 30% of the Total Cost of Ownership (TCO); 70% is maintenance. By investing slightly more CapEx in elite architecture upfront, Manifera mathematically shrinks that 70% OpEx burden over the app's lifetime."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CFO comparing vendor quotes) Why do two vendor quotes for the 'same' app differ by so much?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The number is meaningless without an itemized breakdown. Ask every vendor to split their estimate into UI/UX, core business logic, third-party integrations (payments, push, offline sync), and QA/DevOps infrastructure. Wide gaps almost always mean one vendor is excluding an entire enterprise-grade cost driver, like an admin backend or RBAC, that will resurface later as change orders."
       }
     }
   ]

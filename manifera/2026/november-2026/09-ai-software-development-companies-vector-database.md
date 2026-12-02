@@ -109,28 +109,21 @@ Stop trusting your enterprise data to agencies that treat AI like a frontend wid
 
 **Take Action:** Schedule an AI Architecture Audit with our [Amsterdam leadership team](https://www.manifera.com/contact-us/). We will analyze your data pipelines and present a secure RAG blueprint that guarantees algorithmic accuracy and protects your proprietary IP.
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing AI security) How do you prevent internal users from accessing unauthorized data via the AI?
+## FAQs
+### [Scenario: CTO auditing AI security] How do you prevent internal users from accessing unauthorized data via the AI?
 We enforce Role-Based Access Control (RBAC) at the Vector Database level. When data is embedded, we attach strict metadata tags. The semantic search algorithm mathematically filters results based on the user's JWT token, ensuring the LLM is physically incapable of seeing unauthorized data.
 
-### (Scenario: VP of Engineering managing budgets) Why is our current AI integration consuming so many API tokens?
+### [Scenario: VP of Engineering managing budgets] Why is our current AI integration consuming so many API tokens?
 Amateur agencies dump entire documents into the LLM context window for every query. Our engineering pods utilize precise text chunking and Vector similarity search (RAG) to ensure only the most mathematically relevant paragraphs are sent to the LLM, slashing token costs by up to 80%.
 
-### (Scenario: Data Architect evaluating pipelines) What happens if our proprietary data changes constantly?
+### [Scenario: Data Architect evaluating pipelines] What happens if our proprietary data changes constantly?
 Unlike model Fine-Tuning which becomes stale immediately, a RAG architecture queries your Vector Database in real-time. Our pods build automated ingestion pipelines that re-embed and update vectors instantly when your source databases change, guaranteeing the AI always has the latest data.
 
-### (Scenario: CISO dealing with GDPR) How do you ensure customer PII isn't sent to OpenAI?
+### [Scenario: CISO dealing with GDPR] How do you ensure customer PII isn't sent to OpenAI?
 Security is governed by our Amsterdam headquarters. We architect local Data Loss Prevention (DLP) middleware that actively scrubs and redacts Personally Identifiable Information (PII) from the prompt before it ever crosses the network perimeter to an external LLM provider.
 
-### (Scenario: IT Manager fixing slow responses) Why does our AI chatbot take 20 seconds to answer a question?
+### [Scenario: IT Manager fixing slow responses] Why does our AI chatbot take 20 seconds to answer a question?
 Slow responses are caused by unoptimized context windows and network latency. We implement Semantic Caching. If a user asks a question mathematically similar to a previous one, our architecture intercepts the request and serves the cached answer instantly, bypassing the LLM entirely.
-
-### (Scenario: CTO worried about quality decay) How do you know if our AI's answer quality is degrading over time?
-We build a golden evaluation dataset of 50-150 real query/answer pairs signed off by your domain experts, then score every model, prompt, or embedding change against four metrics - faithfulness, context precision, answer relevance, and latency - using a RAGAS-style harness. Any change that drops the composite score below our 85% gate is rejected in CI automatically, before it reaches a live user.
-
-### (Scenario: Skeptical CTO comparing vendor claims to independent research) Is developer trust in AI output actually declining industry-wide?
-Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust AI-generated output to be accurate, down from 40% the prior year, with 46% now actively distrusting it. McKinsey's State of AI research similarly found only about one-third of organizations have successfully scaled AI enterprise-wide, citing data quality and architecture as a primary blocker - which is exactly the gap disciplined RAG engineering is built to close.
 
 <script type="application/ld+json">
 {
@@ -139,7 +132,7 @@ Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing AI security) How do you prevent internal users from accessing unauthorized data via the AI?",
+      "name": "[Scenario: CTO auditing AI security] How do you prevent internal users from accessing unauthorized data via the AI?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We enforce Role-Based Access Control (RBAC) at the Vector Database level. When data is embedded, we attach strict metadata tags. The semantic search algorithm mathematically filters results based on the user's JWT token, ensuring the LLM is physically incapable of seeing unauthorized data."
@@ -147,7 +140,7 @@ Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing budgets) Why is our current AI integration consuming so many API tokens?",
+      "name": "[Scenario: VP of Engineering managing budgets] Why is our current AI integration consuming so many API tokens?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Amateur agencies dump entire documents into the LLM context window for every query. Our engineering pods utilize precise text chunking and Vector similarity search (RAG) to ensure only the most mathematically relevant paragraphs are sent to the LLM, slashing token costs by up to 80%."
@@ -155,7 +148,7 @@ Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Data Architect evaluating pipelines) What happens if our proprietary data changes constantly?",
+      "name": "[Scenario: Data Architect evaluating pipelines] What happens if our proprietary data changes constantly?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Unlike model Fine-Tuning which becomes stale immediately, a RAG architecture queries your Vector Database in real-time. Our pods build automated ingestion pipelines that re-embed and update vectors instantly when your source databases change, guaranteeing the AI always has the latest data."
@@ -163,7 +156,7 @@ Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO dealing with GDPR) How do you ensure customer PII isn't sent to OpenAI?",
+      "name": "[Scenario: CISO dealing with GDPR] How do you ensure customer PII isn't sent to OpenAI?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Security is governed by our Amsterdam headquarters. We architect local Data Loss Prevention (DLP) middleware that actively scrubs and redacts Personally Identifiable Information (PII) from the prompt before it ever crosses the network perimeter to an external LLM provider."
@@ -171,26 +164,10 @@ Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Manager fixing slow responses) Why does our AI chatbot take 20 seconds to answer a question?",
+      "name": "[Scenario: IT Manager fixing slow responses] Why does our AI chatbot take 20 seconds to answer a question?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Slow responses are caused by unoptimized context windows and network latency. We implement Semantic Caching. If a user asks a question mathematically similar to a previous one, our architecture intercepts the request and serves the cached answer instantly, bypassing the LLM entirely."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO worried about quality decay) How do you know if our AI's answer quality is degrading over time?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We build a golden evaluation dataset of 50-150 real query/answer pairs signed off by your domain experts, then score every model, prompt, or embedding change against four metrics - faithfulness, context precision, answer relevance, and latency - using a RAGAS-style harness. Any change that drops the composite score below our 85% gate is rejected in CI automatically, before it reaches a live user."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: Skeptical CTO comparing vendor claims to independent research) Is developer trust in AI output actually declining industry-wide?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The 2025 Stack Overflow Developer Survey found only 29% of developers trust AI-generated output to be accurate, down from 40% the prior year, with 46% now actively distrusting it. McKinsey's State of AI research similarly found only about one-third of organizations have successfully scaled AI enterprise-wide, citing data quality and architecture as a primary blocker - which is exactly the gap disciplined RAG engineering is built to close."
       }
     }
   ]

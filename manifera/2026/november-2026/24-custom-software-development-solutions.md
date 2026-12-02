@@ -43,7 +43,7 @@ A true [custom software development](https://www.manifera.com/services/custom-so
 ### API-First Design and the Power of GraphQL
 Elite engineering dictates that the Application Programming Interface (API) is the most critical product, not the frontend UI. Before a single screen is designed, the API contract is mathematically defined using OpenAPI specifications. 
 
-To solve the integration nightmare, modern architectures utilize **GraphQL Federation** (e.g., Apollo Federation). Unlike rigid REST APIs, GraphQL allows downstream consumers (like your new ERP or a mobile app) to query exactly the specific data fields they need - no more, no less. This completely eradicates over-fetching payload bloat. Furthermore, Federation allows architects to seamlessly "stitch" multiple distinct microservices (HR, Finance, Logistics) into a single, unified, strongly-typed data graph, making enterprise integration frictionless.
+To solve the integration nightmare, modern architectures utilize **GraphQL Federation** [e.g., Apollo Federation]. Unlike rigid REST APIs, GraphQL allows downstream consumers (like your new ERP or a mobile app) to query exactly the specific data fields they need - no more, no less. This completely eradicates over-fetching payload bloat. Furthermore, Federation allows architects to seamlessly "stitch" multiple distinct microservices [HR, Finance, Logistics] into a single, unified, strongly-typed data graph, making enterprise integration frictionless.
 
 ## The Hybrid Hub: Engineering Connected Ecosystems
 
@@ -110,25 +110,21 @@ Stop paying for custom software that traps your enterprise data in isolated silo
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: Enterprise Architect struggling with integration) Why is 'API-First' design critical for enterprise software?
+## FAQs
+### [Scenario: Enterprise Architect struggling with integration] Why is 'API-First' design critical for enterprise software?
 If you build the UI first, the backend logic becomes heavily coupled to specific screens, making it impossible for other systems to consume the data. 'API-First' means we design the API contract (OpenAPI) before writing any code. The UI is just one of many 'consumers' of that API, ensuring your new ERP, mobile app, or third-party partners can integrate flawlessly.
 
-### (Scenario: CTO optimizing network payloads) What is the fundamental difference between REST and GraphQL?
+### [Scenario: CTO optimizing network payloads] What is the fundamental difference between REST and GraphQL?
 REST is rigid. If an endpoint returns 50 fields of user data, the client downloads all 50 fields, even if it only needs the 'email' field (Over-fetching). This destroys network performance on mobile devices. GraphQL allows the client to explicitly request *only* the 'email' field. The server processes exactly what is requested, drastically reducing payload size and latency.
 
-### (Scenario: Lead Backend Engineer auditing performance) How do your Pods solve the GraphQL 'N+1 Query' problem?
+### [Scenario: Lead Backend Engineer auditing performance] How do your Pods solve the GraphQL 'N+1 Query' problem?
 GraphQL's flexibility can accidentally trigger a database query for every single nested item in a list (the N+1 problem), crashing the database. Our Vietnamese Backend Engineers utilize the 'DataLoader' pattern. It batches and caches all the disparate requests into a single, highly optimized SQL query, mathematically preventing database exhaustion.
 
-### (Scenario: CISO securing data streams) How do you secure a unified GraphQL endpoint against malicious scraping?
+### [Scenario: CISO securing data streams] How do you secure a unified GraphQL endpoint against malicious scraping?
 A single, powerful endpoint is a target. Governed by Amsterdam, we implement strict Query Depth Limiting (preventing attackers from requesting infinitely nested data) and Token-Bucket Rate Limiting at the API Gateway level. Furthermore, field-level Role-Based Access Control (RBAC) ensures users only see data they are cryptographically authorized to view.
 
-### (Scenario: IT Director merging departments) How does Apollo Federation help unify legacy and new software?
+### [Scenario: IT Director merging departments] How does Apollo Federation help unify legacy and new software?
 Federation allows us to keep your legacy monolithic API running while we build new, agile microservices alongside it. We use a single Apollo Gateway to "stitch" the old REST endpoints and the new GraphQL services into one unified graph. Your front-end applications only talk to the Gateway, completely masking the complexity of the underlying legacy migration.
-
-### (Scenario: Enterprise Architect planning long-term) How do you stop today's clean API from becoming tomorrow's integration nightmare?
-We enforce a strict versioning discipline: additive changes ship freely, deprecated fields get a 90-day sunset window with both old and new fields resolving correctly, and genuinely breaking changes require a new API namespace. We also run consumer-driven contract testing (Pact) as a CI/CD gate, so a schema change that would break a downstream consumer is blocked in the pull request, not discovered in production.
 
 <script type="application/ld+json">
 {
@@ -137,7 +133,7 @@ We enforce a strict versioning discipline: additive changes ship freely, depreca
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: Enterprise Architect struggling with integration) Why is 'API-First' design critical for enterprise software?",
+      "name": "[Scenario: Enterprise Architect struggling with integration] Why is 'API-First' design critical for enterprise software?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you build the UI first, the backend logic becomes heavily coupled to specific screens, making it impossible for other systems to consume the data. 'API-First' means we design the API contract (OpenAPI) before writing any code. The UI is just one of many 'consumers' of that API, ensuring your new ERP, mobile app, or third-party partners can integrate flawlessly."
@@ -145,7 +141,7 @@ We enforce a strict versioning discipline: additive changes ship freely, depreca
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO optimizing network payloads) What is the fundamental difference between REST and GraphQL?",
+      "name": "[Scenario: CTO optimizing network payloads] What is the fundamental difference between REST and GraphQL?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "REST is rigid. If an endpoint returns 50 fields of user data, the client downloads all 50 fields, even if it only needs the 'email' field (Over-fetching). This destroys network performance on mobile devices. GraphQL allows the client to explicitly request *only* the 'email' field. The server processes exactly what is requested, drastically reducing payload size and latency."
@@ -153,7 +149,7 @@ We enforce a strict versioning discipline: additive changes ship freely, depreca
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Engineer auditing performance) How do your Pods solve the GraphQL 'N+1 Query' problem?",
+      "name": "[Scenario: Lead Backend Engineer auditing performance] How do your Pods solve the GraphQL 'N+1 Query' problem?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "GraphQL's flexibility can accidentally trigger a database query for every single nested item in a list (the N+1 problem), crashing the database. Our Vietnamese Backend Engineers utilize the 'DataLoader' pattern. It batches and caches all the disparate requests into a single, highly optimized SQL query, mathematically preventing database exhaustion."
@@ -161,7 +157,7 @@ We enforce a strict versioning discipline: additive changes ship freely, depreca
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO securing data streams) How do you secure a unified GraphQL endpoint against malicious scraping?",
+      "name": "[Scenario: CISO securing data streams] How do you secure a unified GraphQL endpoint against malicious scraping?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A single, powerful endpoint is a target. Governed by Amsterdam, we implement strict Query Depth Limiting (preventing attackers from requesting infinitely nested data) and Token-Bucket Rate Limiting at the API Gateway level. Furthermore, field-level Role-Based Access Control (RBAC) ensures users only see data they are cryptographically authorized to view."
@@ -169,18 +165,10 @@ We enforce a strict versioning discipline: additive changes ship freely, depreca
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director merging departments) How does Apollo Federation help unify legacy and new software?",
+      "name": "[Scenario: IT Director merging departments] How does Apollo Federation help unify legacy and new software?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Federation allows us to keep your legacy monolithic API running while we build new, agile microservices alongside it. We use a single Apollo Gateway to \"stitch\" the old REST endpoints and the new GraphQL services into one unified graph. Your front-end applications only talk to the Gateway, completely masking the complexity of the underlying legacy migration."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: Enterprise Architect planning long-term) How do you stop today's clean API from becoming tomorrow's integration nightmare?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We enforce a strict versioning discipline: additive changes ship freely, deprecated fields get a 90-day sunset window with both old and new fields resolving correctly, and genuinely breaking changes require a new API namespace. We also run consumer-driven contract testing (Pact) as a CI/CD gate, so a schema change that would break a downstream consumer is blocked in the pull request, not discovered in production."
       }
     }
   ]

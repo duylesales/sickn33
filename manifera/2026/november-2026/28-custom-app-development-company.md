@@ -43,7 +43,7 @@ A true [custom software development](https://www.manifera.com/services/custom-so
 ### API Gateways and Zero-Downtime Decoupling
 Elite architects reject the "Lift and Shift" in favor of the **Strangler Fig Pattern**. Instead of rewriting the massive application all at once (which takes years and guarantees failure), we place a smart API Gateway in front of your legacy monolith. 
 
-The offshore engineering Pod then begins rewriting specific, high-value domains (e.g., the Payment Processing module) into a modern, decoupled microservice (using Node.js or Go) deployed via Kubernetes. Once the new microservice is tested and verified, the API Gateway silently routes all payment traffic to the new microservice, "strangling" that piece of functionality away from the old monolith. This process is repeated systematically. The business experiences absolutely zero downtime, while the legacy technical debt is surgically removed piece by piece.
+The offshore engineering Pod then begins rewriting specific, high-value domains [e.g., the Payment Processing module] into a modern, decoupled microservice (using Node.js or Go) deployed via Kubernetes. Once the new microservice is tested and verified, the API Gateway silently routes all payment traffic to the new microservice, "strangling" that piece of functionality away from the old monolith. This process is repeated systematically. The business experiences absolutely zero downtime, while the legacy technical debt is surgically removed piece by piece.
 
 ## The Hybrid Hub: Engineering Surgical Modernization
 
@@ -103,25 +103,21 @@ Stop paying premium cloud prices to host legacy technical debt. If you are an En
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: Enterprise Architect fearing downtime) What exactly is the 'Strangler Fig' pattern?
+## FAQs
+### [Scenario: Enterprise Architect fearing downtime] What exactly is the 'Strangler Fig' pattern?
 Named after a vine that slowly envelops and replaces a host tree, it is a risk-mitigation strategy for software rewrites. Instead of turning off the old system and hoping the new one works (the "Big Bang" approach), we put a router in front of both. We build one small new feature, route traffic to it, and leave the rest of the legacy app alone. We repeat this safely until the old app is completely replaced.
 
-### (Scenario: CTO reviewing AWS bills) Why did our AWS bill explode after our last cloud migration?
+### [Scenario: CTO reviewing AWS bills] Why did our AWS bill explode after our last cloud migration?
 Because the previous agency performed a "Lift and Shift." They put a monolithic architecture into a cloud environment. Monoliths cannot scale efficiently; they require massive, expensive server instances (Vertical Scaling). True cloud cost-efficiency is achieved by breaking the app into microservices that can scale independently and cheaply on demand (Horizontal Scaling).
 
-### (Scenario: Lead Developer managing APIs) How does an API Gateway facilitate the Strangler Pattern?
+### [Scenario: Lead Developer managing APIs] How does an API Gateway facilitate the Strangler Pattern?
 The API Gateway (like Kong or AWS API Gateway) acts as a traffic cop. When a user requests data, the Gateway checks its routing table. If the feature hasn't been modernized yet, it sends the request to the old monolith. If our Pod just finished rewriting that feature, the Gateway instantly sends the request to the new microservice. The end-user has no idea they are traversing two different architectures.
 
-### (Scenario: VP of Engineering worried about data) How do you handle database migration without losing data?
+### [Scenario: VP of Engineering worried about data] How do you handle database migration without losing data?
 Data migration is the hardest part of modernization. We use patterns like 'Change Data Capture' (CDC) via Kafka or Debezium. We keep the legacy database running as the source of truth, but every time a row is updated, CDC instantly streams that change to the new microservice's database. This keeps both systems perfectly in sync until we are ready to sever the legacy connection.
 
-### (Scenario: CEO demanding ROI) Why not just rewrite the whole application from scratch?
+### [Scenario: CEO demanding ROI] Why not just rewrite the whole application from scratch?
 A complete rewrite from scratch is one of the riskiest maneuvers in enterprise software; McKinsey and Oxford's joint research on more than 5,400 IT projects found large IT initiatives run 45% over budget on average, deliver 56% less value than predicted, and that 17% become "black swan" failures severe enough to threaten the company itself. While you are rewriting, your competitors are adding new features to the market. The Strangler Fig pattern allows us to modernize your platform incrementally, delivering new business value every month while safely retiring technical debt.
-
-### (Scenario: Board member asking about worst-case risk) What actually happens when a "Big Bang" migration fails in the real world?
-Queensland Health's payroll system replacement is one of the most-cited public examples: a contract that began at roughly AU$6.2 million ultimately cost the Queensland government an estimated AU$1.25 billion to stabilize after a single, all-at-once go-live went wrong, according to the state's Commission of Inquiry. The failure wasn't a bad idea executed well - it was a sound business need executed through a cutover strategy with no incremental fallback. That is the exact failure mode the Strangler Fig pattern is designed to make structurally impossible, because there is never a single cutover moment where the whole system's fate is decided at once.
 
 <script type="application/ld+json">
 {
@@ -130,7 +126,7 @@ Queensland Health's payroll system replacement is one of the most-cited public e
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: Enterprise Architect fearing downtime) What exactly is the 'Strangler Fig' pattern?",
+      "name": "[Scenario: Enterprise Architect fearing downtime] What exactly is the 'Strangler Fig' pattern?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Named after a vine that slowly envelops and replaces a host tree, it is a risk-mitigation strategy for software rewrites. Instead of turning off the old system and hoping the new one works (the \"Big Bang\" approach), we put a router in front of both. We build one small new feature, route traffic to it, and leave the rest of the legacy app alone. We repeat this safely until the old app is completely replaced."
@@ -138,7 +134,7 @@ Queensland Health's payroll system replacement is one of the most-cited public e
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO reviewing AWS bills) Why did our AWS bill explode after our last cloud migration?",
+      "name": "[Scenario: CTO reviewing AWS bills] Why did our AWS bill explode after our last cloud migration?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because the previous agency performed a \"Lift and Shift.\" They put a monolithic architecture into a cloud environment. Monoliths cannot scale efficiently; they require massive, expensive server instances (Vertical Scaling). True cloud cost-efficiency is achieved by breaking the app into microservices that can scale independently and cheaply on demand (Horizontal Scaling)."
@@ -146,7 +142,7 @@ Queensland Health's payroll system replacement is one of the most-cited public e
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer managing APIs) How does an API Gateway facilitate the Strangler Pattern?",
+      "name": "[Scenario: Lead Developer managing APIs] How does an API Gateway facilitate the Strangler Pattern?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The API Gateway (like Kong or AWS API Gateway) acts as a traffic cop. When a user requests data, the Gateway checks its routing table. If the feature hasn't been modernized yet, it sends the request to the old monolith. If our Pod just finished rewriting that feature, the Gateway instantly sends the request to the new microservice. The end-user has no idea they are traversing two different architectures."
@@ -154,7 +150,7 @@ Queensland Health's payroll system replacement is one of the most-cited public e
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering worried about data) How do you handle database migration without losing data?",
+      "name": "[Scenario: VP of Engineering worried about data] How do you handle database migration without losing data?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Data migration is the hardest part of modernization. We use patterns like 'Change Data Capture' (CDC) via Kafka or Debezium. We keep the legacy database running as the source of truth, but every time a row is updated, CDC instantly streams that change to the new microservice's database. This keeps both systems perfectly in sync until we are ready to sever the legacy connection."
@@ -162,18 +158,10 @@ Queensland Health's payroll system replacement is one of the most-cited public e
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CEO demanding ROI) Why not just rewrite the whole application from scratch?",
+      "name": "[Scenario: CEO demanding ROI] Why not just rewrite the whole application from scratch?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A complete rewrite from scratch is one of the riskiest maneuvers in enterprise software; McKinsey and Oxford's joint research on more than 5,400 IT projects found large IT initiatives run 45% over budget on average, deliver 56% less value than predicted, and that 17% become \"black swan\" failures severe enough to threaten the company itself. While you are rewriting, your competitors are adding new features to the market. The Strangler Fig pattern allows us to modernize your platform incrementally, delivering new business value every month while safely retiring technical debt."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: Board member asking about worst-case risk) What actually happens when a \"Big Bang\" migration fails in the real world?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Queensland Health's payroll system replacement is one of the most-cited public examples: a contract that began at roughly AU$6.2 million ultimately cost the Queensland government an estimated AU$1.25 billion to stabilize after a single, all-at-once go-live went wrong, according to the state's Commission of Inquiry. The failure wasn't a bad idea executed well - it was a sound business need executed through a cutover strategy with no incremental fallback. That is the exact failure mode the Strangler Fig pattern is designed to make structurally impossible, because there is never a single cutover moment where the whole system's fate is decided at once."
       }
     }
   ]
