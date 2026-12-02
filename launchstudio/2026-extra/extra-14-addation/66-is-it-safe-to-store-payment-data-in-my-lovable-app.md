@@ -174,7 +174,7 @@ LaunchStudio removed the custom form and table, securely deleted the stored data
 
 **Cost & Timeline:** €1,700 (Launch Ready package: removal of card storage, secure deletion, key rotation, hosted checkout, webhooks and log scrubbing) - completed in 4 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I store credit card numbers in Supabase?
 

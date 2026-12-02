@@ -179,7 +179,7 @@ LaunchStudio fixed the loose policy, built a versioned `/v1` API with edge funct
 
 **Cost & Timeline:** €4,800 (policy fix, versioned API endpoints, scoped keys, rate limits, usage logs, webhooks and documentation) - completed in 13 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can my customers use the Supabase API directly?
 

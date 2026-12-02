@@ -1,6 +1,5 @@
 ---
 Title: "How Much Does It Cost to Run an AI-Built App per Month?"
-Description: "Building with AI is cheap; running the result has its own monthly costs. This breakdown covers builder subscriptions, database, hosting, email, monitoring, payments, AI APIs and support."
 Keywords: monthly cost ai-built app, running costs lovable app, saas hosting costs, supabase vercel monthly cost, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-20",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/how-much-does-it-cost-to-run-an-ai-built-app-per-month/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-much-does-it-cost-to-run-an-ai-built-app-per-month" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase pricing", "url": "https://supabase.com/pricing" },
     { "@type": "CreativeWork", "name": "Supabase: Database performance", "url": "https://supabase.com/docs/guides/platform/performance" },
@@ -42,7 +41,7 @@ Target Persona: AI-Native Founder (Non-Technical)
 
 | Item | What it covers | Notes |
 | --- | --- | --- |
-| AI builder [Lovable, Bolt, v0] | Editing and generating code | Optional once code is on GitHub, but most founders keep it |
+| AI builder (Lovable, Bolt, v0) | Editing and generating code | Optional once code is on GitHub, but most founders keep it |
 | Database and auth | Supabase or similar | Paid plan recommended for production |
 | Hosting | Vercel, Netlify or managed hosting | Often free or low at small scale |
 | Email | Transactional email provider | Free tiers cover small volumes |
@@ -208,9 +207,9 @@ LaunchStudio removed unused projects and subscriptions, compressed and cached im
 > *"I knew what my app earned to the cent. I had no idea what it cost until someone wrote it all down."*
 > - **Jesse Nauta, Founder, Recepturen (Leeuwarden)**
 
-**Cost & Timeline:** €1,600 [cost audit, clean-up, image optimisation, AI routing and caching, quotas and managed hosting migration] - completed in 5 business days, plus €49/month managed hosting.
+**Cost & Timeline:** €1,600 (cost audit, clean-up, image optimisation, AI routing and caching, quotas and managed hosting migration) - completed in 5 business days, plus €49/month managed hosting.
 
-## FAQs
+## Frequently Asked Questions
 
 ### What is the minimum monthly cost to run a production app?
 

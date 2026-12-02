@@ -1,6 +1,5 @@
 ---
 Title: "Sendcloud Shipping Integration for AI-Built Webshops"
-Description: "Dutch webshops built with Lovable or Bolt often handle shipping manually. Learn how to connect your AI-built shop to Sendcloud for labels, PostNL and DHL carriers, tracking emails, returns and service points."
 Keywords: sendcloud integration, shipping labels webshop api, postnl dhl webshop app, lovable webshop shipping, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-29",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/sendcloud-shipping-integration-for-ai-built-webshops/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/sendcloud-shipping-integration-for-ai-built-webshops" },
   "citation": [
     { "@type": "CreativeWork", "name": "Sendcloud API documentation", "url": "https://api.sendcloud.dev/" },
     { "@type": "CreativeWork", "name": "GDPR Article 28: Processor", "url": "https://gdpr-info.eu/art-28-gdpr/" },
@@ -53,7 +52,7 @@ A Dutch webshop built in Lovable can look as good as any Shopify store. Then ord
 
 - **Trigger:** your payment webhook marks an order as paid
 - **Edge function:** creates a parcel in Sendcloud with address, weight and order reference, using API keys stored as secrets
-- **Webhook from Sendcloud:** status updates [label created, in transit, delivered] update the order in your database
+- **Webhook from Sendcloud:** status updates (label created, in transit, delivered) update the order in your database
 - **Customer notifications:** tracking emails from your app or Sendcloud's branded notifications
 - **Admin screen:** orders ready to ship, with a link to print labels
 
@@ -183,9 +182,9 @@ LaunchStudio connected the shop to Sendcloud: paid orders created parcels automa
 > *"I started a candle business, not a data entry business. December almost turned it into one."*
 > - **Joyce Lambregts, Founder, Kaarsenhuisje (Tilburg)**
 
-**Cost & Timeline:** €2,050 [Sendcloud integration, shipping rules, service points, postcode lookup, tracking sync and returns] - completed in 6 business days.
+**Cost & Timeline:** €2,050 (Sendcloud integration, shipping rules, service points, postcode lookup, tracking sync and returns) - completed in 6 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I connect Sendcloud to a webshop built with Lovable?
 
