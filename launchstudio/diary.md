@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 70 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/70-how-do-i-offer-an-api-to-my-saas-customers.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/70-how-do-i-offer-an-api-to-my-saas-customers.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/70-how-do-i-offer-an-api-to-my-saas-customers-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/70-how-do-i-offer-an-api-to-my-saas-customers-dutch.md)
+  - **Tiêu đề EN**: *How Do I Offer an API to My SaaS Customers?*
+  - **Tiêu đề NL**: *Hoe Bied Ik een API Aan aan Mijn SaaS-Klanten?*
+  - **Slug Full Title EN / NL**: `how-do-i-offer-an-api-to-my-saas-customers` / `hoe-bied-ik-een-api-aan-aan-mijn-saas-klanten`
+  - **Yoast SEO Focus Keyphrase**: EN: `saas api for customers` / NL: `saas api voor klanten` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2456`).
+    - **Đăng tải bản EN (Post ID: 2457)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2456`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2458)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2456`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 70 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/how-do-i-offer-an-api-to-my-saas-customers/](https://launchstudio.eu/how-do-i-offer-an-api-to-my-saas-customers/) (Post ID: `2457`)
+    - NL: [https://launchstudio.eu/hoe-bied-ik-een-api-aan-aan-mijn-saas-klanten/](https://launchstudio.eu/hoe-bied-ik-een-api-aan-aan-mijn-saas-klanten/) (Post ID: `2458`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 66 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app-dutch.md)
