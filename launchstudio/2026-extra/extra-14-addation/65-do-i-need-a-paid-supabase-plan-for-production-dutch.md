@@ -191,7 +191,7 @@ LaunchStudio zette het project over naar een betaald abonnement, richtte een sta
 
 **Kosten & Doorlooptijd:** €900 (Launch Ready-pakket: overstap van abonnement, staging, back-ups en PITR, monitoring en kostenoverzicht) - afgerond in 3 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik een productieapp draaien op het gratis abonnement van Supabase?
 

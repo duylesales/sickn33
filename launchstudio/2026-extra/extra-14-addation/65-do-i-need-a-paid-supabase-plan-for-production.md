@@ -191,7 +191,7 @@ LaunchStudio moved the project to a paid plan, set up a staging project, enabled
 
 **Cost & Timeline:** €900 (Launch Ready package: plan upgrade, staging, backups and PITR, monitoring and cost overview) - completed in 3 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can I run a production app on Supabase's free plan?
 
