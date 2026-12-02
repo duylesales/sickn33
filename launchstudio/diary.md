@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 02
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 66 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/66-is-it-safe-to-store-payment-data-in-my-lovable-app-dutch.md)
+  - **Tiêu đề EN**: *Is It Safe to Store Payment Data in My Lovable App?*
+  - **Tiêu đề NL**: *Is het Veilig om Betaalgegevens op te Slaan in Mijn Lovable-App?*
+  - **Slug Full Title EN / NL**: `is-it-safe-to-store-payment-data-in-my-lovable-app` / `is-het-veilig-om-betaalgegevens-op-te-slaan-in-mijn-lovable-app`
+  - **Yoast SEO Focus Keyphrase**: EN: `store card data app` / NL: `kaartgegevens opslaan app` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2453`).
+    - **Đăng tải bản EN (Post ID: 2454)**: Trạng thái `publish`, danh mục `[2, 34]` (*Payment*, *Security*), banner ID `2453`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2455)**: Trạng thái `publish`, danh mục `[51, 45]` (*Betaling*, *Beveiliging*), kế thừa banner ID `2453`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 66 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/is-it-safe-to-store-payment-data-in-my-lovable-app/](https://launchstudio.eu/is-it-safe-to-store-payment-data-in-my-lovable-app/) (Post ID: `2454`)
+    - NL: [https://launchstudio.eu/is-het-veilig-om-betaalgegevens-op-te-slaan-in-mijn-lovable-app/](https://launchstudio.eu/is-het-veilig-om-betaalgegevens-op-te-slaan-in-mijn-lovable-app/) (Post ID: `2455`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 65 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/65-do-i-need-a-paid-supabase-plan-for-production.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/65-do-i-need-a-paid-supabase-plan-for-production.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/65-do-i-need-a-paid-supabase-plan-for-production-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/65-do-i-need-a-paid-supabase-plan-for-production-dutch.md)
