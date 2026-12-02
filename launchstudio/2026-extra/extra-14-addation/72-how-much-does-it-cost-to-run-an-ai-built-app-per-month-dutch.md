@@ -1,5 +1,6 @@
 ---
 Titel: "Hoeveel Kost het om een AI-Gebouwde App per Maand te Draaien?"
+Beschrijving: "Bouwen met AI is goedkoop; het resultaat draaien heeft eigen maandkosten. Dit overzicht behandelt builders, database, hosting, e-mail, monitoring, betalingen, AI-API's en support."
 Trefwoorden: maandkosten ai-gebouwde app, lopende kosten lovable-app, hostingkosten saas, maandkosten supabase vercel, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-20",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-much-does-it-cost-to-run-an-ai-built-app-per-month" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/hoeveel-kost-het-om-een-ai-gebouwde-app-per-maand-te-draaien/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase pricing", "url": "https://supabase.com/pricing" },
     { "@type": "CreativeWork", "name": "Supabase: Database performance", "url": "https://supabase.com/docs/guides/platform/performance" },
@@ -41,7 +42,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
 
 | Post | Wat het dekt | Opmerkingen |
 | --- | --- | --- |
-| AI-builder (Lovable, Bolt, v0) | Code bewerken en genereren | Optioneel zodra de code op GitHub staat, maar de meeste oprichters houden het |
+| AI-builder [Lovable, Bolt, v0] | Code bewerken en genereren | Optioneel zodra de code op GitHub staat, maar de meeste oprichters houden het |
 | Database en authenticatie | Supabase of vergelijkbaar | Betaald abonnement aanbevolen voor productie |
 | Hosting | Vercel, Netlify of beheerde hosting | Bij kleine schaal vaak gratis of goedkoop |
 | E-mail | Provider voor transactionele e-mail | Gratis niveaus dekken kleine volumes |
@@ -207,9 +208,9 @@ LaunchStudio verwijderde ongebruikte projecten en abonnementen, comprimeerde en 
 > *"Ik wist tot op de cent wat mijn app opbracht. Ik had geen idee wat hij kostte, tot iemand het allemaal opschreef."*
 > - **Jesse Nauta, Oprichter, Recepturen (Leeuwarden)**
 
-**Kosten & Doorlooptijd:** €1.600 (kostenaudit, opruimen, optimalisatie van afbeeldingen, routering en caching van AI, quota en migratie naar beheerde hosting) - afgerond in 5 werkdagen, plus €49/maand voor beheerde hosting.
+**Kosten & Doorlooptijd:** €1.600 [kostenaudit, opruimen, optimalisatie van afbeeldingen, routering en caching van AI, quota en migratie naar beheerde hosting] - afgerond in 5 werkdagen, plus €49/maand voor beheerde hosting.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat zijn de minimale maandkosten om een productieapp te draaien?
 
