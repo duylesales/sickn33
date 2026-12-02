@@ -179,7 +179,7 @@ LaunchStudio herstelde de te ruime policy, bouwde een API met versie `/v1` in ed
 
 **Kosten & Doorlooptijd:** €4.800 (herstel van de policy, API-endpoints met versiebeheer, sleutels met scopes, rate limits, logs van gebruik, webhooks en documentatie) - afgerond in 13 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kunnen mijn klanten de Supabase-API direct gebruiken?
 
