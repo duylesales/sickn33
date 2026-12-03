@@ -43,7 +43,7 @@ Bolt.new en v0 zijn allebei tools die van een prompt een app maken, en beide kun
 | Aspect | Bolt.new | v0 |
 | --- | --- | --- |
 | Herkomst | StackBlitz, WebContainers in de browser | Vercel |
-| Standaardtechnologie | Flexibel (Vite + React gangbaar, andere mogelijk) | Next.js met React, Tailwind, shadcn/ui |
+| Standaardtechnologie | Flexibel [Vite + React gangbaar, andere mogelijk] | Next.js met React, Tailwind, shadcn/ui |
 | Kwaliteit van de interface | Goed | Zeer sterk, gericht op een designsysteem |
 | Serverrendering voor SEO | Afhankelijk van het gekozen framework | Ingebouwd via Next.js |
 | Deployment | Integratie met Netlify, export naar elke host | Vercel, vanzelfsprekend |
@@ -66,7 +66,7 @@ Bolt.new en v0 zijn allebei tools die van een prompt een app maken, en beide kun
 
 ## Productiewerk dat U Mag Verwachten
 
-**Bolt:** problemen bij het deployen door verschillen met WebContainers (omgevingsvariabelen, imports die gevoelig zijn voor hoofdletters, routing), soms nepgegevens vervangen door een echte backend, en geheimen naar de server verplaatsen. Zie [waarom Bolt-apps breken na het deployen](https://launchstudio.eu/nl/blog/why-does-my-bolt-app-break-after-deploy).
+**Bolt:** problemen bij het deployen door verschillen met WebContainers [omgevingsvariabelen, imports die gevoelig zijn voor hoofdletters, routing], soms nepgegevens vervangen door een echte backend, en geheimen naar de server verplaatsen. Zie [waarom Bolt-apps breken na het deployen](https://launchstudio.eu/nl/blog/why-does-my-bolt-app-break-after-deploy).
 
 **v0:** een echt schema ontwerpen, authenticatie met rollen, autorisatie in elke server action, en omgevingsvariabelen per Vercel-omgeving. Zie onze [gids om v0 naar productie te brengen](https://launchstudio.eu/nl/blog/v0-app-to-production-backend-auth-and-deployment).
 
@@ -183,9 +183,9 @@ Engineers losten de problemen met deployen van de Bolt-app op Netlify op, voegde
 > *"Bolt was juist voor de app en v0 was juist voor de content. Eén van de twee kiezen had me óf het product óf het verkeer gekost."*
 > - **Joris Spaan, Oprichter, Pandbeheer (Haarlem)**
 
-**Kosten & Doorlooptijd:** €4.900 (oplossingen voor het deployen van Bolt, RLS, abonnementen via Mollie, deployment van de v0-site met SEO-inrichting en integratie) - afgerond in 13 werkdagen.
+**Kosten & Doorlooptijd:** €4.900 [oplossingen voor het deployen van Bolt, RLS, abonnementen via Mollie, deployment van de v0-site met SEO-inrichting en integratie] - afgerond in 13 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is v0 of Bolt beter voor SEO?
 

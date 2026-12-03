@@ -43,7 +43,7 @@ Bolt.new and v0 are both prompt-to-app tools, and both can produce a credible Sa
 | Aspect | Bolt.new | v0 |
 | --- | --- | --- |
 | Origin | StackBlitz, browser-based WebContainers | Vercel |
-| Default stack | Flexible (Vite + React common, others possible) | Next.js with React, Tailwind, shadcn/ui |
+| Default stack | Flexible [Vite + React common, others possible] | Next.js with React, Tailwind, shadcn/ui |
 | Interface quality | Good | Very strong, design-system oriented |
 | Server-side rendering for SEO | Depends on framework chosen | Native with Next.js |
 | Deployment | Netlify integration, export to any host | Vercel, natively |
@@ -66,7 +66,7 @@ Bolt.new and v0 are both prompt-to-app tools, and both can produce a credible Sa
 
 ## Production Work You Should Expect
 
-**Bolt:** deployment issues from WebContainer differences (environment variables, case-sensitive imports, routing), sometimes replacing mock data with a real backend, and moving secrets server-side. See [why Bolt apps break after deploy](https://launchstudio.eu/en/blog/why-does-my-bolt-app-break-after-deploy).
+**Bolt:** deployment issues from WebContainer differences [environment variables, case-sensitive imports, routing], sometimes replacing mock data with a real backend, and moving secrets server-side. See [why Bolt apps break after deploy](https://launchstudio.eu/en/blog/why-does-my-bolt-app-break-after-deploy).
 
 **v0:** designing a real schema, authentication with roles, authorisation in every server action, and environment variables per Vercel environment. See our [v0 production guide](https://launchstudio.eu/en/blog/v0-app-to-production-backend-auth-and-deployment).
 
@@ -183,9 +183,9 @@ Engineers fixed the Bolt app's deployment issues on Netlify, added Row Level Sec
 > *"Bolt was right for the app and v0 was right for the content. Choosing just one would have cost me either the product or the traffic."*
 > - **Joris Spaan, Founder, Pandbeheer (Haarlem)**
 
-**Cost & Timeline:** €4,900 (Bolt deployment fixes, RLS, Mollie subscriptions, v0 site deployment with SEO setup and integration) - completed in 13 business days.
+**Cost & Timeline:** €4,900 [Bolt deployment fixes, RLS, Mollie subscriptions, v0 site deployment with SEO setup and integration] - completed in 13 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is v0 or Bolt better for SEO?
 
