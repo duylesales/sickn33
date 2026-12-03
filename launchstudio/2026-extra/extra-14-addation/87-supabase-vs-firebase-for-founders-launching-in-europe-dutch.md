@@ -1,5 +1,6 @@
 ---
 Titel: "Supabase vs Firebase voor Oprichters die in Europa Lanceren"
+Beschrijving: "Supabase en Firebase zijn de twee meest gebruikte backends voor AI-gebouwde apps. Vergelijk datamodel, RLS vs Security Rules, EU-regio's, AVG-documentatie, prijzen en overdraagbaarheid."
 Trefwoorden: supabase vs firebase europa, firebase avg, supabase eu-regio, backend voor ai-gebouwde app, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: Technische Solo-Oprichter / Indie Hacker
@@ -17,7 +18,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-04",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/supabase-vs-firebase-for-founders-launching-in-europe" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/supabase-vs-firebase-voor-oprichters-die-in-europa-lanceren/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase documentation", "url": "https://supabase.com/docs" },
     { "@type": "CreativeWork", "name": "Firebase documentation", "url": "https://firebase.google.com/docs" },
@@ -43,7 +44,7 @@ De meeste AI-gebouwde apps draaien op een van twee backends: Supabase, waar Lova
 
 | Aspect | Supabase | Firebase |
 | --- | --- | --- |
-| Database | PostgreSQL (relationeel, SQL) | Firestore (NoSQL op basis van documenten) en Realtime Database |
+| Database | PostgreSQL [relationeel, SQL] | Firestore (NoSQL op basis van documenten) en Realtime Database |
 | Toegangsregels | Row Level Security-policies in SQL | Firebase Security Rules |
 | Authenticatie | Supabase Auth | Firebase Authentication |
 | Servercode | Edge functions, databasefuncties | Cloud Functions |
@@ -156,9 +157,9 @@ LaunchStudio herstelde eerst de Security Rules, zodat leden alleen hun eigen bet
 > *"Firebase was perfect voor de live onderdelen van mijn app. Mijn penningmeesters hadden een database nodig die kon optellen."*
 > - **Mark Peeters, Oprichter, Clubbeheer (Hasselt)**
 
-**Kosten & Doorlooptijd:** €4.300 (herstel van Security Rules, rapportagedatabase in Supabase, nachtelijke synchronisatie, dashboard voor penningmeesters en monitoring) - afgerond in 12 werkdagen.
+**Kosten & Doorlooptijd:** €4.300 [herstel van Security Rules, rapportagedatabase in Supabase, nachtelijke synchronisatie, dashboard voor penningmeesters en monitoring] - afgerond in 12 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is Supabase of Firebase beter voor de AVG?
 
