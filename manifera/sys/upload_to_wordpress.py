@@ -125,13 +125,24 @@ def geotag_image_file(image_path, title, keywords_str, target_city=None):
     lng = DEFAULT_COMPANY_LONGITUDE
     city = DEFAULT_COMPANY_CITY
 
-    search_text = f"{target_city or ''} {title} {keywords_str} {os.path.basename(image_path)}".lower()
-    for c_name, (c_lat, c_lng) in DUTCH_CITIES_COORDS.items():
-        if re.search(r"\b" + re.escape(c_name) + r"\b", search_text):
-            lat = c_lat
-            lng = c_lng
-            city = c_name.title()
-            break
+    if target_city:
+        c_key = target_city.strip().lower()
+        if c_key in DUTCH_CITIES_COORDS:
+            lat, lng = DUTCH_CITIES_COORDS[c_key]
+            city = target_city.strip().title()
+        else:
+            city = target_city.strip()
+    else:
+        search_text = f"{title} {keywords_str} {os.path.basename(image_path)}".lower()
+        for c_name, (c_lat, c_lng) in DUTCH_CITIES_COORDS.items():
+            # Avoid false positives on common English verbs like "goes" unless Netherlands/local context exists
+            if c_name == "goes" and not re.search(r"\b(netherlands|zeeland|dutch|in-goes|for-goes)\b", search_text):
+                continue
+            if re.search(r"\b" + re.escape(c_name) + r"\b", search_text):
+                lat = c_lat
+                lng = c_lng
+                city = c_name.title()
+                break
 
     try:
         img = Image.open(image_path)
