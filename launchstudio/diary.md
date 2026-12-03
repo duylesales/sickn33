@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 03
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 87 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/87-supabase-vs-firebase-for-founders-launching-in-europe.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/87-supabase-vs-firebase-for-founders-launching-in-europe.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/87-supabase-vs-firebase-for-founders-launching-in-europe-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/87-supabase-vs-firebase-for-founders-launching-in-europe-dutch.md)
+  - **Tiêu đề EN**: *Supabase vs Firebase for Founders Launching in Europe*
+  - **Tiêu đề NL**: *Supabase vs Firebase voor Oprichters die in Europa Lanceren*
+  - **Slug Full Title EN / NL**: `supabase-vs-firebase-for-founders-launching-in-europe` / `supabase-vs-firebase-voor-oprichters-die-in-europa-lanceren`
+  - **Yoast SEO Focus Keyphrase**: EN: `supabase vs firebase europe` / NL: `supabase vs firebase europa` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2507`).
+    - **Đăng tải bản EN (Post ID: 2508)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2507`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2509)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2507`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 87 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/supabase-vs-firebase-for-founders-launching-in-europe/](https://launchstudio.eu/supabase-vs-firebase-for-founders-launching-in-europe/) (Post ID: `2508`)
+    - NL: [https://launchstudio.eu/supabase-vs-firebase-voor-oprichters-die-in-europa-lanceren/](https://launchstudio.eu/supabase-vs-firebase-voor-oprichters-die-in-europa-lanceren/) (Post ID: `2509`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 86 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026-dutch.md)
