@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 03
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 90 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/90-launchstudio-vs-doing-production-yourself-with-ai-dutch.md)
+  - **Tiêu đề EN**: *LaunchStudio vs Doing Production Yourself With AI*
+  - **Tiêu đề NL**: *LaunchStudio vs de Productie Zelf Doen met AI*
+  - **Slug Full Title EN / NL**: `launchstudio-vs-doing-production-yourself-with-ai` / `launchstudio-vs-de-productie-zelf-doen-met-ai`
+  - **Yoast SEO Focus Keyphrase**: EN: `diy production ai app` / NL: `productie zelf doen ai-app` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2518`).
+    - **Đăng tải bản EN (Post ID: 2519)**: Trạng thái `publish`, danh mục `[26, 34]` (*Strategy*, *Security*), banner ID `2518`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2520)**: Trạng thái `publish`, danh mục `[43, 45]` (*Strategie*, *Beveiliging*), kế thừa banner ID `2518`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 90 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/launchstudio-vs-doing-production-yourself-with-ai/](https://launchstudio.eu/launchstudio-vs-doing-production-yourself-with-ai/) (Post ID: `2519`)
+    - NL: [https://launchstudio.eu/launchstudio-vs-de-productie-zelf-doen-met-ai/](https://launchstudio.eu/launchstudio-vs-de-productie-zelf-doen-met-ai/) (Post ID: `2520`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 89 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/89-stripe-checkout-vs-payment-links-vs-embedded-payments-dutch.md)
