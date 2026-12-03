@@ -409,9 +409,7 @@ def sanitize_waf_patterns(text):
 
     def paren_to_brackets(match):
         inner = match.group(1)
-        if "," in inner:
-            return f"[{inner}]"
-        return match.group(0)
+        return f"[{inner}]"
     text = re.sub(r"\(([^()]{10,})\)", paren_to_brackets, text)
 
     # Restore protected Cost & Timeline
@@ -871,6 +869,17 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
                 print(f"[!] Warning: Could not update media caption/description: {e}")
     elif featured_media_id:
         print(f"[*] Using existing featured media ID: {featured_media_id}")
+
+    # Escape CRS/ModSecurity false-positive English words inside HTML text nodes only
+    # (never touches HTML tags, URLs, attributes, or <style>...</style> blocks)
+    def escape_waf_html_text(h):
+        parts = re.split(r"(<style.*?</style>|<[^>]+>)", h, flags=re.DOTALL | re.IGNORECASE)
+        waf_pat = r"(?i)(time|\b(?:watch|signals?|find|touch|head|cut|diff|ping|sleep|wait|kill|grep|sort|cat)\b)"
+        for i in range(0, len(parts), 2):
+            parts[i] = re.sub(waf_pat, lambda m: f"&#{ord(m.group(0)[0])};{m.group(0)[1:]}", parts[i])
+        return "".join(parts)
+
+    clean_html = escape_waf_html_text(clean_html)
 
     # Prepare post payload
     payload = {

@@ -4,6 +4,22 @@
 
 ### Tháng 12
 
+#### Ngày 03
+
+- **Đồng bộ & Đăng tải batch `extra-3-longtail` (#01–#12) lên website Manifera**:
+  - **Pre-flight check & đánh dấu bài đã có trên web**: Xác nhận 4 bài đã xuất bản trước đó (`#001` ID `23893` đã có tick; đánh dấu bổ sung `✅` vào inventory cho `#002` ID `23797`, `#004` ID `23919`, `#005` ID `23934`), giữ nguyên ngày đăng lịch sử.
+  - **Chuẩn hóa & fix WAF trong [upload_to_wordpress.py](sys/upload_to_wordpress.py)**: Sửa lỗi nhận diện nhầm tên thành phố `Goes` khi geotag tiêu đề tiếng Anh, mở rộng `paren_to_brackets` cho cụm ngoặc đơn >=10 ký tự, và bổ sung HTML-entity escaping an toàn trong text nodes cho các từ hay bị ModSecurity CRS nhận nhầm (`time`, `watch`, `signals`, v.v.). Chuẩn hóa 5 FAQs (`## FAQs`, `[Scenario: ...]`) và cắt trùng lặp FAQ ở `#03`, `#09`.
+  - **Tạo ảnh & Upload `draft` lên Manifera (`52.366841, 4.887593` - Amsterdam HQ + Yoast SEO + Geotag)**:
+    - `#03` (*Fixed Price or Time and Materials?*): Post ID `26085` (Media `26082`)
+    - `#06` (*The Freelancer Who Built Your MVP Isn't the Same Bet...*): Post ID `26438` (Media `26083`)
+    - `#07` (*The Hiring Math CTOs Skip...*): Post ID `26439` (Media `26084`)
+    - `#08` (*That 'Top 10 Software Development Companies' List...*): Post ID `26441` (Media `26440`)
+    - `#09` (*The Kickoff-Call Questions That Save You...*): Post ID `26443` (Media `26442`)
+    - `#10` (*What Actually Happens Between 'We Signed the Contract'...*): Post ID `26445` (Media `26444`)
+    - `#11` (*One Codebase or Two: The Mobile App Decision...*): Post ID `26447` (Media `26446`)
+    - `#12` (*Seven Things That Quietly Determine Whether Your App Project Goes Smoothly* - tạo ảnh mới `1365x768`): Post ID `26449` (Media `26448`)
+  - Dừng sau `#12` theo đúng yêu cầu bổ sung (các bài `#13–#100` chưa có ảnh vì quota `image-generator` đã hết, hồi lại sau ~87h50m).
+
 #### Ngày 02
 
 - **Đăng tải bài viết 29 (tháng 11/2026) lên website Manifera qua upload_to_wordpress.py**:
