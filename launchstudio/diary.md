@@ -5,6 +5,14 @@
 ### Tháng 12
 #### Ngày 03
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 84 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO**:
+  - **Pre-Flight Check**: Quét trên WordPress qua `wp_list_posts` (slug EN/NL + `search="bolt vs v0"`) xác nhận chưa tồn tại bài viết trùng lặp trước khi đăng.
+  - **Geotagging & Upload Media**: Nhúng tọa độ Amsterdam HQ (`52.366841`, `4.887593`), Title, Description và Keywords vào file `84-bolt-vs-v0-for-launching-a-saas_pic.png`, push lên GitHub và tải lên WordPress thành công (**Media ID 2539**).
+  - **Chuẩn hóa & Upload**: Chuẩn hóa heading FAQ (`## FAQs`) và 3 cụm ngoặc đơn có dấu phẩy sang `[...]` trong cả hai file markdown EN & NL, compile HTML chuẩn `.article-case` và `.faq-accordion` 5 câu hỏi (`<h3>FAQs</h3>`, không em-dash, không `<script>`), xuất bản với full-title slugs:
+    - **EN Post ID 2540**: *Bolt vs v0 for Launching a SaaS* (`https://launchstudio.eu/en/bolt-vs-v0-for-launching-a-saas/`, Categories `[26, 4]` Strategy & Technical, Language `en`, Yoast Focus KW `"bolt vs v0"` + Meta Description).
+    - **NL Post ID 2541**: *Bolt vs v0 voor het Lanceren van een SaaS* (`https://launchstudio.eu/bolt-vs-v0-voor-het-lanceren-van-een-saas/`, Categories `[43, 41]` Strategie & Technisch, Language `nl`, Yoast Focus KW `"bolt vs v0"` + Meta Description).
+  - **Kiểm tra & Nhật ký**: Đánh dấu ✅ vào dòng 84 trong `extra_content_inventory.md`, kiểm tra live HTTP 200 cho cả hai URL EN & NL, gửi hướng dẫn liên kết Polylang cho người dùng.
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 92 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/92-vercel-and-supabase-vs-aws-for-an-early-saas-dutch.md)
