@@ -82,25 +82,25 @@ Running this check during discovery, before architecture is committed to, costs 
 
 Map your app's actual feature list against real performance and platform-feature requirements before defaulting to either approach, feature by feature rather than as a single blanket decision for the whole app - and stay open to a hybrid, where the 90% of your app that doesn't need native performance stays cross-platform, and the 10% that does gets a native module. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) to assess which fits your specific roadmap.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: founder unsure which approach fits a standard consumer app) Is cross-platform good enough for most consumer apps in 2026?
+### [Scenario: founder unsure which approach fits a standard consumer app] Is cross-platform good enough for most consumer apps in 2026?
 
 Yes, for the large majority of consumer and B2B SaaS companion apps - booking, dashboards, content, e-commerce - cross-platform frameworks handle the required feature set well, without the performance limitations that matter mainly for AR, heavy animation, or sensor-intensive apps.
 
-### (Scenario: founder worried about locking into the wrong choice) Can I switch from cross-platform to native later if I need to?
+### [Scenario: founder worried about locking into the wrong choice] Can I switch from cross-platform to native later if I need to?
 
 Yes, and a hybrid approach - keeping most of the app cross-platform while rebuilding specific performance-critical modules as native - is often more practical than a full rewrite, as long as the app's architecture was built with reasonably clean separation between modules.
 
-### (Scenario: founder trying to estimate cost difference upfront) How much more expensive is native development compared to cross-platform?
+### [Scenario: founder trying to estimate cost difference upfront] How much more expensive is native development compared to cross-platform?
 
 Roughly 40-60% more engineering time for an equivalent feature set, primarily because native requires building and maintaining two separate codebases instead of one shared one.
 
-### (Scenario: founder building an app with future AR or hardware features in mind) If I might add AR features later, should I build native from the start?
+### [Scenario: founder building an app with future AR or hardware features in mind] If I might add AR features later, should I build native from the start?
 
 Not necessarily - you can start cross-platform for the core app and add a native module specifically for the AR feature when it's actually needed, rather than paying the native cost premium for the entire app upfront.
 
-### (Scenario: founder evaluating a cross-platform proposal) What's the biggest risk of choosing cross-platform incorrectly?
+### [Scenario: founder evaluating a cross-platform proposal] What's the biggest risk of choosing cross-platform incorrectly?
 
 Discovering a genuine performance ceiling - like the frame-rate issue in the case study - after significant development investment, which is why assessing performance-critical features during discovery, before committing to a stack, matters so much.
 
@@ -109,11 +109,11 @@ Discovering a genuine performance ceiling - like the frame-rate issue in the cas
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: founder unsure which approach fits a standard consumer app) Is cross-platform good enough for most consumer apps in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for the large majority of consumer and B2B SaaS companion apps, cross-platform frameworks handle the required feature set well without the performance limitations that matter mainly for AR or sensor-intensive apps." } },
-    { "@type": "Question", "name": "(Scenario: founder worried about locking into the wrong choice) Can I switch from cross-platform to native later if I need to?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a hybrid approach - keeping most of the app cross-platform while rebuilding specific performance-critical modules as native - is often more practical than a full rewrite." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to estimate cost difference upfront) How much more expensive is native development compared to cross-platform?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly 40-60% more engineering time for an equivalent feature set, primarily because native requires building and maintaining two separate codebases." } },
-    { "@type": "Question", "name": "(Scenario: founder building an app with future AR or hardware features in mind) If I might add AR features later, should I build native from the start?", "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily - start cross-platform for the core app and add a native module for the specific AR feature when it's actually needed." } },
-    { "@type": "Question", "name": "(Scenario: founder evaluating a cross-platform proposal) What's the biggest risk of choosing cross-platform incorrectly?", "acceptedAnswer": { "@type": "Answer", "text": "Discovering a genuine performance ceiling after significant development investment, which is why assessing performance-critical features during discovery matters." } }
+    { "@type": "Question", "name": "[Scenario: founder unsure which approach fits a standard consumer app] Is cross-platform good enough for most consumer apps in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for the large majority of consumer and B2B SaaS companion apps, cross-platform frameworks handle the required feature set well without the performance limitations that matter mainly for AR or sensor-intensive apps." } },
+    { "@type": "Question", "name": "[Scenario: founder worried about locking into the wrong choice] Can I switch from cross-platform to native later if I need to?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a hybrid approach - keeping most of the app cross-platform while rebuilding specific performance-critical modules as native - is often more practical than a full rewrite." } },
+    { "@type": "Question", "name": "[Scenario: founder trying to estimate cost difference upfront] How much more expensive is native development compared to cross-platform?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly 40-60% more engineering time for an equivalent feature set, primarily because native requires building and maintaining two separate codebases." } },
+    { "@type": "Question", "name": "[Scenario: founder building an app with future AR or hardware features in mind] If I might add AR features later, should I build native from the start?", "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily - start cross-platform for the core app and add a native module for the specific AR feature when it's actually needed." } },
+    { "@type": "Question", "name": "[Scenario: founder evaluating a cross-platform proposal] What's the biggest risk of choosing cross-platform incorrectly?", "acceptedAnswer": { "@type": "Answer", "text": "Discovering a genuine performance ceiling after significant development investment, which is why assessing performance-critical features during discovery matters." } }
   ]
 }
 </script>

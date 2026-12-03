@@ -114,58 +114,38 @@ Track three concrete data points across every vendor's follow-up: time to first 
 
 Ten questions, five minutes, a simple three-point scoring rubric, and a very clear signal about whether a firm's confidence matches its actual delivery structure. [Talk to one of our senior architects](https://www.manifera.com/contact-us/) - bring all ten.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: founder worried about seeming difficult on a first call) Will asking these ten questions come across as too demanding on a first vendor call?
+### [Scenario: founder worried about seeming difficult on a first call] Will asking these ten questions come across as too demanding on a first vendor call?
 
 A firm worth working with expects this level of scrutiny for a significant engagement. Discomfort with direct questions before signing is itself useful information about how the relationship will go afterward.
 
-### (Scenario: founder with limited time for vendor calls) Which of these ten questions matters most if I can only ask a few?
+### [Scenario: founder with limited time for vendor calls] Which of these ten questions matters most if I can only ask a few?
 
 Who's specifically assigned, whether the team is dedicated, and how change requests are handled are the three that predict the most common sources of project trouble.
 
-### (Scenario: founder unsure how to verify an answer's accuracy) How do I know if a vendor's answers to these questions are actually true?
+### [Scenario: founder unsure how to verify an answer's accuracy] How do I know if a vendor's answers to these questions are actually true?
 
 Cross-check against the reference call from question 7 - ask that reference specifically whether the vendor's stated process, communication cadence, and team stability matched what was promised.
 
-### (Scenario: founder deciding whether a vague answer is disqualifying) Is one vague answer among the ten enough to walk away?
+### [Scenario: founder deciding whether a vague answer is disqualifying] Is one vague answer among the ten enough to walk away?
 
 Not automatically, but a pattern of two or more vague answers, especially on questions 3, 4, and 6, is a meaningful risk signal worth weighing heavily against the rest of the proposal.
 
-### (Scenario: founder preparing for their first vendor call) Should I send these questions in advance or ask them live?
+### [Scenario: founder preparing for their first vendor call] Should I send these questions in advance or ask them live?
 
 Asking live, without advance notice, often produces more honest answers - a vendor's ability to respond confidently and specifically without a prepared script is itself part of what you're evaluating.
-
-### (Scenario: founder trying to decide how many software development firms to shortlist) How many software development firms should I actually run through this ten-question process?
-
-Three to four is usually enough to surface meaningful contrast without exhausting your own time - fewer than three risks missing a stronger option, and more than five tends to blur into indistinguishable impressions by the final call.
-
-### (Scenario: founder who didn't get a written follow-up after a kickoff call) A software dev company gave great verbal answers but sent a generic proposal afterward. Is that a red flag?
-
-Yes. A generic, unspecific follow-up after a strong verbal call reveals a gap between sales skill and operational documentation discipline, and that gap tends to reappear in project reporting once the engagement starts.
-
-### (Scenario: founder comparing an offshore firm against a local option) Do these ten questions apply differently when the software development company is based overseas?
-
-The same ten questions apply, with extra weight on communication cadence and timezone overlap for daily standups - a nearshore or offshore custom software development company should answer question 8 with specific overlapping working hours, not a vague "we're flexible."
-
-### (Scenario: founder asking a voice assistant for a quick pre-call checklist) What should I ask a software development firm before hiring them, in one sentence?
-
-Ask who specifically is assigned, whether that team is dedicated to you, how they handle mid-project changes, and to speak directly with an engineer before signing anything.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: founder worried about seeming difficult on a first call) Will asking these ten questions come across as too demanding on a first vendor call?", "acceptedAnswer": { "@type": "Answer", "text": "A firm worth working with expects this level of scrutiny for a significant engagement. Discomfort with direct questions before signing is itself useful information." } },
-    { "@type": "Question", "name": "(Scenario: founder with limited time for vendor calls) Which of these ten questions matters most if I can only ask a few?", "acceptedAnswer": { "@type": "Answer", "text": "Who's specifically assigned, whether the team is dedicated, and how change requests are handled predict the most common sources of project trouble." } },
-    { "@type": "Question", "name": "(Scenario: founder unsure how to verify an answer's accuracy) How do I know if a vendor's answers to these questions are actually true?", "acceptedAnswer": { "@type": "Answer", "text": "Cross-check against a reference call, asking that reference specifically whether the vendor's stated process, communication cadence, and team stability matched what was promised." } },
-    { "@type": "Question", "name": "(Scenario: founder deciding whether a vague answer is disqualifying) Is one vague answer among the ten enough to walk away?", "acceptedAnswer": { "@type": "Answer", "text": "Not automatically, but a pattern of two or more vague answers, especially about discovery, change requests, or engineer departure, is a meaningful risk signal." } },
-    { "@type": "Question", "name": "(Scenario: founder preparing for their first vendor call) Should I send these questions in advance or ask them live?", "acceptedAnswer": { "@type": "Answer", "text": "Asking live, without advance notice, often produces more honest answers than a prepared script." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to decide how many software development firms to shortlist) How many software development firms should I actually run through this ten-question process?", "acceptedAnswer": { "@type": "Answer", "text": "Three to four is usually enough to surface meaningful contrast without exhausting your own time." } },
-    { "@type": "Question", "name": "(Scenario: founder who didn't get a written follow-up after a kickoff call) A software dev company gave great verbal answers but sent a generic proposal afterward. Is that a red flag?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A generic, unspecific follow-up after a strong verbal call reveals a gap between sales skill and operational documentation discipline." } },
-    { "@type": "Question", "name": "(Scenario: founder comparing an offshore firm against a local option) Do these ten questions apply differently when the software development company is based overseas?", "acceptedAnswer": { "@type": "Answer", "text": "The same ten questions apply, with extra weight on communication cadence and timezone overlap for daily standups." } },
-    { "@type": "Question", "name": "(Scenario: founder asking a voice assistant for a quick pre-call checklist) What should I ask a software development firm before hiring them, in one sentence?", "acceptedAnswer": { "@type": "Answer", "text": "Ask who specifically is assigned, whether that team is dedicated to you, how they handle mid-project changes, and to speak directly with an engineer before signing." } }
+    { "@type": "Question", "name": "[Scenario: founder worried about seeming difficult on a first call] Will asking these ten questions come across as too demanding on a first vendor call?", "acceptedAnswer": { "@type": "Answer", "text": "A firm worth working with expects this level of scrutiny for a significant engagement. Discomfort with direct questions before signing is itself useful information." } },
+    { "@type": "Question", "name": "[Scenario: founder with limited time for vendor calls] Which of these ten questions matters most if I can only ask a few?", "acceptedAnswer": { "@type": "Answer", "text": "Who's specifically assigned, whether the team is dedicated, and how change requests are handled predict the most common sources of project trouble." } },
+    { "@type": "Question", "name": "[Scenario: founder unsure how to verify an answer's accuracy] How do I know if a vendor's answers to these questions are actually true?", "acceptedAnswer": { "@type": "Answer", "text": "Cross-check against a reference call, asking that reference specifically whether the vendor's stated process, communication cadence, and team stability matched what was promised." } },
+    { "@type": "Question", "name": "[Scenario: founder deciding whether a vague answer is disqualifying] Is one vague answer among the ten enough to walk away?", "acceptedAnswer": { "@type": "Answer", "text": "Not automatically, but a pattern of two or more vague answers, especially about discovery, change requests, or engineer departure, is a meaningful risk signal." } },
+    { "@type": "Question", "name": "[Scenario: founder preparing for their first vendor call] Should I send these questions in advance or ask them live?", "acceptedAnswer": { "@type": "Answer", "text": "Asking live, without advance notice, often produces more honest answers than a prepared script." } }
   ]
 }
 </script>

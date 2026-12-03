@@ -84,25 +84,25 @@ Delacroix has since kept the dedicated pod engaged alongside two in-house hires 
 
 Before opening a requisition, run the fully loaded cost and realistic time-to-productivity against a dedicated-team quote for the same scope - the comparison that actually matters rarely looks like the one on the initial hiring plan, and rarely accounts for the matching friction that will slow the in-house search regardless of how well the role is written. [Get a custom team proposal within 48 hours](https://www.manifera.com/contact-us/) to see the real numbers for your specific roadmap.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: CTO building a hiring plan for the next two quarters) Is a dedicated team always cheaper than hiring in-house?
+### [Scenario: CTO building a hiring plan for the next two quarters] Is a dedicated team always cheaper than hiring in-house?
 
 Not always on a pure monthly-rate basis, but frequently cheaper once fully loaded cost, recruitment time, and ramp-up productivity loss are included - the comparison depends heavily on how fast you need output and how competitive your local hiring market is.
 
-### (Scenario: CTO worried about losing engineering culture by outsourcing) Does using a dedicated team mean losing control over engineering culture?
+### [Scenario: CTO worried about losing engineering culture by outsourcing] Does using a dedicated team mean losing control over engineering culture?
 
 Not if the team is integrated into your existing sprint process and code standards, which a well-run dedicated-team engagement does by design. It's a bigger risk with unstructured, low-integration outsourcing arrangements.
 
-### (Scenario: CTO trying to combine both models) Can I use a dedicated team alongside in-house hires?
+### [Scenario: CTO trying to combine both models] Can I use a dedicated team alongside in-house hires?
 
 Yes - many scaling companies keep a small in-house core for product ownership and strategy while using a dedicated team for delivery capacity, which is often the most cost-effective structure of all.
 
-### (Scenario: CTO estimating true in-house hiring costs) What's typically missing from an in-house hiring cost estimate?
+### [Scenario: CTO estimating true in-house hiring costs] What's typically missing from an in-house hiring cost estimate?
 
 Recruitment fees or time, benefits and employer taxes, equipment and office overhead, and the productivity loss during a new hire's ramp-up period are the most commonly omitted costs.
 
-### (Scenario: CTO deciding how fast they need to scale) When does a dedicated team make more sense than in-house hiring?
+### [Scenario: CTO deciding how fast they need to scale] When does a dedicated team make more sense than in-house hiring?
 
 When you need to scale delivery capacity quickly, when local hiring is slow or expensive, or when the work is well-defined enough that deep, permanent product ownership isn't the primary requirement.
 
@@ -111,11 +111,11 @@ When you need to scale delivery capacity quickly, when local hiring is slow or e
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: CTO building a hiring plan for the next two quarters) Is a dedicated team always cheaper than hiring in-house?", "acceptedAnswer": { "@type": "Answer", "text": "Not always on a pure monthly-rate basis, but frequently cheaper once fully loaded cost, recruitment time, and ramp-up productivity loss are included." } },
-    { "@type": "Question", "name": "(Scenario: CTO worried about losing engineering culture by outsourcing) Does using a dedicated team mean losing control over engineering culture?", "acceptedAnswer": { "@type": "Answer", "text": "Not if the team is integrated into your existing sprint process and code standards, which a well-run dedicated-team engagement does by design." } },
-    { "@type": "Question", "name": "(Scenario: CTO trying to combine both models) Can I use a dedicated team alongside in-house hires?", "acceptedAnswer": { "@type": "Answer", "text": "Yes - many scaling companies keep a small in-house core for product ownership while using a dedicated team for delivery capacity." } },
-    { "@type": "Question", "name": "(Scenario: CTO estimating true in-house hiring costs) What's typically missing from an in-house hiring cost estimate?", "acceptedAnswer": { "@type": "Answer", "text": "Recruitment fees or time, benefits and employer taxes, equipment and office overhead, and productivity loss during ramp-up are the most commonly omitted costs." } },
-    { "@type": "Question", "name": "(Scenario: CTO deciding how fast they need to scale) When does a dedicated team make more sense than in-house hiring?", "acceptedAnswer": { "@type": "Answer", "text": "When you need to scale delivery capacity quickly, when local hiring is slow or expensive, or when deep permanent product ownership isn't the primary requirement." } }
+    { "@type": "Question", "name": "[Scenario: CTO building a hiring plan for the next two quarters] Is a dedicated team always cheaper than hiring in-house?", "acceptedAnswer": { "@type": "Answer", "text": "Not always on a pure monthly-rate basis, but frequently cheaper once fully loaded cost, recruitment time, and ramp-up productivity loss are included." } },
+    { "@type": "Question", "name": "[Scenario: CTO worried about losing engineering culture by outsourcing] Does using a dedicated team mean losing control over engineering culture?", "acceptedAnswer": { "@type": "Answer", "text": "Not if the team is integrated into your existing sprint process and code standards, which a well-run dedicated-team engagement does by design." } },
+    { "@type": "Question", "name": "[Scenario: CTO trying to combine both models] Can I use a dedicated team alongside in-house hires?", "acceptedAnswer": { "@type": "Answer", "text": "Yes - many scaling companies keep a small in-house core for product ownership while using a dedicated team for delivery capacity." } },
+    { "@type": "Question", "name": "[Scenario: CTO estimating true in-house hiring costs] What's typically missing from an in-house hiring cost estimate?", "acceptedAnswer": { "@type": "Answer", "text": "Recruitment fees or time, benefits and employer taxes, equipment and office overhead, and productivity loss during ramp-up are the most commonly omitted costs." } },
+    { "@type": "Question", "name": "[Scenario: CTO deciding how fast they need to scale] When does a dedicated team make more sense than in-house hiring?", "acceptedAnswer": { "@type": "Answer", "text": "When you need to scale delivery capacity quickly, when local hiring is slow or expensive, or when deep permanent product ownership isn't the primary requirement." } }
   ]
 }
 </script>

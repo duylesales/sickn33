@@ -85,25 +85,25 @@ Vindeby now runs a lightweight documentation review at the end of every sprint r
 
 If your codebase now has compliance requirements, multiple interdependent systems, or a growth trajectory that assumes the product still exists in three years, that's the signal to move from a freelancer to a company structure - not after something breaks, but before, since the bus factor question only gets more expensive to answer the longer institutional knowledge stays concentrated in one person. [Talk to Manifera](https://www.manifera.com/contact-us/) about what a transition from freelancer-built to company-maintained actually involves.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: founder happy with their current freelancer but unsure about the future) How do I know when it's time to move from a freelancer to a company?
+### [Scenario: founder happy with their current freelancer but unsure about the future] How do I know when it's time to move from a freelancer to a company?
 
 Watch for compliance requirements, growing interdependency between systems, or a growth trajectory serious enough that a single point of failure becomes a real business risk - those are the signals, not a fixed headcount or revenue number.
 
-### (Scenario: founder worried about losing their freelancer's institutional knowledge) What's the fastest way to transition from a freelancer-built codebase to a company-maintained one?
+### [Scenario: founder worried about losing their freelancer's institutional knowledge] What's the fastest way to transition from a freelancer-built codebase to a company-maintained one?
 
 Start with a documentation and architecture-review pass before adding new features, so the incoming team understands existing decisions rather than guessing at them while also trying to build new functionality.
 
-### (Scenario: founder wondering if freelancers are inherently less reliable) Is a freelancer inherently a worse choice than a company?
+### [Scenario: founder wondering if freelancers are inherently less reliable] Is a freelancer inherently a worse choice than a company?
 
 No - for narrowly scoped, well-defined, short-timeline work, a freelancer is often the more cost-efficient and appropriate choice. The mismatch happens when freelancer-style engagement continues past the point where the product has outgrown it.
 
-### (Scenario: founder trying to reduce bus-factor risk without a full company engagement) Can I reduce freelancer bus-factor risk without switching to a company?
+### [Scenario: founder trying to reduce bus-factor risk without a full company engagement] Can I reduce freelancer bus-factor risk without switching to a company?
 
 Partially - requiring documentation as a deliverable and periodically bringing in a second reviewer helps, but it doesn't fully replace the redundancy a dedicated pod structure provides.
 
-### (Scenario: founder budgeting for the transition) Does switching from a freelancer to a company always cost more overall?
+### [Scenario: founder budgeting for the transition] Does switching from a freelancer to a company always cost more overall?
 
 Usually more per month, but often less over the product's lifetime, because the hidden cost of a freelancer's departure - reverse-engineering undocumented decisions - is typically larger than the ongoing premium a company structure charges.
 
@@ -112,11 +112,11 @@ Usually more per month, but often less over the product's lifetime, because the 
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: founder happy with their current freelancer but unsure about the future) How do I know when it's time to move from a freelancer to a company?", "acceptedAnswer": { "@type": "Answer", "text": "Watch for compliance requirements, growing interdependency between systems, or a growth trajectory serious enough that a single point of failure becomes a real business risk." } },
-    { "@type": "Question", "name": "(Scenario: founder worried about losing their freelancer's institutional knowledge) What's the fastest way to transition from a freelancer-built codebase to a company-maintained one?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a documentation and architecture-review pass before adding new features, so the incoming team understands existing decisions rather than guessing at them." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering if freelancers are inherently less reliable) Is a freelancer inherently a worse choice than a company?", "acceptedAnswer": { "@type": "Answer", "text": "No - for narrowly scoped, well-defined, short-timeline work, a freelancer is often the more cost-efficient and appropriate choice." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to reduce bus-factor risk without a full company engagement) Can I reduce freelancer bus-factor risk without switching to a company?", "acceptedAnswer": { "@type": "Answer", "text": "Partially - requiring documentation as a deliverable and periodically bringing in a second reviewer helps, but doesn't fully replace dedicated pod redundancy." } },
-    { "@type": "Question", "name": "(Scenario: founder budgeting for the transition) Does switching from a freelancer to a company always cost more overall?", "acceptedAnswer": { "@type": "Answer", "text": "Usually more per month, but often less over the product's lifetime, because the hidden cost of a freelancer's departure is typically larger than the ongoing premium a company structure charges." } }
+    { "@type": "Question", "name": "[Scenario: founder happy with their current freelancer but unsure about the future] How do I know when it's time to move from a freelancer to a company?", "acceptedAnswer": { "@type": "Answer", "text": "Watch for compliance requirements, growing interdependency between systems, or a growth trajectory serious enough that a single point of failure becomes a real business risk." } },
+    { "@type": "Question", "name": "[Scenario: founder worried about losing their freelancer's institutional knowledge] What's the fastest way to transition from a freelancer-built codebase to a company-maintained one?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a documentation and architecture-review pass before adding new features, so the incoming team understands existing decisions rather than guessing at them." } },
+    { "@type": "Question", "name": "[Scenario: founder wondering if freelancers are inherently less reliable] Is a freelancer inherently a worse choice than a company?", "acceptedAnswer": { "@type": "Answer", "text": "No - for narrowly scoped, well-defined, short-timeline work, a freelancer is often the more cost-efficient and appropriate choice." } },
+    { "@type": "Question", "name": "[Scenario: founder trying to reduce bus-factor risk without a full company engagement] Can I reduce freelancer bus-factor risk without switching to a company?", "acceptedAnswer": { "@type": "Answer", "text": "Partially - requiring documentation as a deliverable and periodically bringing in a second reviewer helps, but doesn't fully replace dedicated pod redundancy." } },
+    { "@type": "Question", "name": "[Scenario: founder budgeting for the transition] Does switching from a freelancer to a company always cost more overall?", "acceptedAnswer": { "@type": "Answer", "text": "Usually more per month, but often less over the product's lifetime, because the hidden cost of a freelancer's departure is typically larger than the ongoing premium a company structure charges." } }
   ]
 }
 </script>

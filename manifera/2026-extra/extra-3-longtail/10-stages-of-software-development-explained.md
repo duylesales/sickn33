@@ -86,25 +86,25 @@ Trhovna's engineering team now tracks, informally, which stage any newly discove
 
 Ask any vendor which stages are explicitly scoped into your timeline and budget, and which ones are assumed to happen "in the background." The stages you can't see are the ones most likely to be cut first, and - per the cost-of-change research - the ones whose cutting quietly costs the most once the resulting defects surface downstream. [Download our project scoping guide](https://www.manifera.com/contact-us/) to see all five stages mapped for your specific project.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: non-technical founder confused by a project timeline) Why does the actual build only look like half of my project timeline?
+### [Scenario: non-technical founder confused by a project timeline] Why does the actual build only look like half of my project timeline?
 
 Because discovery, design, QA, and post-launch stabilization are separate stages requiring real time and expertise - the build is often the largest single stage, but rarely the entire timeline.
 
-### (Scenario: founder under pressure to launch faster) Which stage is safest to compress if I need to launch faster?
+### [Scenario: founder under pressure to launch faster] Which stage is safest to compress if I need to launch faster?
 
 None are truly safe to compress, but if forced to choose, reducing scope (fewer features) preserves quality better than reducing time spent on QA or post-launch stabilization for the features you do build.
 
-### (Scenario: founder trying to understand a vendor's proposal) How can I tell if a vendor's timeline has properly scoped all five stages?
+### [Scenario: founder trying to understand a vendor's proposal] How can I tell if a vendor's timeline has properly scoped all five stages?
 
 Ask for the timeline broken out by stage, not just by feature. A proposal that only shows development sprints without dedicated discovery, QA, and stabilization time has likely underscoped those stages.
 
-### (Scenario: founder wondering why bugs appeared after launch) Why do bugs still appear after a project passes QA?
+### [Scenario: founder wondering why bugs appeared after launch] Why do bugs still appear after a project passes QA?
 
 Real-world usage - different devices, network conditions, and user behavior patterns - always surfaces things a QA process, however thorough, can't fully replicate in advance. That's exactly why the post-launch stabilization stage exists.
 
-### (Scenario: founder planning their first software project) What's the most commonly underestimated stage for first-time founders?
+### [Scenario: founder planning their first software project] What's the most commonly underestimated stage for first-time founders?
 
 Discovery. It produces no visible output - no screens, no working code - which makes it the easiest stage to rush, even though skipping it is the single biggest predictor of scope disputes and cost overruns later.
 
@@ -113,11 +113,11 @@ Discovery. It produces no visible output - no screens, no working code - which m
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder confused by a project timeline) Why does the actual build only look like half of my project timeline?", "acceptedAnswer": { "@type": "Answer", "text": "Because discovery, design, QA, and post-launch stabilization are separate stages requiring real time - the build is often the largest single stage, but rarely the entire timeline." } },
-    { "@type": "Question", "name": "(Scenario: founder under pressure to launch faster) Which stage is safest to compress if I need to launch faster?", "acceptedAnswer": { "@type": "Answer", "text": "None are truly safe to compress, but reducing scope preserves quality better than reducing time spent on QA or post-launch stabilization." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to understand a vendor's proposal) How can I tell if a vendor's timeline has properly scoped all five stages?", "acceptedAnswer": { "@type": "Answer", "text": "Ask for the timeline broken out by stage, not just by feature. A proposal showing only development sprints has likely underscoped discovery, QA, and stabilization." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why bugs appeared after launch) Why do bugs still appear after a project passes QA?", "acceptedAnswer": { "@type": "Answer", "text": "Real-world usage always surfaces things a QA process can't fully replicate in advance, which is exactly why the post-launch stabilization stage exists." } },
-    { "@type": "Question", "name": "(Scenario: founder planning their first software project) What's the most commonly underestimated stage for first-time founders?", "acceptedAnswer": { "@type": "Answer", "text": "Discovery. It produces no visible output, which makes it the easiest stage to rush, even though skipping it is the biggest predictor of cost overruns later." } }
+    { "@type": "Question", "name": "[Scenario: non-technical founder confused by a project timeline] Why does the actual build only look like half of my project timeline?", "acceptedAnswer": { "@type": "Answer", "text": "Because discovery, design, QA, and post-launch stabilization are separate stages requiring real time - the build is often the largest single stage, but rarely the entire timeline." } },
+    { "@type": "Question", "name": "[Scenario: founder under pressure to launch faster] Which stage is safest to compress if I need to launch faster?", "acceptedAnswer": { "@type": "Answer", "text": "None are truly safe to compress, but reducing scope preserves quality better than reducing time spent on QA or post-launch stabilization." } },
+    { "@type": "Question", "name": "[Scenario: founder trying to understand a vendor's proposal] How can I tell if a vendor's timeline has properly scoped all five stages?", "acceptedAnswer": { "@type": "Answer", "text": "Ask for the timeline broken out by stage, not just by feature. A proposal showing only development sprints has likely underscoped discovery, QA, and stabilization." } },
+    { "@type": "Question", "name": "[Scenario: founder wondering why bugs appeared after launch] Why do bugs still appear after a project passes QA?", "acceptedAnswer": { "@type": "Answer", "text": "Real-world usage always surfaces things a QA process can't fully replicate in advance, which is exactly why the post-launch stabilization stage exists." } },
+    { "@type": "Question", "name": "[Scenario: founder planning their first software project] What's the most commonly underestimated stage for first-time founders?", "acceptedAnswer": { "@type": "Answer", "text": "Discovery. It produces no visible output, which makes it the easiest stage to rush, even though skipping it is the biggest predictor of cost overruns later." } }
   ]
 }
 </script>

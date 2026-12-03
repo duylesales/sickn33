@@ -323,7 +323,10 @@ def parse_markdown_article(md_text):
         for line in fm_lines:
             if ":" in line:
                 k, v = line.split(":", 1)
-                meta[k.strip()] = v.strip().strip('"').strip("'")
+                val = v.strip()
+                if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
+                    val = val[1:-1]
+                meta[k.strip()] = val
 
     # Extract description from JSON-LD inside article if not in frontmatter
     desc_match = re.search(r'"description":\s*"([^"]+)"', md_text)

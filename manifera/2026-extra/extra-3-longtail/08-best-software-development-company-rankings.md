@@ -89,25 +89,25 @@ This doesn't mean every high-ranked or heavily-reviewed vendor is suspect - plen
 
 Treat any "best software development companies" list as a starting point for names to investigate, never as a verdict, since the list itself is a metric under active optimization pressure from every company that wants to appear on it. The real due diligence happens in a reference call the directory can't provide. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/), and ask us for a reference whose project matches yours.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: founder using a directory to build a shortlist) Are directory rankings completely useless for finding vendors?
+### [Scenario: founder using a directory to build a shortlist] Are directory rankings completely useless for finding vendors?
 
 Not useless - they're a reasonable way to build an initial shortlist of names. The mistake is treating ranking position as a substitute for reference checks and portfolio review, rather than as a starting point for them, since the two forms of evidence answer different questions entirely.
 
-### (Scenario: founder trying to spot a purchased ranking) How can I tell if a directory ranking is paid placement?
+### [Scenario: founder trying to spot a purchased ranking] How can I tell if a directory ranking is paid placement?
 
 Check the directory's own "how we rank" or terms-of-service page - most disclose paid placement programs somewhere, though rarely prominently. A quick search for "[directory name] featured partner program" often surfaces it directly.
 
-### (Scenario: founder deciding how much weight to give reviews) Should I ignore online reviews entirely?
+### [Scenario: founder deciding how much weight to give reviews] Should I ignore online reviews entirely?
 
 No, but weight detailed, specific reviews mentioning concrete outcomes far more heavily than high review counts with generic five-star ratings and no detail.
 
-### (Scenario: founder wanting a faster way to vet vendors) What's the single fastest due-diligence step that actually predicts fit?
+### [Scenario: founder wanting a faster way to vet vendors] What's the single fastest due-diligence step that actually predicts fit?
 
 A direct reference call with a past client whose project matches your complexity and industry - fifteen minutes on that call typically reveals more than hours of reading directory listings. If a vendor can't produce a comparable reference within a day or two of being asked, that delay itself is worth factoring into the decision.
 
-### (Scenario: founder worried about being pitched instead of informed) How do I get past the sales pitch to real information about a vendor?
+### [Scenario: founder worried about being pitched instead of informed] How do I get past the sales pitch to real information about a vendor?
 
 Ask specifically to speak with the engineers who would work on your project, not just the account manager, and ask for a reference whose project closely resembles yours rather than the vendor's single best-case testimonial. A vendor's willingness to arrange that conversation quickly, without excessive scheduling friction, is itself a small but telling signal.
 
@@ -116,11 +116,11 @@ Ask specifically to speak with the engineers who would work on your project, not
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: founder using a directory to build a shortlist) Are directory rankings completely useless for finding vendors?", "acceptedAnswer": { "@type": "Answer", "text": "Not useless - they're a reasonable way to build an initial shortlist. The mistake is treating ranking position as a substitute for reference checks and portfolio review." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to spot a purchased ranking) How can I tell if a directory ranking is paid placement?", "acceptedAnswer": { "@type": "Answer", "text": "Check the directory's own 'how we rank' or terms-of-service page - most disclose paid placement programs somewhere, though rarely prominently." } },
-    { "@type": "Question", "name": "(Scenario: founder deciding how much weight to give reviews) Should I ignore online reviews entirely?", "acceptedAnswer": { "@type": "Answer", "text": "No, but weight detailed, specific reviews mentioning concrete outcomes far more heavily than high review counts with generic five-star ratings." } },
-    { "@type": "Question", "name": "(Scenario: founder wanting a faster way to vet vendors) What's the single fastest due-diligence step that actually predicts fit?", "acceptedAnswer": { "@type": "Answer", "text": "A direct reference call with a past client whose project matches your complexity and industry." } },
-    { "@type": "Question", "name": "(Scenario: founder worried about being pitched instead of informed) How do I get past the sales pitch to real information about a vendor?", "acceptedAnswer": { "@type": "Answer", "text": "Ask specifically to speak with the engineers who would work on your project, not just the account manager, and ask for a reference whose project closely resembles yours." } }
+    { "@type": "Question", "name": "[Scenario: founder using a directory to build a shortlist] Are directory rankings completely useless for finding vendors?", "acceptedAnswer": { "@type": "Answer", "text": "Not useless - they're a reasonable way to build an initial shortlist. The mistake is treating ranking position as a substitute for reference checks and portfolio review." } },
+    { "@type": "Question", "name": "[Scenario: founder trying to spot a purchased ranking] How can I tell if a directory ranking is paid placement?", "acceptedAnswer": { "@type": "Answer", "text": "Check the directory's own 'how we rank' or terms-of-service page - most disclose paid placement programs somewhere, though rarely prominently." } },
+    { "@type": "Question", "name": "[Scenario: founder deciding how much weight to give reviews] Should I ignore online reviews entirely?", "acceptedAnswer": { "@type": "Answer", "text": "No, but weight detailed, specific reviews mentioning concrete outcomes far more heavily than high review counts with generic five-star ratings." } },
+    { "@type": "Question", "name": "[Scenario: founder wanting a faster way to vet vendors] What's the single fastest due-diligence step that actually predicts fit?", "acceptedAnswer": { "@type": "Answer", "text": "A direct reference call with a past client whose project matches your complexity and industry." } },
+    { "@type": "Question", "name": "[Scenario: founder worried about being pitched instead of informed] How do I get past the sales pitch to real information about a vendor?", "acceptedAnswer": { "@type": "Answer", "text": "Ask specifically to speak with the engineers who would work on your project, not just the account manager, and ask for a reference whose project closely resembles yours." } }
   ]
 }
 </script>
