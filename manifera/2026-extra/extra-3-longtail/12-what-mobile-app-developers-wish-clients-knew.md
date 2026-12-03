@@ -90,25 +90,25 @@ Odzienna's marketing team has since started requesting the same kind of short te
 
 Understanding these seven dynamics before kickoff doesn't just reduce friction - it changes which requests are worth making early, which feedback is worth writing carefully, and which milestones deserve real celebration versus cautious optimism, all of which becomes easier to judge once the curse-of-knowledge gap has been deliberately narrowed rather than left to cause quiet misunderstanding. [Talk to Manifera](https://www.manifera.com/contact-us/) about setting your next project up this way from day one.
 
-## Frequently Asked Questions
+## FAQs
 
-### (Scenario: non-technical founder about to give feedback on a demo) How do I give feedback that developers can actually act on?
+### [Scenario: non-technical founder about to give feedback on a demo] How do I give feedback that developers can actually act on?
 
 Be specific about what's wrong and why - spacing, color, flow, wording - rather than general impressions like "make it feel better." Specific feedback maps directly to a change; vague feedback requires interpretation.
 
-### (Scenario: founder wondering why a small request took longer than expected) Why did my "small" feature request take so much longer than I expected?
+### [Scenario: founder wondering why a small request took longer than expected] Why did my "small" feature request take so much longer than I expected?
 
 It likely touched the data model, API, and existing UI logic in ways not visible from the interface alone - what looks small from outside the codebase can require changes across multiple layers of the system.
 
-### (Scenario: founder deciding when to finalize design decisions) When is the cheapest time to change a core design decision?
+### [Scenario: founder deciding when to finalize design decisions] When is the cheapest time to change a core design decision?
 
 Before development starts. Changes made after the backend and business logic are built around an original design tend to require rebuilding already-completed work, not just adjusting the visible interface.
 
-### (Scenario: founder surprised by post-launch bugs) Why did bugs appear after launch if the app passed testing?
+### [Scenario: founder surprised by post-launch bugs] Why did bugs appear after launch if the app passed testing?
 
 Real users behave in ways pre-launch testing can't fully anticipate - different devices, network conditions, and usage patterns. This is why a post-launch stabilization window is standard, not a sign of a rushed project.
 
-### (Scenario: founder trying to reduce project friction from the start) What's the single best thing I can do at kickoff to make my app project go smoothly?
+### [Scenario: founder trying to reduce project friction from the start] What's the single best thing I can do at kickoff to make my app project go smoothly?
 
 Ask your development partner to walk you through their process for handling scope changes, feedback, and device testing before the first sprint - misaligned expectations, not technical difficulty, cause most of the friction in app projects.
 
@@ -117,11 +117,11 @@ Ask your development partner to walk you through their process for handling scop
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder about to give feedback on a demo) How do I give feedback that developers can actually act on?", "acceptedAnswer": { "@type": "Answer", "text": "Be specific about what's wrong and why - spacing, color, flow, wording - rather than general impressions. Specific feedback maps directly to a change." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why a small request took longer than expected) Why did my 'small' feature request take so much longer than I expected?", "acceptedAnswer": { "@type": "Answer", "text": "It likely touched the data model, API, and existing UI logic in ways not visible from the interface alone." } },
-    { "@type": "Question", "name": "(Scenario: founder deciding when to finalize design decisions) When is the cheapest time to change a core design decision?", "acceptedAnswer": { "@type": "Answer", "text": "Before development starts. Changes made after the backend is built around an original design tend to require rebuilding already-completed work." } },
-    { "@type": "Question", "name": "(Scenario: founder surprised by post-launch bugs) Why did bugs appear after launch if the app passed testing?", "acceptedAnswer": { "@type": "Answer", "text": "Real users behave in ways pre-launch testing can't fully anticipate, which is why a post-launch stabilization window is standard." } },
-    { "@type": "Question", "name": "(Scenario: founder trying to reduce project friction from the start) What's the single best thing I can do at kickoff to make my app project go smoothly?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your development partner to walk you through their process for handling scope changes, feedback, and device testing before the first sprint." } }
+    { "@type": "Question", "name": "[Scenario: non-technical founder about to give feedback on a demo] How do I give feedback that developers can actually act on?", "acceptedAnswer": { "@type": "Answer", "text": "Be specific about what's wrong and why - spacing, color, flow, wording - rather than general impressions. Specific feedback maps directly to a change." } },
+    { "@type": "Question", "name": "[Scenario: founder wondering why a small request took longer than expected] Why did my 'small' feature request take so much longer than I expected?", "acceptedAnswer": { "@type": "Answer", "text": "It likely touched the data model, API, and existing UI logic in ways not visible from the interface alone." } },
+    { "@type": "Question", "name": "[Scenario: founder deciding when to finalize design decisions] When is the cheapest time to change a core design decision?", "acceptedAnswer": { "@type": "Answer", "text": "Before development starts. Changes made after the backend is built around an original design tend to require rebuilding already-completed work." } },
+    { "@type": "Question", "name": "[Scenario: founder surprised by post-launch bugs] Why did bugs appear after launch if the app passed testing?", "acceptedAnswer": { "@type": "Answer", "text": "Real users behave in ways pre-launch testing can't fully anticipate, which is why a post-launch stabilization window is standard." } },
+    { "@type": "Question", "name": "[Scenario: founder trying to reduce project friction from the start] What's the single best thing I can do at kickoff to make my app project go smoothly?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your development partner to walk you through their process for handling scope changes, feedback, and device testing before the first sprint." } }
   ]
 }
 </script>
