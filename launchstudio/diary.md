@@ -3,6 +3,25 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 03
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 86 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/86-lovable-vs-bubble-for-a-saas-in-2026-dutch.md)
+  - **Tiêu đề EN**: *Lovable vs Bubble for a SaaS in 2026*
+  - **Tiêu đề NL**: *Lovable vs Bubble voor een SaaS in 2026*
+  - **Slug Full Title EN / NL**: `lovable-vs-bubble-for-a-saas-in-2026` / `lovable-vs-bubble-voor-een-saas-in-2026`
+  - **Yoast SEO Focus Keyphrase**: EN: `lovable vs bubble` / NL: `lovable vs bubble` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2502`).
+    - **Đăng tải bản EN (Post ID: 2503)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2502`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2504)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2502`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 86 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/lovable-vs-bubble-for-a-saas-in-2026/](https://launchstudio.eu/lovable-vs-bubble-for-a-saas-in-2026/) (Post ID: `2503`)
+    - NL: [https://launchstudio.eu/lovable-vs-bubble-voor-een-saas-in-2026/](https://launchstudio.eu/lovable-vs-bubble-voor-een-saas-in-2026/) (Post ID: `2504`)
+
 #### Ngày 02
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 85 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
