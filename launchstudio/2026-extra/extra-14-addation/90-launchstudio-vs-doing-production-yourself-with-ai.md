@@ -1,6 +1,5 @@
 ---
 Title: "LaunchStudio vs Doing Production Yourself With AI"
-Description: "Can technical founders take an AI-built app to production themselves? Compare time, cost, security blind spots, and when a fixed-price partner like LaunchStudio makes more sense."
 Keywords: diy production ai app, launch ai app yourself, launchstudio vs diy, do it yourself security ai app, LaunchStudio, Manifera
 Buyer Stage: Decision
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -18,7 +17,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-07",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/launchstudio-vs-doing-production-yourself-with-ai/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/launchstudio-vs-doing-production-yourself-with-ai" },
   "citation": [
     { "@type": "CreativeWork", "name": "Veracode 2025 GenAI Code Security Report", "url": "https://www.veracode.com/resources/analyst-reports/2025-genai-code-security-report/" },
     { "@type": "CreativeWork", "name": "Perry et al., Do Users Write More Insecure Code with AI Assistants?", "url": "https://arxiv.org/abs/2211.03622" },
@@ -67,7 +66,7 @@ You built the app with AI. Why not use AI to make it production-ready too? For m
 
 ## The Hidden Risk of DIY With AI
 
-AI tools are confident. They will write a policy that looks correct, a webhook handler that works in testing and a deployment that runs, without flagging what they did not consider. The risk is not that you cannot do the work; it is not knowing what is missing. A useful middle path is doing the work yourself and having it reviewed, such as with a [Cursor code review](https://launchstudio.eu/en/blog/cursor-code-review-service-for-ai-written-codebases) or a [vibe code audit](https://launchstudio.eu/ai-generated-code-audit-what-a-vibe-code-audit-covers/).
+AI tools are confident. They will write a policy that looks correct, a webhook handler that works in testing and a deployment that runs, without flagging what they did not consider. The risk is not that you cannot do the work; it is not knowing what is missing. A useful middle path is doing the work yourself and having it reviewed, such as with a [Cursor code review](https://launchstudio.eu/en/blog/cursor-code-review-service-for-ai-written-codebases) or a [vibe code audit](https://launchstudio.eu/en/blog/ai-generated-code-audit-what-a-vibe-code-audit-covers).
 
 ## A Simple Calculation
 
@@ -174,9 +173,9 @@ Daan fixed both issues himself using the review guidance, and LaunchStudio verif
 > *"Doing it myself taught me my own stack. The review caught the two things I didn't know I didn't know."*
 > - **Daan Wolthuis, Founder, Sportschoolrooster (Utrecht)**
 
-**Cost & Timeline:** €900 [review of production setup, findings and verification of fixes] - completed in 4 business days.
+**Cost & Timeline:** €900 (review of production setup, findings and verification of fixes) - completed in 4 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I make my AI-built app production-ready myself?
 

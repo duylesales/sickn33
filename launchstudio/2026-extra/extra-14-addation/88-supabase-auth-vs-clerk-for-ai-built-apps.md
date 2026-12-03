@@ -1,6 +1,5 @@
 ---
 Title: "Supabase Auth vs Clerk for AI-Built Apps"
-Description: "Compare Supabase Auth and Clerk for AI-built apps: native RLS integration, prebuilt UI, B2B organisations, MFA, pricing at scale, EU data location, and migration effort."
 Keywords: supabase auth vs clerk, clerk vs supabase, authentication ai-built app, clerk organizations b2b, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -18,7 +17,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-05",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/supabase-auth-vs-clerk-for-ai-built-apps/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/supabase-auth-vs-clerk-for-ai-built-apps" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase Auth documentation", "url": "https://supabase.com/docs/guides/auth" },
     { "@type": "CreativeWork", "name": "Supabase: Third-party auth with Clerk", "url": "https://supabase.com/docs/guides/auth/third-party/clerk" },
@@ -56,7 +55,7 @@ If your AI-built app uses Supabase, authentication is already there: Supabase Au
 - Most consumer and simple B2B apps
 - You want one vendor and one place for user data
 - Your access rules live in RLS and you want `auth.uid()` to just work
-- You are comfortable building invitation and organisation flows, as in our [teams and invitations guide](https://launchstudio.eu/how-do-i-add-teams-and-invitations-to-my-ai-built-saas/)
+- You are comfortable building invitation and organisation flows, as in our [teams and invitations guide](https://launchstudio.eu/en/blog/how-do-i-add-teams-and-invites-to-my-saas)
 
 ## When Clerk Is Worth It
 
@@ -162,9 +161,9 @@ LaunchStudio compared both routes with Tim. Because his customers were Dutch com
 > *"Clerk looked like the fast route. Staying with what my database already understood turned out to be faster."*
 > - **Tim Schouten, Founder, Offertetracker (Den Bosch)**
 
-**Cost & Timeline:** €3,800 [Microsoft login, organisations, invitations, role-based RLS and MFA] - completed in 10 business days.
+**Cost & Timeline:** €3,800 (Microsoft login, organisations, invitations, role-based RLS and MFA) - completed in 10 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I use Clerk with Supabase?
 

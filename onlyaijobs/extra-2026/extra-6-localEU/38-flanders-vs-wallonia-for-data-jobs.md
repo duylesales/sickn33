@@ -102,7 +102,7 @@ Salaries in Belgium are set largely through national and sector collective agree
 
 ## Housing and Cost of Living
 
-Housing is generally more affordable in Wallonia than in Flanders. Liège, Namur, Charleroi and Mons offer lower rents and property prices than Antwerp, Ghent or Leuven, and the Walloon countryside offers spacious homes at prices that would be hard to find in Flanders. Flemish cities have seen rising housing costs, particularly in Leuven and Ghent, though they remain more affordable than many Western European capitals.
+Housing is generally more affordable in Wallonia than in Flanders. Liège, Namur, Charleroi and Mons offer lower rents and property prices than Antwerp, Ghent or Leuven, and the Walloon countryside offers spacious homes at prices that would be hard to find in Flanders. For families who want a garden and more space within commuting distance of Brussels, Walloon Brabant and the Namur area are popular choices, although prices close to Brussels are higher. Flemish cities have seen rising housing costs, particularly in Leuven and Ghent, though they remain more affordable than many Western European capitals.
 
 ## Research and Universities
 
@@ -122,11 +122,13 @@ Belgium's dense rail network makes commuting between regions practical. Many pro
 
 In Flanders, data work often involves large operational datasets in logistics, process industries and retail, plus data platforms for banking and insurance and product analytics in software scale-ups. In Wallonia, data work is often connected to biotech research and manufacturing, aerospace engineering, logistics hubs and public sector digitalisation. Both regions have growing demand for data engineers, data governance specialists and professionals who understand AI regulation.
 
+Public sector digitalisation is a notable source of data roles in both regions. Regional governments, municipalities, hospitals and public agencies are building data platforms, open data portals and analytics capabilities, and both regions have strategies to promote AI adoption in companies and public services. Roles in these organisations usually require the regional language, offer stable employment and focus on public value. In the private sector, consultancies and IT service companies serve clients across both regions and Brussels, so a data consultant based in Ghent might work on a project in Liège, or the other way around. This cross-regional work makes multilingual data professionals particularly valuable, and it means the boundaries between the two regional job markets are more porous than the language line might suggest.
+
 ## City by City
 
 **Antwerp** is Flanders' largest city, with the port, chemicals, diamonds, fashion and a growing tech community. Data roles there often involve logistics, supply chain and industrial analytics. **Ghent** is a lively university city with biotech, software scale-ups and industry around its port. **Leuven** is a compact knowledge city centred on KU Leuven and imec, ideal for research-oriented data roles. **Mechelen**, between Antwerp and Brussels, has become a popular location for tech companies. **Kortrijk** has a manufacturing base and a digital innovation hub, while **Hasselt** is investing in data and digital skills.
 
-**Liège** is Wallonia's largest urban area, with a university, aerospace and space companies, an important cargo airport and a strong cultural identity. **Namur**, the Walloon capital, hosts regional government and a university with computer science research. **Charleroi** is reinventing itself with biotech, aerospace and digital initiatives. **Mons** has a university and a digital innovation focus. **Louvain-la-Neuve**, a pedestrian university town south of Brussels, has a science park with technology and biotech companies and is popular with professionals who commute to Brussels.
+**Liège** is Wallonia's largest urban area, with a large university, aerospace and space companies, an important cargo airport and a strong cultural identity. **Namur**, the Walloon capital, hosts regional government and a university with computer science research. **Charleroi** is actively reinventing itself with biotech, aerospace and digital initiatives. **Mons** has a university and a digital innovation focus. **Louvain-la-Neuve**, a pedestrian university town south of Brussels, has a science park with technology and biotech companies and is popular with professionals who commute to Brussels.
 
 ## Biotech and Life Sciences: A Shared Strength
 
@@ -134,7 +136,7 @@ Both regions have strong life sciences sectors, which are among the most data-in
 
 ## Lifestyle
 
-Flanders offers historic cities such as Bruges, Ghent and Antwerp, a flat landscape ideal for cycling, a short North Sea coastline and a dense, lively urban culture. Wallonia offers the hills and forests of the Ardennes, river valleys along the Meuse, lively cities such as Liège with a strong cultural identity, and a slower, more rural rhythm in many areas. Both regions share Belgium's love of good food, beer and festivals.
+Flanders offers historic cities such as Bruges, Ghent and Antwerp, a flat landscape ideal for cycling, a short North Sea coastline and a dense, lively urban culture. Wallonia offers the hills and forests of the Ardennes, river valleys along the Meuse, lively cities such as Liège with a strong cultural identity, and a slower, more rural rhythm in many areas. Both regions share Belgium's love of good food, beer, markets and festivals throughout the year.
 
 ## What Official and Institutional Sources Show
 
@@ -153,6 +155,12 @@ Flanders offers historic cities such as Bruges, Ghent and Antwerp, a flat landsc
 ## Making the Final Decision
 
 Start with language: if you speak French, Wallonia is a strong option; if you speak Dutch or only English, Flanders offers more roles. Then consider the sector you want to work in, the volume of opportunities, housing costs and lifestyle. Remember that Brussels sits between the two and that commuting is easy, so you can combine living in one region with working in another.
+
+A practical approach is to list the employers that interest you in both regions and in Brussels, check the working language of each role and map them against places you might live. A data engineer who speaks French and English might live in Namur or Louvain-la-Neuve and work in Brussels or Walloon Brabant; one who speaks only English might focus on international companies in Antwerp, Ghent, Leuven or Brussels. Visiting a few cities on a weekday, travelling at commuting times and looking at rental listings will show you quickly which combinations work. Talk to international colleagues about how they learned Dutch or French and how long it took to feel at home. Many professionals find that investing in a second national language is the single most effective way to widen their options in Belgium, whichever region they choose first.
+
+## Settling In
+
+Wherever you live, you register with your municipality after arrival and receive a Belgian residence card, then join a health insurance fund. Your municipality's language - Dutch in Flanders, French in Wallonia - will be the language of most administrative contact, although larger cities often provide help in English for newcomers.
 
 ## Questions to Ask Yourself
 
