@@ -1,5 +1,6 @@
 ---
 Title: "LaunchStudio vs a Dutch Development Agency"
+Description: "Compare Dutch development agencies and LaunchStudio for AI-built apps: scope, fixed price vs hourly rates, 1-3 week timelines, keeping your frontend, and when an agency fits better."
 Keywords: launchstudio vs agency, app laten bouwen bureau, dutch software agency vs launch partner, agency vs fixed price launch, LaunchStudio, Manifera
 Buyer Stage: Decision
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-08",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/launchstudio-vs-a-dutch-development-agency" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/launchstudio-vs-a-dutch-development-agency/" },
   "citation": [
     { "@type": "CreativeWork", "name": "OWASP Top 10", "url": "https://owasp.org/www-project-top-ten/" },
     { "@type": "CreativeWork", "name": "OWASP Application Security Verification Standard", "url": "https://owasp.org/www-project-application-security-verification-standard/" },
@@ -26,7 +27,7 @@ Target Persona: AI-Native Founder (Non-Technical)
 }
 </script>
 
-The Netherlands has many excellent development agencies (app bouwers, softwarebureaus) that design and build products from scratch. When a founder arrives with an AI-built prototype, though, the agency model and the founder's situation often do not match: agencies are organised around discovery, design and full builds, while the founder needs the last mile on something that already exists. Here is how a Dutch agency and LaunchStudio compare, and when each is the right call.
+The Netherlands has many excellent development agencies [app bouwers, softwarebureaus] that design and build products from scratch. When a founder arrives with an AI-built prototype, though, the agency model and the founder's situation often do not match: agencies are organised around discovery, design and full builds, while the founder needs the last mile on something that already exists. Here is how a Dutch agency and LaunchStudio compare, and when each is the right call.
 
 ## Key Takeaways
 
@@ -156,7 +157,7 @@ Ask every provider for a written scope listing what is included and excluded; th
 
 ## Who Is Behind LaunchStudio
 
-LaunchStudio is powered by Manifera, founded by Dutch entrepreneur Herre Roelevink, with 11+ years of experience, 160+ projects and clients such as Vodafone, TNO and Xpar Vision. Client contact runs through Amsterdam (Herengracht 420), with engineering in Ho Chi Minh City; that structure is how LaunchStudio costs roughly 20% of a traditional agency. Start with the [price calculator](https://launchstudio.eu/en/#calculator) or read our [MVP cost guide for the Netherlands](https://launchstudio.eu/en/blog/mvp-development-cost-in-the-netherlands-2026). For an overview of the Dutch tech ecosystem, [Techleap](https://www.techleap.nl/) publishes regular reports.
+LaunchStudio is powered by Manifera, founded by Dutch entrepreneur Herre Roelevink, with 11+ years of experience, 160+ projects and clients such as Vodafone, TNO and Xpar Vision. Client contact runs through Amsterdam (Herengracht 420), with engineering in Ho Chi Minh City; that structure is how LaunchStudio costs roughly 20% of a traditional agency. Start with the [price calculator](https://launchstudio.eu/en/#calculator) or read our [MVP cost guide for the Netherlands](https://launchstudio.eu/mvp-development-cost-in-the-netherlands-2026/). For an overview of the Dutch tech ecosystem, [Techleap](https://www.techleap.nl/) publishes regular reports.
 
 ## Real example
 
@@ -171,9 +172,9 @@ Sanne asked LaunchStudio for a quote on the same scope. After a 15-minute call, 
 > *"Both agencies were professional. They were just pricing a different project from the one I actually had."*
 > - **Sanne Brouwer, Founder, Maaltijdmaatje (Groningen)**
 
-**Cost & Timeline:** €5,400 (Launch & Grow package: RLS, EU hosting, Mollie with iDEAL, email, staging, monitoring and managed hosting) - completed in 14 business days, plus €49/month managed hosting.
+**Cost & Timeline:** €5,400 [Launch & Grow package: RLS, EU hosting, Mollie with iDEAL, email, staging, monitoring and managed hosting] - completed in 14 business days, plus €49/month managed hosting.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Why are agency quotes so much higher than LaunchStudio's?
 
