@@ -1,5 +1,6 @@
 ---
 Titel: "Supabase Auth vs Clerk voor AI-Gebouwde Apps"
+Beschrijving: "Vergelijk Supabase Auth en Clerk voor AI-gebouwde apps: directe RLS-integratie, inlogcomponenten, B2B-organisaties, MFA, kosten op schaal, EU-gegevenslocatie en migratie."
 Trefwoorden: supabase auth vs clerk, clerk vs supabase, authenticatie ai-gebouwde app, clerk organisaties b2b, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: Technische Solo-Oprichter / Indie Hacker
@@ -17,7 +18,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-05",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/supabase-auth-vs-clerk-for-ai-built-apps" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/supabase-auth-vs-clerk-voor-ai-gebouwde-apps/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase Auth documentation", "url": "https://supabase.com/docs/guides/auth" },
     { "@type": "CreativeWork", "name": "Supabase: Third-party auth with Clerk", "url": "https://supabase.com/docs/guides/auth/third-party/clerk" },
@@ -55,7 +56,7 @@ Als uw AI-gebouwde app Supabase gebruikt, is authenticatie er al: Supabase Auth,
 - De meeste consumentenapps en eenvoudige B2B-apps
 - U wilt één leverancier en één plek voor gebruikersgegevens
 - Uw toegangsregels staan in RLS en u wilt dat `auth.uid()` gewoon werkt
-- U vindt het geen probleem om flows voor uitnodigingen en organisaties te bouwen, zoals in onze [gids over teams en uitnodigingen](https://launchstudio.eu/nl/blog/how-do-i-add-teams-and-invites-to-my-saas)
+- U vindt het geen probleem om flows voor uitnodigingen en organisaties te bouwen, zoals in onze [gids over teams en uitnodigingen](https://launchstudio.eu/hoe-voeg-ik-teams-en-uitnodigingen-toe-aan-mijn-ai-gebouwde-saas/)
 
 ## Wanneer Clerk de Moeite Waard Is
 
@@ -161,9 +162,9 @@ LaunchStudio vergeleek samen met Tim beide routes. Omdat zijn klanten Nederlands
 > *"Clerk leek de snelle route. Blijven bij wat mijn database al begreep, bleek sneller."*
 > - **Tim Schouten, Oprichter, Offertetracker (Den Bosch)**
 
-**Kosten & Doorlooptijd:** €3.800 (inloggen met Microsoft, organisaties, uitnodigingen, RLS op basis van rollen en MFA) - afgerond in 10 werkdagen.
+**Kosten & Doorlooptijd:** €3.800 [inloggen met Microsoft, organisaties, uitnodigingen, RLS op basis van rollen en MFA] - afgerond in 10 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan ik Clerk gebruiken met Supabase?
 
