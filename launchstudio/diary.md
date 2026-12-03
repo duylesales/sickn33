@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 03
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 91 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/91-launchstudio-vs-a-dutch-development-agency-dutch.md)
+  - **Tiêu đề EN**: *LaunchStudio vs a Dutch Development Agency*
+  - **Tiêu đề NL**: *LaunchStudio vs een Nederlands Ontwikkelbureau*
+  - **Slug Full Title EN / NL**: `launchstudio-vs-a-dutch-development-agency` / `launchstudio-vs-een-nederlands-ontwikkelbureau`
+  - **Yoast SEO Focus Keyphrase**: EN: `launchstudio vs agency` / NL: `launchstudio vs bureau` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2529`).
+    - **Đăng tải bản EN (Post ID: 2530)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2529`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2531)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2529`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 91 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/launchstudio-vs-a-dutch-development-agency/](https://launchstudio.eu/launchstudio-vs-a-dutch-development-agency/) (Post ID: `2530`)
+    - NL: [https://launchstudio.eu/launchstudio-vs-een-nederlands-ontwikkelbureau/](https://launchstudio.eu/launchstudio-vs-een-nederlands-ontwikkelbureau/) (Post ID: `2531`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 88 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/88-supabase-auth-vs-clerk-for-ai-built-apps.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/88-supabase-auth-vs-clerk-for-ai-built-apps.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/88-supabase-auth-vs-clerk-for-ai-built-apps-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/88-supabase-auth-vs-clerk-for-ai-built-apps-dutch.md)
