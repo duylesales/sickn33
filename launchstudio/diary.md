@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 04
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 95 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email-dutch.md)
+  - **Tiêu đề EN**: *Build vs Buy for SaaS Features: Auth, Billing, Email and More*
+  - **Tiêu đề NL**: *Zelf Bouwen of Inkopen voor SaaS-Functies: Authenticatie, Facturering, E-mail en Meer*
+  - **Slug Full Title EN / NL**: `build-vs-buy-for-saas-features-auth-billing-email-and-more` / `zelf-bouwen-of-inkopen-voor-saas-functies-authenticatie-facturering-e-mail-en-meer`
+  - **Yoast SEO Focus Keyphrase**: EN: `build vs buy saas features` / NL: `zelf bouwen of inkopen saas-functies` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2549`).
+    - **Đăng tải bản EN (Post ID: 2550)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2549`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2551)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2549`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 95 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/build-vs-buy-for-saas-features-auth-billing-email-and-more/](https://launchstudio.eu/build-vs-buy-for-saas-features-auth-billing-email-and-more/) (Post ID: `2550`)
+    - NL: [https://launchstudio.eu/zelf-bouwen-of-inkopen-voor-saas-functies-authenticatie-facturering-e-mail-en-meer/](https://launchstudio.eu/zelf-bouwen-of-inkopen-voor-saas-functies-authenticatie-facturering-e-mail-en-meer/) (Post ID: `2551`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 93 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/93-rebuild-vs-refactor-an-ai-built-app-dutch.md)
