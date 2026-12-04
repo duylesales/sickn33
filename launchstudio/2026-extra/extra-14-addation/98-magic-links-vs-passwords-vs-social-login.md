@@ -1,5 +1,6 @@
 ---
 Title: "Magic Links vs Passwords vs Social Login: Choosing Sign-In for Your App"
+Description: "Compare magic links, passwords, one-time codes, passkeys, and social login for AI-built apps: security trade-offs, UX conversion, account linking, and MFA."
 Keywords: magic links vs passwords, social login vs password, passwordless login saas, supabase login options, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-15",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/magic-links-vs-passwords-vs-social-login" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/magic-links-vs-passwords-vs-social-login-choosing-sign-in-for-your-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "NIST SP 800-63B: Digital Identity Guidelines", "url": "https://pages.nist.gov/800-63-3/sp800-63b.html" },
     { "@type": "CreativeWork", "name": "Verizon Data Breach Investigations Report", "url": "https://www.verizon.com/business/resources/reports/dbir/" },
@@ -52,21 +53,21 @@ Sign-in is the first thing every user does and the place many give up. AI builde
 
 | Audience | Recommended primary methods |
 | --- | --- |
-| Consumers on mobile | Social login (Google, Apple) plus email code |
+| Consumers on mobile | Social login [Google, Apple] plus email code |
 | B2B office users | Microsoft and Google login plus email/password with MFA |
 | Infrequent users (e.g. annual bookings) | Magic link or email code: no password to forget |
-| Sensitive data (finance, health) | Password or SSO with MFA required |
+| Sensitive data [finance, health] | Password or SSO with MFA required |
 | Older or less technical users | Email and password or email code, with clear instructions |
 
 ## Common Problems
 
-**Magic links failing in corporate environments:** security scanners click links before users do. Email one-time codes avoid this. See our article on [Supabase emails not arriving](https://launchstudio.eu/en/blog/why-are-my-supabase-signup-emails-not-arriving).
+**Magic links failing in corporate environments:** security scanners click links before users do. Email one-time codes avoid this. See our article on [Supabase emails not arriving](https://launchstudio.eu/en/why-are-my-supabase-sign-up-emails-not-arriving/).
 
 **Duplicate accounts:** users sign up with email, later click "Continue with Google" and get a second account. Configure identity linking for verified emails.
 
 **Social-only sign-in:** some users do not want to use Google or Microsoft. Always offer an email-based fallback.
 
-**No MFA option for sensitive apps:** add it, as described in our [two-factor authentication guide](https://launchstudio.eu/en/blog/how-do-i-add-two-factor-authentication-to-my-app).
+**No MFA option for sensitive apps:** add it, as described in our [two-factor authentication guide](https://launchstudio.eu/en/how-do-i-add-two-factor-authentication-to-my-ai-built-app/).
 
 ## A Sensible Default for Most SaaS
 
@@ -168,9 +169,9 @@ LaunchStudio switched guests to email one-time codes as the primary method, kept
 > *"My guests log in once a year. Asking them to remember a password was asking for a phone call."*
 > - **Gerrit Hoekman, Founder, Kampeerplek (Ommen)**
 
-**Cost & Timeline:** €1,150 (Launch Ready package: OTP login, staff MFA, Google login, identity linking, SMTP and multilingual login screen) - completed in 4 business days.
+**Cost & Timeline:** €1,150 [Launch Ready package: OTP login, staff MFA, Google login, identity linking, SMTP and multilingual login screen] - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Are magic links more secure than passwords?
 

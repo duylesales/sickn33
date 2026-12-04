@@ -1,5 +1,6 @@
 ---
 Titel: "Magic Links vs Wachtwoorden vs Social Login: De Inlogmethode voor Uw App Kiezen"
+Beschrijving: "Vergelijk magic links, wachtwoorden, eenmalige codes, passkeys en social login voor AI-gebouwde apps: beveiliging, conversie, accountkoppeling en MFA."
 Trefwoorden: magic links vs wachtwoorden, social login vs wachtwoord, inloggen zonder wachtwoord saas, inlogopties supabase, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-15",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/magic-links-vs-passwords-vs-social-login" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/magic-links-vs-wachtwoorden-vs-social-login-de-inlogmethode-voor-uw-app-kiezen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "NIST SP 800-63B: Digital Identity Guidelines", "url": "https://pages.nist.gov/800-63-3/sp800-63b.html" },
     { "@type": "CreativeWork", "name": "Verizon Data Breach Investigations Report", "url": "https://www.verizon.com/business/resources/reports/dbir/" },
@@ -52,21 +53,21 @@ Inloggen is het eerste wat elke gebruiker doet, en de plek waar velen afhaken. A
 
 | Doelgroep | Aanbevolen belangrijkste methoden |
 | --- | --- |
-| Consumenten op mobiel | Social login (Google, Apple) plus een code per e-mail |
+| Consumenten op mobiel | Social login [Google, Apple] plus een code per e-mail |
 | Zakelijke kantoorgebruikers | Inloggen met Microsoft en Google plus e-mail/wachtwoord met MFA |
 | Incidentele gebruikers (bijv. jaarlijkse boekingen) | Magic link of code per e-mail: geen wachtwoord om te vergeten |
-| Gevoelige gegevens (financiën, zorg) | Wachtwoord of SSO met verplichte MFA |
+| Gevoelige gegevens [financiën, zorg] | Wachtwoord of SSO met verplichte MFA |
 | Oudere of minder technische gebruikers | E-mail en wachtwoord of een code per e-mail, met duidelijke instructies |
 
 ## Veelvoorkomende Problemen
 
-**Magic links die falen in zakelijke omgevingen:** beveiligingsscanners klikken op links voordat gebruikers dat doen. Eenmalige codes per e-mail vermijden dit. Zie ons artikel over [registratiemails van Supabase die niet aankomen](https://launchstudio.eu/nl/blog/why-are-my-supabase-signup-emails-not-arriving).
+**Magic links die falen in zakelijke omgevingen:** beveiligingsscanners klikken op links voordat gebruikers dat doen. Eenmalige codes per e-mail vermijden dit. Zie ons artikel over [registratiemails van Supabase die niet aankomen](https://launchstudio.eu/waarom-komen-de-registratiemails-van-mijn-supabase-app-niet-aan/).
 
 **Dubbele accounts:** gebruikers registreren zich met e-mail, klikken later op "Doorgaan met Google" en krijgen een tweede account. Stel het koppelen van identiteiten in voor geverifieerde e-mailadressen.
 
 **Alleen social login:** sommige gebruikers willen Google of Microsoft niet gebruiken. Bied altijd een terugvaloptie op basis van e-mail.
 
-**Geen MFA-optie voor gevoelige apps:** voeg die toe, zoals beschreven in onze [gids over tweestapsverificatie](https://launchstudio.eu/nl/blog/how-do-i-add-two-factor-authentication-to-my-app).
+**Geen MFA-optie voor gevoelige apps:** voeg die toe, zoals beschreven in onze [gids over tweestapsverificatie](https://launchstudio.eu/hoe-voeg-ik-tweestapsverificatie-toe-aan-mijn-ai-gebouwde-app/).
 
 ## Een Verstandige Standaard voor de Meeste SaaS
 
@@ -168,9 +169,9 @@ LaunchStudio zette eenmalige codes per e-mail in als belangrijkste methode voor 
 > *"Mijn gasten loggen één keer per jaar in. Hen vragen een wachtwoord te onthouden, was vragen om een telefoontje."*
 > - **Gerrit Hoekman, Oprichter, Kampeerplek (Ommen)**
 
-**Kosten & Doorlooptijd:** €1.150 (Launch Ready-pakket: inloggen met eenmalige codes, MFA voor medewerkers, inloggen met Google, koppelen van identiteiten, SMTP en een meertalig inlogscherm) - afgerond in 4 werkdagen.
+**Kosten & Doorlooptijd:** €1.150 [Launch Ready-pakket: inloggen met eenmalige codes, MFA voor medewerkers, inloggen met Google, koppelen van identiteiten, SMTP en een meertalig inlogscherm] - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Zijn magic links veiliger dan wachtwoorden?
 
