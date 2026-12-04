@@ -1,5 +1,6 @@
 ---
 Titel: "Mollie vs Stripe voor Abonnementen in Nederland"
+Beschrijving: "Vergelijk Mollie vs Stripe voor Nederlandse SaaS-abonnementen: iDEAL-SEPA-machtigingen, verrekening, klantportaal, btw-facturatie, kosten en overstappen."
 Trefwoorden: mollie vs stripe abonnementen, stripe billing vs mollie subscriptions, terugkerende betalingen nederlandse saas, ideal abonnementsprovider, LaunchStudio, Manifera
 Koperfase: Beslissing
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-14",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/mollie-vs-stripe-for-subscriptions-in-the-netherlands" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/mollie-vs-stripe-voor-abonnementen-in-nederland/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Mollie: Recurring payments", "url": "https://docs.mollie.com/docs/recurring-payments" },
     { "@type": "CreativeWork", "name": "Stripe Billing: Subscriptions", "url": "https://docs.stripe.com/billing/subscriptions/overview" },
@@ -73,11 +74,11 @@ Voor losse betalingen in Nederland liggen Mollie en Stripe dicht bij elkaar: bei
 - Respijtperiodes en duidelijke meldingen bij mislukte verlengingen
 - Limieten per abonnement die in uw app worden afgedwongen
 
-Onze gidsen over [terugkerende betalingen met iDEAL via Mollie](https://launchstudio.eu/nl/blog/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie) en [Stripe-abonnementen in Lovable](https://launchstudio.eu/nl/blog/how-do-i-add-stripe-subscriptions-to-a-lovable-app) tonen beide implementaties.
+Onze gidsen over [terugkerende betalingen met iDEAL via Mollie](https://launchstudio.eu/terugkerende-ideal-betalingen-voor-saas-sepa-incasso-met-mollie/) en [Stripe-betaalopties](https://launchstudio.eu/stripe-checkout-vs-payment-links-vs-ingebedde-betalingen/) tonen beide implementaties.
 
 ## Kosten
 
-Beide rekenen per transactie, met tarieven die afhangen van de betaalmethode en het abonnement; de extra functies van Stripe voor facturering en btw kunnen eigen kosten hebben. Vergelijk op basis van uw verwachte mix van methoden (eerste betalingen met iDEAL, verlengingen via SEPA, kaarten) in plaats van op de genoemde standaardtarieven.
+Beide rekenen per transactie, met tarieven die afhangen van de betaalmethode en het abonnement; de extra functies van Stripe voor facturering en btw kunnen eigen kosten hebben. Vergelijk op basis van uw verwachte mix van methoden [eerste betalingen met iDEAL, verlengingen via SEPA, kaarten] in plaats van op de genoemde standaardtarieven.
 
 ## Hoe Terugkerende Betalingen bij Mollie Werken
 
@@ -175,9 +176,9 @@ LaunchStudio vergeleek samen met Annemiek beide opties. Omdat haar prijzen per p
 > *"Mollie was perfect voor mijn eerste prijsmodel. Mijn tweede prijsmodel had een factureringssysteem nodig, niet alleen een betaalprovider."*
 > - **Annemiek Smit, Oprichter, Winkelrooster (Zwolle)**
 
-**Kosten & Doorlooptijd:** €4.700 (Launch & Grow-pakket: inrichting van Stripe Billing, prijzen per plaats en proefperiodes, migratie van machtigingen, portaal, btw en synchronisatie met de boekhouding) - afgerond in 13 werkdagen, plus €49/maand voor beheerde hosting.
+**Kosten & Doorlooptijd:** €4.700 [Launch & Grow-pakket: inrichting van Stripe Billing, prijzen per plaats en proefperiodes, migratie van machtigingen, portaal, btw en synchronisatie met de boekhouding] - afgerond in 13 werkdagen, plus €49/maand voor beheerde hosting.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan Mollie SaaS-abonnementen aan?
 

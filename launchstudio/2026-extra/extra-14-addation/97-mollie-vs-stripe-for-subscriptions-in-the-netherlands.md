@@ -1,5 +1,6 @@
 ---
 Title: "Mollie vs Stripe for Subscriptions in the Netherlands"
+Description: "Compare Mollie vs Stripe for Dutch SaaS subscriptions: iDEAL-initiated SEPA Direct Debit mandates, proration, customer portal, VAT invoicing, fees, and migration."
 Keywords: mollie vs stripe subscriptions, stripe billing vs mollie subscriptions, dutch saas recurring payments, ideal subscription provider, LaunchStudio, Manifera
 Buyer Stage: Decision
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-14",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/mollie-vs-stripe-for-subscriptions-in-the-netherlands" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/mollie-vs-stripe-for-subscriptions-in-the-netherlands/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Mollie: Recurring payments", "url": "https://docs.mollie.com/docs/recurring-payments" },
     { "@type": "CreativeWork", "name": "Stripe Billing: Subscriptions", "url": "https://docs.stripe.com/billing/subscriptions/overview" },
@@ -73,11 +74,11 @@ For one-off payments in the Netherlands, Mollie and Stripe are close: both handl
 - Grace periods and clear messages for failed renewals
 - Plan limits enforced in your app
 
-Our guides on [iDEAL recurring payments with Mollie](https://launchstudio.eu/en/blog/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie) and [Stripe subscriptions in Lovable](https://launchstudio.eu/en/blog/how-do-i-add-stripe-subscriptions-to-a-lovable-app) show both implementations.
+Our guides on [iDEAL recurring payments with Mollie](https://launchstudio.eu/en/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie/) and [Stripe payment options](https://launchstudio.eu/en/stripe-checkout-vs-payment-links-vs-embedded-payments/) show both implementations.
 
 ## Costs
 
-Both charge per transaction, with rates depending on payment method and plan; Stripe's extra billing and tax features may have additional fees. Compare on your expected method mix (iDEAL first payments, SEPA renewals, cards) rather than headline rates.
+Both charge per transaction, with rates depending on payment method and plan; Stripe's extra billing and tax features may have additional fees. Compare on your expected method mix [iDEAL first payments, SEPA renewals, cards] rather than headline rates.
 
 ## How Recurring Payments Work With Mollie
 
@@ -158,7 +159,7 @@ Pick the provider that matches how your customers want to pay and how complex yo
 
 ## Getting Subscriptions Right
 
-LaunchStudio implements subscriptions with either provider in Launch & Grow engagements (€2,500-€7,500 plus €49 per month). LaunchStudio is backed by Manifera, which has integrated both providers for Dutch clients over 11+ years from Herengracht 420 in Amsterdam and its development centre in Ho Chi Minh City; see [Manifera's technologies](https://www.manifera.com/about-us/manifera-technologies/). Official docs: [Mollie recurring payments](https://docs.mollie.com/docs/recurring-payments) and [Stripe Billing](https://docs.stripe.com/billing).
+LaunchStudio implements subscriptions with either provider in Launch & Grow engagements [€2,500-€7,500 plus €49 per month]. LaunchStudio is backed by Manifera, which has integrated both providers for Dutch clients over 11+ years from Herengracht 420 in Amsterdam and its development centre in Ho Chi Minh City; see [Manifera's technologies](https://www.manifera.com/about-us/manifera-technologies/). Official docs: [Mollie recurring payments](https://docs.mollie.com/docs/recurring-payments) and [Stripe Billing](https://docs.stripe.com/billing).
 
 ## Real example
 
@@ -175,9 +176,9 @@ LaunchStudio compared both options with Annemiek. Because her pricing had become
 > *"Mollie was perfect for my first pricing model. My second pricing model needed a billing system, not just a payment provider."*
 > - **Annemiek Smit, Founder, Winkelrooster (Zwolle)**
 
-**Cost & Timeline:** €4,700 (Launch & Grow package: Stripe Billing setup, seat pricing and trials, mandate migration, portal, tax and bookkeeping sync) - completed in 13 business days, plus €49/month managed hosting.
+**Cost & Timeline:** €4,700 [Launch & Grow package: Stripe Billing setup, seat pricing and trials, mandate migration, portal, tax and bookkeeping sync] - completed in 13 business days, plus €49/month managed hosting.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can Mollie handle SaaS subscriptions?
 
