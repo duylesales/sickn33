@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 04
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 94 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/94-single-tenant-vs-multi-tenant-for-b2b-saas-dutch.md)
+  - **Tiêu đề EN**: *Single-Tenant vs Multi-Tenant for a B2B SaaS Founder*
+  - **Tiêu đề NL**: *Single-Tenant vs Multi-Tenant voor een B2B-SaaS-Oprichter*
+  - **Slug Full Title EN / NL**: `single-tenant-vs-multi-tenant-for-a-b2b-saas-founder` / `single-tenant-vs-multi-tenant-voor-een-b2b-saas-oprichter`
+  - **Yoast SEO Focus Keyphrase**: EN: `single tenant vs multi tenant` / NL: `single tenant vs multi tenant` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2579`).
+    - **Đăng tải bản EN (Post ID: 2580)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2579`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2581)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2579`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 94 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/single-tenant-vs-multi-tenant-for-a-b2b-saas-founder/](https://launchstudio.eu/single-tenant-vs-multi-tenant-for-a-b2b-saas-founder/) (Post ID: `2580`)
+    - NL: [https://launchstudio.eu/single-tenant-vs-multi-tenant-voor-een-b2b-saas-oprichter/](https://launchstudio.eu/single-tenant-vs-multi-tenant-voor-een-b2b-saas-oprichter/) (Post ID: `2581`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 100 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/100-lovable-vs-retool-for-internal-tools-dutch.md)
