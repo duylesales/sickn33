@@ -1,23 +1,24 @@
 ---
-Title: "Prototype vs MVP vs Production App: What's the Difference?"
+Title: "Prototype vs MVP vs Production App: What Is the Difference?"
+Description: "Learn the practical difference between a prototype, MVP, and production app for AI-built products: security, payments, operations, budgets, and launch checklists."
 Keywords: prototype vs mvp, mvp vs production app, ai prototype definition, production ready meaning, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: AI-Native Founder (Non-Technical)
 ---
 
-# Prototype vs MVP vs Production App: What's the Difference?
+# Prototype vs MVP vs Production App: What Is the Difference?
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Prototype vs MVP vs Production App: What's the Difference?",
+  "headline": "Prototype vs MVP vs Production App: What Is the Difference?",
   "description": "Founders use prototype, MVP and production app interchangeably, which leads to wrong expectations about cost, time and risk. This guide defines each stage for AI-built products, what it must include and how to move from one to the next.",
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-13",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/prototype-vs-mvp-vs-production-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/prototype-vs-mvp-vs-production-app-what-is-the-difference/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Eric Ries: The Lean Startup", "url": "https://theleanstartup.com/" },
     { "@type": "CreativeWork", "name": "Veracode 2025 GenAI Code Security Report", "url": "https://www.veracode.com/resources/analyst-reports/2025-genai-code-security-report/" },
@@ -162,7 +163,7 @@ Name your stage honestly, then build the foundations it requires.
 
 ## Where LaunchStudio Fits
 
-LaunchStudio's Launch Ready package (€800-€3,500) turns AI-built prototypes into MVPs that can safely serve paying customers. Launch & Grow (€2,500-€7,500 plus €49 per month) adds payments, managed hosting, email and support for the step towards production. Our [25-point vibe code audit checklist](https://launchstudio.eu/en/blog/vibe-code-audit-checklist-25-checks-before-launch) shows the MVP threshold in practice.
+LaunchStudio's Launch Ready package [€800-€3,500] turns AI-built prototypes into MVPs that can safely serve paying customers. Launch & Grow [€2,500-€7,500 plus €49 per month] adds payments, managed hosting, email and support for the step towards production. Our [pre-launch testing guide for AI-built apps](https://launchstudio.eu/en/how-do-i-test-my-ai-built-app-before-launch/) shows the MVP threshold in practice.
 
 LaunchStudio is powered by Manifera, a software development company with 11+ years of experience taking products from MVP to mature production systems, from Amsterdam, Singapore and Ho Chi Minh City; see [Manifera's about page](https://www.manifera.com/about-us/). Eric Ries's [Lean Startup](https://theleanstartup.com/) popularised the MVP concept.
 
@@ -172,7 +173,7 @@ LaunchStudio is powered by Manifera, a software development company with 11+ yea
 
 Noah de Bruijn built Studiezaal in Lovable: a platform where tutors rent quiet study rooms in libraries and community centres by the hour. He called it his MVP and announced a launch to 200 tutors on a mailing list.
 
-A friend in software asked what happened if two tutors booked the same room at once (both succeeded), whether tutors could see each other's bookings (they could, with phone numbers), and where payments were confirmed (on the success page). There were no backups and no monitoring.
+A friend in software asked what happened if two tutors booked the same room at once (both succeeded), whether tutors could see each other's bookings [they could, with phone numbers], and where payments were confirmed (on the success page). There were no backups and no monitoring.
 
 Noah delayed the launch by ten days. LaunchStudio made booking atomic with a database constraint, fixed Row Level Security, connected payments to verified webhooks, enabled backups and monitoring, and set up a simple staging environment.
 
@@ -181,9 +182,9 @@ Noah delayed the launch by ten days. LaunchStudio made booking atomic with a dat
 > *"My MVP had all the features. It just didn't have the parts that make it safe for anyone except me to use."*
 > - **Noah de Bruijn, Founder, Studiezaal (Leiden)**
 
-**Cost & Timeline:** €1,900 (Launch Ready package: atomic booking, RLS, payment webhooks, backups, monitoring and staging) - completed in 7 business days.
+**Cost & Timeline:** €1,900 [Launch Ready package: atomic booking, RLS, payment webhooks, backups, monitoring and staging] - completed in 7 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is a Lovable app a prototype or an MVP?
 

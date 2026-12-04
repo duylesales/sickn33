@@ -1,5 +1,6 @@
 ---
 Titel: "Prototype vs MVP vs Productieapp: Wat Is het Verschil?"
+Beschrijving: "Leer het praktische verschil tussen een prototype, MVP en productieapp voor AI-gebouwde producten: beveiliging, betalingen, beheer, budget en lanceringschecklists."
 Trefwoorden: prototype vs mvp, mvp vs productieapp, definitie ai-prototype, betekenis klaar voor productie, LaunchStudio, Manifera
 Koperfase: Bewustwording
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-13",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/prototype-vs-mvp-vs-production-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/prototype-vs-mvp-vs-productieapp-wat-is-het-verschil/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Eric Ries: The Lean Startup", "url": "https://theleanstartup.com/" },
     { "@type": "CreativeWork", "name": "Veracode 2025 GenAI Code Security Report", "url": "https://www.veracode.com/resources/analyst-reports/2025-genai-code-security-report/" },
@@ -162,7 +163,7 @@ Benoem uw fase eerlijk, en bouw daarna de basis die die fase vraagt.
 
 ## Waar LaunchStudio Past
 
-Het Launch Ready-pakket van LaunchStudio (€800-€3.500) maakt van AI-gebouwde prototypes MVP's die veilig betalende klanten kunnen bedienen. Launch & Grow (€2.500-€7.500 plus €49 per maand) voegt betalingen, beheerde hosting, e-mail en support toe voor de stap richting productie. Onze [checklist van 25 punten voor een vibe code-audit](https://launchstudio.eu/nl/blog/vibe-code-audit-checklist-25-checks-before-launch) laat de drempel voor een MVP in de praktijk zien.
+Het Launch Ready-pakket van LaunchStudio (€800-€3.500) maakt van AI-gebouwde prototypes MVP's die veilig betalende klanten kunnen bedienen. Launch & Grow (€2.500-€7.500 plus €49 per maand) voegt betalingen, beheerde hosting, e-mail en support toe voor de stap richting productie. Onze [gids voor het testen van een AI-gebouwde app vóór de lancering](https://launchstudio.eu/hoe-test-ik-mijn-ai-gebouwde-app-voor-de-lancering/) laat de drempel voor een MVP in de praktijk zien.
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelbedrijf met 11+ jaar ervaring in het begeleiden van producten van MVP tot volwassen productiesystemen, vanuit Amsterdam, Singapore en Ho Chi Minh-stad; zie [de over-ons-pagina van Manifera](https://www.manifera.com/about-us/). [The Lean Startup](https://theleanstartup.com/) van Eric Ries maakte het begrip MVP populair.
 
@@ -172,7 +173,7 @@ LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelbedrijf met 1
 
 Noah de Bruijn bouwde Studiezaal in Lovable: een platform waarop bijlesdocenten per uur stille studieruimtes huren in bibliotheken en buurthuizen. Hij noemde het zijn MVP en kondigde een lancering aan bij 200 bijlesdocenten op een mailinglijst.
 
-Een bevriende softwareontwikkelaar vroeg wat er gebeurde als twee docenten tegelijk dezelfde ruimte boekten (beide boekingen slaagden), of docenten elkaars boekingen konden zien (dat konden ze, met telefoonnummers), en waar betalingen werden bevestigd (op de succespagina). Er waren geen back-ups en geen monitoring.
+Een bevriende softwareontwikkelaar vroeg wat er gebeurde als twee docenten tegelijk dezelfde ruimte boekten (beide boekingen slaagden), of docenten elkaars boekingen konden zien [dat konden ze, met telefoonnummers], en waar betalingen werden bevestigd (op de succespagina). Er waren geen back-ups en geen monitoring.
 
 Noah stelde de lancering tien dagen uit. LaunchStudio maakte het boeken atomair met een constraint in de database, herstelde de Row Level Security, koppelde betalingen aan geverifieerde webhooks, schakelde back-ups en monitoring in en richtte een eenvoudige stagingomgeving in.
 
@@ -181,9 +182,9 @@ Noah stelde de lancering tien dagen uit. LaunchStudio maakte het boeken atomair 
 > *"Mijn MVP had alle functies. Alleen niet de onderdelen die hem veilig maken voor iedereen behalve mij."*
 > - **Noah de Bruijn, Oprichter, Studiezaal (Leiden)**
 
-**Kosten & Doorlooptijd:** €1.900 (Launch Ready-pakket: atomair boeken, RLS, betaalwebhooks, back-ups, monitoring en staging) - afgerond in 7 werkdagen.
+**Kosten & Doorlooptijd:** €1.900 [Launch Ready-pakket: atomair boeken, RLS, betaalwebhooks, back-ups, monitoring en staging] - afgerond in 7 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is een Lovable-app een prototype of een MVP?
 
