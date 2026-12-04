@@ -1,5 +1,6 @@
 ---
 Titel: "Lovable Cloud vs Uw Eigen Supabase: Waarmee Begint U?"
+Beschrijving: "Vergelijk Lovable Cloud met uw eigen Supabase-project: snelheid bij de start, eigendom, EU-regio's, AVG-verwerkersovereenkomst, staging, back-ups en migratie."
 Trefwoorden: lovable cloud vs supabase, lovable cloud of eigen supabase, backendkeuze lovable, supabase koppelen aan lovable, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-16",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/lovable-cloud-vs-your-own-supabase-which-to-start-with" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/lovable-cloud-vs-uw-eigen-supabase-waarmee-begint-u/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
     { "@type": "CreativeWork", "name": "Supabase documentation", "url": "https://supabase.com/docs" },
@@ -66,7 +67,7 @@ Wanneer u een nieuw Lovable-project begint, kunt u Lovable de backend laten leve
 
 ## Een Praktische Regel
 
-Is het product een experiment, dan is Lovable Cloud prima. Bouwt u een bedrijf dat gegevens van anderen gaat beheren, begin dan met uw eigen Supabase-project in een EU-regio. De extra inrichting kost minder dan een uur en voorkomt een migratie zoals beschreven in onze [gids voor migratie vanaf Lovable Cloud](https://launchstudio.eu/nl/blog/how-to-migrate-from-lovable-cloud-to-your-own-supabase).
+Is het product een experiment, dan is Lovable Cloud prima. Bouwt u een bedrijf dat gegevens van anderen gaat beheren, begin dan met uw eigen Supabase-project in een EU-regio. De extra inrichting kost minder dan een uur en voorkomt de afhankelijkheids- en migratierisico's uit onze gids over [uw Lovable-app onafhankelijk houden](https://launchstudio.eu/wat-gebeurt-er-met-mijn-app-als-lovable-de-prijzen-wijzigt-of-stopt/).
 
 ## Wat Niet Verandert
 
@@ -168,9 +169,9 @@ Hij vroeg LaunchStudio het vanaf dag één goed in te richten. De engineers maak
 > *"De eerste keer migreerde ik nadat de vragen kwamen. De tweede keer had ik de antwoorden al voordat iemand ze stelde."*
 > - **Frank Mulder, Oprichter, Huisartsenrooster (Deventer)**
 
-**Kosten & Doorlooptijd:** €1.350 (Supabase-organisatie van het bedrijf, productie- en stagingprojecten in de EU, koppeling met Lovable, verwerkersovereenkomst, inrichting van migraties, eerste RLS en MFA) - afgerond in 4 werkdagen.
+**Kosten & Doorlooptijd:** €1.350 [Supabase-organisatie van het bedrijf, productie- en stagingprojecten in de EU, koppeling met Lovable, verwerkersovereenkomst, inrichting van migraties, eerste RLS en MFA] - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is Lovable Cloud gebouwd op Supabase?
 

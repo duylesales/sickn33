@@ -1,5 +1,6 @@
 ---
 Title: "Lovable Cloud vs Your Own Supabase: Which Should You Start With?"
+Description: "Compare Lovable Cloud vs connecting your own Supabase project: setup speed, account ownership, EU regions, GDPR agreements, staging, backups, and migration."
 Keywords: lovable cloud vs supabase, lovable cloud or own supabase, lovable backend choice, connect supabase lovable, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-16",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/lovable-cloud-vs-your-own-supabase-which-to-start-with" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/lovable-cloud-vs-your-own-supabase-which-should-you-start-with/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
     { "@type": "CreativeWork", "name": "Supabase documentation", "url": "https://supabase.com/docs" },
@@ -66,7 +67,7 @@ When you start a new Lovable project, you can let Lovable provide the backend th
 
 ## A Practical Rule
 
-If the product is an experiment, Lovable Cloud is fine. If you are building a business that will hold other people's data, start with your own Supabase project in an EU region. The extra setup takes less than an hour and avoids a migration like the ones described in our [Lovable Cloud migration guide](https://launchstudio.eu/en/blog/how-to-migrate-from-lovable-cloud-to-your-own-supabase).
+If the product is an experiment, Lovable Cloud is fine. If you are building a business that will hold other people's data, start with your own Supabase project in an EU region. The extra setup takes less than an hour and avoids the lock-in and migration risks covered in our guide on [keeping your Lovable app independent](https://launchstudio.eu/en/what-happens-to-my-app-if-lovable-changes-pricing-or-shuts-down/).
 
 ## What Doesn't Change
 
@@ -168,9 +169,9 @@ He asked LaunchStudio to set it up right from day one. Engineers created a Supab
 > *"The first time, I migrated after the questions came. The second time, I had the answers before anyone asked."*
 > - **Frank Mulder, Founder, Huisartsenrooster (Deventer)**
 
-**Cost & Timeline:** €1,350 (company Supabase organisation, EU production and staging projects, Lovable connection, DPA, migrations setup, initial RLS and MFA) - completed in 4 business days.
+**Cost & Timeline:** €1,350 [company Supabase organisation, EU production and staging projects, Lovable connection, DPA, migrations setup, initial RLS and MFA] - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is Lovable Cloud built on Supabase?
 
