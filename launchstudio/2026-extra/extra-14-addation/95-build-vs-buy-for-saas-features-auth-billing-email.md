@@ -1,5 +1,6 @@
 ---
 Title: "Build vs Buy for SaaS Features: Auth, Billing, Email and More"
+Description: "Decide when to build vs buy SaaS features like auth, billing, email, and analytics with a practical guide to cost, GDPR processors, and integration glue."
 Keywords: build vs buy saas features, saas billing build or buy, auth service vs custom, ai-built saas components, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-12",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/build-vs-buy-for-saas-features-auth-billing-email" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/build-vs-buy-for-saas-features-auth-billing-email-and-more/" },
   "citation": [
     { "@type": "CreativeWork", "name": "OWASP Authentication Cheat Sheet", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" },
     { "@type": "CreativeWork", "name": "Google: Email sender guidelines", "url": "https://support.google.com/a/answer/81126" },
@@ -41,12 +42,12 @@ AI builders have made building cheap. Ask for a billing system, an email sender 
 
 | Feature | Recommendation | Why |
 | --- | --- | --- |
-| Authentication | Buy (Supabase Auth, Clerk, Auth0) | Security-critical, standards-heavy, many edge cases |
-| Payments and billing | Buy (Stripe, Mollie), build only the glue | Compliance, local methods, retries, tax |
-| Invoicing and bookkeeping | Buy (Stripe Invoicing, Moneybird) | Legal requirements, numbering, retention |
-| Transactional email delivery | Buy (Postmark, Resend, Mailgun) | Deliverability is hard to build |
+| Authentication | Buy [Supabase Auth, Clerk, Auth0] | Security-critical, standards-heavy, many edge cases |
+| Payments and billing | Buy [Stripe, Mollie], build only the glue | Compliance, local methods, retries, tax |
+| Invoicing and bookkeeping | Buy [Stripe Invoicing, Moneybird] | Legal requirements, numbering, retention |
+| Transactional email delivery | Buy [Postmark, Resend, Mailgun] | Deliverability is hard to build |
 | Email templates and triggers | Build | Specific to your product |
-| File storage | Buy (Supabase Storage, S3), build access rules | Durability and scale are solved problems |
+| File storage | Buy [Supabase Storage, S3], build access rules | Durability and scale are solved problems |
 | Search | Usually build on Postgres; buy for large scale | Postgres full-text often enough early |
 | Analytics | Buy, privacy-friendly | Building dashboards for metrics is a distraction |
 | Error tracking and uptime | Buy | Cheap, mature tools |
@@ -65,7 +66,7 @@ When building costs only prompts, the hidden costs are easy to overlook: securit
 
 ## The Glue Is Where Your Work Goes
 
-Buying a service does not remove work; it moves it to integration: webhooks, mapping, error handling, testing. That glue is where most bugs hide, so give it attention. Our guides on [Stripe subscriptions](https://launchstudio.eu/en/blog/how-do-i-add-stripe-subscriptions-to-a-lovable-app) and [Moneybird integration](https://launchstudio.eu/en/blog/moneybird-integration-for-ai-built-saas) show what solid glue looks like.
+Buying a service does not remove work; it moves it to integration: webhooks, mapping, error handling, testing. That glue is where most bugs hide, so give it attention. Our guides on [Stripe integration options](https://launchstudio.eu/en/stripe-checkout-vs-payment-links-vs-embedded-payments/) and [iDEAL recurring payments with Mollie](https://launchstudio.eu/en/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie/) show what solid glue looks like.
 
 ## Processor Count and GDPR
 
@@ -170,9 +171,9 @@ LaunchStudio migrated authentication to Supabase Auth with a password reset camp
 > *"I could build all of it. That was exactly the problem: I was maintaining all of it, too."*
 > - **Lucas Timmermans, Founder, Projectkas (Amsterdam)**
 
-**Cost & Timeline:** €6,300 (auth migration, Stripe Billing migration, refunds, email provider setup, analytics replacement and testing) - completed in 16 business days.
+**Cost & Timeline:** €6,300 [auth migration, Stripe Billing migration, refunds, email provider setup, analytics replacement and testing] - completed in 16 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Should I build my own authentication?
 

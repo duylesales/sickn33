@@ -1,5 +1,6 @@
 ---
 Titel: "Zelf Bouwen of Inkopen voor SaaS-Functies: Authenticatie, Facturering, E-mail en Meer"
+Beschrijving: "Bepaal wanneer u SaaS-functies zoals authenticatie, facturering en e-mail zelf bouwt of inkoopt, met richtlijnen voor kosten, AVG-verwerkers en integraties."
 Trefwoorden: zelf bouwen of inkopen saas-functies, saas facturering bouwen of kopen, authenticatiedienst vs eigen, onderdelen ai-gebouwde saas, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-12",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/build-vs-buy-for-saas-features-auth-billing-email" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/zelf-bouwen-of-inkopen-voor-saas-functies-authenticatie-facturering-e-mail-en-meer/" },
   "citation": [
     { "@type": "CreativeWork", "name": "OWASP Authentication Cheat Sheet", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" },
     { "@type": "CreativeWork", "name": "Google: Email sender guidelines", "url": "https://support.google.com/a/answer/81126" },
@@ -41,12 +42,12 @@ AI-builders hebben bouwen goedkoop gemaakt. Vraag om een factureringssysteem, ee
 
 | Functie | Aanbeveling | Waarom |
 | --- | --- | --- |
-| Authenticatie | Inkopen (Supabase Auth, Clerk, Auth0) | Cruciaal voor beveiliging, veel standaarden, veel randgevallen |
-| Betalingen en facturering | Inkopen (Stripe, Mollie), alleen de lijm zelf bouwen | Compliance, lokale methoden, nieuwe pogingen, btw |
-| Facturen en boekhouding | Inkopen (Stripe Invoicing, Moneybird) | Wettelijke eisen, nummering, bewaartermijnen |
-| Bezorging van transactionele e-mail | Inkopen (Postmark, Resend, Mailgun) | Bezorgbaarheid is moeilijk zelf te bouwen |
+| Authenticatie | Inkopen [Supabase Auth, Clerk, Auth0] | Cruciaal voor beveiliging, veel standaarden, veel randgevallen |
+| Betalingen en facturering | Inkopen [Stripe, Mollie], alleen de lijm zelf bouwen | Compliance, lokale methoden, nieuwe pogingen, btw |
+| Facturen en boekhouding | Inkopen [Stripe Invoicing, Moneybird] | Wettelijke eisen, nummering, bewaartermijnen |
+| Bezorging van transactionele e-mail | Inkopen [Postmark, Resend, Mailgun] | Bezorgbaarheid is moeilijk zelf te bouwen |
 | E-mailsjablonen en triggers | Zelf bouwen | Specifiek voor uw product |
-| Bestandsopslag | Inkopen (Supabase Storage, S3), toegangsregels zelf bouwen | Duurzaamheid en schaal zijn opgeloste problemen |
+| Bestandsopslag | Inkopen [Supabase Storage, S3], toegangsregels zelf bouwen | Duurzaamheid en schaal zijn opgeloste problemen |
 | Zoeken | Meestal zelf bouwen op Postgres; inkopen op grote schaal | Full-text in Postgres is in het begin vaak genoeg |
 | Analytics | Inkopen, privacyvriendelijk | Dashboards voor cijfers bouwen leidt af |
 | Error tracking en uptime | Inkopen | Goedkope, volwassen tools |
@@ -65,7 +66,7 @@ Wanneer bouwen alleen prompts kost, worden de verborgen kosten makkelijk over he
 
 ## In de Lijm Zit Uw Werk
 
-Een dienst inkopen haalt het werk niet weg; het verplaatst het naar de integratie: webhooks, het koppelen van gegevens, foutafhandeling, testen. In die lijm zitten de meeste bugs, dus geef die aandacht. Onze gidsen over [Stripe-abonnementen](https://launchstudio.eu/nl/blog/how-do-i-add-stripe-subscriptions-to-a-lovable-app) en [de integratie met Moneybird](https://launchstudio.eu/nl/blog/moneybird-integration-for-ai-built-saas) laten zien hoe solide lijm eruitziet.
+Een dienst inkopen haalt het werk niet weg; het verplaatst het naar de integratie: webhooks, het koppelen van gegevens, foutafhandeling, testen. In die lijm zitten de meeste bugs, dus geef die aandacht. Onze gidsen over [Stripe-integratie-opties](https://launchstudio.eu/stripe-checkout-vs-payment-links-vs-ingebedde-betalingen/) en [terugkerende iDEAL-betalingen met Mollie](https://launchstudio.eu/terugkerende-ideal-betalingen-voor-saas-sepa-incasso-met-mollie/) laten zien hoe solide lijm eruitziet.
 
 ## Aantal Verwerkers en de AVG
 
@@ -170,9 +171,9 @@ LaunchStudio migreerde de authenticatie naar Supabase Auth met een campagne voor
 > *"Ik kon het allemaal bouwen. Dat was precies het probleem: ik moest het ook allemaal onderhouden."*
 > - **Lucas Timmermans, Oprichter, Projectkas (Amsterdam)**
 
-**Kosten & Doorlooptijd:** €6.300 (migratie van de authenticatie, migratie naar Stripe Billing, terugbetalingen, inrichting van de e-mailprovider, vervanging van analytics en testen) - afgerond in 16 werkdagen.
+**Kosten & Doorlooptijd:** €6.300 [migratie van de authenticatie, migratie naar Stripe Billing, terugbetalingen, inrichting van de e-mailprovider, vervanging van analytics en testen] - afgerond in 16 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Moet ik mijn eigen authenticatie bouwen?
 
