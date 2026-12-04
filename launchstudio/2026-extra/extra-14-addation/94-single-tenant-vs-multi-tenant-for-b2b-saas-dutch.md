@@ -1,5 +1,6 @@
 ---
 Titel: "Single-Tenant vs Multi-Tenant voor een B2B-SaaS-Oprichter"
+Beschrijving: "Vergelijk single-tenant vs multi-tenant architectuur voor B2B-SaaS: PostgreSQL Row Level Security, isolatietests, AVG, gemengde instanties en kosten."
 Trefwoorden: single tenant vs multi tenant, multi-tenant saas supabase, eigen instantie saas, b2b saas-architectuur oprichters, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-11",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/single-tenant-vs-multi-tenant-for-b2b-saas" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/single-tenant-vs-multi-tenant-voor-een-b2b-saas-oprichter/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
     { "@type": "CreativeWork", "name": "PostgreSQL: Row Security Policies", "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html" },
@@ -56,7 +57,7 @@ Vroeg of laat vraagt een grotere klant: "Staan onze gegevens in dezelfde databas
 - Elke klant krijgt verbeteringen direct
 - De Row Level Security van Supabase is precies hiervoor ontworpen
 
-Het risico zit op één plek: als de scheiding fout is, wordt elke klant geraakt. Daarom is geteste RLS, zoals beschreven in onze [gids over teams en uitnodigingen](https://launchstudio.eu/nl/blog/how-do-i-add-teams-and-invites-to-my-saas), niet onderhandelbaar.
+Het risico zit op één plek: als de scheiding fout is, wordt elke klant geraakt. Daarom is geteste RLS, zoals beschreven in onze [gids over teams en uitnodigingen](https://launchstudio.eu/hoe-voeg-ik-teams-en-uitnodigingen-toe-aan-mijn-ai-gebouwde-saas/), niet onderhandelbaar.
 
 ## Wanneer Single-Tenant Zinvol Is
 
@@ -73,7 +74,7 @@ Veel SaaS-bedrijven draaien voor de meeste klanten multi-tenant en bieden een ei
 
 ## Hoe U de Vraag van de Klant Beantwoordt
 
-Werkt u multi-tenant, leg dan uit hoe de scheiding werkt: toegangsregels op basis van organisaties die in de database worden afgedwongen, getest met geautomatiseerde controles, plus versleuteling, logging en hosting in de EU. Veel klanten zijn tevreden met een duidelijke uitleg en bewijs. Onze [AVG-checklist voor SaaS-oprichters](https://launchstudio.eu/nl/blog/gdpr-checklist-for-saas-founders-in-the-netherlands) bevat de vragen die ze doorgaans stellen.
+Werkt u multi-tenant, leg dan uit hoe de scheiding werkt: toegangsregels op basis van organisaties die in de database worden afgedwongen, getest met geautomatiseerde controles, plus versleuteling, logging en hosting in de EU. Veel klanten zijn tevreden met een duidelijke uitleg en bewijs. Onze [AVG-checklist voor SaaS-oprichters](https://launchstudio.eu/avg-checklist-voor-saas-oprichters-in-nederland/) bevat de vragen die ze doorgaans stellen.
 
 ## Hoe Scheiding tussen Klanten in een Gedeelde Database Werkt
 
@@ -177,9 +178,9 @@ Victors eerste ingeving was het project met de hand te kopiëren. LaunchStudio v
 > *"Ik had bijna een tweede product gemaakt door het eerste te kopiëren. Eén codebase die twee keer wordt gedeployd, was het antwoord."*
 > - **Victor Hamers, Oprichter, Inspectieloket (Utrecht)**
 
-**Kosten & Doorlooptijd:** €5.200 (versteviging van RLS, tests voor scheiding, inrichting van het eigen project, migratiepipeline voor meerdere omgevingen en documentatie) - afgerond in 14 werkdagen.
+**Kosten & Doorlooptijd:** €5.200 [versteviging van RLS, tests voor scheiding, inrichting van het eigen project, migratiepipeline voor meerdere omgevingen en documentatie] - afgerond in 14 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is multi-tenant SaaS veilig genoeg voor zakelijke klanten?
 
