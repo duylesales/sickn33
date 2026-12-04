@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 04
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 96 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/96-prototype-vs-mvp-vs-production-app-dutch.md)
+  - **Tiêu đề EN**: *Prototype vs MVP vs Production App: What Is the Difference?*
+  - **Tiêu đề NL**: *Prototype vs MVP vs Productieapp: Wat Is het Verschil?*
+  - **Slug Full Title EN / NL**: `prototype-vs-mvp-vs-production-app-what-is-the-difference` / `prototype-vs-mvp-vs-productieapp-wat-is-het-verschil`
+  - **Yoast SEO Focus Keyphrase**: EN: `prototype vs mvp` / NL: `prototype vs mvp` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2554`).
+    - **Đăng tải bản EN (Post ID: 2555)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2554`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2556)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2554`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 96 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/prototype-vs-mvp-vs-production-app-what-is-the-difference/](https://launchstudio.eu/prototype-vs-mvp-vs-production-app-what-is-the-difference/) (Post ID: `2555`)
+    - NL: [https://launchstudio.eu/prototype-vs-mvp-vs-productieapp-wat-is-het-verschil/](https://launchstudio.eu/prototype-vs-mvp-vs-productieapp-wat-is-het-verschil/) (Post ID: `2556`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 95 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/95-build-vs-buy-for-saas-features-auth-billing-email-dutch.md)
