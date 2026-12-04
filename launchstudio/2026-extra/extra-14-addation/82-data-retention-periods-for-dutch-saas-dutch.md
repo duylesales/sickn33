@@ -1,5 +1,6 @@
 ---
 Titel: "Bewaartermijnen voor Nederlandse SaaS: Wat U Bewaart en Wat U Verwijdert"
+Beschrijving: "Leg bewaartermijnen vast en automatiseer ze voor Nederlandse SaaS: AVG-opslagbeperking, 7 jaar fiscale bewaarplicht, Supabase Cron-taken, back-ups en B2B-contracten."
 Trefwoorden: bewaartermijnen saas, bewaren van gegevens nederland, fiscale bewaarplicht 7 jaar, bewaarbeleid avg app, LaunchStudio, Manifera
 Koperfase: Bewustwording
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-30",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/data-retention-periods-for-dutch-saas" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/bewaartermijnen-voor-nederlandse-saas-wat-u-bewaart-en-wat-u-verwijdert/" },
   "citation": [
     { "@type": "CreativeWork", "name": "GDPR Article 5: Principles", "url": "https://gdpr-info.eu/art-5-gdpr/" },
     { "@type": "CreativeWork", "name": "GDPR Article 17: Right to erasure", "url": "https://gdpr-info.eu/art-17-gdpr/" },
@@ -69,7 +70,7 @@ Voor gegevens die u namens zakelijke klanten verwerkt, legt de verwerkersovereen
 5. Leg vast wat er is verwijderd, zonder de verwijderde inhoud te bewaren
 6. Test bewaartaken eerst in staging
 
-Onze gids over [geplande taken en herinneringen in Supabase](https://launchstudio.eu/nl/blog/how-do-i-send-automatic-reminders-from-a-supabase-app) legt de kant van het plannen uit, en onze [gids over AVG-verwijdering](https://launchstudio.eu/nl/blog/how-do-i-delete-a-users-data-in-supabase-for-gdpr) behandelt de werking van verwijdering.
+Onze [AVG-checklist voor SaaS-oprichters in Nederland](https://launchstudio.eu/avg-checklist-voor-saas-oprichters-in-nederland/) behandelt de compliance-basis, en onze [gids over AVG-verwijdering](https://launchstudio.eu/hoe-verwijder-ik-de-gegevens-van-een-gebruiker-in-supabase-bij-een-avg-verzoek/) behandelt de werking van verwijdering.
 
 ## Documenteer het
 
@@ -175,9 +176,9 @@ LaunchStudio legde samen met Robin en zijn advocaat de bewaartermijnen vast: ina
 > *"Ik bewaarde alles omdat verwijderen riskant voelde. Alles bewaren was het echte risico."*
 > - **Robin Geerts, Oprichter, Horecabaan (Eindhoven)**
 
-**Kosten & Doorlooptijd:** €1.900 (implementatie van het bewaarbeleid, waarschuwingsmails, geplande verwijdering van records en bestanden, logging en bijgewerkte documentatie) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €1.900 [implementatie van het bewaarbeleid, waarschuwingsmails, geplande verwijdering van records en bestanden, logging en bijgewerkte documentatie] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Hoe lang moet ik facturen in Nederland bewaren?
 
