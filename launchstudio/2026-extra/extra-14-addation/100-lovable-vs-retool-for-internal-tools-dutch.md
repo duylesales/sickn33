@@ -1,5 +1,6 @@
 ---
 Titel: "Lovable vs Retool voor Interne Tools"
+Beschrijving: "Vergelijk Lovable vs Retool voor interne tools: gegevenskoppelingen, rechten, audittrails, ontwerp op maat, prijzen per gebruiker en eigendom van code."
 Trefwoorden: lovable vs retool, builder voor interne tools, retool-alternatief ai, interne tool bouwen met ai, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-17",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/lovable-vs-retool-for-internal-tools" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/lovable-vs-retool-voor-interne-tools/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Retool documentation", "url": "https://docs.retool.com/" },
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
@@ -75,7 +76,7 @@ Interne tools worden vaak achteloos behandeld, terwijl ze doorgaans de ruimste t
 - Koppel tools nooit met hoofdsleutels; gebruik beperkte databaserollen
 - Trek toegang in wanneer mensen vertrekken
 
-Ons artikel over [rollen en beheerpanelen in Lovable](https://launchstudio.eu/nl/blog/how-to-add-roles-and-an-admin-panel-to-a-lovable-app) legt uit hoe u dit in een Lovable-app doet.
+Ons artikel over [rollen en beheerpanelen in Lovable](https://launchstudio.eu/gebruikersrollen-en-een-beheerpaneel-toevoegen-aan-een-lovable-app/) legt uit hoe u dit in een Lovable-app doet.
 
 ## Overwegingen rond Kosten
 
@@ -164,16 +165,16 @@ Ivo Ramaker runt Fietsabonnement, een abonnementsdienst voor fietsen in Amsterda
 
 Ivo overwoog het paneel naar Retool te verplaatsen. LaunchStudio vergeleek samen met hem de opties: zijn gegevens stonden al in Supabase, het paneel had een werkproces op maat nodig voor het omruilen van fietsen, en hij wilde geen kosten per gebruiker naarmate het team groeide. Ze bleven bij Lovable.
 
-De engineers haalden de service role key uit het paneel, voegden rollen voor medewerkers toe (medewerker, senior medewerker, beheerder) in een tabel met rollen, schreven RLS-policies voor de toegang van medewerkers, verplaatsten terugbetalingen en exports naar edge functions die beperkt zijn tot senior rollen, voegden een auditlog toe van gevoelige acties met een controlescherm voor Ivo, en verplichtten MFA voor medewerkers.
+De engineers haalden de service role key uit het paneel, voegden rollen voor medewerkers toe [medewerker, senior medewerker, beheerder] in een tabel met rollen, schreven RLS-policies voor de toegang van medewerkers, verplaatsten terugbetalingen en exports naar edge functions die beperkt zijn tot senior rollen, voegden een auditlog toe van gevoelige acties met een controlescherm voor Ivo, en verplichtten MFA voor medewerkers.
 
 **Resultaat:** Het supportteam hield een snel paneel op maat. Ivo kan nu zien wie elke terugbetaling en export heeft gedaan, en twee maanden later hielp het auditlog om een geschil met een klant binnen enkele minuten op te lossen.
 
 > *"Ik bouwde het supportpaneel voor snelheid. Ik had niet gemerkt dat ik ook het gevaarlijkste scherm van mijn bedrijf had gebouwd."*
 > - **Ivo Ramaker, Oprichter, Fietsabonnement (Amsterdam)**
 
-**Kosten & Doorlooptijd:** €2.600 (verwijdering van de sleutel, rollen voor medewerkers, RLS voor medewerkers, functies voor terugbetalingen en exports, auditlog en MFA) - afgerond in 7 werkdagen.
+**Kosten & Doorlooptijd:** €2.600 [verwijdering van de sleutel, rollen voor medewerkers, RLS voor medewerkers, functies voor terugbetalingen en exports, auditlog en MFA] - afgerond in 7 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is Retool beter dan Lovable voor beheerpanelen?
 

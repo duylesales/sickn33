@@ -1,5 +1,6 @@
 ---
 Title: "Lovable vs Retool for Internal Tools"
+Description: "Compare Lovable vs Retool for internal tools: data connections, permissions, audit trails, custom UI design, per-user pricing, and code ownership."
 Keywords: lovable vs retool, internal tool builder, retool alternative ai, build internal tool with ai, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-17",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/lovable-vs-retool-for-internal-tools" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/lovable-vs-retool-for-internal-tools/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Retool documentation", "url": "https://docs.retool.com/" },
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
@@ -75,7 +76,7 @@ Internal tools are often treated casually, yet they typically have the broadest 
 - Never connect tools with master keys; use restricted database roles
 - Remove access when people leave
 
-Our article on [roles and admin panels in Lovable](https://launchstudio.eu/en/blog/how-to-add-roles-and-an-admin-panel-to-a-lovable-app) explains how to do this in a Lovable app.
+Our article on [roles and admin panels in Lovable](https://launchstudio.eu/en/how-to-add-authentication-roles-and-an-admin-panel-to-a-lovable-app/) explains how to do this in a Lovable app.
 
 ## Cost Considerations
 
@@ -164,16 +165,16 @@ Ivo Ramaker runs Fietsabonnement, a bike subscription service in Amsterdam with 
 
 Ivo considered moving the panel to Retool. LaunchStudio compared options with him: his data was already in Supabase, the panel needed a custom bike swap workflow, and he wanted no per-user fees as the team grew. They kept Lovable.
 
-Engineers removed the service role key from the panel, added staff roles (agent, senior agent, admin) in a roles table, wrote RLS policies for staff access, moved refunds and exports into edge functions limited to senior roles, added an audit log of sensitive actions with a review screen for Ivo, and required MFA for staff.
+Engineers removed the service role key from the panel, added staff roles [agent, senior agent, admin] in a roles table, wrote RLS policies for staff access, moved refunds and exports into edge functions limited to senior roles, added an audit log of sensitive actions with a review screen for Ivo, and required MFA for staff.
 
 **Result:** The support team kept a fast, custom panel. Ivo can now see who issued each refund and export, and two months later the audit log helped resolve a customer dispute in minutes.
 
 > *"I built the support panel for speed. I hadn't noticed I'd also built the most dangerous screen in my company."*
 > - **Ivo Ramaker, Founder, Fietsabonnement (Amsterdam)**
 
-**Cost & Timeline:** €2,600 (key removal, staff roles, RLS for staff, refund and export functions, audit log and MFA) - completed in 7 business days.
+**Cost & Timeline:** €2,600 [key removal, staff roles, RLS for staff, refund and export functions, audit log and MFA] - completed in 7 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is Retool better than Lovable for admin panels?
 
