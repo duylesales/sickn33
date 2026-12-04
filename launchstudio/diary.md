@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 04
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 98 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/98-magic-links-vs-passwords-vs-social-login-dutch.md)
+  - **Tiêu đề EN**: *Magic Links vs Passwords vs Social Login: Choosing Sign-In for Your App*
+  - **Tiêu đề NL**: *Magic Links vs Wachtwoorden vs Social Login: De Inlogmethode voor Uw App Kiezen*
+  - **Slug Full Title EN / NL**: `magic-links-vs-passwords-vs-social-login-choosing-sign-in-for-your-app` / `magic-links-vs-wachtwoorden-vs-social-login-de-inlogmethode-voor-uw-app-kiezen`
+  - **Yoast SEO Focus Keyphrase**: EN: `magic links vs passwords` / NL: `magic links vs wachtwoorden` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2564`).
+    - **Đăng tải bản EN (Post ID: 2565)**: Trạng thái `publish`, danh mục `[4, 34]` (*Technical*, *Security*), banner ID `2564`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2566)**: Trạng thái `publish`, danh mục `[41, 45]` (*Technisch*, *Beveiliging*), kế thừa banner ID `2564`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 98 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/magic-links-vs-passwords-vs-social-login-choosing-sign-in-for-your-app/](https://launchstudio.eu/magic-links-vs-passwords-vs-social-login-choosing-sign-in-for-your-app/) (Post ID: `2565`)
+    - NL: [https://launchstudio.eu/magic-links-vs-wachtwoorden-vs-social-login-de-inlogmethode-voor-uw-app-kiezen/](https://launchstudio.eu/magic-links-vs-wachtwoorden-vs-social-login-de-inlogmethode-voor-uw-app-kiezen/) (Post ID: `2566`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 97 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/97-mollie-vs-stripe-for-subscriptions-in-the-netherlands-dutch.md)
