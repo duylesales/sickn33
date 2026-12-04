@@ -1,5 +1,6 @@
 ---
 Title: "Rebuild vs Refactor an AI-Built App: A Decision Matrix"
+Description: "Use this decision matrix to weigh data model quality, security, interface value, stack fit, and timing when deciding whether to refactor or rebuild your AI-built app."
 Keywords: rebuild vs refactor ai app, rewrite lovable app, refactor ai generated code, when to rebuild app, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-10",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/rebuild-vs-refactor-an-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/rebuild-vs-refactor-an-ai-built-app-a-decision-matrix/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Martin Fowler: Refactoring", "url": "https://refactoring.com/" },
     { "@type": "CreativeWork", "name": "Joel Spolsky: Things You Should Never Do, Part I", "url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/" },
@@ -43,10 +44,10 @@ Score each factor for your app:
 
 | Factor | Points to refactor | Points to rebuild |
 | --- | --- | --- |
-| Data model | Mostly sound, fixable with migrations | Fundamentally wrong for the business (e.g. no concept of organisations in a B2B product, data duplicated everywhere) |
+| Data model | Mostly sound, fixable with migrations | Fundamentally wrong for the business [e.g. no concept of organisations in a B2B product, data duplicated everywhere] |
 | Interface | Customers like it; flows match reality | Flows are wrong and will be redesigned anyway |
 | Security | Fixable with policies, keys server-side, checks | Security assumptions baked into every layer |
-| Stack fit | Stack can support the next 12-24 months | Stack cannot support a core requirement (e.g. needed native capabilities, unsupported runtime) |
+| Stack fit | Stack can support the next 12-24 months | Stack cannot support a core requirement [e.g. needed native capabilities, unsupported runtime] |
 | Code understandability | Repetitive but readable | Nobody can predict what a change will affect |
 | Business timing | Customers waiting, revenue at stake | Time and budget available, no active customers |
 | Team | Will keep using AI tools and similar stack | New team with different stack and long-term ownership |
@@ -68,7 +69,7 @@ If most factors point to refactoring, refactor. If the data model and stack both
 4. Add tests around critical paths before changing them
 5. Set up staging and CI so each change is safe
 
-Our guide to [preventing prompts from breaking security](https://launchstudio.eu/en/blog/how-do-i-stop-lovable-prompts-from-breaking-security) explains how to keep refactored code stable while continuing to use AI tools.
+Our guide to [preventing prompts from breaking security](https://launchstudio.eu/en/how-do-i-stop-lovable-prompts-from-breaking-my-apps-security/) explains how to keep refactored code stable while continuing to use AI tools.
 
 ## When a Rebuild Is Right
 
@@ -181,9 +182,9 @@ Engineers consolidated availability into one table with a migration, moved the m
 > *"The code wasn't how a developer would have written it. That didn't mean it had to be thrown away."*
 > - **Ellen Wijnands, Founder, Kraamzorgplanner (Nijmegen)**
 
-**Cost & Timeline:** €3,900 (assessment, data model consolidation, matching function with tests, RLS fixes, staging and CI) - completed in 10 business days.
+**Cost & Timeline:** €3,900 [assessment, data model consolidation, matching function with tests, RLS fixes, staging and CI] - completed in 10 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Should I rebuild my Lovable app before scaling?
 
