@@ -1,5 +1,6 @@
 ---
 Titel: "Uw Eerste Nederlandse B2B-Klant: Checklist voor Contracten, SLA en Verwerkersovereenkomst"
+Beschrijving: "Checklist voor uw eerste Nederlandse B2B-SaaS-klant: algemene voorwaarden, verwerkersovereenkomst, realistische SLA, beveiligingsbewijs en exitplan."
 Trefwoorden: eerste b2b-klant saas nederland, saas sla kleine startup, algemene voorwaarden saas, verwerkersovereenkomst b2b, LaunchStudio, Manifera
 Koperfase: Beslissing
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-25",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/your-first-dutch-b2b-customer-contracts-sla-and-dpa-checklist" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/uw-eerste-nederlandse-b2b-klant-checklist-voor-contracten-sla-en-verwerkersovereenkomst/" },
   "citation": [
     { "@type": "CreativeWork", "name": "GDPR Article 28: Processor", "url": "https://gdpr-info.eu/art-28-gdpr/" },
     { "@type": "CreativeWork", "name": "GDPR Article 32: Security of processing", "url": "https://gdpr-info.eu/art-32-gdpr/" },
@@ -55,12 +56,12 @@ Consumentenapps beginnen met een registratieknop. Zakelijke klanten beginnen met
 - Looptijd van het contract, verlenging en opzegtermijnen
 - Intellectueel eigendom: hun gegevens blijven van hen; uw software blijft van u
 - Wijzigingen in de dienst en in de prijzen
-- Toepasselijk recht en bevoegde rechter (Nederlands recht, een Nederlandse rechter)
+- Toepasselijk recht en bevoegde rechter [Nederlands recht, een Nederlandse rechter]
 - Hoe uw voorwaarden zich verhouden tot die van hen; grotere klanten kunnen hun inkoopvoorwaarden sturen
 
 ## De Verwerkersovereenkomst
 
-Uw klant is de verwerkingsverantwoordelijke voor hun gegevens in uw product; u bent de verwerker. De overeenkomst regelt het doel, de beveiligingsmaatregelen, subverwerkers, het melden van datalekken, hulp bij verzoeken van betrokkenen en verwijdering aan het einde. Onze [AVG-checklist voor SaaS-oprichters](https://launchstudio.eu/nl/blog/gdpr-checklist-for-saas-founders-in-the-netherlands) noemt de ondersteunende documenten.
+Uw klant is de verwerkingsverantwoordelijke voor hun gegevens in uw product; u bent de verwerker. De overeenkomst regelt het doel, de beveiligingsmaatregelen, subverwerkers, het melden van datalekken, hulp bij verzoeken van betrokkenen en verwijdering aan het einde. Onze [AVG-checklist voor SaaS-oprichters](https://launchstudio.eu/avg-checklist-voor-saas-oprichters-in-nederland/) noemt de ondersteunende documenten.
 
 ## Een Realistische SLA
 
@@ -71,7 +72,7 @@ Kleine SaaS-bedrijven beloven vaak te veel. Een geloofwaardige eerste SLA bevat:
 - **Communicatie bij incidenten:** hoe en wanneer u klanten informeert
 - **Compensatie:** bescheiden servicecredits in plaats van onbeperkte aansprakelijkheid
 
-Beloof alleen wat uw monitoring kan bewijzen. Zie onze gids over [weten wanneer uw app uitvalt](https://launchstudio.eu/nl/blog/how-do-i-know-when-my-ai-built-app-goes-down).
+Beloof alleen wat uw monitoring kan bewijzen. Zie onze gids over [weten wanneer uw app uitvalt](https://launchstudio.eu/hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt/).
 
 ## De Technische Werkelijkheid achter de Woorden
 
@@ -209,9 +210,9 @@ LaunchStudio richtte monitoring met historie, hosting in de EU en geteste back-u
 > *"Ik had bijna een belofte getekend die ik niet kon nakomen. Een kleinere belofte, onderbouwd met echte maatregelen, won de deal."*
 > - **Bram Oosting, Oprichter, Schoonplan (Rotterdam)**
 
-**Kosten & Doorlooptijd:** €4.100 (monitoring, hosting in de EU, back-ups en hersteltest, scheiding tussen klanten, MFA, export en verwijdering, input voor de samenvatting van de beveiliging) - afgerond in 11 werkdagen.
+**Kosten & Doorlooptijd:** €4.100 [monitoring, hosting in de EU, back-ups en hersteltest, scheiding tussen klanten, MFA, export en verwijdering, input voor de samenvatting van de beveiliging] - afgerond in 11 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Heb ik algemene voorwaarden nodig voor B2B-SaaS in Nederland?
 

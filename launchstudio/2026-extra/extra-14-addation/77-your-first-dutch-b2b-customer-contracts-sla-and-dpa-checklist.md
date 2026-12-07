@@ -1,5 +1,6 @@
 ---
 Title: "Your First Dutch B2B Customer: Contracts, SLA and DPA Checklist"
+Description: "Checklist for signing your first Dutch B2B SaaS customer: algemene voorwaarden, DPA (verwerkersovereenkomst), realistic SLA, security pack, and exit."
 Keywords: first b2b customer saas netherlands, saas sla small startup, algemene voorwaarden saas, verwerkersovereenkomst b2b, LaunchStudio, Manifera
 Buyer Stage: Decision
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-25",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/your-first-dutch-b2b-customer-contracts-sla-and-dpa-checklist" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/your-first-dutch-b2b-customer-contracts-sla-and-dpa-checklist/" },
   "citation": [
     { "@type": "CreativeWork", "name": "GDPR Article 28: Processor", "url": "https://gdpr-info.eu/art-28-gdpr/" },
     { "@type": "CreativeWork", "name": "GDPR Article 32: Security of processing", "url": "https://gdpr-info.eu/art-32-gdpr/" },
@@ -55,12 +56,12 @@ Consumer apps start with a sign-up button. Business customers start with a conve
 - Contract term, renewal and notice periods
 - Intellectual property: their data stays theirs; your software stays yours
 - Changes to the service and to prices
-- Applicable law and court (Dutch law, a Dutch court)
+- Applicable law and court [Dutch law, a Dutch court]
 - How your terms relate to theirs; larger customers may send purchase conditions
 
 ## The Processing Agreement
 
-Your customer is the controller of their data in your product; you are the processor. The agreement covers purpose, security measures, sub-processors, breach notification, assistance with rights requests and deletion at the end. Our [GDPR checklist for SaaS founders](https://launchstudio.eu/en/blog/gdpr-checklist-for-saas-founders-in-the-netherlands) lists the supporting documents.
+Your customer is the controller of their data in your product; you are the processor. The agreement covers purpose, security measures, sub-processors, breach notification, assistance with rights requests and deletion at the end. Our [GDPR checklist for SaaS founders](https://launchstudio.eu/en/gdpr-checklist-for-saas-founders-in-the-netherlands/) lists the supporting documents.
 
 ## A Realistic SLA
 
@@ -71,7 +72,7 @@ Small SaaS companies often overpromise. A credible first SLA:
 - **Incident communication**: how and when you inform customers
 - **Remedy**: modest service credits rather than open-ended liability
 
-Promise only what your monitoring can prove. See our guide on [knowing when your app goes down](https://launchstudio.eu/en/blog/how-do-i-know-when-my-ai-built-app-goes-down).
+Promise only what your monitoring can prove. See our guide on [knowing when your app goes down](https://launchstudio.eu/en/how-do-i-know-when-my-ai-built-app-goes-down/).
 
 ## Technical Reality Behind the Words
 
@@ -209,9 +210,9 @@ LaunchStudio set up monitoring with history, EU hosting and tested backups, tena
 > *"I almost signed a promise I couldn't keep. A smaller promise backed by real measures won the deal."*
 > - **Bram Oosting, Founder, Schoonplan (Rotterdam)**
 
-**Cost & Timeline:** €4,100 (monitoring, EU hosting, backups and restore test, tenant isolation, MFA, export and deletion, security summary input) - completed in 11 business days.
+**Cost & Timeline:** €4,100 [monitoring, EU hosting, backups and restore test, tenant isolation, MFA, export and deletion, security summary input] - completed in 11 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I need algemene voorwaarden for B2B SaaS in the Netherlands?
 
