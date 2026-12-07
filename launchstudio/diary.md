@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 07
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 30 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase-dutch.md)
+  - **Tiêu đề EN**: *How to Migrate From Lovable Cloud to Your Own Supabase Project*
+  - **Tiêu đề NL**: *Migreren van Lovable Cloud naar Uw Eigen Supabase-Project*
+  - **Slug Full Title EN / NL**: `how-to-migrate-from-lovable-cloud-to-your-own-supabase-project` / `migreren-van-lovable-cloud-naar-uw-eigen-supabase-project`
+  - **Yoast SEO Focus Keyphrase**: EN: `migrate lovable cloud to supabase` / NL: `lovable cloud migreren naar supabase` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2604`).
+    - **Đăng tải bản EN (Post ID: 2605)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2604`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2606)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2604`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 30 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-to-migrate-from-lovable-cloud-to-your-own-supabase-project/](https://launchstudio.eu/en/how-to-migrate-from-lovable-cloud-to-your-own-supabase-project/) (Post ID: `2605`)
+    - NL: [https://launchstudio.eu/migreren-van-lovable-cloud-naar-uw-eigen-supabase-project/](https://launchstudio.eu/migreren-van-lovable-cloud-naar-uw-eigen-supabase-project/) (Post ID: `2606`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 28 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe-dutch.md)
