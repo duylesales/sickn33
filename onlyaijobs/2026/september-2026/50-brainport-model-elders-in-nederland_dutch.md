@@ -35,6 +35,57 @@ Het fundament van Brainport rust op een specifieke, lang gevestigde ankerinstell
 
 **Beginnen bij wat er al is in plaats van bij wat je zou willen dat er was.** Het eigen verhaal van Brainport gaat, eerlijk verteld, over het verder laten oplopen van een bestaande industriële basis in plaats van er een uit het niets fabriceren. De overdraagbare les is: inventariseer en maak zichtbaar wat de economie van een regio al heeft, in plaats van aan te nemen dat succes eerst een gelijkwaardige ankerinstelling vereist.
 
+## Wat het Brainport-model kenmerkt
+
+Brainport Eindhoven wordt vaak genoemd als voorbeeld van succesvolle regionale samenwerking. Kenmerkend is de nauwe samenwerking tussen bedrijven, kennisinstellingen en overheid, vaak omschreven als triple helix. Grote technologiebedrijven, een sterke toeleveringsketen, de TU Eindhoven en hogescholen, en gemeenten en provincie werken samen aan talent, innovatie en vestigingsklimaat. Die samenwerking is in de loop van decennia gegroeid, mede als antwoord op economische tegenslagen in de regio.
+
+Voor andere regio's is het verleidelijk om dit model te kopiëren. Maar veel elementen zijn het resultaat van een specifieke geschiedenis en een specifieke industriële basis. Een eerlijke analyse begint daarom met de vraag welke elementen overdraagbaar zijn en welke niet.
+
+## De rol van talent in het model
+
+Talent is een centrale pijler van Brainport. De regio investeert in opleidingen, in het aantrekken en behouden van internationale medewerkers en in de aansluiting tussen onderwijs en bedrijfsleven. Voor andere regio's is dit een van de meest overdraagbare elementen. Ook zonder grote technologiebedrijven kan een regio werken aan zichtbaarheid van lokale kansen, samenwerking tussen opleidingen en werkgevers, en ondersteuning van nieuwkomers.
+
+Een concrete eerste stap is het zichtbaar maken van bestaande vacatures. Veel regio's hebben meer AI- en datawerk dan ze denken, maar dat werk is verspreid over bedrijven die hun vacatures moeilijk vindbaar publiceren. Een overzicht van wat er al is, vormt een realistischer basis voor beleid dan een vergelijking met Brainport.
+
+## Samenwerking als proces, niet als structuur
+
+Een les uit Brainport is dat samenwerking een proces is dat tijd kost. Het gaat niet om het oprichten van een organisatie of het tekenen van een convenant, maar om jarenlang samen werken aan concrete projecten, vertrouwen opbouwen en leren van wat wel en niet werkt. Regio's die het model willen toepassen, doen er goed aan klein te beginnen met een paar partners en concrete projecten, en de samenwerking geleidelijk uit te breiden.
+
+## Belangrijkste punten
+
+- Het Brainport-model is gegroeid uit een specifieke geschiedenis en industriële basis.
+- Niet alles is overdraagbaar; begin met een eerlijke inventarisatie van de eigen regio.
+- Talent, zichtbaarheid van kansen en samenwerking tussen onderwijs en werkgevers zijn goed overdraagbaar.
+- Samenwerking is een proces dat tijd kost, geen structuur die je kunt kopiëren.
+- Bescheiden, realistische doelen leveren vaak meer op dan ambitieuze vergelijkingen.
+- Documenteer en deel resultaten, zodat andere regio's kunnen leren.
+
+## Een inventarisatie van de eigen regio
+
+Een realistische regionale strategie begint met een inventarisatie. Welke sectoren zijn sterk in de regio? Welke bedrijven werken met data en AI, ook als ze dat niet zo noemen? Welke opleidingen leiden mensen op voor dit werk, en waar gaan afgestudeerden naartoe? Welke samenwerkingen bestaan al tussen bedrijven, onderwijs en overheid? Een eerlijk antwoord op deze vragen laat zien waar de regio staat en welke stappen haalbaar zijn.
+
+Vaak blijkt uit zo'n inventarisatie dat een regio meer heeft dan gedacht: bedrijven in de maakindustrie, logistiek, landbouw, zorg of energie die met data werken, maar weinig zichtbaar zijn. Die bedrijven vormen de basis voor een strategie die past bij de regio, in plaats van een poging om Brainport na te bootsen.
+
+## Specialisatie kiezen
+
+Brainport is sterk door specialisatie in hightech systemen. Andere regio's kunnen ook kiezen voor een specialisatie die past bij hun economische basis, zoals voedsel en landbouw, energie, logistiek, zorg of creatieve industrie. Een duidelijke specialisatie maakt het makkelijker om samenwerkingen te vormen, talent aan te trekken en zichtbaar te zijn. Kies een specialisatie op basis van wat de regio al heeft, niet op basis van wat elders succesvol is.
+
+## Een realistische tijdlijn
+
+Regionale ontwikkeling kost tijd. Zichtbaarheid van vacatures kan binnen maanden verbeteren, samenwerking tussen onderwijs en werkgevers vraagt enkele jaren, en een herkenbaar regionaal ecosysteem ontstaat over een veel langere periode. Communiceer die tijdlijn eerlijk aan bestuurders en partners, en vier tussentijdse resultaten. Dat houdt het draagvlak vast en voorkomt teleurstelling als grote veranderingen langer duren dan gehoopt.
+
+## Leren van andere regio's
+
+Naast Brainport zijn er in Nederland andere regio's met sterke samenwerking rond een specifieke sector, zoals voeding en landbouw rond Wageningen, energie in het noorden of logistiek rond Venlo en Tilburg. Elk van die regio's heeft een eigen aanpak, aangepast aan de lokale situatie. Kijk daarom niet alleen naar Brainport, maar ook naar regio's die meer lijken op je eigen regio. Hun ervaringen zijn vaak beter toepasbaar dan die van een uitzonderlijk succesvolle regio.
+
+## Kleine regio's en de rol van de provincie
+
+Voor kleinere regio's kan de provincie een verbindende rol spelen. Provincies hebben overzicht over meerdere gemeenten, contacten met onderwijsinstellingen en bedrijven, en vaak budgetten voor economische ontwikkeling. Een provinciale aanpak die zichtbaarheid van vacatures combineert met samenwerking tussen opleidingen en werkgevers, kan voor een kleine regio veel opleveren.
+
+## Eén eerste stap
+
+Begin met een inventarisatie van werkgevers in de regio die met data werken, en maak hun vacatures zichtbaar. Dat is een concrete stap die binnen maanden resultaat laat zien.
+
 ## Waar te beginnen
 
 In plaats van te vragen "hoe worden wij het volgende Brainport", is voor de meeste regio's een nuttigere vraag smaller: welke werkgevers bestaan hier al die AI/ML/Data-nabij werk doen, en hoe zichtbaar is dat werk voor het lokale talent dat anders vertrekt.

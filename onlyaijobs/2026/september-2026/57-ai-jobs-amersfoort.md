@@ -141,6 +141,14 @@ If you live in or around Amersfoort, your travel radius extends beyond the munic
 
 The housing markets in Utrecht and Amsterdam are among the tightest in the Netherlands. Amersfoort is popular too, but for anyone who finds a job in the city itself, the daily commute disappears entirely. That makes the difference between "living in Amersfoort and working in Utrecht" and "living and working in Amersfoort" bigger than it seems: not just travel time, but also travel costs, flexibility around childcare and the option of cycling to the office. Factor those in explicitly when you set a local vacancy against a role in a bigger city.
 
+## Skills Amersfoort Employers Value
+
+Amersfoort's data roles are often found at insurers, financial service providers, infrastructure and engineering firms, public organisations and companies that serve customers across the country from a central base. These employers value dependable fundamentals: SQL, Python, statistics, data modelling and the ability to build reports and models that business users trust. In insurance, knowledge of pricing, claims, fraud detection and model governance is a clear advantage. In infrastructure and engineering, experience with geospatial data, asset management and sensor data helps. Many teams are mid-sized, which means data professionals work closely with business colleagues and are expected to explain results clearly and handle stakeholder questions. Candidates who combine technical skills with business understanding and good communication often progress quickly in Amersfoort.
+
+## Questions Worth Asking an Amersfoort Employer
+
+Ask how the data team is organised and how many colleagues work in data roles. Ask which models or data products are in production and who uses them. In regulated sectors, ask how model validation and documentation are handled. Ask about office days and how many colleagues live nearby versus commuting from elsewhere, since Amersfoort's central location attracts people from across the country. Finally, ask how people grow into senior roles, which shows whether you can build a long career without changing cities.
+
 ## Key Takeaways
 
 - Amersfoort Centraal is a major rail hub; Utrecht, Hilversum, Amsterdam, Apeldoorn and Zwolle are within about three quarters of an hour.

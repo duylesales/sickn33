@@ -37,6 +37,31 @@ Waar een scale-up het succes van een AI-team meet in interactie of conversie, me
 
 Een zoekopdracht op "AI engineer Den Haag" levert meestal niets op, niet omdat de rollen niet bestaan, maar omdat ze "Data Analist", "Adviseur Data & AI" of "Beleidsmedewerker Data" heten - vocabulaire geschreven door HR- en beleidsafdelingen, niet door een tech-wervingsfunctie die AI-functietitels vloeiend spreekt. Filteren op categorie in plaats van op titel is de enige manier waarop dit segment überhaupt zichtbaar wordt.
 
+## Vragen die je een Haagse werkgever kunt stellen
+
+Datarollen bij ministeries, uitvoeringsorganisaties, toezichthouders en internationale organisaties in Den Haag lijken op papier vaak op elkaar. In de praktijk verschillen ze sterk in hoeveel technisch werk je doet en hoeveel tijd naar beleid, toetsing en afstemming gaat. Vraag daarom welke concrete producten het team de afgelopen tijd heeft opgeleverd en wie die gebruikt. Vraag hoe algoritmes worden getoetst voordat ze in gebruik gaan, en of de organisatie ze publiceert in het Algoritmeregister van de overheid.
+
+Vraag welke technische infrastructuur beschikbaar is, want sommige organisaties werken met moderne platforms terwijl andere nog afhankelijk zijn van oudere systemen en strikte beveiligingseisen. Vraag naar de screeningprocedure: voor sommige functies is een Verklaring Omtrent het Gedrag of een veiligheidsonderzoek nodig, wat het aannameproces kan verlengen. Vraag ten slotte hoe doorgroei werkt binnen de rijksoverheid, waar mobiliteit tussen organisaties gebruikelijk is en een loopbaan vaak meerdere ministeries of diensten omvat.
+
+## Starten in Den Haag als junior
+
+Voor starters biedt Den Haag een aantal gestructureerde routes. De rijksoverheid heeft traineeprogramma's waarin afgestudeerden in korte tijd verschillende organisaties leren kennen, en er zijn specifieke programma's voor data- en ICT-talent. Uitvoeringsorganisaties nemen ook junior data-analisten en data scientists aan voor vaste functies. Daarnaast zijn er adviesbureaus die voor de overheid werken en jonge consultants inzetten bij opdrachten rond data en algoritmes.
+
+Wie in Den Haag wil beginnen, doet er goed aan kennis op te doen van hoe de overheid werkt: de rol van wetgeving, de manier waarop beleid tot stand komt en de eisen rond transparantie en privacy. Een portfolioproject met open overheidsdata, waarin je laat zien dat je zorgvuldig met kwaliteit en uitleg omgaat, sluit goed aan. Nederlands spreken is bij de meeste overheidsfuncties een vereiste, terwijl internationale organisaties juist Engels en soms Frans vragen.
+
+## Belangrijkste punten
+
+- De Haagse markt wordt bepaald door governance, toezicht en publieke verantwoording, niet door groeicijfers.
+- Veel datawerk is onzichtbaar voor een zoekopdracht op "AI" omdat het onder beleids- of analysetitels valt.
+- De EU AI Act vergroot de vraag naar mensen die techniek en regelgeving kunnen verbinden.
+- Stel vragen over opgeleverde producten, toetsing van algoritmes, infrastructuur en screening.
+- Traineeprogramma's en uitvoeringsorganisaties bieden gestructureerde instapmogelijkheden voor starters.
+- Nederlands is bij de meeste overheidsfuncties nodig; internationale organisaties vragen Engels.
+
+## Werken voor een internationale organisatie
+
+Den Haag is ook de stad van internationale organisaties op het gebied van recht, vrede en veiligheid. Datarollen bij deze organisaties hebben eigen arbeidsvoorwaarden, selectieprocedures en soms specifieke eisen rond nationaliteit of talen. Lees vacatures daarom zorgvuldig, plan op een langere selectieprocedure en vraag naar de contractvorm, want tijdelijke projectcontracten komen hier vaker voor dan bij de rijksoverheid.
+
 ## Waar te beginnen
 
 Interesseert governance-zwaar, hoog-verantwoordbaar modelleerwerk je meer dan een consumentenfeature-pijplijn, dan is Den Haag specifiek het beoordelen waard, juist omdat het selecteert tegen mensen die alleen snel willen leveren - en vóór mensen die willen dat hun modellen een audit overleven.

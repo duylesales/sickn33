@@ -131,6 +131,14 @@ There is no dashboard to configure and no self-service account needed. You send 
 
 That matters more than it sounds. A low-threshold posting process is not a nice extra for a recruiter considering a fourth or fifth channel for a role that has been open for weeks - it is the difference between actually trying a specialist platform and never getting round to it.
 
+## Writing a Title Candidates Actually Search For
+
+A free listing only helps if candidates find it, and the job title is the most important search signal. Use the terms specialists actually type into search fields, such as machine learning engineer, data scientist, data engineer, MLOps engineer or AI engineer, rather than internal job titles or creative names. Add a seniority level if it is clear, and avoid combining too many roles in one title, which makes the vacancy look unfocused. If your organisation uses a Dutch title internally, consider whether an English title will reach more candidates, especially in international teams. Keep the title short and specific, and repeat the key terms naturally in the first paragraph of the description. This simple step often has a larger effect on the number of relevant applications than any other change.
+
+## Responding to Applicants Quickly
+
+Free posting reduces cost, but candidates still judge your organisation by how quickly and respectfully you respond. Acknowledge applications promptly, tell candidates when they can expect an answer and keep to that timeline. Strong AI candidates often have several options, and a fast, clear response can make the difference.
+
 ## Key Takeaways
 
 - "Free posting" is only valuable if the applications are relevant; screening time is also a cost.

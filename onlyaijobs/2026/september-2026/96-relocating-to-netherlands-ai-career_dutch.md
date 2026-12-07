@@ -1,6 +1,6 @@
 ---
 Title: "Verhuizen naar Nederland voor een AI-loopbaan: visum, huisvesting en wat niemand vertelt"
-Keywords: verhuizen nederland ai baan, kennismigrant nederland, werkvisum nederland tech, internationale ai carriere, OnlyAIJobs
+Keywords: verhuizen naar nederland ai loopbaan, verhuizen nederland ai baan, kennismigrant nederland, werkvisum nederland tech, internationale ai carriere, OnlyAIJobs
 Buyer Stage: Decision / Relocation
 Target Persona: B (Ervaren AI/ML-engineer, internationaal)
 Content Format: Career Guide

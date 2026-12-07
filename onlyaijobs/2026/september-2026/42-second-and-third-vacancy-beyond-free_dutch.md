@@ -31,6 +31,66 @@ Een gratis eerste vacature beantwoordt één vraag goedkoop: verandert een gespe
 
 **Welke informatie je nog mist over prijzen voorbij de eerste gratis plaatsing.** Dat is het waard direct te vragen in plaats van aan te nemen - neem contact op en vraag wat het plaatsen van extra rollen inhoudt, in plaats van te gissen of het kanaal te mijden omdat het antwoord niet is gepubliceerd.
 
+## De tweede vacature anders schrijven dan de eerste
+
+Wanneer een organisatie een tweede of derde AI-vacature plaatst, is het verleidelijk de eerste tekst te kopiëren en de titel aan te passen. Daarmee laat je een kans liggen. De eerste plaatsing levert nuttige informatie op: welke delen van de tekst vragen opriepen, welke eisen goede mensen tegenhielden, welke kanalen de beste sollicitanten opleverden en welke vragen in gesprekken steeds terugkwamen. Gebruik die lessen om de volgende vacature scherper te maken.
+
+Verduidelijk de problemen waaraan de nieuwe collega gaat werken, leg uit hoe de rol zich verhoudt tot de eerst aangenomen persoon en beschrijf het team zoals het er na beide aanstellingen uitziet. Kandidaten voor latere rollen willen weten of het team gepland groeit, van wie ze kunnen leren en hoe verantwoordelijkheden zijn verdeeld. Een heldere uitleg van de richting van het team maakt meerdere vacatures tot een samenhangend plan in plaats van een reeks losse gaten.
+
+## Gesprekken over meerdere rollen coördineren
+
+Als meerdere AI-rollen tegelijk openstaan, coördineer dan het selectieproces. Gebruik consistente interviewvragen waar rollen overlappen, deel notities tussen interviewers en bepaal vroeg hoe je omgaat met sterke kandidaten die beter passen bij een andere rol dan die waarop ze solliciteerden. Duidelijke coördinatie bespaart tijd, geeft kandidaten een betere ervaring en helpt je een evenwichtig team op te bouwen.
+
+## Tijd budgetteren, niet alleen geld
+
+Meer vacatures betekent ook meer screening, gesprekken en inwerken. Controleer voordat je een tweede of derde AI-rol opent of de hiring manager en het team tijd hebben om meerdere selectieprocessen te doorlopen en nieuwe collega's goed te verwelkomen. Startdata een paar weken uit elkaar leggen helpt een klein team vaak om nieuwe collega's op te nemen zonder vaart te verliezen in het huidige werk.
+
+## Het team als geheel ontwerpen
+
+Bij de tweede en derde aanname gaat het niet meer alleen om losse functies, maar om de samenstelling van het team. Welke vaardigheden ontbreken nog? Heeft het team behoefte aan meer data-engineering, meer modellering, meer MLOps of meer domeinkennis? Is er behoefte aan een senior die anderen kan begeleiden, of juist aan een junior die kan groeien? Door die vragen vooraf te beantwoorden, voorkom je dat het team bestaat uit mensen met hetzelfde profiel en dezelfde blinde vlekken.
+
+## Belangrijkste punten
+
+- Beoordeel na de eerste plaatsing wat werkte: kanalen, tekst, eisen en kandidaten.
+- Schrijf de tweede vacature op basis van die lessen, niet als kopie van de eerste.
+- Coördineer selectieprocessen als meerdere rollen tegelijk openstaan.
+- Budgetteer tijd voor werving en inwerken, niet alleen geld.
+- Ontwerp het team als geheel en vul ontbrekende vaardigheden gericht aan.
+
+## Een eigen werkgeversprofiel opbouwen
+
+Wie meerdere AI-rollen werft, heeft baat bij een herkenbaar profiel als werkgever. Kandidaten die een tweede of derde vacature van dezelfde organisatie zien, willen weten wat voor team het is en waar het naartoe gaat. Een korte, vaste beschrijving van het team, de technologie en de ambities, die in elke vacature terugkomt, helpt daarbij. Zo bouw je bij elke plaatsing verder aan een beeld dat kandidaten herkennen.
+
+## Kanalen kiezen op basis van resultaten
+
+De eerste plaatsing laat zien welke kanalen werken. Kwamen de beste kandidaten via een gespecialiseerd platform, via aanbevelingen of via je eigen website? Gebruik die informatie bij de volgende vacatures. Zet in op de kanalen die relevante kandidaten opleverden, en heroverweeg kanalen die veel reacties maar weinig geschikte kandidaten gaven. Houd die evaluatie bij voor elke rol, want verschillende functies kunnen via verschillende kanalen het best worden ingevuld.
+
+## Wanneer een structurele aanpak zinvol is
+
+Als een organisatie regelmatig AI-rollen werft, wordt het de moeite waard om werving structureel in te richten. Denk aan vaste afspraken over het selectieproces, een standaard voor vacatureteksten, een vast budget voor kanalen en een overzicht van kandidaten die eerder interessant waren. Die structuur maakt elke volgende werving sneller en voorspelbaarder. Een organisatie die twee of drie keer per jaar een AI-rol opent, merkt al snel het verschil.
+
+## Kandidaten uit eerdere rondes opnieuw benaderen
+
+Kandidaten die in een eerdere ronde net niet werden gekozen, zijn vaak een goede bron voor een volgende vacature. Ze kennen de organisatie al en hebben interesse getoond. Vraag tijdens de eerste ronde of je hen mag benaderen voor toekomstige functies, en houd een overzicht bij. Bij een nieuwe vacature kun je hen gericht uitnodigen, wat tijd bespaart en de kans op een goede match vergroot.
+
+## Een korte checklist voor de tweede vacature
+
+Evalueer de eerste plaatsing, pas de tekst aan, kies kanalen op basis van resultaten, coördineer gesprekken, plan tijd voor inwerken en benader eerdere kandidaten.
+
+## De rol van de eerste aanname
+
+De eerste AI-medewerker speelt vaak een belangrijke rol bij de volgende aannames. Hij of zij kent het werk, de data en de knelpunten, en kan helpen bij het schrijven van de vacature, het beoordelen van kandidaten en het inwerken van nieuwe collega's. Betrek die persoon daarom actief bij de werving, maar let erop dat het niet ten koste gaat van zijn of haar eigen werk. Een eerste medewerker die overbelast raakt door wervingstaken, is een risico voor het hele team.
+
+Bespreek ook hoe de rol van de eerste medewerker verandert als het team groeit. Wordt hij of zij teamleider, technisch leider of blijft het een specialistische rol? Die duidelijkheid voorkomt spanningen en helpt nieuwe collega's te begrijpen hoe het team is georganiseerd.
+
+## De groei van het team aankondigen
+
+Als een organisatie meerdere AI-rollen opent, is dat ook een verhaal dat kandidaten aanspreekt. Een team dat groeit, biedt kansen om mee te bouwen en verantwoordelijkheid te krijgen. Vertel in vacatures en gesprekken waarom het team groeit, welke plannen er zijn en hoe het team er over een jaar uitziet. Kandidaten die zich daarin herkennen, solliciteren eerder, en het laat zien dat de werving onderdeel is van een doordacht plan.
+
+## Een realistische planning
+
+Plan de tweede en derde aanname over een realistische periode. Te veel nieuwe collega's tegelijk overbelasten het team; te veel tijd ertussen vertraagt de groei. Een paar weken tot een paar maanden tussen startdata werkt voor de meeste kleine teams goed.
+
 ## Waar te beginnen
 
 Leverde je eerste gratis plaatsing beter passende sollicitaties op dan je gebruikelijke kanalen, dan is de natuurlijke volgende stap een direct gesprek over hoe het plaatsen van extra rollen eruitziet - geen gok, en geen vermijding.

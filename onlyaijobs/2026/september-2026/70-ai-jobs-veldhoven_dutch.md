@@ -125,6 +125,44 @@ Eén duidelijk positief punt: dit is een van de weinige technische velden waar d
 
 De meeste mensen wonen in Eindhoven of omgeving en komen op de fiets of met de auto. De praktische arbeidsmarkt is Brainport als geheel.
 
+## Welke vaardigheden werkgevers in Veldhoven zoeken
+
+Werkgevers in Veldhoven werken aan hightech systemen voor de halfgeleiderindustrie, met extreme eisen aan precisie en betrouwbaarheid. Ze zoeken dataprofessionals met kennis van natuurkunde, optica, regeltechniek, statistiek en machine learning voor meet- en procesdata. C++, Python en MATLAB zijn gangbaar. Ervaring met grote hoeveelheden meetdata, met fysisch gemotiveerde modellen en met het combineren van domeinkennis en data-analyse is een sterk voordeel.
+
+Daarnaast zoeken werkgevers software- en data-engineers die infrastructuur bouwen voor het verzamelen, opslaan en analyseren van data uit machines die wereldwijd bij klanten staan.
+
+## Vragen die je een werkgever in Veldhoven kunt stellen
+
+Vraag aan welk deel van het systeem het team werkt: metrologie, regeling, diagnostiek of software-infrastructuur. Vraag hoe modellen worden gevalideerd en hoe ze in machines of software terechtkomen. Vraag met welke disciplines je samenwerkt, zoals natuurkundigen, mechanisch ontwerpers of service-engineers. Vraag naar de mogelijkheden om je te specialiseren of juist breder te worden. Vraag ten slotte of je in contact komt met klanten en of reizen deel uitmaakt van het werk.
+
+## Een concreet beeld van datawerk in metrologie
+
+Stel je een data scientist voor bij een hightech bedrijf in Veldhoven. Het team wil afwijkingen in de positionering van onderdelen eerder opsporen. De data scientist werkt met natuurkundigen om de fysica van het systeem te begrijpen, analyseert meetdata van machines bij klanten en bouwt een model dat kleine verschuivingen voorspelt voordat ze tot fouten leiden. Het model wordt getest op historische data, daarna in een testopstelling en uiteindelijk uitgerold naar machines bij klanten. Elke stap vraagt om nauwkeurigheid, omdat fouten grote gevolgen hebben voor de productie bij klanten.
+
+## Starten als junior in Veldhoven
+
+De halfgeleiderindustrie in Veldhoven heeft traineeships, stages en afstudeerprojecten voor studenten van technische universiteiten. Afgestudeerden in natuurkunde, elektrotechniek, werktuigbouwkunde, wiskunde en informatica zijn welkom. Wie als starter binnenkomt, krijgt vaak een uitgebreide inwerkperiode, omdat de systemen complex zijn. Een sterke technische basis en de bereidheid om te leren zijn belangrijker dan specifieke ervaring met halfgeleiders.
+
+## De toeleveranciers rond Veldhoven
+
+Rond de grote spelers in Veldhoven is een netwerk van toeleveranciers ontstaan: bedrijven die onderdelen, modules en software leveren. Ook deze bedrijven gebruiken steeds meer data voor kwaliteitscontrole, procesoptimalisatie en voorspellend onderhoud. Ze bieden vaak bredere verantwoordelijkheid en een kleinere organisatie. Voor dataprofessionals die de halfgeleiderindustrie willen leren kennen zonder bij een zeer groot bedrijf te werken, zijn toeleveranciers een goede optie.
+
+## Leven in Veldhoven
+
+Veldhoven ligt direct naast Eindhoven, met goede verbindingen per fiets, bus en auto. De woningmarkt in de regio staat onder druk door de groei van de hightech sector, wat wonen duurder maakt dan in veel andere delen van Brabant. Wie in Veldhoven gaat werken, doet er goed aan ook omliggende plaatsen zoals Eindhoven, Waalre, Best of Helmond te overwegen.
+
+## Netwerken in de hightech gemeenschap
+
+De Brainport-regio heeft veel technische bijeenkomsten, meetups en conferenties. Bezoek evenementen over hightech systemen, AI en halfgeleiders, volg de activiteiten van de TU Eindhoven en de High Tech Campus, en neem contact op met mensen die werken aan onderwerpen die je interesseren. In een regio waar veel mensen technisch werk doen, is een goed netwerk een belangrijke bron van kansen.
+
+## Doorgroeien vanuit Veldhoven
+
+Ervaring in de halfgeleiderindustrie is internationaal gewild. Wie in Veldhoven werkt, bouwt kennis op van extreem precieze systemen, grote hoeveelheden meetdata en complexe samenwerking tussen disciplines. Die kennis is waardevol bij andere hightech bedrijven, in de medische technologie, de ruimtevaart en de optica. Het risico van specialisatie is dat je minder bekend raakt met algemene softwaretoepassingen, maar de diepte van de ervaring compenseert dat voor veel werkgevers.
+
+## Hoe je een portfolio voor Veldhoven opbouwt
+
+Werkgevers in Veldhoven zoeken kandidaten die fysica en data kunnen combineren. Een sterk portfolioproject laat zien hoe je een fysisch model combineert met machine learning, bijvoorbeeld om meetfouten te corrigeren of afwijkingen in sensordata op te sporen. Beschrijf hoe je de onzekerheid van je resultaten hebt bepaald en hoe je het model zou valideren. Werkgevers in de hightech waarderen nauwkeurigheid en een kritische houding meer dan indrukwekkende maar onverklaarde resultaten.
+
 ## Belangrijkste punten
 
 - Het bepalende probleem is meten en inverse inferentie, niet voorspellen uit overvloedige data.
@@ -139,3 +177,34 @@ De meeste mensen wonen in Eindhoven of omgeving en komen op de fiets of met de a
 Hebben inverse problemen, physics-informed learning, computational imaging of onzekerheidskwantificering je belangstelling, dan is dit het technisch meest veeleisende cluster van Nederland. Is je achtergrond software in plaats van natuurwetenschap, begin dan bij het toeleveranciersnetwerk en de data-infrastructuurfuncties.
 
 Bekijk actuele AI-, machine learning- en datavacatures in en rond Veldhoven op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: data scientist zonder natuurkunde-achtergrond) Moet ik natuurkunde beheersen om in Veldhoven te werken?
+Voor veel functies helpt het sterk, omdat het werk draait om meten en fysische systemen. Software- en data-engineers kunnen ook instappen, maar moeten bereid zijn de fysica van het systeem te leren.
+
+### (Scenario: kandidaat die alleen naar de grootste werkgever kijkt) Zijn er alternatieven voor de grote spelers in Veldhoven?
+Ja. Rond de grote spelers werkt een netwerk van toeleveranciers die onderdelen, modules en software leveren. Ze gebruiken steeds meer data en bieden vaak bredere verantwoordelijkheid.
+
+### (Scenario: starter) Hoe kom ik binnen in de halfgeleiderindustrie?
+Via traineeships, stages of afstudeerprojecten. Een sterke technische basis en leervermogen zijn belangrijker dan specifieke ervaring met halfgeleiders.
+
+### (Scenario: kandidaat die wil verhuizen) Hoe is de woningmarkt rond Veldhoven?
+De woningmarkt staat onder druk door de groei van de sector. Overweeg ook omliggende plaatsen zoals Eindhoven, Waalre, Best of Helmond.
+
+### (Scenario: kandidaat die aan de lange termijn denkt) Versmalt werken in Veldhoven mijn loopbaan?
+Het werk is gespecialiseerd, maar de ervaring met precisiesystemen en meetdata is internationaal gewild, onder meer in de medische technologie, de ruimtevaart en de optica.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Moet ik natuurkunde beheersen om in Veldhoven te werken?", "acceptedAnswer": {"@type": "Answer", "text": "Voor veel functies helpt het sterk, omdat het werk draait om meten en fysische systemen. Software- en data-engineers kunnen ook instappen, maar moeten bereid zijn de fysica van het systeem te leren."}},
+    {"@type": "Question", "name": "Zijn er alternatieven voor de grote spelers in Veldhoven?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Rond de grote spelers werkt een netwerk van toeleveranciers die onderdelen, modules en software leveren. Ze gebruiken steeds meer data en bieden vaak bredere verantwoordelijkheid."}},
+    {"@type": "Question", "name": "Hoe kom ik binnen in de halfgeleiderindustrie?", "acceptedAnswer": {"@type": "Answer", "text": "Via traineeships, stages of afstudeerprojecten. Een sterke technische basis en leervermogen zijn belangrijker dan specifieke ervaring met halfgeleiders."}},
+    {"@type": "Question", "name": "Hoe is de woningmarkt rond Veldhoven?", "acceptedAnswer": {"@type": "Answer", "text": "De woningmarkt staat onder druk door de groei van de sector. Overweeg ook omliggende plaatsen zoals Eindhoven, Waalre, Best of Helmond."}},
+    {"@type": "Question", "name": "Versmalt werken in Veldhoven mijn loopbaan?", "acceptedAnswer": {"@type": "Answer", "text": "Het werk is gespecialiseerd, maar de ervaring met precisiesystemen en meetdata is internationaal gewild, onder meer in de medische technologie, de ruimtevaart en de optica."}}
+  ]
+}
+</script>

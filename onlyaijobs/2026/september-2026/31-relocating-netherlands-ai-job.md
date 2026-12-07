@@ -1,6 +1,6 @@
 ---
 Title: "Relocating to the Netherlands for an AI Job: What the Job Ad Won't Tell You"
-Keywords: ai jobs netherlands relocation, move to netherlands ai job, international ai talent netherlands, work visa ai netherlands, OnlyAIJobs
+Keywords: relocating to the netherlands for an ai job, ai jobs netherlands relocation, move to netherlands ai job, international ai talent netherlands, work visa ai netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (International AI or ML engineer considering relocation)
 Content Format: Career Guide

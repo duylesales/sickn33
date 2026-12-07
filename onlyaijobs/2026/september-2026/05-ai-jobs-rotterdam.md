@@ -133,6 +133,14 @@ Rotterdam's operational AI work favours a skill profile that differs noticeably 
 
 Candidates who combine these skills with the ability to explain a model's recommendations to planners and operators - the people who will decide whether to trust it - are consistently in demand.
 
+## Questions Worth Asking a Port or Logistics Employer
+
+Port and logistics roles vary widely, from optimisation in terminal operations to forecasting in shipping companies and analytics for public authorities. Ask what decisions your models will support and how quickly those decisions are made: real-time planning, daily scheduling or long-term investment. Ask where the data comes from, such as vessel tracking, terminal systems, sensors or customs data, and how reliable and complete it is. Ask how the team works with operations staff and whether you will spend time on site at terminals or in control rooms. Ask about the technology stack and whether models run in production systems or support analysis and reporting. Finally, ask how the organisation measures success, for example in reduced waiting times, better asset use or lower emissions, which shows whether data work is truly connected to operations.
+
+## Rotterdam Beyond the Port
+
+The port dominates Rotterdam's image, but the city's data market is broader. Rotterdam hosts Erasmus University Rotterdam, with strong programmes in economics, business and health, and Erasmus MC, one of the largest university medical centres in the country, which creates data roles in health research and hospital operations. The city also has financial services, energy companies, consultancies, a growing start-up scene and municipal organisations working on mobility, housing and climate adaptation. For data professionals, this means that a career in Rotterdam can combine port and logistics experience with work in health, finance or public services, without changing cities. When searching, include these sectors alongside port-related roles to see the full picture of opportunities within commuting distance.
+
 ## Key Takeaways
 
 - Rotterdam's AI work optimises physical throughput - vessels, containers, energy flows - rather than user engagement.

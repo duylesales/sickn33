@@ -1,18 +1,18 @@
 ---
-Title: "Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor"
+Title: "IND Erkend Referent Worden: Hiring AI Talent From Outside the EU as a Recognised Sponsor"
 Keywords: ind erkend referent worden, highly skilled migrant hiring netherlands, sponsor ai talent abroad, relocating international hires, work permit data scientist netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or director at a Dutch employer)
 Content Format: Decision-Stage Guide
 ---
 
-# Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor
+# IND Erkend Referent Worden: Hiring AI Talent From Outside the EU as a Recognised Sponsor
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Becoming an IND Erkend Referent: Hiring AI Talent From Outside the EU as a Recognised Sponsor",
+  "headline": "IND Erkend Referent Worden: Hiring AI Talent From Outside the EU as a Recognised Sponsor",
   "description": "Recognised sponsor status opens a far larger candidate pool for Dutch employers, but it comes with salary thresholds, record-keeping duties and a practical obligation to help people actually settle.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

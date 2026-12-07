@@ -35,6 +35,52 @@ Een titel "Senior Machine Learning Engineer" bij een startup van vijf mensen en 
 
 In plaats van je vast te haken aan de titel, kijk je naar drie dingen in de functieomschrijving: welke beslissingen de rol geacht wordt zelfstandig te nemen, of productie-incidenten expliciet onderdeel zijn van de rol, en met hoeveel andere specialisten de rol zou samenwerken. Die drie antwoorden vertellen je meer over werkelijke senioriteit dan het woord vóór "Engineer".
 
+## Vaardigheden die de stap naar senior mogelijk maken
+
+De overgang van medior naar senior machine learning engineer draait minder om nieuwe technieken en meer om verantwoordelijkheid. Een senior engineer kan een probleem zelfstandig van begin tot eind aanpakken: de vraag scherp krijgen met belanghebbenden, de data beoordelen, een passende aanpak kiezen, het model in productie brengen en de werking bewaken. Daarnaast verwacht een werkgever dat een senior anderen helpt, bijvoorbeeld door code te reviewen, junioren te begeleiden en technische keuzes uit te leggen aan collega's zonder ML-achtergrond.
+
+Wie die stap wil zetten, doet er goed aan bewust ervaring op te bouwen in de delen van het werk die minder zichtbaar zijn: monitoring, het afhandelen van incidenten, het afbouwen van oude modellen en het documenteren van beslissingen. Die ervaring onderscheidt een senior in sollicitatiegesprekken meer dan kennis van de nieuwste architectuur.
+
+## Specialist of generalist worden
+
+Op een gegeven moment staan veel machine learning engineers voor de keuze tussen verdiepen en verbreden. Een specialist ontwikkelt diepe expertise in een domein, zoals computer vision, taaltechnologie, aanbevelingssystemen of ML-infrastructuur. Een generalist bouwt brede ervaring op over de hele keten, van data tot productie, en kan in veel verschillende teams snel waarde toevoegen.
+
+Beide paden hebben een plek op de Nederlandse arbeidsmarkt. Hightech bedrijven en onderzoeksnabije organisaties zoeken vaak specialisten, terwijl kleinere bedrijven en teams in een vroege fase vooral generalisten nodig hebben. Kijk bij je keuze naar het soort werk dat je energie geeft en naar de werkgevers in je regio. Een specialisatie die in jouw omgeving nauwelijks wordt gevraagd, kan betekenen dat je moet verhuizen of op afstand moet werken.
+
+## De technische ladder naast management
+
+Veel Nederlandse werkgevers bieden inmiddels een technisch carrièrepad naast het managementpad. Na senior volgen dan rollen als staff, principal of lead engineer, waarin je invloed uitoefent via technische richting en architectuur in plaats van via de leiding over mensen. Niet elke organisatie heeft zo'n ladder, en waar hij bestaat, verschilt de invulling sterk.
+
+Vraag bij een sollicitatie of er een technisch pad is, hoeveel mensen op dat niveau werken en wat er van hen wordt verwacht. Vraag ook hoe beoordelingen en promoties werken. Een organisatie die technisch leiderschap serieus neemt, kan concrete voorbeelden geven van mensen die zonder managementfunctie zijn doorgegroeid.
+
+## Leren buiten je werk om
+
+Het vakgebied verandert snel, en niet elke werkgever biedt voldoende ruimte om bij te blijven. Veel machine learning engineers combineren hun werk met zelfstudie, het lezen van publicaties, het volgen van cursussen en deelname aan meetups en conferenties. Vraag bij een aanbod naar het opleidingsbudget en of er tijd is om te leren tijdens werktijd. Dat is in de Nederlandse context een gebruikelijke vraag, en het antwoord zegt veel over hoe de organisatie naar ontwikkeling kijkt.
+
+## Belangrijkste punten
+
+- Titels als junior, medior en senior betekenen per Nederlandse werkgever iets anders; kijk naar verantwoordelijkheid.
+- De stap naar senior draait om zelfstandigheid van begin tot eind, productie, monitoring en het helpen van anderen.
+- Kies bewust tussen specialiseren en verbreden, afgestemd op de werkgevers in je regio.
+- Vraag naar een technische carrièreladder en hoe promoties daar werken.
+- Onderhandel bij titelambiguïteit op verantwoordelijkheden en ontwikkelruimte, niet alleen op de titel.
+
+## Van engineer naar teamleider
+
+Een deel van de machine learning engineers kiest na verloop van tijd voor een leidinggevende rol. Dat is een andere baan, met andere vaardigheden: mensen begeleiden, prioriteiten stellen, budgetten bewaken en het team vertegenwoordigen in de organisatie. Wie die overstap overweegt, kan vaak eerst ervaring opdoen als tech lead, waarin je naast je eigen technische werk een klein team coördineert. Dat geeft een realistisch beeld van leidinggeven zonder dat je je technische werk direct opgeeft. Vraag je werkgever of zo'n tussenstap mogelijk is en of er begeleiding is voor nieuwe leidinggevenden.
+
+## Van rol wisselen binnen dezelfde organisatie
+
+Een loopbaan als machine learning engineer hoeft niet bij elke stap een nieuwe werkgever te betekenen. Grotere Nederlandse organisaties bieden vaak de mogelijkheid om intern van team of rol te wisselen, bijvoorbeeld van een productteam naar een platformteam. Dat levert nieuwe ervaring op zonder de opgebouwde kennis van systemen en mensen te verliezen.
+
+## Tot slot
+
+Een loopbaan als machine learning engineer in Nederland laat zich niet afmeten aan titels. Wie bewust kiest voor de verantwoordelijkheden en ervaringen die bij de volgende stap horen, bouwt een loopbaan die bij elke werkgever herkenbaar is.
+
+## Een korte checklist bij een aanbod
+
+Vraag naar verantwoordelijkheden, de technische carrièreladder, het opleidingsbudget en hoe promoties werken voordat je tekent.
+
 ## Waar te beginnen
 
 Beoordeel je je volgende stap op titel alleen, dan vergelijk je labels die verschillende bedrijven verschillend definiëren. Kijk in plaats daarvan naar reikwijdte, verantwoordelijkheid en teamstructuur, en behandel de titel als startpunt voor vragen in plaats van als antwoord.

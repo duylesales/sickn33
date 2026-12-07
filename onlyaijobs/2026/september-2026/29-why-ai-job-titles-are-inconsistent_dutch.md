@@ -39,6 +39,56 @@ Gevestigde engineeringdisciplines hebben decennia gehad om titels te laten samen
 
 Zoek op categorie en op de daadwerkelijk vermelde taken, niet door één verwachte titel te matchen. Houd een mentale checklist bij van de vragen die er voor jou toe doen - nadruk op modellering versus infrastructuur, onderzoek versus toepassing - en beoordeel elke vacature tegen die checklist, ongeacht hoe ze zichzelf noemt.
 
+## Hoe titels verschillen tussen Nederlandse sectoren
+
+Functietitels voor AI- en datawerk verschillen niet alleen per bedrijf, maar ook per sector. In de financiële sector komen titels voor als quantitative analyst, model validator en risk modeller, ook voor werk dat sterk lijkt op data science. Bij de overheid zijn titels als beleidsmedewerker data, informatieadviseur of senior adviseur algoritmes gebruikelijk. In de industrie spreekt men van data-analist, procesingenieur of software engineer, terwijl het werk machine learning omvat. In de zorg zie je functies als onderzoeker, data manager of klinisch informaticus.
+
+Die verschillen komen voort uit de geschiedenis van elke sector en uit functiehuizen en salarisschalen die al bestonden voordat AI populair werd. Organisaties passen hun functiehuizen langzaam aan, waardoor nieuw werk vaak onder oude titels wordt ondergebracht. Voor werkzoekenden betekent dit dat je per sector andere zoektermen moet gebruiken.
+
+## Wat functiehuizen en schalen ermee te maken hebben
+
+Veel Nederlandse organisaties, vooral grotere en publieke, werken met een functiehuis: een vast systeem van functies, niveaus en salarisschalen. Een nieuwe rol moet in dat systeem passen, en dat bepaalt vaak de titel. Een data scientist bij een gemeente kan daardoor de titel "adviseur" krijgen, omdat dat de functie is die het best past in het bestaande systeem. Dat zegt weinig over de inhoud van het werk, maar wel over de salarisschaal.
+
+Vraag bij een vacature met een onduidelijke titel daarom naar de schaal en het niveau. Dat geeft vaak een beter beeld van de verwachtingen en de beloning dan de titel zelf.
+
+## Je eigen titel kiezen op je cv en LinkedIn
+
+Omdat titels zo verschillen, is het verstandig om op je cv en LinkedIn-profiel niet alleen je officiële titel te noemen, maar ook een beschrijving van het werk. Een "beleidsmedewerker" die voorspellingsmodellen bouwt, kan in de beschrijving vermelden dat hij of zij als data scientist werkt. Zo vinden recruiters en werkgevers je op de termen waarop ze zoeken, terwijl je eerlijk blijft over je officiële functie.
+
+Kies daarbij woorden die in de markt gangbaar zijn. Gebruik termen als data scientist, machine learning engineer of data engineer als die het werk goed beschrijven, en vermeld concreet welke modellen, data en resultaten erbij horen. Dat maakt het voor een lezer makkelijk om je profiel te plaatsen.
+
+## Belangrijkste punten
+
+- AI-functietitels zijn inconsistent omdat het vakgebied jong is en organisaties oude functiehuizen gebruiken.
+- Titels verschillen per sector; gebruik per sector andere zoektermen.
+- Lees vacatures op taken, data, productie en rapportagelijn in plaats van op titel.
+- Vraag bij onduidelijke titels naar schaal en niveau.
+- Beschrijf op je cv en LinkedIn het werk in gangbare termen naast je officiële titel.
+
+## Titels in het Engels en het Nederlands
+
+In Nederland worden AI-functies zowel met Engelse als met Nederlandse titels aangeduid. Internationale bedrijven en techbedrijven gebruiken bijna altijd Engelse titels, terwijl overheden, zorginstellingen en traditionele bedrijven vaker Nederlandse titels kiezen. Dezelfde functie kan dus verschijnen als "data scientist", "datawetenschapper", "data-analist" of "adviseur data en analyse". Zoek daarom altijd in beide talen, en houd er rekening mee dat Nederlandse titels vaak minder specifiek zijn.
+
+## Hoe recruiters de titel kiezen
+
+De titel van een vacature wordt niet altijd gekozen door het team dat de nieuwe collega nodig heeft. Vaak beslist HR of een recruiter, op basis van het functiehuis, eerdere vacatures of wat goed lijkt te scoren in zoekmachines. Daardoor kan de titel afwijken van hoe het team zelf over de rol denkt. Een gesprek met de hiring manager geeft vaak een veel preciezer beeld van het werk.
+
+## Wat dit betekent voor salarisvergelijkingen
+
+Omdat titels zo verschillen, zijn salarisvergelijkingen op basis van titels onbetrouwbaar. Een "data scientist" bij een startup kan ander werk doen en een andere beloning krijgen dan een "data scientist" bij een bank. Vergelijk salarissen daarom op basis van verantwoordelijkheid, ervaring en sector, niet op basis van titel. Vraag bij een aanbod naar het niveau en de schaal, en vergelijk die met functies van vergelijkbare inhoud.
+
+## Een korte checklist bij een onduidelijke titel
+
+Lees de taken, kijk welke data en modellen worden genoemd, vraag of het werk in productie draait, aan wie je rapporteert en in welke schaal je valt. Die vijf punten vertellen meer dan de titel.
+
+## Hoe je een zoekprofiel opbouwt dat titels omzeilt
+
+Een effectieve manier om met inconsistente titels om te gaan, is een zoekprofiel op te bouwen op basis van vaardigheden en taken in plaats van titels. Maak een lijst van de werkzaamheden die je wilt doen, zoals voorspellingsmodellen bouwen, datapijplijnen ontwerpen of modellen in productie brengen, en van de technieken en tools die daarbij horen. Gebruik die termen als zoekwoorden, naast een brede set titels in het Engels en het Nederlands. Sla zoekopdrachten op en laat je op de hoogte houden van nieuwe vacatures. Zo vind je rollen die bij je passen, ongeacht hoe de werkgever ze noemt.
+
+## Titels in je eigen team bespreken
+
+Wie al in een AI-team werkt, kan bijdragen aan meer duidelijkheid. Bespreek met je leidinggevende of HR of de titels in het team de inhoud van het werk goed weergeven. Duidelijke titels helpen niet alleen bij werving, maar ook bij loopbaanontwikkeling, salarisvergelijkingen en de herkenbaarheid van je werk buiten de organisatie. Een kleine aanpassing in een functiebeschrijving kan voor toekomstige collega's en kandidaten veel verwarring voorkomen.
+
 ## Waar te beginnen
 
 Stop met uitsluitend op titel filteren, en begin met het lezen van de eerste drie opsommingstekens van de taken voordat je beslist of een vacature past bij wat je zoekt.

@@ -56,6 +56,72 @@ Vrijwel niets van dit werk wordt geadverteerd onder een AI-klinkende titel. Het 
 
 Dit is precies het gat dat een categoriefilter dicht en een trefwoordzoekopdracht niet: bladeren op AI/ML/Data-categorie brengt rollen naar boven ongeacht hoe het aannemende team ze heeft genoemd, in plaats van erop te vertrouwen dat dat team hetzelfde vocabulaire gebruikte als een werkzoekende.
 
+## Vragen die je een haven- of logistiekwerkgever kunt stellen
+
+Rollen in haven en logistiek lopen sterk uiteen, van optimalisatie van terminalprocessen tot voorspellingen bij rederijen en analyses voor publieke organisaties. Vraag welke beslissingen je modellen ondersteunen en hoe snel die beslissingen worden genomen: realtime planning, dagelijkse roosters of investeringen op de lange termijn. Vraag waar de data vandaan komt, zoals scheepsposities, terminalsystemen, sensoren of douanegegevens, en hoe betrouwbaar en volledig die is.
+
+Vraag hoe het team samenwerkt met operationele medewerkers en of je tijd doorbrengt op terminals of in controlekamers. Vraag naar de technologie en of modellen in productiesystemen draaien of vooral analyse en rapportage ondersteunen. Vraag ten slotte hoe de organisatie succes meet, bijvoorbeeld in kortere wachttijden, beter gebruik van materieel of lagere uitstoot. Dat laat zien of datawerk echt verbonden is met de operatie.
+
+## Rotterdam voorbij de haven
+
+De haven bepaalt het imago van Rotterdam, maar de datamarkt van de stad is breder. Rotterdam heeft de Erasmus Universiteit, met sterke programma's in economie, bedrijfskunde en gezondheid, en het Erasmus MC, een van de grootste universitaire medische centra van het land, dat datarollen biedt in medisch onderzoek en ziekenhuisprocessen. De stad heeft daarnaast financiële dienstverleners, energiebedrijven, adviesbureaus, een groeiende startupscene en gemeentelijke organisaties die werken aan mobiliteit, wonen en klimaatadaptatie.
+
+Voor dataprofessionals betekent dit dat een loopbaan in Rotterdam havenervaring kan combineren met werk in zorg, financiën of publieke dienstverlening, zonder van stad te wisselen. Neem bij het zoeken deze sectoren mee naast havengerelateerde rollen, zodat je het volledige aanbod binnen reisafstand ziet.
+
+## Welke vaardigheden Rotterdamse werkgevers waarderen
+
+Omdat veel Rotterdamse rollen gekoppeld zijn aan fysieke stromen van goederen, energie en mensen, waarderen werkgevers een praktische houding. Operations research en optimalisatie zijn gevraagd bij planning van terminals, transport en opslag. Tijdreeksanalyse en voorspellingen spelen een rol bij volumes, aankomsttijden en energieverbruik. Data-engineering is belangrijk omdat data vaak uit veel verschillende systemen komt, van oude operationele software tot moderne sensoren.
+
+Daarnaast telt het vermogen om met operationele collega's te praten. Een planner in een controlekamer heeft weinig aan een model dat hij of zij niet vertrouwt. Kandidaten die kunnen laten zien dat ze een oplossing samen met gebruikers hebben ontwikkeld en aangepast op basis van hun feedback, maken in Rotterdam een sterke indruk. Kennis van logistieke begrippen, zoals doorlooptijd, bezettingsgraad en ketenplanning, helpt om snel geloofwaardig te zijn.
+
+## Duurzaamheid als drijvende kracht achter datawerk
+
+De haven en de industrie rond Rotterdam staan voor een grote opgave om uitstoot te verminderen. Dat levert nieuwe datavragen op: hoe meet je emissies van schepen en installaties, hoe plan je de inzet van walstroom, hoe optimaliseer je energieverbruik in industriële processen, en hoe bereid je de infrastructuur voor op waterstof en andere nieuwe energiedragers? Organisaties in de haven, energiebedrijven en de industrie zoeken mensen die deze vragen met data kunnen onderbouwen.
+
+Voor dataprofessionals die betekenisvol werk zoeken, is dit een interessant veld. Het combineert technische complexiteit met zichtbare maatschappelijke impact. Wel is het werk vaak verbonden aan langlopende programma's met veel partijen, wat geduld en goede samenwerking vraagt. Vraag bij vacatures in dit veld hoe het project is georganiseerd en welke partners betrokken zijn.
+
+## Starten in Rotterdam als junior
+
+Junioren hebben in Rotterdam verschillende instapmogelijkheden. Grote logistieke bedrijven en dienstverleners hebben traineeprogramma's waarin je verschillende afdelingen leert kennen. Het Erasmus MC en de Erasmus Universiteit hebben onderzoeksprojecten met behoefte aan data-analisten en onderzoeksassistenten. Adviesbureaus nemen afgestudeerden aan om organisaties in de regio te helpen met datavraagstukken, wat snel brede ervaring oplevert.
+
+Wie een eerste baan zoekt, kan zich onderscheiden met een project dat aansluit bij de regio. Een analyse van openbare gegevens over scheepvaart, mobiliteit of energie laat zien dat je de context begrijpt en interesse hebt in het soort vragen dat Rotterdamse werkgevers stellen. Beschrijf daarbij hoe je met onvolledige of rommelige data bent omgegaan, want dat is in de praktijk eerder regel dan uitzondering.
+
+## Belangrijkste punten
+
+- Rotterdams AI-werk is gebouwd rond doorvoer: haven, logistiek, energie en industrie.
+- Stel vragen over beslissingssnelheid, databronnen, samenwerking met operatie en hoe succes wordt gemeten.
+- De markt is breder dan de haven: Erasmus MC, de Erasmus Universiteit, finance en de gemeente bieden ook datarollen.
+- Operations research, voorspellingen en data-engineering zijn gevraagd, samen met goede communicatie met gebruikers.
+- Verduurzaming van haven en industrie levert nieuwe, maatschappelijk relevante datavragen op.
+
+## De regio rond Rotterdam meenemen
+
+Rotterdam ligt in een regio met veel andere werkgevers binnen korte reisafstand. Delft, met de TU Delft en technologiebedrijven, ligt dichtbij. Schiedam, Vlaardingen en Capelle aan den IJssel hebben eigen bedrijventerreinen met logistiek, industrie en e-commerce. Dordrecht en de Drechtsteden hebben maritieme en industriële bedrijven, en Den Haag is met de trein snel bereikbaar voor rollen bij de overheid en internationale organisaties.
+
+Wie in Rotterdam woont, kan daardoor zoeken in een veel groter gebied dan de stadsgrens doet vermoeden. Zoek op reistijd in plaats van op gemeente, en houd rekening met de verschillen tussen werkgevers die goed met het openbaar vervoer bereikbaar zijn en bedrijven op terreinen waar je eigenlijk een auto of fiets nodig hebt. Zo voorkom je dat interessante rollen buiten beeld blijven omdat ze net buiten Rotterdam liggen.
+
+## Hoe je je Rotterdamse zoektocht inricht
+
+Begin met de vraag in welk domein je wilt werken: haven en logistiek, energie en industrie, zorg, financiën of overheid. Elk domein heeft eigen werkgevers, eigen terminologie en eigen manieren van werven. Havenbedrijven en terminals adverteren niet altijd op algemene vacaturesites en gebruiken soms functietitels als planner, analist of procesingenieur voor werk dat sterk op data leunt. Lees vacatures daarom op inhoud in plaats van op titel.
+
+Gebruik daarnaast netwerken die in Rotterdam sterk zijn: bijeenkomsten rond logistiek en havenvernieuwing, de alumninetwerken van de Erasmus Universiteit en de Hogeschool Rotterdam, en evenementen van innovatieprogramma's in de haven. Een gesprek met iemand die al in een terminal of bij een rederij werkt, geeft vaak meer inzicht in de rol dan de vacaturetekst. Houd een lijst bij van werkgevers die je interessant vindt en volg hun nieuws, zodat je snel kunt reageren als er een passende rol verschijnt.
+
+## Wat werken in de haven anders maakt
+
+Werken met data in de haven verschilt van werk aan een digitaal product. De fouten van een model zijn direct zichtbaar in de fysieke wereld: een schip dat langer wacht, een kraan die stilstaat, een vrachtwagen die op het verkeerde moment komt. Dat maakt het werk concreet en soms intens. Operationele collega's zijn kritisch en willen begrijpen waarom een model een bepaald advies geeft. Ook speelt veiligheid een grote rol, en wie op een terminal komt, moet zich aan strikte regels houden.
+
+Voor veel dataprofessionals is juist die concreetheid aantrekkelijk. Je ziet het effect van je werk en je leert een complexe sector van binnenuit kennen. Die kennis is waardevol en goed overdraagbaar naar andere logistieke en industriële omgevingen in Nederland en daarbuiten.
+
+## Een concreet beeld van een havenrol
+
+Neem een data scientist bij een containerterminal. Het werk begint vaak bij de vraag hoe lang schepen aan de kade liggen en waar vertraging ontstaat. De data komt uit het terminalsysteem, uit de planning van kranen en uit gegevens over vrachtwagens en treinen die containers ophalen. Een eerste model voorspelt welke containers wanneer worden opgehaald, zodat ze slimmer kunnen worden gestapeld. Dat klinkt eenvoudig, maar de data is onvolledig, de planning verandert voortdurend en elke aanpassing moet worden afgestemd met de mensen in de controlekamer.
+
+Een geslaagd project levert geen spectaculaire demo op, maar wel minder verplaatsingen, kortere wachttijden en een planning die beter aansluit bij de werkelijkheid. Dat is typisch voor Rotterdams datawerk: de waarde zit in kleine, meetbare verbeteringen in een groot fysiek systeem.
+
+## Netwerken in de Rotterdamse datawereld
+
+Rotterdam heeft een eigen datagemeenschap rond logistiek, havenvernieuwing, zorgonderzoek en de startupscene. Bijeenkomsten van innovatieprogramma's in de haven, meetups in de stad en evenementen van de Erasmus Universiteit zijn goede plekken om mensen te ontmoeten die het werk van binnenuit kennen en vaak eerder dan een vacaturesite weten welke teams groeien.
+
 ## Waar te beginnen
 
 Heb je alleen ooit schermgericht machine learning gedaan, dan is Rotterdam specifiek de moeite van het bekijken waard omdat de randvoorwaarden verschillen op manieren die een sterker cv opleveren, niet alleen een andere reis. Bekijk wat er op categorie staat in plaats van op titel, en let op welke rollen fysieke of logistieke randvoorwaarden noemen in de omschrijving - dat is meestal het teken van de zwaardere, duurzamere versie van het werk.

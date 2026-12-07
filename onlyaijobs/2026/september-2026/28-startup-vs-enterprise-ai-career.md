@@ -129,6 +129,14 @@ A company you experience today as a startup can, within two years, have transfor
 - Do you want depth, peers and predictability? Then an enterprise probably suits you better.
 - Want a bit of both? Look specifically at scale-ups and at innovation teams within larger organisations.
 
+## How Learning Differs in Each Environment
+
+Learning happens in both start-ups and enterprises, but in different ways. In a start-up, you learn by doing many things at once: building data pipelines, training models, deploying them and talking to customers, often with little guidance. This builds breadth and independence quickly, but it can leave gaps in areas such as testing, documentation or rigorous evaluation if no experienced colleague is around to show good practice. In an enterprise, learning is more structured: there are senior colleagues, established processes, training budgets and specialised teams, which helps you build depth and professional habits. The risk is that you work on a narrow part of a larger system and see less of the full picture. When choosing, think about which kind of learning you need most at this stage of your career, and ask in interviews who will mentor you and how feedback is given.
+
+## Switching Later Is Common
+
+Many AI professionals move between start-ups and enterprises during their careers. Experience in one environment often makes you more valuable in the other: start-up experience brings speed and ownership, while enterprise experience brings rigour and scale. Your first choice does not lock you in.
+
 ## Key Takeaways
 
 - The Dutch ecosystem has strong startup clusters around Amsterdam, Eindhoven, Delft, Utrecht, Groningen and Twente, alongside large enterprises in regulated sectors.

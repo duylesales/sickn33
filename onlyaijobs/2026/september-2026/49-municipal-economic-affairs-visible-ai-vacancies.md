@@ -1,6 +1,6 @@
 ---
 Title: "What a Municipal Economic Affairs Department Can Do With Visible, Local AI Vacancies"
-Keywords: municipality economic affairs ai, local vacancies visibility, municipal talent policy, regional ai employment, OnlyAIJobs
+Keywords: municipal economic affairs ai, local vacancies visibility, municipal talent policy, regional ai employment, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Municipality or economic affairs department)
 Content Format: Policy Brief
@@ -152,6 +152,14 @@ A reference doesn't have to be long. A text like this fits in the "Working and d
 - **Leaving outdated information online.** Check references at least once a year.
 - **Making promises about employment.** Present vacancy data as a snapshot, not a guarantee.
 - **Leaving it at communication only.** The biggest gain is in the conversation with employers, not just a web page.
+
+## Questions a Municipality Can Ask Local Employers
+
+When economic affairs staff visit local companies, a few simple questions about data and AI roles can produce valuable insight. Does the company currently employ people in data, analytics or AI roles, and does it expect to hire more? Where does it publish these vacancies, and how easy are they to find for candidates searching by location? Which skills are hardest to find locally? Does the company work with local schools, universities of applied sciences or universities on internships or projects? Would it be willing to share anonymised information about hiring difficulties with the municipality? These questions fit naturally into existing business visits and help the municipality build a realistic picture of local demand, which can inform education, housing and accessibility policy.
+
+## Reporting Back to the Council
+
+Council members often ask what economic policy actually achieves. A short, factual update on visible local AI and data vacancies, the sectors they come from and what employers report about recruitment difficulties gives the council concrete information. Present it as one indicator among others, explain its limitations, and show how it connects to policy choices, such as cooperation with education institutions or improving public transport to business parks.
 
 ## Key Takeaways
 

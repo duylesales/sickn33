@@ -35,6 +35,60 @@ Een stage bij een AI-team levert bijna altijd een scriptie op. Lang niet altijd 
 
 Twee stagiairs met vergelijkbare technische kwaliteit kunnen heel verschillende uitkomsten hebben, puur omdat de een zichtbaar en tijdig was en de ander niet. Dat is oneerlijk noch eerlijk - het is gewoon hoe aannamebeslissingen in de praktijk tot stand komen, en het is iets waar je als stagiair invloed op hebt.
 
+## Relaties opbouwen buiten je begeleider
+
+Je stagebegeleider heeft de meeste invloed op een eventueel aanbod, maar andere mensen tellen ook mee. Aannamebeslissingen in AI-teams worden vaak besproken met teamleiders, product owners en collega's die met de nieuwe medewerker gaan werken. Grijp de kans om korte gesprekken te voeren met mensen buiten je directe project: vraag een data engineer hoe het platform werkt, vraag een product owner hoe besloten wordt wat er wordt gebouwd, of vraag een senior collega hoe hij of zij in de organisatie is gegroeid.
+
+Neem deel aan teamrituelen zoals stand-ups, demo's en sociale activiteiten wanneer dat kan. Deze gesprekken helpen je de organisatie te begrijpen en maken je zichtbaar voor de mensen die later om hun mening over jou worden gevraagd. Ze breiden ook je netwerk uit, wat waardevol is, zelfs als je uiteindelijk ergens anders gaat werken.
+
+## Je werk presenteren aan het einde
+
+Veel stages eindigen met een eindpresentatie, een natuurlijk moment om je waarde te laten zien. Richt je op het probleem dat je hebt opgelost, wat er door je werk is veranderd en wat de organisatie als volgende stap zou kunnen doen. Besteed niet het grootste deel van de tijd aan technische details. Een heldere, praktische presentatie laat een sterke laatste indruk achter bij iedereen die bij de beslissing betrokken is.
+
+Nodig voor die presentatie niet alleen je team uit, maar ook de mensen die je werk gaan gebruiken of die er belang bij hebben. Hoe meer mensen zien wat je hebt opgeleverd, hoe groter de kans dat iemand pleit voor een vervolg.
+
+## Het gesprek over een vervolg zelf beginnen
+
+Veel stagiairs wachten af of er een aanbod komt. Dat is begrijpelijk, maar niet altijd verstandig. Organisaties hebben soms wel ruimte voor een nieuwe medewerker, maar denken er niet vanzelf aan om een stagiair te vragen. Begin het gesprek daarom zelf, ruim voor het einde van je stage. Vraag je begeleider hoe het bedrijf afgestudeerden aanneemt, of er de komende tijd plekken ontstaan en wat je kunt doen om in aanmerking te komen. Dat laat zien dat je interesse serieus is en geeft het bedrijf de tijd om een plek te creëren.
+
+## Wat te doen als er geen plek is
+
+Soms is er simpelweg geen vacature, hoe goed je stage ook verliep. Vraag dan om een referentie en om introducties bij andere organisaties in het netwerk van je begeleider. Vraag of je op de hoogte mag worden gehouden als er later een plek ontstaat. Een stage die niet direct tot een baan leidt, kan via deze weg alsnog de deur openen naar een volgende stap.
+
+## Belangrijkste punten
+
+- Het verschil tussen een aanbod en geen aanbod zit zelden in harder werken, maar in zichtbaarheid en relevantie.
+- Werk aan een probleem dat het bedrijf belangrijk vindt en maak de waarde ervan zichtbaar.
+- Bouw relaties op met mensen buiten je begeleider, want zij praten mee over de beslissing.
+- Presenteer aan het einde het probleem, het resultaat en de volgende stap, niet alleen de techniek.
+- Begin het gesprek over een vervolg zelf en ruim op tijd.
+
+## Een realistische tijdlijn voor zichtbaarheid
+
+Succesvolle stagiairs plannen hun zichtbaarheid over de hele stage. In de eerste weken leer je de organisatie, de data en de mensen kennen, en stel je met je begeleider duidelijke doelen. Halverwege lever je een eerste tussenresultaat op dat je met het team deelt, ook als het nog niet af is. In de laatste weken presenteer je het eindresultaat aan een bredere groep en bespreek je de mogelijkheden voor een vervolg.
+
+Die tijdlijn zorgt ervoor dat beslissers je werk meerdere keren zien en dat er tijd is om een plek te creëren als er interesse is. Stagiairs die alleen aan het einde laten zien wat ze hebben gedaan, missen die kansen.
+
+## Welke vaardigheden een stagiair onderscheiden
+
+Technische vaardigheid is een voorwaarde, maar niet wat stagiairs onderscheidt. Wat het verschil maakt, is het vermogen om een probleem te begrijpen vanuit het perspectief van de organisatie, om zelfstandig te werken zonder steeds om hulp te vragen, maar ook om op tijd hulp te zoeken als je vastloopt, en om je werk helder te communiceren. Stagiairs die bij elke vraag eerst zelf onderzoek doen en dan een gerichte vraag stellen, maken een sterke indruk. Net als stagiairs die proactief melden waar ze staan, in plaats van te wachten tot iemand ernaar vraagt.
+
+## Stage bij een groot of klein bedrijf
+
+De kans op een vervolg hangt ook af van het soort bedrijf. Grote organisaties hebben vaak traineeprogramma's en vaste momenten waarop afgestudeerden worden aangenomen, wat een vervolg voorspelbaarder maakt maar ook meer concurrentie betekent. Kleine bedrijven hebben minder structuur, maar kunnen sneller beslissen als ze iemand willen houden. Vraag aan het begin van je stage hoe de organisatie omgaat met stagiairs die willen blijven, zodat je weet waar je aan toe bent.
+
+## Contact houden na de stage
+
+Ook als je na je stage ergens anders gaat werken, loont het om contact te houden. Stuur je oud-begeleider af en toe een bericht over je ontwikkeling. Organisaties nemen regelmatig oud-stagiairs aan wanneer er later een plek ontstaat, juist omdat ze hun werk al kennen.
+
+## Een stage als proefperiode van twee kanten
+
+Een stage is niet alleen een kans voor het bedrijf om jou te leren kennen, maar ook voor jou om het bedrijf te beoordelen. Let op hoe het team werkt, hoe beslissingen worden genomen, hoe er met fouten wordt omgegaan en of je je er prettig voelt. Een aanbod van een organisatie waar je je niet thuis voelt, is minder waard dan het lijkt. Gebruik je stage daarom ook om te bepalen of je er wilt blijven, en stel jezelf aan het einde eerlijk de vraag of dit de plek is waar je de komende jaren wilt groeien.
+
+## Een laatste tip
+
+Vraag je begeleider halverwege je stage expliciet om feedback over hoe het team je werk ervaart. Dat ene gesprek geeft je tijd om bij te sturen.
+
 ## Waar te beginnen
 
 Als je een AI-stage begint, vraag in de eerste maand al hoe eerdere stagiairs zijn doorgestroomd, en bouw actief aan iets dat na je vertrek bruikbaar blijft - niet alleen aan een scriptie die op een plank belandt.

@@ -145,6 +145,10 @@ Combine a verb or concept from the first column with a job word from the second:
 
 A search such as "forecasting analyst" or "condition monitoring specialist" produces vacancies that are machine learning work in substance, but never appear in a search for "AI."
 
+## Questions to Ask a Traditional Company About Its Data Work
+
+When you apply for a modelling or data role at a company that does not see itself as a technology company, ask questions that reveal how mature and valued the work is. Ask how many people work with data and models, and where they sit in the organisation. Ask which decisions are made using models today and who owns them. Ask how models are put into production and maintained, and whether there is support from IT or a data platform team. Ask how the company plans to develop its data and AI capabilities in the coming years. The answers help you judge whether you will be a pioneer building things from scratch, a member of an established team or something in between, and whether the company is ready to invest in the work you would do.
+
 ## Key Takeaways
 
 - Heijmans, Rexel Nederland and VINCI Energies show on OnlyAIJobs that non-tech companies have serious AI and data roles.

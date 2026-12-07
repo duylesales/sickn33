@@ -152,6 +152,14 @@ Consumer-facing data teams in the Rotterdam region look for a different skill pr
 
 A candidate who can link these skills to concrete business outcomes, such as fewer returns or higher customer value, clearly stands out from candidates who only report model accuracy.
 
+## Questions Worth Asking a Consumer-Facing Employer in Capelle
+
+E-commerce and consumer-facing companies vary greatly in data maturity, so ask concrete questions before accepting a role. Ask which decisions your models or analyses will influence, such as product recommendations, pricing, marketing spend or returns handling. Ask how experimentation is organised and whether the company runs A/B tests regularly. Ask about the data stack and who maintains it, since in smaller companies the data scientist may also build pipelines. Ask how customer data is handled under the GDPR and what consent and privacy processes exist. Finally, ask about office days and how the team uses the Rivium location, since a short commute is one of the main reasons people choose to work in Capelle rather than central Rotterdam.
+
+## Building a Career on Rotterdam's East Side
+
+Working in Capelle aan den IJssel does not limit your career to one municipality. The area is connected to Rotterdam's wider job market, so experience gained at a local e-commerce or consumer company can lead to roles in Rotterdam's retail, logistics, finance or technology sectors. Combining consumer data experience with knowledge of logistics, for example through returns and delivery optimisation, is particularly valuable in a region shaped by the port and distribution.
+
 ## Key Takeaways
 
 - Capelle aan den IJssel is an independent employment location with the Rivium office park, not just a Rotterdam suburb.

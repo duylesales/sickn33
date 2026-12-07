@@ -1,18 +1,18 @@
 ---
-Title: "VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job"
+Title: "VOG Aanvragen voor Werk: The Screening and Clearance Dutch Employers Check Before You Start an AI Job"
 Keywords: vog aanvragen werk, pre employment screening netherlands, security clearance data jobs, vertrouwensfunctie veiligheidsonderzoek, background check netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide
 ---
 
-# VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job
+# VOG Aanvragen voor Werk: The Screening and Clearance Dutch Employers Check Before You Start an AI Job
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "VOG Aanvragen for Work: The Screening and Clearance Dutch Employers Check Before You Start an AI Job",
+  "headline": "VOG Aanvragen voor Werk: The Screening and Clearance Dutch Employers Check Before You Start an AI Job",
   "description": "From a certificate of conduct to a full security investigation, Dutch pre-employment screening has rules - including limits on what employers may ask - and data roles increasingly fall inside its scope.",
   "author": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},
   "publisher": {"@type": "Organization", "name": "OnlyAIJobs", "url": "https://onlyaijobs.eu"},

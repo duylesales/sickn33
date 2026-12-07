@@ -126,6 +126,14 @@ For regional development agencies, municipalities and business associations, the
 - **Research is available.** The **Netherlands Institute for Transport Policy Analysis (KiM)** and CBS publish analyses of Dutch commuting patterns that regional organisations can use to frame the discussion with local data.
 - **Talent retention and sustainability reinforce each other.** A graduate who finds a suitable job near home stays in the region and commutes less - the same outcome serves both economic development and climate goals.
 
+## Involving Employees in the Conversation
+
+Commute-related sustainability measures work best when employees are involved. Many people are willing to change how they travel if the alternatives are practical, but they react negatively to measures that feel imposed. Companies can ask employees how they currently commute, what would make cycling or public transport easier and how hybrid work affects their travel. The answers often reveal simple improvements, such as better bicycle parking, flexible start times or clearer travel allowance rules. For hiring, employees can also help explain to candidates why the company values local talent and what the commute to the office looks like in practice. This makes the sustainability argument concrete for candidates and shows that it is part of the company's culture rather than a reporting exercise.
+
+## Avoiding Overstated Claims
+
+When companies mention commute-related emissions in sustainability communication, accuracy matters. Base statements on actual data where possible, explain the method used and avoid presenting local hiring as a major climate solution on its own. Modest, well-documented claims are more credible to employees, candidates and auditors than ambitious statements that cannot be verified.
+
 ## Key Takeaways
 
 - Commuting emissions are formally covered by GHG Protocol Scope 3 Category 7 and, where material, by ESRS E1 under the CSRD.

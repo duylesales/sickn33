@@ -128,6 +128,18 @@ Reporting these indicators honestly, including when results are modest, is what 
 
 Noord-Brabant is where OnlyAIJobs' founding observation comes from, but the underlying dynamic is not unique to it. Groningen and the wider north face a similar question about whether graduates of the University of Groningen and Hanze stay in the region. Twente asks it about University of Twente and Saxion graduates, and Limburg about graduates of Maastricht University and Zuyd. In each case a strong regional university, a dispersed set of industrial and service employers, and a gravitational pull towards the Randstad combine in the same way. The indicators and data sources described above transfer directly: any region with a university, a set of employers doing AI-adjacent work and a development agency can test whether its retention problem is one of opportunity or of visibility.
 
+## Questions a Region Should Ask Before Starting a Retention Pilot
+
+Before investing time in a retention pilot that uses vacancy data, a regional organisation benefits from answering a few basic questions. Which group of talent is the priority: recent graduates, international students, mid-career professionals or people who left the region and might return? Which sectors matter most for the regional economy, and are their AI and data vacancies visible today? Which partners already hold relevant information, such as universities with alumni data, municipalities with population data and employers with hiring data, and what can they share under privacy rules? What would count as success after one year, for example more graduates applying to local employers or more employers publishing vacancies in a searchable way? Writing these answers down keeps a pilot focused and makes it easier to report results to administrators.
+
+## Keeping the Effort Light
+
+Retention initiatives often fail because they become large projects with many stakeholders and little visible progress. A lighter approach works better: choose one sector, one group of talent and a small set of indicators, run the pilot for a fixed period and review the results with partners. Regular, modest steps build trust and show whether improving vacancy visibility actually changes where people decide to work.
+
+## Sharing Results With Partners
+
+A retention pilot only creates lasting value when its results are shared. After each review period, send partners a short summary: what was measured, what changed, what remains uncertain and what the next step will be. Keep the language simple and avoid presenting early signals as proof. Universities, employers and municipalities are more likely to continue cooperating when they see that their input leads to concrete, honest reporting.
+
 ## Key Takeaways
 
 - The founding observation concerns Brabant graduates moving to the Randstad partly because regional employers are less visible.

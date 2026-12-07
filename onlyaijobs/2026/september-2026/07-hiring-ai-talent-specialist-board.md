@@ -117,6 +117,14 @@ There is no dashboard to configure and no self-serve account to set up. You send
 
 This matters more than it sounds. A frictionless posting process is not a nice-to-have for a hiring manager evaluating a fourth or fifth channel for a role that has already been open for weeks - it is the difference between actually testing a specialist board and never getting around to it.
 
+## Preparing Your Team for Incoming Candidates
+
+A better channel brings more relevant candidates, but the hiring process must be ready to handle them. Before posting, make sure the hiring manager and interviewers know the role's priorities, the selection steps and the timeline. Prepare a short description of the team, the technology stack and the problems the new hire will work on, so that everyone gives candidates consistent answers. Decide who screens applications and how quickly, because AI candidates often have several options and may withdraw if they wait too long. If you use a technical assignment, test it internally first to make sure it takes a reasonable amount of time. Good preparation means that the extra visibility from a specialist board turns into hires rather than into a backlog of unanswered applications.
+
+## Combining Channels Sensibly
+
+A specialist board does not have to replace every other channel. Many employers combine it with their own careers page, professional networks and referrals. Track where successful candidates come from so you can focus effort on the channels that work best for your roles.
+
 ## Key Takeaways
 
 - Generalist boards optimise for match volume and paid visibility, which is structurally at odds with specialist AI hiring.

@@ -129,6 +129,18 @@ When several AI, ML and data roles are coming up, planning them together produce
 | High volume, low relevance | Review the vacancy text and category before judging the channel |
 | No meaningful response | Check timing, salary competitiveness and role definition before concluding the channel failed |
 
+## Writing the Second Vacancy Differently From the First
+
+When an organisation posts a second or third AI vacancy, it is tempting to copy the first text and change the title. That misses an opportunity. The first listing produces useful information: which parts of the text candidates asked about, which requirements filtered out good people, which channels brought the best applicants and which questions came up repeatedly in interviews. Use those lessons to sharpen the next vacancy. Clarify the problems the new hire will work on, explain how the role relates to the person hired first, and describe the team as it will look after both hires. Candidates for later roles want to know whether the team is growing in a planned way, who they will learn from and how responsibilities are divided. A clear explanation of the team's direction makes multiple vacancies look like a coherent plan rather than a series of separate gaps.
+
+## Coordinating Interviews Across Several Roles
+
+When several AI roles are open at the same time, coordinate the selection process. Use consistent interview questions where roles overlap, share notes between interviewers and decide early how to handle strong candidates who fit a different role better than the one they applied for. Clear coordination saves time, gives candidates a better experience and helps you build a balanced team.
+
+## Budgeting Time, Not Only Money
+
+Posting more vacancies also means more screening, interviews and onboarding. Before opening a second or third AI role, check whether the hiring manager and team have time to run several selection processes and to welcome new colleagues properly. Staggering start dates by a few weeks often helps a small team absorb new hires without losing momentum on current work.
+
 ## Key Takeaways
 
 - Judge a first listing on relevance rate, time to first qualified candidate, interview conversion, source of hire and cost per qualified candidate.

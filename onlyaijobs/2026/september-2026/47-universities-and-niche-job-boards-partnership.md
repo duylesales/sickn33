@@ -148,6 +148,14 @@ A partnership with a job board requires no exchange of student data, and it shou
 - Usage is measured anonymously.
 - There is a short annual evaluation with regional partners.
 
+## Involving Lecturers and Study Associations
+
+Career services are not the only route to students. Lecturers in data science, computer science, econometrics and related programmes often have the most direct contact with students in their final year, and many are asked for advice about first jobs. A short message from a lecturer pointing to a specialist job board for AI and data roles, shared in a course announcement or at the end of a thesis seminar, can reach exactly the right group at the right time. Study associations also organise career days, company visits and newsletters, and they are usually open to useful, non-commercial information for their members. Working with these groups spreads the message without adding much work for the career service itself, and it makes the information feel like advice from trusted people rather than an advertisement.
+
+## Evaluating the Partnership After One Year
+
+After a full academic year, review what the partnership achieved. Ask students in an alumni or graduate survey whether they used the job board and found it helpful. Check whether questions to the career service about AI and data jobs changed. Discuss with the job board which content was most useful. Use this evaluation to decide whether to continue, adjust or expand the partnership, for example to other faculties or to alumni who are looking for a second job.
+
 ## Key Takeaways
 
 - The advice "look locally first" only becomes effective with a concrete tool that shows distance from home.

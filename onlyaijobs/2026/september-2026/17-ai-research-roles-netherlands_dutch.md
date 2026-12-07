@@ -35,6 +35,62 @@ Werving bij productbedrijven wordt gedreven door roadmap en headcountplanning: e
 
 Zoek je specifiek onderzoekswerk, behandel schaarste op een vacaturebank dan als signaal om je zoekmethode te verbreden, niet je ambitie - check institutionele pagina's rechtstreeks, en behandel de onderzoekscategorie van een gespecialiseerd platform als aanvulling op, niet vervanging van, zichtbaar blijven in de relevante academische en professionele netwerken.
 
+## Welke vaardigheden onderzoeksrollen vragen
+
+Onderzoeksrollen in AI vragen om een combinatie van wiskundige diepgang, programmeervaardigheid en het vermogen om nieuwe vragen te formuleren. Werkgevers kijken naar publicaties, maar ook naar code: kan de kandidaat ideeën omzetten in experimenten die reproduceerbaar zijn? Ervaring met het opzetten van experimenten, het kritisch evalueren van resultaten en het schrijven over onderzoek is essentieel. Bij industriële onderzoekslabs komt daar het vermogen bij om onderzoek te verbinden met de problemen van het bedrijf.
+
+Naast technische vaardigheden tellen samenwerking en communicatie. Onderzoek gebeurt zelden alleen; je werkt met collega's, studenten en externe partners. Het vermogen om je werk te presenteren, feedback te verwerken en bij te dragen aan het werk van anderen, wordt in elke onderzoeksomgeving gewaardeerd.
+
+## Vragen die je een onderzoeksgroep of lab kunt stellen
+
+Vraag hoe de positie is gefinancierd en hoe lang. Vraag welke vrijheid je hebt in het kiezen van onderzoeksvragen en hoe die zich verhoudt tot de doelen van het project of het bedrijf. Vraag naar het publicatiebeleid: mag je publiceren, en zijn er beperkingen vanwege vertrouwelijkheid? Vraag welke rekenkracht en data beschikbaar zijn, want die bepalen in hoge mate wat je kunt onderzoeken. Vraag ten slotte naar begeleiding en loopbaanperspectief: hoe hebben eerdere medewerkers zich ontwikkeld, en waar zijn ze terechtgekomen?
+
+## Industrieel onderzoek versus academisch onderzoek
+
+Industrieel onderzoek bij bedrijven verschilt van academisch onderzoek op een paar belangrijke punten. De vragen zijn vaker gekoppeld aan producten of processen, de tijdshorizon is korter en de vrijheid om te publiceren kan beperkter zijn. Daar staat tegenover dat industriële labs vaak toegang hebben tot unieke data en rekenkracht, en dat onderzoek sneller tot toepassing kan leiden. Beloning en stabiliteit zijn in de industrie doorgaans hoger dan bij tijdelijke academische posities.
+
+Academisch onderzoek biedt meer vrijheid, de mogelijkheid om lange termijnvragen te onderzoeken en een cultuur van open publiceren. De keerzijde is de afhankelijkheid van subsidies en tijdelijke contracten, zeker in de eerste jaren na de promotie. Veel onderzoekers wisselen in de loop van hun loopbaan tussen beide werelden, en beide ervaringen versterken elkaar.
+
+## Internationale mobiliteit in onderzoek
+
+AI-onderzoek is internationaal. Nederlandse onderzoeksgroepen trekken onderzoekers uit de hele wereld aan, en veel Nederlandse onderzoekers werken een periode in het buitenland. Voor wie vanuit het buitenland naar Nederland komt, zijn er regelingen voor wetenschappelijk onderzoekers en ondersteuning door de instellingen bij immigratie en huisvesting. Controleer de actuele voorwaarden bij de IND en bij de werkgever, en houd rekening met de krappe woningmarkt in universiteitssteden.
+
+## Belangrijkste punten
+
+- Onderzoeksrollen gedragen zich anders dan productrollen: financiering, looptijd en selectie volgen eigen regels.
+- Werkgevers kijken naar publicaties, reproduceerbare code en het vermogen om vragen te formuleren.
+- Vraag naar financiering, vrijheid, publicatiebeleid, rekenkracht en loopbaanperspectief.
+- Industrieel en academisch onderzoek bieden elk eigen voordelen; veel onderzoekers wisselen tussen beide.
+- Zichtbaarheid opbouwen kan ook zonder academische stamboom, via open werk en samenwerking.
+
+## Waar onderzoeksrollen in Nederland zitten
+
+Nederlandse AI-onderzoeksrollen zijn verspreid over universiteiten, onderzoeksinstituten, universitaire medische centra en industriële labs. Universiteiten in Amsterdam, Delft, Eindhoven, Utrecht, Leiden, Groningen, Nijmegen, Tilburg, Twente en Maastricht hebben onderzoeksgroepen in kunstmatige intelligentie en aanverwante gebieden. Daarnaast zijn er onderzoeksinstituten zoals het Centrum Wiskunde & Informatica en TNO, en bedrijven met eigen onderzoeksafdelingen in onder meer de hightech industrie en de zorg.
+
+Elk type organisatie heeft eigen wervingsmomenten en kanalen. Universiteiten publiceren vacatures op hun eigen websites en op academische platforms, vaak gekoppeld aan nieuw toegekende subsidies. Onderzoeksinstituten en industriële labs werven meer zoals gewone werkgevers, maar met een sterke nadruk op publicaties en onderzoekservaring. Wie de markt breed wil overzien, moet al deze kanalen volgen.
+
+## Een promotietraject als instap
+
+Voor veel mensen is een promotieplaats de eerste stap in AI-onderzoek. In Nederland zijn promovendi doorgaans werknemers van de universiteit met een salaris en arbeidsvoorwaarden, wat anders is dan in sommige andere landen. Een promotietraject duurt meestal vier jaar en levert naast een proefschrift ervaring op in het opzetten van onderzoek, publiceren en presenteren. Kies een begeleider en een groep die bij je passen, want die bepalen in hoge mate de kwaliteit van je ervaring.
+
+## Tot slot
+
+Een onderzoeksloopbaan in AI vraagt om planning over meerdere jaren en om het bewust volgen van de kanalen waar onderzoeksfuncties verschijnen.
+
+## Een postdoc als tussenstap
+
+Na een promotie kiezen veel onderzoekers voor een of meer postdocposities voordat ze een vaste aanstelling vinden of naar de industrie overstappen. Een postdoc biedt de kans om een eigen onderzoekslijn op te bouwen, een netwerk uit te breiden en ervaring op te doen met het schrijven van subsidieaanvragen. Tegelijk zijn postdocposities tijdelijk, en een opeenvolging van korte contracten kan onzekerheid opleveren. Maak daarom een plan: wat wil je na de postdoc bereiken, welke publicaties en ervaring heb je daarvoor nodig, en wanneer neem je een beslissing over academie of industrie?
+
+Gesprekken met onderzoekers die die keuze al hebben gemaakt, zijn daarbij waardevol. Zij kunnen vertellen hoe de overstap verliep, wat ze misten en wat ze juist hebben gewonnen.
+
+## Onderzoeksvaardigheden buiten het onderzoek
+
+Wie besluit het onderzoek te verlaten, neemt vaardigheden mee die in veel functies waardevol zijn: het kritisch beoordelen van methoden, het opzetten van experimenten, het schrijven over complexe onderwerpen en het werken met onzekerheid. Benoem die vaardigheden expliciet in sollicitaties voor functies buiten de academie.
+
+## Slotgedachte
+
+Wie de kanalen kent waarlangs onderzoeksfuncties verschijnen, en zijn loopbaan over meerdere jaren plant, heeft in de Nederlandse onderzoeksmarkt een duidelijke voorsprong.
+
 ## Waar te beginnen
 
 Filter op de onderzoekscategorie van een gespecialiseerd platform om vacatures op te pikken zodra ze verschijnen, maar vertrouw er niet uitsluitend op - voor AI-onderzoek specifiek wegen directe benadering en netwerkzichtbaarheid nog steeds zwaarder dan bij productengineeringrollen.

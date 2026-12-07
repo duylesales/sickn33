@@ -118,6 +118,52 @@ De waarschuwingen uit het Hoorn-stuk gelden hier sterker. Functies op afstand zi
 
 De praktische mitigatie is bewust: plan periodieke reizen naar vakbijeenkomsten, onderhoud je online aanwezigheid actiever dan anders nodig, en wees eerlijk of jij iemand bent die professionele relaties zonder fysieke nabijheid onderhoudt.
 
+## Welke vaardigheden werkgevers in Zeeland zoeken
+
+Werkgevers in Zeeland werken in waterbouw, waterbeheer, havens, chemie, energieproductie en offshore wind. Ze zoeken dataprofessionals met kennis van tijdreeksanalyse, hydrologische en hydraulische modellen, sensordata, geodata en voorspellend onderhoud. Python en SQL zijn gangbaar, en ervaring met grote monitoringnetwerken is waardevol. In de offshore wind zijn kennis van meteorologie, structurele monitoring en planning van onderhoud belangrijk.
+
+Daarnaast zoeken werkgevers mensen die zelfstandig kunnen werken, omdat teams vaak klein zijn en collega's op verschillende locaties zitten.
+
+## Vragen die je een werkgever in Zeeland kunt stellen
+
+Vraag welke systemen het team ondersteunt: dijken, stormvloedkeringen, havens, installaties of windparken. Vraag welke data beschikbaar zijn en hoe ze worden verzameld. Vraag hoe vaak je op locatie bent en hoe vaak je thuis of op een ander kantoor werkt. Vraag met welke partners het bedrijf samenwerkt, zoals Rijkswaterstaat, havenbedrijven of Belgische organisaties. Vraag ten slotte naar de doorgroeimogelijkheden, binnen en buiten de provincie.
+
+## Een concreet beeld van werk aan de deltawerken
+
+Stel je een data scientist voor bij een organisatie die betrokken is bij het beheer van de deltawerken. Het team wil beter voorspellen wanneer onderdelen van een stormvloedkering onderhoud nodig hebben. De data scientist combineert gegevens van sensoren, inspectierapporten en onderhoudshistorie, en bouwt een model dat de staat van onderdelen inschat. Beheerders gebruiken die inschatting om onderhoud te plannen op momenten dat het risico op stormen laag is. Het werk vraagt om zorgvuldigheid, omdat de betrouwbaarheid van de kering van levensbelang is.
+
+## Een concreet beeld van werk in offshore wind
+
+Stel je een engineer voor bij een bedrijf dat windparken op zee onderhoudt vanuit Vlissingen. Het team wil de planning van onderhoudsreizen verbeteren. De engineer combineert weersvoorspellingen, golfhoogtes, beschikbaarheid van schepen en de staat van turbines, en bouwt een planningsmodel dat bepaalt wanneer en waar onderhoud het beste kan worden uitgevoerd. Omdat onderhoud op zee alleen mogelijk is bij geschikt weer, levert een betere planning direct minder stilstand en lagere kosten op.
+
+## Starten als junior in Zeeland
+
+Voor starters zijn stages en afstudeeropdrachten bij Rijkswaterstaat, het waterschap, havenbedrijven en energiebedrijven een gebruikelijke ingang. HZ University of Applied Sciences in Vlissingen en Middelburg heeft opleidingen in watermanagement, techniek en ICT die aansluiten bij de regionale vraag. Een portfolioproject met openbare data over waterstanden, getijden of windproductie laat zien dat je interesse hebt in het domein.
+
+## Leven in Middelburg
+
+Middelburg is een historische stad met een levendige binnenstad, doorgaans betaalbare woningen en een rustige levensstijl. De kust en de natuur van Walcheren liggen dichtbij. Voor dataprofessionals die rustig willen wonen in een mooie omgeving, en bereid zijn de beperkte omvang van de lokale arbeidsmarkt te accepteren, is Middelburg een aantrekkelijke keuze.
+
+## De Belgische kant van de regio
+
+Het havengebied loopt door tot in België, en Gent en Antwerpen liggen binnen bereik. Belgische bedrijven in havens, chemie en logistiek bieden extra werkgelegenheid voor wie bereid is de grens over te gaan. Laat je goed informeren over belasting en sociale zekerheid voordat je in België gaat werken.
+
+## Netwerken in de delta
+
+De waterwereld en de offshore windsector hebben eigen netwerken en bijeenkomsten. Bezoek evenementen over waterbeheer, havens en offshore wind, en volg de activiteiten van HZ en kennisinstituten in de regio. Omdat Zeeland klein is, kennen veel professionals elkaar, en een goed contact kan snel tot kansen leiden.
+
+## Hoe je een portfolio voor Zeeland opbouwt
+
+Werkgevers in Zeeland willen zien dat je met water, getijden, golven of wind kunt werken. Een sterk portfolioproject gebruikt openbare data over waterstanden en getijden in de Zeeuwse wateren, of over de productie van windparken op zee. Bouw bijvoorbeeld een model dat waterstanden voorspelt bij storm, of een planning die rekening houdt met weersvensters voor onderhoud op zee. Beschrijf hoe je de onzekerheid in je voorspellingen hebt bepaald en wat de gevolgen zijn als het model het mis heeft.
+
+## Hybride werken vanuit Zeeland
+
+Omdat de lokale markt klein is, kiezen veel dataprofessionals in Zeeland voor een combinatie: werken voor een werkgever in Rotterdam, Antwerpen of elders, met een paar dagen per week thuis en een of twee dagen op kantoor. De treinverbinding van Middelburg naar Rotterdam is goed, maar de reis kost tijd. Vraag bij werkgevers buiten Zeeland naar hun beleid voor thuiswerken, zodat je de voordelen van wonen in Zeeland kunt combineren met de mogelijkheden van een grotere arbeidsmarkt.
+
+## Chemie en industrie rond Terneuzen
+
+Rond Terneuzen ligt een groot industriegebied met chemische bedrijven. Die bedrijven gebruiken data voor procesoptimalisatie, voorspellend onderhoud en veiligheid. Voor dataprofessionals met interesse in de procesindustrie is dit een van de weinige plekken in Zeeland met een concentratie aan technische werkgevers.
+
 ## Belangrijkste punten
 
 - De geografische isolatie is de centrale randvoorwaarde: Rotterdam op negentig minuten, Amsterdam boven twee uur, geen grote stad binnen normaal forensenbereik.
@@ -132,3 +178,34 @@ De praktische mitigatie is bewust: plan periodieke reizen naar vakbijeenkomsten,
 Trekken deltatechniek of offshore wind je, dan tonen de gepubliceerde beoordelingen van het landelijke waterbeheeragentschap en het onderzoeksprogramma van de hogeschool wat er werkelijk wordt gedaan. Overweeg je de provincie om persoonlijke redenen, behandel dan werk op afstand of grensoverschrijdend werk in België als je primaire opties.
 
 Bekijk actuele AI-, machine learning- en datavacatures in en rond Middelburg op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: data scientist uit de Randstad) Hoe groot is de datamarkt in Zeeland?
+Klein, maar met bijzondere werkgevers in waterbouw, havens, chemie en offshore wind. Werken op afstand voor een werkgever elders is een belangrijke aanvulling.
+
+### (Scenario: kandidaat met interesse in water) Wat maakt deltawaterbouw zo bijzonder?
+De deltawerken en het waterbeheer in Zeeland zijn van mondiale betekenis. Datawerk draagt bij aan de veiligheid van de regio en aan kennis die wereldwijd wordt ingezet.
+
+### (Scenario: kandidaat met interesse in energie) Zijn er kansen in offshore wind in Zeeland?
+Ja. Vlissingen en de haven spelen een rol in de bouw en het onderhoud van windparken op zee. Dataprofessionals werken aan planning, voorspellend onderhoud en monitoring.
+
+### (Scenario: kandidaat die over de grens kijkt) Speelt België een rol op de arbeidsmarkt?
+Ja. Het havengebied loopt door tot Gent, en Antwerpen ligt binnen bereik. Laat je goed informeren over belasting en sociale zekerheid voordat je in België gaat werken.
+
+### (Scenario: starter) Hoe kom ik binnen bij een werkgever in Zeeland?
+Via een stage of afstudeeropdracht, bijvoorbeeld in samenwerking met HZ University of Applied Sciences, of met een portfolioproject met openbare data over water of wind.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Hoe groot is de datamarkt in Zeeland?", "acceptedAnswer": {"@type": "Answer", "text": "Klein, maar met bijzondere werkgevers in waterbouw, havens, chemie en offshore wind. Werken op afstand voor een werkgever elders is een belangrijke aanvulling."}},
+    {"@type": "Question", "name": "Wat maakt deltawaterbouw zo bijzonder?", "acceptedAnswer": {"@type": "Answer", "text": "De deltawerken en het waterbeheer in Zeeland zijn van mondiale betekenis. Datawerk draagt bij aan de veiligheid van de regio en aan kennis die wereldwijd wordt ingezet."}},
+    {"@type": "Question", "name": "Zijn er kansen in offshore wind in Zeeland?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Vlissingen en de haven spelen een rol in de bouw en het onderhoud van windparken op zee. Dataprofessionals werken aan planning, voorspellend onderhoud en monitoring."}},
+    {"@type": "Question", "name": "Speelt België een rol op de arbeidsmarkt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Het havengebied loopt door tot Gent, en Antwerpen ligt binnen bereik. Laat je goed informeren over belasting en sociale zekerheid voordat je in België gaat werken."}},
+    {"@type": "Question", "name": "Hoe kom ik binnen bij een werkgever in Zeeland?", "acceptedAnswer": {"@type": "Answer", "text": "Via een stage of afstudeeropdracht, bijvoorbeeld in samenwerking met HZ University of Applied Sciences, of met een portfolioproject met openbare data over water of wind."}}
+  ]
+}
+</script>

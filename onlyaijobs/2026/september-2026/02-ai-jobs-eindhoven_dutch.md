@@ -78,6 +78,60 @@ Er is een tweede-orde-effect dat over een carrière meer uitmaakt. In een kleine
 
 OnlyAIJobs is precies voor dit probleem gebouwd. Elke vacature wordt getoond op het exacte straatadres met de afstand vanaf je woonplaats, zodat Veldhoven en Helmond ophouden aparte zoekopdrachten te zijn en onderdeel worden van één straal. Elke vermelding is een AI-, machine learning-, data-, vision- of roboticarol, zodat industriële engineeringvacatures met een zwaar ML-component niet onder algemene IT worden begraven. En geen werkgever kan een hogere positie kopen, zodat een precisiefabrikant met één vacature op dezelfde voorwaarden verschijnt als een multinational.
 
+## Welke vaardigheden Brainport-werkgevers screenen
+
+Omdat AI-werk in Eindhoven gekoppeld is aan fysieke producten en productieprocessen, kijken werkgevers naar een combinatie van machine learning en engineering. Veelgevraagde vaardigheden zijn Python en C++, signaal- en beeldverwerking, computer vision voor inspectie en metrologie, deployment op embedded systemen of aan de rand van het netwerk, en een stevige basis in statistiek en proefopzet. Kennis van natuurkunde, mechatronica of elektrotechniek is een duidelijk voordeel, omdat modellen fysieke randvoorwaarden moeten respecteren en gevalideerd moeten worden tegen echte metingen.
+
+Werkgevers zoeken ook systeemdenken: begrijpen hoe een model past in een grotere machine, een productielijn of een medisch apparaat, en wat er gebeurt als het faalt. Documentatie, testen en werken binnen strikte kwaliteitsprocessen horen bij het werk. Kandidaten die kunnen laten zien dat ze met echte sensordata en met engineers hebben gewerkt, in plaats van alleen met publieke benchmarkdatasets, hebben vaak de voorkeur.
+
+## Vragen die je een Brainport-werkgever kunt stellen
+
+Industriële AI-rollen verschillen sterk per bedrijf, dus stel vragen die de dagelijkse praktijk zichtbaar maken. Vraag of je modellen in producten draaien, de productie ondersteunen of bedoeld zijn voor interne analyse, en hoe lang het duurt voordat een model in productie gaat. Vraag hoe het bedrijf omgaat met vertrouwelijke data en intellectueel eigendom, omdat dat invloed heeft op publiceren en op de tools die je mag gebruiken.
+
+Vraag hoe AI-teams samenwerken met hardware-, software- en domeinexperts, en of je tijd doorbrengt in labs of bij klanten. Vraag naar de technische carrièreladder, want veel Brainport-bedrijven bieden architect- en specialistenpaden naast management. Vraag ten slotte naar de positie van het bedrijf in de toeleveringsketen: toeleveranciers en eindproducenten bieden ander werk, een andere stabiliteit en een andere zichtbaarheid van het eindproduct.
+
+## De rol van de kennisinstellingen
+
+De Technische Universiteit Eindhoven en Fontys Hogescholen leiden een groot deel van de technische professionals in de regio op. De TU/e heeft onderzoeksgroepen op het gebied van data science, AI, regeltechniek en elektrotechniek, en werkt nauw samen met bedrijven in de regio via afstudeerprojecten, promotietrajecten en gezamenlijke onderzoeksprogramma's. Fontys levert praktisch opgeleide engineers en ICT'ers die vaak via stages bij regionale werkgevers terechtkomen.
+
+Voor werkzoekenden betekent dit dat een afstudeerproject of stage in Brainport een gebruikelijke route naar een vaste baan is. Werkgevers kennen de opleidingen en weten wat ze van afgestudeerden kunnen verwachten. Voor ervaren professionals uit het buitenland of uit andere regio's zijn de lezingen, symposia en netwerkbijeenkomsten rond de campussen een manier om snel te begrijpen welke bedrijven aan welk soort problemen werken.
+
+## Leven en werken in de regio
+
+Eindhoven is kleiner dan Amsterdam of Rotterdam, en dat heeft praktische gevolgen. Reistijden binnen de regio zijn vaak kort, veel mensen fietsen naar hun werk en woningen zijn in vergelijking met de Randstad doorgaans beter betaalbaar, al is de woningmarkt ook hier krap. Werkgevers liggen verspreid over de stad en omliggende plaatsen zoals Veldhoven, Best en Helmond, dus het loont om je zoekgebied niet te beperken tot de gemeentegrens.
+
+De regio is internationaal: veel bedrijven werken met teams uit verschillende landen en hebben ervaring met het begeleiden van internationale medewerkers. Dat maakt de overstap voor mensen van buiten Nederland eenvoudiger. Tegelijk is het netwerk relatief compact, wat betekent dat je reputatie snel bekend wordt. Goed werk opleveren en contacten onderhouden is in Brainport net zo belangrijk als je cv.
+
+## Belangrijkste punten
+
+- AI-werk in Eindhoven draait om fysieke producten en processen; engineeringkennis weegt even zwaar als machine learning.
+- Werkgevers zoeken systeemdenken, validatie tegen echte metingen en discipline in kwaliteitsprocessen.
+- Stel vragen over productie, intellectueel eigendom, samenwerking met hardware en de positie in de toeleveringsketen.
+- TU/e en Fontys vormen een directe route van opleiding naar werk via stages en afstudeerprojecten.
+- Zoek in de hele regio, inclusief Veldhoven, Best en Helmond, niet alleen in Eindhoven zelf.
+
+## Starten in de Brainport-regio als junior
+
+Junioren hebben in Eindhoven een paar duidelijke routes. De meest gebruikte is een afstudeerproject of stage bij een bedrijf in de regio, vaak gevolgd door een aanbod. Een tweede route loopt via detacheerders en ingenieursbureaus, die jonge engineers inzetten bij verschillende opdrachtgevers en zo snel brede ervaring opleveren. Een derde route is een traineeship of een eerste rol in testen, data-engineering of simulatie, van waaruit je doorgroeit naar modelontwikkeling.
+
+Welke route je ook kiest, werkgevers kijken naar bewijs dat je met echte systemen kunt werken. Een project met sensordata, een embedded toepassing of een analyse van meetgegevens uit een lab zegt meer dan een notebook op een publieke dataset. Beschrijf in je portfolio hoe je de data hebt gevalideerd, welke beperkingen je tegenkwam en hoe je resultaten zijn gebruikt. Dat is precies het soort denken dat Brainport-werkgevers zoeken.
+
+## Waarom geheimhouding je zoektocht beïnvloedt
+
+Veel bedrijven in Brainport werken aan technologie die concurrentiegevoelig is. Dat heeft gevolgen voor hoe vacatures worden geschreven. Teksten blijven vaak vaag over het product, de klant of de precieze toepassing, en technische details worden pas in latere gesprekken gedeeld. Voor kandidaten betekent dat dat een vacature soms minder interessant lijkt dan het werk in werkelijkheid is.
+
+Lees zulke vacatures daarom op de onderliggende vaardigheden: beeldverwerking, regeltechniek, data-analyse van machines, simulatie. Stel in het eerste gesprek gerichte vragen over het soort problemen en de fase van ontwikkeling, ook als het team niet alles mag vertellen. En houd er rekening mee dat je na indiensttreding beperkingen kunt hebben bij het publiceren of presenteren van je werk. Voor wie een academische carrière overweegt, is dat een belangrijk punt om vooraf te bespreken.
+
+## Hoe je een Brainport-sollicitatie voorbereidt
+
+Een sollicitatie bij een hightech bedrijf in Eindhoven verloopt vaak in meerdere rondes: een kennismaking, een technisch gesprek, soms een opdracht of presentatie en een gesprek met het team. Bereid je voor op vragen over validatie en foutgedrag. Interviewers willen weten hoe je vaststelt dat een model werkt, wat er gebeurt bij afwijkende invoer en hoe je problemen in het veld zou opsporen. Bereid ook een voorbeeld voor waarin je met een engineer of domeinexpert samenwerkte om een technisch probleem op te lossen.
+
+Bestudeer vooraf het product of de technologie van het bedrijf, voor zover die openbaar is. Lees publicaties, patenten of technische blogs, en kijk welke onderzoeksgroepen van de TU/e met het bedrijf samenwerken. Wie in het gesprek kan laten zien dat hij of zij begrijpt waar het bedrijf mee bezig is, valt op in een markt waar veel kandidaten alleen over modellen praten.
+
+## Salaris en arbeidsvoorwaarden in context
+
+Bij het vergelijken van aanbiedingen in Brainport loont het om verder te kijken dan het brutosalaris. Veel technische werkgevers in de regio vallen onder een cao of hebben eigen regelingen voor pensioen, opleiding, reiskosten en flexibele werktijden. Een lagere woonlast dan in de Randstad en een korte reistijd maken het netto verschil met een aanbod in Amsterdam vaak kleiner dan het lijkt. Vraag naar het volledige pakket en reken het door voordat je een beslissing neemt.
+
 ## Waar te beginnen
 
 Stel een straal in, geen stad. Lees vervolgens de taken in plaats van de titels - in deze regio is de titel het minst informatieve onderdeel van de advertentie.

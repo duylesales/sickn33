@@ -145,6 +145,14 @@ Use these points to compare two offers fairly, instead of only setting salary an
 
 Filling in these points concretely often reveals that the difference between the two options is much smaller - or much larger - than the salary difference suggests.
 
+## Skills That Fit Almere's Emerging Data Market
+
+Almere's local employers include municipal and provincial organisations, healthcare providers, logistics and retail companies, and a growing number of small businesses. Many of these organisations are building their data capabilities rather than running mature AI teams, so they value people who can start from the basics: setting up data pipelines, creating reliable dashboards, cleaning data from different systems and explaining insights to managers who are new to data work. Skills in SQL, Python, Power BI or similar tools, and data governance are often more useful here than deep research expertise. For candidates, this creates opportunities to take broad responsibility early in a career and to shape how an organisation uses data. Experience with privacy and public-sector rules is particularly relevant for municipal and healthcare roles.
+
+## Questions Worth Asking an Almere Employer
+
+Because many Almere organisations are at an early stage in their data journey, ask questions that show how much support and structure you will have. Ask whether there is an existing data team or whether you will be the first data hire. Ask what tools and infrastructure are in place and what budget exists to improve them. Ask who will be your main stakeholders and how decisions about data projects are made. Ask about the organisation's ambitions for data and AI over the next few years, and whether management actively supports them. Finally, ask about hybrid work and flexibility, which can make a local role attractive for people who live in Almere and want to avoid daily commuting into Amsterdam.
+
 ## Key Takeaways
 
 - Almere is a young, fast-grown city in Flevoland and part of the Amsterdam Metropolitan Area.

@@ -141,6 +141,14 @@ Without a budget, time is your investment, so measure whether that time produces
 
 This paragraph costs nothing, states concretely what is and isn't finished, and gives a candidate everything they need to decide whether this is the kind of work they are looking for.
 
+## Involving Your Current Team in Recruitment
+
+In a small company, the current team is the strongest employer brand you have. Candidates want to know who they will work with every day, and a few genuine voices from the team say more than any polished text. Ask team members whether they are willing to write a short paragraph about what they work on and why they enjoy it, to share a vacancy in their own network, or to have an informal conversation with promising candidates. Make sure this stays voluntary and that colleagues have time for it. Team members who take part in interviews should know what the vacancy says and be able to answer questions honestly, including about challenges. Candidates who meet an open, enthusiastic team often decide in favour of a small company even when larger employers offer more.
+
+## Following Up With Candidates Who Were Not Selected
+
+Small companies often hire rarely and have few candidates in each round. Treat candidates who were not selected with care: give clear, timely feedback, thank them for their time and, where appropriate, ask whether you may contact them for future roles. A respectful process strengthens your reputation in specialist communities, where people talk to each other, and it builds a small pool of interested candidates for the next vacancy.
+
 ## Key Takeaways
 
 - Small teams win with honest, specific information instead of polished marketing.

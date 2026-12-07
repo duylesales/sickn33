@@ -81,6 +81,52 @@ OnlyAIJobs hanteert drie regels die een algemeen platform structureel niet kan h
 
 **Gelijke zichtbaarheid.** Geen werkgever kan een hogere positie kopen. Een bedrijf van twaalf mensen in Amstelveen verschijnt op dezelfde voorwaarden als een multinational op de Zuidas. Dat is geen gunst aan kleine werkgevers; het is wat de lijst bruikbaar maakt als bewijsmateriaal over de markt in plaats van als rangschikking van advertentiebudgetten.
 
+## Welke vaardigheden Amsterdamse werkgevers zwaar laten wegen
+
+Amsterdam heeft een gemengde markt: internationale techbedrijven, fintech, e-commerce, reisplatforms, mediabedrijven, consultancy, overheidsorganisaties en een grote groep scale-ups. Die mix bepaalt waar werkgevers op selecteren. Bij productbedrijven telt vooral of je modellen kunt bouwen die in productie draaien: schone Python, SQL, ervaring met cloudplatforms, experimenten opzetten en resultaten van A/B-tests correct interpreteren. Bij fintech en betalingsbedrijven komen daar fraudedetectie, risicomodellen en kennis van toezichtseisen bij. Bij overheid en semi-publieke organisaties wegen privacy, uitlegbaarheid en documentatie zwaarder dan de nieuwste architectuur.
+
+Wat in bijna elke Amsterdamse vacature terugkomt, is communicatie in het Engels. Veel teams zijn internationaal en de voertaal op de werkvloer is vaak Engels, ook bij Nederlandse werkgevers. Nederlands spreken is meestal geen harde eis in de techsector, maar het opent wel deuren bij overheid, zorg en bedrijven die vooral Nederlandse klanten bedienen. Kandidaten die kunnen laten zien dat een model van hen daadwerkelijk is gebruikt, met een duidelijk effect op een beslissing of een product, maken in Amsterdam vrijwel altijd meer indruk dan kandidaten met alleen een lijst tools.
+
+## Vragen die je een Amsterdamse werkgever kunt stellen
+
+Omdat de markt zo breed is, lijken vacatures op papier vaak op elkaar terwijl het dagelijkse werk sterk verschilt. Een paar gerichte vragen in het eerste gesprek helpen om dat verschil zichtbaar te maken.
+
+Vraag welke beslissingen of productonderdelen afhankelijk zijn van de modellen van het team, en hoe vaak er een nieuw model in productie gaat. Vraag hoe het team is georganiseerd: centraal, verspreid over productteams of als onderdeel van IT. Vraag hoeveel van je tijd naar data-engineering gaat en wie de dataplatforms onderhoudt. Vraag naar kantoordagen en hoe strikt die worden toegepast, want de reistijd binnen de regio Amsterdam kan sterk verschillen per locatie. Vraag ten slotte hoe doorgroei werkt: bestaat er een technisch carrièrepad naast management, en hoe vaak wordt iemand intern bevorderd? De antwoorden vertellen je meer over de rol dan de vacaturetekst.
+
+## Woonlasten en reistijd in de afweging
+
+Een Amsterdams salaris ziet er op papier vaak hoger uit dan een aanbod elders in het land, maar de woonlasten in en rond de stad zijn ook hoger. Veel mensen die in Amsterdam werken, wonen daarom in Haarlem, Zaandam, Almere, Amstelveen, Hoofddorp of Utrecht en reizen dagelijks of een paar keer per week. Dat is een legitieme keuze, maar het betekent dat de vergelijking tussen twee aanbiedingen verder moet gaan dan het brutobedrag.
+
+Reken het verschil door in netto termen: salaris, min realistische woonlasten voor waar je wilt wonen, min de reiskosten die niet worden vergoed, en weeg de reistijd mee. Een baan in een andere stad met een iets lager salaris en een kortere reis kan per saldo aantrekkelijker zijn. Omgekeerd kan een Amsterdamse rol de investering waard zijn als hij je toegang geeft tot werk, collega's en een netwerk dat je elders niet vindt. Het punt is niet dat Amsterdam te duur is, maar dat de afweging bewust gemaakt moet worden.
+
+## Kennisinstellingen en netwerken rond de stad
+
+Amsterdam heeft een sterke kennisinfrastructuur rond AI en data. De Universiteit van Amsterdam en de Vrije Universiteit leiden studenten op in informatica, kunstmatige intelligentie en econometrie, en het Centrum Wiskunde & Informatica op Amsterdam Science Park doet fundamenteel onderzoek. Rond deze instellingen bestaan onderzoeksgroepen, samenwerkingen met bedrijven en een actieve gemeenschap van meetups, lezingen en hackathons.
+
+Voor werkzoekenden is die infrastructuur meer dan achtergrond. Meetups en lezingen zijn een goede plek om te horen welke teams interessant werk doen, nog voordat er een vacature verschijnt. Afstudeerprojecten en stages bij bedrijven zijn voor studenten een gebruikelijke route naar een eerste baan. En wie vanuit het buitenland komt, kan via deze gemeenschappen snel een netwerk opbouwen, wat in een markt waarin veel functies via aanbevelingen worden ingevuld een duidelijk voordeel is.
+
+## Hoe je je zoektocht in Amsterdam structureert
+
+Een effectieve zoektocht in Amsterdam begint met een keuze voor een domein in plaats van een algemene zoekterm. Bepaal of je vooral geïnteresseerd bent in productwerk, financiële dienstverlening, overheid, zorg of onderzoek, en zoek dan gericht naar werkgevers in dat domein. Breid vervolgens je zoekgebied uit naar de bredere regio, zoals Amstelveen, Diemen, Schiphol en Hoofddorp, waar veel werkgevers zitten die bij een zoekopdracht op alleen de stadsnaam uit beeld verdwijnen.
+
+Houd een eenvoudig overzicht bij van werkgevers die je interessant vindt, ook als ze nu geen passende vacature hebben. Volg hun technische blogs, kijk wie er spreekt op meetups en noteer welke teams groeien. Zo herken je kansen eerder en kun je bij een sollicitatie concreet uitleggen waarom je juist bij dat team wilt werken.
+
+## Belangrijkste punten
+
+- De Amsterdamse markt is breed: productbedrijven, fintech, overheid, zorg en onderzoek vragen elk om een ander profiel.
+- Engels is meestal de voertaal in techteams; Nederlands helpt vooral bij overheid en zorg.
+- Vergelijk aanbiedingen op netto woonlasten, reiskosten en reistijd, niet alleen op brutosalaris.
+- Kennisinstellingen en meetups zijn een bron van informatie over teams voordat vacatures verschijnen.
+- Zoek op domein en regio in plaats van alleen op de stadsnaam, zodat werkgevers in Amstelveen, Diemen en Hoofddorp niet wegvallen.
+
+## Starten als junior of als zij-instromer
+
+Voor starters is Amsterdam tegelijk aantrekkelijk en lastig. Er zijn veel werkgevers, maar ook veel kandidaten, waaronder afgestudeerden van Nederlandse en buitenlandse universiteiten en ervaren professionals die naar de stad verhuizen. Junioren vallen daarom vooral op met concreet werk: een afstudeerproject met echte data, een stage waarin een model daadwerkelijk werd gebruikt of een portfolioproject dat een herkenbaar probleem oplost. Zij-instromers met domeinkennis, bijvoorbeeld uit finance, logistiek of zorg, hebben een eigen voordeel: zij begrijpen de vragen die het bedrijf stelt. Laat die domeinkennis zien in je motivatie, en zoek gericht naar werkgevers waar die kennis het verschil maakt.
+
+## Remote werken voor een Amsterdamse werkgever
+
+Steeds meer Amsterdamse werkgevers bieden de mogelijkheid om grotendeels op afstand te werken. Dat vergroot de markt voor mensen die niet in of rond de stad wonen. Let wel op de voorwaarden: veel bedrijven verwachten dat je in Nederland woont om fiscale en arbeidsrechtelijke redenen, en sommige teams vragen toch om regelmatige aanwezigheid bij planningssessies of teamdagen. Vraag naar die verwachtingen in het eerste gesprek, zodat je niet na een paar maanden voor een verrassing komt te staan.
+
 ## Waar te beginnen
 
 Begin niet met een lijst bedrijven. Begin met een straal. Bepaal welke reistijd je bereid bent als permanent onderdeel van je leven te accepteren, en bekijk vervolgens elke AI-rol daarbinnen - inclusief die in gemeenten die je nooit in een zoekveld had getypt.

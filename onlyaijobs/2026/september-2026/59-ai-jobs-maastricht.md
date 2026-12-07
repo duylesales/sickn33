@@ -144,6 +144,14 @@ In and around Maastricht, language is more often a variable than elsewhere in th
 
 For a candidate, that means two things. First: read the language requirement in a vacancy carefully, because it largely determines who is realistically eligible. Second: anyone who speaks Dutch or German as well as English has a bigger playing field in this border region than in a purely Dutch or purely international labour market. A basic command of German or French is therefore not a hobby in South Limburg, but a career advantage.
 
+## Skills That Work Well in South Limburg
+
+Employers in Maastricht and the wider South Limburg region include the university and its medical centre, health and life sciences companies, chemical and materials firms around the Brightlands campuses, logistics companies and public organisations. Across these employers, statistics, Python, R, data management and experience with sensitive data are widely valued. Health and life sciences roles benefit from knowledge of clinical data standards and research ethics. Chemistry and materials roles value process data analysis and experimental design. Because the region is international and close to Belgium and Germany, language skills in Dutch, German or French can help with collaboration and broaden the range of employers you can approach. Experience working in multicultural teams is also an asset, given the international composition of many organisations in the region.
+
+## Questions Worth Asking a Maastricht Employer
+
+Ask what languages the team uses in daily work and in contact with clients or partners. Ask whether the role involves cross-border projects and how they are organised. If you live or plan to live across the border, ask how the employer handles cross-border employment, tax and social security questions. Ask about collaboration with Maastricht University and the Brightlands campuses. Finally, ask about career paths within the organisation and the region, since the local market is smaller than the Randstad and planning your next step matters.
+
 ## Key Takeaways
 
 - Maastricht University, its Department of Advanced Computing Sciences, Maastricht UMC+ and Zuyd University of Applied Sciences form the knowledge base.

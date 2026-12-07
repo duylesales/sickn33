@@ -35,6 +35,85 @@ Een perceptiemodel dat perfect werkt in een Jupyter-notebook kan alsnog falen op
 
 Roboticarollen zijn in absolute aantallen daadwerkelijk zeldzamer dan algemene ML-rollen, en de bedrijven die ervoor werven zijn doorgaans gespecialiseerd - industriële automatisering, hardwarestartups, onderzoeksspin-offs - in plaats van de consumententechwerkgevers die de advertenties op algemene banken domineren. Een dunne categorie op welke vacaturebank dan ook weerspiegelt een dun marktsegment op landelijk niveau, geen bankspecifiek gat, dus geduld en een ruimere geografische zoekstraal wegen hier zwaarder dan in de meeste andere categorieën.
 
+## Welke vaardigheden robotica-werkgevers zoeken
+
+Robotica-AI vraagt om een bredere technische basis dan veel andere AI-rollen. Werkgevers zoeken ervaring met perceptie, zoals computer vision en het verwerken van data uit camera's, lidar en andere sensoren. Daarnaast zijn kennis van regeltechniek, bewegingsplanning en lokalisatie belangrijk, omdat een robot niet alleen moet zien, maar ook moet handelen in een fysieke omgeving. Programmeervaardigheden in C++ en Python zijn standaard, en ervaring met het Robot Operating System is in veel vacatures een pluspunt.
+
+Even belangrijk is ervaring met echte hardware. Een model dat in simulatie goed werkt, gedraagt zich in de werkelijkheid vaak anders door ruis, vertraging en onverwachte omstandigheden. Werkgevers waarderen kandidaten die hebben gewerkt met fysieke systemen, die weten hoe je sensoren kalibreert en die begrijpen dat veiligheid in robotica geen bijzaak is.
+
+## Vragen die je een robotica-werkgever kunt stellen
+
+Vraag in welke fase het product zich bevindt: onderzoek, prototype of serieproductie. Vraag hoeveel tijd je in simulatie werkt en hoeveel met echte robots, en of er een testomgeving is waar je experimenten kunt doen. Vraag hoe het team is samengesteld: werken AI-specialisten samen met mechanische en elektrotechnische engineers, en hoe verloopt die samenwerking?
+
+Vraag ook naar veiligheid en certificering. Robots die samenwerken met mensen of in openbare ruimtes opereren, moeten aan strikte normen voldoen, en dat beïnvloedt hoe je ontwerpt en test. Vraag ten slotte naar de markt en de klanten. In robotica hangt de stabiliteit van een werkgever sterk af van de vraag of het product al wordt verkocht en hoe de financiering is geregeld.
+
+## Waar robotica-werk in Nederland zit
+
+Robotica-werk in Nederland is verspreid over verschillende sectoren en regio's. In de hightech maakindustrie rond Eindhoven werken bedrijven aan automatisering van productieprocessen en aan systemen voor precisietechniek. In de agrarische sector, onder meer in het Westland en rond Wageningen, ontwikkelen bedrijven robots voor oogsten, sorteren en verzorgen van gewassen en dieren. In de logistiek worden robots ingezet in magazijnen en distributiecentra.
+
+Daarnaast zijn er onderzoeksgroepen aan de technische universiteiten in Delft, Eindhoven en Twente, en startups die voortkomen uit die universiteiten. Deze spreiding betekent dat robotica-werk niet op één plek geconcentreerd is. Wie in deze sector wil werken, moet breder zoeken dan de grote steden en bereid zijn om bijvoorbeeld in Brabant, Zuid-Holland of Overijssel te werken.
+
+## Waarom robotica-vacatures anders heten
+
+Robotica-vacatures verschijnen onder veel verschillende titels: robotics engineer, perception engineer, computer vision engineer, controls engineer, autonomy engineer, mechatronica-engineer of software engineer. Veel bedrijven gebruiken het woord "AI" helemaal niet in hun vacatures, omdat ze zichzelf zien als machinebouwer of technologiebedrijf. Daardoor verschijnen deze rollen nauwelijks in een zoekopdracht op "AI vacatures".
+
+Zoek daarom op de onderliggende vaardigheden en op de namen van bedrijven in de sector. Lees vacatures voor mechatronica- en softwarefuncties op inhoud: gaat het om perceptie, sensorfusie of autonome besturing? Dan is het in feite een robotica-AI-rol, ongeacht de titel.
+
+## Simulatie en data-infrastructuur als instap
+
+Een vaak over het hoofd geziene route naar robotica is werk aan simulatie en data-infrastructuur. Robotica-teams hebben grote hoeveelheden sensordata, die moeten worden opgeslagen, gelabeld en doorzoekbaar gemaakt. Simulatieomgevingen moeten worden gebouwd en onderhouden om algoritmes te testen voordat ze op echte robots draaien. Dit werk vraagt vooral om software- en data-engineeringvaardigheden en minder om specifieke roboticakennis.
+
+Voor wie uit een software- of datarol komt, is dit een realistische instap. Je leert de problemen van het team kennen, bouwt domeinkennis op en kunt van daaruit doorgroeien naar perceptie of besturing. Bovendien is deze infrastructuur vaak de bottleneck in robotica-teams, waardoor goede mensen hier snel veel waarde toevoegen.
+
+## Veiligheid en betrouwbaarheid als kern van het werk
+
+In robotica heeft een fout directe fysieke gevolgen. Een robot die een object verkeerd herkent, kan schade aanrichten of iemand verwonden. Daarom is veiligheid geen sluitstuk, maar een uitgangspunt bij het ontwerp. Robotica-teams werken met risicoanalyses, veiligheidsnormen en uitgebreide testprocedures, en AI-componenten moeten passen binnen een veiligheidsarchitectuur die ook werkt als het model faalt.
+
+Voor AI-specialisten betekent dit een andere manier van denken. Gemiddelde nauwkeurigheid is minder belangrijk dan gedrag in zeldzame situaties. Je moet kunnen uitleggen wanneer een model onbetrouwbaar wordt en hoe het systeem daarop reageert. Wie die manier van denken beheerst, is waardevol in robotica en in andere veiligheidskritische sectoren zoals automotive, medische technologie en luchtvaart.
+
+## Starten in robotica als junior
+
+Voor starters is een afstudeerproject of stage bij een robotica-bedrijf of onderzoeksgroep de meest gebruikelijke route. Studententeams aan de technische universiteiten, die robots bouwen voor wedstrijden, bieden ook waardevolle praktijkervaring en worden door werkgevers herkend. Wie zo'n ervaring heeft, kan in sollicitaties laten zien dat hij of zij met hardware, deadlines en teamwerk overweg kan.
+
+Zonder zo'n ervaring helpt een eigen project met een eenvoudige robot, een drone of een simulatie. Documenteer wat je hebt gebouwd, welke problemen je tegenkwam en hoe je die oploste. Werkgevers in robotica zijn geïnteresseerd in hoe je denkt over fysieke systemen, niet alleen in de algoritmes die je kent.
+
+## De kleine kandidatenpool als kans
+
+Omdat robotica-AI een kleine niche is, is de groep kandidaten met relevante ervaring beperkt. Dat werkt twee kanten op. Werkgevers vinden moeilijk geschikte mensen, waardoor kandidaten met de juiste ervaring een sterke onderhandelingspositie hebben. Tegelijk zijn er minder vacatures dan in algemene AI-rollen, en kan het even duren voordat de juiste rol verschijnt.
+
+Bouw daarom een netwerk op in de sector, volg de bedrijven die je interessant vindt en wees bereid om te verhuizen of te reizen. Wie geduld heeft en zijn vaardigheden breed houdt, zodat ze ook in industriële automatisering en andere fysieke AI-toepassingen inzetbaar zijn, heeft in deze niche een goede positie.
+
+## Belangrijkste punten
+
+- Robotica-AI combineert perceptie, regeltechniek en ervaring met echte hardware.
+- Vacatures verschijnen onder veel titels en gebruiken het woord "AI" vaak niet.
+- Robotica-werk is verspreid over maakindustrie, agrotech, logistiek en universiteiten in heel Nederland.
+- Simulatie en data-infrastructuur zijn een realistische instap voor software- en dataprofessionals.
+- Veiligheid en gedrag in zeldzame situaties wegen zwaarder dan gemiddelde nauwkeurigheid.
+- De kleine kandidatenpool geeft ervaren kandidaten een sterke positie, maar vraagt om geduld en mobiliteit.
+
+## Studententeams en wedstrijden als leerschool
+
+De technische universiteiten in Delft, Eindhoven en Twente hebben studententeams die robots, autonome voertuigen en drones bouwen voor internationale wedstrijden. Deelname aan zo'n team levert ervaring op die in een collegezaal moeilijk te krijgen is: werken met echte hardware onder tijdsdruk, samenwerken met studenten uit andere disciplines en oplossingen bedenken voor problemen die in geen enkel boek staan. Robotica-werkgevers kennen deze teams en zien deelname als een sterk signaal.
+
+Ook voor wie niet meer studeert, zijn er manieren om vergelijkbare ervaring op te doen, zoals open-sourceprojecten in robotica, makerspaces en hackathons. Het gaat erom dat je kunt laten zien dat je een fysiek systeem hebt laten werken, met alle onvoorziene problemen die daarbij horen.
+
+## Robotica en de regelgeving
+
+Robots die in Europa op de markt worden gebracht, moeten voldoen aan regels voor machineveiligheid en productaansprakelijkheid. Daarnaast vallen bepaalde AI-toepassingen in robotica onder de Europese AI-verordening, zeker als ze worden gebruikt in veiligheidskritische contexten. Voor AI-engineers betekent dit dat documentatie, risicoanalyse en testen een vast onderdeel van het werk zijn. Wie vertrouwd is met die eisen, of bereid is ze te leren, maakt het werk van het hele team eenvoudiger en is daardoor waardevol.
+
+## Tot slot
+
+Robotica-AI is een kleine, maar uitdagende niche in Nederland. Wie zoekt op vaardigheden in plaats van op titels en bereid is buiten de grote steden te kijken, vindt werk waarin AI een directe, tastbare rol speelt.
+
+## Een concreet beeld van een robotica-rol
+
+Stel je een perception engineer voor bij een bedrijf dat oogstrobots voor kassen ontwikkelt. Het werk bestaat uit het trainen van modellen die vruchten herkennen tussen bladeren, onder wisselend licht en met verschillende rijpheid. Een groot deel van de tijd gaat naar het verzamelen en labelen van data in echte kassen, het testen van nieuwe versies op de robot en het analyseren van fouten. Een model dat in het lab goed scoort, faalt soms in een kas met andere gewassen of verlichting. Het werk is iteratief, fysiek en direct zichtbaar: als het model beter wordt, plukt de robot meer vruchten zonder schade.
+
+## Leven met lange ontwikkelcycli
+
+Robotica-producten hebben lange ontwikkelcycli. Van eerste prototype tot product dat bij klanten draait, kunnen jaren verstrijken. Dat vraagt om geduld en om plezier in het stap voor stap verbeteren van een systeem. Wie snelle, zichtbare resultaten zoekt, vindt dat in robotica soms frustrerend; wie houdt van diepgang, vindt het juist bevredigend.
+
 ## Waar te beginnen
 
 Overspant je achtergrond zowel machine learning als systeem- of regeltechniek, dan is die combinatie zeldzamer dan elk van beide vaardigheden apart, en de moeite waard om expliciet naar voren te halen in sollicitaties in plaats van aan te nemen dat een generiek ML-cv haar wel zichtbaar maakt.

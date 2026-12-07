@@ -39,6 +39,67 @@ Vacaturesjablonen worden vaak ingericht door de afdeling die het wervingsproces 
 
 Vraag welk percentage van het daadwerkelijke dagelijkse werk modellering, data science of ML-specifiek is, versus algemene software-engineering. Is dat percentage betekenisvol, categoriseer dan dienovereenkomstig - ongeacht wat het standaardsjabloon van een afdeling aanneemt.
 
+## Categorie, titel en beschrijving op één lijn brengen
+
+Een juiste categorie werkt het best als de functietitel en de beschrijving dezelfde kant op wijzen. Als een vacature als machine learning engineering is gecategoriseerd, maar de titel "Software Developer" is en de beschrijving vooral over webontwikkeling gaat, krijgen kandidaten en zoeksystemen tegenstrijdige signalen. Lees de drie elementen voor publicatie samen.
+
+Gebruikt de titel een term waar specialisten echt op zoeken, zoals ML engineer, data scientist, MLOps engineer of AI engineer? Beschrijft de eerste alinea het modelleer-, data- of infrastructuurwerk duidelijk? Passen de eisen bij de categorie, bijvoorbeeld ervaring met het trainen en uitrollen van modellen voor een ML-rol? Consistentie helpt kandidaten de rol in één oogopslag te begrijpen en verbetert hoe de vacature verschijnt in gefilterde zoekresultaten, zowel op gespecialiseerde vacaturesites als in zoekmachines die gestructureerde gegevens lezen.
+
+## Categorieën herzien als rollen veranderen
+
+AI-rollen veranderen vaak tijdens het wervingsproces of na de eerste maanden. Een rol die begon als data-analyse, kan uitgroeien tot machine learning, of een ML-rol kan verschuiven naar platformwerk. Controleer bij het opnieuw plaatsen van een vergelijkbare vacature of de oorspronkelijke categorie nog past bij het werk zoals het nu wordt gedaan. Een categorie die een jaar geleden klopte, kan vandaag kandidaten aantrekken met het verkeerde profiel.
+
+## De belangrijkste categorieën en hun verschillen
+
+Op gespecialiseerde AI-vacaturesites worden rollen meestal ingedeeld in categorieën als machine learning engineering, data science, data engineering, MLOps en infrastructuur, AI-onderzoek, data-analyse en AI-productmanagement. De verschillen zijn belangrijk. Data science richt zich op analyse, modellering en het beantwoorden van vragen. Data engineering op het bouwen en onderhouden van datapijplijnen en -platforms. Machine learning engineering op het ontwikkelen en in productie brengen van modellen. MLOps op de infrastructuur en processen rond modellen in productie. Onderzoek op het ontwikkelen van nieuwe methoden.
+
+Kies de categorie die het grootste deel van het werk beschrijft, niet de categorie die het meest aantrekkelijk klinkt. Een data-analistenrol in de categorie AI-onderzoek plaatsen, trekt kandidaten aan die teleurgesteld raken.
+
+## Wat er misgaat bij verkeerde categorisering
+
+Een verkeerd gecategoriseerde vacature heeft twee nadelen. Kandidaten die passen, vinden hem niet, omdat ze filteren op de categorie waarin ze zoeken. En kandidaten die niet passen, solliciteren wel, omdat de categorie iets anders belooft. Het resultaat is een stapel sollicitaties met weinig geschikte kandidaten en een vacature die lang openstaat. Werkgevers concluderen dan vaak dat er geen kandidaten zijn, terwijl het probleem bij de vindbaarheid ligt.
+
+## Hybride rollen correct indelen
+
+Sommige rollen combineren werkelijk twee categorieën, bijvoorbeeld data engineering en data science bij een klein bedrijf. Kies in dat geval de categorie die het zwaarst weegt in de eerste maanden, en beschrijf in de tekst duidelijk dat de rol ook het andere omvat. Gebruik in de titel eventueel beide termen, zoals "Data Engineer / Data Scientist", maar alleen als het werk echt beide omvat. Als de ene kant duidelijk overheerst, is het eerlijker en effectiever om de rol in die categorie te plaatsen.
+
+## Sollicitatiedata gebruiken om fouten te ontdekken
+
+Een verkeerde categorie is vaak te herkennen aan de sollicitaties. Komen er veel kandidaten met een ander profiel dan verwacht, of juist weinig reacties van mensen die wel passen? Kijk dan opnieuw naar de categorie en de titel. Een kleine aanpassing kan het verschil maken tussen een vacature die maanden openstaat en een die binnen weken wordt ingevuld.
+
+## Belangrijkste punten
+
+- Een verkeerde categorie maakt een vacature onvindbaar voor de juiste kandidaten.
+- Breng categorie, titel en beschrijving op één lijn.
+- Kies de categorie die het grootste deel van het werk beschrijft.
+- Herzie de categorie als een rol verandert of opnieuw wordt geplaatst.
+- Deel hybride rollen in op het zwaartepunt en beschrijf de combinatie in de tekst.
+- Gebruik sollicitatiedata om verkeerde categorisering te ontdekken.
+
+## Wie verantwoordelijk is voor de categorie
+
+Bij veel organisaties kiest degene die de vacature plaatst de categorie, vaak een recruiter of iemand van HR. Die persoon kent het werk niet altijd goed genoeg om de juiste keuze te maken. Laat daarom de hiring manager de categorie bevestigen voordat de vacature wordt gepubliceerd. Het kost een minuut en voorkomt dat een vacature weken in de verkeerde categorie staat.
+
+## Categorisering als onderdeel van wervingsevaluatie
+
+Neem de categorie op in de vaste evaluatie van elke wervingsronde. Vraag na afloop of de categorie klopte, of de juiste kandidaten reageerden en of er signalen waren dat de vacature verkeerd werd gevonden. Organisaties die dat structureel doen, merken dat hun vacatures sneller worden ingevuld, omdat ze vanaf het begin de juiste kandidaten bereiken.
+
+## Zoekmachines en gestructureerde gegevens
+
+Naast vacaturesites lezen ook zoekmachines vacatures, vaak via gestructureerde gegevens op de website van de werkgever of het platform. Een duidelijke titel, een passende categorie en een heldere beschrijving helpen zoekmachines om de vacature te tonen aan mensen die zoeken op relevante termen. Een vacature die intern consistent is, presteert daardoor beter in zoekresultaten. Zorg dat de titel, de categorie en de eerste alinea dezelfde kernbegrippen bevatten.
+
+## Een korte checklist voor publicatie
+
+Controleer of de titel een gangbare term bevat, de categorie het grootste deel van het werk beschrijft, de eerste alinea het werk concreet maakt, de eisen passen bij de categorie en de hiring manager de keuze heeft bevestigd. Met die vijf controles staat je vacature op de plek waar de juiste kandidaten zoeken.
+
+## Een voorbeeld van een verkeerd gecategoriseerde rol
+
+Een bedrijf plaatst een vacature voor een engineer die modellen in productie moet brengen en bewaken, maar zet hem in de categorie data science. Er komen veel sollicitaties binnen van analisten en data scientists die vooral modellen willen bouwen, en weinig van engineers met ervaring in infrastructuur en deployment. Na een paar weken wordt de vacature verplaatst naar de categorie MLOps en krijgt hij een passender titel. De reacties nemen in aantal af, maar het aandeel geschikte kandidaten stijgt duidelijk, en de rol wordt binnen korte tijd ingevuld.
+
+## Tot besluit
+
+De juiste categorie kiezen is een kleine handeling met grote gevolgen voor wie je vacature vindt en wie solliciteert.
+
 ## Waar te beginnen
 
 Bekijk je volgende AI-nabije vacature vóór publicatie en bevestig dat hij is gecategoriseerd op zijn werkelijke inhoud, niet op het sjabloon van welke afdeling hij toevallig begon.

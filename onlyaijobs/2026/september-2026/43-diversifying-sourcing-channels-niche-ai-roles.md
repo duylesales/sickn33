@@ -141,6 +141,14 @@ In a small field, your team members often know the handful of people who could d
 - **Protect diversity.** Referrals tend to reproduce the existing team's networks. Balance them with channels that reach different groups, such as specialist boards, university collaborations and community events.
 - **Close the loop.** Tell the referring employee what happened, even when the candidate is not hired.
 
+## Tracking Which Channels Actually Work
+
+Using several sourcing channels only helps if you learn which ones produce good candidates. Keep a simple record for each vacancy: where each applicant came from, who reached the interview stage and who received an offer. Ask candidates in the first conversation how they found the vacancy, because tracking links and forms do not always capture this. After a few hiring rounds, patterns appear. Some channels produce many applications but few suitable candidates, while others produce a handful of applicants who are almost all relevant. For niche AI roles, the second type is usually more valuable. Use this information to decide where to invest limited recruiting time next time, and share it with hiring managers so they understand why certain channels are prioritised.
+
+## Preparing for the Next Niche Role Before It Opens
+
+The best time to source for a rare specialisation is before the vacancy exists. Stay in contact with promising candidates from earlier rounds, attend relevant meetups and conferences, and keep relationships with university groups that train people in the specialisation. When the next niche role opens, you will start with warm contacts rather than an empty pipeline, which shortens the search considerably.
+
 ## Key Takeaways
 
 - Niche AI talent pools are small and scattered; no single channel reaches all segments.

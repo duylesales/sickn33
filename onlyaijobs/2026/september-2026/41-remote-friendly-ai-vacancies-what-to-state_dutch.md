@@ -35,6 +35,77 @@ Content Format: Decision-Stage Guide
 
 Een vacaturetekst die "flexibel" of "remote-vriendelijk" zegt zonder specifieke details, trekt kandidaten aan met uiteenlopende aannames over wat dat betekent - en filtert dus niets. Het gevolg is dat je die aannames alsnog een voor een moet uitvragen in gesprekken, wat de vacaturetekst had kunnen doen.
 
+## Wat "remote" in een vacature moet betekenen
+
+Een vacature die "remote" of "hybride" vermeldt, zou precies moeten zeggen wat daarmee wordt bedoeld. Hoeveel dagen per week wordt aanwezigheid verwacht? Zijn dat vaste dagen of vrij te kiezen? Zijn er momenten waarop iedereen op kantoor moet zijn, zoals teamdagen of planningssessies? Moet de medewerker in Nederland wonen, of is werken vanuit het buitenland mogelijk? Hoe ver mag de medewerker van kantoor wonen? Zonder die informatie interpreteren kandidaten het woord op hun eigen manier, met teleurstellingen als gevolg.
+
+Concreet zijn kost weinig moeite en levert veel op. Kandidaten die niet passen, solliciteren niet, en kandidaten die wel passen, weten waar ze aan toe zijn.
+
+## Werken vanuit het buitenland
+
+Een veelgestelde vraag van AI-kandidaten is of ze vanuit het buitenland kunnen werken. Voor Nederlandse werkgevers is dat ingewikkeld, omdat het gevolgen heeft voor belasting, sociale zekerheid en arbeidsrecht. Veel werkgevers staan het daarom alleen tijdelijk toe, bijvoorbeeld een paar weken per jaar, of helemaal niet. Vermeld in de vacature wat je beleid is. Dat voorkomt sollicitaties van kandidaten die verwachten volledig vanuit een ander land te kunnen werken, en het laat zien dat je organisatie over deze vragen heeft nagedacht.
+
+## Tijdzones en bereikbaarheid
+
+Als een team volledig of grotendeels remote werkt, is bereikbaarheid belangrijk. Vermeld in de vacature binnen welke tijden de medewerker bereikbaar moet zijn en of er vaste overlegmomenten zijn. Voor teams met collega's in verschillende landen is het ook relevant om aan te geven in welke tijdzones het team werkt. Kandidaten kunnen dan inschatten of de werktijden passen bij hun leven.
+
+## Voorzieningen voor thuiswerken
+
+Kandidaten willen weten welke voorzieningen er zijn voor thuiswerken. Vermeld of er een thuiswerkvergoeding is, of de werkgever een laptop, beeldscherm of bureaustoel verstrekt en hoe reiskosten worden vergoed op dagen dat de medewerker naar kantoor komt. Die details maken een vacature concreet en laten zien dat de organisatie remote werken serieus neemt.
+
+## Hoe het team samenwerkt op afstand
+
+Vertel in de vacature hoe het team samenwerkt. Welke tools worden gebruikt voor communicatie en documentatie? Hoe vaak zijn er overleggen? Hoe worden nieuwe collega's ingewerkt als ze grotendeels thuis werken? Hoe vaak komt het team fysiek samen? Kandidaten die remote willen werken, zoeken teams die daar goed over hebben nagedacht. Een paar zinnen over de werkwijze maken het verschil tussen een vacature die remote "toestaat" en een vacature die laat zien dat remote werken is ingebed in de manier van werken.
+
+## Datatoegang en beveiliging
+
+Voor AI- en datafuncties speelt toegang tot data een bijzondere rol. Sommige data mag alleen worden bewerkt in beveiligde omgevingen of vanaf bepaalde locaties. Als dat betekent dat bepaalde taken alleen op kantoor kunnen, vermeld dat dan. Kandidaten die zich op een volledig remote rol verheugen, raken teleurgesteld als ze na indiensttreding ontdekken dat ze voor hun belangrijkste werk toch naar kantoor moeten.
+
+## Beleid vastleggen en bewaken
+
+De afspraken in de vacature moeten overeenkomen met wat in het arbeidscontract of het personeelsbeleid staat. Leg het thuiswerkbeleid vast, zodat het niet afhangt van één leidinggevende. Communiceer duidelijk als het beleid verandert, en geef medewerkers die op basis van eerdere afspraken zijn aangenomen voldoende tijd om zich aan te passen. Werkgevers die hun beleid zonder overleg wijzigen, verliezen het vertrouwen van medewerkers en hun reputatie bij toekomstige kandidaten.
+
+## Een voorbeeld van een concrete formulering
+
+Een vage formulering is: "Hybride werken mogelijk." Een concrete formulering is: "Je werkt twee dagen per week op ons kantoor in Utrecht, op dinsdag en donderdag, wanneer het hele team aanwezig is. De overige dagen werk je waar je wilt binnen Nederland. Eén keer per kwartaal hebben we een teamdag. Je ontvangt een thuiswerkvergoeding en een laptop en beeldscherm." De tweede formulering beantwoordt de vragen die kandidaten anders in het eerste gesprek zouden stellen.
+
+## Belangrijkste punten
+
+- Het woord "remote" of "hybride" zonder toelichting leidt tot misverstanden en verspilde gesprekken.
+- Vermeld het aantal kantoordagen, vaste dagen, teamdagen en de verwachte woonplaats.
+- Wees duidelijk over werken vanuit het buitenland, tijdzones en bereikbaarheid.
+- Beschrijf voorzieningen, samenwerking op afstand en beperkingen in datatoegang.
+- Leg het beleid vast en communiceer veranderingen tijdig.
+- Concrete formuleringen trekken passende kandidaten aan en bouwen vertrouwen op.
+
+## Het eerste gesprek als controlemoment
+
+Zelfs met een concrete vacature is het verstandig om in het eerste gesprek de afspraken over remote werken te bevestigen. Vraag de kandidaat wat hij of zij verwacht en leg uit hoe het team werkt. Zo ontdek je vroeg of er een misverstand is, voordat beide partijen veel tijd in het proces hebben gestoken. Noteer wat is besproken en neem het mee in het aanbod.
+
+## Wat kandidaten het vaakst vragen
+
+AI-kandidaten stellen over remote werken vaak dezelfde vragen. Hoeveel dagen moet ik op kantoor zijn? Mag ik vanuit een andere stad werken? Wat gebeurt er als het beleid verandert? Kan ik af en toe vanuit het buitenland werken? Hoe wordt mijn reiskostenvergoeding berekend? Als je die vragen in de vacature beantwoordt, scheelt dat tijd in gesprekken en laat je zien dat je de zorgen van kandidaten begrijpt.
+
+## Remote werken en inwerken
+
+Een nieuwe collega die grotendeels thuis werkt, heeft een goede inwerkperiode extra hard nodig. Overweeg om in de eerste weken meer kantoordagen af te spreken, zodat de nieuwe collega het team en de organisatie leert kennen. Vermeld dat in de vacature. Kandidaten waarderen het als duidelijk is dat de inwerkperiode anders is dan de vaste situatie daarna, en het voorkomt dat ze zich in de eerste weken geïsoleerd voelen.
+
+## Een korte checklist
+
+Vermeld dagen, vaste momenten, woonplaatsvereisten, beleid voor het buitenland, bereikbaarheid, voorzieningen, samenwerking op afstand, beperkingen in datatoegang en de inwerkperiode.
+
+## Waarom concreetheid sterke kandidaten aantrekt
+
+Sterke AI-kandidaten hebben vaak meerdere opties en kiezen voor werkgevers die duidelijkheid bieden. Een concrete vacature laat zien dat de organisatie weet wat ze wil en dat afspraken worden nagekomen. Dat vertrouwen begint bij de vacaturetekst en loopt door in het gesprek, het aanbod en de eerste maanden. Werkgevers die vaag blijven over remote werken, trekken eerder kandidaten aan die vooral iets anders verwachten, en die vertrekken sneller wanneer de werkelijkheid tegenvalt. Duidelijkheid vooraf is dus niet alleen eerlijk, maar ook een investering in behoud.
+
+## Remote werken en salaris
+
+Sommige werkgevers passen het salaris aan op basis van waar een medewerker woont of hoeveel hij of zij op kantoor komt. Als dat bij jouw organisatie zo is, vermeld het dan in de vacature of uiterlijk in het eerste gesprek. Kandidaten die pas bij het aanbod ontdekken dat volledig remote werken tot een lager salaris leidt, voelen zich misleid. Duidelijkheid vooraf voorkomt dat en laat zien dat de organisatie eerlijk communiceert.
+
+## Consistentie tussen vacatures
+
+Als een organisatie meerdere vacatures heeft, moeten de afspraken over remote werken consistent zijn. Kandidaten vergelijken vacatures van dezelfde werkgever, en verschillen zonder uitleg wekken wantrouwen.
+
 ## Waar te beginnen
 
 Vervang vage taal door concrete afspraken: het aantal kantoordagen, eventuele kernuren, en hoe je team beslissingen documenteert. Dat kost een paar zinnen extra in de vacaturetekst, en bespaart uren aan verduidelijkingsgesprekken later.

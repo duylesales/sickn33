@@ -1,6 +1,6 @@
 ---
 Title: "Applying the Brainport Model Beyond Eindhoven: What Transfers and What Doesn't"
-Keywords: brainport model netherlands, regional tech ecosystem netherlands, replicate brainport, regional ai economy, OnlyAIJobs
+Keywords: brainport model beyond eindhoven, brainport model netherlands, regional tech ecosystem netherlands, replicate brainport, regional ai economy, OnlyAIJobs
 Buyer Stage: Awareness / Regional Partnership
 Target Persona: D (Regional government, tech hub, or business association)
 Content Format: Policy Brief

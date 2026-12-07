@@ -110,6 +110,54 @@ Deventer moet niet als AI-hub worden beschreven. Het aantal functies dat een kan
 
 Wat Deventer biedt is een specifiek soort werk - data en modellering ingebed in fysieke ingenieursprojecten met internationale reikwijdte - bij een klein aantal stevige werkgevers, in een stad met duidelijk lagere woonlasten dan de Randstad, binnen bereik van meerdere aangrenzende markten.
 
+## Welke vaardigheden ingenieursbureaus zoeken
+
+Ingenieursbureaus in Deventer en omgeving werken aan infrastructuur, water, energie, mobiliteit en ruimtelijke ontwikkeling, vaak voor overheden en internationale opdrachtgevers. Ze zoeken dataprofessionals die modellen en analyses kunnen inzetten binnen ingenieursprojecten: voorspellingen van verkeer of waterstanden, analyse van inspectiegegevens, optimalisatie van onderhoud en geografische analyses. Vaardigheden in Python, statistiek, geografische informatiesystemen en het werken met sensordata zijn waardevol.
+
+Daarnaast verwachten ingenieursbureaus dat dataprofessionals kunnen samenwerken met ingenieurs en adviseurs, en hun resultaten kunnen vertalen naar adviezen voor opdrachtgevers. Wie technische kennis combineert met begrip van ingenieursvraagstukken en goede communicatie, past goed in deze omgeving.
+
+## Vragen die je een ingenieursbureau kunt stellen
+
+Vraag welke projecten het team uitvoert en voor welke opdrachtgevers. Vraag hoe datawerk is ingebed in projecten: als ondersteunende specialisatie of als zelfstandig product? Vraag hoeveel internationale projecten er zijn en of je daarbij kunt reizen. Vraag naar de verdeling tussen declarabele uren en tijd voor ontwikkeling en opleiding, want bij adviesbureaus is dat een belangrijke factor. Vraag ten slotte naar doorgroei: kun je doorgroeien naar projectleider, specialist of adviseur?
+
+## Een concreet beeld van datawerk bij een ingenieursbureau
+
+Stel je een data scientist voor bij een ingenieursbureau dat werkt aan het onderhoud van waterinfrastructuur. Een opdrachtgever wil weten welke gemalen en sluizen de komende jaren onderhoud nodig hebben. De data scientist verzamelt inspectiegegevens, sensordata en informatie over ouderdom en gebruik, en bouwt een model dat het risico op storingen inschat. De resultaten worden samen met ingenieurs vertaald naar een onderhoudsplan, dat wordt gepresenteerd aan de opdrachtgever. Het project duurt een aantal maanden en is onderdeel van een grotere opdracht.
+
+Dat is typerend voor datawerk in Deventer: binnen projecten, dicht bij ingenieurs en met concrete resultaten voor opdrachtgevers.
+
+## Starten als junior in Deventer
+
+Ingenieursbureaus nemen regelmatig afgestudeerden aan, vaak via traineeprogramma's of stages. Afgestudeerden van de Universiteit Twente, Saxion en andere technische opleidingen vinden hier kansen. Een portfolioproject met data over infrastructuur, water of mobiliteit laat zien dat je het domein begrijpt. Wees voorbereid op een omgeving waarin declarabele uren een rol spelen en waarin je leert werken met opdrachtgevers.
+
+## Leven in Deventer
+
+Deventer is een historische Hanzestad met een levendig centrum en relatief betaalbare woningen. De stad ligt op een knooppunt van spoor en snelwegen, met goede verbindingen naar Apeldoorn, Zwolle, Enschede en de Randstad. Voor dataprofessionals die een prettige woonomgeving willen combineren met werk bij een ingenieursbureau, is Deventer aantrekkelijk.
+
+## Declarabele uren en ontwikkeling
+
+Bij ingenieurs- en adviesbureaus speelt het aantal declarabele uren een rol. Medewerkers worden geacht een groot deel van hun tijd te besteden aan projecten voor opdrachtgevers. Dat heeft voordelen: je werkt aan concrete vraagstukken en ziet veel verschillende projecten. Het heeft ook nadelen: tijd voor ontwikkeling, het bouwen van herbruikbare tools of het volgen van opleidingen moet bewust worden ingepland. Vraag in gesprekken hoe het bureau daarmee omgaat, en of er budget en tijd is voor het ontwikkelen van data- en AI-capaciteit binnen het bureau.
+
+## Wonen in Deventer
+
+Deventer heeft een historische binnenstad aan de IJssel, een levendig cultureel aanbod en woningen die doorgaans betaalbaarder zijn dan in de Randstad. Voor dataprofessionals met een gezin of met de wens om ruimer te wonen, is dat een belangrijk argument. De treinverbindingen naar Apeldoorn, Zwolle en Enschede zijn goed, en Amersfoort en Utrecht liggen binnen bereik. Wie in Deventer woont, combineert een rustig leven met toegang tot een brede technische arbeidsmarkt in Oost-Nederland.
+
+## Checklist voor Deventer
+
+Vraag naar projecten, internationale kansen en declarabele uren, bouw een portfolio met infrastructuurdata en neem de hele corridor mee in je zoektocht.
+
+## Welke achtergrond in Deventer het best past
+
+Ingenieurs- en adviesbureaus in Deventer zoeken dataprofessionals met een combinatie van technische vaardigheden en domeinkennis. Een achtergrond in civiele techniek, geodesie, milieukunde of waterbeheer, aangevuld met programmeervaardigheden in Python of R, is waardevol. Ook mensen met een achtergrond in informatica of data science die zich verdiepen in infrastructuur, worden gewaardeerd. Wat telt, is dat je de vraag van een opdrachtgever begrijpt en kunt vertalen naar een analyse of model.
+
+## Hoe een opdrachtgever het datawerk vormt
+
+Bij een ingenieursbureau bepaalt de opdrachtgever grotendeels wat je doet. Een gemeente wil weten welke rioleringen eerst vervangen moeten worden, een waterschap wil voorspellen waar dijken extra aandacht nodig hebben en een provincie wil inzicht in het gebruik van wegen. Dataprofessionals werken met de gegevens die de opdrachtgever aanlevert, vaak aangevuld met openbare bronnen. Het vraagt om flexibiliteit en goede communicatie, omdat elke opdrachtgever andere systemen, andere verwachtingen en een ander tempo heeft.
+
+## Open data als vertrekpunt
+
+Veel datawerk in de infrastructuur maakt gebruik van openbare bronnen: hoogtekaarten, basisregistraties, weergegevens en gegevens over waterstanden. Wie wil laten zien dat hij of zij dit werk kan, kan met die bronnen een eigen project opzetten, bijvoorbeeld een analyse van wateroverlast in een wijk of van de staat van wegen in een gemeente. Zo'n project maakt in een gesprek met een ingenieursbureau meer indruk dan een generiek portfolio.
+
 ## Belangrijkste punten
 
 - De technische markt draait om datawerk ingebed in fysieke ingenieursprojecten, niet om softwareproducten.
@@ -124,3 +172,34 @@ Wat Deventer biedt is een specifiek soort werk - data en modellering ingebed in 
 Hebben optimalisatie onder randvoorwaarden, fysische simulatie, sensordata op echte objecten of de combinatie van modellering met ingenieursoordeel je belangstelling, kijk dan direct naar de ingenieursbureausector en lees gepubliceerde projectbeschrijvingen.
 
 Bekijk actuele AI-, machine learning- en datavacatures in en rond Deventer op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: data scientist uit een softwarebedrijf) Wat is het verschil tussen datawerk bij een ingenieursbureau en bij een softwarebedrijf?
+Bij een ingenieursbureau is datawerk onderdeel van projecten voor opdrachtgevers, vaak in infrastructuur, water of energie. Je werkt met ingenieurs, declarabele uren en concrete adviezen. Bij een softwarebedrijf bouw je meestal aan een eigen product.
+
+### (Scenario: kandidaat die naar marktomvang kijkt) Is de markt in Deventer groot genoeg voor een loopbaan?
+De lokale markt is beperkt, maar Deventer ligt op een knooppunt met Apeldoorn, Zwolle, Enschede en Arnhem binnen reisafstand. Samen vormen ze een arbeidsmarkt die groot genoeg is voor een loopbaan in ingenieurs- en datawerk.
+
+### (Scenario: kandidaat met interesse in internationaal werk) Biedt werk in Deventer internationale kansen?
+Ja. Ingenieursbureaus in de regio werken voor internationale opdrachtgevers, bijvoorbeeld in water en infrastructuur. Dat kan betekenen dat je meewerkt aan projecten in het buitenland of met internationale teams.
+
+### (Scenario: starter) Hoe kom ik binnen bij een ingenieursbureau?
+Via een stage, afstudeerproject of traineeprogramma. Een portfolioproject met data over infrastructuur, water of mobiliteit en interesse in ingenieursvraagstukken helpen om op te vallen.
+
+### (Scenario: kandidaat die over loopbaan nadenkt) Hoe ziet doorgroei eruit bij een ingenieursbureau?
+Je kunt doorgroeien naar specialist, adviseur of projectleider. Vraag in gesprekken hoe die paden eruitzien en hoeveel ruimte er is voor ontwikkeling naast declarabel werk.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Wat is het verschil tussen datawerk bij een ingenieursbureau en bij een softwarebedrijf?", "acceptedAnswer": {"@type": "Answer", "text": "Bij een ingenieursbureau is datawerk onderdeel van projecten voor opdrachtgevers, vaak in infrastructuur, water of energie. Je werkt met ingenieurs, declarabele uren en concrete adviezen. Bij een softwarebedrijf bouw je meestal aan een eigen product."}},
+    {"@type": "Question", "name": "Is de markt in Deventer groot genoeg voor een loopbaan?", "acceptedAnswer": {"@type": "Answer", "text": "De lokale markt is beperkt, maar Deventer ligt op een knooppunt met Apeldoorn, Zwolle, Enschede en Arnhem binnen reisafstand. Samen vormen ze een arbeidsmarkt die groot genoeg is voor een loopbaan in ingenieurs- en datawerk."}},
+    {"@type": "Question", "name": "Biedt werk in Deventer internationale kansen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ingenieursbureaus in de regio werken voor internationale opdrachtgevers, bijvoorbeeld in water en infrastructuur. Dat kan betekenen dat je meewerkt aan projecten in het buitenland of met internationale teams."}},
+    {"@type": "Question", "name": "Hoe kom ik binnen bij een ingenieursbureau?", "acceptedAnswer": {"@type": "Answer", "text": "Via een stage, afstudeerproject of traineeprogramma. Een portfolioproject met data over infrastructuur, water of mobiliteit en interesse in ingenieursvraagstukken helpen om op te vallen."}},
+    {"@type": "Question", "name": "Hoe ziet doorgroei eruit bij een ingenieursbureau?", "acceptedAnswer": {"@type": "Answer", "text": "Je kunt doorgroeien naar specialist, adviseur of projectleider. Vraag in gesprekken hoe die paden eruitzien en hoeveel ruimte er is voor ontwikkeling naast declarabel werk."}}
+  ]
+}
+</script>

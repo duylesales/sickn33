@@ -126,6 +126,36 @@ Wat niet werkt is Hoorn behandelen als plek om zelf technisch werk te vinden.
 
 **Forens je, dan hangt je positie af van afspraken buiten je macht.** Een wijziging in kantoorbeleid, een reorganisatie of veranderde gezinsomstandigheden kan een redelijke rit onredelijk maken. Kies werkgevers met werkelijk ingeburgerde hybride praktijk, en vraag hoe de verwachtingen de afgelopen twee jaar zijn veranderd.
 
+## Welke vaardigheden zaadveredelaars zoeken
+
+Zaadveredelingsbedrijven in West-Friesland zoeken dataprofessionals met kennis van statistiek, kwantitatieve genetica, machine learning en beeldverwerking. R en Python zijn gangbaar, en ervaring met gemengde modellen, proefopzet en hoogdimensionale data is een sterk voordeel. Voor fenotypering zijn kennis van computer vision en het werken met beelden van planten waardevol. Daarnaast zoeken bedrijven data-engineers die de grote hoeveelheden genetische en proefdata goed beheren en toegankelijk maken.
+
+Een achtergrond in plantenwetenschappen of genetica is een pluspunt, maar niet altijd vereist. Wat telt, is dat je bereid bent het domein te leren en goed kunt samenwerken met veredelaars en biologen.
+
+## Vragen die je een zaadveredelaar kunt stellen
+
+Vraag aan welke gewassen het team werkt en in welke fase van het veredelingsproces het datawerk een rol speelt. Vraag hoe proeven worden opgezet en hoe data worden verzameld. Vraag of het team werkt met genomische voorspelling, fenotypering met beelden of optimalisatie van veredelingsprogramma's. Vraag met welke internationale vestigingen en proeflocaties je samenwerkt. Vraag ten slotte hoe nieuwe methoden worden getest en ingevoerd in het veredelingsproces.
+
+## Een concreet beeld van datawerk in de veredeling
+
+Stel je een data scientist voor bij een zaadbedrijf in West-Friesland. Het team wil sneller bepalen welke tomatenplanten resistent zijn tegen een bepaalde ziekte. De data scientist combineert genetische gegevens met resultaten van eerdere proeven en bouwt een model dat resistentie voorspelt op basis van genetische markers. Veredelaars gebruiken het model om te bepalen welke planten verder worden getest. Daardoor hoeven minder planten volledig te worden uitgegroeid in de kas, wat tijd en ruimte bespaart.
+
+## Starten als junior in de zaadsector
+
+Zaadbedrijven hebben stages, afstudeeropdrachten en starterfuncties voor afgestudeerden in plantenwetenschappen, bio-informatica, statistiek en data science. Wageningen University & Research is een belangrijke bron van talent, maar ook afgestudeerden van andere universiteiten zijn welkom. Een portfolioproject met openbare genetische data of beelden van planten laat zien dat je interesse hebt in het domein.
+
+## Hoe je een portfolio voor de zaadsector opbouwt
+
+Zaadbedrijven willen zien dat je met biologische data en proefgegevens kunt werken. Een sterk portfolioproject gebruikt een openbare dataset met genetische markers en eigenschappen van planten, en laat zien hoe je een voorspellend model bouwt en de betrouwbaarheid ervan toetst. Een alternatief is een project met beelden van planten, waarin je groei, bladkleur of ziektesymptomen automatisch meet. Beschrijf in beide gevallen hoe je omgaat met de structuur van de data, zoals verwantschap tussen planten of variatie tussen proeflocaties, en wat de beperkingen van je aanpak zijn.
+
+## Leven in West-Friesland
+
+Hoorn ligt aan het Markermeer, met een historische binnenstad en doorgaans betaalbaardere woningen dan in Amsterdam. Enkhuizen, Medemblik en de dorpen in West-Friesland bieden een rustige woonomgeving dicht bij de zaadbedrijven. Voor dataprofessionals die ruimer willen wonen en werken aan een wereldwijd relevant vraagstuk, is de regio aantrekkelijk. Wie liever in de stad woont, kan vanuit Amsterdam of Alkmaar reizen, maar moet rekening houden met de reistijd.
+
+## Netwerken in de zaadsector
+
+De zaadsector is een hechte wereld, met eigen bijeenkomsten, open dagen en vakbeurzen. Zaadbedrijven in West-Friesland organiseren regelmatig evenementen waar ze hun werk laten zien. Bezoek die evenementen, volg de activiteiten van de brancheorganisatie en van Wageningen, en neem contact op met dataspecialisten bij zaadbedrijven. Omdat de sector klein is, leidt een goed contact vaak snel tot een gesprek.
+
 ## Belangrijkste punten
 
 - De lokale markt is werkelijk klein: een handvol herkenbare functies op enig moment.
@@ -140,3 +170,34 @@ Wat niet werkt is Hoorn behandelen als plek om zelf technisch werk te vinden.
 Overweeg je Hoorn, begin dan bij de Amsterdamse arbeidsmarkt in plaats van de lokale, en behandel dit als woonbeslissing. Wil je specifiek lokaal werk, dan zijn het regionale ziekenhuis en de bedrijfsinformatie van de regionale ontwikkelingsorganisatie de nuttigste startpunten, met een zoektocht in maanden in plaats van weken.
 
 Bekijk actuele AI-, machine learning- en datavacatures in en rond Hoorn op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: data scientist zonder biologieachtergrond) Kan ik in de zaadveredeling werken zonder kennis van genetica?
+Ja, maar je moet bereid zijn het domein te leren. Statistiek, machine learning en beeldverwerking zijn goed overdraagbaar. Werkgevers verwachten dat je goed samenwerkt met veredelaars en biologen.
+
+### (Scenario: kandidaat die vacatures zoekt) Waarom vind ik weinig AI-vacatures in de regio Hoorn?
+Omdat functies in de zaadveredeling vaak andere namen hebben, zoals kwantitatief geneticus, dataspecialist veredeling of onderzoeker fenotypering. Zoek op die termen en op de websites van zaadbedrijven.
+
+### (Scenario: kandidaat die de reistijd afweegt) Is Hoorn goed bereikbaar vanuit Amsterdam?
+Er zijn treinverbindingen, maar de reis kost tijd. Veel zaadbedrijven liggen bovendien buiten de stad, richting Enkhuizen en Andijk. Reken de reistijd eerlijk mee.
+
+### (Scenario: kandidaat die over loopbaan nadenkt) Is ervaring in de zaadveredeling overdraagbaar?
+Ja. Kwantitatieve genetica, proefopzet en fenotypering zijn ook gevraagd in de dierveredeling, biotech, farmacie en landbouwtechnologie, in Nederland en internationaal.
+
+### (Scenario: kandidaat die over werken op afstand nadenkt) Kan ik voor een werkgever in Hoorn op afstand werken?
+Deels. Veel datawerk kan op afstand, maar contact met veredelaars en bezoeken aan proeflocaties blijven belangrijk. Vraag naar het beleid van de werkgever.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kan ik in de zaadveredeling werken zonder kennis van genetica?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, maar je moet bereid zijn het domein te leren. Statistiek, machine learning en beeldverwerking zijn goed overdraagbaar. Werkgevers verwachten dat je goed samenwerkt met veredelaars en biologen."}},
+    {"@type": "Question", "name": "Waarom vind ik weinig AI-vacatures in de regio Hoorn?", "acceptedAnswer": {"@type": "Answer", "text": "Omdat functies in de zaadveredeling vaak andere namen hebben, zoals kwantitatief geneticus, dataspecialist veredeling of onderzoeker fenotypering. Zoek op die termen en op de websites van zaadbedrijven."}},
+    {"@type": "Question", "name": "Is Hoorn goed bereikbaar vanuit Amsterdam?", "acceptedAnswer": {"@type": "Answer", "text": "Er zijn treinverbindingen, maar de reis kost tijd. Veel zaadbedrijven liggen bovendien buiten de stad, richting Enkhuizen en Andijk. Reken de reistijd eerlijk mee."}},
+    {"@type": "Question", "name": "Is ervaring in de zaadveredeling overdraagbaar?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Kwantitatieve genetica, proefopzet en fenotypering zijn ook gevraagd in de dierveredeling, biotech, farmacie en landbouwtechnologie, in Nederland en internationaal."}},
+    {"@type": "Question", "name": "Kan ik voor een werkgever in Hoorn op afstand werken?", "acceptedAnswer": {"@type": "Answer", "text": "Deels. Veel datawerk kan op afstand, maar contact met veredelaars en bezoeken aan proeflocaties blijven belangrijk. Vraag naar het beleid van de werkgever."}}
+  ]
+}
+</script>

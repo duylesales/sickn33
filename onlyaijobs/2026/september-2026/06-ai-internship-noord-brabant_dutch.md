@@ -57,6 +57,74 @@ Het idee dat de beste stage per definitie ver weg is, komt niet uit data - het k
 
 Dat is precies waarom OnlyAIJobs elke vacature toont met een exact adres en de afstand vanaf jouw huis, in plaats van alleen een plaatsnaam: zodat een sterke stage in Tilburg, Breda of Den Bosch even zichtbaar is als een stage in de Randstad, in plaats van te verdwijnen onder bedrijven met een groter reclamebudget.
 
+## Het meeste halen uit een regionale stage
+
+Een stage dicht bij huis heeft praktische voordelen, maar de echte waarde hangt af van hoe je hem gebruikt. Spreek aan het begin met je begeleider af wat je oplevert en hoe je werk wordt beoordeeld, zowel door je opleiding als door het bedrijf. Vraag om regelmatige feedback en neem deel aan teamoverleggen om te begrijpen hoe de organisatie data gebruikt. Probeer te werken aan een probleem dat voor het bedrijf belangrijk is, want concrete resultaten maken je eindverslag sterker en vergroten de kans op een aanbod.
+
+Gebruik de stage ook om de sector te leren kennen, of het nu gaat om hightech maakindustrie, logistiek, voeding, zorg of publieke dienstverlening, omdat domeinkennis waardevol is voor toekomstige sollicitaties. Houd ten slotte bij wat je hebt gedaan en geleerd, inclusief tools, methoden en resultaten, zodat je je stage later in sollicitatiegesprekken duidelijk kunt beschrijven.
+
+## Contact houden na de stage
+
+Ook als je stage niet direct tot een baan leidt, loont het om contact te houden met je begeleider en collega's. Regionale netwerken in Brabant zijn hecht, en aanbevelingen van mensen met wie je hebt gewerkt leiden vaak later tot kansen. Stuur na afloop een kort bericht met een bedankje en een samenvatting van wat je hebt geleerd, en laat af en toe van je horen als je een nieuwe stap zet. Veel werkgevers in de regio nemen oud-stagiairs aan wanneer er een vacature ontstaat, juist omdat ze hun werk al kennen.
+
+## De kennisinstellingen in Brabant
+
+Noord-Brabant heeft een dicht netwerk van opleidingen die studenten voorbereiden op data- en AI-werk. De Technische Universiteit Eindhoven en Tilburg University leiden studenten op in data science, informatica, econometrie en verwante richtingen. De Jheronimus Academy of Data Science in 's-Hertogenbosch is een samenwerking van beide universiteiten. Fontys, Avans en de Breda University of Applied Sciences leiden praktisch georiënteerde ICT'ers, data-analisten en engineers op.
+
+Deze instellingen hebben stagebureaus en contacten met regionale bedrijven. Gebruik die netwerken actief: vraag bij je opleiding welke bedrijven eerder stagiairs hebben ontvangen, welke ervaringen studenten hadden en welke opdrachten er openstaan. Docenten weten vaak welke bedrijven goede begeleiding bieden. Dat is waardevolle informatie die je niet op een vacaturesite vindt.
+
+## Welke vaardigheden stagebedrijven zoeken
+
+Stagebedrijven in Brabant verwachten niet dat je alles al kunt, maar ze kijken wel naar een paar basisvaardigheden. Programmeren in Python, werken met SQL en een goed begrip van statistiek vormen het fundament. Daarnaast waarderen ze nieuwsgierigheid naar het domein: wie bij een maakbedrijf solliciteert en vraagt hoe de productielijn werkt, maakt meer indruk dan wie alleen over algoritmes praat. Communicatie telt ook, omdat stagiairs vaak samenwerken met collega's zonder data-achtergrond.
+
+Bereid je sollicitatie voor door te laten zien wat je al hebt gedaan: een studieproject, een hackathon of een eigen analyse. Beschrijf kort welk probleem je oploste, welke data je gebruikte en wat je leerde. Een korte, concrete motivatie die laat zien dat je het bedrijf hebt onderzocht, maakt meer verschil dan een lange opsomming van vakken.
+
+## Soorten stageopdrachten in de regio
+
+De stageopdrachten in Brabant weerspiegelen de economie van de provincie. In de hightech maakindustrie rond Eindhoven gaat het vaak om beeldverwerking voor kwaliteitscontrole, voorspellend onderhoud van machines of analyse van productiedata. In de logistieke sector rond Tilburg, Breda en Venlo werken stagiairs aan voorspellingen van volumes, planning van magazijnen of routeoptimalisatie. In de voedingsindustrie en landbouw draait het om kwaliteitsmetingen, procesoptimalisatie en voorspellingen van oogst of vraag.
+
+Daarnaast zijn er opdrachten bij gemeenten, zorginstellingen en de provincie, bijvoorbeeld rond mobiliteit, wonen of zorggebruik. Die opdrachten zijn minder zichtbaar dan die van bekende techbedrijven, maar bieden vaak veel verantwoordelijkheid en directe impact. Kies een opdracht die past bij de richting die je na je studie op wilt, want je stage bepaalt in hoge mate met welke ervaring je de arbeidsmarkt op gaat.
+
+## Praktische zaken: vergoeding, reistijd en begeleiding
+
+Bespreek voordat je tekent een paar praktische punten. Vraag naar de stagevergoeding en of reiskosten worden vergoed, want die verschillen per bedrijf. Vraag hoeveel dagen per week je op locatie werkt en of thuiswerken mogelijk is. Vraag wie je dagelijkse begeleider is, hoeveel tijd die voor je heeft en hoe vaak je overleg hebt. Een goede begeleider is vaak belangrijker dan een bekende bedrijfsnaam.
+
+Denk ook aan reistijd. Een stage op een bedrijventerrein buiten de stad kan zonder auto lastig bereikbaar zijn. Bekijk vooraf hoe je er komt en hoe lang dat duurt. Een stage dichtbij geeft je meer tijd en energie voor het werk zelf en voor je scriptie, wat het eindresultaat ten goede komt.
+
+## Belangrijkste punten
+
+- Brabant lijkt op zoekmachines weinig te bieden, maar heeft veel stages in hightech, logistiek, voeding, zorg en overheid.
+- Spreek vooraf duidelijke doelen af, vraag om feedback en werk aan een probleem dat het bedrijf belangrijk vindt.
+- Gebruik de netwerken van TU/e, Tilburg University, JADS, Fontys, Avans en BUas.
+- Werkgevers kijken naar basisvaardigheden, nieuwsgierigheid naar het domein en communicatie.
+- Blijf na de stage in contact; oud-stagiairs worden in de regio vaak als eerste benaderd.
+
+## Van stage naar eerste baan in Brabant
+
+Voor veel studenten is de stage de belangrijkste stap richting een eerste baan. Bedrijven in Brabant gebruiken stages bewust om toekomstige medewerkers te leren kennen, en een goed afgeronde stage leidt regelmatig tot een aanbod. Laat tijdens je stage merken dat je interesse hebt in een vervolg, bijvoorbeeld door in een gesprek met je begeleider te vragen hoe het bedrijf afgestudeerden aanneemt en welke rollen er de komende tijd ontstaan.
+
+Komt er geen aanbod, gebruik de ervaring dan als basis voor je volgende sollicitaties. Een concreet resultaat bij een regionaal bedrijf, zoals een model dat in gebruik is genomen of een analyse die tot een beslissing leidde, is een sterk verhaal in elk sollicitatiegesprek. Vraag je begeleider of hij of zij als referentie wil optreden. In een regio waar werkgevers elkaar kennen, kan een goede referentie van een bekend bedrijf het verschil maken.
+
+## Stage zoeken buiten de grote namen
+
+Veel studenten richten zich op de bekendste bedrijven in de regio, waardoor de concurrentie om die stages groot is. Tegelijk hebben middelgrote maakbedrijven, logistieke dienstverleners, voedingsbedrijven, zorginstellingen en gemeenten vaak opdrachten die minder zichtbaar zijn maar net zo leerzaam. Bij een kleiner bedrijf krijg je meestal meer verantwoordelijkheid, werk je dichter bij de mensen die je resultaten gebruiken en zie je sneller het effect van je werk.
+
+Zoek daarom ook via de stagebanken van je opleiding, de websites van regionale ontwikkelingsmaatschappijen en bedrijvennetwerken, en via docenten die contact hebben met het bedrijfsleven. Een open sollicitatie bij een bedrijf dat je interessant vindt, met een concreet voorstel voor een opdracht, wordt in Brabant vaak goed ontvangen.
+
+## Internationale studenten in Brabant
+
+Brabant heeft veel internationale studenten, vooral aan de TU/e en Tilburg University. Voor hen is het vinden van een stage soms lastiger, omdat niet elke werkgever Engelstalige stagiairs kan begeleiden. Toch werken veel hightech bedrijven in Engels, en ook bij andere werkgevers is Engels in technische teams gebruikelijk. Vermeld in je sollicitatie duidelijk welke talen je spreekt en of je bezig bent Nederlands te leren, want dat wordt gewaardeerd. Controleer daarnaast de regels voor stages en werk van internationale studenten bij de IND en bij je opleiding.
+
+## Een stage combineren met een scriptie
+
+Bij veel opleidingen valt de stage samen met de scriptie of het afstudeerproject. Dat vraagt om goede afspraken tussen drie partijen: jij, je begeleider bij het bedrijf en je begeleider bij de opleiding. Het bedrijf wil een bruikbaar resultaat, de opleiding wil een academisch of methodisch verantwoord verslag. Bespreek aan het begin hoe je beide doelen combineert, welke data je mag gebruiken in je verslag en of er afspraken over vertrouwelijkheid nodig zijn.
+
+Plan je tijd realistisch. Stagiairs onderschatten vaak hoeveel tijd het kost om data te verzamelen, op te schonen en te begrijpen. Reserveer daar ruim tijd voor en houd een logboek bij van keuzes en problemen. Dat maakt het schrijven van je verslag aan het einde een stuk eenvoudiger.
+
+## Je stage zichtbaar maken op je cv
+
+Beschrijf je stage op je cv niet als een lijst taken, maar als een probleem, een aanpak en een resultaat. Noem de data en methoden die je gebruikte en wat er met je werk is gedaan. Zo kan een volgende werkgever in één oogopslag zien wat je kunt.
+
 ## Waar te beginnen
 
 Begin niet met een lijst van bedrijfsnamen die je al kent. Begin met een straal om je huis, en bekijk elke AI-, ML- of data-vacature daarbinnen - inclusief bedrijven waarvan je nog nooit hebt gehoord. Filter op categorie zodat je niet duizenden irrelevante IT-vacatures hoeft door te spitten, en op afstand zodat reistijd geen verrassing is bij het eerste gesprek.

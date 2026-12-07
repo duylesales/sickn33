@@ -74,6 +74,62 @@ Een praktische oefening voordat je op een junior vacature solliciteert: markeer 
 
 Het is verleidelijk te hopen dat bedrijven na verloop van tijd betere, scherpere vacatureteksten gaan schrijven naarmate ze meer ervaring opbouwen met werving. In de praktijk verandert dit weinig, omdat elke nieuwe vacature vaak weer door een net iets andere combinatie van mensen wordt geschreven - een nieuwe hiring manager, een nieuwe HR-collega - die het wiel telkens opnieuw uitvindt zonder de geschiedenis van eerdere, mogelijk beter geschreven vacatureteksten te kennen. Dit betekent dat de vaardigheid om een overweldigende vacaturetekst te lezen en te interpreteren, een blijvend relevante vaardigheid is voor je hele sollicitatiecarrière, niet iets wat na verloop van tijd vanzelf minder nodig wordt.
 
+## Een portfolio dat de echte vragen van werkgevers beantwoordt
+
+Een portfolio voor een junior data scientist-rol moet werkgevers helpen de vragen te beantwoorden waar ze het meest om geven: kun je werken met rommelige data, kies je een verstandige aanpak, kun je je resultaten uitleggen en schrijf je code die anderen kunnen lezen? Een of twee goed gedocumenteerde projecten doen dat vaak beter dan veel kleine notebooks. Kies een probleem met echte data, beschrijf waarom het ertoe doet, laat zien hoe je de data hebt opgeschoond en verkend, leg uit waarom je voor je methode koos en wat de beperkingen zijn, en vat de resultaten samen in begrijpelijke taal.
+
+Voeg een korte README toe, een heldere codestructuur en als het kan een eenvoudige manier om de analyse te reproduceren. Nederlandse werkgevers waarderen projecten die aansluiten bij een lokale context, zoals open data van het CBS of van gemeenten, omdat ze laten zien dat je interesse hebt in het domein en het land.
+
+## Voorbereiden op praktijkopdrachten
+
+Veel Nederlandse werkgevers nemen een thuisopdracht of een live case op in het selectieproces voor junior functies. Oefen door realistische problemen binnen een beperkte tijd uit te werken, met de nadruk op helder redeneren en communiceren in plaats van perfecte nauwkeurigheid. Werkgevers letten meestal meer op hoe je het probleem aanpakt en je keuzes uitlegt dan op de uiteindelijke score.
+
+Lees de opdracht zorgvuldig en stel vragen als iets onduidelijk is. Begin met een eenvoudige aanpak die werkt en verbeter die daarna, in plaats van meteen een complex model te bouwen. Beschrijf in je uitwerking welke aannames je maakte, wat je zou doen met meer tijd en waar je twijfels hebt. Die reflectie laat zien hoe je in de praktijk zou werken.
+
+## Wat werkgevers in een gesprek willen horen
+
+In gesprekken voor junior functies stellen werkgevers vaak vragen over hoe je met onzekerheid omgaat. Wat doe je als de data niet klopt? Hoe leg je een resultaat uit aan iemand zonder technische achtergrond? Hoe ga je om met feedback op je werk? Bereid voorbeelden voor uit je studie, stage of projecten die laten zien hoe je in zulke situaties handelde.
+
+Werkgevers zoeken bij junioren vooral leerbaarheid, nieuwsgierigheid en betrouwbaarheid. Een kandidaat die eerlijk zegt wat hij of zij nog niet weet en laat zien hoe hij of zij dat zou leren, maakt vaak meer indruk dan een kandidaat die op alle vragen een antwoord probeert te geven.
+
+## Nederlands of Engels in de vacature
+
+Veel vacatures voor junior data scientists in Nederland zijn in het Engels geschreven, ook bij Nederlandse werkgevers. Dat zegt niet altijd iets over de voertaal op de werkvloer. Sommige teams werken volledig in het Engels, andere communiceren intern in het Nederlands maar schrijven vacatures in het Engels om een breder publiek te bereiken. Vraag in het eerste gesprek welke taal het team gebruikt en of Nederlands op termijn wordt verwacht. Voor internationale starters is dat een belangrijke vraag, omdat het je ontwikkeling en je integratie in het team beïnvloedt.
+
+## De eerste maanden als junior
+
+Wie wordt aangenomen, merkt vaak dat de eerste maanden vooral bestaan uit het leren kennen van de data, de systemen en de mensen. Dat is normaal. Gebruik die tijd om vragen te stellen, documentatie te lezen en kleine taken goed af te ronden. Zoek een collega die je kan helpen bij vragen, en vraag regelmatig om feedback. Junioren die in de eerste maanden laten zien dat ze betrouwbaar zijn en snel leren, krijgen daarna sneller verantwoordelijkheid voor grotere projecten.
+
+## Waar junior data scientists in Nederland werken
+
+Junior data scientists vinden in Nederland werk in uiteenlopende sectoren. Financiële dienstverleners en verzekeraars hebben grote datateams en vaak traineeprogramma's. Retail- en e-commercebedrijven zoeken mensen voor klantanalyses, aanbevelingen en voorspellingen. Overheidsorganisaties en uitvoeringsinstanties nemen data-analisten en data scientists aan voor beleidsondersteuning en dienstverlening. Zorgorganisaties, energiebedrijven, logistieke dienstverleners en adviesbureaus hebben eveneens behoefte aan junior datatalent.
+
+Elke sector heeft eigen verwachtingen. In finance tellen statistiek en zorgvuldigheid zwaar, in e-commerce experimenten en snelheid, bij de overheid uitlegbaarheid en privacy, in de zorg kennis van gevoelige data. Kijk bij het solliciteren naar de sector en pas je cv en motivatie daarop aan. Een junior die laat zien dat hij of zij begrijpt hoe data in die sector wordt gebruikt, valt op tussen kandidaten met vergelijkbare technische vaardigheden.
+
+## Hoe je met afwijzingen omgaat
+
+Solliciteren op junior functies gaat vaak gepaard met afwijzingen. Dat zegt meestal weinig over je kwaliteiten en veel over het aantal kandidaten en de specifieke wensen van een werkgever. Vraag bij een afwijzing na een gesprek om feedback, en gebruik die om je volgende sollicitatie te verbeteren. Houd bij waar je hebt gesolliciteerd en wat de uitkomst was, zodat je patronen ziet: kom je vaak niet door de eerste selectie, dan ligt het waarschijnlijk aan je cv; strand je na de opdracht, dan kun je die vaardigheid gericht oefenen.
+
+## Netwerken als junior
+
+Veel junior functies worden ingevuld via aanbevelingen of via mensen die het team al kennen. Bezoek meetups, carrièredagen en evenementen van je opleiding, en zoek contact met mensen die werken in de sector die je interessant vindt. Een kort gesprek met iemand uit een team kan je meer leren over de rol dan de vacaturetekst, en soms hoor je over een vacature voordat die wordt gepubliceerd.
+
+## Een korte checklist voor je sollicitatie
+
+Lees de vacature op het probleem dat het team wil oplossen, solliciteer als je aan de kern van de eisen voldoet, stem je cv af op de sector en bereid een helder verhaal voor over een project met echte data.
+
+## Geduld in het zoekproces
+
+Een eerste baan vinden kost vaak meer tijd dan starters verwachten. Blijf leren, blijf solliciteren en blijf je portfolio verbeteren; elke stap vergroot je kansen.
+
+## Belangrijkste punten
+
+- Vacatureteksten voor junior data scientists vragen vaak meer dan werkgevers werkelijk verwachten.
+- Werkgevers wegen fundamenten, leerbaarheid en communicatie zwaarder dan een lange toollijst.
+- Een of twee goed gedocumenteerde projecten met echte data overtuigen meer dan veel notebooks.
+- Bij praktijkopdrachten tellen aanpak, aannames en uitleg meer dan de score.
+- Solliciteer ook als je niet aan alle eisen voldoet, en vraag naar de voertaal van het team.
+
 ## Veelgestelde vragen
 
 ### (Scenario: student die niet aan alle geëiste tools voldoet) Moet ik aan alle tools in een junior vacature voldoen voordat ik solliciteer?

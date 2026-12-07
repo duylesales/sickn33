@@ -58,6 +58,73 @@ De zichtbare kost is tijd: een stapel sollicitaties doorspitten waarvan een klei
 
 Er is geen dashboard om in te richten en geen zelfbedieningsaccount om aan te maken. Je stuurt een link naar de vacature op je eigen carrièrepagina naar info@onlyaijobs.eu, samen met de stad of het exacte adres waar de rol is gevestigd - precies genoeg om de afstand-tot-huiszoekfunctie te laten werken die kandidaten daadwerkelijk gebruiken. De vermelding gaat live onder de juiste AI/ML/Data-categorie. Je eerste vacature plaatsen kost niets.
 
+## Je team voorbereiden op binnenkomende kandidaten
+
+Een beter kanaal levert meer relevante kandidaten op, maar het wervingsproces moet daar wel klaar voor zijn. Zorg er voordat je plaatst voor dat de hiring manager en de interviewers de prioriteiten van de rol, de selectiestappen en de planning kennen. Bereid een korte beschrijving voor van het team, de technologie en de problemen waaraan de nieuwe collega gaat werken, zodat iedereen kandidaten dezelfde antwoorden geeft.
+
+Bepaal wie sollicitaties beoordeelt en hoe snel, want AI-kandidaten hebben vaak meerdere opties en haken af als ze te lang moeten wachten. Gebruik je een technische opdracht, test die dan eerst intern om zeker te weten dat ze in een redelijke tijd te maken is. Goede voorbereiding zorgt ervoor dat de extra zichtbaarheid van een gespecialiseerd platform leidt tot aanstellingen in plaats van tot een stapel onbeantwoorde sollicitaties.
+
+## Kanalen verstandig combineren
+
+Een gespecialiseerd platform hoeft niet elk ander kanaal te vervangen. Veel werkgevers combineren het met hun eigen carrièrepagina, professionele netwerken en aanbevelingen van medewerkers. Elk kanaal heeft een eigen rol. De carrièrepagina is de plek waar kandidaten meer willen lezen over de organisatie. Netwerken en aanbevelingen leveren vaak kandidaten op die al iets van het team weten. Een gespecialiseerd platform bereikt mensen die actief zoeken naar AI- en datawerk en filteren op locatie en categorie.
+
+Houd bij waar succesvolle kandidaten vandaan komen, zodat je je inspanning kunt richten op de kanalen die voor jouw rollen het beste werken. Vraag kandidaten in het eerste gesprek hoe ze de vacature hebben gevonden, want trackinglinks vangen dat niet altijd op. Na een paar wervingsrondes ontstaat een patroon waarmee je gerichter kunt kiezen.
+
+## Een vacaturetekst die specialisten aanspreekt
+
+Specialisten lezen vacatures anders dan generalisten. Ze zoeken naar concrete aanwijzingen over het werk: welke problemen worden opgelost, met welke data, in welke fase van ontwikkeling en met welke technologie. Ze willen weten of modellen in productie draaien, wie ze onderhoudt en hoe het team is samengesteld. Een tekst vol algemene termen als "innovatief", "dynamisch" en "AI-gedreven" zegt hun weinig en roept soms argwaan op.
+
+Schrijf daarom een tekst die de dagelijkse praktijk beschrijft. Noem het probleem waaraan de nieuwe collega in de eerste maanden werkt, de data die beschikbaar is en de keuzes die nog open liggen. Wees eerlijk over beperkingen, zoals oude systemen of beperkte infrastructuur. Specialisten waarderen die eerlijkheid en reageren eerder op een vacature die laat zien dat het team weet waar het staat.
+
+## Locatie en reisafstand expliciet maken
+
+Veel AI-kandidaten zoeken op locatie of reistijd, zeker sinds hybride werken de norm is geworden. Een vacature die alleen "Nederland" of de naam van een grote stad noemt, wordt vaak gemist door kandidaten die in de buurt wonen maar op een andere plaats zoeken. Vermeld daarom het exacte adres of in elk geval de plaats en het bedrijventerrein, en beschrijf hoe het kantoor bereikbaar is.
+
+Wees ook duidelijk over het aantal kantoordagen. "Hybride" kan betekenen dat je één dag per maand komt of vier dagen per week. Kandidaten maken op basis van die informatie de afweging of de reistijd acceptabel is. Hoe duidelijker de vacature, hoe beter de kandidaten die reageren bij de rol passen.
+
+## De kosten van een vacature die te lang openstaat
+
+Een AI-vacature die maanden openstaat, kost meer dan alleen wervingsbudget. Projecten lopen vertraging op, bestaande teamleden nemen extra werk over en lopen het risico op overbelasting, en kansen in de markt blijven liggen. Bovendien geeft een vacature die lang zichtbaar blijft kandidaten het signaal dat er iets mis is met de rol of het team.
+
+Een gespecialiseerd kanaal is een manier om die doorlooptijd te verkorten, maar het werkt alleen in combinatie met een snel en duidelijk selectieproces. Kijk daarom niet alleen naar het aantal sollicitaties, maar ook naar de tijd tussen plaatsing en aanstelling en naar de redenen waarom kandidaten afhaken. Die cijfers laten zien waar het proces kan worden verbeterd.
+
+## Wat kleine werkgevers anders moeten doen
+
+Kleine bedrijven met één of twee AI-functies hebben geen recruitmentafdeling en geen grote naamsbekendheid. Voor hen is een gespecialiseerd platform vaak de meest efficiënte manier om zichtbaar te worden voor relevante kandidaten. Tegelijk moeten ze extra aandacht besteden aan het verhaal: waarom zou een specialist kiezen voor een klein team in plaats van een bekend bedrijf?
+
+Het antwoord ligt meestal in verantwoordelijkheid, invloed en directe impact. Beschrijf hoe de nieuwe collega meebeslist over de aanpak, met wie hij of zij dagelijks samenwerkt en wat er gebeurt met de resultaten. Laat de oprichter of een teamlid een korte toelichting geven. Een persoonlijke, eerlijke beschrijving maakt een kleine werkgever voor de juiste kandidaten aantrekkelijker dan een gepolijste tekst.
+
+## Belangrijkste punten
+
+- Het probleem bij AI-werving is structureel: algemene kanalen bereiken de juiste specialisten slecht.
+- Een gespecialiseerd platform bereikt actieve AI- en datazoekers die filteren op locatie en categorie.
+- Bereid het team voor op snelle reacties, consistente antwoorden en een getest selectieproces.
+- Combineer kanalen en meet waar succesvolle kandidaten vandaan komen.
+- Schrijf concreet over het werk, de data, de locatie en het aantal kantoordagen.
+- Kleine werkgevers winnen met een eerlijk verhaal over verantwoordelijkheid en impact.
+
+## Kandidaten die niet worden gekozen goed afsluiten
+
+In een kleine, gespecialiseerde markt kennen AI-professionals elkaar. Hoe je omgaat met kandidaten die je niet aanneemt, bepaalt mede je reputatie bij de volgende vacature. Geef tijdig en concreet feedback, bedank kandidaten voor hun tijd en vraag sterke kandidaten die net niet pasten of je ze mag benaderen voor toekomstige functies. Een respectvol proces levert zo een kleine pool van geïnteresseerde mensen op, wat de volgende werving aanzienlijk versnelt.
+
+## Wat je na de eerste plaatsing kunt leren
+
+De eerste vacature op een gespecialiseerd platform levert informatie op die je bij volgende rollen kunt gebruiken. Kijk welke delen van de tekst vragen opriepen, welke eisen goede kandidaten afschrikten en welke kandidaten het verst kwamen in het proces. Vergelijk het profiel van de sollicitanten met wat je verwachtte. Was het niveau hoger of lager? Kwamen kandidaten uit de regio of van verder weg? Die inzichten helpen je om de volgende tekst scherper te maken, het selectieproces aan te passen en realistischer te plannen.
+
+Bespreek de uitkomsten ook met de hiring manager en het team. Wervingservaring zit vaak alleen in het hoofd van één persoon, waardoor elke nieuwe vacature weer bij nul begint. Een korte evaluatie na elke ronde voorkomt dat.
+
+## Onboarding als onderdeel van werving
+
+Werving eindigt niet bij de handtekening. AI-professionals die in de eerste maanden geen toegang hebben tot data, geen duidelijke opdracht krijgen of niemand hebben om mee te sparren, haken sneller af. Bereid daarom de eerste weken voor: zorg dat accounts en toegang tot data klaarstaan, wijs een vast aanspreekpunt aan en kies een eerste project dat binnen een paar maanden zichtbaar resultaat kan opleveren. Een goede start bevestigt de keuze van de kandidaat en maakt hem of haar tot de beste ambassadeur voor je volgende vacature.
+
+## Snelheid als concurrentievoordeel
+
+Grote werkgevers hebben naamsbekendheid, maar kleine en middelgrote organisaties kunnen winnen op snelheid. Een proces met weinig rondes, snelle feedback en een duidelijk aanbod binnen enkele weken is voor veel AI-kandidaten aantrekkelijker dan een traject van maanden bij een bekend merk.
+
+## Een salarisindicatie opnemen
+
+AI-kandidaten reageren aantoonbaar terughoudender op vacatures zonder enige indicatie van beloning, omdat ze niet willen investeren in een proces dat financieel niet past. Een eerlijke bandbreedte trekt kandidaten aan die bij je budget passen en voorkomt teleurstelling aan het einde van het proces.
+
 ## Waar te beginnen
 
 Werf je voor een AI-, machine learning-, data science- of aanverwante rol in Nederland, dan is de snelste manier om te zien of een gespecialiseerd publiek de kwaliteit van je sollicitaties verandert: de vacature plaatsen die je al hebt - niet eerst je hele wervingsproces eromheen herontwerpen.

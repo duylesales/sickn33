@@ -133,6 +133,14 @@ The insurance data work described in this article operates within a well-defined
 
 Check exact times in the NS journey planner. For hybrid roles, Zwolle's rail position means a candidate can live in a regional city with lower housing pressure while keeping access to employers across half the country.
 
+## Skills That Stand Out in Zwolle's Data Market
+
+Employers in Zwolle's insurance and logistics sectors rarely ask for the newest model architecture. They ask whether you can work carefully with large, messy operational datasets, explain a model to a claims manager or a planner, and keep a pipeline running for years without surprises. Strong SQL, solid statistics, experience with time series and forecasting, and a working knowledge of how pricing, claims or distribution processes run day to day are the skills that move an application forward. Familiarity with model documentation and validation is a clear advantage in insurance, where models must be explainable to internal reviewers and supervisors. Communication matters as much as code: many data teams here are small, so the data scientist often presents results directly to business owners. If your CV shows that you have delivered a model that people actually used in a regulated or operational setting, it will carry more weight in Zwolle than a list of frameworks.
+
+## Questions Worth Asking a Zwolle Employer
+
+Because steady, long-term work is the strength of this market, the most useful interview questions focus on how that work is organised. Ask how many data professionals the organisation employs and whether the team is growing or stable. Ask which models are in production today, who maintains them and how often they are reviewed. In insurance, ask how model validation and governance work and how much time goes into documentation. In logistics, ask where the data comes from and how reliable it is. Ask about hybrid work and how often the team meets in Zwolle itself, since many colleagues may commute from elsewhere in Overijssel, Gelderland or Drenthe. Finally, ask about learning budgets and whether people have grown from junior to senior roles within the organisation, which tells you a lot about whether a long career here is realistic.
+
 ## Key Takeaways
 
 - Zwolle is Overijssel's capital and a major rail junction, which underpins its logistics and regional services economy.

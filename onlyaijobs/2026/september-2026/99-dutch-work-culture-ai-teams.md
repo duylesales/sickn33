@@ -1,6 +1,6 @@
 ---
 Title: "Dutch Work Culture in AI Teams: What Directness Actually Means"
-Keywords: dutch work culture tech, working in netherlands ai team, nederlandse werkcultuur, international employee netherlands, OnlyAIJobs
+Keywords: dutch work culture in ai teams, dutch work culture tech, working in netherlands ai team, nederlandse werkcultuur, international employee netherlands, OnlyAIJobs
 Buyer Stage: Onboarding / First Role
 Target Persona: B (International AI or ML engineer)
 Content Format: Career Guide

@@ -1,6 +1,6 @@
 ---
 Title: "Salarisonderhandeling voor AI-functies in Nederland: wat werkelijk onderhandelbaar is"
-Keywords: salaris onderhandelen ai nederland, data scientist salaris nederland, machine learning beloning, 30%-regeling, OnlyAIJobs
+Keywords: salarisonderhandeling ai functies nederland, salaris onderhandelen ai nederland, data scientist salaris nederland, machine learning beloning, 30%-regeling, OnlyAIJobs
 Buyer Stage: Decision / Offer Stage
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide

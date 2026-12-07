@@ -60,6 +60,77 @@ Er is geen dashboard om in te stellen en geen zelfbedieningsaccount nodig. Je st
 
 Dat is belangrijker dan het klinkt. Een laagdrempelig plaatsingsproces is geen leuke bijkomstigheid voor een recruiter die een vierde of vijfde kanaal overweegt voor een rol die al weken openstaat - het is het verschil tussen een gespecialiseerd platform daadwerkelijk uitproberen en het er nooit van laten komen.
 
+## Een titel schrijven waarop kandidaten zoeken
+
+Een gratis vacature helpt alleen als kandidaten hem vinden, en de functietitel is daarbij het belangrijkste signaal. Gebruik de termen die specialisten daadwerkelijk intypen, zoals machine learning engineer, data scientist, data engineer, MLOps engineer of AI engineer, in plaats van interne functienamen of creatieve titels. Voeg een niveau toe als dat duidelijk is, en vermijd het combineren van te veel rollen in één titel, want dan lijkt de vacature ongericht.
+
+Gebruikt je organisatie intern een Nederlandse titel, overweeg dan of een Engelse titel meer kandidaten bereikt, zeker bij internationale teams. Houd de titel kort en specifiek, en herhaal de kernbegrippen op natuurlijke wijze in de eerste alinea van de tekst. Deze eenvoudige stap heeft vaak meer effect op het aantal relevante sollicitaties dan welke andere aanpassing ook.
+
+## Snel reageren op sollicitanten
+
+Gratis plaatsen verlaagt de kosten, maar kandidaten beoordelen je organisatie nog steeds op hoe snel en respectvol je reageert. Bevestig sollicitaties direct, vertel kandidaten wanneer ze een antwoord kunnen verwachten en houd je aan die planning. Sterke AI-kandidaten hebben vaak meerdere opties, en een snelle, duidelijke reactie kan het verschil maken.
+
+Plan daarom vooraf wie de sollicitaties beoordeelt en wanneer. Een vacature die op vrijdag wordt geplaatst en pas twee weken later wordt bekeken, verliest de beste kandidaten aan werkgevers die sneller zijn. Spreek binnen het team af dat sollicitaties binnen een paar werkdagen worden beoordeeld en dat kandidaten binnen een week een eerste reactie krijgen.
+
+## Wat in een goede AI-vacature hoort
+
+Een goede AI-vacature beantwoordt de vragen die een specialist stelt voordat hij of zij solliciteert. Welk probleem gaat de nieuwe collega oplossen? Met welke data, en in welke staat is die data? Draaien modellen al in productie, of begint het team bij nul? Met wie werkt de nieuwe collega samen, en wie is de leidinggevende? Welke technologie wordt gebruikt, en waar is nog ruimte voor keuzes?
+
+Daarnaast verwachten kandidaten praktische informatie: de locatie, het aantal kantoordagen, een salarisindicatie en de stappen in het selectieproces. Vacatures zonder salarisindicatie krijgen in de AI-markt vaak minder reacties, omdat kandidaten niet willen investeren in een proces waarvan ze niet weten of het financieel past. Een eerlijke bandbreedte voorkomt teleurstelling aan beide kanten.
+
+## De eisen realistisch houden
+
+Een veelgemaakte fout is een lange lijst van eisen die samen een kandidaat beschrijven die vrijwel niet bestaat. Een ervaren data scientist met diepgaande kennis van deep learning, data-engineering, cloudarchitectuur, frontend en domeinkennis van een specifieke sector, die daarnaast vloeiend Nederlands spreekt en team wil leiden, is zeldzaam. Zulke lijsten schrikken juist goede kandidaten af, omdat zij eerlijk kijken naar wat ze niet beheersen.
+
+Maak daarom onderscheid tussen wat echt nodig is vanaf dag één en wat de nieuwe collega kan leren. Beperk de harde eisen tot drie of vier punten en noem de rest als pluspunten. Zo spreek je een bredere groep geschikte kandidaten aan zonder dat de kwaliteit daalt.
+
+## Locatie en hybride werken duidelijk vermelden
+
+Kandidaten zoeken steeds vaker op reisafstand. Vermeld daarom de plaats en bij voorkeur het adres of bedrijventerrein, zodat je vacature verschijnt bij mensen die in de buurt zoeken. Wees concreet over hybride werken: hoeveel dagen per week op kantoor, en is dat vast of flexibel? Voor kandidaten is het verschil tussen één en vier kantoordagen per week bepalend voor hoe ver ze bereid zijn te reizen.
+
+Bij een kleine organisatie of een locatie buiten een grote stad is dit extra belangrijk. Een kandidaat die tien minuten van je kantoor woont, zoekt misschien op de naam van een nabijgelegen stad. Een duidelijke locatie maakt het mogelijk dat zo'n kandidaat je vacature vindt.
+
+## Na de plaatsing: bijhouden wat werkt
+
+Ook bij een gratis plaatsing loont het om bij te houden wat de vacature oplevert. Noteer hoeveel sollicitaties er binnenkomen, hoeveel kandidaten geschikt zijn en hoeveel er doorgaan naar een gesprek. Vraag in het eerste gesprek hoe de kandidaat de vacature heeft gevonden. Die gegevens helpen bij de volgende vacature om te bepalen welke kanalen je inzet en hoe je de tekst verbetert.
+
+Blijft de respons achter, kijk dan eerst naar de titel, de locatie en de salarisindicatie voordat je concludeert dat er geen kandidaten zijn. Vaak ligt het probleem bij de vindbaarheid of de duidelijkheid van de vacature, niet bij de beschikbaarheid van talent.
+
+## Wanneer een tweede plaatsing zinvol is
+
+Een eerste gratis plaatsing is een goede manier om te ontdekken hoe een gespecialiseerd kanaal voor je organisatie werkt. Groeit het team en ontstaan er meer AI-rollen, dan wordt het de moeite waard om na te denken over een structurele aanpak: welke kanalen zet je standaard in, hoe zorg je dat vacatures snel en consistent worden gepubliceerd en hoe bouw je een herkenbare werkgeversnaam op bij AI-professionals. Gebruik de ervaringen van de eerste plaatsing als basis voor die keuzes.
+
+## Belangrijkste punten
+
+- AI-vacatures worden vaak gemist omdat algemene kanalen specialisten slecht bereiken, niet omdat de tekst slecht is.
+- Een gratis plaatsing op een gespecialiseerd platform maakt je vacature zichtbaar voor actieve AI- en datazoekers.
+- Gebruik functietitels waarop specialisten zoeken en herhaal de kernbegrippen in de eerste alinea.
+- Beschrijf het werk, de data, de locatie, het aantal kantoordagen en een salarisindicatie.
+- Houd de eisen realistisch en reageer snel en respectvol op sollicitanten.
+- Meet wat de plaatsing oplevert en gebruik die inzichten bij volgende vacatures.
+
+## De selectiestappen vooraf vastleggen
+
+Leg voordat je plaatst vast hoe het selectieproces verloopt. Hoeveel gesprekken zijn er, wie voert ze, is er een technische opdracht en hoe lang duurt het hele proces? Vermeld die stappen kort in de vacature. Kandidaten waarderen het om te weten wat ze kunnen verwachten, en het dwingt het team om vooraf na te denken over wat het in elke stap wil beoordelen. Een duidelijk proces met drie of vier stappen en een doorlooptijd van enkele weken is in de AI-markt een concurrentievoordeel ten opzichte van werkgevers die maanden nodig hebben.
+
+## De eerste alinea telt het zwaarst
+
+Veel kandidaten lezen alleen de titel en de eerste alinea voordat ze beslissen of ze verder lezen. Gebruik die alinea daarom om in een paar zinnen te vertellen wat de rol is, welk probleem de nieuwe collega oplost en wat het werk bijzonder maakt. Bewaar de algemene beschrijving van de organisatie voor later in de tekst. Een sterke opening verhoogt de kans dat de juiste kandidaten de hele vacature lezen en solliciteren.
+
+## Veelgemaakte fouten bij een eerste plaatsing
+
+Bij een eerste plaatsing op een gespecialiseerd platform zien we een paar terugkerende fouten. De eerste is een titel die intern logisch is maar die niemand zoekt, zoals "Innovation Specialist" voor een rol die in werkelijkheid machine learning engineering is. De tweede is een vacature zonder duidelijke locatie, waardoor kandidaten in de buurt hem niet vinden. De derde is een tekst die vooral over de organisatie gaat en weinig over het werk. De vierde is een proces waarin sollicitaties dagen of weken blijven liggen.
+
+Elk van deze fouten is eenvoudig te voorkomen. Kies een titel waarop specialisten zoeken, vermeld de plaats en het aantal kantoordagen, beschrijf het werk concreet en spreek vooraf af wie sollicitaties beoordeelt en wanneer. Wie die vier punten op orde heeft, haalt uit een gratis plaatsing het meeste rendement.
+
+## Tot slot
+
+Een gratis plaatsing is een laagdrempelige manier om te testen of een gespecialiseerd kanaal werkt voor jouw organisatie. Het kost weinig, maar het rendement hangt af van een vindbare titel, een duidelijke locatie, een concrete tekst en een snel proces. Wie die basis op orde heeft, bereikt de AI- en dataprofessionals die actief zoeken.
+
+## Een korte checklist voor publicatie
+
+Controleer voor publicatie vier punten: een titel waarop specialisten zoeken, een duidelijke plaats en het aantal kantoordagen, een concrete beschrijving van het werk en een afgesproken reactietermijn voor sollicitanten.
+
 ## Waar te beginnen
 
 Als je op dit moment werft voor een AI-, Machine Learning-, Data Science- of aanverwante rol, is de snelste manier om te zien of een gespecialiseerd publiek verschil maakt in de kwaliteit van sollicitaties: de vacature die je al hebt gewoon plaatsen - niet eerst je hele wervingsproces eromheen herontwerpen.

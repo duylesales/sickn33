@@ -35,6 +35,59 @@ De meeste AI-vacatureteksten zijn, bewust of niet, geoptimaliseerd om zo veel mo
 
 Generieke taal over "passie voor innovatie" of "dynamische omgeving" filtert niets - elk bedrijf gebruikt het, dus het draagt geen informatie waar een kandidaat naar kan handelen. Ruimte die daaraan opgaat, is ruimte die niet gaat naar de specifieke details die de juiste kandidaat zouden helpen zichzelf in de vacature te herkennen.
 
+## Het probleem beschrijven in plaats van de persoon
+
+Veel vacatureteksten beginnen met een beschrijving van de ideale kandidaat. Effectiever is het om te beginnen met het probleem dat de nieuwe collega gaat oplossen. Wat moet er over zes maanden of een jaar anders zijn? Welke beslissingen worden dan met data of modellen genomen die nu nog op gevoel worden genomen? Een concreet probleem trekt kandidaten aan die zich herkennen in het werk, en schrikt kandidaten af die iets heel anders zoeken. Dat is precies de filterende werking die je wilt.
+
+Beschrijf ook de context: welke data er beschikbaar is, in welke staat, welke systemen al bestaan en met wie de nieuwe collega samenwerkt. Hoe concreter die beschrijving, hoe beter een kandidaat zelf kan inschatten of hij of zij past.
+
+## Harde eisen beperken
+
+Een filterende vacature heeft weinig harde eisen, maar die zijn wel scherp. Kies de drie of vier vaardigheden die echt nodig zijn vanaf dag één, en beschrijf ze zo concreet mogelijk. "Ervaring met het in productie brengen van modellen" filtert beter dan "kennis van machine learning". Zet andere wensen als pluspunten, zodat goede kandidaten niet afhaken omdat ze één onderdeel van een lange lijst missen.
+
+Vermijd ook eisen die weinig zeggen, zoals een vast aantal jaren ervaring of een lijst van tien tools. Die eisen houden soms sterke kandidaten tegen en laten zwakke kandidaten door die toevallig de juiste woorden in hun cv hebben.
+
+## Eerlijk zijn over de minder aantrekkelijke kanten
+
+Een vacature die alleen de mooie kanten beschrijft, trekt kandidaten aan die later teleurgesteld raken. Benoem daarom ook de uitdagingen: data die nog moet worden opgeschoond, oude systemen, beperkte rekenkracht of een organisatie die nog moet wennen aan datagedreven werken. Kandidaten die dat lezen en toch solliciteren, weten waar ze aan beginnen. Dat verkleint de kans op een verkeerde aanname en vergroot de kans dat de nieuwe collega blijft.
+
+## Praktische informatie die niet mag ontbreken
+
+Een goede AI-vacature bevat ook praktische informatie: de locatie, het aantal kantoordagen, een salarisindicatie, het type contract en de stappen in het selectieproces. Die informatie helpt kandidaten om vooraf te bepalen of de rol in hun leven past. Kandidaten die na een paar gesprekken ontdekken dat het salaris of de reistijd niet past, kosten beide partijen tijd. Duidelijke informatie vooraf filtert die situaties eruit.
+
+## Het selectieproces aankondigen
+
+Beschrijf kort hoe het selectieproces verloopt: hoeveel gesprekken, of er een opdracht is, wie de gesprekken voert en hoe lang het proces ongeveer duurt. Dat geeft kandidaten vertrouwen en laat zien dat de organisatie goed is voorbereid. Een opdracht die in de vacature wordt aangekondigd, schrikt bovendien kandidaten af die er geen tijd in willen steken, wat ook een vorm van filteren is.
+
+## Taal en toon
+
+Schrijf de vacature in de taal van het team. Werkt het team in het Engels, schrijf dan in het Engels en vermeld of Nederlands nodig is. Gebruik een toon die past bij de organisatie: een startup mag informeel schrijven, een overheidsorganisatie kiest eerder voor een zakelijke toon. Vermijd in beide gevallen holle termen als "rockstar", "ninja" of "dynamisch team". Die zeggen niets over het werk en worden door ervaren kandidaten eerder als waarschuwing gelezen.
+
+## De vacature testen bij het team
+
+Laat de vacature voor publicatie lezen door iemand die het werk al doet. Herkent hij of zij het werk in de tekst? Zou hij of zij zelf solliciteren? Welke vragen roept de tekst op? Die test kost weinig tijd en voorkomt dat een vacature een beeld schetst dat niet klopt. Bovendien bereidt het het team voor op gesprekken met kandidaten, omdat iedereen weet wat er is beloofd.
+
+## Belangrijkste punten
+
+- Een goede AI-vacature trekt niet alleen aan, maar filtert ook actief.
+- Begin met het probleem dat de nieuwe collega oplost, niet met de ideale kandidaat.
+- Beperk harde eisen tot drie of vier concrete vaardigheden en zet de rest als pluspunten.
+- Wees eerlijk over uitdagingen; dat voorkomt verkeerde aannames.
+- Vermeld locatie, kantoordagen, salarisindicatie en de stappen in het selectieproces.
+- Laat de tekst testen door iemand die het werk al doet.
+
+## Meten of de vacature filtert
+
+Een filterende vacature levert misschien minder sollicitaties op, maar wel betere. Meet daarom niet alleen het aantal reacties, maar ook hoeveel kandidaten door de eerste selectie komen, hoeveel een gesprek krijgen en hoeveel een aanbod ontvangen. Vergelijk die cijfers met eerdere vacatures. Als het aandeel geschikte kandidaten stijgt, werkt de vacature, ook als het totale aantal sollicitaties daalt. Vraag kandidaten in gesprekken ook wat hen aansprak in de tekst en wat onduidelijk was. Die feedback helpt bij de volgende vacature.
+
+## Een vacature hergebruiken met verstand
+
+Wie meerdere vergelijkbare rollen werft, is geneigd een vacature te kopiëren. Dat kan, maar pas de tekst wel aan op het specifieke probleem, het team en de fase van de organisatie. Een vacature die precies past bij de eerste rol, past vaak minder goed bij de tweede, omdat het team inmiddels anders is samengesteld.
+
+## Een vacature als begin van een gesprek
+
+Zie de vacature niet als een eindproduct, maar als het begin van een gesprek met kandidaten. Een goede tekst roept de juiste vragen op en geeft kandidaten genoeg informatie om een eerlijke keuze te maken. Wat in de tekst niet past, kan in het eerste gesprek worden besproken. Zo werkt de vacature samen met het selectieproces in plaats van alles in één tekst te willen zeggen.
+
 ## Waar te beginnen
 
 Herschrijf je volgende AI-vacature rond één specifiek, actueel probleem waaraan de aanstelling in de eerste maand zou werken, en scheid echte eisen expliciet van wensen. Minder, beter passende sollicitaties besparen meer tijd dan een grotere ongefilterde pool ooit zal doen.

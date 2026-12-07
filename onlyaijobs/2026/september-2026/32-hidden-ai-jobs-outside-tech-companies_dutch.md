@@ -31,6 +31,63 @@ Een tech-bedrijf heeft vaak een employer brand-team dat weet hoe je een AI-vacat
 
 Modellen bij dit soort bedrijven draaien vaak al jaren in productie, met echte operationele gevolgen als ze fout gaan - een fraudedetectiemodel dat te streng is, kost een verzekeraar directe klantirritatie; een voorraadmodel dat misrekent, kost een groothandel geld op de vloer. Die druk maakt het werk in de praktijk vaak volwassener en beter onderbouwd dan een vergelijkbaar experiment bij een startup dat nog nooit echte gebruikers heeft gezien.
 
+## Vragen die je een traditioneel bedrijf stelt over zijn datawerk
+
+Wanneer je solliciteert op een modelleer- of datafunctie bij een bedrijf dat zichzelf niet als technologiebedrijf ziet, stel dan vragen die laten zien hoe volwassen en gewaardeerd het werk is. Vraag hoeveel mensen met data en modellen werken en waar zij in de organisatie zitten. Vraag welke beslissingen vandaag met modellen worden genomen en wie daar eigenaar van is. Vraag hoe modellen in productie worden gebracht en onderhouden, en of er ondersteuning is vanuit IT of een dataplatformteam. Vraag hoe het bedrijf zijn data- en AI-capaciteiten de komende jaren wil ontwikkelen.
+
+De antwoorden helpen je te beoordelen of je een pionier wordt die alles vanaf nul opbouwt, lid van een bestaand team, of iets daartussenin, en of het bedrijf bereid is te investeren in het werk dat je zou doen.
+
+## Sectoren waar verborgen AI-werk veel voorkomt
+
+Verborgen AI-werk komt in veel sectoren voor. In de maakindustrie gaat het om kwaliteitscontrole, voorspellend onderhoud en procesoptimalisatie. In de landbouw en voedingsindustrie om oogstvoorspellingen, kwaliteitsmetingen en logistiek. In de energiesector om netplanning, vraagvoorspelling en onderhoud. Bij verzekeraars om risicomodellen, fraudedetectie en claimafhandeling. Bij woningcorporaties en gemeenten om onderhoudsplanning en dienstverlening. In de bouw en infrastructuur om assetmanagement en planning.
+
+In al deze sectoren is data-analyse en modellering belangrijk, maar het woord "AI" komt zelden in vacatures voor. Wie die sectoren kent, ziet een veel grotere arbeidsmarkt dan wie alleen naar techbedrijven kijkt.
+
+## Zoektermen die verborgen vacatures blootleggen
+
+Om verborgen AI-vacatures te vinden, moet je zoeken op de termen die traditionele bedrijven gebruiken. Denk aan analist, data-analist, business analist, procesanalist, assetmanager, planner, risicoanalist, actuaris, onderzoeker, adviseur data en kwaliteitsanalist. Combineer die titels met termen als voorspellen, modelleren, optimaliseren, statistiek of Python. Lees de vacatures op inhoud: gaat het om het bouwen van modellen, het analyseren van grote hoeveelheden data of het ondersteunen van beslissingen met data? Dan is het in feite AI- of datawerk, ongeacht de titel.
+
+## Waarom traditionele bedrijven aantrekkelijke werkgevers kunnen zijn
+
+Traditionele bedrijven bieden voordelen die techbedrijven niet altijd hebben. Het werk is vaak direct verbonden met fysieke processen en zichtbare resultaten. Er is vaak minder concurrentie om functies, omdat veel kandidaten deze bedrijven over het hoofd zien. Arbeidsvoorwaarden zijn regelmatig goed, met cao's, pensioenregelingen en stabiele werkgelegenheid. En omdat datawerk in deze bedrijven nog in opbouw is, krijg je vaak snel verantwoordelijkheid en invloed.
+
+De keerzijde is dat de technische infrastructuur soms minder modern is en dat je meer moet uitleggen over wat data kan betekenen. Wie dat als uitdaging ziet, vindt in traditionele bedrijven een plek waar zijn of haar werk echt verschil maakt.
+
+## Domeinkennis als troef
+
+In traditionele sectoren is domeinkennis vaak net zo belangrijk als technische vaardigheid. Een data scientist die begrijpt hoe een productielijn werkt, hoe een verzekeringspolis is opgebouwd of hoe een elektriciteitsnet wordt beheerd, kan veel sneller waarde toevoegen dan iemand die alleen technisch sterk is. Investeer daarom in het leren kennen van de sector. Lees vakbladen, praat met mensen die het werk uitvoeren en vraag of je mee kunt lopen. Die kennis maakt je niet alleen beter in je huidige rol, maar ook waardevol voor andere werkgevers in dezelfde sector.
+
+## Een verborgen vacature in de regio vinden
+
+Veel traditionele bedrijven werven regionaal en adverteren niet op de grote landelijke vacaturesites. Ze plaatsen vacatures op hun eigen website, in regionale media of via lokale netwerken. Maak daarom een lijst van bedrijven in je regio in de sectoren die je interesseren, en bezoek regelmatig hun websites. Gebruik ook vacaturesites die op locatie en categorie zoeken, zodat je vacatures in de buurt vindt die niet het woord "AI" bevatten maar wel data-intensief werk beschrijven.
+
+## Belangrijkste punten
+
+- Veel AI- en datawerk zit bij traditionele bedrijven die het woord "AI" niet in hun vacatures gebruiken.
+- Maakindustrie, landbouw, energie, verzekeringen, bouw en overheid hebben veel verborgen datawerk.
+- Zoek op titels als analist, assetmanager, planner en actuaris, en lees vacatures op inhoud.
+- Vraag hoe volwassen het datawerk is, wie eigenaar is en hoe het bedrijf wil investeren.
+- Traditionele bedrijven bieden zichtbare impact, minder concurrentie en snel verantwoordelijkheid.
+- Domeinkennis is in deze sectoren een grote troef.
+
+## Je cv aanpassen voor een traditioneel bedrijf
+
+Een cv dat goed werkt bij een techbedrijf, overtuigt niet altijd bij een traditioneel bedrijf. Recruiters en managers in traditionele sectoren zijn minder bekend met technische termen en willen vooral weten wat je werk heeft opgeleverd. Beschrijf je ervaring daarom in termen van resultaten: kosten verlaagd, processen verbeterd, betere planningen, minder fouten. Noem de technieken die je gebruikte, maar zet de impact voorop.
+
+Laat ook zien dat je interesse hebt in de sector. Een korte zin over waarom je in de maakindustrie, de energiesector of de zorg wilt werken, maakt duidelijk dat je niet alleen een technische uitdaging zoekt, maar ook betrokken bent bij het werk van het bedrijf. Dat maakt een groot verschil voor werkgevers die vrezen dat dataprofessionals na korte tijd naar een techbedrijf vertrekken.
+
+## Doorgroeien bij een traditioneel bedrijf
+
+Bij een traditioneel bedrijf waar datawerk nog in opbouw is, zijn de doorgroeimogelijkheden vaak anders dan bij een techbedrijf. Er is misschien geen uitgebreide technische carrièreladder, maar wel ruimte om een team op te bouwen, een datastrategie mee te bepalen of een leidinggevende rol te krijgen. Wie de eerste dataprofessional in een organisatie is en laat zien wat data kan opleveren, groeit vaak mee met de ambities van het bedrijf. Vraag in gesprekken hoe het bedrijf de rol over een paar jaar ziet en welke ruimte er is om die rol zelf vorm te geven.
+
+## Een netwerk buiten de techwereld opbouwen
+
+Wie verborgen AI-werk zoekt, heeft baat bij een netwerk buiten de gebruikelijke techmeetups. Bezoek branchebijeenkomsten in de sector die je interesseert, zoals evenementen over maakindustrie, energie, logistiek of zorg. Daar ontmoet je mensen die zelf met datavraagstukken worstelen en soms nog niet weten dat ze een dataprofessional nodig hebben. Een gesprek op zo'n bijeenkomst kan leiden tot een functie die nooit op een vacaturesite verschijnt. Bovendien leer je de taal van de sector, wat je later helpt om je werk uit te leggen aan collega's zonder technische achtergrond.
+
+## Een korte checklist voor je zoektocht
+
+Kies twee of drie sectoren, maak een lijst van regionale bedrijven, zoek op titels als analist en assetmanager, lees vacatures op inhoud en bezoek branchebijeenkomsten om de mensen achter het werk te leren kennen.
+
 ## Waar te beginnen
 
 Zoek niet alleen naar bedrijven die zichzelf als "tech" presenteren. Filter op categorie in plaats van op sector of bedrijfsnaam, en lees vacatureteksten van traditionele sectoren met evenveel aandacht als die van een scale-up - het interessantste modelwerk zit soms bij het bedrijf waarvan je het nooit had verwacht.

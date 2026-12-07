@@ -150,6 +150,14 @@ Three design decisions make OnlyAIJobs suited to how Utrecht-based engineers act
 
 **Only AI, machine learning, data, research and governance roles are listed**, which matters disproportionately in a city where the interesting work is often filed under analyst, researcher or advisor titles inside large institutions.
 
+## Skills Utrecht's Institutional Employers Value
+
+Many of Utrecht's data roles sit inside large institutions: public bodies, health organisations, financial and insurance companies, and organisations that serve the whole country from a central location. These employers value a specific mix of skills. Technical foundations such as SQL, Python, statistics and data engineering are expected, but so is the ability to work within governance frameworks: documenting models, assessing privacy impacts, explaining choices to legal and policy colleagues and handling sensitive personal data responsibly. Experience with the GDPR, algorithm registers or model risk management is a strong advantage. Because institutions often have long decision cycles, employers also look for patience and stakeholder skills, such as building support for a data product across departments. Candidates who can show that they delivered a useful data product in a complex organisation, not just a technically impressive prototype, tend to stand out in Utrecht.
+
+## Questions Worth Asking a Utrecht Employer
+
+Institutional roles can look similar on paper but differ greatly in practice, so ask concrete questions. Ask how data and AI decisions are governed and who signs off on putting a model into use. Ask whether the organisation publishes its algorithms in a register or follows specific guidelines for responsible AI, and how much of your time will go into documentation and assessments. Ask how the data team is positioned: as a central department, embedded in business units or as part of IT, since this affects your influence and daily work. Ask about hybrid working and how often the team meets at the office near Utrecht Centraal. Finally, ask what tools and infrastructure are available, because some institutions have modern cloud platforms while others are still migrating from older systems, which changes what you will spend your time on.
+
 ## Key Takeaways
 
 - Utrecht's advantage is reachability: Utrecht Centraal puts Amsterdam, Rotterdam, The Hague, Arnhem, Den Bosch and Eindhoven within roughly an hour.

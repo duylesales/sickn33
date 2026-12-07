@@ -130,6 +130,14 @@ Leiden sits between Amsterdam and The Hague on the main rail line, with quick co
 
 Beyond "data scientist", search for *bioinformatician*, *computational biologist*, *biostatistician*, *clinical data manager*, *statistical programmer*, *research data steward*, *cheminformatician* and *machine learning scientist (drug discovery)*. Research positions at the university and LUMC also appear as *PhD candidate*, *postdoc* and *research software engineer*, often published first on institutional career pages and AcademicTransfer.
 
+## Working Alongside Wet-Lab Scientists Day to Day
+
+Much of the data work in Leiden's life sciences cluster happens in close collaboration with biologists, chemists and clinicians who generate the data in laboratories or clinical settings. This shapes daily routines. Data scientists attend project meetings where experimental designs are discussed, help decide how many samples are needed, and flag measurement issues before they become analysis problems. They learn the vocabulary of assays, sequencing runs and clinical endpoints, and they often explain statistical concepts to colleagues with deep domain knowledge but less experience with machine learning. Patience and humility help: scientists know their data intimately, and the best results come when data professionals treat that knowledge as an asset rather than an obstacle. Engineers who enjoy learning biology and who can translate between disciplines tend to thrive and become trusted partners in research programmes.
+
+## Reproducibility as a Daily Discipline
+
+In regulated and research-driven environments, reproducibility is not optional. Analyses supporting research publications, regulatory submissions or clinical decisions must be traceable from raw data to final result. In practice, this means version-controlled code, documented data processing steps, controlled computing environments and clear records of which data versions were used. Many organisations in the cluster adopt practices such as workflow managers, containerised environments and structured metadata, in line with the FAIR principles that Leiden has helped to promote. For job seekers, showing experience with these practices is a strong signal. During interviews, describe how you ensured that an analysis could be repeated months later by someone else, and how you documented decisions. This discipline is one reason why experience in Leiden's life sciences sector is valued by employers across Europe.
+
 ## Key Takeaways
 
 - Leiden University (1575), LIACS, LUMC and the Leiden Bio Science Park form one of the Netherlands' most established life sciences ecosystems.

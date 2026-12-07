@@ -1,6 +1,5 @@
 ---
 Title: "Data Retention Periods for Dutch SaaS: What to Keep and What to Delete"
-Description: "Define and automate data retention periods for Dutch SaaS: GDPR storage limitation, 7-year Dutch tax rules, Supabase Cron deletion jobs, backups, and B2B contracts."
 Keywords: bewaartermijnen saas, data retention netherlands, fiscale bewaarplicht 7 jaar, gdpr retention policy app, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: SaaS Founder Scale-Up
@@ -18,7 +17,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-30",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/data-retention-periods-for-dutch-saas-what-to-keep-and-what-to-delete/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/data-retention-periods-for-dutch-saas" },
   "citation": [
     { "@type": "CreativeWork", "name": "GDPR Article 5: Principles", "url": "https://gdpr-info.eu/art-5-gdpr/" },
     { "@type": "CreativeWork", "name": "GDPR Article 17: Right to erasure", "url": "https://gdpr-info.eu/art-17-gdpr/" },
@@ -70,7 +69,7 @@ For data you process on behalf of business customers, the processing agreement u
 5. Log what was deleted, without keeping the deleted content
 6. Test retention jobs on staging first
 
-Our [GDPR checklist for Dutch SaaS founders](https://launchstudio.eu/en/gdpr-checklist-for-saas-founders-in-the-netherlands/) covers the compliance baseline, and our [GDPR deletion guide](https://launchstudio.eu/en/how-do-i-delete-a-users-data-in-supabase-for-a-gdpr-request/) covers deletion mechanics.
+Our guide on [scheduled jobs and reminders in Supabase](https://launchstudio.eu/en/blog/how-do-i-send-automatic-reminders-from-a-supabase-app) explains the scheduling side, and our [GDPR deletion guide](https://launchstudio.eu/en/blog/how-do-i-delete-a-users-data-in-supabase-for-gdpr) covers deletion mechanics.
 
 ## Document It
 
@@ -176,9 +175,9 @@ LaunchStudio defined retention with Robin and his lawyer: inactive candidate acc
 > *"I kept everything because deleting felt risky. Keeping everything was the actual risk."*
 > - **Robin Geerts, Founder, Horecabaan (Eindhoven)**
 
-**Cost & Timeline:** €1,900 [retention policy implementation, warning emails, scheduled deletion of records and files, logging and documentation updates] - completed in 6 business days.
+**Cost & Timeline:** €1,900 (retention policy implementation, warning emails, scheduled deletion of records and files, logging and documentation updates) - completed in 6 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### How long must I keep invoices in the Netherlands?
 

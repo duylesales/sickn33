@@ -1,6 +1,6 @@
 ---
 Title: "Data engineering versus data science in Nederland: waarom de vacature zelden vertelt waarop je solliciteert"
-Keywords: data engineer vacature, data scientist vacature, data engineering versus data science, ai carriere nederland, OnlyAIJobs
+Keywords: data engineering versus data science nederland, data engineer vacature, data scientist vacature, data engineering versus data science, ai carriere nederland, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Ervaren AI/ML-engineer)
 Content Format: Career Guide
@@ -34,6 +34,52 @@ Bij een grote, volwassen organisatie zijn dit meestal aparte rollen met aparte t
 ## Waarom dit meer uitmaakt bij kleinere Nederlandse bedrijven
 
 Een kandidaat die modellen wil bouwen en in plaats daarvan het grootste deel van een eerste jaar kapotte pijplijnen repareert, zal ongelukkig zijn ongeacht hoe de aanbiedingsbrief was geformuleerd. De oplossing is niet kleinere bedrijven vermijden - het is direct vragen, vóór acceptatie, welk percentage van de rol vandaag pijplijnwerk is versus modelleerwerk, en hoe dat naar verwachting verschuift naarmate het team groeit.
+
+## Welke vaardigheden elke discipline vraagt
+
+Een data engineer bouwt en onderhoudt de infrastructuur waarmee data wordt verzameld, opgeslagen, getransformeerd en beschikbaar gemaakt. Kernvaardigheden zijn SQL, Python of een andere programmeertaal, kennis van databases en datawarehouses, ervaring met orkestratietools en cloudplatforms, en begrip van datakwaliteit, versiebeheer en testen. Een goede data engineer denkt in systemen: wat gebeurt er als een bron verandert, hoe herstel je een fout en hoe zorg je dat anderen op de data kunnen vertrouwen?
+
+Een data scientist gebruikt die data om vragen te beantwoorden en modellen te bouwen. Kernvaardigheden zijn statistiek, machine learning, experimentontwerp, het formuleren van hypotheses en het helder communiceren van resultaten. Een goede data scientist denkt in vragen en onzekerheid: wat willen we weten, wat zegt de data wel en niet, en hoe zeker zijn we van de conclusie? In de praktijk overlappen de twee disciplines, maar het zwaartepunt verschilt duidelijk.
+
+## Vragen die je stelt bij een samengevoegde rol
+
+Kom je een vacature tegen die beide disciplines combineert, stel dan een paar vragen om te begrijpen wat de rol werkelijk inhoudt. Vraag hoeveel procent van de tijd naar het bouwen en onderhouden van pijplijnen gaat en hoeveel naar analyse en modellering. Vraag of er al een dataplatform is of dat je dat moet opzetten. Vraag wie je collega's zijn en of er iemand is die de andere discipline beheerst. Vraag ten slotte hoe succes in de rol wordt gemeten: aan betrouwbare data, aan modellen in productie of aan inzichten voor het management.
+
+De antwoorden laten zien of het om een data engineering-rol met een beetje analyse gaat, een data science-rol met veel opschoonwerk of een echte combinatie. Alle drie kunnen waardevol zijn, maar ze passen bij verschillende mensen en loopbanen.
+
+## Overstappen tussen de disciplines
+
+Veel professionals stappen in de loop van hun loopbaan over van de ene discipline naar de andere. Data scientists die merken dat ze meer plezier halen uit het bouwen van betrouwbare systemen, gaan richting data engineering of MLOps. Data engineers die nieuwsgierig zijn naar de vragen achter de data, ontwikkelen zich richting analyse en modellering. Zo'n overstap is goed mogelijk, omdat de basis van programmeren, SQL en datakennis gedeeld is.
+
+Wie wil overstappen, kan beginnen met projecten binnen de huidige rol die raken aan de andere discipline. Een data scientist kan bijvoorbeeld een pijplijn voor een eigen model productierijp maken, en een data engineer kan een eenvoudige analyse uitvoeren op data die hij of zij al beheert. Die ervaring maakt de overstap in een sollicitatie geloofwaardig.
+
+## Beloning en vraag op de Nederlandse markt
+
+In de Nederlandse markt is de vraag naar beide disciplines groot, maar de dynamiek verschilt. Organisaties die beginnen met data hebben vaak eerst data engineers nodig om de basis op orde te krijgen, terwijl organisaties met een volwassen platform meer data scientists aannemen. Beloning hangt meer af van ervaring, sector en verantwoordelijkheid dan van de discipline zelf. Kijk bij een aanbod daarom naar het volledige pakket en naar de ontwikkelmogelijkheden, in plaats van aan te nemen dat de ene discipline structureel beter betaalt dan de andere.
+
+## Belangrijkste punten
+
+- Data engineering en data science verschillen in zwaartepunt: systemen en betrouwbaarheid tegenover vragen en onzekerheid.
+- Kleinere Nederlandse bedrijven voegen de rollen vaak samen; vraag hoe de tijd werkelijk wordt verdeeld.
+- Vraag naar het bestaande dataplatform, de collega's en hoe succes wordt gemeten.
+- Overstappen tussen de disciplines is goed mogelijk dankzij een gedeelde basis.
+- Bouw een vaardighedenset die waarde heeft ongeacht hoe de rol is verdeeld.
+
+## Hoe je je cv afstemt op de discipline
+
+Omdat werkgevers de termen data engineer en data scientist verschillend gebruiken, loont het om je cv per sollicitatie af te stemmen. Solliciteer je op een rol met het zwaartepunt bij data engineering, zet dan je ervaring met pijplijnen, datamodellering, kwaliteit en betrouwbaarheid vooraan. Gaat het om een rol met het zwaartepunt bij data science, benadruk dan je analyses, modellen en de beslissingen die daaruit voortkwamen. Gebruik in beide gevallen concrete voorbeelden: welke data, welk probleem, welk resultaat. Zo herkent een werkgever snel of je profiel past, ook als de titel van de vacature verwarrend is.
+
+## Tot slot
+
+Het verschil tussen data engineering en data science is in Nederland minder een kwestie van titels dan van zwaartepunten. Wie dat onderscheid begrijpt, kan vacatures beter lezen en bewuster kiezen.
+
+## Een korte checklist bij een samengevoegde vacature
+
+Vraag hoe de tijd wordt verdeeld tussen pijplijnen en analyse, of er al een dataplatform bestaat, welke collega's de andere discipline beheersen en hoe succes in de rol wordt gemeten. Leg de antwoorden naast je eigen voorkeuren voordat je beslist, want een rol die op papier beide disciplines belooft, kan in de praktijk sterk naar een van de twee kanten neigen.
+
+## Tot slot over de keuze
+
+Kies niet op titel, maar op het werk dat je energie geeft: systemen bouwen die anderen vertrouwen, of vragen beantwoorden die beslissingen sturen.
 
 ## Waar te beginnen
 

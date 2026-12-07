@@ -1,6 +1,6 @@
 ---
 Title: "Data Engineering vs. Data Science in the Netherlands: Why the Job Ad Rarely Tells You Which One You're Applying For"
-Keywords: data engineer vacature, data scientist vacature, data engineering vs data science, ai career netherlands, OnlyAIJobs
+Keywords: data engineering vs data science netherlands, data engineer vacature, data scientist vacature, data engineering vs data science, ai career netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Career Planning
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide

@@ -35,6 +35,63 @@ Een generalistische recruiter die screent voor een backendrol kan redelijkerwijs
 
 Een technisch teamlid vroeg bij de screening betrekken, ook kort, vangt mismatches die een trefwoordronde mist. Kandidaten vragen de afwegingen van een eerder project door te lopen - niet alleen de eindmetriek - brengt het oordeel naar boven dat een cv niet kan tonen. En plaatsen via een kanaal waar de sollicitantenpool zichzelf al heeft geselecteerd op oprechte AI/ML/Data-interesse, vermindert het volume duidelijk slecht passende sollicitaties voordat de screening überhaupt begint.
 
+## Wat een recruiter wel kan beoordelen
+
+Een generalistische recruiter hoeft geen technisch expert te zijn om een nuttige rol te spelen in AI-werving. Er is veel wat een recruiter goed kan beoordelen: motivatie, communicatie, de mate waarin een kandidaat zijn of haar werk helder kan uitleggen, praktische zaken als beschikbaarheid, salarisverwachting en reisafstand, en de vraag of de kandidaat past bij de cultuur van het team. Dat zijn belangrijke onderdelen van een selectieproces.
+
+Waar het misgaat, is wanneer een recruiter op basis van trefwoorden technische geschiktheid probeert te beoordelen. Dan vallen sterke kandidaten af omdat ze andere woorden gebruiken, en komen zwakke kandidaten door omdat ze de juiste termen in hun cv hebben gezet. De oplossing is een duidelijke taakverdeling: de recruiter beoordeelt wat hij of zij goed kan beoordelen, en technische geschiktheid wordt beoordeeld door iemand met de juiste kennis.
+
+## Gerichte vragen die geen technische kennis vereisen
+
+Een recruiter kan een paar vragen stellen die veel zeggen over een AI-kandidaat, zonder dat technische kennis nodig is. Vraag de kandidaat een project te beschrijven: welk probleem, welke data, wat was het resultaat en wie gebruikte het? Vraag wat er misging en hoe dat werd opgelost. Vraag hoe de kandidaat zijn of haar werk uitlegde aan collega's zonder technische achtergrond. De antwoorden laten zien of iemand een probleem van begin tot eind heeft aangepakt, of vooral heeft meegewerkt aan losse onderdelen.
+
+Let daarbij niet op de technische termen, maar op de helderheid en concreetheid van het verhaal. Een kandidaat die concreet kan vertellen wat hij of zij deed en wat het opleverde, is meestal sterker dan een kandidaat die veel termen gebruikt maar weinig concreet wordt.
+
+## Samenwerking tussen recruiter en hiring manager
+
+Een goede samenwerking tussen recruiter en hiring manager is de basis van succesvolle AI-werving. Spreek aan het begin samen af wat de rol inhoudt, welke drie of vier vaardigheden het belangrijkst zijn en hoe die worden beoordeeld. Laat de hiring manager uitleggen welke ervaring echt nodig is en welke termen in cv's vaak verschillend worden gebruikt. Bespreek na de eerste kandidaten of de selectie werkt, en stel bij waar nodig.
+
+Een recruiter die de rol begrijpt, kan kandidaten beter informeren en enthousiasmeren. Een hiring manager die de recruiter vertrouwt, hoeft niet elk cv zelf te lezen. Die samenwerking bespaart tijd en levert betere kandidaten op.
+
+## De rol van gespecialiseerde kanalen
+
+Gespecialiseerde vacaturesites voor AI- en datarollen bereiken kandidaten die actief zoeken in deze categorie. Dat helpt een generalistische recruiter, omdat de instroom al relevanter is. Kandidaten op zo'n platform hebben zichzelf al geselecteerd op het type werk, waardoor de recruiter minder tijd kwijt is aan het filteren van ongeschikte sollicitaties en zich kan richten op het beoordelen van motivatie en praktische zaken.
+
+## Leren van eerdere wervingsrondes
+
+Recruiters die regelmatig AI-rollen werven, bouwen kennis op. Leg vast welke kandidaten succesvol waren, welke termen in hun cv's voorkwamen en welke signalen achteraf belangrijk bleken. Vraag hiring managers na elke aanname wat goed ging en wat beter kon. Die ervaring maakt het screenen bij elke nieuwe ronde beter, en verkleint de afhankelijkheid van trefwoorden.
+
+## Kandidaten goed informeren
+
+AI-kandidaten stellen vaak technische vragen over de rol, zoals welke data beschikbaar is, hoe modellen in productie gaan en welke tools het team gebruikt. Een recruiter die daar geen antwoord op heeft, kan het gesprek beter doorverwijzen dan te gissen. Zorg dat de recruiter een korte beschrijving heeft van het team, de technologie en de problemen, opgesteld door de hiring manager. Dat voorkomt verkeerde verwachtingen en laat zien dat de organisatie goed is voorbereid.
+
+## Belangrijkste punten
+
+- Trefwoordscreening faalt bij AI-rollen omdat termen en titels inconsistent worden gebruikt.
+- Een recruiter kan motivatie, communicatie en praktische zaken goed beoordelen; technische geschiktheid hoort bij een specialist.
+- Concrete vragen over een project zeggen meer dan het tellen van termen.
+- Een duidelijke afstemming tussen recruiter en hiring manager is de basis.
+- Gespecialiseerde kanalen leveren relevantere instroom op.
+- Een herbruikbare screeningsrubriek met technische inbreng verbetert elke volgende werving.
+
+## Een concreet voorbeeld van een screeningsrubriek
+
+Een eenvoudige rubriek voor een machine learning-rol kan bestaan uit vier vragen die de recruiter na het eerste gesprek invult. Heeft de kandidaat een project van begin tot eind beschreven, inclusief data, aanpak en resultaat? Kon de kandidaat uitleggen wat er misging en hoe dat werd opgelost? Heeft het werk van de kandidaat aantoonbaar een beslissing of product beïnvloed? Kon de kandidaat zijn of haar werk uitleggen zonder jargon? Elke vraag krijgt een eenvoudige score, met een korte toelichting.
+
+De hiring manager stelt de rubriek eenmalig op samen met de recruiter en past hem aan na de eerste ronde. Kandidaten die op deze vragen goed scoren, gaan door naar een technisch gesprek. Zo blijft de recruiter binnen zijn of haar expertise, en krijgt de technische collega kandidaten die al een eerste, inhoudelijke selectie hebben doorlopen.
+
+## Valkuilen bij het betrekken van een technische collega
+
+Een technische collega betrekken is waardevol, maar kost tijd. Plan die tijd vooraf in, anders blijven kandidaten wachten. Spreek af hoe snel feedback wordt gegeven, en zorg dat de collega weet wat de recruiter al heeft beoordeeld, zodat vragen niet dubbel worden gesteld.
+
+## Een korte checklist voor recruiters
+
+Laat de hiring manager de drie of vier kernvaardigheden vastleggen, gebruik concrete projectvragen in plaats van trefwoorden, scoor kandidaten met een eenvoudige rubriek, betrek een technische collega voor de inhoudelijke toets en evalueer na elke ronde wat werkte. Met die vijf stappen wordt een generalistische recruiter een sterke schakel in AI-werving.
+
+## Investeren in kennis van de recruiter
+
+Een korte introductie in AI-rollen, gegeven door een technische collega, helpt een recruiter om vacatures beter te begrijpen en kandidaten beter te informeren. Een uur uitleg over de verschillen tussen data scientist, data engineer en ML-engineer maakt al een groot verschil.
+
 ## Waar te beginnen
 
 Is screeningscapaciteit het knelpunt, dan is de meest effectieve oplossing geen betere trefwoordlijst - het is een kleinere, meer zelfgeselecteerde pool sollicitanten om mee te beginnen, plus vroege technische betrokkenheid bij het beoordelen van wie wél solliciteert.

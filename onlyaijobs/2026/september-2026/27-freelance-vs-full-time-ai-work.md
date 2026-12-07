@@ -133,6 +133,14 @@ A commonly used rule of thumb is that a freelancer can bill far from all availab
 4. **Divide the total by those billable hours**. That is the minimum hourly rate at which freelancing is financially equivalent to permanent employment.
 5. **Then weigh the non-financial factors** from this article: structure, variety, autonomy and risk.
 
+## Building a Network as a Freelancer
+
+Freelance AI work depends heavily on your network. Most assignments come through former colleagues, clients, intermediaries and recommendations rather than public job ads. Before choosing freelance work, consider how strong your professional network is and whether you are comfortable building it actively: attending meetups, sharing your work, staying in touch with past clients and being visible in specialist communities. Freelancers who invest in relationships usually experience fewer gaps between assignments. Intermediaries and platforms can help, but they often take a share of the rate and may limit direct contact with clients. A clear specialisation, such as computer vision for industry, MLOps or data engineering for a specific sector, makes it easier for people to recommend you and for clients to understand what you offer.
+
+## Keeping Your Skills Current
+
+Permanent employees often have training budgets and time for learning built into their jobs. Freelancers must arrange this themselves, both in time and in money. Plan regular time for learning between or alongside assignments, because the AI field changes quickly and clients expect up-to-date expertise. Budget for courses, conferences and certifications as part of your business costs.
+
 ## Key Takeaways
 
 - Freelancing in the Netherlands means KVK registration, your own VAT and tax obligations, and entrepreneur tax facilities that have been scaled back in recent years.

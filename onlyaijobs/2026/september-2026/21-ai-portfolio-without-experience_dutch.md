@@ -35,6 +35,77 @@ De meeste AI-portfolio's van studenten bevatten hetzelfde project: een Kaggle-da
 
 Een iets hogere nauwkeurigheidsscore dan het vergelijkbare project van een andere kandidaat verandert zelden iets - hiring managers die juniorportfolio's beoordelen, zoeken oordeel en proces, geen positie op een ranglijst. Onevenredig veel tijd besteden aan er nog een procentpunt uit persen is meestal tijd die beter naar een tweede, origineler project gaat.
 
+## Een project kiezen dat bij je doelrol past
+
+Een portfolio werkt het beste als het aansluit bij de rol die je zoekt. Wil je data scientist worden bij een retailbedrijf, dan zegt een project over vraagvoorspelling of klantsegmentatie meer dan een beeldherkenningsmodel. Zoek je een rol als machine learning engineer, dan laat een project met een model dat via een eenvoudige API beschikbaar is en wordt gemonitord meer zien dan een notebook met een hoge nauwkeurigheid. Wil je in de zorg of overheid werken, dan helpt een project met open data uit die sector, waarin je ook aandacht besteedt aan privacy en uitlegbaarheid.
+
+Begin daarom met de vacatures die je interessant vindt. Welke problemen komen erin terug, welke data gebruiken die werkgevers en welke vaardigheden worden gevraagd? Kies een project dat die vragen zo dicht mogelijk benadert. Zo kan een hiring manager zich makkelijker voorstellen wat je in zijn of haar team zou doen.
+
+## Open data in Nederland als bron
+
+Nederland heeft veel bruikbare open data. Het Centraal Bureau voor de Statistiek publiceert gegevens over bevolking, economie, wonen en arbeid. Gemeenten, provincies en het Rijk publiceren data over verkeer, energie, ruimtelijke ordening en publieke dienstverlening. Het KNMI deelt weergegevens, en er zijn datasets over vervoer, onderwijs en zorg. Deze bronnen zijn interessant omdat ze echt zijn: ze bevatten ontbrekende waarden, wijzigende definities en inconsistenties, precies zoals data in de praktijk.
+
+Een project met Nederlandse open data laat bovendien zien dat je interesse hebt in de Nederlandse context. Voor werkgevers in de publieke sector, de zorg of regionale bedrijven is dat een plus. Kies een vraag die iemand in die sector zou kunnen stellen, en laat zien hoe je de data verzamelt, opschoont, analyseert en de uitkomst uitlegt.
+
+## Documentatie als onderscheidend element
+
+Veel portfolioprojecten bestaan uit code zonder uitleg. Dat is een gemiste kans. Een goede README beschrijft het probleem, waarom het ertoe doet, welke data je gebruikte, welke keuzes je maakte en waarom, welke beperkingen er zijn en wat je met meer tijd zou doen. Hiring managers hebben weinig tijd en lezen eerder een heldere samenvatting dan dat ze je code doorspitten.
+
+Besteed ook aandacht aan de structuur van je code: duidelijke mappen, leesbare functies en een manier om de analyse te reproduceren. Dat laat zien dat je kunt werken op een manier waar collega's op kunnen bouwen. In de praktijk is dat net zo belangrijk als de kwaliteit van het model.
+
+## Wat je laat zien over fouten en beperkingen
+
+Een portfolio dat alleen successen laat zien, overtuigt minder dan een portfolio dat eerlijk is over wat niet werkte. Beschrijf welke aanpak je eerst probeerde, waarom die tekortschoot en wat je daarvan leerde. Laat zien waar je model fouten maakt en waarom. Dat getuigt van zelfkritiek en inzicht, eigenschappen waar werkgevers bij junioren naar zoeken.
+
+Werkgevers weten dat de eerste versie van een model zelden goed is. Ze willen zien dat je een probleem systematisch aanpakt, je resultaten kritisch beoordeelt en verbeteringen kunt onderbouwen. Een eerlijke beschrijving van beperkingen geeft hen meer vertrouwen dan een hoge score zonder context.
+
+## Samenwerken zonder werkervaring
+
+Een veelgehoorde zorg van starters is dat ze geen ervaring hebben met samenwerken in een team. Daar zijn manieren voor. Draag bij aan een open-sourceproject, al is het met documentatie of kleine verbeteringen. Doe mee aan een hackathon of een datawedstrijd in teamverband. Werk samen met een vereniging of maatschappelijke organisatie die een datavraag heeft. Al deze ervaringen laten zien dat je kunt samenwerken, feedback kunt verwerken en kunt werken met code van anderen.
+
+Vermeld zulke ervaringen in je cv en portfolio, met een korte beschrijving van je rol en wat je hebt bijgedragen. Voor een hiring manager is het een teken dat je meer kunt dan alleen zelfstandig projecten bouwen.
+
+## Hoeveel projecten genoeg zijn
+
+Starters denken vaak dat meer projecten beter zijn. In de praktijk werkt het omgekeerd: twee of drie diepgaande, goed gedocumenteerde projecten zeggen meer dan tien oppervlakkige notebooks. Een hiring manager bekijkt hooguit een of twee projecten, dus zorg dat de eerste die hij of zij ziet je sterkste is. Zet je beste project bovenaan je portfolio en in je cv, en verwijder of archiveer oude projecten die niet meer representatief zijn voor je niveau.
+
+## Je portfolio onderhouden
+
+Een portfolio is geen eenmalige opdracht. Werk het bij wanneer je iets nieuws hebt geleerd of een project hebt verbeterd. Controleer regelmatig of links werken en of de code nog draait. Een portfolio met kapotte links of verouderde afhankelijkheden geeft een slechte indruk, zeker als een hiring manager het probeert te gebruiken. Een paar uur onderhoud per kwartaal voorkomt dat.
+
+## Belangrijkste punten
+
+- Hiring managers zoeken bewijs dat je een probleem zelf kunt definiëren, aanpakken en uitleggen.
+- Kies projecten die aansluiten bij je doelrol en de sector waarin je wilt werken.
+- Nederlandse open data levert realistische, rommelige data en laat interesse in de context zien.
+- Documentatie, reproduceerbaarheid en eerlijkheid over beperkingen onderscheiden je van andere starters.
+- Laat samenwerking zien via open source, hackathons of maatschappelijke projecten.
+- Twee of drie diepgaande projecten werken beter dan veel oppervlakkige notebooks.
+
+## Een portfolio presenteren in een gesprek
+
+In een sollicitatiegesprek wordt vaak gevraagd om een project toe te lichten. Bereid daarom een kort verhaal voor van een paar minuten: het probleem, je aanpak, de belangrijkste keuze die je maakte, het resultaat en wat je anders zou doen. Oefen dat verhaal hardop, zodat je het helder en zonder jargon kunt vertellen. Wees voorbereid op vervolgvragen over alternatieven die je overwoog, over de kwaliteit van je data en over hoe je je resultaat hebt gevalideerd.
+
+Interviewers gebruiken zulke vragen om te zien hoe diep je begrip gaat. Een kandidaat die kan uitleggen waarom een bepaalde aanpak niet werkte, maakt meer indruk dan een kandidaat die alleen het eindresultaat kan presenteren. Laat in het gesprek ook merken dat je nieuwsgierig bent naar hoe het team zelf vergelijkbare problemen aanpakt.
+
+## Je portfolio koppelen aan je cv en LinkedIn
+
+Een portfolio heeft pas effect als werkgevers het vinden. Zet een link naar je portfolio bovenaan je cv en in je LinkedIn-profiel. Beschrijf in je cv per project in één of twee zinnen wat je deed en wat het opleverde, zodat een recruiter in een paar seconden ziet waarom het relevant is. Gebruik in die beschrijvingen de termen die in vacatures voorkomen, zoals voorspellingsmodel, data-pijplijn of classificatie, zodat je cv ook door automatische filters komt.
+
+Zorg dat je portfolio er verzorgd uitziet, maar besteed er niet te veel tijd aan. Een eenvoudige pagina met duidelijke links en korte beschrijvingen werkt beter dan een uitgebreide website met weinig inhoud.
+
+## Feedback vragen op je portfolio
+
+Vraag mensen die al in data of AI werken om naar je portfolio te kijken. Een korte reactie van een ervaren professional kan blinde vlekken blootleggen: een project dat minder sterk is dan je dacht, een uitleg die onduidelijk is of een belangrijk onderdeel dat ontbreekt. Meetups, alumninetwerken en online communities zijn goede plekken om zulke mensen te vinden. Vraag gericht om feedback op één project in plaats van op alles tegelijk, dan is de drempel lager.
+
+## Een portfolio voor zij-instromers
+
+Zij-instromers met ervaring in een ander vakgebied hebben een eigen voordeel: domeinkennis. Een voormalig verpleegkundige, logistiek planner of financieel analist die een dataproject doet over zijn of haar oude vakgebied, laat zien dat hij of zij de vragen begrijpt die werkgevers in die sector stellen. Maak die combinatie zichtbaar in je portfolio, want precies dat profiel is in veel sectoren schaars.
+
+## Een laatste controle voor je publiceert
+
+Laat iemand anders je portfolio openen op een andere computer. Werken alle links, is de README begrijpelijk en kan de code worden uitgevoerd? Deze eenvoudige test voorkomt dat een hiring manager afhaakt bij een technisch probleem.
+
 ## Waar te beginnen
 
 Kies een probleem dat niemand je voorgekookt heeft aangereikt, wees eerlijk in je uitwerking over wat niet werkte, en zorg dat minstens één stuk werk ergens buiten een notebook draait. Drie imperfecte, originele projecten verslaan één gepolijst, bekend project.

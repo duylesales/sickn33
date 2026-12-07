@@ -138,6 +138,14 @@ When a role spans categories, answer these questions in order:
 3. **Which candidates would you regret missing?** Picture the ideal hire and the category they would filter on.
 4. **Can you describe both halves in the text?** Use the category for the primary audience and make the secondary skills explicit in the first paragraph of the description.
 
+## Aligning Category, Title and Description
+
+A correct category works best when the job title and description point in the same direction. If a vacancy is categorised as machine learning engineering but titled "Software Developer" and described mainly in terms of web development, candidates and search systems receive mixed signals. Before publishing, read the three elements together. Does the title use a term that specialists actually search for, such as ML engineer, data scientist, MLOps engineer or AI engineer? Does the first paragraph describe the modelling, data or infrastructure work clearly? Do the requirements match the category, for example experience with model training and deployment for an ML role? Consistency helps candidates understand the role at a glance and improves how the vacancy appears in filtered searches, both on specialist job boards and in search engines that read structured data.
+
+## Revisiting Categories as Roles Evolve
+
+AI roles often change during the hiring process or after the first months. A role that started as data analysis may grow into machine learning, or an ML role may shift towards platform work. When you post a similar vacancy again, check whether the original category still fits the work as it is done today.
+
 ## Key Takeaways
 
 - Miscategorising an AI-heavy role under a generic engineering category hides it from specialist candidates.

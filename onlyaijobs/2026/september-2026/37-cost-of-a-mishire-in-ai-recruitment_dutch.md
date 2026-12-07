@@ -35,6 +35,65 @@ Een verkeerde aanname bij een AI-rol wordt meestal gemeten in het salaris dat is
 
 Een breed publiek van sollicitanten filtert niet vanzelf op fit voor een specifieke AI/ML/Data-rol - dat filterwerk gebeurt pas nadat je zelf de cv's hebt doorgenomen. Een publiek dat al specifiek naar AI/ML/Data-rollen zoekt, verkleint de kans op een mismatch niet tot nul, maar wel structureel, simpelweg omdat de sollicitanten die binnenkomen al gerichter zijn.
 
+## De kosten die niet in de begroting staan
+
+De directe kosten van een verkeerde aanname, zoals wervingskosten en salaris, zijn zichtbaar. De indirecte kosten zijn vaak groter en blijven verborgen. Denk aan de tijd die collega's besteden aan het begeleiden en corrigeren van iemand die niet past, de vertraging van projecten, de modellen die opnieuw moeten worden gebouwd en de kansen die blijven liggen. In AI-teams komt daar nog iets bij: een model dat slecht is gebouwd of gedocumenteerd, kan nog lang na het vertrek van de medewerker problemen veroorzaken.
+
+Ook de impact op het team telt. Collega's die extra werk overnemen, raken overbelast. Een leidinggevende die veel tijd kwijt is aan één medewerker, heeft minder aandacht voor de rest. En als de situatie lang duurt, kan het moreel van het team dalen. Die kosten zijn moeilijk te meten, maar wel reëel.
+
+## Waarom AI-rollen extra kwetsbaar zijn
+
+Verkeerde aannames komen in elke functie voor, maar AI-rollen zijn extra kwetsbaar. De vaardigheden zijn moeilijk te beoordelen voor wie zelf geen specialist is. Titels zijn inconsistent, waardoor kandidaten soms solliciteren op een rol die iets anders inhoudt dan ze dachten. En de kwaliteit van AI-werk is vaak pas na verloop van tijd zichtbaar: een model dat in de eerste weken goed lijkt te werken, kan later problemen geven.
+
+Daarnaast zijn AI-teams vaak klein. Eén verkeerde aanname in een team van drie heeft veel meer impact dan in een team van dertig. Dat maakt zorgvuldige werving voor AI-rollen extra belangrijk.
+
+## Hoe je de kans op een verkeerde aanname verkleint
+
+De kans op een verkeerde aanname wordt kleiner als het selectieproces aansluit bij het echte werk. Laat kandidaten een opdracht maken die lijkt op wat ze in de functie gaan doen, en bespreek die opdracht met een technische collega. Vraag naar concrete voorbeelden uit eerder werk: welk probleem, welke aanpak, welk resultaat en wat ging er mis? Betrek het team bij de gesprekken, zodat meerdere mensen een beeld vormen.
+
+Wees ook eerlijk over de rol. Een vacature en gesprekken die de uitdagingen benoemen, helpen kandidaten om zelf in te schatten of ze passen. Een kandidaat die zich terugtrekt omdat de rol niet past, voorkomt een verkeerde aanname.
+
+## Het belang van een goede inwerkperiode
+
+Niet elke aanname die misgaat, is een verkeerde keuze. Soms past de kandidaat wel, maar mislukt de start door een slechte inwerkperiode: geen toegang tot data, geen duidelijke opdracht, niemand om vragen aan te stellen. Investeer daarom in de eerste weken. Zorg voor een plan, een vast aanspreekpunt en een eerste project dat binnen een paar maanden resultaat kan opleveren. Een goede start voorkomt dat een geschikte kandidaat ten onrechte als verkeerde aanname wordt gezien.
+
+## Vroege signalen herkennen
+
+Vroege signalen van een verkeerde aanname zijn onder meer een nieuwe medewerker die moeite heeft om zelfstandig te werken, die vragen vermijdt, die resultaten oplevert die niet aansluiten bij de vraag of die moeizaam samenwerkt. Zulke signalen zijn niet altijd reden voor paniek, maar wel voor een gesprek. Bespreek ze vroeg, open en concreet, en spreek af wat er moet veranderen. Hoe eerder een probleem wordt besproken, hoe groter de kans dat het kan worden opgelost.
+
+## Afscheid nemen als het niet werkt
+
+Soms blijkt na een goede inwerkperiode en eerlijke gesprekken dat de samenwerking niet werkt. Dan is het in het belang van beide partijen om afscheid te nemen. In Nederland gelden daarvoor regels, bijvoorbeeld rond de proeftijd en het beëindigen van contracten. Laat je daarover adviseren door HR of een jurist. Een respectvol afscheid beschermt de reputatie van de organisatie in de kleine AI-gemeenschap en geeft de medewerker de kans om een betere plek te vinden.
+
+## Belangrijkste punten
+
+- De indirecte kosten van een verkeerde aanname zijn vaak groter dan de directe kosten.
+- AI-rollen zijn extra kwetsbaar door moeilijk te beoordelen vaardigheden en kleine teams.
+- Een selectieproces dat aansluit bij het echte werk verkleint het risico.
+- Een goede inwerkperiode voorkomt dat geschikte kandidaten ten onrechte mislukken.
+- Bespreek vroege signalen open en concreet, en plan een vast controlemoment.
+- Als het niet werkt, neem dan respectvol en volgens de regels afscheid.
+
+## De proeftijd bewust gebruiken
+
+In Nederland kan in een arbeidscontract een proeftijd worden afgesproken, binnen de grenzen van de wet. Veel organisaties gebruiken die periode niet bewust: er wordt niet expliciet geëvalueerd, en de proeftijd verloopt zonder dat iemand stilstaat bij de vraag of de samenwerking werkt. Plan daarom ruim voor het einde van de proeftijd een gesprek waarin beide partijen eerlijk bespreken hoe het gaat. Dat geeft de medewerker duidelijkheid en de organisatie de kans om tijdig bij te sturen.
+
+## Lessen trekken uit een verkeerde aanname
+
+Als een aanname niet heeft gewerkt, loont het om te analyseren waarom. Lag het aan de vacature, aan het selectieproces, aan de inwerkperiode of aan omstandigheden die niemand kon voorzien? Bespreek die vragen met de betrokkenen, zonder schuld toe te wijzen. De antwoorden helpen om bij de volgende werving andere keuzes te maken. Organisaties die dat structureel doen, verkleinen de kans op herhaling.
+
+## Een korte checklist
+
+Toets in het selectieproces op het echte werk, betrek een technische collega, bereid de inwerkperiode voor, plan een controlemoment na zes tot acht weken en evalueer voor het einde van de proeftijd.
+
+## Investeren in werving als preventie
+
+De kosten van een verkeerde aanname maken investeren in werving de moeite waard. Tijd van een technische collega in het selectieproces, een goed ontworpen opdracht en een gespecialiseerd kanaal kosten iets, maar veel minder dan maanden vertraging en een vervolgwerving. Wie die afweging expliciet maakt in een businesscase, krijgt vaak sneller steun van management voor een zorgvuldiger proces.
+
+## Het gesprek met management
+
+Wie management wil overtuigen om te investeren in betere werving, doet er goed aan concrete voorbeelden te gebruiken uit de eigen organisatie, zonder namen, en de indirecte kosten zichtbaar te maken.
+
 ## Waar te beginnen
 
 Reken bij je volgende vacature niet alleen het salaris mee als kostenpost van een mismatch, maar ook de vertraging, de begeleidingstijd en het vertrouwen dat een tweede ronde vergt. Dat verandert hoe je de tijdsinvestering in een specialistischer wervingskanaal waardeert.

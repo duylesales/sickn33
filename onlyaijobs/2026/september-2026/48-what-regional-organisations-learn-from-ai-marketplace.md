@@ -137,6 +137,14 @@ Anyone setting up a pilot needs different indicators than classic regional econo
 4. **Measure for three to six months** using the indicators above.
 5. **Report honestly** on what worked and what didn't, and only then decide on expanding to a second segment or sub-region.
 
+## Engaging Employers Without Overloading Them
+
+Regional organisations often depend on employers to make an initiative work, yet employers have limited time. Marketplace thinking suggests making the first step for employers as small as possible. Instead of asking them to join working groups or fill in long surveys, ask them to do one concrete thing, such as publishing their AI and data vacancies in a way that candidates can find by location and category. Show them quickly what this produces, for example in visibility or applications, and only then invite them to deeper cooperation. Employers who see direct value are more likely to stay involved and to recommend the initiative to others. This approach also respects the reality of small and medium-sized companies, where the person responsible for hiring often also manages a team and a product.
+
+## Engaging Talent Through Existing Channels
+
+On the talent side, regional organisations rarely need new channels. Universities, universities of applied sciences, study associations, professional communities and municipal welcome services already reach students, graduates and newcomers. The task is to give these channels useful, concrete information, such as where local AI and data vacancies can be found, rather than general messages about the region's attractiveness. Concrete information is easier to share and more likely to change behaviour.
+
 ## Key Takeaways
 
 - Rochet and Tirole's theory of two-sided markets explains why regions and job boards struggle with the same chicken-and-egg problem.

@@ -115,6 +115,14 @@ Den Bosch sits on the rail line between Utrecht and Eindhoven and close to the A
 
 Veghel, a short drive to the east, adds a major logistics and warehouse-automation cluster. A candidate who lives in Den Bosch can therefore reach industrial AI in Eindhoven, logistics analytics in Tilburg and Veghel, and regulated data work in Utrecht without moving - which reinforces the retention dynamic described above. Check exact journey times in the NS journey planner for your route.
 
+## Questions Worth Asking a Den Bosch Employer
+
+Because many data roles in and around Den Bosch are linked to infrastructure, construction, engineering and public services, ask questions that reveal how data is used in practice. Ask what kind of data the team works with: maintenance records, sensor data, geospatial data or project data. Ask how models are used in decisions about maintenance, planning or investment, and who the main users are. Ask about collaboration with engineers and field staff, and whether you will visit sites. Ask about data quality and how historic records are handled. Finally, ask how long people typically stay in the team, since the article's point about strong local retention is worth testing in each organisation.
+
+## Den Bosch as a Base for a Wider Brabant Career
+
+Den Bosch sits between Eindhoven, Tilburg, Utrecht and Nijmegen, with good train connections in several directions. For data professionals, this means that living in Den Bosch keeps many options open: infrastructure and public-sector roles locally, high-tech roles in Brainport, logistics roles around Tilburg and institutional roles in Utrecht. The city is also one of the locations of JADS, which connects data science education and research with regional organisations.
+
 ## Key Takeaways
 
 - Den Bosch's AI-adjacent work concentrates in construction and infrastructure, energy networks, public bodies and healthcare, with a smaller digital-media segment.

@@ -1,6 +1,6 @@
 ---
 Title: "AI Engineer vs. Machine Learning Engineer: A Closer Look at a Distinction That Barely Exists"
-Keywords: ai engineer vs ml engineer, ai engineer vacature, machine learning engineer vacature, ai job titles netherlands, OnlyAIJobs
+Keywords: ai engineer vs machine learning engineer, ai engineer vs ml engineer, ai engineer vacature, machine learning engineer vacature, ai job titles netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide

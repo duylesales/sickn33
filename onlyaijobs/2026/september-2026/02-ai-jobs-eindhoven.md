@@ -136,6 +136,14 @@ Beyond "machine learning engineer", search for *vision engineer*, *computer visi
 
 OnlyAIJobs is built for exactly this problem. Every vacancy is shown at its exact street address with the distance from where you live, so Veldhoven and Helmond stop being separate searches and become part of one radius. Every listing is an AI, machine learning, data, vision or robotics role, so industrial engineering vacancies with a heavy ML component are not buried under general IT. And no employer can pay for a higher position, so a precision manufacturer with one vacancy appears on the same terms as a multinational.
 
+## Skills That Brainport Employers Screen For
+
+Because Eindhoven's AI work is tied to physical products and production processes, employers screen for a combination of machine learning and engineering skills. Common requirements include Python and C++, experience with signal and image processing, computer vision for inspection and metrology, embedded or edge deployment, and a solid understanding of statistics and design of experiments. Knowledge of physics, mechatronics or electrical engineering is a strong advantage, because models must respect physical constraints and be validated against real measurements. Employers also look for systems thinking: understanding how a model fits into a larger machine, a production line or a medical device, and what happens when it fails. Documentation, testing and working within strict quality processes are part of the job. Candidates who can show that they worked with real sensor data and engineers, rather than only with public benchmark datasets, are often preferred.
+
+## Questions Worth Asking a Brainport Employer
+
+Industrial AI roles can be very different from one company to the next, so ask questions that reveal the day-to-day reality. Ask whether your models will run inside products, support manufacturing or serve internal analysis, and how long it takes for a model to reach production. Ask how the company handles confidential data and intellectual property, since this affects publishing and tools. Ask how AI teams collaborate with hardware, software and domain experts, and whether you will spend time in labs or at customer sites. Ask about the technical career ladder, because many Brainport companies offer architect and specialist paths alongside management. Finally, ask about the company's position in the supply chain, as suppliers and original equipment manufacturers offer different kinds of work, stability and exposure to end products.
+
 ## Key Takeaways
 
 - Eindhoven's machine learning is physically coupled: vision, predictive maintenance and process control under hard latency and failure-cost constraints.

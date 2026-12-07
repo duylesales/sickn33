@@ -138,6 +138,14 @@ This structure removes the most common redundancy - separate take-home and live-
 - **Tell rejected candidates clearly** instead of letting silence answer for you; the Dutch AI community is small, and candidates talk.
 - **Respect data protection.** Under the **AVG**, retain applicant data only as long as necessary and ask for consent if you want to keep candidates on file. The **NVP Sollicitatiecode** also describes good practice for informing candidates throughout the procedure.
 
+## Aligning Interviewers Before the Process Starts
+
+Many delays in AI hiring come from interviewers who are not aligned. One interviewer looks for research depth, another for production experience and a third for culture fit, and the team only discovers these differences after several candidates have been interviewed. Before opening the vacancy, agree on the three to five most important criteria, who assesses which criterion in which stage and how decisions will be made. Block time in interviewers' calendars in advance so that interviews can be scheduled quickly. Agree on how quickly feedback is shared after each interview, ideally within one working day. These simple agreements prevent repeated discussions, reduce the number of stages needed and allow the team to make decisions while candidates are still interested.
+
+## Using Data From Previous Hiring Rounds
+
+If you have hired before, look at the timelines of earlier processes. Where did the longest delays occur, at which stage did candidates withdraw and how long did offers take? Even a simple overview often reveals one or two bottlenecks that, once fixed, shorten the whole process significantly.
+
 ## Key Takeaways
 
 - Drop-off is driven by elapsed time, redundant stages and silence, not just by the number of stages.

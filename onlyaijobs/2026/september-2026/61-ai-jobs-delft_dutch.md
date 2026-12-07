@@ -121,6 +121,46 @@ De band met waterbeheer en civiele infrastructuur is het deel van deze markt dat
 
 Machine learning toegepast op hydrologie, overstromingsrisico, ondergrondmodellering en sensornetwerken brengt echt lastige problemen mee: schaarse en onregelmatige sensordata, fysische randvoorwaarden waar modellen zich aan moeten houden, zeer hoge inzet bij valse negatieven, en validatie-eisen die uit de techniek komen in plaats van uit softwarecultuur. Nederland exporteert deze expertise bovendien wereldwijd.
 
+## Vragen die je een Delftse werkgever kunt stellen
+
+Vraag bij een spin-off of technologiebedrijf in welke fase het product zich bevindt en hoe de financiering is geregeld. Vraag hoe het bedrijf samenwerkt met de TU Delft en of je daarbij betrokken kunt raken. Vraag bij een onderzoeksinstituut hoe projecten worden gefinancierd, hoe lang ze lopen en wat de verhouding is tussen onderzoek en toepassing voor opdrachtgevers. Vraag in de water- en infrastructuurhoek welke data het team gebruikt, zoals sensordata, modellen van waterstromen of inspectiegegevens, en hoe de resultaten worden gebruikt bij beslissingen.
+
+Vraag in alle gevallen naar de technische diepgang van de rol. Omdat functietitels in Delft de technische inhoud vaak onderschatten, is het gesprek de plek om te ontdekken wat het werk werkelijk inhoudt.
+
+## Starten als junior in Delft
+
+Voor starters zijn afstudeerprojecten bij bedrijven en onderzoeksinstituten in Delft een gebruikelijke route. Studententeams aan de TU Delft, die werken aan robotica, duurzame voertuigen, ruimtevaart en andere technische projecten, leveren ervaring op die werkgevers in de regio sterk waarderen. Wie zo'n ervaring heeft, kan laten zien dat hij of zij met complexe systemen, deadlines en teamwerk overweg kan. Omdat Delft beter past bij ervaren engineers, is het voor junioren verstandig ook te kijken naar traineeships en junior rollen bij grotere technologiebedrijven en ingenieursbureaus in de regio.
+
+## Leven in en rond Delft
+
+Delft is een compacte, historische studentenstad met een krappe woningmarkt. Veel mensen die in Delft werken, wonen in Den Haag, Rotterdam, Rijswijk of Pijnacker. De goede trein-, tram- en fietsverbindingen maken dat praktisch. Neem bij het zoeken naar woonruimte de hele regio mee, en kijk naar de reistijd per fiets of openbaar vervoer naar de campus of het bedrijf.
+
+## Netwerken in Delft
+
+De TU Delft organiseert veel evenementen, lezingen en symposia die toegankelijk zijn voor mensen van buiten de universiteit. Ook de innovatiecentra rond de campus brengen startups, bedrijven en onderzoekers samen. Wie die evenementen bezoekt, leert snel welke bedrijven aan interessante technologie werken en wie daar de beslissingen neemt.
+
+## Een concreet beeld van werken bij een spin-off
+
+Stel je een machine learning engineer voor bij een Delftse spin-off die inspectiesystemen ontwikkelt voor infrastructuur, zoals bruggen en pijpleidingen. Het team combineert sensoren, beeldverwerking en modellen die schade herkennen. De engineer werkt aan algoritmes die scheuren en corrosie detecteren in beelden en meetdata, test die in het veld en werkt nauw samen met hardware-engineers en inspecteurs. Er is veel ruimte voor eigen inbreng, maar ook verwachting dat je zelfstandig werkt en technische keuzes kunt onderbouwen.
+
+Zo'n rol laat zien waarom Delft aantrekkelijk is voor ervaren engineers: diepgaand technisch werk, dicht bij de toepassing, in een omgeving waar onderzoek en commercie samenkomen.
+
+## Een korte checklist
+
+Lees vacatures op inhoud, vraag naar technische diepgang en financiering, neem Den Haag en Rotterdam mee in je zoektocht en bezoek evenementen van de TU Delft.
+
+## Doorgroeien in de regio
+
+Wie in Delft werkt, heeft binnen korte reisafstand toegang tot Den Haag, Rotterdam en Leiden. Dat maakt doorgroeien naar een volgende werkgever mogelijk zonder te verhuizen, bijvoorbeeld van een spin-off naar een groter technologiebedrijf of een kennisinstituut. Onderhoud daarom je netwerk in de hele regio.
+
+## Werken bij een kennisinstituut
+
+Delft heeft kennisinstituten die toegepast onderzoek doen voor overheden en bedrijven, onder meer op het gebied van water, ondergrond en technologie. Werken bij zo'n instituut combineert onderzoek met toepassing: je werkt aan concrete vragen van opdrachtgevers, maar met wetenschappelijke grondigheid. Voor dataprofessionals die tussen universiteit en bedrijfsleven willen werken, is dat een aantrekkelijke optie.
+
+## Welke opleidingen in Delft aansluiten
+
+De TU Delft heeft opleidingen in informatica, toegepaste wiskunde, elektrotechniek, luchtvaart- en ruimtevaarttechniek, civiele techniek en robotica. Afgestudeerden van die opleidingen zijn gewild bij werkgevers in de hele Randstad. Wie in Delft studeert, kan via afstudeerprojecten bij spin-offs, kennisinstituten en ingenieursbureaus vroeg ervaring opdoen en een netwerk opbouwen.
+
 ## Belangrijkste punten
 
 - Dichtheid is het kenmerk: een grote technische universiteit, meerdere nationale instituten en een gevestigde deeptech-incubator binnen enkele vierkante kilometers.
@@ -135,3 +175,34 @@ Machine learning toegepast op hydrologie, overstromingsrisico, ondergrondmodelle
 Neigt je achtergrond naar robotica, computer vision, regeltechniek of toegepaste machine learning met een fysische component, dan verdient Delft direct onderzoek in plaats van een generieke landelijke zoekopdracht.
 
 Bekijk actuele AI-, machine learning-, robotica- en datavacatures in en rond Delft op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: ervaren engineer die Delft overweegt) Waarom past Delft beter bij mid-career engineers dan bij junioren?
+Veel werkgevers in Delft, vooral spin-offs en onderzoeksinstituten, zoeken mensen die zelfstandig complexe technische problemen kunnen aanpakken. Ze hebben beperkte capaciteit om junioren te begeleiden, waardoor ervaring met echte systemen en zelfstandig werken zwaar weegt.
+
+### (Scenario: kandidaat die vacatures leest) Waarom onderschatten functietitels in Delft de technische diepgang?
+Spin-offs en onderzoeksinstituten gebruiken vaak algemene titels als engineer, onderzoeker of adviseur, ook voor werk dat diepgaande kennis van machine learning, signaalverwerking of modellering vraagt. Lees vacatures daarom op inhoud en vraag in het gesprek naar de technische details.
+
+### (Scenario: kandidaat die bij een onderzoeksinstituut solliciteert) Wat is de veelgemaakte fout bij onderzoeksinstituten?
+Ervaren kandidaten benaderen een onderzoeksinstituut vaak als een gewoon bedrijf en onderschatten het belang van projectfinanciering, opdrachtgevers en publicaties. Vraag hoe projecten worden gefinancierd en hoe lang ze lopen, en laat zien dat je begrijpt hoe toegepast onderzoek werkt.
+
+### (Scenario: kandidaat die woonruimte zoekt) Moet ik in Delft zelf wonen?
+Niet per se. De woningmarkt in Delft is krap, en veel mensen wonen in Den Haag, Rotterdam of omliggende plaatsen. De goede verbindingen maken dat praktisch, zolang de reistijd naar de campus of het bedrijf acceptabel is.
+
+### (Scenario: kandidaat met interesse in water en infrastructuur) Wat biedt de water- en infrastructuurhoek in Delft?
+Werk aan voorspellingen van waterstanden, onderhoud van infrastructuur en modellering van fysieke systemen, vaak bij kennisinstituten en ingenieursbureaus. Het combineert data en modellen met maatschappelijk belangrijke vraagstukken en vraagt om begrip van de fysica achter de data.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Waarom past Delft beter bij mid-career engineers dan bij junioren?", "acceptedAnswer": {"@type": "Answer", "text": "Veel werkgevers in Delft, vooral spin-offs en onderzoeksinstituten, zoeken mensen die zelfstandig complexe technische problemen kunnen aanpakken. Ze hebben beperkte capaciteit om junioren te begeleiden, waardoor ervaring met echte systemen en zelfstandig werken zwaar weegt."}},
+    {"@type": "Question", "name": "Waarom onderschatten functietitels in Delft de technische diepgang?", "acceptedAnswer": {"@type": "Answer", "text": "Spin-offs en onderzoeksinstituten gebruiken vaak algemene titels als engineer, onderzoeker of adviseur, ook voor werk dat diepgaande kennis van machine learning, signaalverwerking of modellering vraagt. Lees vacatures daarom op inhoud en vraag in het gesprek naar de technische details."}},
+    {"@type": "Question", "name": "Wat is de veelgemaakte fout bij onderzoeksinstituten?", "acceptedAnswer": {"@type": "Answer", "text": "Ervaren kandidaten benaderen een onderzoeksinstituut vaak als een gewoon bedrijf en onderschatten het belang van projectfinanciering, opdrachtgevers en publicaties. Vraag hoe projecten worden gefinancierd en hoe lang ze lopen, en laat zien dat je begrijpt hoe toegepast onderzoek werkt."}},
+    {"@type": "Question", "name": "Moet ik in Delft zelf wonen?", "acceptedAnswer": {"@type": "Answer", "text": "Niet per se. De woningmarkt in Delft is krap, en veel mensen wonen in Den Haag, Rotterdam of omliggende plaatsen. De goede verbindingen maken dat praktisch, zolang de reistijd naar de campus of het bedrijf acceptabel is."}},
+    {"@type": "Question", "name": "Wat biedt de water- en infrastructuurhoek in Delft?", "acceptedAnswer": {"@type": "Answer", "text": "Werk aan voorspellingen van waterstanden, onderhoud van infrastructuur en modellering van fysieke systemen, vaak bij kennisinstituten en ingenieursbureaus. Het combineert data en modellen met maatschappelijk belangrijke vraagstukken en vraagt om begrip van de fysica achter de data."}}
+  ]
+}
+</script>

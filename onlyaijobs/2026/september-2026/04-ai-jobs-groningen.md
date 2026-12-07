@@ -125,6 +125,14 @@ The last row matters for hybrid arrangements. An engineer who lives in Groningen
 
 Many of these vacancies are published in Dutch even when the working language is English, so search in both languages.
 
+## Skills That Help You Stand Out in the North
+
+Groningen's data and AI employers often work on problems where reliability and domain understanding matter more than novelty. Energy and infrastructure organisations need people who can handle sensor data, time series and geospatial information, and who understand that a model supporting grid planning or asset maintenance must be explainable and robust. Health and research organisations value statistics, careful data handling and experience with privacy-sensitive data. Software companies and start-ups in the city look for practical engineering skills: clean Python, SQL, cloud tooling and the ability to ship. Across these employers, communication is a recurring theme, because teams are often small and data professionals work directly with engineers, planners, clinicians or customers. If you studied in Groningen, mention projects done with local organisations, since employers in the north value candidates who already know the region and are likely to stay.
+
+## Questions Worth Asking a Groningen Employer
+
+Because the northern market is smaller and more stable than the Randstad, a few targeted questions help you judge whether a role will support long-term growth. Ask how many data and AI professionals the organisation employs and how that number has changed in recent years. Ask which projects are funded for the long term and which depend on temporary programmes or subsidies, which is especially relevant in energy transition work. Ask how the team works with the University of Groningen, Hanze University of Applied Sciences or other knowledge institutions, for example through internships or joint projects. Ask about hybrid working and how often colleagues travel to other offices, since some organisations in the north have teams spread across the country. Finally, ask what career paths look like: whether senior and lead roles exist locally or whether growth usually means moving elsewhere.
+
 ## Key Takeaways
 
 - Groningen's AI market is under-advertised rather than small, and competition per vacancy is usually lower than in the Randstad.

@@ -1,6 +1,5 @@
 ---
 Title: "Single-Tenant vs Multi-Tenant for a B2B SaaS Founder"
-Description: "Compare single-tenant vs multi-tenant architecture for B2B SaaS: PostgreSQL Row Level Security, tenant isolation tests, GDPR, hybrid instances, and costs."
 Keywords: single tenant vs multi tenant, multi-tenant saas supabase, dedicated instance saas, b2b saas architecture founders, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -18,7 +17,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-11",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/single-tenant-vs-multi-tenant-for-a-b2b-saas-founder/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/single-tenant-vs-multi-tenant-for-b2b-saas" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
     { "@type": "CreativeWork", "name": "PostgreSQL: Row Security Policies", "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html" },
@@ -57,7 +56,7 @@ Sooner or later, a larger customer asks: "Is our data in the same database as ot
 - Every customer gets improvements immediately
 - Supabase's Row Level Security is designed for exactly this
 
-The risk is concentrated in one place: if isolation is wrong, every customer is affected. That is why tested RLS, as described in our [teams and invitations guide](https://launchstudio.eu/en/how-do-i-add-teams-and-invitations-to-my-ai-built-saas/), is non-negotiable.
+The risk is concentrated in one place: if isolation is wrong, every customer is affected. That is why tested RLS, as described in our [teams and invitations guide](https://launchstudio.eu/en/blog/how-do-i-add-teams-and-invites-to-my-saas), is non-negotiable.
 
 ## When Single-Tenant Makes Sense
 
@@ -74,7 +73,7 @@ Many SaaS companies run multi-tenant for most customers and offer a dedicated in
 
 ## How to Answer the Customer's Question
 
-If you are multi-tenant, explain how isolation works: organisation-based access rules enforced in the database, tested with automated checks, plus encryption, logging and EU hosting. Many customers are satisfied with a clear explanation and evidence. Our [GDPR checklist for SaaS founders](https://launchstudio.eu/en/gdpr-checklist-for-saas-founders-in-the-netherlands/) includes the questions they typically ask.
+If you are multi-tenant, explain how isolation works: organisation-based access rules enforced in the database, tested with automated checks, plus encryption, logging and EU hosting. Many customers are satisfied with a clear explanation and evidence. Our [GDPR checklist for SaaS founders](https://launchstudio.eu/en/blog/gdpr-checklist-for-saas-founders-in-the-netherlands) includes the questions they typically ask.
 
 ## How Tenant Isolation Works in a Shared Database
 
@@ -178,9 +177,9 @@ Victor's first instinct was to copy the project manually. LaunchStudio first har
 > *"I almost created a second product by copying the first. One codebase deployed twice was the answer."*
 > - **Victor Hamers, Founder, Inspectieloket (Utrecht)**
 
-**Cost & Timeline:** €5,200 [RLS hardening, isolation tests, dedicated project setup, multi-target migration pipeline and documentation] - completed in 14 business days.
+**Cost & Timeline:** €5,200 (RLS hardening, isolation tests, dedicated project setup, multi-target migration pipeline and documentation) - completed in 14 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Is multi-tenant SaaS secure enough for business customers?
 

@@ -133,6 +133,14 @@ This map changes the "commute to Amsterdam or nothing" framing. From Haarlem, Le
 
 Searching these titles alongside the usual AI and machine learning terms, and filtering by distance from Haarlem rather than by city name, reveals a local market that a default Amsterdam-focused search leaves out almost entirely.
 
+## Skills That Travel Well Between Haarlem and the Region
+
+Because Haarlem's job market is closely linked to Amsterdam, Schiphol, Leiden and the wider Randstad, the most useful skills are those that work across many employers. Strong SQL, Python and data engineering skills are relevant almost everywhere. Experience with cloud platforms, dashboards and stakeholder communication helps in both small local firms and large organisations. Domain knowledge can also be an advantage: aviation and logistics around Schiphol, finance and insurance in Amsterdam, life sciences in Leiden, and public services in regional government all need data professionals who understand their context. For people living in Haarlem, building a portable skill set means that changing employers rarely requires moving house, which is one of the main benefits of living in a well-connected city just outside a major hub.
+
+## Questions Worth Asking When Comparing a Local Role With an Amsterdam Role
+
+When you have options both in Haarlem itself and in Amsterdam or elsewhere in the region, compare them carefully. Ask each employer about office days and how strictly they are applied, because a short local commute and a train journey to Amsterdam feel very different over a year. Ask about team size and career paths: a smaller local employer may offer broader responsibility, while a larger Amsterdam employer may offer more specialisation. Ask about travel allowances and whether the employer supports public transport or cycling. Ask about flexibility in working hours, which can make a commute much easier. Finally, consider the total package rather than salary alone, including time saved, quality of life and the kind of work you will do, before deciding which option suits you best.
+
 ## Key Takeaways
 
 - Haarlem is the capital of Noord-Holland and part of the Metropoolregio Amsterdam, but its labour market extends well beyond commuting into Amsterdam.

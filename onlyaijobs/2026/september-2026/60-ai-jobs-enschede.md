@@ -134,6 +134,14 @@ Enschede lies only a few kilometres from the German border, and cross-border coo
 
 Check the NS journey planner for exact times. The regional development agency **Oost NL**, which covers Overijssel and Gelderland, is another useful source for identifying growing technology companies in the east of the country.
 
+## Skills That Make a Difference in Twente Robotics Roles
+
+Robotics and technical-systems employers in and around Enschede look for engineers who are comfortable where software meets hardware. Machine learning knowledge is valuable, but it usually needs to be combined with control theory, sensor fusion, computer vision, embedded programming or simulation. Experience with ROS, C++ and Python is common in job descriptions, as is the ability to test algorithms on real devices rather than only in notebooks. Because many companies in the region are spin-offs or small firms working with universities, employers also value people who can read research papers, prototype quickly and then turn a prototype into something robust enough for customers. Projects that show you have built and debugged a physical system, even a small one, often say more than a long list of online courses. German language skills can be a bonus for companies with customers or partners across the border.
+
+## Questions Worth Asking a Twente Employer
+
+In a market where many teams are small and closely linked to research, the right questions reveal what daily work will really look like. Ask how much of the role is research and how much is product engineering, and whether the company has paying customers or is still funded mainly through grants and projects. Ask how hardware testing is organised and whether you will have access to labs and test setups. If the company is a university spin-off, ask how its relationship with the university works and whether staff can take part in research projects or supervise students. Ask about the team's mix of nationalities and working language, since some teams work entirely in English while others use Dutch or German. Finally, ask how the company sees its growth over the next few years, because funding rounds and project pipelines strongly affect job stability in smaller technical firms.
+
 ## Key Takeaways
 
 - The University of Twente, its Robotics and Mechatronics group and the TechMed Centre anchor Enschede's robotics and health-technology AI work.

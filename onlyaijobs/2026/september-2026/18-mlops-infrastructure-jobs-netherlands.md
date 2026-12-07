@@ -1,6 +1,6 @@
 ---
 Title: "MLOps and AI Infrastructure Jobs in the Netherlands: The Role Everyone Needs and Almost Nobody Titles Correctly"
-Keywords: mlops vacature, ai infrastructure jobs netherlands, ml platform engineer, mlops engineer netherlands, OnlyAIJobs
+Keywords: mlops jobs netherlands, mlops vacature, ai infrastructure jobs netherlands, ml platform engineer, mlops engineer netherlands, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide

@@ -141,6 +141,14 @@ Neither is better. If you want to learn how a large, mature data team works, cho
 
 **International students in Brabant.** If you study at a Brabant institution and come from outside the EU, your internship usually runs through your programme's internship agreement. After graduating, you can apply to the IND, under conditions, for the orientation year for highly educated persons (*zoekjaar hoogopgeleiden*), which makes the step from internship to a job with a regional employer considerably easier.
 
+## Making the Most of a Regional Internship
+
+An internship close to home has practical benefits, but its real value depends on how you use it. Agree with your supervisor at the start on what you will deliver and how your work will be assessed, both by your educational institution and by the company. Ask for regular feedback and take part in team meetings to understand how the organisation uses data. Try to work on a problem that matters to the business, because concrete results make your final report stronger and increase the chance of a job offer. Use the opportunity to learn about the sector, whether it is high-tech manufacturing, logistics, food, health or public services, because domain knowledge is valuable for future applications. Finally, keep a record of what you did and learned, including tools, methods and results, so you can describe your internship clearly in future interviews.
+
+## Staying Connected After the Internship
+
+Even if your internship does not lead directly to a job, stay in touch with your supervisor and colleagues. Regional networks in Brabant are close-knit, and recommendations from people you worked with often lead to opportunities later.
+
 ## Key Takeaways
 
 - The assumption that a good AI internship is in the Randstad comes from the visibility of vacancies, not the quality of the work.

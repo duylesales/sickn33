@@ -83,6 +83,46 @@ In een goed voorziene taal kun je op gevestigde benchmarks vertrouwen en je insp
 
 Wie evaluatiesets doelbewust bouwt, produceert betrouwbare resultaten terwijl collega's getallen produceren die deployment niet overleven.
 
+## Een concreet beeld van NLP bij de overheid
+
+Stel je een data scientist voor bij een overheidsorganisatie die veel brieven en formulieren van burgers ontvangt. Het team wil binnenkomende post automatisch naar de juiste afdeling sturen. De data scientist werkt met een beperkte set gelabelde documenten in het Nederlands, vaak met spelfouten, afkortingen en ambtelijke taal. Omdat de data gevoelig zijn, mogen ze de organisatie niet verlaten, wat de keuze voor modellen en infrastructuur beperkt. Het model wordt getest op recente post en samen met medewerkers beoordeeld. Waar het model onzeker is, beslist een medewerker. Het resultaat is een systeem dat tijd bespaart zonder dat burgers de dupe worden van fouten.
+
+## Een concreet beeld van NLP in de zorg
+
+Stel je een onderzoeker voor bij een ziekenhuis. Artsen schrijven veel informatie in vrije tekst in het dossier, zoals klachten, observaties en overwegingen. Het team wil die informatie gebruiken voor onderzoek, bijvoorbeeld om te bepalen welke patiënten een bepaalde bijwerking hebben gehad. De onderzoeker bouwt een model dat relevante passages herkent in Nederlandse medische tekst, die vol afkortingen en vakjargon zit. Omdat het om patiëntgegevens gaat, gelden strenge regels voor privacy en beveiliging. Het model wordt gevalideerd door artsen voordat de resultaten worden gebruikt.
+
+## Een concreet beeld van NLP in de juridische en financiële sector
+
+Stel je een engineer voor bij een bedrijf dat software maakt voor juristen. Het team wil contracten automatisch doorzoeken op risicovolle clausules. De engineer werkt met Nederlandse en Engelse contracten, en bouwt een model dat clausules herkent en classificeert. Omdat fouten juridische gevolgen kunnen hebben, wordt het model gebruikt als hulpmiddel: het markeert passages, en een jurist beoordeelt ze. Het werk vraagt om kennis van taaltechnologie én begrip van juridische taal.
+
+## Grote taalmodellen en het Nederlands
+
+Grote taalmodellen hebben het werk in NLP sterk veranderd. Ze kunnen Nederlandse tekst begrijpen en genereren, en worden gebruikt voor samenvatten, classificeren, zoeken en vragen beantwoorden. Toch blijven er uitdagingen. Modellen zijn vaak vooral getraind op Engelse tekst en presteren minder goed op specifiek Nederlands domeintaalgebruik, zoals ambtelijke, juridische of medische taal. Bovendien mogen gevoelige gegevens vaak niet naar externe diensten worden gestuurd. Dat maakt het aanpassen, evalueren en lokaal draaien van modellen voor het Nederlands een belangrijke vaardigheid.
+
+## Evaluatie als kernvaardigheid
+
+Bij grote taalmodellen is evaluatie belangrijker dan ooit. Een model dat overtuigend klinkt, kan toch fouten maken of informatie verzinnen. Werkgevers zoeken dataprofessionals die weten hoe je een model systematisch test: met goede testsets in het Nederlands, met duidelijke criteria en met aandacht voor fouten die gevolgen hebben voor gebruikers. Wie kan laten zien dat hij of zij een evaluatie heeft opgezet voor een Nederlandse toepassing, onderscheidt zich in sollicitaties.
+
+## Welke werkgevers NLP-specialisten zoeken
+
+NLP-specialisten worden gezocht door overheidsorganisaties, ziekenhuizen, juridische en financiële dienstverleners, mediabedrijven, uitgevers, e-commercebedrijven en softwarebedrijven die producten voor de Nederlandse markt maken. Ook onderzoeksinstituten en universiteiten werken aan Nederlandse taaltechnologie. De vacatures hebben uiteenlopende titels, zoals data scientist, machine learning engineer, taaltechnoloog of AI-specialist. Zoek daarom ook op termen als tekstanalyse, documentverwerking en zoektechnologie.
+
+## Starten in Nederlandse taaltechnologie
+
+Voor starters zijn opleidingen in computationele linguïstiek, informatica, kunstmatige intelligentie en data science goede startpunten. Universiteiten in Amsterdam, Utrecht, Groningen, Nijmegen, Tilburg en Leiden hebben onderzoeksgroepen in taaltechnologie. Een portfolioproject met Nederlandse tekst, zoals het classificeren van nieuwsberichten, het samenvatten van overheidsdocumenten of het evalueren van een taalmodel op Nederlandse vragen, laat zien dat je de specifieke uitdagingen van het Nederlands begrijpt.
+
+## Privacy en lokaal draaien
+
+Veel organisaties in Nederland mogen gevoelige teksten niet naar externe diensten sturen. Daarom draaien ze modellen op eigen servers of in een beveiligde cloudomgeving. Dat vraagt om kennis van het efficiënt draaien van modellen, het kiezen van modellen die passen bij de beschikbare rekenkracht en het beveiligen van de infrastructuur. Dataprofessionals die die kennis combineren met taaltechnologie, zijn gewild bij overheid, zorg en financiële dienstverlening.
+
+## Netwerken in de taaltechnologie
+
+De Nederlandse taaltechnologiegemeenschap is relatief klein en goed verbonden. Er zijn conferenties, meetups en samenwerkingsverbanden rond Nederlandse taaltechnologie. Volg het werk van onderzoeksgroepen, draag bij aan open-source projecten voor het Nederlands en bezoek bijeenkomsten. Omdat de gemeenschap klein is, kan een goede bijdrage snel zichtbaar worden.
+
+## Wat de komende jaren verandert
+
+Naarmate grote taalmodellen beter worden in het Nederlands, verschuift het werk van het bouwen van modellen naar het toepassen, aanpassen en evalueren ervan. De vraag naar mensen die begrijpen hoe je een model veilig en betrouwbaar inzet in een Nederlandse context, met aandacht voor privacy, regelgeving en de specifieke taal van een domein, zal eerder groeien dan afnemen.
+
 ## Belangrijkste punten
 
 - Nederlandse NLP wordt bepaald door dataschaarste: voorgetrainde modellen presteren ongelijkmatig onder de maat, domeinspecifiek Nederlands is nog schaarser, annoteren is duur.
@@ -97,3 +137,34 @@ Wie evaluatiesets doelbewust bouwt, produceert betrouwbare resultaten terwijl co
 Bepaal of je Nederlandstalig werk of infrastructuur- en meertalig werk richt, want de taaleis verschilt volledig. Richt je het eerste en is je Nederlands beperkt, dan is leesvaardigheid genoeg om output te beoordelen haalbaar in maanden - en precies het vermogen dat werkgevers nodig hebben.
 
 Bekijk actuele NLP-, machine learning- en AI-vacatures in Nederland op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: data scientist zonder taalkundige achtergrond) Heb ik een achtergrond in taalkunde nodig om in NLP te werken?
+Niet per se. Veel NLP-specialisten komen uit de informatica of data science. Begrip van taal helpt wel, vooral bij het analyseren van fouten en het opzetten van evaluaties.
+
+### (Scenario: internationale kandidaat) Moet ik Nederlands spreken voor een NLP-functie in Nederland?
+Voor werk aan Nederlandse taaltechnologie is begrip van het Nederlands een groot voordeel, omdat je fouten in Nederlandse tekst moet kunnen beoordelen. Voor algemene functies is het minder noodzakelijk.
+
+### (Scenario: kandidaat die over grote taalmodellen nadenkt) Maken grote taalmodellen NLP-specialisten overbodig?
+Nee. Ze verschuiven het werk naar toepassen, aanpassen en evalueren. Kennis van evaluatie, privacy en domeintaal wordt juist belangrijker.
+
+### (Scenario: kandidaat die werkgevers zoekt) Welke organisaties zoeken NLP-specialisten?
+Overheden, ziekenhuizen, juridische en financiële dienstverleners, mediabedrijven, uitgevers, e-commercebedrijven en softwarebedrijven voor de Nederlandse markt.
+
+### (Scenario: starter) Hoe bouw ik een portfolio voor NLP in het Nederlands?
+Met een project op Nederlandse tekst, zoals classificatie van nieuwsberichten, samenvatting van overheidsdocumenten of evaluatie van een taalmodel op Nederlandse vragen.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Heb ik een achtergrond in taalkunde nodig om in NLP te werken?", "acceptedAnswer": {"@type": "Answer", "text": "Niet per se. Veel NLP-specialisten komen uit de informatica of data science. Begrip van taal helpt wel, vooral bij het analyseren van fouten en het opzetten van evaluaties."}},
+    {"@type": "Question", "name": "Moet ik Nederlands spreken voor een NLP-functie in Nederland?", "acceptedAnswer": {"@type": "Answer", "text": "Voor werk aan Nederlandse taaltechnologie is begrip van het Nederlands een groot voordeel, omdat je fouten in Nederlandse tekst moet kunnen beoordelen. Voor algemene functies is het minder noodzakelijk."}},
+    {"@type": "Question", "name": "Maken grote taalmodellen NLP-specialisten overbodig?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. Ze verschuiven het werk naar toepassen, aanpassen en evalueren. Kennis van evaluatie, privacy en domeintaal wordt juist belangrijker."}},
+    {"@type": "Question", "name": "Welke organisaties zoeken NLP-specialisten?", "acceptedAnswer": {"@type": "Answer", "text": "Overheden, ziekenhuizen, juridische en financiële dienstverleners, mediabedrijven, uitgevers, e-commercebedrijven en softwarebedrijven voor de Nederlandse markt."}},
+    {"@type": "Question", "name": "Hoe bouw ik een portfolio voor NLP in het Nederlands?", "acceptedAnswer": {"@type": "Answer", "text": "Met een project op Nederlandse tekst, zoals classificatie van nieuwsberichten, samenvatting van overheidsdocumenten of evaluatie van een taalmodel op Nederlandse vragen."}}
+  ]
+}
+</script>

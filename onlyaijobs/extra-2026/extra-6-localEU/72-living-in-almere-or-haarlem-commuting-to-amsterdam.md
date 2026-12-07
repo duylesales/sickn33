@@ -125,6 +125,18 @@ Hybrid work has made commuting more manageable. If you work from home two or thr
 
 Almere and Haarlem are not the only options. Amstelveen, south of Amsterdam, is popular with international families and close to the Zuidas. Zaandam, north-west of Amsterdam, offers more affordable housing and quick trains. Diemen, Hoofddorp, Weesp, Purmerend and Utrecht are other choices, depending on where you work and what you value.
 
+## Getting Around Within Each City
+
+Commuting to Amsterdam is only part of daily mobility. Think about how you will move within the city where you live. Both Almere and Haarlem are suited to cycling, like most Dutch cities, but the experience differs. Almere was planned with separate routes for buses, bicycles and cars, which makes many journeys within the city straightforward, although distances between districts can be larger. Haarlem is more compact, and many daily errands in and around the centre can be done on foot or by bicycle, while parking in the historic centre is limited. Check how far your preferred neighbourhood is from the station, because the time to reach the train often matters as much as the train journey itself.
+
+## Schools and Childcare
+
+For families, schools and childcare can decide the choice. Both cities have Dutch primary and secondary schools, and the wider Amsterdam region offers international and bilingual options. Availability, waiting lists and travel distance vary by neighbourhood and change over time, so check directly with the municipality and with schools before choosing a home. If your children will attend an international school, the location of that school may shape your choice of city and neighbourhood more than your own commute.
+
+## Testing Your Choice Before Committing
+
+Before signing a long lease or buying a home, consider spending a few weeks in short-stay accommodation in your preferred city. Commute at the times you would normally travel, try the supermarket, the gym and the routes your children would take to school, and visit on weekends as well as weekdays. A short trial reveals practical details that online research misses, such as crowded trains, noisy streets or a lack of nearby amenities, and gives you confidence that the city fits your daily life.
+
 ## What Official and Institutional Sources Show
 
 **The Municipality of Almere** and **the Province of Flevoland** provide information about Almere and its region.

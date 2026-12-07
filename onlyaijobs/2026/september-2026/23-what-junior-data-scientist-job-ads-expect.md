@@ -139,6 +139,14 @@ A few practical points:
 - **Probation periods** are legally limited: at most one month for a fixed-term contract of up to two years and at most two months for a permanent contract, and only if agreed in writing.
 - **International graduates** can benefit from a lower salary threshold for highly skilled migrants who start work shortly after their studies or orientation year; check the current conditions with the **IND**.
 
+## Building a Portfolio That Answers Employers' Real Questions
+
+A portfolio for a junior data scientist role should help employers answer the questions they care about most: can you work with messy data, can you choose a sensible approach, can you explain your results and can you write code that others can read? One or two well-documented projects often do this better than many small notebooks. Choose a problem with real-world data, describe why it matters, show how you cleaned and explored the data, explain why you chose your method and what its limitations are, and summarise the results in plain language. Include a short README, clear code structure and, if possible, a simple way to reproduce the analysis. Dutch employers appreciate projects linked to local contexts, such as open data from Statistics Netherlands or municipalities, because they show interest in the domain and the country.
+
+## Preparing for Practical Assignments
+
+Many Dutch employers include a take-home assignment or live case in the selection process for junior roles. Practise by working through realistic problems within a limited time, focusing on clear reasoning and communication rather than perfect accuracy. Employers usually care more about how you approach the problem and explain your choices than about the final score.
+
 ## Key Takeaways
 
 - Long tool lists are usually wishes, not hard requirements; watch the difference between "required" and "a plus."

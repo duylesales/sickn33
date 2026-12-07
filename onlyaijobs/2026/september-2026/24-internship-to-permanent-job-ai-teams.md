@@ -133,6 +133,14 @@ In that last case, ask explicitly whether your supervisor is willing to act as a
 - An agreement about when you will hear whether a follow-up is possible.
 - Permission to mention your work - insofar as it isn't confidential - in your portfolio.
 
+## Building Relationships Beyond Your Supervisor
+
+Your internship supervisor has the most influence on whether you receive an offer, but other people matter too. Hiring decisions in AI teams are often discussed with team leads, product owners and colleagues who will work with the new hire. Take the opportunity to have short conversations with people outside your immediate project: ask a data engineer how the platform works, ask a product owner how they decide what to build, or ask a senior colleague how they grew in the organisation. Join team rituals such as stand-ups, demos and social activities when possible. These conversations help you understand the organisation and make you visible to the people who may later be asked for their opinion about you. They also expand your network, which is valuable even if you eventually work elsewhere.
+
+## Presenting Your Work at the End
+
+Many internships end with a final presentation, which is a natural moment to show your value. Focus on the problem you solved, what changed because of your work and what the organisation could do next. Avoid spending most of the time on technical details. A clear, practical presentation leaves a strong final impression on everyone involved in the decision.
+
 ## Key Takeaways
 
 - A good internship agreement records learning objectives, supervision, allowance, confidentiality and intellectual property.

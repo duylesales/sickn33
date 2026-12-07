@@ -131,6 +131,14 @@ Tilburg lies at the centre of Brabant. By train you are about fifteen minutes fr
 
 Besides "data scientist" and "machine learning," also search for terms such as *demand planner*, *supply chain analyst*, *capacity planner*, *warehouse analyst*, *transport planner* and *operations analyst*. Combine these with a search radius around Tilburg and Waalwijk. It is precisely in these titles that you find the forecasting and optimisation work that keeps the logistics sector in Central Brabant running.
 
+## Skills Logistics Data Employers Look For
+
+Logistics companies around Tilburg need data professionals who understand how goods move through warehouses, distribution centres and transport networks. Useful skills include forecasting demand and volumes, optimisation and operations research for routing and planning, simulation, and data engineering for warehouse management and transport systems. Experience with SQL and Python is essential, and knowledge of tools for mathematical optimisation is a strong plus. Equally important is operational understanding: knowing what drives costs in a warehouse, why delivery windows matter and how planners make decisions under pressure. Employers appreciate candidates who can visit a distribution centre, talk to team leaders and turn what they learn into practical models. Graduates from Tilburg University or JADS who combine analytics with business or logistics knowledge are well placed for these roles.
+
+## Questions Worth Asking a Logistics Employer in Tilburg
+
+Ask which operational decisions your work will support and how quickly results are used. Ask whether models run in planning systems or support analysis and reporting. Ask how often you will spend time on site in warehouses or with planners. Ask about data quality from warehouse and transport systems. Finally, ask how the company measures success, such as reduced costs, fewer delays or better use of capacity, to see whether data work is valued.
+
 ## Key Takeaways
 
 - Tilburg combines university data work with one of the strongest logistics clusters in the Netherlands.

@@ -1,6 +1,6 @@
 ---
 Title: "Moving to the Netherlands for an AI Career: Visa, Housing and the Things Nobody Tells You"
-Keywords: relocating netherlands ai job, highly skilled migrant netherlands, work visa netherlands tech, international ai careers netherlands, OnlyAIJobs
+Keywords: moving to the netherlands for an ai career, relocating netherlands ai job, highly skilled migrant netherlands, work visa netherlands tech, international ai careers netherlands, OnlyAIJobs
 Buyer Stage: Decision / Relocation
 Target Persona: B (Experienced AI or ML engineer, international)
 Content Format: Career Guide

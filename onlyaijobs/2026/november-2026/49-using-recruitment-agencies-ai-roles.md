@@ -1,6 +1,6 @@
 ---
 Title: "Recruitment Agencies for AI Roles in the Netherlands: Fees, Exclusivity and When a Specialist Channel Works Better"
-Keywords: recruitment agency ai roles netherlands, recruitment fees data scientist, werving en selectiebureau data, agency vs direct hiring ai, labour provider registration netherlands, OnlyAIJobs
+Keywords: recruitment agencies for ai roles netherlands, recruitment agency ai roles netherlands, recruitment fees data scientist, werving en selectiebureau data, agency vs direct hiring ai, labour provider registration netherlands, OnlyAIJobs
 Buyer Stage: Decision / Employer Acquisition
 Target Persona: C (Hiring manager or recruiter for AI/ML/Data roles)
 Content Format: Decision-Stage Guide

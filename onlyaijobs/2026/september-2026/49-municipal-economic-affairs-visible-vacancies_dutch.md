@@ -39,6 +39,73 @@ Gemeenten met een technologiesector of kenniscluster - vaak met AI-, ML- of data
 
 Dit is geen vervanging van gemeentelijk arbeidsmarktbeleid of vestigingsbeleid, en het lost geen structureel tekort aan werkgelegenheid op als dat er is. Het is een concreet, laagdrempelig instrument voor het specifieke probleem van zichtbaarheid van werkgelegenheid die al bestaat.
 
+## Vragen die een gemeente aan lokale werkgevers kan stellen
+
+Wanneer medewerkers van economische zaken lokale bedrijven bezoeken, kunnen een paar eenvoudige vragen over data- en AI-rollen waardevolle inzichten opleveren. Heeft het bedrijf mensen in data-, analyse- of AI-functies in dienst, en verwacht het er meer aan te nemen? Waar publiceert het deze vacatures, en hoe makkelijk zijn ze te vinden voor kandidaten die op locatie zoeken? Welke vaardigheden zijn lokaal het moeilijkst te vinden? Werkt het bedrijf samen met mbo-scholen, hogescholen of universiteiten op het gebied van stages of projecten? Zou het bereid zijn geanonimiseerde informatie over wervingsproblemen met de gemeente te delen?
+
+Deze vragen passen natuurlijk in bestaande bedrijfsbezoeken en helpen de gemeente een realistisch beeld te krijgen van de lokale vraag, wat beleid op het gebied van onderwijs, wonen en bereikbaarheid kan voeden.
+
+## Terugkoppelen aan de raad
+
+Raadsleden vragen vaak wat economisch beleid daadwerkelijk oplevert. Een korte, feitelijke update over zichtbare lokale AI- en datavacatures, de sectoren waar ze vandaan komen en wat werkgevers melden over wervingsproblemen, geeft de raad concrete informatie. Presenteer het als één indicator naast andere, leg de beperkingen uit en laat zien hoe het samenhangt met beleidskeuzes, zoals samenwerking met onderwijsinstellingen of het verbeteren van openbaar vervoer naar bedrijventerreinen.
+
+## Wat een gemeente zelf kan doen
+
+Een gemeente kan op verschillende manieren bijdragen aan zichtbaarheid van lokale vacatures. Ze kan werkgevers bij bedrijfsbezoeken wijzen op het belang van doorzoekbare vacatures met een duidelijke locatie. Ze kan in haar eigen communicatie, zoals een ondernemersnieuwsbrief of een welkomstpakket voor nieuwe inwoners, verwijzen naar overzichten van lokale vacatures. Ze kan samenwerken met regionale opleidingen om studenten te wijzen op werkgevers in de gemeente. En ze kan als werkgever zelf het goede voorbeeld geven door haar eigen data- en AI-vacatures goed vindbaar te publiceren.
+
+## De gemeente als werkgever
+
+Gemeenten hebben zelf ook steeds vaker behoefte aan data- en AI-professionals, bijvoorbeeld voor beleidsondersteuning, dienstverlening en het beheer van de openbare ruimte. Die vacatures concurreren met het bedrijfsleven, waar salarissen soms hoger zijn. Een gemeente kan zich onderscheiden met maatschappelijke impact, goede arbeidsvoorwaarden en een korte reistijd voor inwoners. Een duidelijke, concrete vacature die die voordelen benoemt, maakt de gemeente aantrekkelijker voor lokaal talent.
+
+## Samenwerken met buurgemeenten
+
+De arbeidsmarkt houdt zich niet aan gemeentegrenzen. Een inwoner van de ene gemeente werkt vaak in een andere. Samenwerking tussen buurgemeenten, bijvoorbeeld binnen een regionaal economisch samenwerkingsverband, maakt het mogelijk om een realistischer beeld te krijgen van de regionale vraag en om gezamenlijk werkgevers te benaderen. Dat vergroot het effect en voorkomt dat gemeenten elkaar beconcurreren in plaats van samen de regio te versterken.
+
+## Een concreet voorbeeld
+
+Stel je een middelgrote gemeente voor waarvan het economische team merkt dat lokale technologiebedrijven moeite hebben met het vinden van dataprofessionals. Bij een reeks bedrijfsbezoeken worden de bovenstaande vragen gesteld. Daaruit blijkt dat veel bedrijven hun vacatures alleen op hun eigen website plaatsen, waar ze moeilijk te vinden zijn. De gemeente wijst bedrijven op mogelijkheden om vacatures op locatie doorzoekbaar te publiceren en neemt een verwijzing op in haar ondernemersnieuwsbrief. In een update aan de raad worden de bevindingen en de eerste stappen beschreven, met een eerlijke toelichting op wat nog niet bekend is.
+
+## Belangrijkste punten
+
+- Zichtbare vacatures geven een gemeente concrete, controleerbare informatie over lokale vraag naar AI- en datatalent.
+- Eenvoudige vragen bij bedrijfsbezoeken leveren waardevolle inzichten op.
+- Koppel feitelijk terug aan de raad, met aandacht voor beperkingen.
+- Een gemeente kan werkgevers wijzen op vindbaarheid en zelf het goede voorbeeld geven.
+- Samenwerking met buurgemeenten sluit beter aan bij de werkelijke arbeidsmarkt.
+- Dit initiatief vraagt weinig middelen en past in bestaand gemeentelijk werk.
+
+## Hoe je effect meet zonder nieuw systeem
+
+Een gemeente hoeft geen ingewikkeld systeem op te zetten om te volgen of vacatures zichtbaarder worden. Een eenvoudige aanpak volstaat. Kijk een paar keer per jaar hoeveel AI- en datavacatures in de gemeente doorzoekbaar zijn op een gespecialiseerd platform of een algemene vacaturesite, en noteer uit welke sectoren ze komen. Vraag bij bedrijfsbezoeken of werkgevers meer of andere reacties krijgen dan voorheen. Combineer dat met bestaande gegevens over werkgelegenheid en onderwijs. Zo ontstaat een beeld dat goed genoeg is voor beleid, zonder grote investeringen.
+
+## Waarom zichtbaarheid de relatie met ondernemers versterkt
+
+Ondernemers waarderen het als een gemeente hen concreet helpt. Een gesprek over wervingsproblemen dat leidt tot een praktische suggestie, zoals het beter vindbaar maken van vacatures, laat zien dat de gemeente meedenkt. Dat versterkt de relatie en maakt ondernemers eerder bereid om informatie te delen en mee te werken aan andere initiatieven. Een gemeente die alleen vragen stelt zonder iets terug te geven, merkt dat bedrijfsbezoeken na verloop van tijd minder opleveren.
+
+## Aansluiten bij onderwijsbeleid
+
+Informatie over lokale vraag naar AI- en datatalent is ook nuttig voor onderwijsbeleid. Gemeenten werken samen met mbo-scholen en hogescholen aan de aansluiting tussen onderwijs en arbeidsmarkt. Als blijkt dat lokale werkgevers moeite hebben met het vinden van bepaalde vaardigheden, kan dat een aanleiding zijn voor gesprekken met opleidingen over stages, praktijkopdrachten of aanvullende cursussen. Zo wordt zichtbaarheid van vacatures een bouwsteen voor breder beleid.
+
+## Een korte checklist
+
+Stel bij bedrijfsbezoeken vaste vragen over datafuncties, wijs werkgevers op vindbaarheid, verwijs in eigen communicatie naar lokale vacatures, rapporteer feitelijk aan de raad en werk samen met buurgemeenten.
+
+## Een veelvoorkomend misverstand
+
+Sommige gemeenten denken dat de arbeidsmarkt een taak is van de provincie, het UWV of de regionale ontwikkelingsmaatschappij, en dat een gemeente er weinig aan kan doen. Toch heeft een gemeente een unieke positie: ze kent lokale bedrijven, voert gesprekken met ondernemers en communiceert met inwoners. Zichtbaarheid van vacatures past precies bij die positie. Het vraagt geen nieuwe bevoegdheden of grote budgetten, alleen het bewust gebruiken van contacten die er al zijn. Een gemeente die dat doet, levert een concrete bijdrage aan de lokale economie zonder taken over te nemen van andere partijen.
+
+## Tot besluit
+
+Zichtbare vacatures zijn een klein, concreet instrument dat gemeentelijk economisch beleid tastbaarder maakt.
+
+## Wat inwoners eraan hebben
+
+Ook inwoners hebben baat bij zichtbare lokale vacatures. Wie in de gemeente woont en een baan zoekt in data of AI, vindt makkelijker werk dichtbij, met een kortere reistijd als gevolg. Voor de gemeente betekent dat minder verkeer en een sterkere band tussen inwoners en lokale bedrijven.
+
+## Eén eerste stap
+
+Neem bij de volgende ronde bedrijfsbezoeken twee vragen op over datafuncties en vindbaarheid van vacatures. Dat is genoeg om te beginnen en levert direct bruikbare informatie op.
+
 ## Waar te beginnen
 
 Bekijk of een verwijzing naar zichtbare, lokale AI/ML/Data-vacatures past bij bestaande communicatie richting inwoners of bestaande werkgeversrelaties, als een kleine toevoeging in plaats van een nieuw beleidsproject.

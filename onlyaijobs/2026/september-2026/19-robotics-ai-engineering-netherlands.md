@@ -1,6 +1,6 @@
 ---
 Title: "Robotics Engineer Jobs and AI in the Netherlands: Where Perception Meets Physical Constraints"
-Keywords: robotics engineer vacature, ai robotics jobs netherlands, robotics engineer netherlands, computer vision robotics, OnlyAIJobs
+Keywords: robotics engineer jobs netherlands, robotics engineer vacature, ai robotics jobs netherlands, robotics engineer netherlands, computer vision robotics, OnlyAIJobs
 Buyer Stage: Consideration / Job Search
 Target Persona: B (Experienced AI or ML engineer)
 Content Format: Career Guide

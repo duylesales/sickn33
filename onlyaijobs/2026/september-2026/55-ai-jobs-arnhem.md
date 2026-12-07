@@ -151,6 +151,14 @@ Because almost none of these vacancies has "AI" in the title, it helps to know w
 
 **Fashion speaks a different language.** In the fashion industry, the conversation is about collections, seasons, sizing and returns. Anyone who can translate models into less overproduction and fewer returns connects with both commercial goals and the sustainability ambitions the sector is increasingly held to.
 
+## Questions Worth Asking an Arnhem Employer
+
+Whether you are considering energy or fashion technology, ask questions that clarify the nature of the work. In energy, ask which part of the system your models will support, such as grid planning, congestion management, asset maintenance or market operations, and how decisions are made with your results. Ask about data from sensors, meters and network models, and how reliable it is. In fashion technology and e-commerce, ask about customer data, demand forecasting, assortment planning and returns, and how experiments are run. In both segments, ask how the data team is organised, what the technology stack looks like and how much time goes into data engineering versus analysis. Finally, ask about hybrid work and collaboration with colleagues in other cities, since many Arnhem employers operate nationally.
+
+## Moving Between Arnhem's Two Data Worlds
+
+Skills developed in one of Arnhem's segments can transfer to the other more than people expect. Forecasting, optimisation and data engineering are useful in both energy and retail, and experience in a regulated energy environment teaches documentation and governance habits that are valuable elsewhere. Professionals who stay in Arnhem can therefore build varied careers without moving.
+
 ## Key Takeaways
 
 - Arnhem is an energy capital with the headquarters of TenneT and Alliander and the energy cluster at Industriepark Kleefse Waard.

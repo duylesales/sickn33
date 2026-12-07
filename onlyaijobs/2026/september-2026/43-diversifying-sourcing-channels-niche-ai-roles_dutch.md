@@ -37,6 +37,69 @@ Een algemene "Software Engineer"-rol heeft een kandidatenpool die groot genoeg i
 
 Geen enkel kanaal vervangt de andere twee; elk bereikt een ander segment van dezelfde kleine totale pool.
 
+## Bijhouden welke kanalen echt werken
+
+Meerdere wervingskanalen helpen alleen als je leert welke goede kandidaten opleveren. Houd per vacature een eenvoudig overzicht bij: waar elke sollicitant vandaan kwam, wie een gesprek kreeg en wie een aanbod ontving. Vraag kandidaten in het eerste gesprek hoe ze de vacature vonden, want trackinglinks en formulieren vangen dat niet altijd op. Na een paar wervingsrondes ontstaan patronen.
+
+Sommige kanalen leveren veel sollicitaties maar weinig geschikte kandidaten op, terwijl andere een handvol sollicitanten opleveren die bijna allemaal relevant zijn. Voor nicherollen in AI is het tweede type meestal waardevoller. Gebruik die informatie om te bepalen waar je de volgende keer je beperkte wervingstijd investeert, en deel het met hiring managers zodat ze begrijpen waarom bepaalde kanalen voorrang krijgen.
+
+## De volgende nicherol voorbereiden voordat hij opengaat
+
+Het beste moment om te sourcen voor een zeldzame specialisatie is voordat de vacature bestaat. Houd contact met veelbelovende kandidaten uit eerdere rondes, bezoek relevante meetups en conferenties en onderhoud relaties met universitaire groepen die mensen in de specialisatie opleiden. Wanneer de volgende nicherol opengaat, begin je met warme contacten in plaats van een lege pijplijn, wat de zoektocht flink verkort.
+
+## Universiteiten en onderzoeksgroepen als bron
+
+Voor zeer specifieke specialisaties, zoals bepaalde toepassingen van computer vision, taaltechnologie of robotica, zijn universitaire onderzoeksgroepen vaak de beste bron. Promovendi en postdocs ronden hun onderzoek af en zoeken een volgende stap, en masterstudenten met een specifiek scriptieonderwerp hebben precies de kennis die je zoekt. Leg contact met hoogleraren en onderzoeksleiders, bied afstudeeropdrachten aan of nodig onderzoekers uit voor een lezing. Die relaties leveren op termijn kandidaten op die je via vacaturesites niet bereikt.
+
+## Communities en meetups
+
+Veel AI-specialisaties hebben eigen communities, online en offline. Denk aan meetups over MLOps, taaltechnologie of computer vision, open-sourceprojecten en online fora. Actief zijn in die communities, bijvoorbeeld door een presentatie te geven of een meetup te hosten, maakt je organisatie zichtbaar voor precies de mensen die je zoekt. Het is een investering in tijd, maar voor nicherollen vaak de meest effectieve.
+
+## Aanbevelingen van medewerkers
+
+Medewerkers kennen vaak mensen met vergelijkbare vaardigheden uit hun opleiding, eerdere werkgevers of communities. Een aanbevelingsprogramma, eventueel met een beloning, kan voor nicherollen veel opleveren. Vertel medewerkers concreet welk profiel je zoekt, zodat ze gericht kunnen denken aan mensen in hun netwerk. Aanbevolen kandidaten blijven bovendien vaak langer, omdat ze al iemand in het team kennen.
+
+## Gespecialiseerde vacaturesites
+
+Gespecialiseerde vacaturesites voor AI- en datarollen bereiken kandidaten die actief zoeken in deze categorie. Voor nicherollen zijn ze een nuttige aanvulling, omdat kandidaten kunnen filteren op categorie en locatie. Zorg dat je vacature in de juiste categorie staat en dat de titel de termen bevat waarop specialisten zoeken. Een verkeerd gecategoriseerde nicherol wordt door de juiste kandidaten simpelweg niet gevonden.
+
+## Internationale werving
+
+Voor sommige nicherollen is de groep kandidaten in Nederland zo klein dat internationale werving nodig is. Dat vraagt om extra voorbereiding: is de organisatie erkend referent bij de IND, hoe wordt een verhuizing ondersteund en is het team ingesteld op een Engelstalige collega? Wie die vragen vooraf beantwoordt, kan internationaal werven zonder vertraging in het proces.
+
+## Belangrijkste punten
+
+- Nicherollen vragen om meerdere kanalen, omdat elk kanaal maar een klein deel van de specialisten bereikt.
+- Houd bij welke kanalen geschikte kandidaten opleveren en stuur daarop bij.
+- Bouw relaties op met universiteiten, onderzoeksgroepen en communities voordat de vacature opengaat.
+- Aanbevelingen van medewerkers en gespecialiseerde vacaturesites vullen elkaar aan.
+- Bereid internationale werving voor als de Nederlandse kandidatenpool te klein is.
+- Consistente inspanning over meerdere wervingscycli werkt beter dan een eenmalige actie.
+
+## Tijd verdelen over kanalen
+
+Een recruiter of hiring manager heeft beperkte tijd. Verdeel die over de kanalen op basis van wat ze opleveren. Besteed het grootste deel aan de kanalen die bij eerdere rondes de meeste geschikte kandidaten gaven, en reserveer een kleiner deel voor het uitproberen van nieuwe kanalen. Evalueer na elke ronde of de verdeling klopt. Zo voorkom je dat je tijd verspilt aan kanalen die veel reacties maar weinig resultaat opleveren.
+
+## Een concreet voorbeeld
+
+Stel dat een bedrijf een specialist zoekt in tijdreeksvoorspelling voor de energiesector. Een algemene vacaturesite levert veel reacties op van data scientists zonder relevante ervaring. Een gespecialiseerde AI-vacaturesite levert een kleinere groep kandidaten op met data-ervaring. Een bericht in een community over energie en data levert twee kandidaten met precies de juiste combinatie. Een contact bij een universitaire onderzoeksgroep wijst op een promovendus die bijna klaar is. Uiteindelijk wordt de rol ingevuld via de community of de universiteit, maar zonder de breedte van meerdere kanalen was die kandidaat nooit gevonden.
+
+## Een korte checklist
+
+Kies drie tot vijf kanalen die passen bij de specialisatie, houd bij wat elk kanaal oplevert, investeer tussen vacatures in relaties en evalueer na elke ronde.
+
+## Kandidaatervaring over kanalen heen
+
+Kandidaten die via verschillende kanalen binnenkomen, moeten dezelfde ervaring krijgen. Een kandidaat die via een aanbeveling komt, verdient net zo'n snel en duidelijk proces als een kandidaat via een vacaturesite. Zorg dat alle kandidaten in hetzelfde systeem worden bijgehouden en dezelfde informatie krijgen. Voor nicherollen, waar elke kandidaat waardevol is, kan een slordige ervaring via één kanaal de reputatie van de organisatie in de hele niche schaden.
+
+## Geduld bij zeldzame specialisaties
+
+Voor de zeldzaamste rollen duurt werving langer, hoe goed de kanalen ook zijn. Accepteer dat, en gebruik de tijd om relaties op te bouwen. Een kandidaat die nu niet beschikbaar is, kan over een half jaar wel open staan voor een gesprek, als het contact goed is onderhouden.
+
+## Tot besluit
+
+Brede, consistente sourcing is voor nicherollen geen luxe, maar een voorwaarde om de zeldzame specialisten te vinden die je zoekt.
+
 ## Waar te beginnen
 
 Verdeel bij een smalle specialisatie je inspanning over meer dan één kanaal in plaats van één kanaal verder te optimaliseren. Een breder net voor een kleine pool presteert doorgaans beter dan een smallere, diepere inspanning op één kanaal alleen.

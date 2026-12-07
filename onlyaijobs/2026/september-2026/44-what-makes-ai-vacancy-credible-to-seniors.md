@@ -145,6 +145,14 @@ For senior candidates, the assessment of your organisation starts with the selec
 
 An opening like this names an existing system, a concrete problem and the role's decision-making scope - exactly the three things a senior candidate scans for in the first seconds.
 
+## How to Involve Your Senior Engineers in Writing the Vacancy
+
+The most credible vacancies for senior candidates are usually written with input from the people who already do the work. Ask a senior engineer or data scientist in your team to review the draft and answer a few questions: what problem will the new hire really work on in the first six months, which technical decisions are still open, what is frustrating about the current setup and what makes the work interesting? Their answers often produce the specific details that senior candidates look for, and they help remove vague phrases that come from generic templates. Involving the team also prepares them for interviews, because they will be able to discuss the same points consistently. When senior candidates later meet the team, they will recognise the vacancy text in what they hear, which builds trust.
+
+## Being Honest About Constraints
+
+Senior candidates know that every organisation has constraints, such as legacy systems, limited budgets or slow decision-making. Mentioning these honestly, together with what is being done about them, makes a vacancy more credible rather than less. It signals maturity and helps you attract people who are motivated by improving things rather than surprised by them after they join.
+
 ## Key Takeaways
 
 - Senior candidates look for evidence of technical substance: a concrete problem, honest technical debt and the hand of a technical team member.

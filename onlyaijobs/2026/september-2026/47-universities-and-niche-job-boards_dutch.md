@@ -39,6 +39,79 @@ Een platform dat AI-, ML- en datavacatures toont op exact adresniveau, met afsta
 
 **Een concreet hulpmiddel bij loopbaanadvies, niet een vervanging ervan.** Dit vervangt geen persoonlijke begeleiding - het geeft studenten iets concreets om zelf te checken tussen adviesgesprekken door.
 
+## Docenten en studieverenigingen betrekken
+
+Carrièrediensten zijn niet de enige route naar studenten. Docenten in data science, informatica, econometrie en verwante opleidingen hebben vaak het meest directe contact met studenten in hun laatste jaar, en velen worden om advies gevraagd over een eerste baan. Een kort bericht van een docent die verwijst naar een gespecialiseerde vacaturesite voor AI- en datarollen, gedeeld in een vakaankondiging of aan het einde van een scriptieseminar, kan precies de juiste groep op het juiste moment bereiken.
+
+Studieverenigingen organiseren ook carrièredagen, bedrijfsbezoeken en nieuwsbrieven, en staan meestal open voor nuttige, niet-commerciële informatie voor hun leden. Samenwerken met deze groepen verspreidt de boodschap zonder veel extra werk voor de carrièredienst zelf, en maakt dat de informatie voelt als advies van vertrouwde mensen in plaats van als een advertentie.
+
+## De samenwerking na een jaar evalueren
+
+Bekijk na een volledig studiejaar wat de samenwerking heeft opgeleverd. Vraag studenten in een alumni- of afstudeerenquête of ze de vacaturesite hebben gebruikt en nuttig vonden. Kijk of vragen aan de carrièredienst over AI- en databanen zijn veranderd. Bespreek met de vacaturesite welke inhoud het meest nuttig was. Gebruik die evaluatie om te besluiten of je de samenwerking voortzet, aanpast of uitbreidt, bijvoorbeeld naar andere faculteiten of naar alumni die een tweede baan zoeken.
+
+## Het juiste moment in het studiejaar
+
+Studenten denken op bepaalde momenten intensiever na over werk dan op andere. Het begin van het laatste studiejaar, de periode rond de scriptie en de laatste maanden voor het afstuderen zijn natuurlijke momenten om informatie over lokale vacatures te delen. Plan communicatie rond die momenten in plaats van eenmalig aan het begin van het jaar. Een herinnering op het juiste moment werkt beter dan veel berichten op willekeurige momenten.
+
+## Internationale studenten
+
+Internationale studenten hebben vaak minder zicht op de Nederlandse arbeidsmarkt en minder netwerk bij lokale werkgevers. Voor hen is een overzicht van AI- en datavacatures in de regio, met informatie over welke werkgevers Engelstalige teams hebben, extra waardevol. Werk daarvoor samen met de internationale dienst van de universiteit. Wijs ook op de mogelijkheden van het zoekjaar na afstuderen, en verwijs voor de actuele voorwaarden naar de IND.
+
+## Alumni als tweede doelgroep
+
+De samenwerking hoeft niet te stoppen bij afstuderen. Alumni die een paar jaar werken, zoeken soms een volgende stap en zijn dan opnieuw geïnteresseerd in vacatures in de regio. Neem een verwijzing naar lokale AI-vacatures op in alumninieuwsbrieven en -evenementen. Dat helpt alumni die naar de regio willen terugkeren en versterkt de band tussen de universiteit en haar oud-studenten.
+
+## Wat het de carrièredienst oplevert
+
+Voor carrièrediensten heeft een samenwerking met een gespecialiseerde vacaturesite praktische voordelen. Ze krijgen een concreet hulpmiddel om studenten naar te verwijzen, zonder zelf een overzicht te hoeven bijhouden. Ze kunnen beter inspelen op vragen over AI- en databanen, een groeiend onderwerp waarin generieke vacaturesites weinig houvast bieden. En ze kunnen laten zien dat ze studenten helpen om werk in de regio te vinden, wat aansluit bij de maatschappelijke rol van de universiteit.
+
+## Onafhankelijkheid bewaken
+
+Carrièrediensten werken met veel partijen en willen terecht onafhankelijk blijven. Een samenwerking met een vacaturesite hoeft die onafhankelijkheid niet in gevaar te brengen. Presenteer de site als een van de hulpmiddelen, naast andere bronnen, en maak duidelijk dat studenten zelf kiezen welke vacatures ze bekijken. Leg in een eenvoudige afspraak vast wat beide partijen doen, zodat er geen misverstanden ontstaan.
+
+## Belangrijkste punten
+
+- Studenten weten vaak niet welke AI- en datavacatures er in hun eigen regio zijn.
+- Een gespecialiseerde vacaturesite op adresniveau geeft carrièrediensten een concreet hulpmiddel.
+- Docenten en studieverenigingen bereiken studenten op het juiste moment.
+- Plan communicatie rond momenten in het studiejaar waarop studenten over werk nadenken.
+- Besteed extra aandacht aan internationale studenten en alumni.
+- Evalueer na een jaar en bewaak de onafhankelijkheid van de carrièredienst.
+
+## Een concreet voorbeeld van een samenwerking
+
+Stel je de carrièredienst van een technische universiteit voor die merkt dat veel masterstudenten data science na hun afstuderen vertrekken naar de Randstad. In overleg met een gespecialiseerde vacaturesite spreekt de carrièredienst af om in de nieuwsbrief voor laatstejaarsstudenten een vaste verwijzing op te nemen naar AI- en datavacatures in de regio. Twee docenten noemen de site in hun laatste colleges, en de studievereniging neemt hem op in de informatie voor haar carrièredag. De carrièredienst hoeft zelf geen vacatureoverzicht bij te houden, en studenten krijgen op het juiste moment een concreet beeld van wat er dichtbij te vinden is.
+
+Na een studiejaar vraagt de carrièredienst in de afstudeerenquête of studenten de verwijzing hebben gezien en gebruikt. De resultaten worden besproken met de vacaturesite en de faculteit, en op basis daarvan wordt de samenwerking uitgebreid naar een tweede opleiding.
+
+## Wat werkgevers eraan hebben
+
+Ook regionale werkgevers profiteren van zo'n samenwerking. Hun vacatures worden zichtbaar voor studenten die anders misschien alleen naar bekende namen in de grote steden zouden kijken. Dat is vooral waardevol voor middelgrote en kleine bedrijven zonder groot wervingsbudget. Carrièrediensten kunnen werkgevers in hun netwerk daarom wijzen op het belang van doorzoekbare vacatures met een duidelijke locatie. Zo versterkt de samenwerking zowel de kant van de studenten als die van de werkgevers.
+
+## Een korte checklist
+
+Spreek af wie wat doet, kies vaste momenten in het studiejaar, betrek docenten en studieverenigingen, besteed aandacht aan internationale studenten, en evalueer na een jaar.
+
+## Hogescholen en mbo-instellingen
+
+Hoewel dit artikel zich richt op universiteiten, gelden dezelfde principes voor hogescholen en mbo-instellingen. Ook daar zijn studenten die opgeleid worden voor data- en ICT-functies en die vaak niet weten welke werkgevers in de regio met data werken. Hogescholen hebben bovendien vaak sterke banden met regionale bedrijven via stages en praktijkopdrachten, wat een samenwerking met een gespecialiseerde vacaturesite extra waardevol maakt. Een carrièredienst van een hogeschool kan daarmee studenten helpen om na hun stage een baan te vinden bij een vergelijkbare werkgever in de buurt.
+
+## Wat studenten zelf kunnen doen
+
+Studenten hoeven niet te wachten tot een carrièredienst hen wijst op lokale vacatures. Zoek zelf op locatie en categorie, kijk welke werkgevers in de regio met data werken en volg hun websites. Vraag docenten welke bedrijven eerder stagiairs of afgestudeerden hebben aangenomen. Een actieve, regionale zoekstrategie levert vaak kansen op die bij een algemene zoekopdracht onzichtbaar blijven.
+
+## Tot besluit
+
+Een kleine, goed getimede verwijzing naar lokale AI- en datavacatures kan voor studenten het verschil maken tussen vertrekken en blijven. Voor carrièrediensten kost het weinig, en het past naadloos in bestaand werk.
+
+## Een korte toelichting op kosten
+
+Een samenwerking als deze vraagt van een carrièredienst vooral tijd voor afstemming en communicatie, geen grote budgetten. Dat maakt het een laagdrempelige stap die snel kan worden gezet.
+
+## Eén eerste stap
+
+Begin met één nieuwsbrief, één docent of één carrièredag. Kijk wat het oplevert en bouw van daaruit verder.
+
 ## Waar te beginnen
 
 Als je carrièreservice al studenten adviseert om regionaal te kijken, overweeg of een verwijzing naar een adresniveau-vacaturebank dat advies concreter maakt - een kleine toevoeging, geen nieuw programma.

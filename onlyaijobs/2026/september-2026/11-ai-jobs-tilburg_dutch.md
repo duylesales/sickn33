@@ -37,6 +37,60 @@ Een vacature bij een logistiek bedrijf noemt zelden "machine learning" expliciet
 | Vindt logistiek/toegepast modelleerwerk | Vaak niet | Ja |
 | Concurrentie | Hoger voor bekende titels | Lager voor onderbelichte rollen |
 
+## Welke vaardigheden logistieke werkgevers zoeken
+
+Logistieke bedrijven rond Tilburg hebben dataprofessionals nodig die begrijpen hoe goederen door magazijnen, distributiecentra en transportnetwerken bewegen. Nuttige vaardigheden zijn het voorspellen van vraag en volumes, optimalisatie en operations research voor routes en planning, simulatie, en data-engineering voor magazijnbeheer- en transportsystemen. Ervaring met SQL en Python is essentieel, en kennis van tools voor wiskundige optimalisatie is een sterke plus.
+
+Even belangrijk is operationeel begrip: weten wat de kosten in een magazijn bepaalt, waarom levervensters ertoe doen en hoe planners onder druk beslissen. Werkgevers waarderen kandidaten die een distributiecentrum kunnen bezoeken, met teamleiders kunnen praten en wat ze leren kunnen omzetten in praktische modellen. Afgestudeerden van Tilburg University of JADS die analyse combineren met kennis van bedrijfskunde of logistiek, zijn goed gepositioneerd voor deze rollen.
+
+## Vragen die je een logistieke werkgever in Tilburg kunt stellen
+
+Vraag welke operationele beslissingen je werk ondersteunt en hoe snel de resultaten worden gebruikt. Vraag of modellen draaien in planningssystemen of vooral analyse en rapportage ondersteunen. Vraag hoe vaak je op locatie bent, in magazijnen of bij planners. Vraag naar de kwaliteit van data uit magazijn- en transportsystemen, want die bepaalt hoeveel van je tijd naar opschonen gaat. Vraag ten slotte hoe het bedrijf succes meet, zoals lagere kosten, minder vertraging of beter gebruik van capaciteit. Het antwoord laat zien of datawerk echt wordt gewaardeerd.
+
+## De rol van Tilburg University en JADS
+
+Tilburg University heeft een sterke reputatie in econometrie, data science en bedrijfskunde, en is met de TU/e betrokken bij de Jheronimus Academy of Data Science in 's-Hertogenbosch. Afgestudeerden van deze opleidingen combineren vaak kwantitatieve vaardigheden met kennis van organisaties en markten. Dat profiel sluit goed aan bij logistieke bedrijven, adviesbureaus en financiële dienstverleners in de regio.
+
+Voor werkzoekenden betekent dit dat universitaire netwerken een belangrijke ingang zijn. Carrièredagen, gastcolleges van bedrijven en afstudeerprojecten bij regionale werkgevers leiden regelmatig tot banen. Ook voor ervaren professionals zijn lezingen en evenementen van deze instellingen een manier om in contact te komen met teams die aan interessante vraagstukken werken.
+
+## Een concreet beeld van werken in een distributiecentrum
+
+Stel je een data-analist voor bij een logistieke dienstverlener met een groot distributiecentrum aan de rand van Tilburg. Een typische week begint met de vraag van een operationeel manager waarom de productiviteit in een bepaalde zone achterblijft. De analist haalt data uit het magazijnbeheersysteem, ontdekt dat orderpieken op bepaalde dagen niet goed worden voorspeld en bouwt een eenvoudig model dat de verwachte orderaantallen per uur voorspelt. Het model wordt besproken met planners, die feedback geven over feestdagen, acties van klanten en weersinvloeden die in de data niet zichtbaar waren.
+
+Na een paar iteraties gebruikt de planning het model om personeel beter in te zetten. Het effect is niet spectaculair, maar wel direct meetbaar in minder overuren en minder vertraging. Dat is kenmerkend voor logistiek datawerk: de waarde zit in de verbinding tussen analyse en operatie, en in het vertrouwen dat je opbouwt bij de mensen die het werk uitvoeren.
+
+## De regio rond Tilburg meenemen in je zoektocht
+
+Tilburg ligt in een gebied met veel logistieke en industriële werkgevers binnen korte reisafstand. Waalwijk, Oosterhout, Breda en Den Bosch hebben grote bedrijventerreinen met distributiecentra, en Eindhoven ligt op korte afstand met de trein. Wie alleen op de stadsnaam Tilburg zoekt, mist een groot deel van deze werkgevers. Zoek daarom op reisafstand vanaf je woning en neem de bedrijventerreinen in de regio mee.
+
+Houd er rekening mee dat sommige distributiecentra slecht met het openbaar vervoer bereikbaar zijn. Vraag naar de bereikbaarheid en of de werkgever vervoer of een fietsregeling aanbiedt. Voor kantoorfuncties in data en planning is hybride werken vaak mogelijk, maar regelmatige aanwezigheid op locatie blijft belangrijk om de operatie te begrijpen.
+
+## Belangrijkste punten
+
+- Tilburg combineert twee segmenten: logistiek datawerk en academisch of financieel georiënteerd datawerk.
+- Logistieke werkgevers zoeken voorspellen, optimalisatie, simulatie en operationeel begrip.
+- Vraag welke beslissingen je werk ondersteunt, hoe vaak je op locatie bent en hoe succes wordt gemeten.
+- Tilburg University en JADS vormen een belangrijke ingang naar werkgevers in de regio.
+- Zoek in de hele regio, inclusief Waalwijk, Oosterhout, Breda en Den Bosch.
+
+## Starten in Tilburg als junior
+
+Junioren in Tilburg hebben baat bij de nauwe banden tussen de universiteit, JADS en regionale werkgevers. Stages en afstudeeropdrachten bij logistieke bedrijven, adviesbureaus en financiële dienstverleners zijn een gebruikelijke route naar een eerste baan. Ook traineeprogramma's bij grotere logistieke dienstverleners bieden een goede start, omdat je in korte tijd verschillende afdelingen en locaties leert kennen.
+
+Wie zonder stage-ervaring solliciteert, kan zich onderscheiden met een project dat aansluit bij de logistiek. Denk aan een voorspelling van vraag op basis van open data, een eenvoudige routeoptimalisatie of een simulatie van een magazijnproces. Beschrijf daarbij niet alleen de techniek, maar ook welke operationele beslissing je model zou ondersteunen en welke beperkingen je zag. Logistieke werkgevers zoeken mensen die begrijpen dat een model pas waarde heeft als planners het gebruiken.
+
+## Hybride werken in een operationele omgeving
+
+In logistiek datawerk is hybride werken mogelijk, maar minder vanzelfsprekend dan in een puur digitale omgeving. Wie modellen bouwt voor magazijnen en transport, moet de operatie regelmatig zien om te begrijpen wat de data betekent. Veel werkgevers verwachten daarom dat je een deel van de week op locatie bent. Vraag hoe dat in de praktijk is geregeld en of je bij verschillende vestigingen komt.
+
+## Netwerken in Tilburg
+
+Tilburg heeft een compacte datagemeenschap rond de universiteit, JADS en logistieke bedrijven. Gastcolleges, carrièredagen en bijeenkomsten over logistiek en supply chain zijn goede plekken om werkgevers te leren kennen en te horen welke teams groeien.
+
+## Leven in Tilburg
+
+Tilburg is een studentenstad met relatief betaalbare woningen in vergelijking met de Randstad, goede treinverbindingen en korte afstanden binnen de stad. Dat maakt de stad aantrekkelijk voor wie een korte reistijd belangrijk vindt.
+
 ## Waar te beginnen
 
 Als je uit een data science- of statistiekopleiding komt en denkt dat je alleen in de Randstad "echt" AI-werk vindt, is Tilburg de moeite van het checken waard - juist omdat het minder concurrentie kent voor precies het soort toegepast modelleerwerk dat een logistiek bedrijf nodig heeft.

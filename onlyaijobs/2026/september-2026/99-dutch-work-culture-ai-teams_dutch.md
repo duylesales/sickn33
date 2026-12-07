@@ -1,6 +1,6 @@
 ---
 Title: "Nederlandse werkcultuur in AI-teams: wat directheid werkelijk betekent"
-Keywords: nederlandse werkcultuur tech, werken in nederland ai team, internationale medewerker nederland, feedbackcultuur nederland, OnlyAIJobs
+Keywords: nederlandse werkcultuur ai teams, nederlandse werkcultuur tech, werken in nederland ai team, internationale medewerker nederland, feedbackcultuur nederland, OnlyAIJobs
 Buyer Stage: Onboarding / First Role
 Target Persona: B (Internationale AI/ML-engineer)
 Content Format: Career Guide

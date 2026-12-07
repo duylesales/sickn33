@@ -35,6 +35,77 @@ Een senior AI-kandidaat heeft al meerdere vacatureteksten gelezen die veel belov
 
 Junior kandidaten hebben minder referentiekader om een generieke vacaturetekst te herkennen als generiek. Senior kandidaten hebben dat referentiekader wel, en interpreteren vage taal vaak als een teken dat het team zelf niet scherp weet wat het zoekt - een rood signaal, niet een neutraal signaal.
 
+## Senior engineers betrekken bij het schrijven
+
+De meest geloofwaardige vacatures voor senior kandidaten worden meestal geschreven met inbreng van de mensen die het werk al doen. Vraag een senior engineer of data scientist in je team om het concept te lezen en een paar vragen te beantwoorden: aan welk probleem gaat de nieuwe collega in de eerste zes maanden echt werken, welke technische beslissingen liggen nog open, wat is frustrerend aan de huidige situatie en wat maakt het werk interessant?
+
+Hun antwoorden leveren vaak precies de specifieke details op waar senior kandidaten naar zoeken, en helpen vage formuleringen uit standaardsjablonen te verwijderen. Het team betrekken bereidt hen ook voor op gesprekken, omdat ze dezelfde punten consistent kunnen bespreken. Wanneer senior kandidaten later het team ontmoeten, herkennen ze de vacaturetekst in wat ze horen, en dat bouwt vertrouwen op.
+
+## Eerlijk zijn over beperkingen
+
+Senior kandidaten weten dat elke organisatie beperkingen heeft, zoals oude systemen, beperkte budgetten of trage besluitvorming. Die beperkingen eerlijk benoemen, samen met wat eraan wordt gedaan, maakt een vacature geloofwaardiger in plaats van minder aantrekkelijk. Het laat volwassenheid zien en helpt je mensen aan te trekken die gemotiveerd worden door het verbeteren van dingen in plaats van erdoor verrast te worden na hun start.
+
+## Invloed en verantwoordelijkheid beschrijven
+
+Senior kandidaten willen weten hoeveel invloed ze krijgen. Mogen ze meebeslissen over architectuur en tooling? Hebben ze inspraak in de prioriteiten van het team? Begeleiden ze junioren? Rapporteren ze aan iemand met technische kennis? Beschrijf die punten concreet. Een senior die niet weet of hij of zij invloed krijgt, gaat ervan uit dat dat niet zo is, en solliciteert elders.
+
+## De technische context concreet maken
+
+Seniors lezen een vacature op zoek naar de technische werkelijkheid. Welke data is er, hoe groot en in welke staat? Welke modellen draaien in productie en hoe worden ze bewaakt? Welke infrastructuur wordt gebruikt en waar knelt het? Een vacature die deze vragen beantwoordt, laat zien dat de organisatie weet waar ze staat. Een vacature die alleen spreekt over "innovatieve AI-oplossingen" zonder details, roept bij seniors argwaan op.
+
+## Beloning en voorwaarden
+
+Senior kandidaten zijn vaak goed geïnformeerd over de markt en hebben meerdere opties. Een vacature zonder salarisindicatie wordt door veel seniors overgeslagen, omdat ze niet willen investeren in een proces dat financieel niet blijkt te passen. Noem een realistische bandbreedte en vermeld de belangrijkste voorwaarden, zoals opleidingsbudget, pensioen en flexibiliteit. Dat laat zien dat je de kandidaat serieus neemt.
+
+## Het selectieproces voor seniors
+
+Seniors verwachten een selectieproces dat past bij hun ervaring. Lange thuisopdrachten die bedoeld zijn voor junioren, schrikken hen af. Een gesprek over eerdere projecten, een technische discussie over een realistisch probleem of een architectuursessie met het team past beter. Beschrijf het proces in de vacature, zodat seniors weten wat ze kunnen verwachten. Een respectvol, efficiënt proces is voor seniors een belangrijk signaal over de cultuur van de organisatie.
+
+## De rol van de hiring manager
+
+Seniors willen weten met wie ze gaan werken en aan wie ze rapporteren. Een vacature waarin de hiring manager kort vertelt wie hij of zij is en waarom deze rol belangrijk is, maakt de vacature persoonlijker en geloofwaardiger. Zorg dat de hiring manager vroeg in het proces met de kandidaat spreekt, want voor seniors is die relatie vaak doorslaggevend.
+
+## Belangrijkste punten
+
+- Senior kandidaten zoeken concrete problemen, open beslissingen en eerlijke beperkingen.
+- Generieke taal schrikt seniors sneller af dan junioren.
+- Betrek senior engineers bij het schrijven van de vacature.
+- Beschrijf invloed, technische context, beloning en het selectieproces concreet.
+- Laat de hiring manager vroeg in het proces zichtbaar zijn.
+- Gebruik feedback van sollicitanten om de tekst steeds te verbeteren.
+
+## Wat senior kandidaten afschrikt
+
+Een paar elementen schrikken senior kandidaten vrijwel altijd af. Een lange lijst van tools en technieken zonder samenhang wekt de indruk dat de organisatie niet weet wat ze zoekt. Termen als "rockstar", "ninja" of "guru" klinken onprofessioneel. Beloftes over "baanbrekende AI" zonder enige concrete toelichting roepen twijfel op. Eisen die niet passen bij seniorniveau, zoals een lange thuisopdracht of een test van basiskennis, voelen respectloos. En het ontbreken van informatie over het team, de rapportagelijn en de beloning doet vermoeden dat er iets te verbergen valt.
+
+Controleer je vacature daarom op deze punten voordat je hem publiceert. Elk element dat seniors afschrikt, verkleint de groep kandidaten die je wilt bereiken.
+
+## Hoe seniors een vacature vinden
+
+Senior kandidaten zoeken minder actief dan junioren. Veel seniors hebben een baan en kijken alleen rond als een interessante kans voorbijkomt. Ze worden bereikt via hun netwerk, via recruiters die hen benaderen of via gespecialiseerde kanalen die ze af en toe bekijken. Een vacature voor een senior rol moet daarom niet alleen goed geschreven zijn, maar ook actief worden verspreid: via het netwerk van het team, via gerichte benadering en via kanalen waar seniors komen.
+
+Een vacature die door een senior engineer in het eigen netwerk wordt gedeeld, met een persoonlijke toelichting, bereikt seniors vaak beter dan elke advertentie. Seniors vertrouwen het oordeel van vakgenoten meer dan dat van een werkgever.
+
+## Het eerste gesprek met een senior
+
+Het eerste gesprek met een senior kandidaat is net zo goed een gesprek waarin de kandidaat de organisatie beoordeelt als andersom. Bereid je daarop voor. Zorg dat er iemand met technische kennis aan tafel zit die vragen over data, infrastructuur en architectuur kan beantwoorden. Wees open over uitdagingen en ambities. En laat de kandidaat ruimte om vragen te stellen. Een gesprek waarin de senior het gevoel heeft serieus genomen te worden, vergroot de kans dat hij of zij doorgaat in het proces.
+
+## Feedback van senior sollicitanten gebruiken
+
+Vraag senior kandidaten na het proces, ook als ze niet zijn aangenomen of zelf hebben afgezegd, wat hen in de vacature aansprak en wat ontbrak. Seniors geven vaak heldere, bruikbare feedback, omdat ze veel vacatures hebben gezien. Gebruik die inzichten om de tekst voor de volgende senior rol aan te scherpen. Na een paar rondes ontstaat zo een vacature die precies de vragen beantwoordt die seniors stellen.
+
+## Een korte checklist
+
+Beschrijf het probleem, de open beslissingen, de technische context, de invloed, de beperkingen, de beloning, het selectieproces en de hiring manager. Laat een senior engineer de tekst lezen voordat je publiceert.
+
+## Snelheid in het proces
+
+Seniors worden vaak door meerdere werkgevers tegelijk benaderd. Een proces dat weken stil ligt, verliest hen aan een organisatie die sneller beslist. Plan gesprekken snel na elkaar en geef binnen een paar dagen feedback, zodat de kandidaat merkt dat de interesse serieus is.
+
+## Tot besluit
+
+Een geloofwaardige vacature voor seniors is concreet, eerlijk en respectvol. Dat kost meer moeite, maar trekt precies de ervaren mensen aan die je team verder helpen.
+
 ## Waar te beginnen
 
 Laat een technisch teamlid meeschrijven aan de vacaturetekst, wees specifiek over het huidige probleem en de bestaande technische schuld, en vermijd taal die evengoed bij honderd andere vacatures zou passen.
