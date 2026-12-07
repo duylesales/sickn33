@@ -4,6 +4,25 @@
 
 ### Tháng 12
 
+#### Ngày 07
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 12 ảnh đại diện siêu thực (Bài `30` - `41`, Cụm `november-2026`)**:
+  - Áp dụng nghiêm ngặt quy tắc tương phản góc máy liên tiếp (luân phiên 6 archetype: kiến trúc rộng, over-the-shoulder, sân gạch ngoài trời, góc cao gác lửng, cận cảnh tay & tài liệu, hành lang kính POV, phòng lounge, góc thấp hướng trần gỗ, sân thượng golden hour, bàn vẽ kỹ thuật, bảng ghim thiết kế), tuyệt đối không phần cứng/USB/server rack và không bố cục laptop trên bàn.
+  - 12 file ảnh đã lưu và nhúng EXIF GPS + Title + Keywords trong `manifera/2026/november-2026/`:
+    - `30-it-outsourcing-company-in-vietnam-geopolitical-de-risking_pic.jpg`
+    - `31-web-application-development_pic.jpg`
+    - `32-dedicated-development-team-staff-augmentation-delusion_pic.jpg`
+    - `33-custom-web-application-development-company_pic.jpg`
+    - `34-offshore-dedicated-development-team-compliance-risk_pic.jpg`
+    - `35-web-application-development-services_pic.jpg`
+    - `36-it-software-development-company-audit-trail-collapse_pic.jpg`
+    - `37-software-development-firm_pic.jpg`
+    - `38-software-services_pic.jpg`
+    - `39-custom-software-development-companies_pic.jpg`
+    - `40-application-development-cost_pic.jpg`
+    - `41-app-development-for-mobile_pic.jpg`
+  - **Ghi chú quota**: Các bài còn lại (`42` - `60`, 19 bài) tạm dừng do công cụ tạo ảnh chạm giới hạn quota (`HTTP 429 RESOURCE_EXHAUSTED`, hồi lại sau ~4h58m).
+
 #### Ngày 03
 
 - **Đồng bộ & Đăng tải batch `extra-3-longtail` (#01–#12) lên website Manifera**:
