@@ -1,5 +1,6 @@
 ---
 Titel: "Hoe Weet Ik Wanneer Mijn AI-Gebouwde App Uitvalt?"
+Beschrijving: "Richt een slimme monitoringopzet in voor Lovable-, Bolt- en v0-apps: uptimecontroles, health endpoints, error tracking en telefoonmeldingen bij uitval."
 Trefwoorden: monitoring ai-gebouwde app, uptime monitoring lovable, error tracking supabase, meldingen bij uitval app, LaunchStudio, Manifera
 Koperfase: Bewustwording
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-26",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-do-i-know-when-my-ai-built-app-goes-down" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google SRE Book: Monitoring Distributed Systems", "url": "https://sre.google/sre-book/monitoring-distributed-systems/" },
     { "@type": "CreativeWork", "name": "Sentry documentation", "url": "https://docs.sentry.io/" },
@@ -74,7 +75,7 @@ Te veel meldingen en u gaat ze negeren. Begin met een handvol, stel de drempels 
 
 ## Wat U Doet als een Melding Afgaat
 
-1. Bevestig het probleem (open de app, controleer het health endpoint)
+1. Bevestig het probleem [open de app, controleer het health endpoint]
 2. Controleer de statuspagina's van providers
 3. Controleer recente deployments en draai terug als een release de oorzaak is
 4. Communiceer vroeg met getroffen klanten
@@ -178,7 +179,7 @@ Monitoring gaat vanzelf samen met back-ups en een stagingomgeving. Onze gidsen o
 
 ## Het Laten Inrichten
 
-Monitoring en meldingen zitten in elke lancering van LaunchStudio, en de beheerde hosting van €49 per maand in het Launch & Grow-pakket omvat uptimemonitoring. LaunchStudio wordt ondersteund door Manifera, dat productiesystemen draait voor enterpriseklanten, met teams in Ho Chi Minh-stad die voorlopen op de Europese tijd; zie [het offshore-ontwikkelmodel van Manifera](https://www.manifera.com/services/offshore-software-development/). Voor het inrichten van error tracking is [de documentatie van Sentry](https://docs.sentry.io/) een veelgebruikte bron. Monitoring is een van de 25 controles in onze [checklist voor een vibe code-audit](https://launchstudio.eu/nl/blog/vibe-code-audit-checklist-25-checks-before-launch).
+Monitoring en meldingen zitten in elke lancering van LaunchStudio, en de beheerde hosting van €49 per maand in het Launch & Grow-pakket omvat uptimemonitoring. LaunchStudio wordt ondersteund door Manifera, dat productiesystemen draait voor enterpriseklanten, met teams in Ho Chi Minh-stad die voorlopen op de Europese tijd; zie [het offshore-ontwikkelmodel van Manifera](https://www.manifera.com/services/offshore-software-development/). Voor het inrichten van error tracking is [de documentatie van Sentry](https://docs.sentry.io/) een veelgebruikte bron. Monitoring is een van de 25 controles in onze [checklist voor een vibe code-audit](https://launchstudio.eu/vibe-code-audit-checklist-25-controles-voordat-u-lanceert/).
 
 ## Praktijkvoorbeeld
 
@@ -195,9 +196,9 @@ LaunchStudio voegde uptimecontroles en een health endpoint toe, error tracking m
 > *"De app is nooit uitgevallen. Hij stopte gewoon met het enige wat ertoe deed, en niets vertelde het me."*
 > - **Daphne Kok, Oprichter, Retraitepas (Bergen)**
 
-**Kosten & Doorlooptijd:** €980 (Launch Ready-pakket: uptime, health endpoint, error tracking, bedrijfscontroles en rechtzetten van boekingen) - afgerond in 3 werkdagen.
+**Kosten & Doorlooptijd:** €980 [Launch Ready-pakket: uptime, health endpoint, error tracking, bedrijfscontroles en rechtzetten van boekingen] - afgerond in 3 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat is de eenvoudigste monitoring voor een kleine AI-gebouwde app?
 

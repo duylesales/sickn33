@@ -1,5 +1,6 @@
 ---
 Title: "How Do I Know When My AI-Built App Goes Down?"
+Description: "Set up a simple monitoring stack for Lovable, Bolt, and v0 apps: uptime checks, health endpoints, error tracking, and phone alerts for silent failures."
 Keywords: monitor ai-built app, uptime monitoring lovable, error tracking supabase, app down alerts, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-26",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-do-i-know-when-my-ai-built-app-goes-down" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/how-do-i-know-when-my-ai-built-app-goes-down/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google SRE Book: Monitoring Distributed Systems", "url": "https://sre.google/sre-book/monitoring-distributed-systems/" },
     { "@type": "CreativeWork", "name": "Sentry documentation", "url": "https://docs.sentry.io/" },
@@ -74,7 +75,7 @@ Too many alerts and you will ignore them. Start with a handful, tune thresholds 
 
 ## What to Do When an Alert Fires
 
-1. Confirm the problem (open the app, check the health endpoint)
+1. Confirm the problem [open the app, check the health endpoint]
 2. Check provider status pages
 3. Check recent deployments and roll back if a release caused it
 4. Communicate with affected customers early
@@ -178,7 +179,7 @@ Monitoring pairs naturally with backups and staging. Our guides on backing up a 
 
 ## Getting It Set Up
 
-Monitoring and alerting are included in every LaunchStudio launch, and the Launch & Grow package's €49 per month managed hosting includes uptime monitoring. LaunchStudio is powered by Manifera, which runs production systems for enterprise clients, with teams in Ho Chi Minh City working ahead of European time; see [Manifera's offshore development model](https://www.manifera.com/services/offshore-software-development/). For error tracking setup, [Sentry's documentation](https://docs.sentry.io/) is a common reference. Monitoring is one of the 25 checks in our [vibe code audit checklist](https://launchstudio.eu/en/blog/vibe-code-audit-checklist-25-checks-before-launch).
+Monitoring and alerting are included in every LaunchStudio launch, and the Launch & Grow package's €49 per month managed hosting includes uptime monitoring. LaunchStudio is powered by Manifera, which runs production systems for enterprise clients, with teams in Ho Chi Minh City working ahead of European time; see [Manifera's offshore development model](https://www.manifera.com/services/offshore-software-development/). For error tracking setup, [Sentry's documentation](https://docs.sentry.io/) is a common reference. Monitoring is one of the 25 checks in our [vibe code audit checklist](https://launchstudio.eu/en/vibe-code-audit-checklist-25-checks-before-you-launch/).
 
 ## Real example
 
@@ -195,9 +196,9 @@ LaunchStudio added uptime checks and a health endpoint, error tracking with aler
 > *"The app never went down. It just stopped doing the one thing that mattered, and nothing told me."*
 > - **Daphne Kok, Founder, Retraitepas (Bergen)**
 
-**Cost & Timeline:** €980 (Launch Ready package: uptime, health endpoint, error tracking, business checks and reconciliation) - completed in 3 business days.
+**Cost & Timeline:** €980 [Launch Ready package: uptime, health endpoint, error tracking, business checks and reconciliation] - completed in 3 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What is the simplest monitoring for a small AI-built app?
 
