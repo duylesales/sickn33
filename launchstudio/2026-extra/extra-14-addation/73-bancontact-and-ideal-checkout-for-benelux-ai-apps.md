@@ -1,5 +1,6 @@
 ---
 Title: "Bancontact and iDEAL Checkout for Benelux AI-Built Apps"
+Description: "Build a Benelux checkout with Bancontact and iDEAL in Stripe or Mollie: SEPA Direct Debit mandates, Flemish/French language, VAT rules, and webhooks."
 Keywords: bancontact integration, benelux payments ai app, ideal bancontact checkout, belgian customers payment, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-21",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/bancontact-and-ideal-checkout-for-benelux-ai-apps" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/bancontact-and-ideal-checkout-for-benelux-ai-built-apps/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Bancontact", "url": "https://www.bancontact.com/" },
     { "@type": "CreativeWork", "name": "iDEAL", "url": "https://www.ideal.nl/en/" },
@@ -55,17 +56,17 @@ Bancontact is the Belgian debit scheme, used both with cards and through the Pay
 
 **With Mollie:** enable both methods in your website profile. Mollie's hosted checkout shows available methods; you can also pre-select a method based on the customer's country.
 
-In both cases, payments are created server-side and confirmed through verified webhooks, as explained in our [Mollie integration guide](https://launchstudio.eu/en/blog/mollie-integration-for-ai-built-apps-step-by-step).
+In both cases, payments are created server-side and confirmed through verified webhooks, as explained in our [Mollie integration guide](https://launchstudio.eu/en/mollie-integration-for-ai-built-apps-step-by-step/).
 
 ## Subscriptions Across Both Countries
 
-Neither iDEAL nor Bancontact is itself a recurring method. For subscriptions, the first payment with either method can be used to set up a SEPA Direct Debit mandate, which then collects renewals. Both Stripe and Mollie support this pattern for iDEAL and Bancontact. Our article on [iDEAL recurring payments](https://launchstudio.eu/en/blog/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie) explains the flow.
+Neither iDEAL nor Bancontact is itself a recurring method. For subscriptions, the first payment with either method can be used to set up a SEPA Direct Debit mandate, which then collects renewals. Both Stripe and Mollie support this pattern for iDEAL and Bancontact. Our article on [iDEAL recurring payments](https://launchstudio.eu/en/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie/) explains the flow.
 
 ## Language and Details
 
 - Belgium is bilingual for most of your audience: Dutch (Flanders) and French (Wallonia and Brussels). At minimum, offer Dutch and English; add French if you target Wallonia or Brussels.
 - Dutch in Flanders differs in vocabulary and tone from Dutch in the Netherlands; customers notice.
-- VAT rates differ: 21% standard in both countries, but reduced rates differ, and B2B cross-border sales usually use reverse charge. See our guide on [BTW and invoices](https://launchstudio.eu/en/blog/btw-and-invoices-for-saas-in-the-netherlands-what-your-checkout-needs).
+- VAT rates differ: 21% standard in both countries, but reduced rates differ, and B2B cross-border sales usually use reverse charge. See our guide on [BTW and invoices](https://launchstudio.eu/en/btw-and-invoices-for-saas-in-the-netherlands-what-your-checkout-needs/).
 
 ## Common Mistakes in AI-Built Checkouts
 
@@ -174,9 +175,9 @@ LaunchStudio enabled Bancontact alongside iDEAL in Stripe, configured the first 
 > *"I built a Belgian beer club with a Dutch checkout. My own neighbours couldn't pay the way they normally pay."*
 > - **Bert Willaert, Founder, Hopkist (Antwerp)**
 
-**Cost & Timeline:** €2,250 (Launch & Grow package: Bancontact, mandate-based subscriptions, multilingual checkout, VAT display and dunning) - completed in 7 business days, plus €49/month managed hosting.
+**Cost & Timeline:** €2,250 [Launch & Grow package: Bancontact, mandate-based subscriptions, multilingual checkout, VAT display and dunning] - completed in 7 business days, plus €49/month managed hosting.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I need Bancontact if I already accept cards?
 
