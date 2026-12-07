@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 07
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 28 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/28-is-the-supabase-anon-key-safe-dutch.md)
+  - **Tiêu đề EN**: *Is the Supabase Anon Key Safe to Expose in My App?*
+  - **Tiêu đề NL**: *Is de Anon Key van Supabase Veilig om in Mijn App te Tonen?*
+  - **Slug Full Title EN / NL**: `is-the-supabase-anon-key-safe-to-expose-in-my-app` / `is-de-anon-key-van-supabase-veilig-om-in-mijn-app-te-tonen`
+  - **Yoast SEO Focus Keyphrase**: EN: `is supabase anon key safe` / NL: `is supabase anon key veilig` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2599`).
+    - **Đăng tải bản EN (Post ID: 2600)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2599`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2601)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2599`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 28 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/is-the-supabase-anon-key-safe-to-expose-in-my-app/](https://launchstudio.eu/en/is-the-supabase-anon-key-safe-to-expose-in-my-app/) (Post ID: `2600`)
+    - NL: [https://launchstudio.eu/is-de-anon-key-van-supabase-veilig-om-in-mijn-app-te-tonen/](https://launchstudio.eu/is-de-anon-key-van-supabase-veilig-om-in-mijn-app-te-tonen/) (Post ID: `2601`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 25 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/25-can-i-publish-my-lovable-app-to-the-app-store.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/25-can-i-publish-my-lovable-app-to-the-app-store.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/25-can-i-publish-my-lovable-app-to-the-app-store-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/25-can-i-publish-my-lovable-app-to-the-app-store-dutch.md)
