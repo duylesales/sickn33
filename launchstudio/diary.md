@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 07
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 32 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users-dutch.md)
+  - **Tiêu đề EN**: *Can a Lovable App Handle Real Users? Where It Scales and Where It Strains*
+  - **Tiêu đề NL**: *Kan een Lovable-App Echte Gebruikers Aan? Waar Hij Schaalt en Waar Hij Onder Druk Komt*
+  - **Slug Full Title EN / NL**: `can-a-lovable-app-handle-real-users-where-it-scales-and-where-it-strains` / `kan-een-lovable-app-echte-gebruikers-aan-waar-hij-schaalt-en-waar-hij-onder-druk-komt`
+  - **Yoast SEO Focus Keyphrase**: EN: `can lovable handle real users` / NL: `kan lovable echte gebruikers aan` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2609`).
+    - **Đăng tải bản EN (Post ID: 2610)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2609`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2611)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2609`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 32 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/can-a-lovable-app-handle-real-users-where-it-scales-and-where-it-strains/](https://launchstudio.eu/en/can-a-lovable-app-handle-real-users-where-it-scales-and-where-it-strains/) (Post ID: `2610`)
+    - NL: [https://launchstudio.eu/kan-een-lovable-app-echte-gebruikers-aan-waar-hij-schaalt-en-waar-hij-onder-druk-komt/](https://launchstudio.eu/kan-een-lovable-app-echte-gebruikers-aan-waar-hij-schaalt-en-waar-hij-onder-druk-komt/) (Post ID: `2611`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 30 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/30-how-to-migrate-from-lovable-cloud-to-your-own-supabase-dutch.md)
