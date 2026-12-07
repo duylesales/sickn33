@@ -1,5 +1,6 @@
 ---
 Title: "Is the Supabase Anon Key Safe to Expose in My App?"
+Description: "The Supabase anon key is designed to be public, but only safe with proper RLS. Learn anon vs service role keys, real risks, and a 5-minute app check."
 Keywords: is supabase anon key safe, supabase anon key public, supabase publishable key, supabase service role key, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -17,7 +18,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-05",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/is-the-supabase-anon-key-safe" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/is-the-supabase-anon-key-safe-to-expose-in-my-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: API keys", "url": "https://supabase.com/docs/guides/api/api-keys" },
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
@@ -76,7 +77,7 @@ Everything. Read every table, change any row, delete data, create admin users, a
 2. **Decode it if it is a JWT.** Legacy keys are JWTs; paste it into a JWT decoder and check the `role` claim. `anon` is fine. `service_role` is an emergency.
 3. **If it starts with `sb_`,** check the prefix: `sb_publishable_` is fine in the browser, `sb_secret_` is not.
 4. **Check RLS status.** In the Supabase dashboard, every table in exposed schemas should have RLS enabled.
-5. **Test as a user.** Log in as two different users and try to read each other's data. Our [Lovable security self-test](https://launchstudio.eu/en/blog/is-my-lovable-app-secure) walks through this.
+5. **Test as a user.** Log in as two different users and try to read each other's data. Our [Lovable security self-test](https://launchstudio.eu/en/is-my-lovable-app-secure-how-to-find-out-in-30-minutes/) walks through this.
 
 ## Common Misunderstandings
 
@@ -157,9 +158,9 @@ LaunchStudio rotated the key within the hour and checked the logs for unusual ac
 > *"The anon key was in the code because it should be. The other key was in the code because the AI needed a shortcut. I didn't know there was a difference."*
 > - **Olivier Maes, Founder, Shiftwissel (Leuven)**
 
-**Cost & Timeline:** €1,350 (key rotation, log review, edge function for swaps, RLS and staging) - completed in 4 business days.
+**Cost & Timeline:** €1,350 [key rotation, log review, edge function for swaps, RLS and staging] - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Should I hide the Supabase anon key?
 

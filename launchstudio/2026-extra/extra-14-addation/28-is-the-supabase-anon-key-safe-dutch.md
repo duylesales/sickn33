@@ -1,5 +1,6 @@
 ---
 Titel: "Is de Anon Key van Supabase Veilig om in Mijn App te Tonen?"
+Beschrijving: "De Supabase anon key mag openbaar zijn, mits RLS klopt. Ontdek het verschil met de service role key, de echte risico's en een 5-minutencheck."
 Trefwoorden: is supabase anon key veilig, supabase anon key openbaar, supabase publishable key, supabase service role key, LaunchStudio, Manifera
 Koperfase: Bewustwording
 Doelgroep: Technische Solo-Oprichter / Indie Hacker
@@ -17,7 +18,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-05",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/is-the-supabase-anon-key-safe" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/is-de-anon-key-van-supabase-veilig-om-in-mijn-app-te-tonen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: API keys", "url": "https://supabase.com/docs/guides/api/api-keys" },
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
@@ -76,7 +77,7 @@ Alles. Elke tabel lezen, elke rij wijzigen, data verwijderen, adminusers aanmake
 2. **Decodeer hem als het een JWT is.** Oudere sleutels zijn JWT's; plak hem in een JWT-decoder en controleer de claim `role`. `anon` is prima. `service_role` is een noodgeval.
 3. **Als hij begint met `sb_`,** controleer dan het voorvoegsel: `sb_publishable_` is prima in de browser, `sb_secret_` niet.
 4. **Controleer de status van RLS.** In het Supabase-dashboard hoort elke tabel in blootgestelde schema's RLS ingeschakeld te hebben.
-5. **Test als gebruiker.** Log in als twee verschillende gebruikers en probeer elkaars data te lezen. Onze [zelftest voor de beveiliging van Lovable](https://launchstudio.eu/nl/blog/is-my-lovable-app-secure) loopt dit stap voor stap door.
+5. **Test als gebruiker.** Log in als twee verschillende gebruikers en probeer elkaars data te lezen. Onze [zelftest voor de beveiliging van Lovable](https://launchstudio.eu/is-mijn-lovable-app-veilig-zo-weet-u-het-in-30-minuten/) loopt dit stap voor stap door.
 
 ## Veelvoorkomende Misverstanden
 
@@ -157,9 +158,9 @@ LaunchStudio verving de sleutel binnen het uur en controleerde de logs op ongebr
 > *"De anon key stond in de code omdat hij daar hoort. De andere sleutel stond in de code omdat de AI een shortcut nodig had. Ik wist niet dat er een verschil was."*
 > - **Olivier Maes, Oprichter, Shiftwissel (Leuven)**
 
-**Kosten & Doorlooptijd:** €1.350 (vervanging van de sleutel, controle van de logs, edge function voor ruilen, RLS en staging) - afgerond in 4 werkdagen.
+**Kosten & Doorlooptijd:** €1.350 [vervanging van de sleutel, controle van de logs, edge function voor ruilen, RLS en staging] - afgerond in 4 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Moet ik de anon key van Supabase verbergen?
 
