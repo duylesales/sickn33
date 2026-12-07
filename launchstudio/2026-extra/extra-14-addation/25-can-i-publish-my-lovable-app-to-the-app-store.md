@@ -1,5 +1,6 @@
 ---
 Title: "Can I Publish My Lovable App to the App Store? Capacitor vs PWA"
+Description: "Learn how to publish a Lovable app to the Apple App Store and Google Play using Capacitor or a Progressive Web App, including Apple Guideline 4.2 and costs."
 Keywords: publish lovable app to app store, lovable capacitor, lovable pwa, lovable ios app, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-02",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/can-i-publish-my-lovable-app-to-the-app-store" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/can-i-publish-my-lovable-app-to-the-app-store-capacitor-vs-pwa/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Apple App Store Review Guidelines: Minimum Functionality", "url": "https://developer.apple.com/app-store/review/guidelines/#minimum-functionality" },
     { "@type": "CreativeWork", "name": "Capacitor documentation", "url": "https://capacitorjs.com/docs" },
@@ -49,7 +50,7 @@ A PWA is your Lovable web app with a manifest and service worker, so users can "
 
 **Limitations:**
 - No listing in the Apple App Store; users must find you through your website
-- Installation on iPhone is less obvious to users (Share, then "Add to Home Screen")
+- Installation on iPhone is less obvious to users [Share, then "Add to Home Screen"]
 - Limited access to some device features compared to native apps
 
 **Typical cost:** a few hundred euros on top of production work, often part of a launch engagement.
@@ -95,9 +96,9 @@ Many founders start with a PWA, measure how many users install it, and move to C
 
 ## How a PWA Works Under the Hood
 
-A Progressive Web App is a website with three additions, as Google's web.dev explains: a web app manifest that tells the device how to display it (name, icons, colours, full-screen mode), a service worker that can cache files and handle background tasks such as push notifications, and HTTPS. Together they let users "install" the site to their home screen and open it like an app. For a Lovable app, adding these is a contained piece of work: generate icons, write the manifest, add a service worker with a sensible caching strategy and test installation on iOS and Android.
+A Progressive Web App is a website with three additions, as Google's web.dev explains: a web app manifest that tells the device how to display it [name, icons, colours, full-screen mode], a service worker that can cache files and handle background tasks such as push notifications, and HTTPS. Together they let users "install" the site to their home screen and open it like an app. For a Lovable app, adding these is a contained piece of work: generate icons, write the manifest, add a service worker with a sensible caching strategy and test installation on iOS and Android.
 
-The caching strategy matters. Caching the app shell (HTML, JavaScript, CSS, icons) makes the app open instantly and work briefly offline. Caching API responses requires more care, because stale data can confuse users or show information they should no longer see. For most apps, cache the shell and fetch data fresh, with clear messages when the device is offline.
+The caching strategy matters. Caching the app shell [HTML, JavaScript, CSS, icons] makes the app open instantly and work briefly offline. Caching API responses requires more care, because stale data can confuse users or show information they should no longer see. For most apps, cache the shell and fetch data fresh, with clear messages when the device is offline.
 
 ## Push Notifications on iPhone
 
@@ -146,7 +147,7 @@ For either route, the app must first be production ready: secure data access, ke
 - **PWA:** manifest, icons, service worker, offline strategy, push setup, install prompts
 - **Capacitor:** project setup, native plugins, deep links, push certificates, app icons and splash screens, store listings, reviewer demo account and submission
 
-LaunchStudio's price calculator lists mobile apps at €3,000-€7,500, which covers taking a Lovable app through production and into the stores. A PWA added to a web launch costs considerably less. See our breakdown of [Lovable production costs](https://launchstudio.eu/en/blog/how-much-does-it-cost-to-make-a-lovable-app-production-ready) for the web side.
+LaunchStudio's price calculator lists mobile apps at €3,000-€7,500, which covers taking a Lovable app through production and into the stores. A PWA added to a web launch costs considerably less. See our breakdown of [Lovable production costs](https://launchstudio.eu/en/how-much-does-it-cost-to-make-a-lovable-app-production-ready/) for the web side.
 
 ## Who Builds It
 
@@ -167,9 +168,9 @@ LaunchStudio first made the backend production ready: keys moved to edge functio
 > *"I thought the hard part was wrapping the app. The hard part was making it something Apple considered an app."*
 > - **Lien Vermeulen, Founder, Loopmaatje (Eindhoven)**
 
-**Cost & Timeline:** €6,400 (production backend, Capacitor plugins for push and location, offline maps, store submission for iOS and Android) - completed in 18 business days.
+**Cost & Timeline:** €6,400 [production backend, Capacitor plugins for push and location, offline maps, store submission for iOS and Android] - completed in 18 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can Lovable export a native iOS app?
 

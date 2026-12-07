@@ -1,5 +1,6 @@
 ---
 Titel: "Kan Ik Mijn Lovable-App in de App Store Publiceren? Capacitor versus PWA"
+Beschrijving: "Ontdek hoe u uw Lovable-app naar de Apple App Store en Google Play brengt via Capacitor of een PWA, inclusief Apple richtlijn 4.2, pushmeldingen en kosten."
 Trefwoorden: lovable app in app store, lovable capacitor, lovable pwa, lovable ios app, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-02",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/can-i-publish-my-lovable-app-to-the-app-store" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/kan-ik-mijn-lovable-app-in-de-app-store-publiceren-capacitor-versus-pwa/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Apple App Store Review Guidelines: Minimum Functionality", "url": "https://developer.apple.com/app-store/review/guidelines/#minimum-functionality" },
     { "@type": "CreativeWork", "name": "Capacitor documentation", "url": "https://capacitorjs.com/docs" },
@@ -49,7 +50,7 @@ Een PWA is uw Lovable-webapp met een manifest en een service worker, zodat gebru
 
 **Beperkingen:**
 - Geen vermelding in de Apple App Store; gebruikers moeten u via uw website vinden
-- Installeren op de iPhone is minder vanzelfsprekend voor gebruikers (Deel, daarna "Zet op beginscherm")
+- Installeren op de iPhone is minder vanzelfsprekend voor gebruikers [Deel, daarna "Zet op beginscherm"]
 - Beperkte toegang tot sommige apparaatfuncties vergeleken met native apps
 
 **Gangbare kosten:** een paar honderd euro bovenop het productiewerk, vaak onderdeel van een lanceringsopdracht.
@@ -95,9 +96,9 @@ Veel oprichters beginnen met een PWA, meten hoeveel gebruikers hem installeren, 
 
 ## Hoe een PWA Werkt Onder de Motorkap
 
-Een Progressive Web App is een website met drie toevoegingen, zoals web.dev van Google uitlegt: een web app manifest dat het apparaat vertelt hoe de app moet worden weergegeven (naam, pictogrammen, kleuren, schermvullende modus), een service worker die bestanden kan cachen en achtergrondtaken zoals pushmeldingen kan afhandelen, en HTTPS. Samen laten ze gebruikers de site "installeren" op hun beginscherm en openen als een app. Voor een Lovable-app is dit afgebakend werk: pictogrammen genereren, het manifest schrijven, een service worker met een verstandige cachingstrategie toevoegen en installatie op iOS en Android testen.
+Een Progressive Web App is een website met drie toevoegingen, zoals web.dev van Google uitlegt: een web app manifest dat het apparaat vertelt hoe de app moet worden weergegeven [naam, pictogrammen, kleuren, schermvullende modus], een service worker die bestanden kan cachen en achtergrondtaken zoals pushmeldingen kan afhandelen, en HTTPS. Samen laten ze gebruikers de site "installeren" op hun beginscherm en openen als een app. Voor een Lovable-app is dit afgebakend werk: pictogrammen genereren, het manifest schrijven, een service worker met een verstandige cachingstrategie toevoegen en installatie op iOS en Android testen.
 
-De cachingstrategie is belangrijk. De app-shell cachen (HTML, JavaScript, CSS, pictogrammen) laat de app direct openen en kort offline werken. API-antwoorden cachen vraagt meer zorg, omdat verouderde data gebruikers in verwarring kan brengen of informatie kan tonen die ze niet meer zouden mogen zien. Voor de meeste apps cachet u de shell en haalt u data vers op, met duidelijke meldingen als het apparaat offline is.
+De cachingstrategie is belangrijk. De app-shell cachen [HTML, JavaScript, CSS, pictogrammen] laat de app direct openen en kort offline werken. API-antwoorden cachen vraagt meer zorg, omdat verouderde data gebruikers in verwarring kan brengen of informatie kan tonen die ze niet meer zouden mogen zien. Voor de meeste apps cachet u de shell en haalt u data vers op, met duidelijke meldingen als het apparaat offline is.
 
 ## Pushmeldingen op de iPhone
 
@@ -146,7 +147,7 @@ Voor beide routes moet de app eerst productierijp zijn: veilige toegang tot data
 - **PWA:** manifest, pictogrammen, service worker, offline strategie, inrichting van push, uitnodigingen om te installeren
 - **Capacitor:** projectinrichting, native plug-ins, deep links, pushcertificaten, app-pictogrammen en splash screens, vermeldingen in de stores, demo-account voor beoordelaars en indiening
 
-De prijscalculator van LaunchStudio noemt voor mobiele apps €3.000-€7.500, wat het traject van een Lovable-app door productie en in de stores dekt. Een PWA toegevoegd aan een weblancering kost aanzienlijk minder. Zie ons overzicht van [de productiekosten van Lovable](https://launchstudio.eu/nl/blog/how-much-does-it-cost-to-make-a-lovable-app-production-ready) voor de webkant.
+De prijscalculator van LaunchStudio noemt voor mobiele apps €3.000-€7.500, wat het traject van een Lovable-app door productie en in de stores dekt. Een PWA toegevoegd aan een weblancering kost aanzienlijk minder. Zie ons overzicht van [de productiekosten van Lovable](https://launchstudio.eu/wat-kost-het-om-een-lovable-app-productierijp-te-maken/) voor de webkant.
 
 ## Wie Het Bouwt
 
@@ -167,9 +168,9 @@ LaunchStudio maakte eerst de backend productierijp: sleutels verplaatst naar edg
 > *"Ik dacht dat het moeilijke deel het verpakken van de app was. Het moeilijke deel was er iets van maken wat Apple als een app beschouwde."*
 > - **Lien Vermeulen, Oprichter, Loopmaatje (Eindhoven)**
 
-**Kosten & Doorlooptijd:** €6.400 (productiebackend, Capacitor-plug-ins voor push en locatie, offline kaarten, indiening voor iOS en Android) - afgerond in 18 werkdagen.
+**Kosten & Doorlooptijd:** €6.400 [productiebackend, Capacitor-plug-ins voor push en locatie, offline kaarten, indiening voor iOS en Android] - afgerond in 18 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Kan Lovable een native iOS-app exporteren?
 
