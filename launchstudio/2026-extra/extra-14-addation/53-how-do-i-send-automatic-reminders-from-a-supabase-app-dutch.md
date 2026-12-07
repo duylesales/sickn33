@@ -1,5 +1,6 @@
 ---
 Titel: "Hoe Verstuur Ik Automatische Herinneringen vanuit een Supabase-App?"
+Beschrijving: "Bouw betrouwbare automatische herinneringen in Supabase met pg_cron, edge functions, een outboxtabel, UTC-tijdzones, idempotentie en jobmonitoring."
 Trefwoorden: automatische herinneringen supabase, pg_cron supabase, geplande taken lovable, e-mailherinneringen ai-app, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: Technische Solo-Oprichter / Indie Hacker
@@ -17,7 +18,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-01",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-do-i-send-automatic-reminders-from-a-supabase-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/hoe-verstuur-ik-automatische-herinneringen-vanuit-een-supabase-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase Cron", "url": "https://supabase.com/docs/guides/cron" },
     { "@type": "CreativeWork", "name": "PostgreSQL documentation", "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html" },
@@ -49,7 +50,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
 
 ## Stap 1: Een Tabel voor Herinneringen
 
-Kolommen zoals `id`, `user_id`, `type`, `send_at` (tijdstempel met tijdzone), `payload`, `status` (pending, sent, failed), `attempts` en `sent_at`. Wanneer een boeking wordt aangemaakt, voegt u de bijbehorende herinneringen toe, bijvoorbeeld 24 uur en 2 uur vooraf. Wordt de boeking geannuleerd of verplaatst, dan werkt u ze bij of annuleert u ze.
+Kolommen zoals `id`, `user_id`, `type`, `send_at` (tijdstempel met tijdzone), `payload`, `status` [pending, sent, failed], `attempts` en `sent_at`. Wanneer een boeking wordt aangemaakt, voegt u de bijbehorende herinneringen toe, bijvoorbeeld 24 uur en 2 uur vooraf. Wordt de boeking geannuleerd of verplaatst, dan werkt u ze bij of annuleert u ze.
 
 Deze "outbox"-aanpak is makkelijker te overzien dan herinneringen ter plekke berekenen, en geeft u een geschiedenis van wat er verstuurd is.
 
@@ -68,7 +69,7 @@ De edge function:
 
 ## Stap 4: Krijg Tijdzones Goed
 
-Sla tijdstempels op met tijdzone, in UTC. Bepaal herinneringstijden in de tijdzone van de gebruiker ("9:00 de dag ervoor" betekent 9:00 in Amsterdam, niet in UTC). De wisseling naar zomer- en wintertijd in maart en oktober is een klassieke oorzaak van herinneringen die een uur verkeerd zitten.
+Sla tijdstempels op met tijdzone, in UTC. Bepaal herinneringstijden in de tijdzone van de gebruiker ["9:00 de dag ervoor" betekent 9:00 in Amsterdam, niet in UTC]. De wisseling naar zomer- en wintertijd in maart en oktober is een klassieke oorzaak van herinneringen die een uur verkeerd zitten.
 
 ## Stap 5: Respecteer de Ontvanger
 
@@ -78,7 +79,7 @@ Sla tijdstempels op met tijdzone, in UTC. Bepaal herinneringstijden in de tijdzo
 
 ## Stap 6: Monitor de Planner
 
-Geplande taken falen geruisloos. Stuur een melding als er in de afgelopen 30 minuten geen taak heeft gedraaid of als het aantal mislukte herinneringen een drempel overschrijdt. Onze gids over [weten wanneer uw app uitvalt](https://launchstudio.eu/nl/blog/how-do-i-know-when-my-ai-built-app-goes-down) behandelt dit soort controles op stille storingen.
+Geplande taken falen geruisloos. Stuur een melding als er in de afgelopen 30 minuten geen taak heeft gedraaid of als het aantal mislukte herinneringen een drempel overschrijdt. Onze gids over [weten wanneer uw app uitvalt](https://launchstudio.eu/hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt/) behandelt dit soort controles op stille storingen.
 
 ## Waarom Herinneringen Falen in AI-Gebouwde Apps
 
@@ -134,7 +135,7 @@ Leg elke run van de planner vast met een tijdstempel. Stuur een melding als er i
 
 ## Een Schema voor Herinneringen dat U Kunt Aanpassen
 
-Een praktische tabel voor herinneringen bevat vaak: `id`, `organisation_id`, `user_id`, `related_type` en `related_id` (bijvoorbeeld een boeking), `channel` (e-mail, sms, push), `template`, `send_at` (UTC), `status` (pending, processing, sent, failed, cancelled), `attempts`, `last_error`, `sent_at` en `created_at`. Bescherm de tabel met Row Level Security, zodat gebruikers hun eigen geplande herinneringen kunnen zien als u die toont, terwijl alleen servercode de status kan wijzigen. Indexeer `status` en `send_at` samen, zodat de planner herinneringen die aan de beurt zijn snel vindt.
+Een praktische tabel voor herinneringen bevat vaak: `id`, `organisation_id`, `user_id`, `related_type` en `related_id` (bijvoorbeeld een boeking), `channel` [e-mail, sms, push], `template`, `send_at` (UTC), `status` [pending, processing, sent, failed, cancelled], `attempts`, `last_error`, `sent_at` en `created_at`. Bescherm de tabel met Row Level Security, zodat gebruikers hun eigen geplande herinneringen kunnen zien als u die toont, terwijl alleen servercode de status kan wijzigen. Indexeer `status` en `send_at` samen, zodat de planner herinneringen die aan de beurt zijn snel vindt.
 
 ## Verzetten en Annuleren
 
@@ -191,9 +192,9 @@ LaunchStudio maakte een tabel voor herinneringen met tijdstempels in UTC en plan
 > *"De herinneringen werkten vijf maanden perfect. Toen werd de klok verzet, en de opkomst van mijn leerlingen ook."*
 > - **Kees Bakkenes, Oprichter, Rijlesrooster (Emmen)**
 
-**Kosten & Doorlooptijd:** €1.400 (Launch Ready-pakket: outbox voor herinneringen, planning met cron, oplossingen voor tijdzones, idempotentie, nieuwe pogingen en meldingen) - afgerond in 5 werkdagen.
+**Kosten & Doorlooptijd:** €1.400 [Launch Ready-pakket: outbox voor herinneringen, planning met cron, oplossingen voor tijdzones, idempotentie, nieuwe pogingen en meldingen] - afgerond in 5 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Hoe plan ik taken in Supabase?
 

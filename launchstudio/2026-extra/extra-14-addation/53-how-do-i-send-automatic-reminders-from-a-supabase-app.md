@@ -1,5 +1,6 @@
 ---
 Title: "How Do I Send Automatic Reminders From a Supabase App?"
+Description: "Build reliable automatic reminders in Supabase with pg_cron, edge functions, an outbox table, UTC time zones, duplicate protection, and job monitoring."
 Keywords: automatic reminders supabase, pg_cron supabase, scheduled jobs lovable, email reminders ai app, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -17,7 +18,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-01",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-do-i-send-automatic-reminders-from-a-supabase-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/how-do-i-send-automatic-reminders-from-a-supabase-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase Cron", "url": "https://supabase.com/docs/guides/cron" },
     { "@type": "CreativeWork", "name": "PostgreSQL documentation", "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html" },
@@ -49,7 +50,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
 
 ## Step 1: A Reminders Table
 
-Columns such as `id`, `user_id`, `type`, `send_at` (timestamp with time zone), `payload`, `status` (pending, sent, failed), `attempts` and `sent_at`. When a booking is created, insert its reminders, for example 24 hours and 2 hours before. When it is cancelled or moved, update or cancel them.
+Columns such as `id`, `user_id`, `type`, `send_at` (timestamp with time zone), `payload`, `status` [pending, sent, failed], `attempts` and `sent_at`. When a booking is created, insert its reminders, for example 24 hours and 2 hours before. When it is cancelled or moved, update or cancel them.
 
 This "outbox" approach is easier to reason about than calculating reminders on the fly, and it gives you a history of what was sent.
 
@@ -68,7 +69,7 @@ The edge function:
 
 ## Step 4: Get Time Zones Right
 
-Store timestamps with time zone, in UTC. Decide reminder times in the user's time zone ("9:00 the day before" means 9:00 in Amsterdam, not in UTC). Daylight saving changes in March and October are a classic source of reminders an hour off.
+Store timestamps with time zone, in UTC. Decide reminder times in the user's time zone ["9:00 the day before" means 9:00 in Amsterdam, not in UTC]. Daylight saving changes in March and October are a classic source of reminders an hour off.
 
 ## Step 5: Respect the Recipient
 
@@ -78,7 +79,7 @@ Store timestamps with time zone, in UTC. Decide reminder times in the user's tim
 
 ## Step 6: Monitor the Scheduler
 
-Scheduled jobs fail silently. Alert if no job has run in the last 30 minutes or if failed reminders exceed a threshold. Our guide on [knowing when your app goes down](https://launchstudio.eu/en/blog/how-do-i-know-when-my-ai-built-app-goes-down) covers this kind of silent-failure check.
+Scheduled jobs fail silently. Alert if no job has run in the last 30 minutes or if failed reminders exceed a threshold. Our guide on [knowing when your app goes down](https://launchstudio.eu/en/how-do-i-know-when-my-ai-built-app-goes-down/) covers this kind of silent-failure check.
 
 ## Why Reminders Fail in AI-Built Apps
 
@@ -134,7 +135,7 @@ Record each scheduler run with a timestamp. Alert if no run happened in the last
 
 ## A Reminder Schema You Can Adapt
 
-A practical reminders table often includes: `id`, `organisation_id`, `user_id`, `related_type` and `related_id` (for example a booking), `channel` (email, SMS, push), `template`, `send_at` (UTC), `status` (pending, processing, sent, failed, cancelled), `attempts`, `last_error`, `sent_at` and `created_at`. Protect it with Row Level Security so users can see their own scheduled reminders if you expose them, while only server code can change status. Index `status` and `send_at` together so the scheduler finds due reminders quickly.
+A practical reminders table often includes: `id`, `organisation_id`, `user_id`, `related_type` and `related_id` (for example a booking), `channel` [email, SMS, push], `template`, `send_at` (UTC), `status` [pending, processing, sent, failed, cancelled], `attempts`, `last_error`, `sent_at` and `created_at`. Protect it with Row Level Security so users can see their own scheduled reminders if you expose them, while only server code can change status. Index `status` and `send_at` together so the scheduler finds due reminders quickly.
 
 ## Rescheduling and Cancellation
 
@@ -191,9 +192,9 @@ LaunchStudio created a reminders table with UTC timestamps and Europe/Amsterdam 
 > *"The reminders worked perfectly for five months. Then the clocks changed and so did my students' attendance."*
 > - **Kees Bakkenes, Founder, Rijlesrooster (Emmen)**
 
-**Cost & Timeline:** €1,400 (Launch Ready package: reminders outbox, cron scheduling, time zone fixes, idempotency, retries and alerts) - completed in 5 business days.
+**Cost & Timeline:** €1,400 [Launch Ready package: reminders outbox, cron scheduling, time zone fixes, idempotency, retries and alerts] - completed in 5 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### How do I schedule jobs in Supabase?
 
