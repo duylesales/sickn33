@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 07
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 49 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/49-how-do-i-know-when-my-ai-built-app-goes-down.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/49-how-do-i-know-when-my-ai-built-app-goes-down.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/49-how-do-i-know-when-my-ai-built-app-goes-down-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/49-how-do-i-know-when-my-ai-built-app-goes-down-dutch.md)
+  - **Tiêu đề EN**: *How Do I Know When My AI-Built App Goes Down?*
+  - **Tiêu đề NL**: *Hoe Weet Ik Wanneer Mijn AI-Gebouwde App Uitvalt?*
+  - **Slug Full Title EN / NL**: `how-do-i-know-when-my-ai-built-app-goes-down` / `hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt`
+  - **Yoast SEO Focus Keyphrase**: EN: `monitor ai-built app` / NL: `monitoring ai-gebouwde app` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2614`).
+    - **Đăng tải bản EN (Post ID: 2615)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2614`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2616)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2614`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 49 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-do-i-know-when-my-ai-built-app-goes-down/](https://launchstudio.eu/en/how-do-i-know-when-my-ai-built-app-goes-down/) (Post ID: `2615`)
+    - NL: [https://launchstudio.eu/hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt/](https://launchstudio.eu/hoe-weet-ik-wanneer-mijn-ai-gebouwde-app-uitvalt/) (Post ID: `2616`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 32 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/32-can-a-lovable-app-handle-real-users-dutch.md)
