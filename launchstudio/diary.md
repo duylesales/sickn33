@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 07
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 64 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/64-how-do-i-let-users-upload-files-safely.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/64-how-do-i-let-users-upload-files-safely.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/64-how-do-i-let-users-upload-files-safely-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/64-how-do-i-let-users-upload-files-safely-dutch.md)
+  - **Tiêu đề EN**: *How Do I Let Users Upload Files Safely in My AI-Built App?*
+  - **Tiêu đề NL**: *Hoe Laat Ik Gebruikers Veilig Bestanden Uploaden in Mijn AI-Gebouwde App?*
+  - **Slug Full Title EN / NL**: `how-do-i-let-users-upload-files-safely-in-my-ai-built-app` / `hoe-laat-ik-gebruikers-veilig-bestanden-uploaden-in-mijn-ai-gebouwde-app`
+  - **Yoast SEO Focus Keyphrase**: EN: `secure file uploads supabase` / NL: `veilige bestandsuploads supabase` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2623`).
+    - **Đăng tải bản EN (Post ID: 2624)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2623`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2625)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2623`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 64 (extra-14-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-do-i-let-users-upload-files-safely-in-my-ai-built-app/](https://launchstudio.eu/en/how-do-i-let-users-upload-files-safely-in-my-ai-built-app/) (Post ID: `2624`)
+    - NL: [https://launchstudio.eu/hoe-laat-ik-gebruikers-veilig-bestanden-uploaden-in-mijn-ai-gebouwde-app/](https://launchstudio.eu/hoe-laat-ik-gebruikers-veilig-bestanden-uploaden-in-mijn-ai-gebouwde-app/) (Post ID: `2625`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 53 - Cụm Extra 14 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-14-addation/53-how-do-i-send-automatic-reminders-from-a-supabase-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/53-how-do-i-send-automatic-reminders-from-a-supabase-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-14-addation/53-how-do-i-send-automatic-reminders-from-a-supabase-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-14-addation/53-how-do-i-send-automatic-reminders-from-a-supabase-app-dutch.md)
