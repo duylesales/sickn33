@@ -1,5 +1,6 @@
 ---
 Title: "Can a Lovable App Handle Real Users? Where It Scales and Where It Strains"
+Description: "Yes, a Lovable app can handle thousands of real users. See where React and Supabase scale, which query and RLS bottlenecks hit first, and how to fix them."
 Keywords: can lovable handle real users, lovable app scale, lovable performance, lovable supabase scaling, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-09",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/can-a-lovable-app-handle-real-users" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/can-a-lovable-app-handle-real-users-where-it-scales-and-where-it-strains/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Database performance", "url": "https://supabase.com/docs/guides/platform/performance" },
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
@@ -146,7 +147,7 @@ Most "Lovable can't scale" stories are actually data model and query stories. Th
 
 ## Getting a Performance Review
 
-LaunchStudio includes performance in every production engagement: indexes, pagination, query consolidation and RLS performance, plus a load test when a launch spike is expected. For apps already live and slowing down, a focused performance job typically costs €1,200-€3,500. LaunchStudio is powered by Manifera, whose engineers have optimised databases for enterprise clients like Vodafone for 11+ years, from development teams in Ho Chi Minh City and client offices in Amsterdam and Singapore. Our article on [Supabase RLS mistakes](https://launchstudio.eu/en/blog/supabase-rls-audit-the-policy-mistakes-we-find-most) covers the policy side, and [Manifera's portfolio](https://www.manifera.com/portfolio/) shows larger systems. For Supabase's own guidance, see its [database performance tuning docs](https://supabase.com/docs/guides/platform/performance).
+LaunchStudio includes performance in every production engagement: indexes, pagination, query consolidation and RLS performance, plus a load test when a launch spike is expected. For apps already live and slowing down, a focused performance job typically costs €1,200-€3,500. LaunchStudio is powered by Manifera, whose engineers have optimised databases for enterprise clients like Vodafone for 11+ years, from development teams in Ho Chi Minh City and client offices in Amsterdam and Singapore. Our article on [Supabase RLS mistakes](https://launchstudio.eu/en/supabase-rls-audit-the-policy-mistakes-we-find-most/) covers the policy side, and [Manifera's portfolio](https://www.manifera.com/portfolio/) shows larger systems. For Supabase's own guidance, see its [database performance tuning docs](https://supabase.com/docs/guides/platform/performance).
 
 ## Real example
 
@@ -163,9 +164,9 @@ LaunchStudio replaced the schedule queries with a database function returning on
 > *"I was about to rebuild the whole thing because 'Lovable doesn't scale'. It was three queries and one policy."*
 > - **Stijn Koster, Founder, Lesrooster (Deventer)**
 
-**Cost & Timeline:** €1,900 (database functions, indexes, RLS performance, pagination and load test) - completed in 6 business days.
+**Cost & Timeline:** €1,900 [database functions, indexes, RLS performance, pagination and load test] - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### How many users can a Lovable app support?
 

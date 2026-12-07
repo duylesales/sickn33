@@ -1,5 +1,6 @@
 ---
 Titel: "Kan een Lovable-App Echte Gebruikers Aan? Waar Hij Schaalt en Waar Hij Onder Druk Komt"
+Beschrijving: "Ja, een Lovable-app kan duizenden echte gebruikers aan. Ontdek waar React en Supabase schalen, welke queries en RLS-policies vertragen en hoe u ze oplost."
 Trefwoorden: kan lovable echte gebruikers aan, lovable app schalen, lovable prestaties, lovable supabase schalen, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-09",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/can-a-lovable-app-handle-real-users" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/kan-een-lovable-app-echte-gebruikers-aan-waar-hij-schaalt-en-waar-hij-onder-druk-komt/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Database performance", "url": "https://supabase.com/docs/guides/platform/performance" },
     { "@type": "CreativeWork", "name": "Supabase: Row Level Security", "url": "https://supabase.com/docs/guides/database/postgres/row-level-security" },
@@ -146,7 +147,7 @@ De meeste verhalen over "Lovable schaalt niet" zijn eigenlijk verhalen over het 
 
 ## Een Prestatiereview Laten Doen
 
-LaunchStudio neemt prestaties mee in elke productieopdracht: indexen, paginering, het samenvoegen van queries en de prestaties van RLS, plus een belastingtest wanneer een piek bij de lancering wordt verwacht. Voor apps die al live zijn en trager worden, kost een gerichte prestatieklus doorgaans €1.200-€3.500. LaunchStudio wordt aangedreven door Manifera, waarvan de engineers al 11+ jaar databases optimaliseren voor enterpriseklanten zoals Vodafone, vanuit ontwikkelteams in Ho Chi Minh City en klantkantoren in Amsterdam en Singapore. Ons artikel over [RLS-fouten in Supabase](https://launchstudio.eu/nl/blog/supabase-rls-audit-the-policy-mistakes-we-find-most) behandelt de kant van de policies, en [het portfolio van Manifera](https://www.manifera.com/portfolio/) laat grotere systemen zien. Voor de eigen richtlijnen van Supabase, zie de [documentatie over het afstemmen van databaseprestaties](https://supabase.com/docs/guides/platform/performance).
+LaunchStudio neemt prestaties mee in elke productieopdracht: indexen, paginering, het samenvoegen van queries en de prestaties van RLS, plus een belastingtest wanneer een piek bij de lancering wordt verwacht. Voor apps die al live zijn en trager worden, kost een gerichte prestatieklus doorgaans €1.200-€3.500. LaunchStudio wordt aangedreven door Manifera, waarvan de engineers al 11+ jaar databases optimaliseren voor enterpriseklanten zoals Vodafone, vanuit ontwikkelteams in Ho Chi Minh City en klantkantoren in Amsterdam en Singapore. Ons artikel over [RLS-fouten in Supabase](https://launchstudio.eu/supabase-rls-audit-de-fouten-in-policies-die-we-het-vaakst-vinden/) behandelt de kant van de policies, en [het portfolio van Manifera](https://www.manifera.com/portfolio/) laat grotere systemen zien. Voor de eigen richtlijnen van Supabase, zie de [documentatie over het afstemmen van databaseprestaties](https://supabase.com/docs/guides/platform/performance).
 
 ## Praktijkvoorbeeld
 
@@ -163,9 +164,9 @@ LaunchStudio verving de roosterqueries door een databasefunctie die alleen de le
 > *"Ik stond op het punt alles opnieuw te bouwen omdat 'Lovable niet schaalt'. Het waren drie queries en één policy."*
 > - **Stijn Koster, Oprichter, Lesrooster (Deventer)**
 
-**Kosten & Doorlooptijd:** €1.900 (databasefuncties, indexen, prestaties van RLS, paginering en belastingtest) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €1.900 [databasefuncties, indexen, prestaties van RLS, paginering en belastingtest] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Hoeveel gebruikers kan een Lovable-app aan?
 
