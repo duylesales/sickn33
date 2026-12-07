@@ -1,5 +1,6 @@
 ---
 Title: "How Do I Let Users Upload Files Safely in My AI-Built App?"
+Description: "Secure file uploads in Supabase and Lovable apps with private buckets, storage policies, short-lived signed URLs, EXIF stripping, and GDPR deletion."
 Keywords: secure file uploads supabase, lovable file upload, private storage bucket, signed urls supabase, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -17,7 +18,7 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-12",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-do-i-let-users-upload-files-safely" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/how-do-i-let-users-upload-files-safely-in-my-ai-built-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Storage access control", "url": "https://supabase.com/docs/guides/storage/security/access-control" },
     { "@type": "CreativeWork", "name": "OWASP Top 10 2021: A01 Broken Access Control", "url": "https://owasp.org/Top10/A01_2021-Broken_Access_Control/" },
@@ -73,7 +74,7 @@ To display or download a private file, create a signed URL with a short expiry, 
 
 ## Step 6: Retention and Deletion
 
-Files are personal data too. Delete them when the related record or account is deleted, and define retention periods. Our [GDPR deletion guide](https://launchstudio.eu/en/blog/how-do-i-delete-a-users-data-in-supabase-for-gdpr) covers how storage fits into erasure requests.
+Files are personal data too. Delete them when the related record or account is deleted, and define retention periods. Our [GDPR deletion guide](https://launchstudio.eu/en/how-do-i-delete-a-users-data-in-supabase-for-a-gdpr-request/) covers how storage fits into erasure requests.
 
 ## Step 7: Back Them Up
 
@@ -188,9 +189,9 @@ LaunchStudio moved all documents to a private bucket with random file names, mig
 > *"The whole point of my app was keeping sensitive documents in one safe place. They were in one place. It just wasn't safe."*
 > - **Bart Smulders, Founder, Huurdossier (Eindhoven)**
 
-**Cost & Timeline:** €1,950 (Launch Ready package: private storage, file migration, storage policies, signed sharing, metadata stripping, limits and deletion) - completed in 5 business days.
+**Cost & Timeline:** €1,950 [Launch Ready package: private storage, file migration, storage policies, signed sharing, metadata stripping, limits and deletion] - completed in 5 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Are Supabase Storage buckets private by default?
 

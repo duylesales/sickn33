@@ -1,5 +1,6 @@
 ---
 Titel: "Hoe Laat Ik Gebruikers Veilig Bestanden Uploaden in Mijn AI-Gebouwde App?"
+Beschrijving: "Beveilig bestandsuploads in Supabase- en Lovable-apps met privébuckets, storagepolicies, kortlevende signed URLs, EXIF-verwijdering en AVG-wissing."
 Trefwoorden: veilige bestandsuploads supabase, lovable bestand uploaden, privé storage-bucket, signed urls supabase, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: Technische Solo-Oprichter / Indie Hacker
@@ -17,7 +18,7 @@ Doelgroep: Technische Solo-Oprichter / Indie Hacker
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-03-12",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-do-i-let-users-upload-files-safely" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/hoe-laat-ik-gebruikers-veilig-bestanden-uploaden-in-mijn-ai-gebouwde-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Storage access control", "url": "https://supabase.com/docs/guides/storage/security/access-control" },
     { "@type": "CreativeWork", "name": "OWASP Top 10 2021: A01 Broken Access Control", "url": "https://owasp.org/Top10/A01_2021-Broken_Access_Control/" },
@@ -73,7 +74,7 @@ Om een privébestand te tonen of te downloaden, maakt u na een controle van de t
 
 ## Stap 6: Bewaartermijnen en Verwijdering
 
-Bestanden zijn ook persoonsgegevens. Verwijder ze wanneer het bijbehorende record of account wordt verwijderd, en leg bewaartermijnen vast. Onze [gids over AVG-verwijdering](https://launchstudio.eu/nl/blog/how-do-i-delete-a-users-data-in-supabase-for-gdpr) behandelt hoe storage past in verzoeken om gegevenswissing.
+Bestanden zijn ook persoonsgegevens. Verwijder ze wanneer het bijbehorende record of account wordt verwijderd, en leg bewaartermijnen vast. Onze [gids over AVG-verwijdering](https://launchstudio.eu/hoe-verwijder-ik-de-gegevens-van-een-gebruiker-in-supabase-bij-een-avg-verzoek/) behandelt hoe storage past in verzoeken om gegevenswissing.
 
 ## Stap 7: Maak Er Back-ups Van
 
@@ -188,9 +189,9 @@ LaunchStudio verplaatste alle documenten naar een privébucket met willekeurige 
 > *"Het hele punt van mijn app was gevoelige documenten op één veilige plek bewaren. Ze stonden op één plek. Die was alleen niet veilig."*
 > - **Bart Smulders, Oprichter, Huurdossier (Eindhoven)**
 
-**Kosten & Doorlooptijd:** €1.950 (Launch Ready-pakket: privéopslag, migratie van bestanden, storagepolicies, delen via signed links, verwijderen van metadata, limieten en verwijdering) - afgerond in 5 werkdagen.
+**Kosten & Doorlooptijd:** €1.950 [Launch Ready-pakket: privéopslag, migratie van bestanden, storagepolicies, delen via signed links, verwijderen van metadata, limieten en verwijdering] - afgerond in 5 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Zijn buckets in Supabase Storage standaard privé?
 
