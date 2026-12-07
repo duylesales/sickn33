@@ -6,6 +6,24 @@
 
 #### Ngày 07
 
+- **Đăng tải hàng loạt 12 bài viết `november-2026` (Bài `30` - `41`) lên website Manifera (`www.manifera.com`) ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`) & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Pre-Flight Duplicate Check**: Xác nhận cả 12 slug đều chưa tồn tại (`status="any"`), 0 trùng lặp.
+  - **Chuẩn hóa toàn bộ 12 file Markdown**: Đổi heading thành `## FAQs`, cắt gọn đúng **5 FAQs** đồng bộ giữa Markdown và `FAQPage` JSON-LD, đổi `(Scenario: ...)` thành `[Scenario: ...]`, xóa sạch em-dash / en-dash, thay từ nhạy cảm WAF (`real-time` -> `instant`, ngoặc đơn có dấu phẩy -> `[...]`), và bổ sung trường `description:` trong frontmatter.
+  - **Kết quả Upload (12/12 thành công, 0 lỗi)**:
+    - `#30` (*The Geopolitics of Code...*): Post ID `26510` (Media `26509`)
+    - `#31` (*The Core Web Vitals Trap...*): Post ID `26512` (Media `26511`)
+    - `#32` (*The Staff Augmentation Delusion...*): Post ID `26514` (Media `26513`)
+    - `#33` (*The Frontend Monolith Trap...*): Post ID `26516` (Media `26515`)
+    - `#34` (*The Compliance Breach...*): Post ID `26518` (Media `26517`)
+    - `#35` (*The Silent Crash: Why REST APIs...*): Post ID `26520` (Media `26519`)
+    - `#36` (*The Audit Trail Collapse...*): Post ID `26522` (Media `26521`)
+    - `#37` (*The Death of the Staging Environment...*): Post ID `26524` (Media `26523`)
+    - `#38` (*The Death of Logging...*): Post ID `26526` (Media `26525`)
+    - `#39` (*The Single Point of Failure...*): Post ID `26528` (Media `26527`)
+    - `#40` (*The Serverless Trap...*): Post ID `26530` (Media `26529`)
+    - `#41` (*Bypassing the App Store: The Server-Driven UI Mandate...*): Post ID `26532` (Media `26531`)
+  - **Content Inventory**: Đánh dấu `✅` vào cột `"Đã Post lên"` cho các dòng `30` - `41` trong [`manifera/content_inventory.md`](file:///Users/duyle/sickn33/manifera/content_inventory.md).
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 12 ảnh đại diện siêu thực (Bài `30` - `41`, Cụm `november-2026`)**:
   - Áp dụng nghiêm ngặt quy tắc tương phản góc máy liên tiếp (luân phiên 6 archetype: kiến trúc rộng, over-the-shoulder, sân gạch ngoài trời, góc cao gác lửng, cận cảnh tay & tài liệu, hành lang kính POV, phòng lounge, góc thấp hướng trần gỗ, sân thượng golden hour, bàn vẽ kỹ thuật, bảng ghim thiết kế), tuyệt đối không phần cứng/USB/server rack và không bố cục laptop trên bàn.
   - 12 file ảnh đã lưu và nhúng EXIF GPS + Title + Keywords trong `manifera/2026/november-2026/`:
