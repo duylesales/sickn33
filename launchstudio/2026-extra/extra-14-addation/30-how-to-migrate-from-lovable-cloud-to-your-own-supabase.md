@@ -1,5 +1,6 @@
 ---
 Title: "How to Migrate From Lovable Cloud to Your Own Supabase Project"
+Description: "Step-by-step guide to migrate from Lovable Cloud to your own Supabase project: schema, data, storage files, auth users, webhooks, and safe switchover."
 Keywords: migrate lovable cloud to supabase, lovable cloud export, own supabase project lovable, lovable cloud migration, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: SaaS Founder Scale-Up
@@ -17,7 +18,7 @@ Target Persona: SaaS Founder Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-07",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-to-migrate-from-lovable-cloud-to-your-own-supabase" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/how-to-migrate-from-lovable-cloud-to-your-own-supabase-project/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Migrating to Supabase", "url": "https://supabase.com/docs/guides/platform/migrating-to-supabase" },
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
@@ -55,18 +56,18 @@ None of these are criticisms of Lovable Cloud. They are signs a product is becom
 
 | Component | Where it lives in a Lovable project | Difficulty |
 | --- | --- | --- |
-| Schema (tables, policies, functions) | `supabase/migrations` in the repository | Low |
+| Schema [tables, policies, functions] | `supabase/migrations` in the repository | Low |
 | Edge functions | `supabase/functions` in the repository | Low |
 | Edge function secrets | Lovable Cloud settings | Low, re-enter manually |
 | Table data | Lovable Cloud database | Medium |
 | Storage files | Lovable Cloud storage | Medium |
 | Auth users | Lovable Cloud auth | High |
-| Auth settings (providers, redirect URLs, email templates) | Lovable Cloud settings | Medium |
+| Auth settings [providers, redirect URLs, email templates] | Lovable Cloud settings | Medium |
 | Scheduled jobs, webhooks pointing to old URLs | Various | Medium |
 
 ## Step-by-Step Migration Plan
 
-**1. Inventory.** List tables with row counts, storage buckets with file counts, edge functions and their secrets, auth providers, external webhooks (Stripe, Mollie, email providers) and anything scheduled.
+**1. Inventory.** List tables with row counts, storage buckets with file counts, edge functions and their secrets, auth providers, external webhooks [Stripe, Mollie, email providers] and anything scheduled.
 
 **2. Create the new project.** New Supabase organisation owned by your company, project in the right region, two-factor authentication on.
 
@@ -79,7 +80,7 @@ None of these are criticisms of Lovable Cloud. They are signs a product is becom
 **6. Plan the user migration.** This is the critical step. Options depend on what access you have:
 - If you can export auth users including password hashes, users can keep their passwords.
 - If not, migrate users without passwords and send a "set your password" email, or move to magic links.
-- Social login users (Google, Apple) can usually log in again once the provider is configured on the new project, but user IDs must be preserved or remapped so their data stays linked.
+- Social login users [Google, Apple] can usually log in again once the provider is configured on the new project, but user IDs must be preserved or remapped so their data stays linked.
 
 **7. Migrate files.** Copy storage objects with the same paths, then verify counts and sizes. Update any stored URLs that include the old project's domain.
 
@@ -113,7 +114,7 @@ Users notice only one thing about your migration: whether they can still log in.
 
 1. **Password hashes and user IDs can be exported and imported.** Users notice nothing.
 2. **User IDs and emails migrate, passwords do not.** Users receive a clear email explaining the change and a one-click link to set a new password, or you switch to magic links or one-time codes.
-3. **Social login users** (Google, Microsoft, Apple) log in again once the providers are configured on the new project, provided their user IDs or emails are mapped to their data.
+3. **Social login users** [Google, Microsoft, Apple] log in again once the providers are configured on the new project, provided their user IDs or emails are mapped to their data.
 
 Whatever applies, communicate before the switch, not after. A short notice a few days in advance prevents a flood of support requests.
 
@@ -151,7 +152,7 @@ For a small to medium Lovable app, a realistic timeline is: two days for invento
 
 ## Getting Help
 
-A Lovable Cloud migration is a typical LaunchStudio job, usually €2,000-€5,000 fixed depending on data volume, auth complexity and integrations, with a planned maintenance window of under an hour for most apps. Unlike freelancers, LaunchStudio is backed by Manifera, trusted by Vodafone, TNO and CFLW, whose engineers have run data migrations for enterprise clients for 11+ years from Ho Chi Minh City, Singapore and Amsterdam. See [Manifera's technologies](https://www.manifera.com/about-us/manifera-technologies/) and Supabase's [migration guides](https://supabase.com/docs/guides/platform/migrating-to-supabase). For the region question specifically, see our article on [EU data hosting](https://launchstudio.eu/en/blog/app-hosting-in-the-netherlands-eu-data-hosting-explained).
+A Lovable Cloud migration is a typical LaunchStudio job, usually €2,000-€5,000 fixed depending on data volume, auth complexity and integrations, with a planned maintenance window of under an hour for most apps. Unlike freelancers, LaunchStudio is backed by Manifera, trusted by Vodafone, TNO and CFLW, whose engineers have run data migrations for enterprise clients for 11+ years from Ho Chi Minh City, Singapore and Amsterdam. See [Manifera's technologies](https://www.manifera.com/about-us/manifera-technologies/) and Supabase's [migration guides](https://supabase.com/docs/guides/platform/migrating-to-supabase). For the region question specifically, see our article on [EU data hosting](https://launchstudio.eu/en/app-hosting-in-the-netherlands-eu-data-hosting-explained/).
 
 ## Real example
 
@@ -168,9 +169,9 @@ Engineers created a company-owned Supabase project in Frankfurt, reconciled the 
 > *"Lovable Cloud got me started without thinking about databases. The cooperative needed me to think about databases."*
 > - **Gijs Visser, Founder, Boerderijkist (Assen)**
 
-**Cost & Timeline:** €3,800 (schema reconciliation, data and file migration, user migration with password reset flow, webhook updates and switchover) - completed in 10 business days.
+**Cost & Timeline:** €3,800 [schema reconciliation, data and file migration, user migration with password reset flow, webhook updates and switchover] - completed in 10 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Why would I move from Lovable Cloud to my own Supabase project?
 

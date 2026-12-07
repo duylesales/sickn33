@@ -1,5 +1,6 @@
 ---
 Titel: "Migreren van Lovable Cloud naar Uw Eigen Supabase-Project"
+Beschrijving: "Stappenplan om van Lovable Cloud naar uw eigen Supabase-project te migreren: schema, data, bestanden, gebruikers, webhooks en veilige overstap."
 Trefwoorden: lovable cloud migreren naar supabase, lovable cloud export, eigen supabase project lovable, lovable cloud migratie, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: SaaS-Oprichter Scale-Up
@@ -17,7 +18,7 @@ Doelgroep: SaaS-Oprichter Scale-Up
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-02-07",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/how-to-migrate-from-lovable-cloud-to-your-own-supabase" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/migreren-van-lovable-cloud-naar-uw-eigen-supabase-project/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Migrating to Supabase", "url": "https://supabase.com/docs/guides/platform/migrating-to-supabase" },
     { "@type": "CreativeWork", "name": "Lovable documentation", "url": "https://docs.lovable.dev/" },
@@ -55,18 +56,18 @@ Geen van deze punten is kritiek op Lovable Cloud. Het zijn tekenen dat een produ
 
 | Onderdeel | Waar het staat in een Lovable-project | Moeilijkheid |
 | --- | --- | --- |
-| Schema (tabellen, policies, functies) | `supabase/migrations` in de repository | Laag |
+| Schema [tabellen, policies, functies] | `supabase/migrations` in de repository | Laag |
 | Edge functions | `supabase/functions` in de repository | Laag |
 | Secrets van edge functions | Instellingen van Lovable Cloud | Laag, handmatig opnieuw invoeren |
 | Data in tabellen | Database van Lovable Cloud | Middel |
 | Bestanden in opslag | Opslag van Lovable Cloud | Middel |
 | Authenticatiegebruikers | Authenticatie van Lovable Cloud | Hoog |
-| Instellingen van authenticatie (providers, redirect-URL's, e-mailsjablonen) | Instellingen van Lovable Cloud | Middel |
+| Instellingen van authenticatie [providers, redirect-URL's, e-mailsjablonen] | Instellingen van Lovable Cloud | Middel |
 | Geplande taken, webhooks die naar oude URL's wijzen | Verschillend | Middel |
 
 ## Stappenplan voor de Migratie
 
-**1. Inventarisatie.** Maak een lijst van tabellen met het aantal rijen, storage buckets met het aantal bestanden, edge functions en hun secrets, authenticatieproviders, externe webhooks (Stripe, Mollie, e-mailproviders) en alles wat gepland draait.
+**1. Inventarisatie.** Maak een lijst van tabellen met het aantal rijen, storage buckets met het aantal bestanden, edge functions en hun secrets, authenticatieproviders, externe webhooks [Stripe, Mollie, e-mailproviders] en alles wat gepland draait.
 
 **2. Maak het nieuwe project aan.** Een nieuwe Supabase-organisatie in eigendom van uw bedrijf, een project in de juiste regio, tweestapsverificatie aan.
 
@@ -79,7 +80,7 @@ Geen van deze punten is kritiek op Lovable Cloud. Het zijn tekenen dat een produ
 **6. Plan de migratie van gebruikers.** Dit is de kritieke stap. De opties hangen af van de toegang die u heeft:
 - Als u authenticatiegebruikers inclusief wachtwoordhashes kunt exporteren, kunnen gebruikers hun wachtwoord houden.
 - Zo niet, migreer gebruikers dan zonder wachtwoord en stuur een e-mail "stel uw wachtwoord in", of stap over op magic links.
-- Gebruikers met social login (Google, Apple) kunnen meestal opnieuw inloggen zodra de provider op het nieuwe project is ingericht, maar gebruikers-ID's moeten behouden blijven of opnieuw worden gekoppeld, zodat hun data verbonden blijft.
+- Gebruikers met social login [Google, Apple] kunnen meestal opnieuw inloggen zodra de provider op het nieuwe project is ingericht, maar gebruikers-ID's moeten behouden blijven of opnieuw worden gekoppeld, zodat hun data verbonden blijft.
 
 **7. Migreer bestanden.** Kopieer opslagobjecten met dezelfde paden en controleer daarna aantallen en groottes. Werk opgeslagen URL's bij die het domein van het oude project bevatten.
 
@@ -113,7 +114,7 @@ Gebruikers merken maar één ding van uw migratie: of ze nog kunnen inloggen. Dr
 
 1. **Wachtwoordhashes en gebruikers-ID's kunnen worden geëxporteerd en geïmporteerd.** Gebruikers merken niets.
 2. **Gebruikers-ID's en e-mailadressen verhuizen, wachtwoorden niet.** Gebruikers krijgen een duidelijke e-mail met uitleg over de wijziging en een link om met één klik een nieuw wachtwoord in te stellen, of u stapt over op magic links of eenmalige codes.
-3. **Gebruikers met social login** (Google, Microsoft, Apple) loggen opnieuw in zodra de providers op het nieuwe project zijn ingericht, mits hun gebruikers-ID's of e-mailadressen aan hun data zijn gekoppeld.
+3. **Gebruikers met social login** [Google, Microsoft, Apple] loggen opnieuw in zodra de providers op het nieuwe project zijn ingericht, mits hun gebruikers-ID's of e-mailadressen aan hun data zijn gekoppeld.
 
 Wat er ook van toepassing is, communiceer vóór de overstap, niet erna. Een korte aankondiging een paar dagen van tevoren voorkomt een stroom aan supportverzoeken.
 
@@ -151,7 +152,7 @@ Voor een kleine tot middelgrote Lovable-app is een realistische planning: twee d
 
 ## Hulp Inschakelen
 
-Een migratie vanuit Lovable Cloud is een gangbare klus voor LaunchStudio, meestal een vaste €2.000-€5.000, afhankelijk van de hoeveelheid data, de complexiteit van de authenticatie en de integraties, met voor de meeste apps een gepland onderhoudsvenster van minder dan een uur. Anders dan freelancers wordt LaunchStudio ondersteund door Manifera, vertrouwd door Vodafone, TNO en CFLW, waarvan de engineers al 11+ jaar datamigraties uitvoeren voor enterpriseklanten vanuit Ho Chi Minh City, Singapore en Amsterdam. Zie [de technologieën van Manifera](https://www.manifera.com/about-us/manifera-technologies/) en de [migratiegidsen van Supabase](https://supabase.com/docs/guides/platform/migrating-to-supabase). Zie voor de vraag over de regio specifiek ons artikel over [EU-datahosting](https://launchstudio.eu/nl/blog/app-hosting-in-the-netherlands-eu-data-hosting-explained).
+Een migratie vanuit Lovable Cloud is een gangbare klus voor LaunchStudio, meestal een vaste €2.000-€5.000, afhankelijk van de hoeveelheid data, de complexiteit van de authenticatie en de integraties, met voor de meeste apps een gepland onderhoudsvenster van minder dan een uur. Anders dan freelancers wordt LaunchStudio ondersteund door Manifera, vertrouwd door Vodafone, TNO en CFLW, waarvan de engineers al 11+ jaar datamigraties uitvoeren voor enterpriseklanten vanuit Ho Chi Minh City, Singapore en Amsterdam. Zie [de technologieën van Manifera](https://www.manifera.com/about-us/manifera-technologies/) en de [migratiegidsen van Supabase](https://supabase.com/docs/guides/platform/migrating-to-supabase). Zie voor de vraag over de regio specifiek ons artikel over [EU-datahosting](https://launchstudio.eu/app-hosting-in-nederland-eu-datahosting-uitgelegd/).
 
 ## Praktijkvoorbeeld
 
@@ -168,9 +169,9 @@ Engineers maakten een Supabase-project in Frankfurt aan in eigendom van het bedr
 > *"Met Lovable Cloud kon ik beginnen zonder na te denken over databases. De coöperatie had nodig dat ik wél over databases nadacht."*
 > - **Gijs Visser, Oprichter, Boerderijkist (Assen)**
 
-**Kosten & Doorlooptijd:** €3.800 (schema in lijn gebracht, migratie van data en bestanden, migratie van gebruikers met flow voor wachtwoordherstel, bijgewerkte webhooks en overstap) - afgerond in 10 werkdagen.
+**Kosten & Doorlooptijd:** €3.800 [schema in lijn gebracht, migratie van data en bestanden, migratie van gebruikers met flow voor wachtwoordherstel, bijgewerkte webhooks en overstap] - afgerond in 10 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Waarom zou ik van Lovable Cloud overstappen op mijn eigen Supabase-project?
 
