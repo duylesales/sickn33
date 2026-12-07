@@ -1,5 +1,6 @@
 ---
 Title: "Airtable to Supabase Migration: Moving a No-Code Backend to Postgres"
+Description: "Step-by-step Airtable to Supabase migration guide: map fields to Postgres types, clean data, rebuild RLS permissions, move attachments, and cut over safely."
 Keywords: airtable to supabase migration, migrate airtable to postgres, airtable alternative for apps, supabase data migration, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-25",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/airtable-to-supabase-migration-moving-a-no-code-backend-to-postgres" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/airtable-to-supabase-migration-moving-a-no-code-backend-to-postgres/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Airtable Web API documentation", "url": "https://airtable.com/developers/web/api/introduction" },
     { "@type": "CreativeWork", "name": "Airtable API rate limits", "url": "https://airtable.com/developers/web/api/rate-limits" },
@@ -172,7 +173,7 @@ The best choice depends on who edits what. Ask the team before deciding.
 
 A base with a handful of tables, simple links and a few automations typically falls within **Launch Ready** (€800-€3,500), including deployment and 48 hours of support. Larger bases with many linked tables, attachments, users and integrations typically fall within **Launch & Grow** (€2,500-€7,500 plus €49 per month), which also covers managed hosting, backups, email and priority support. You receive a fixed quote after a 15-minute call and a look at the base structure. Use the [price calculator](https://launchstudio.eu/en/#calculator) for a first range.
 
-If your Airtable base sits behind a Softr or Glide app, our guide on [when to move Softr and Glide apps to custom code](https://launchstudio.eu/en/blog/softr-and-glide-apps-when-to-move-to-custom-code) covers the interface side.
+If your Airtable base sits behind a Softr or Glide app, our guide on [when to move Softr and Glide apps to custom code](https://launchstudio.eu/en/softr-and-glide-apps-when-to-move-to-custom-code/) covers the interface side.
 
 ## Who Runs the Migration
 
@@ -193,9 +194,9 @@ LaunchStudio inventoried the base and designed a Postgres schema on Supabase in 
 > *"Airtable was perfect when the club was a hobby. Once members trusted us with their addresses and bank details, I needed a database that would refuse to accept mistakes."*
 > - **Daan Bosman, Founder, Wijnkring (Nijmegen)**
 
-**Cost & Timeline:** €5,600 (Launch & Grow package: schema design, data cleaning and migration, RLS, transactional stock logic, automation rebuild and hosting) - completed in 13 business days.
+**Cost & Timeline:** €5,600 [Launch & Grow package: schema design, data cleaning and migration, RLS, transactional stock logic, automation rebuild and hosting] - completed in 13 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### How long does an Airtable to Supabase migration take?
 

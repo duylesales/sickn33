@@ -1,5 +1,6 @@
 ---
 Titel: "Airtable naar Supabase Migratie: Een No-Code Backend Verhuizen naar Postgres"
+Beschrijving: "Stappenplan voor een Airtable-naar-Supabase migratie: veldtypen naar Postgres, data opschonen, RLS-rechten, bijlagen, automatiseringen en veilige cut-over."
 Trefwoorden: airtable naar supabase migratie, migreer airtable naar postgres, airtable alternatief voor apps, supabase datamigratie, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-25",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/airtable-to-supabase-migration-moving-a-no-code-backend-to-postgres" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/airtable-naar-supabase-migratie-een-no-code-backend-verhuizen-naar-postgres/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Airtable Web API documentation", "url": "https://airtable.com/developers/web/api/introduction" },
     { "@type": "CreativeWork", "name": "Airtable API rate limits", "url": "https://airtable.com/developers/web/api/rate-limits" },
@@ -111,7 +112,7 @@ Zodra data uit Airtable wordt geïmporteerd in een strikt relationeel schema, ko
 - Getallen opgeslagen als tekst met valutatekens of komma's
 - Datums in vrije tekstvelden door oude CSV-imports
 
-Elk knelpunt vereist een duidelijke transformatieregel: normaliseren, samenvoegen, een standaardwaarde toekennen, markeren voor handmatige controle of uitsluiten. Leg deze regels vast in migratiescripts, zodat het volledige migratieproces herhaalbaar en controleerbaar is. Pas nooit handmatig data aan in de doodatabase; daarmee raakt u het overzicht van mutaties onherroepelijk kwijt.
+Elk knelpunt vereist een duidelijke transformatieregel: normaliseren, samenvoegen, een standaardwaarde toekennen, markeren voor handmatige controle of uitsluiten. Leg deze regels vast in migratiescripts, zodat het volledige migratieproces herhaalbaar en controleerbaar is. Pas nooit handmatig data aan in de doeldatabase; daarmee raakt u het overzicht van mutaties onherroepelijk kwijt.
 
 ## Stap 4: Rechten Herbouwen met Row Level Security
 
@@ -172,7 +173,7 @@ De ideale opzet hangt af van wie welke gegevens beheert. Betrek uw team vóór d
 
 Een overzichtelijke base met enkele tabellen, eenvoudige relaties en een handvol automatiseringen valt doorgaans binnen ons **Launch Ready**-pakket (€800 - €3.500), inclusief livegang en 48 uur intensieve nazorg. Grotere bases met complexe relatiestructuren, duizenden bijlagen, gebruikersmigratie en maatwerk-integraties vallen onder **Launch & Grow** (€2.500 - €7.500 plus €49 per maand), wat tevens beheerde hosting, geautomatiseerde back-ups en prioriteitsondersteuning omvat. U ontvangt een vaste prijsopgave na een korte intake en inspectie van uw base. Gebruik onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een eerste inschatting.
 
-Draait uw Airtable-base achter een Softr- of Glide-applicatie? Onze handleiding over [wanneer u Softr- en Glide-apps naar maatwerkcode migreert](https://launchstudio.eu/nl/blog/softr-and-glide-apps-when-to-move-to-custom-code) behandelt de frontend-zijde van dit traject.
+Draait uw Airtable-base achter een Softr- of Glide-applicatie? Onze handleiding over [wanneer u Softr- en Glide-apps naar maatwerkcode migreert](https://launchstudio.eu/softr-en-glide-apps-wanneer-overstappen-naar-maatwerkcode/) behandelt de frontend-zijde van dit traject.
 
 ## Het Team Achter de Migratie
 
@@ -193,9 +194,9 @@ LaunchStudio bracht de volledige base in kaart en ontwierp een robuust Postgres-
 > *"Airtable was fantastisch toen de wijnclub nog een uit de hand gelopen hobby was. Zodra leden ons vertrouwden met hun adres en bankgegevens, had ik een database nodig die simpelweg weigert fouten te accepteren."*
 > - **Daan Bosman, Oprichter, Wijnkring (Nijmegen)**
 
-**Kosten & Doorlooptijd:** €5.600 (Launch & Grow-pakket: schemadiscipline, data-opschoning en migratiescripts, RLS-beveiliging, transactionele voorraadlogica, herbouw van automatiseringen en beheerde hosting) - afgerond in 13 werkdagen.
+**Kosten & Doorlooptijd:** €5.600 [Launch & Grow-pakket: schemadiscipline, data-opschoning en migratiescripts, RLS-beveiliging, transactionele voorraadlogica, herbouw van automatiseringen en beheerde hosting] - afgerond in 13 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Hoe lang duurt een migratie van Airtable naar Supabase?
 
@@ -221,6 +222,7 @@ Jazeker, op een indirecte maar zeer gunstige manier. Snellere laadtijden, hoge u
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
