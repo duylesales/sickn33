@@ -1,5 +1,6 @@
 ---
 Titel: "Cloudflare vóór uw door AI Gebouwde App"
+Beschrijving: "Configureer Cloudflare veilig voor AI-apps op Vercel, Netlify, Lovable en Supabase: DNS, Full strict SSL, WAF, caching en Turnstile."
 Trefwoorden: cloudflare lovable app, cloudflare waf startup, cloudflare dns ssl full strict, cloudflare turnstile signup spam, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Cloudflare vóór uw door AI Gebouwde App",
   "description": "Cloudflare kan DNS-beheer, SSL, caching, een web application firewall (WAF), rate limiting en botbescherming toevoegen aan een door AI gebouwde app. Deze gids legt uit hoe u deze functies veilig configureert voor apps op Vercel, Netlify of Lovable met een Supabase-backend, welke instellingen storingen veroorzaken en wanneer Cloudflare echt zinvol is.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-26",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/cloudflare-in-front-of-your-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/cloudflare-voor-uw-door-ai-gebouwde-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Cloudflare: SSL/TLS encryption modes", "url": "https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/" },
     { "@type": "CreativeWork", "name": "Cloudflare WAF-documentatie", "url": "https://developers.cloudflare.com/waf/" },
@@ -115,7 +116,7 @@ Bij single-page applicaties (SPA's) gebouwd met Lovable of Bolt haalt de browser
 
 De Web Application Firewall (WAF) inspecteert inkomend HTTP-verkeer en kan verzoeken blokkeren die voldoen aan verdachte patronen. Effectieve WAF-regels voor startups:
 
-- **Blokkeer geautomatiseerde scans** naar bestanden die in een moderne React/Supabase-omgeving niet bestaan (zoals `wp-login.php`, `.env` of phpmyadmin).
+- **Blokkeer geautomatiseerde scans** naar bestanden die in een moderne React/Supabase-omgeving niet bestaan, zoals veelvoorkomende WordPress- of PHP-beheerpaden.
 - **Beperk toegang tot beheeromgevingen** op basis van IP-adres of land van herkomst als uw interne team vanaf vaste locaties werkt.
 - **Stel rate limits in op authenticatieroutes** om brute-force aanvallen en het misbruiken van wachtwoordherstel tegen te gaan.
 - **Beveilig kostbare eindpunten** met strikte gebruikslimieten, zoals routes die AI-modellen aanroepen of zware PDF-exports genereren.
@@ -178,7 +179,7 @@ Aanpassingen op edge-niveau raken al uw bezoekers ogenblikkelijk. Behandel confi
 
 LaunchStudio richt Cloudflare en DNS professioneel in als onderdeel van productielanceringen: een veilige domeinmigratie met behoud van alle e-mailrecords, een doordachte keuze tussen DNS-only en geproxiede hostnamen, configuratie van Full (strict) SSL, waterdichte cachingregels voor statische assets, gerichte WAF- en rate limiting-regels, het vrijstellen van betaalwebhooks van bot-challenges, naadloze integratie van Turnstile met backend-validatie en het toevoegen van essentiële beveiligingsheaders.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat de complete domein- en edge-configuratie naast beveiligingsverharding en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, continue monitoring en prioritaire engineering-ondersteuning. Bekijk onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een transparante kostenindicatie. Lees voor een compleet overzicht van domeinbeheer ook onze handleiding over [DNS-inrichting voor lancering](https://launchstudio.eu/nl/blog/dns-setup-for-launch-domain-email-and-ssl).
+Het **Launch Ready**-pakket (€800 - €3.500) omvat de complete domein- en edge-configuratie naast beveiligingsverharding en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, continue monitoring en prioritaire engineering-ondersteuning. Bekijk onze [prijscalculator](https://launchstudio.eu/#calculator) voor een transparante kostenindicatie. Lees voor een compleet overzicht van domeinbeheer ook onze handleiding over [DNS-inrichting voor lancering](https://launchstudio.eu/dns-configuratie-voor-de-lancering-domein-e-mail-en-ssl-zonder-fouten/).
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met 11+ jaar ervaring, 160+ opgeleverde projecten en 120+ software engineers die bedrijfskritische netwerkinfrastructuren beheren. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de technische realisatie vindt plaats in het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh City, ondersteund door onze hub aan Tras Street in Singapore.
 
@@ -197,9 +198,9 @@ LaunchStudio greep direct in: de SSL-modus werd omgezet naar Full (strict), waar
 > *"Cloudflare moest mijn app sneller maken. Verkeerd ingesteld zorgde het voor een datalek. Goed geconfigureerd doet het precies de twee dingen waarvoor het bedoeld is: maximale snelheid en optimale veiligheid."*
 > - **Rik Smeets, Oprichter, Kapperplanner (Maastricht)**
 
-**Kosten & Doorlooptijd:** €1.900 (Launch Ready-pakket: Cloudflare-herconfiguratie, cache- en SSL-reparaties, uitzonderingen voor betaalwebhooks, Turnstile-implementatie, rate limiting en data-incidentbeoordeling) - afgerond in 5 werkdagen.
+**Kosten & Doorlooptijd:** €1.900 [Launch Ready-pakket: Cloudflare-herconfiguratie, cache- en SSL-reparaties, uitzonderingen voor betaalwebhooks, Turnstile-implementatie, rate limiting en data-incidentbeoordeling] - afgerond in 5 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Heb ik Cloudflare per se nodig voor mijn door AI gebouwde app?
 
@@ -225,6 +226,7 @@ Jazeker. Snellere laadtijden van openbare landingspagina's door wereldwijde edge
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",

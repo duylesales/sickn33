@@ -1,5 +1,6 @@
 ---
 Title: "Cloudflare in Front of Your AI-Built App"
+Description: "Configure Cloudflare safely in front of AI-built apps on Vercel, Netlify, Lovable and Supabase: DNS, Full strict SSL, WAF, caching and Turnstile."
 Keywords: cloudflare lovable app, cloudflare waf startup, cloudflare dns ssl full strict, cloudflare turnstile signup spam, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-26",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/cloudflare-in-front-of-your-ai-built-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/cloudflare-in-front-of-your-ai-built-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Cloudflare: SSL/TLS encryption modes", "url": "https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/" },
     { "@type": "CreativeWork", "name": "Cloudflare WAF documentation", "url": "https://developers.cloudflare.com/waf/" },
@@ -180,7 +181,7 @@ Edge configuration affects every visitor at once, so treat changes like code rel
 
 LaunchStudio configures Cloudflare and DNS as part of production launches: moving DNS safely, preserving email records, choosing which hostnames to proxy, setting Full (strict) SSL, defining safe caching rules, adding WAF and rate limiting rules for sensitive paths, excluding webhooks from challenges, integrating Turnstile with server-side verification and adding security headers.
 
-The **Launch Ready** package (€800-€3,500) includes domain and edge configuration along with security hardening and deployment; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For the full domain setup, see our guide to [DNS setup for launch](https://launchstudio.eu/en/blog/dns-setup-for-launch-domain-email-and-ssl).
+The **Launch Ready** package (€800-€3,500) includes domain and edge configuration along with security hardening and deployment; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For the full domain setup, see our guide to [DNS setup for launch](https://launchstudio.eu/en/dns-setup-for-launch-domain-email-and-ssl/).
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -199,9 +200,9 @@ LaunchStudio changed SSL to Full (strict), which ended the login loops, and remo
 > *"Cloudflare was meant to make my app faster. Configured wrongly, it made it leak. Configured properly, it does both jobs it should."*
 > - **Rik Smeets, Founder, Kapperplanner (Maastricht)**
 
-**Cost & Timeline:** €1,900 (Launch Ready package: Cloudflare reconfiguration, cache and SSL fixes, webhook exclusions, Turnstile, rate limiting and incident assessment) - completed in 5 business days.
+**Cost & Timeline:** €1,900 [Launch Ready package: Cloudflare reconfiguration, cache and SSL fixes, webhook exclusions, Turnstile, rate limiting and incident assessment] - completed in 5 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I need Cloudflare for my AI-built app?
 
