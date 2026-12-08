@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 11 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/11-nis2-for-saas-startups-does-it-apply-to-you.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/11-nis2-for-saas-startups-does-it-apply-to-you.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/11-nis2-for-saas-startups-does-it-apply-to-you-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/11-nis2-for-saas-startups-does-it-apply-to-you-dutch.md)
+  - **Tiêu đề EN**: *NIS2 for SaaS Startups: Does It Apply to You?*
+  - **Tiêu đề NL**: *NIS2 voor SaaS-startups: Is het van toepassing op uw bedrijf?*
+  - **Slug Full Title EN / NL**: `nis2-for-saas-startups-does-it-apply-to-you` / `nis2-voor-saas-startups-is-het-van-toepassing-op-uw-bedrijf`
+  - **Yoast SEO Focus Keyphrase**: EN: `nis2 saas startup` / NL: `nis2 saas startup` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2647`).
+    - **Đăng tải bản EN (Post ID: 2648)**: Trạng thái `publish`, danh mục `[34, 26]` (*Security*, *Strategy*), banner ID `2647`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2649)**: Trạng thái `publish`, danh mục `[45, 43]` (*Beveiliging*, *Strategie*), kế thừa banner ID `2647`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 11 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/nis2-for-saas-startups-does-it-apply-to-you/](https://launchstudio.eu/en/nis2-for-saas-startups-does-it-apply-to-you/) (Post ID: `2648`)
+    - NL: [https://launchstudio.eu/nis2-voor-saas-startups-is-het-van-toepassing-op-uw-bedrijf/](https://launchstudio.eu/nis2-voor-saas-startups-is-het-van-toepassing-op-uw-bedrijf/) (Post ID: `2649`)
+
 - **Tạo 11 ảnh banner siêu thực chuẩn 16:9 + Geotagging GPS Amsterdam HQ cho cụm Extra 15 Addation (Bài 77 - 87)**:
   - **Bài 77** (*Breda* - [`77-sports-club-membership-app-built-with-ai_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/77-sports-club-membership-app-built-with-ai_pic.png)): *First-Person POV Walking Corridor* góc nhìn bước dọc hành lang gỗ sồi-kính ngập nắng tại Breda nhìn qua vách kính tiêu âm vào phòng sprint nơi kỹ sư phác thảo chu trình gia hạn hội viên.
   - **Bài 78** (*Leiden* - [`78-language-school-booking-and-payments-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/78-language-school-booking-and-payments-app_pic.png)): *Candid Tactile Close-Up* cận cảnh bàn tay quản lý sản phẩm sắp xếp khối gỗ lịch học và thẻ wireframe đăng ký khóa học bên tách trà gốm cạnh khung cửa nắng tại Leiden.
