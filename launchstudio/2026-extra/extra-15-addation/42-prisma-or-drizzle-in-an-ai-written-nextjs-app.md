@@ -1,5 +1,6 @@
 ---
 Title: "Prisma or Drizzle in an AI-Written Next.js App?"
+Description: "Compare Prisma vs Drizzle for AI-written Next.js apps: migrations, serverless speed, type safety, and how to prevent Supabase RLS bypass."
 Keywords: prisma vs drizzle, drizzle orm supabase, prisma supabase rls, orm for nextjs ai app, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-29",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/prisma-or-drizzle-in-an-ai-written-nextjs-app" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/prisma-or-drizzle-in-an-ai-written-nextjs-app/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Prisma ORM documentation", "url": "https://www.prisma.io/docs" },
     { "@type": "CreativeWork", "name": "Drizzle ORM documentation", "url": "https://orm.drizzle.team/docs/overview" },
@@ -163,11 +164,11 @@ Whichever ORM you use, schema changes must flow through migrations:
 - **Apply migrations through your deployment pipeline,** not from laptops.
 - **Keep RLS policies, functions and triggers in migrations too,** since ORMs focus on tables and may not manage these by default. Supabase migrations can hold the SQL for policies alongside ORM-generated table changes.
 
-Our guide on [zero-downtime database migrations in Supabase](https://launchstudio.eu/en/blog/zero-downtime-database-migrations-in-supabase) explains safe migration patterns.
+Our guide on [zero-downtime database migrations in Supabase](https://launchstudio.eu/en/zero-downtime-database-migrations-in-supabase/) explains safe migration patterns.
 
 ## Connection Pooling in Serverless
 
-Serverless functions can open many database connections at once, which can exhaust Postgres connection limits. When using an ORM with Supabase in serverless environments, connect through Supabase's connection pooler using the appropriate connection string and settings recommended for your ORM. Our article on [Supabase connection pooling and limits](https://launchstudio.eu/en/blog/supabase-connection-pooling-and-limits-explained) covers this in detail.
+Serverless functions can open many database connections at once, which can exhaust Postgres connection limits. When using an ORM with Supabase in serverless environments, connect through Supabase's connection pooler using the appropriate connection string and settings recommended for your ORM. Our article on [Supabase connection pooling and limits](https://launchstudio.eu/en/supabase-connection-pooling-and-limits-explained/) covers this in detail.
 
 ## Common Mistakes
 
@@ -204,9 +205,9 @@ LaunchStudio documented every data access path and chose a clear pattern: Prisma
 > *"I had written all the right policies. I just didn't know that the code doing most of the work wasn't using them."*
 > - **Ahmed Benali, Founder, Factuurportaal (Den Haag)**
 
-**Cost & Timeline:** €3,500 (Launch Ready package: access path review, scoped query helpers, authorisation tests, migration cleanup and connection pooling) - completed in 9 business days.
+**Cost & Timeline:** €3,500 [Launch Ready package: access path review, scoped query helpers, authorisation tests, migration cleanup and connection pooling] - completed in 9 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Should I use Prisma or Drizzle for my Next.js app?
 
