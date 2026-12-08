@@ -1,5 +1,6 @@
 ---
 Title: "NIS2 for SaaS Startups: Does It Apply to You?"
+Description: "Does NIS2 apply to your SaaS startup? Learn EU size rules, Dutch Cyberbeveiligingswet, supply-chain questionnaires, and a practical security baseline."
 Keywords: nis2 saas startup, nis2 applicability, cyberbeveiligingswet saas, nis2 supply chain requirements, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-28",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/nis2-for-saas-startups-does-it-apply-to-you" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/nis2-for-saas-startups-does-it-apply-to-you/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Directive (EU) 2022/2555 (NIS2)", "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj" },
     { "@type": "CreativeWork", "name": "European Commission: NIS2 Directive", "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" },
@@ -140,7 +141,7 @@ When an in-scope customer asks about NIS2, sending these within a day signals ma
 
 ## Common Misunderstandings
 
-**"NIS2 means we need ISO 27001."** No. NIS2 does not require a specific certification. ISO 27001 is one way to demonstrate good practice, and some customers ask for it, but it is a business decision. Our guide to [ISO 27001 for early-stage SaaS](https://launchstudio.eu/en/blog/iso-27001-for-early-stage-saas-when-to-start) discusses timing.
+**"NIS2 means we need ISO 27001."** No. NIS2 does not require a specific certification. ISO 27001 is one way to demonstrate good practice, and some customers ask for it, but it is a business decision. Our guide to [ISO 27001 for early-stage SaaS](https://launchstudio.eu/en/iso-27001-for-early-stage-saas-when-to-start/) discusses timing.
 
 **"We use AWS or Supabase, so security is their problem."** Your providers secure their infrastructure. Your access rules, your code, your admin accounts and your incident response remain yours.
 
@@ -167,9 +168,9 @@ LaunchStudio enabled MFA for all staff and admin users, moved admin authorisatio
 > *"I wasn't covered by NIS2, but my customer was. Being able to answer their questions properly was the difference between a pilot and a contract."*
 > - **Bas Hendriks, Founder, Onderhoudsplan (Arnhem)**
 
-**Cost & Timeline:** €3,400 (Launch Ready package: MFA, admin authorisation, audit logging, backups, secrets cleanup and security documentation support) - completed in 9 business days.
+**Cost & Timeline:** €3,400 [Launch Ready package: MFA, admin authorisation, audit logging, backups, secrets cleanup and security documentation support] - completed in 9 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does NIS2 apply to a small SaaS startup?
 

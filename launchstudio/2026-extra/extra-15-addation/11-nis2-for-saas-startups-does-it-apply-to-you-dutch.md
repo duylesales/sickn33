@@ -1,5 +1,6 @@
 ---
 Titel: "NIS2 voor SaaS-startups: Is het van toepassing op uw bedrijf?"
+Beschrijving: "Geldt NIS2 voor uw SaaS-startup? Lees over omvangscriteria, de Cyberbeveiligingswet, eisen uit de leveranciersketen en uw praktische security-baseline."
 Trefwoorden: nis2 saas startup, nis2 toepasselijkheid, cyberbeveiligingswet saas, nis2 leveranciersketen vereisten, LaunchStudio, Manifera
 Koperfase: Bewustzijn
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-04-28",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/nis2-for-saas-startups-does-it-apply-to-you" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nis2-voor-saas-startups-is-het-van-toepassing-op-uw-bedrijf/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Directive (EU) 2022/2555 (NIS2)", "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj" },
     { "@type": "CreativeWork", "name": "European Commission: NIS2 Directive", "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" },
@@ -140,7 +141,7 @@ Zodra een enterprise-klant vraagt naar uw NIS2-volwassenheid, wekt het overlegge
 
 ## Veelvoorkomende Misvattingen
 
-**"NIS2 verplicht ons om ISO 27001 te behalen."** Niet waar. NIS2 schrijft geen specifiek auditcertificaat voor. ISO 27001 is een erkende manier om volwassenheid aan te tonen, maar het behalen ervan is een commerciële kosten-batenafweging. Onze gids over [ISO 27001 voor vroege SaaS-bedrijven](https://launchstudio.eu/nl/blog/iso-27001-for-early-stage-saas-when-to-start) belicht het juiste instapmoment.
+**"NIS2 verplicht ons om ISO 27001 te behalen."** Niet waar. NIS2 schrijft geen specifiek auditcertificaat voor. ISO 27001 is een erkende manier om volwassenheid aan te tonen, maar het behalen ervan is een commerciële kosten-batenafweging. Onze gids over [ISO 27001 voor vroege SaaS-bedrijven](https://launchstudio.eu/iso-27001-voor-beginnende-saas-wanneer-moet-u-beginnen/) belicht het juiste instapmoment.
 
 **"Wij hosten op AWS of Supabase, dus zij regelen onze security."** Uw cloudprovider beveiligt de fysieke datacenters en de hypervisor. Uw datamodel, applicatiecode, gebruikersrollen, beheerderswachtwoorden en incidentenafhandeling blijven te allen tijde uw eigen verantwoordelijkheid.
 
@@ -167,9 +168,9 @@ LaunchStudio implementeerde verplichte MFA voor alle medewerkers en beheerders, 
 > *"Mijn bedrijf viel zelf niet onder NIS2, maar mijn grootste klant wel. Het vakkundig kunnen beantwoorden van hun beveiligingsvragen was letterlijk het verschil tussen een vrijblijvende pilot en een getekend meerjarencontract."*
 > - **Bas Hendriks, Oprichter, Onderhoudsplan (Arnhem)**
 
-**Kosten & Doorlooptijd:** €3.400 (Launch Ready-pakket: implementatie MFA, database-autorisatie, audit-logging, back-upvalidatie, secrets-migratie en opstellen beveiligingsdossier) - afgerond in 9 werkdagen.
+**Kosten & Doorlooptijd:** €3.400 [Launch Ready-pakket: implementatie MFA, database-autorisatie, audit-logging, back-upvalidatie, secrets-migratie en opstellen beveiligingsdossier] - afgerond in 9 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Is NIS2 direct van toepassing op een kleine SaaS-startup?
 
@@ -195,6 +196,7 @@ Jazeker. Een heldere, openbare beveiligingspagina met informatie over datacenter
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
