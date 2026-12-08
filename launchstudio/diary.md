@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 43 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/43-zero-downtime-database-migrations-in-supabase.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/43-zero-downtime-database-migrations-in-supabase.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/43-zero-downtime-database-migrations-in-supabase-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/43-zero-downtime-database-migrations-in-supabase-dutch.md)
+  - **Tiêu đề EN**: *Zero-Downtime Database Migrations in Supabase*
+  - **Tiêu đề NL**: *Zero-Downtime Databasemigraties in Supabase*
+  - **Slug Full Title EN / NL**: `zero-downtime-database-migrations-in-supabase` / `zero-downtime-databasemigraties-in-supabase`
+  - **Yoast SEO Focus Keyphrase**: EN: `supabase migrations` / NL: `supabase migraties` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `43-zero-downtime-database-migrations-in-supabase_pic.png` và tải lên thư viện media (Attachment ID: `2704`).
+    - **Đăng tải bản EN (Post ID: 2705)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2704`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2706)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2704`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 43 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/zero-downtime-database-migrations-in-supabase/](https://launchstudio.eu/en/zero-downtime-database-migrations-in-supabase/) (Post ID: `2705`)
+    - NL: [https://launchstudio.eu/zero-downtime-databasemigraties-in-supabase/](https://launchstudio.eu/zero-downtime-databasemigraties-in-supabase/) (Post ID: `2706`)
+
 - **Tạo 10 ảnh banner siêu thực chuẩn 16:9 + Geotagging GPS Amsterdam HQ cho cụm Extra 15 Addation (Bài 88 - 97)**:
   - **Bài 88** (*Haarlem* - [`88-why-do-i-get-cors-errors-in-my-ai-built-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/88-why-do-i-get-cors-errors-in-my-ai-built-app_pic.png)): *Candid Tactile Close-Up* cận cảnh bàn tay hai kỹ sư phác thảo hai vòng tròn nguồn gốc nối nhau bằng mũi tên trên giấy cotton dày bên tách espresso gốm trên bậu cửa sổ gỗ sồi nắng sáng tại Haarlem.
   - **Bài 89** (*Maastricht* - [`89-why-does-my-app-show-a-blank-white-screen_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/89-why-does-my-app-show-a-blank-white-screen_pic.png)): *Non-Desk Outdoor Brick Courtyard Walk* góc trung rộng ngoài sân gạch cổ và vòm đá vôi ngập nắng tại Maastricht, hai kỹ sư frontend vừa đi bộ vừa trao đổi kiến trúc render bên cuốn sổ vải lanh.
