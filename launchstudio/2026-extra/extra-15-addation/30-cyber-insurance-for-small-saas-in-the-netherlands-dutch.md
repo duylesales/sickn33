@@ -1,5 +1,6 @@
 ---
 Titel: "Cyberverzekering voor Kleine SaaS in Nederland"
+Beschrijving: "Ontdek wat een cyberverzekering dekt voor kleine SaaS-bedrijven in Nederland, uitsluitingen, acceptatie-eisen en hoe AI-apps kwalificeren."
 Trefwoorden: cyberverzekering saas, cyber insurance startup netherlands, cyber insurance requirements mfa backups, beroepsaansprakelijkheid software, LaunchStudio, Manifera
 Koperfase: Bewustzijn
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Cyberverzekering voor Kleine SaaS in Nederland",
   "description": "Een cyberverzekering dekt incident response, forensisch onderzoek, dataherstel, bedrijfsschade en aansprakelijkheid na een beveiligingsincident, maar verzekeraars eisen tegenwoordig aantoonbare basisbeveiliging vóór acceptatie. Deze gids legt uit wat een cyberverzekering dekt voor een kleine SaaS, typische uitsluitingen, acceptatievragen over MFA en back-ups, het verschil met beroepsaansprakelijkheid en hoe een met AI gebouwd product kwalificeert.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-17",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/cyber-insurance-for-small-saas-in-the-netherlands" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/cyberverzekering-voor-kleine-saas-in-nederland/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Verbond van Verzekeraars: Cyberverzekering", "url": "https://www.verzekeraars.nl/" },
     { "@type": "CreativeWork", "name": "Digital Trust Center: Cyberverzekering", "url": "https://www.digitaltrustcenter.nl/" },
@@ -47,7 +48,7 @@ Voorwaarden verschillen per verzekeraar, maar de meeste zakelijke cyberpolissen 
 
 **Eigen schade (First-party dekking):**
 
-- **Incident response:** 24/7 toegang tot een gespecialiseerd computercrisisteam (forensische experts, onderhandelaars en crisismanagers) dat direct ingrijpt
+- **Incident response:** 24/7 toegang tot een gespecialiseerd computercrisisteam [forensische experts, onderhandelaars en crisismanagers] dat direct ingrijpt
 - **Forensisch onderzoek:** het minutieus achterhalen van de oorzaak, de omvang van de inbreuk en welke data is gecompromitteerd
 - **Herstel van systemen en data:** de kosten voor het opschonen van servers, het opnieuw configureren van cloudomgevingen en het terugzetten van back-ups
 - **Bedrijfsschade (Business Interruption):** vergoeding van gederfde winst en vaste doorlopende lasten tijdens de periode dat uw SaaS-dienst platligt, na een eigenrisicotermijn in uren
@@ -147,7 +148,7 @@ Vraag de tussenpersoon om offertes inhoudelijk te vergelijken op dekkingslimiete
 
 ## Voorbereiding op de Aanvraag
 
-1. **Breng alle cloudaccounts in kaart** (hosting, database, DNS, e-mail, betalingsverkeer, repositories).
+1. **Breng alle cloudaccounts in kaart** [hosting, database, DNS, e-mail, betalingsverkeer, repositories].
 2. **Activeer Multi-Factor Authenticatie (MFA)** verplicht op alle beheeromgevingen.
 3. **Voer persoonlijke accounts in** en trek toegang in van oud-medewerkers en freelancers.
 4. **Voer een back-uphersteltest uit** en leg het resultaat schriftelijk vast.
@@ -160,7 +161,7 @@ Vraag de tussenpersoon om offertes inhoudelijk te vergelijken op dekkingslimiete
 
 LaunchStudio verkoopt zelf geen verzekeringen, maar realiseert de exacte technische beveiligingsmaatregelen die acceptanten van verzekeraars verlangen: MFA-implementatie over de gehele keten, veilig geheimenbeheer, software-updates, afscherming van bestandsopslag via Row Level Security, geteste back-up- en herstelprocedures, monitoring, DMARC-configuratie en een praktisch incidentenprotocol. Oprichters kunnen de acceptatievragenlijst daardoor met concrete bewijsstukken beantwoorden.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat security reviews, hardening en documentatie; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en prioriteitsondersteuning toe. Gebruik de [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een gerichte offerte. Voor de operationele kant van incidenten verwijzen we naar onze gids over [de eerste 72 uur na een datalek](https://launchstudio.eu/nl/blog/gdpr-data-breach-response-the-72-hours-for-a-small-saas).
+Het **Launch Ready**-pakket (€800 - €3.500) omvat security reviews, hardening en documentatie; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en prioriteitsondersteuning toe. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) voor een gerichte offerte. Voor de operationele kant van incidenten verwijzen we naar onze gids over [de eerste 72 uur na een datalek](https://launchstudio.eu/avg-datalek-respons-de-eerste-72-uur-voor-een-kleine-saas/).
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met meer dan 11 jaar ervaring, 160+ projecten en 120+ engineers. CEO Herre Roelevink was medeoprichter van het cybersecuritybedrijf dat tegenwoordig bekendstaat als CFLW Cyber Strategies. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de engineering wordt uitgevoerd vanuit het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minhstad, met een hub aan Tras Street in Singapore.
 
@@ -179,13 +180,13 @@ LaunchStudio saneerde de gehele infrastructuur: MFA werd overal verplicht gestel
 > *"Het verzekeringsformulier was de allereerste grondige security-audit die mijn software ooit had ondergaan. Het direct oplossen van de bevindingen maakte het product niet alleen veel veiliger, maar zorgde er ook voor dat de polis honderden euro's goedkoper werd."*
 > - **Lotte Brink, Oprichter, Huurdersportaal (Apeldoorn)**
 
-**Kosten & Doorlooptijd:** €2.900 (Launch Ready-pakket: MFA en accountbeveiliging, private documentopslag met signed links, secret-rotatie, dependency-updates, e-mailauthenticatie, back-uphersteltest en opstellen incidentprotocol) - afgerond in 8 werkdagen.
+**Kosten & Doorlooptijd:** €2.900 [Launch Ready-pakket: MFA en accountbeveiliging, private documentopslag met signed links, secret-rotatie, dependency-updates, e-mailauthenticatie, back-uphersteltest en opstellen incidentprotocol] - afgerond in 8 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Heeft een klein SaaS-bedrijf daadwerkelijk een cyberverzekering nodig?
 
-Dit hangt af van uw risicoprofiel, de contracteisen van klanten en uw financiële reserves. Indien grote klanten of overheidsaanbestedingen dit eisen, is het een directe voorwaarde voor omzet. Zo niet, weeg dan de kosten van een realistisch incident (forensics, downtime, dataherstel) af tegen uw draagkracht; de 24/7 crisishulp en aansprakelijkheidsdekking maken de premie voor de meeste SaaS-bedrijven zeer de moeite waard.
+Dit hangt af van uw risicoprofiel, de contracteisen van klanten en uw financiële reserves. Indien grote klanten of overheidsaanbestedingen dit eisen, is het een directe voorwaarde voor omzet. Zo niet, weeg dan de kosten van een realistisch incident [forensics, downtime, dataherstel] af tegen uw draagkracht; de 24/7 crisishulp en aansprakelijkheidsdekking maken de premie voor de meeste SaaS-bedrijven zeer de moeite waard.
 
 ### Accepteert een verzekeraar software die met AI-tools is gebouwd?
 
@@ -207,6 +208,7 @@ Zeker. Het vermelden van een professionele cyber- en aansprakelijkheidsdekking o
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
