@@ -1,5 +1,6 @@
 ---
 Titel: "PostHog Product Analytics voor door AI Gebouwde SaaS"
+Beschrijving: "Richt PostHog productanalytics in voor AI-SaaS: eventplannen, B2B groepsanalytics, EU-cloud privacyinstellingen en retentiefunnels."
 Trefwoorden: posthog lovable app, product analytics saas startup, posthog eu cloud avg, activatie retentie analytics, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "PostHog Product Analytics voor door AI Gebouwde SaaS",
   "description": "Productanalytics laat zien wat gebruikers daadwerkelijk doen na registratie: waar ze activeren, welke functies ze gebruiken en waarom ze vertrekken. Deze gids legt uit hoe u PostHog opzet voor een door AI gebouwde SaaS, een eventplan ontwerpt, groepsanalytics gebruikt voor B2B-accounts, EU-hosting en privacy instelt, en funnels en retentiegrafieken omzet in productbeslissingen.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-20",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/posthog-product-analytics-for-ai-built-saas" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/posthog-product-analytics-voor-door-ai-gebouwde-saas/" },
   "citation": [
     { "@type": "CreativeWork", "name": "PostHog-documentatie", "url": "https://posthog.com/docs" },
     { "@type": "CreativeWork", "name": "PostHog: EU-hosting", "url": "https://posthog.com/eu" },
@@ -162,7 +163,7 @@ Productanalytics verwerkt persoonsgegevens zodra events worden gekoppeld aan ge�
 - **Verwerkersovereenkomst:** sluit de data processing agreement (DPA) van PostHog af en neem deze op in uw verwerkingsregister.
 - **Data van eindklanten van uw B2B-klanten:** wanneer uw analytics data vastlegt over de eindgebruikers van uw zakelijke klanten, moet uw rol en de inhoud van de verwerkersovereenkomsten scherp gedefinieerd zijn.
 
-In onze handleiding over [cookieloze analytics voor EU SaaS](https://launchstudio.eu/nl/blog/cookieless-analytics-for-eu-saas-plausible-vs-ga4) leest u meer over website-analytics en toestemmingsvereisten.
+In onze handleiding over [cookieloze analytics voor EU SaaS](https://launchstudio.eu/cookieloze-analytics-voor-eu-saas-plausible-vs-ga4/) leest u meer over website-analytics en toestemmingsvereisten.
 
 ## Feature Flags en Experimenten
 
@@ -212,7 +213,7 @@ Die laatste vraag is bijzonder waardevol. Als opzeggende bedrijven twee tot drie
 
 LaunchStudio richt productanalytics professioneel in als onderdeel van productielanceringen: het ontwerpen van een gericht eventplan, frontend- en backend-instrumentatie, groepsanalytics, Europese hosting en privacyconfiguratie, maskering van session replays, veilige feature flags en een eerste dashboard met essentiële funnels en retentiegrafieken.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat de complete analytics-inrichting naast beveiligingsverharding en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) breidt dit uit met betalingskoppelingen, beheerde hosting, continue monitoring en prioritaire ondersteuning. Gebruik onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een gerichte indicatie.
+Het **Launch Ready**-pakket (€800 - €3.500) omvat de complete analytics-inrichting naast beveiligingsverharding en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) breidt dit uit met betalingskoppelingen, beheerde hosting, continue monitoring en prioritaire ondersteuning. Gebruik onze [prijscalculator](https://launchstudio.eu/#calculator) voor een gerichte indicatie.
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met 11+ jaar ervaring, 160+ opgeleverde projecten en 120+ engineers. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de technische realisatie vindt plaats in het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh City, ondersteund door onze hub aan Tras Street in Singapore.
 
@@ -231,9 +232,9 @@ LaunchStudio stelde samen met Bram een strak trackingplan op met negen kern-even
 > *"Ik had wel analytics, maar geen enkel inzicht. Zodra we de negen juiste dingen gingen meten, lag het antwoord binnen enkele weken voor de hand."*
 > - **Bram Willems, Oprichter, Offertemaker (Eindhoven)**
 
-**Kosten & Doorlooptijd:** €1.950 (Launch Ready-pakket: eventplan, instrumentatie, server-side betalingsevents, groepsanalytics, EU-hosting en privacyconfiguratie) - afgerond in 6 werkdagen.
+**Kosten & Doorlooptijd:** €1.950 [Launch Ready-pakket: eventplan, instrumentatie, server-side betalingsevents, groepsanalytics, EU-hosting en privacyconfiguratie] - afgerond in 6 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat is het verschil tussen website-analytics en productanalytics?
 
@@ -259,6 +260,7 @@ Indirect wel. Productanalytics helpt u om een applicatie te bouwen die gebruiker
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
