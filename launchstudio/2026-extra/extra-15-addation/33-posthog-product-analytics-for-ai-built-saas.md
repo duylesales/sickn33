@@ -1,6 +1,5 @@
 ---
 Title: "PostHog Product Analytics for AI-Built SaaS"
-Description: "Set up PostHog product analytics for AI-built SaaS: event plans, B2B group analytics, EU cloud privacy settings, and retention funnels."
 Keywords: posthog lovable app, product analytics saas startup, posthog eu cloud gdpr, activation retention analytics, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-20",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/posthog-product-analytics-for-ai-built-saas/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/posthog-product-analytics-for-ai-built-saas" },
   "citation": [
     { "@type": "CreativeWork", "name": "PostHog documentation", "url": "https://posthog.com/docs" },
     { "@type": "CreativeWork", "name": "PostHog: EU hosting", "url": "https://posthog.com/eu" },
@@ -163,7 +162,7 @@ Product analytics processes personal data when it links events to identified use
 - **Processor agreement:** sign PostHog's data processing agreement and list it in your records of processing.
 - **B2B customers' data:** if your analytics captures data about your customers' end users, consider your role and what your processing agreements say.
 
-Our guide on [cookieless analytics for EU SaaS](https://launchstudio.eu/en/cookieless-analytics-for-eu-saas-plausible-vs-ga4/) covers website analytics and consent in more detail.
+Our guide on [cookieless analytics for EU SaaS](https://launchstudio.eu/en/blog/cookieless-analytics-for-eu-saas-plausible-vs-ga4) covers website analytics and consent in more detail.
 
 ## Feature Flags and Experiments
 
@@ -232,9 +231,9 @@ LaunchStudio worked with Bram on an event plan with nine events and an activatio
 > *"I had analytics, but I didn't have answers. Once we tracked the right nine things, the answer was obvious within weeks."*
 > - **Bram Willems, Founder, Offertemaker (Eindhoven)**
 
-**Cost & Timeline:** €1,950 [Launch Ready package: event plan, instrumentation, server-side payment events, group analytics, EU hosting and privacy configuration] - completed in 6 business days.
+**Cost & Timeline:** €1,950 (Launch Ready package: event plan, instrumentation, server-side payment events, group analytics, EU hosting and privacy configuration) - completed in 6 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### What is the difference between website analytics and product analytics?
 

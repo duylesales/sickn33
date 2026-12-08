@@ -86,6 +86,66 @@ De meeste inkomende technische werknemers komen met de intentie Nederlands te le
 
 **Leesvaardigheid is goedkoper dan spreken en ontsluit veel.** Geschreven Nederlands begrijpen laat je administratie hanteren, lokaal nieuws lezen, schoolcommunicatie volgen en Nederlandstalige output professioneel beoordelen. Haalbaar in maanden.
 
+## Hoe je een werkgever kiest als internationale kandidaat
+
+Als internationale kandidaat is het belangrijk om te weten of een werkgever je kan sponsoren. Werkgevers die erkend referent zijn bij de IND, kunnen een verblijfsvergunning als kennismigrant aanvragen. Grote technologiebedrijven, universiteiten en veel internationale bedrijven zijn erkend referent, maar kleinere bedrijven vaak niet. Controleer dit voordat je veel tijd in een sollicitatie steekt. Vraag ook naar de ervaring van de werkgever met internationale medewerkers: hoe helpen ze bij verhuizing, huisvesting en het regelen van administratieve zaken?
+
+## De eerste weken na aankomst
+
+De eerste weken na aankomst zijn druk. Je moet je inschrijven bij de gemeente, een burgerservicenummer krijgen, een bankrekening openen, een zorgverzekering afsluiten en vaak nog een vaste woning zoeken. De volgorde is belangrijk, omdat sommige stappen afhankelijk zijn van andere. Veel werkgevers en gemeenten hebben loketten voor internationale werknemers die helpen bij die stappen. Maak gebruik van die hulp, en plan de eerste weken ruim in.
+
+## Huisvesting zoeken
+
+Huisvesting is in veel Nederlandse steden schaars en duur. Begin vroeg met zoeken, wees voorzichtig met aanbiedingen die te mooi lijken om waar te zijn en betaal nooit een borg voordat je een woning hebt gezien en een contract hebt. Overweeg tijdelijke huisvesting voor de eerste maanden, zodat je de stad en de wijken kunt leren kennen voordat je een langer contract afsluit. Kijk ook buiten de grote steden: in kleinere plaatsen met goede verbindingen is huisvesting vaak makkelijker te vinden.
+
+## Zorgverzekering en huisarts
+
+In Nederland is een basiszorgverzekering verplicht voor iedereen die hier woont en werkt. Sluit die tijdig af, omdat je anders een boete kunt krijgen. Schrijf je daarnaast in bij een huisarts in je buurt, want de huisarts is het eerste aanspreekpunt voor medische zorg. In sommige wijken hebben huisartsen een wachtlijst, dus begin daar vroeg mee.
+
+## Werken in een Nederlands team
+
+Nederlandse teams zijn vaak informeel en direct. Collega's spreken je aan met je voornaam, geven openlijk hun mening en verwachten dat jij dat ook doet. Vergaderingen zijn gericht op het bereiken van overeenstemming, wat soms tijd kost. Werktijden worden over het algemeen gerespecteerd, en een goede balans tussen werk en privé wordt belangrijk gevonden. Voor internationale medewerkers kan die cultuur even wennen zijn, maar de meeste mensen waarderen de openheid.
+
+## Partner en gezin
+
+Als je met een partner en kinderen naar Nederland komt, zijn er extra zaken te regelen. Een partner van een kennismigrant mag in de regel in Nederland werken. Voor kinderen zijn er internationale scholen en reguliere Nederlandse scholen, elk met voor- en nadelen. Internationale scholen hebben vaak wachtlijsten en kunnen duur zijn. Neem die zaken mee in je afweging en vraag je werkgever om advies.
+
+## Nederlands leren
+
+Veel internationale medewerkers in de AI-sector werken in het Engels, en in de grote steden is het goed mogelijk om zonder Nederlands te leven. Toch opent Nederlands leren veel deuren: bij werkgevers die Nederlands vragen, in contact met buren en in het dagelijks leven. Veel werkgevers en gemeenten bieden taalcursussen aan. Begin vroeg, ook als je het niet direct nodig hebt.
+
+## Belasting en financiële zaken
+
+Het Nederlandse belastingstelsel kan ingewikkeld zijn voor nieuwkomers. Er zijn regelingen voor internationale werknemers, zoals de 30%-regeling, waarvan de voorwaarden de afgelopen jaren zijn aangepast. Controleer de actuele voorwaarden bij officiële bronnen, en overweeg in het eerste jaar hulp van een belastingadviseur, vooral als je nog inkomen of bezittingen in een ander land hebt.
+
+## Een netwerk opbouwen in Nederland
+
+Een netwerk opbouwen kost tijd, vooral in een nieuw land. Bezoek meetups, sluit je aan bij communities voor internationale professionals en neem deel aan activiteiten in je stad. Collega's zijn vaak een goed startpunt. Een sterk netwerk helpt niet alleen bij je loopbaan, maar ook bij het vinden van je weg in het dagelijks leven.
+
+## Doorgroeien na de eerste baan
+
+Na een aantal jaren in Nederland zijn er meer mogelijkheden: van werkgever wisselen, een permanente verblijfsvergunning aanvragen of zelfs een eigen bedrijf beginnen. Houd er rekening mee dat bij het wisselen van werkgever de nieuwe werkgever ook erkend referent moet zijn, zolang je verblijf afhankelijk is van de kennismigrantenregeling. Plan een overstap daarom zorgvuldig.
+
+## Hoe je een stad kiest
+
+Nederland is klein, maar de steden verschillen sterk. Amsterdam heeft de meeste internationale werkgevers, maar ook de hoogste woonlasten. Eindhoven is het centrum van de hightech industrie. Utrecht ligt centraal en heeft veel overheids- en zorgorganisaties. Rotterdam heeft de haven en een groeiende technologiesector. Den Haag is de stad van de overheid en internationale organisaties. Groningen, Enschede, Delft en Leiden zijn universiteitssteden met een eigen karakter. Kies een stad op basis van je werk, je woonwensen en je budget, en bedenk dat goede treinverbindingen het mogelijk maken om in de ene stad te wonen en in de andere te werken.
+
+## Fiets en openbaar vervoer
+
+In Nederland is de fiets een gewoon vervoermiddel voor woon-werkverkeer. Veel nieuwkomers schaffen binnen een paar weken een fiets aan. Het openbaar vervoer is goed georganiseerd, met treinen tussen alle grote steden. Veel werkgevers vergoeden reiskosten. Een auto is in de grote steden vaak niet nodig en duur door parkeerkosten.
+
+## Wat je vooraf kunt regelen
+
+Sommige zaken kun je al regelen voordat je verhuist. Vraag bij je werkgever na welke documenten je nodig hebt voor je verblijfsvergunning en je inschrijving bij de gemeente. Laat officiële documenten zoals geboorteaktes en huwelijksaktes zo nodig legaliseren en vertalen. Zoek tijdelijke huisvesting voor de eerste weken. Informeer naar de mogelijkheden voor kinderopvang en scholen als je met een gezin komt. Hoe beter je voorbereid bent, hoe soepeler de eerste weken verlopen.
+
+## Het weer en het ritme van het jaar
+
+Het Nederlandse weer is wisselvallig, met veel regen en grijze dagen in de herfst en winter. Voor sommige nieuwkomers is dat even wennen. Daar staan lange zomeravonden tegenover, en een cultuur waarin mensen ondanks het weer buiten actief zijn. Investeer in goede regenkleding en plan activiteiten die je energie geven in de donkere maanden.
+
+## Een realistische verwachting van de eerste maanden
+
+De eerste maanden in een nieuw land zijn vaak zwaarder dan verwacht. Administratie, huisvesting en een nieuwe werkomgeving vragen veel energie. Geef jezelf tijd om te wennen, zoek steun bij collega's en andere nieuwkomers, en verwacht niet dat alles meteen soepel loopt.
+
 ## Belangrijkste punten
 
 - Voor niet-EU-kandidaten is de werkgever de aanvrager, wat je zoektocht beperkt tot erkende referenten.
@@ -100,3 +160,34 @@ De meeste inkomende technische werknemers komen met de intentie Nederlands te le
 Bevestig referentstatus vóór je solliciteert als je sponsoring nodig hebt, en behandel huisvesting vanaf het begin als het lastigere probleem. Verbreed daarna je geografische zoektocht voorbij de grootste steden.
 
 Bekijk actuele AI-, machine learning- en datavacatures in Nederland op [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs).
+
+## Veelgestelde vragen
+
+### (Scenario: internationale kandidaat die solliciteert) Hoe weet ik of een werkgever mij kan sponsoren?
+Controleer of de werkgever erkend referent is bij de IND. Die werkgevers kunnen een verblijfsvergunning als kennismigrant aanvragen.
+
+### (Scenario: kandidaat die huisvesting zoekt) Hoe vind ik een woning in Nederland?
+Begin vroeg, overweeg tijdelijke huisvesting voor de eerste maanden, wees voorzichtig met oplichting en kijk ook buiten de grote steden.
+
+### (Scenario: kandidaat die geen Nederlands spreekt) Moet ik Nederlands leren?
+Niet altijd voor je werk, maar het opent veel deuren in je loopbaan en het dagelijks leven. Begin vroeg, ook als je het niet direct nodig hebt.
+
+### (Scenario: kandidaat met gezin) Waar moet ik op letten als ik met mijn gezin kom?
+Op het werk van je partner, de keuze tussen internationale en Nederlandse scholen, en wachtlijsten. Neem die zaken mee in je afweging.
+
+### (Scenario: kandidaat die van werkgever wil wisselen) Kan ik van werkgever wisselen als kennismigrant?
+Ja, maar de nieuwe werkgever moet ook erkend referent zijn zolang je verblijf afhankelijk is van de kennismigrantenregeling. Plan een overstap zorgvuldig.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Hoe weet ik of een werkgever mij kan sponsoren?", "acceptedAnswer": {"@type": "Answer", "text": "Controleer of de werkgever erkend referent is bij de IND. Die werkgevers kunnen een verblijfsvergunning als kennismigrant aanvragen."}},
+    {"@type": "Question", "name": "Hoe vind ik een woning in Nederland?", "acceptedAnswer": {"@type": "Answer", "text": "Begin vroeg, overweeg tijdelijke huisvesting voor de eerste maanden, wees voorzichtig met oplichting en kijk ook buiten de grote steden."}},
+    {"@type": "Question", "name": "Moet ik Nederlands leren?", "acceptedAnswer": {"@type": "Answer", "text": "Niet altijd voor je werk, maar het opent veel deuren in je loopbaan en het dagelijks leven. Begin vroeg, ook als je het niet direct nodig hebt."}},
+    {"@type": "Question", "name": "Waar moet ik op letten als ik met mijn gezin kom?", "acceptedAnswer": {"@type": "Answer", "text": "Op het werk van je partner, de keuze tussen internationale en Nederlandse scholen, en wachtlijsten. Neem die zaken mee in je afweging."}},
+    {"@type": "Question", "name": "Kan ik van werkgever wisselen als kennismigrant?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, maar de nieuwe werkgever moet ook erkend referent zijn zolang je verblijf afhankelijk is van de kennismigrantenregeling. Plan een overstap zorgvuldig."}}
+  ]
+}
+</script>

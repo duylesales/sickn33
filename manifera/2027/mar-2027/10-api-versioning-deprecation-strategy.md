@@ -204,6 +204,7 @@ Return to the renamed field from the introduction, handled properly. The team ad
 - Forgetting events and webhooks in versioning policies.
 - Supporting old versions without automated tests, so they break unnoticed.
 - Announcing deprecations before new SDKs and documentation are ready.
+- Leaving changelogs vague, so consumers cannot see what changed or why.
 - Ignoring contractual commitments to specific versions when planning removals.
 
 APIs that evolve predictably become infrastructure that partners build businesses on. A clear policy, good tooling and genuine attention to consumers make that predictability achievable without freezing the product.

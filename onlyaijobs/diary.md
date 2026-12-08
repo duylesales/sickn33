@@ -1,5 +1,66 @@
 # Diary
 
+## 2026-12-08
+
+- Hoàn tất cụm mới [`onlyaijobs/extra-2026/extra-7-random/`](./extra-2026/extra-7-random/) với **100 bài tiếng Anh** về nhiều chủ đề khác nhau.
+  - **Chuẩn áp dụng**:
+    - thân bài ≥ 2.500 từ, không tính schema và FAQ (script build dùng ngưỡng an toàn 2.550);
+    - từ khoá chính đứng đầu dòng Keywords và có trong Title/H1/`headline`;
+    - frontmatter đủ 5 trường (Title, Keywords, Buyer Stage, Target Persona, Content Format);
+    - JSON-LD Article có `citation` (≥ 5 nguồn, chỉ URL đã kiểm tra) và `mentions`;
+    - có "Key Takeaways" và "Where to Start" với CTA [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs);
+    - FAQ 5 câu dạng (Scenario: ...) kèm JSON-LD FAQPage;
+    - không có mục "Real example", không có mục Sources hiển thị, không đánh dấu [1];
+    - không em dash/en dash, không bịa số liệu.
+  - **Nhóm chủ đề**:
+    - kỹ năng kỹ thuật (LLM inference, FastAPI, explainable AI, federated learning, differential privacy, fairness testing, small language models, LLM guardrails, model cards, reproducibility);
+    - ngành nghề (smart city, circular economy, asset management, pension funds, housing associations, marketplace);
+    - vai trò (decision scientist, applied scientist, AI FinOps, AI literacy trainer, AI change management, AI project manager, AI business analyst);
+    - phỏng vấn (case, product sense, A/B testing, Python, NLP, LLM engineer, final round, video interview, follow-up email);
+    - tuyển dụng và quản lý cho nhà tuyển dụng (workforce planning, interviewer training, candidate experience, performance reviews, OKRs, đo impact, cách tuyển data analyst / MLOps engineer / AI engineer / AI product manager, internship programme, closing candidates, ước lượng dự án);
+    - sinh viên (thesis topics, online courses, summer schools, student teams).
+  - **Persona**: B 61 bài, A 26 bài, C 12 bài, D 1 bài (bài 78, "Team lead or HR partner running early-career AI programmes").
+  - **Định dạng**: Career Guide 47, Skills Guide 30, Management Guide 14, Sector Guide 9.
+  - **Ngày đăng**: datePublished 2028-03-10 đến 2028-06-17, 1 bài/ngày.
+  - **Nguồn**:
+    - danh sách nguồn đã kiểm tra mở rộng lên khoảng 280 mục (tổng cộng 271 URL khác nhau được trích trong cụm);
+    - nguồn mới gồm SFDR, DORA (EU 2022/2554), MiFID II, IORP II, EIOPA, CFA Institute, tài liệu Mendix/OutSystems/KNIME/Dataiku, Microsoft Learn Power BI/Power Apps;
+    - không trích DNB và Gartner vì trả 403 với bot.
+  - **Sửa trong quá trình**:
+    - bài 38 và 62 đổi từ khoá chính cho khớp title;
+    - bài 83 đổi từ khoá thành "student teams for ai experience";
+    - bài 62 bọc `__init__`, `*args`/`**kwargs` trong backtick;
+    - bài 09 và 10 đổi tiêu đề "Sources Worth Reading" / "Sources for Deeper Learning" thành "Documentation ..." để không giống mục Sources.
+  - **Kiểm định tự động cuối**: **100/100 file đạt**; 2.551 đến 3.046 từ (trung bình 2.612); 200 khối JSON-LD hợp lệ; không trùng H2 trong bài; không trùng Title trong toàn bộ onlyaijobs; 0 em dash. Chưa commit.
+
+- Hoàn tất việc sửa các bài cũ trong [`onlyaijobs/2026/`](./2026/) còn thiếu chuẩn (tiếp nối mục "Còn tồn" của ngày 01/12). Chuẩn áp dụng: thân bài ≥ 2.000 từ (không tính frontmatter, schema và FAQ), từ khoá chính (mục đầu dòng Keywords) có trong title, có Key Takeaways / "Belangrijkste punten", có FAQ / "Veelgestelde vragen", không em dash.
+  - **EN**:
+    - mở rộng 35 bài tháng 9 còn dưới 2.000 từ;
+    - sửa 11 từ khoá chính (gồm EN 16/18/19 đang dùng từ khoá tiếng Hà Lan, EN 31/96 bị chồng từ khoá);
+    - đổi title tháng 12 bài 29 và 42 để chứa từ khoá.
+  - **NL tháng 9 (100 bài)**:
+    - mở rộng toàn bộ từ khoảng 800–1.500 từ lên ≥ 2.000 từ bằng các mục H2 mới đặt trước "Belangrijkste punten": kỹ năng nhà tuyển dụng tìm, câu hỏi nên hỏi, tình huống cụ thể, starter/junior, portfolio, sống tại địa phương, networking, cơ hội phát triển;
+    - thêm "Belangrijkste punten" cho các bài 01–60 còn thiếu;
+    - thêm FAQ 5 câu, định dạng (Scenario: ...), kèm JSON-LD FAQPage cho 40 bài 61–100;
+    - sửa 12 từ khoá chính (16, 18, 22, 28, 30, 34, 35, 46, 86, 95, 96, 99).
+  - **NL tháng 10 (12 bài `ai-vacatures-*`)**: mở rộng từ 332–1.969 lên ≥ 2.000 từ và thêm "Belangrijkste punten" (5 ý) ngay trước "Veelgestelde vragen".
+  - **Kiểm định tự động cuối**: 0 cờ lỗi (SHORT/KW/NOFAQ/NOKT/EMDASH) ở cả 4 tháng; 774 khối JSON-LD đều hợp lệ; không trùng tiêu đề H2 trong cùng bài. Số từ:
+
+    | Nhóm | Thấp nhất | Cao nhất | Trung bình |
+    |---|---|---|---|
+    | Tháng 9 EN | 2.007 | 2.467 | 2.130 |
+    | Tháng 9 NL | 2.000 | 2.074 | 2.019 |
+    | Tháng 10 EN | 2.006 | 2.711 | 2.157 |
+    | Tháng 10 NL | 2.001 | 2.062 | 2.026 |
+    | Tháng 11 EN | 2.008 | 2.172 | 2.045 |
+    | Tháng 12 EN | 2.001 | 2.152 | 2.044 |
+
+  - **Lưu ý**:
+    - Không thêm số liệu thị trường mới. Riêng câu về cối xay gió Schiedam đã viết lại cho trung tính, không nói "cao nhất".
+    - Nhiều bài NL chỉ vừa qua ngưỡng 2.000 từ, nên nếu đếm bằng công cụ khác thì có thể hụt vài từ.
+    - Một số bài NL 01–60 vẫn có các mục kết ("Tot besluit", checklist) nằm rải rác trước "Belangrijkste punten", nên dọn lại cấu trúc nếu cần.
+    - Thay đổi của bài 01–81 đã nằm trong commit `e06e9d8c`; phần còn lại (NL tháng 9 bài 82–100 và 12 bài tháng 10) chưa commit.
+
 ## 2026-12-07
 
 - Hoàn tất cụm [`onlyaijobs/extra-2026/extra-6-localEU/`](./extra-2026/extra-6-localEU/) lên **100 bài**: sửa bài 72 (2.244 → 2.538 từ, thêm 3 mục H2: đi lại trong thành phố, trường học và nhà trẻ, thử trước khi quyết định) và viết mới **28 bài (73–100)**, tất cả cho persona B (người làm AI/ML có kinh nghiệm) với CTA [onlyaijobs.eu/jobs](https://onlyaijobs.eu/jobs). Chuẩn giữ nguyên: thân bài ≥ 2.500 từ (không tính schema + FAQ), từ khoá chính trong Title/H1/`headline` và đứng đầu dòng Keywords, không em dash, không mục "Real example" (thay bằng nguồn có tên tổ chức trong bài), citation JSON-LD chỉ dùng URL đã kiểm tra (≥ 2), không bịa số liệu, ví dụ giả định ghi rõ "illustrative ... not a real case".

@@ -228,6 +228,7 @@ A distributor of cleaning machines and consumables sells to facility companies t
 - No monitoring of recommendation quality after launch.
 - Letting manual boosts and pins accumulate without expiry or measurement.
 - Treating all interaction signals as equally strong.
+- Never reviewing which recommendations customers actually click and buy.
 - Hiding why items are recommended, which reduces trust and makes tuning harder.
 
 Recommendations work when they feel like helpful advice from someone who knows the catalogue and the customer. That comes from good data, sensible rules, honest testing and respect for the customer's privacy, far more than from the latest algorithm.

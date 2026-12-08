@@ -1,6 +1,5 @@
 ---
 Title: "Cyber Insurance for Small SaaS in the Netherlands"
-Description: "Learn what cyber insurance covers for Dutch SaaS startups, key exclusions, underwriting security requirements, and how AI-built apps qualify."
 Keywords: cyberverzekering saas, cyber insurance startup netherlands, cyber insurance requirements mfa backups, beroepsaansprakelijkheid software, LaunchStudio, Manifera
 Buyer Stage: Awareness
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-17",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/cyber-insurance-for-small-saas-in-the-netherlands/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/cyber-insurance-for-small-saas-in-the-netherlands" },
   "citation": [
     { "@type": "CreativeWork", "name": "Verbond van Verzekeraars: Cyberverzekering", "url": "https://www.verzekeraars.nl/" },
     { "@type": "CreativeWork", "name": "Digital Trust Center: Cyber insurance", "url": "https://www.digitaltrustcenter.nl/" },
@@ -174,7 +173,7 @@ Keep your security evidence up to date throughout the year. When renewal comes, 
 
 LaunchStudio does not sell insurance or give insurance advice. We help founders put in place the technical controls insurers ask about: MFA and named accounts across critical services, secret management, dependency updates and alerts, customer data isolation, tested backups, monitoring, email authentication and a documented incident procedure. Founders can then answer the questionnaire accurately and with evidence.
 
-The **Launch Ready** package (€800-€3,500) covers security hardening and documentation; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, backups, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For the incident side, see our guide to [GDPR breach response in the first 72 hours](https://launchstudio.eu/en/gdpr-data-breach-response-the-72-hours-for-a-small-saas/).
+The **Launch Ready** package (€800-€3,500) covers security hardening and documentation; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, backups, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For the incident side, see our guide to [GDPR breach response in the first 72 hours](https://launchstudio.eu/en/blog/gdpr-data-breach-response-the-72-hours-for-a-small-saas).
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers. CEO Herre Roelevink co-founded the cybersecurity company now known as CFLW Cyber Strategies. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -193,9 +192,9 @@ LaunchStudio enabled MFA on every critical service, replaced shared logins with 
 > *"The insurance form was the first honest security review my product ever had. Fixing what it found made the product safer and the policy cheaper."*
 > - **Lotte Brink, Founder, Huurdersportaal (Apeldoorn)**
 
-**Cost & Timeline:** €2,900 [Launch Ready package: MFA and account clean-up, private document storage, secret rotation, dependency updates, email authentication, restore test and incident procedure] - completed in 8 business days.
+**Cost & Timeline:** €2,900 (Launch Ready package: MFA and account clean-up, private document storage, secret rotation, dependency updates, email authentication, restore test and incident procedure) - completed in 8 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Does a small SaaS company need cyber insurance?
 

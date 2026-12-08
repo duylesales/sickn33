@@ -223,6 +223,7 @@ Return to the webshop from the introduction, six months later. Alerts now monito
 - On-call rotations with too few people, causing burnout.
 - Runbooks that exist but are outdated or hard to find from the alert.
 - Treating security incidents like ordinary outages, destroying evidence and missing notification deadlines.
+- Never rehearsing the process, so the first real incident is also the first practice run.
 - Putting new engineers on call without shadowing, access checks and training.
 
 Incident management is less about heroics than about preparation. Clear definitions, good alerts, sustainable rotations, practised roles and honest learning turn incidents from chaotic nights into manageable events, even for small teams.

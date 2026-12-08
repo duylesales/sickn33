@@ -122,6 +122,14 @@ Verwacht daarnaast dat een deel van het gesprek wordt gevoerd door mensen zonder
 
 Verwacht tot slot dat het proces trager kan verlopen dan bij een technologiebedrijf, omdat besluitvorming in industriële organisaties vaker meerdere lagen doorloopt en omdat wervingsbeslissingen minder frequent worden genomen. Dat is geen teken van gebrek aan interesse, maar een kenmerk van hoe deze organisaties functioneren.
 
+## Belangrijkste punten
+
+- Emmen heeft een industriële datavraag rond chemie, polymeren en procesoptimalisatie, geconcentreerd op een gedeeld industrieterrein.
+- De afstand tot de Randstad betekent minder concurrentie om functies, maar ook een kleinere lokale markt.
+- Procesoptimalisatie in de chemie vraagt om begrip van installaties, veiligheid en de werkwijze van operators.
+- De energietransitie en recycling van kunststoffen maken het werk de komende jaren relevanter.
+- Een stage of afstudeeropdracht bij een regionaal bedrijf is een gebruikelijke ingang.
+
 ## Veelgestelde vragen
 
 ### (Scenario: kandidaat die twijfelt of Emmen een serieuze markt heeft) Is er echt AI-gerelateerd werk in Emmen?

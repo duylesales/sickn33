@@ -120,6 +120,18 @@ De reden is praktisch. Waar een grote werkgever met een uitgebreide kandidatenpo
 
 Voor een kandidaat betekent dit dat het de moeite waard is om te solliciteren, ook wanneer je niet aan elke genoemde eis voldoet - mits je in je motivatie expliciet benoemt welke aspecten van je achtergrond wél direct overdraagbaar zijn en hoe je van plan bent de resterende kennis op te bouwen. Die concrete, eerlijke framing werkt in dit soort organisaties aanzienlijk beter dan een sollicitatie die de gaten in het profiel probeert weg te schrijven.
 
+## Een praktische eerste stap in Gouda
+
+Maak een lijst van de voedingsmiddelenproducenten, logistieke bedrijven en dienstverleners in en rond Gouda, en bekijk hun websites op functies met een datacomponent. Veel vacatures staan niet op de grote platforms, maar wel op de eigen site van de werkgever. Combineer die lijst met de werkgevers in de omliggende steden, zodat je een volledig beeld krijgt van wat er binnen reisafstand beschikbaar is.
+
+## Belangrijkste punten
+
+- Gouda combineert voedingsmiddelenproductie en logistiek, met datawerk rond kwaliteitscontrole, procesoptimalisatie en planning.
+- De centrale ligging tussen Rotterdam, Den Haag, Utrecht en Amsterdam vergroot het aantal bereikbare werkgevers aanzienlijk.
+- Kwaliteitscontrole in voedingsmiddelen vraagt om begrip van natuurlijke variatie en voedselveiligheid.
+- De markt is relatief stabiel, omdat voeding en logistiek minder gevoelig zijn voor conjunctuur.
+- Werkgevers staan vaak open voor zij-instromers met analytische vaardigheden en praktische instelling.
+
 ## Veelgestelde vragen
 
 ### (Scenario: kandidaat die Gouda niet als datawerk-locatie ziet) Is er echt datawerk in Gouda buiten de bekende kaastraditie?

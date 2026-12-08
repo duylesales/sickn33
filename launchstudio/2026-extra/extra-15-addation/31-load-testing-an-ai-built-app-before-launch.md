@@ -1,6 +1,5 @@
 ---
 Title: "Load Testing an AI-Built App Before Launch"
-Description: "Learn when to load test an AI-built app, how to test Supabase safely with k6, key latency metrics, and how to fix common bottlenecks."
 Keywords: load testing ai built app, load test supabase app, k6 load testing startup, performance testing before launch, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-18",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/load-testing-an-ai-built-app-before-launch/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/load-testing-an-ai-built-app-before-launch" },
   "citation": [
     { "@type": "CreativeWork", "name": "Grafana k6 documentation", "url": "https://grafana.com/docs/k6/latest/" },
     { "@type": "CreativeWork", "name": "Supabase: Connection management", "url": "https://supabase.com/docs/guides/database/connection-management" },
@@ -148,7 +147,7 @@ In a real test, each virtual user should sign in with its own test account, so a
 | Large frontend bundles | Slow first load on mobile | Code splitting, image optimisation, caching |
 | Realtime subscriptions on everything | Many open connections and broadcast load | Subscribe only where live updates are needed |
 
-Row Level Security deserves a special note. Policies run for every row a query touches. A policy that calls a function performing its own lookup can turn a fast query into a slow one under load. Our guide on [Row Level Security performance in Supabase](https://launchstudio.eu/en/row-level-security-performance-in-supabase/) explains how to keep policies fast.
+Row Level Security deserves a special note. Policies run for every row a query touches. A policy that calls a function performing its own lookup can turn a fast query into a slow one under load. Our guide on [Row Level Security performance in Supabase](https://launchstudio.eu/en/blog/row-level-security-performance-in-supabase) explains how to keep policies fast.
 
 ## Reading the Results
 
@@ -180,7 +179,7 @@ Load testing is a snapshot. Real usage changes over time, data grows and new fea
 - **Slow query alerts** from your database
 - **A repeatable load test script** to run before major releases or expected peaks
 
-Our article on [surviving a traffic spike at launch](https://launchstudio.eu/en/how-do-i-survive-a-traffic-spike-at-launch/) covers the launch day itself.
+Our article on [surviving a traffic spike at launch](https://launchstudio.eu/en/blog/how-do-i-survive-a-traffic-spike-at-launch) covers the launch day itself.
 
 ## What It Costs
 
@@ -203,9 +202,9 @@ Engineers paginated the shift list by day and team with only the needed columns,
 > *"I had tested my app with friends. The festival tested it with nine thousand volunteers. Doing the load test first meant the festival never found out how close it came."*
 > - **Tim Hoogland, Founder, Vrijwilligersrooster (Nijmegen)**
 
-**Cost & Timeline:** €4,300 [Launch & Grow package: spike test design, staging with synthetic data, query and policy optimisation, transactional claiming, background emails and retest] - completed in 10 business days.
+**Cost & Timeline:** €4,300 (Launch & Grow package: spike test design, staging with synthetic data, query and policy optimisation, transactional claiming, background emails and retest) - completed in 10 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Do I need load testing before launching my AI-built app?
 
@@ -217,7 +216,7 @@ It is possible but risky. Load tests can affect real users, trigger provider pro
 
 ### How many users can a Supabase app handle?
 
-It depends on queries, indexes, access policies, plan size and how users behave. Well-optimised Supabase apps serve large user bases, while unoptimised ones can struggle with a few hundred concurrent users. Load testing your own app is the only reliable way to know. Our guide on [how many users a Supabase app can handle](https://launchstudio.eu/en/how-many-users-can-a-supabase-app-handle/) explains the factors.
+It depends on queries, indexes, access policies, plan size and how users behave. Well-optimised Supabase apps serve large user bases, while unoptimised ones can struggle with a few hundred concurrent users. Load testing your own app is the only reliable way to know. Our guide on [how many users a Supabase app can handle](https://launchstudio.eu/en/blog/how-many-users-can-a-supabase-app-handle) explains the factors.
 
 ### How does Manifera's experience help with performance testing?
 

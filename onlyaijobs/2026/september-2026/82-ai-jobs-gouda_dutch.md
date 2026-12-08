@@ -168,6 +168,10 @@ Gouda is de beste keuze voor dataprofessionals die flexibiliteit belangrijk vind
 
 Omdat je vanuit Gouda solliciteert in verschillende steden en sectoren, loont het om je portfolio af te stemmen op de sector die je het meest aanspreekt. Wie bij een verzekeraar wil werken, kan een project doen met openbare data over schades of weersomstandigheden. Wie naar de overheid in Den Haag kijkt, kan openbare statistieken analyseren. Een gericht project maakt meer indruk dan een algemeen portfolio, en laat zien dat je weet waar je naartoe wilt.
 
+## Een laatste praktische tip voor Gouda
+
+Probeer de reis naar je toekomstige werkplek een paar keer op een gewone werkdag, in de spits. Zo weet je precies wat je te wachten staat voordat je een aanbod accepteert.
+
 ## Belangrijkste punten
 
 - De lokale markt is bescheiden, met verzekeringen en financiële dienstverlening als stevigste categorie.

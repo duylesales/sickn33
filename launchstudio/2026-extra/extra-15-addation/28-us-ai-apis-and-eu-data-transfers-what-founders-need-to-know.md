@@ -1,6 +1,5 @@
 ---
 Title: "US AI APIs and EU Data Transfers: What Founders Need to Know"
-Description: "Understand GDPR international data transfers for US AI APIs: EU-US Data Privacy Framework, SCCs, EU data residency, and technical safeguards."
 Keywords: ai api gdpr data transfer, eu us data privacy framework ai, openai gdpr saas, ai data residency europe, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-15",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/us-ai-apis-and-eu-data-transfers-what-founders-need-to-know/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/us-ai-apis-and-eu-data-transfers-what-founders-need-to-know" },
   "citation": [
     { "@type": "CreativeWork", "name": "European Commission: EU-US Data Privacy Framework adequacy decision", "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en" },
     { "@type": "CreativeWork", "name": "European Commission: Standard contractual clauses", "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en" },
@@ -93,7 +92,7 @@ When your SaaS includes AI features, expect questions such as:
 6. Can we switch AI features off, or restrict them to certain data?
 7. What happens when the provider has an outage?
 
-Answering these in a short AI data processing statement, alongside your sub-processor list, removes much of the friction. Our guide on [choosing an LLM API for an EU SaaS](https://launchstudio.eu/en/choosing-an-llm-api-for-an-eu-saas-openai-anthropic-or-mistral/) compares providers on these points.
+Answering these in a short AI data processing statement, alongside your sub-processor list, removes much of the friction. Our guide on [choosing an LLM API for an EU SaaS](https://launchstudio.eu/en/blog/choosing-an-llm-api-for-an-eu-saas-openai-anthropic-or-mistral) compares providers on these points.
 
 ## Training Use and Retention
 
@@ -167,9 +166,9 @@ LaunchStudio moved the AI processing to a European region of a cloud platform of
 > *"The model was never the problem. The problem was that I couldn't answer where my customers' claims data went. Now I can, in one page."*
 > - **Nadia Bouzid, Founder, Claimhulp (Rotterdam)**
 
-**Cost & Timeline:** €3,900 [Launch & Grow package: EU AI processing, prompt minimisation, opt-in for sensitive attachments, logging changes, provider abstraction and documentation] - completed in 10 business days.
+**Cost & Timeline:** €3,900 (Launch & Grow package: EU AI processing, prompt minimisation, opt-in for sensitive attachments, logging changes, provider abstraction and documentation) - completed in 10 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I legally use US AI APIs in a European SaaS?
 

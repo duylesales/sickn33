@@ -118,6 +118,18 @@ In smalle, diepe vakgebieden zoals signaalverwerking en systeemintegratie wordt 
 
 Voor een individuele kandidaat betekent dit dat expertise opgebouwd in deze regio zichtbaar is voor een internationaal vakgebied, niet alleen voor Nederlandse werkgevers. Dat maakt de carrièrehorizon breder dan de regionale schaal doet vermoeden, en het is een overweging die zwaarder zou moeten meewegen dan hij doorgaans doet bij kandidaten die regio's primair op omvang beoordelen.
 
+## Werken aan systemen met een lange levensduur
+
+Systemen die in Hengelo worden ontwikkeld, blijven vaak tientallen jaren in gebruik. Dat betekent dat ontwerpkeuzes zorgvuldig worden gemaakt en dat onderhoud en verbetering van bestaande systemen een groot deel van het werk vormen. Voor dataprofessionals betekent dit dat je niet alleen nieuwe modellen bouwt, maar ook leert hoe je verbeteringen veilig invoert in systemen die al jaren draaien.
+
+## Belangrijkste punten
+
+- Hengelo draait om systeemtechnologie: radar, sensoren en industriële installaties, met signaalverwerking als basis.
+- Screening en toegangseisen spelen bij een deel van de werkgevers een rol; vraag ernaar vroeg in het proces.
+- Hengelo en Enschede vormen samen één arbeidsmarkt, met de Universiteit Twente als bron van talent en samenwerking.
+- Een portfolio met echte signaaldata maakt meer indruk dan een algemeen data science-project.
+- De ervaring is internationaal relevant en overdraagbaar naar defensie, medische technologie en hightech.
+
 ## Veelgestelde vragen
 
 ### (Scenario: kandidaat die twijfelt of defensietech toegankelijk is) Is werk in de defensie- en systeemtechnologiesector in Hengelo toegankelijk voor reguliere kandidaten?

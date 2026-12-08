@@ -138,6 +138,14 @@ Nederland heeft een actieve computer vision-gemeenschap, met meetups, conferenti
 
 Grote, algemene beeldmodellen maken het makkelijker om met weinig data een redelijk resultaat te halen. Dat verandert het werk: minder tijd gaat naar het trainen van modellen vanaf nul, meer naar het aanpassen van bestaande modellen, het valideren in de praktijk en het integreren in systemen. De vraag naar mensen die domeinkennis, validatie en productie beheersen, zal daardoor eerder groeien dan afnemen. Wie zich alleen richt op het trainen van modellen, loopt het risico dat dat deel van het werk steeds meer wordt geautomatiseerd.
 
+## Hardware en rekenbudget
+
+In veel clusters draait een model niet in een datacenter, maar op een camera, een robot of een machine. Dat betekent beperkte rekenkracht, beperkt geheugen en strikte eisen aan snelheid. Kennis van het comprimeren en versnellen van modellen, en van het werken met specifieke hardware, maakt je in die clusters veel waardevoller.
+
+## Een praktische eerste stap in computer vision
+
+Kies één cluster, zoek drie werkgevers in dat cluster op en lees hun technische blogs of publicaties. Zo weet je snel welke vaardigheden daar echt tellen.
+
 ## Belangrijkste punten
 
 - Computer vision in Nederland splitst in zes clusters met vrijwel niets gemeen behalve beelden als input.

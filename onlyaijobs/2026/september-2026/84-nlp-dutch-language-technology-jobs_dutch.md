@@ -123,6 +123,28 @@ De Nederlandse taaltechnologiegemeenschap is relatief klein en goed verbonden. E
 
 Naarmate grote taalmodellen beter worden in het Nederlands, verschuift het werk van het bouwen van modellen naar het toepassen, aanpassen en evalueren ervan. De vraag naar mensen die begrijpen hoe je een model veilig en betrouwbaar inzet in een Nederlandse context, met aandacht voor privacy, regelgeving en de specifieke taal van een domein, zal eerder groeien dan afnemen.
 
+## Hoe je een portfolio voor Nederlandse NLP opbouwt
+
+Een sterk portfolio voor NLP in het Nederlands laat zien dat je de specifieke uitdagingen van de taal en van een domein begrijpt. Kies een domein dat je interesseert, zoals overheid, zorg of recht, en verzamel openbare Nederlandse teksten uit dat domein. Bouw een toepassing, bijvoorbeeld een classificatie of een zoekfunctie, en zet een evaluatie op met een eigen testset. Vergelijk een groot taalmodel met een kleiner, lokaal model, en beschrijf de verschillen in kwaliteit, snelheid en kosten. Laat ook zien welke fouten de modellen maken en waarom.
+
+Zo'n project laat in een sollicitatie zien dat je niet alleen modellen kunt gebruiken, maar ook kritisch kunt beoordelen. Dat is precies wat werkgevers in Nederlandse taaltechnologie zoeken.
+
+## Spraak en het Nederlands
+
+Naast tekst is spraak een belangrijk deel van taaltechnologie. Spraakherkenning wordt gebruikt voor ondertiteling, transcriptie van vergaderingen, klantcontact en toegankelijkheid. Het Nederlands kent veel dialecten en accenten, wat spraakherkenning uitdagend maakt, zeker voor sprekers uit België of uit regio's met een sterk accent. Dataprofessionals die werken aan spraak in het Nederlands, combineren signaalverwerking met taaltechnologie en zijn gewild bij mediabedrijven, overheden en bedrijven die klantcontact automatiseren.
+
+## Het Vlaamse perspectief
+
+Nederlandse taaltechnologie wordt ook in Vlaanderen ontwikkeld en gebruikt. Bedrijven en onderzoeksgroepen in België werken aan dezelfde taal, met eigen woorden, uitdrukkingen en uitspraak. Voor dataprofessionals betekent dit een grotere markt en meer samenwerkingsmogelijkheden. Een model dat goed werkt voor Nederlandse en Vlaamse tekst, is waardevoller dan een model dat alleen een van beide kent.
+
+## Open datasets voor het Nederlands
+
+Er bestaan openbare Nederlandse tekstcollecties, zoals overheidspublicaties, parlementaire verslagen, nieuwsarchieven en Wikipedia. Wie die gebruikt voor een eigen project, laat zien dat hij of zij weet waar bruikbare Nederlandse data te vinden zijn en welke beperkingen die hebben.
+
+## Een eerste stap richting Nederlandse NLP
+
+Kies een Nederlandse tekstcollectie, bouw een kleine toepassing en schrijf een eerlijke evaluatie. Dat ene project zegt meer dan tien cursuscertificaten.
+
 ## Belangrijkste punten
 
 - Nederlandse NLP wordt bepaald door dataschaarste: voorgetrainde modellen presteren ongelijkmatig onder de maat, domeinspecifiek Nederlands is nog schaarser, annoteren is duur.

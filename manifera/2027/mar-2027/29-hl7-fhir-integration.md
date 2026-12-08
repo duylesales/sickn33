@@ -29,6 +29,7 @@ target_persona: "CTO of a HealthTech Company / Hospital IT Manager"
     {"@type": "CreativeWork", "name": "HL7 FHIR subscriptions", "url": "https://www.hl7.org/fhir/subscriptions.html"},
     {"@type": "CreativeWork", "name": "SMART on FHIR documentation", "url": "https://docs.smarthealthit.org/"},
     {"@type": "CreativeWork", "name": "HAPI FHIR", "url": "https://hapifhir.io/"},
+    {"@type": "CreativeWork", "name": "HL7 FHIR Bulk Data Access implementation guide", "url": "https://hl7.org/fhir/uv/bulkdata/"},
     {"@type": "CreativeWork", "name": "Nictiz", "url": "https://www.nictiz.nl/"},
     {"@type": "CreativeWork", "name": "MedMij", "url": "https://medmij.nl/"},
     {"@type": "CreativeWork", "name": "European Commission: European Health Data Space", "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space_en"},
@@ -173,6 +174,26 @@ Health data is special category data under Article 9 of the GDPR, which means pr
 
 The European Health Data Space, described by the European Commission, establishes a framework for individuals to access and control their electronic health data and for exchange of health data across the EU, as well as for secondary use for research and policy under strict conditions. It was adopted in 2025 and applies in phases. Requirements for electronic health record systems and interoperability will affect vendors and providers over the coming years, which strengthens the case for standards-based integration with FHIR.
 
+## Performance, Paging and Bulk Data
+
+FHIR APIs are often designed for interactive, record-by-record access: open a patient, read their observations, write a new measurement. That works well for apps used by one clinician or patient at a time, but integrations that serve populations need different patterns. Search results in FHIR are returned as bundles that are paged, so clients must follow the next links rather than assume everything arrives in one response. Servers usually limit page sizes and the number of included resources, and a client that ignores paging silently misses data.
+
+For population-level use cases, such as quality registries, research extracts or analytics, the FHIR community has defined bulk data export, often called Flat FHIR. Instead of thousands of individual requests, a client starts an asynchronous export job and later downloads files in newline-delimited JSON. This is far more efficient and kinder to the source system. Where hospitals offer bulk export, it is usually the better route for analytics; where they do not, integrations must be throttled and scheduled outside peak hours so they never slow down clinical work.
+
+Performance also depends on how the FHIR layer is built. A facade that translates each FHIR request into several queries on a legacy database can become slow under load, while a FHIR repository that stores resources natively is faster to query but must be kept in sync with the source system. Both approaches are valid; the choice depends on data volumes, freshness requirements and who owns the source of truth. Caching of reference data, such as practitioner and organisation resources, and careful use of search parameters keep response times acceptable.
+
+## Versioning, Change and Long-Term Maintenance
+
+FHIR itself evolves. Releases such as R4 and R5 differ in resources, elements and behaviour, and national profiles are revised as clinical practice and legislation change. A healthcare integration is therefore never finished. Hospitals upgrade their record systems, profiles get new versions and terminology releases arrive several times a year. Integrations that hard-code assumptions break quietly when any of these change.
+
+Good practice is to treat profiles and terminology as versioned dependencies. Record which version of each implementation guide an interface conforms to, test against new versions before they become mandatory and keep mapping logic in configuration or dedicated modules rather than spread through the application. Contract tests with each connected organisation, run automatically, catch regressions before patients or clinicians notice them. A clear maintenance agreement, with named owners on both sides and a process for planned changes, prevents the situation where an interface stops working after a hospital upgrade and nobody knows who should fix it.
+
+## Planning an Integration Project
+
+Healthcare integration projects succeed when they start small and concrete. Rather than promising full interoperability, define one or two use cases with a clear clinical or administrative benefit, such as sending a monthly symptom summary or importing the current medication list. For each, identify the data elements, the applicable profiles and code systems, the parties involved and the legal basis. Agree early with the receiving organisation on test environments, test data, acceptance criteria and the security documentation it requires, because these often take longer than the technical work.
+
+A realistic plan also includes time for certification or qualification steps, such as MedMij participation for personal health environments, and for the procurement and contracting processes of hospitals. Building the technical integration in parallel with these steps, using synthetic data and public test servers, shortens the overall timeline. Once the first use case is live and stable, the same FHIR layer, mappings and security controls can be reused for the next use case and the next organisation, which is where the real return on the investment appears.
+
 ## A Worked Example: A Chronic Care App Connects to Hospitals
 
 Return to the start-up. With advice from integration specialists, it defines two use cases: sending symptom and measurement summaries to the treating physician, and importing the current medication list. It maps both to applicable Dutch FHIR profiles and code systems. Its backend gets a FHIR layer built on HAPI FHIR, with mappings from its internal model to Observation, QuestionnaireResponse and MedicationStatement resources, validated against the profiles. For the first hospital, integration uses the hospital's FHIR API with SMART authorisation; for a second hospital without a suitable API, the hospital's integration engine receives data through an agreed interface. All exchanges are logged, patients give explicit consent in the app and the start-up completes a data protection impact assessment and the hospital's security questionnaire. Physicians now see structured patient data in their own systems, and the start-up can reuse its FHIR layer for each new hospital.
@@ -185,6 +206,8 @@ Return to the start-up. With advice from integration specialists, it defines two
 - Ignoring HL7 v2 and legacy interfaces still used by hospitals.
 - Real patient data in test environments.
 - Treating security questionnaires and data processing agreements as an afterthought.
+- Ignoring paging and bulk export, so integrations miss data or overload hospital systems.
+- No plan for profile, terminology and FHIR version upgrades after go-live.
 
 ## How Manifera Builds Healthcare Integrations
 
