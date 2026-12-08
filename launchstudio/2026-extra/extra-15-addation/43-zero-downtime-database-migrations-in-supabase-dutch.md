@@ -1,5 +1,6 @@
 ---
 Titel: "Zero-Downtime Databasemigraties in Supabase"
+Beschrijving: "Voer veilige zero-downtime databasemigraties uit in Supabase: Supabase CLI, expand-and-contract, non-blocking indexes, batched backfills en lock timeouts."
 Trefwoorden: supabase migraties, zero downtime migratie postgres, expand contract patroon, supabase cli migratie workflow, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Zero-Downtime Databasemigraties in Supabase",
   "description": "Zodra een door AI gebouwde app echte gebruikers heeft, kunnen wijzigingen aan het databaseschema leiden tot storingen, vergrendelde tabellen en kapotte functies. Deze gids legt uit hoe u veilige migraties uitvoert in Supabase: de workflow met de Supabase CLI, het expand-and-contract patroon, non-blocking indexes, batched backfills en lock timeouts.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-30",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/zero-downtime-database-migrations-in-supabase" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/zero-downtime-databasemigraties-in-supabase/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Databasemigraties", "url": "https://supabase.com/docs/guides/deployment/database-migrations" },
     { "@type": "CreativeWork", "name": "PostgreSQL: Expliciete locks", "url": "https://www.postgresql.org/docs/current/explicit-locking.html" },
@@ -53,7 +54,7 @@ Supabase biedt eersteklas ondersteuning voor gestructureerde migraties via de of
 
 De gouden regel luidt: **de productiedatabase wordt uitsluitend gewijzigd via migratiebestanden.** Zodra iemand ad-hoc kolommen toevoegt via de Supabase webinterface, of wanneer een AI-builder rechtstreeks wijzigingen doorvoert op productie, raakt de migratiehistorie corrupt en zal de eerstvolgende deployment onvermijdelijk falen.
 
-Voor applicaties gebouwd met Lovable of Bolt die initieel direct aan een productiedatabase zijn gekoppeld, is de eerste stap altijd het scheiden van de omgevingen: een staging-database gekoppeld aan de builder, en een beschermde productie-database die uitsluitend gecontroleerde migraties accepteert. Lees hierover meer in onze handleiding over het [staging-omgeving inrichten voor een Lovable-app](https://launchstudio.eu/nl/blog/how-do-i-set-up-a-staging-environment-for-a-lovable-app).
+Voor applicaties gebouwd met Lovable of Bolt die initieel direct aan een productiedatabase zijn gekoppeld, is de eerste stap altijd het scheiden van de omgevingen: een staging-database gekoppeld aan de builder, en een beschermde productie-database die uitsluitend gecontroleerde migraties accepteert. Lees hierover meer in onze handleiding over het [staging-omgeving inrichten voor een Lovable-app](https://launchstudio.eu/hoe-richt-ik-een-stagingomgeving-in-voor-een-lovable-app/).
 
 ## Waarom Databasemigraties Downtime Veroorzaken
 
@@ -66,7 +67,7 @@ Veelvoorkomende risico's bij migraties:
 | Kolom toevoegen met een volatiele standaardwaarde op een grote tabel | Herschrijft de complete tabel terwijl deze volledig vergrendeld is |
 | Datatype van een kolom wijzigen | Forceert vaak een volledige herschrijving van alle tabelrijen |
 | Direct een `NOT NULL` constraint toevoegen aan een bestaande kolom | Scant de hele tabel onder een exclusieve lock om null-waarden te controleren |
-| Regulier een index aanmaken (`CREATE INDEX`) | Blokkeert alle schrijfoperaties (`INSERT`, `UPDATE`, `DELETE`) tijdens de indexopbouw |
+| Regulier een index aanmaken (`CREATE INDEX`) | Blokkeert alle schrijfoperaties [`INSERT`, `UPDATE`, `DELETE`] tijdens de indexopbouw |
 | Direct een foreign key constraint toevoegen | Valideert alle bestaande rijen onder een actieve tabelvergrendeling |
 | Een kolom hernoemen of direct verwijderen | Breekt actieve gebruikerssessies en applicatiecode die de oude naam nog gebruikt |
 | Een massale `UPDATE` in één SQL-statement uitvoeren | Zeer lange transactie, zware belasting en lock-conflicten |
@@ -168,7 +169,7 @@ Loop voorafgaand aan elke productierelease deze negen controlepunten langs:
 
 LaunchStudio richt veilige, professionele migratietrajecten in voor door AI gebouwde Supabase-applicaties: het strikt scheiden van staging- en productieprojecten, het reconstrueren van een schone, betrouwbare migratiehistorie vanuit de huidige productiedatabase, het onderbrengen van alle RLS-policies en databasefuncties in versiebeheer, het inrichten van geautomatiseerde CI/CD-pipelines met reviewgates, en het ontwerpen van doordachte expand-and-contract migraties voor complexe datamodellen.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat het scheiden van omgevingen, migratie-inrichting en productie-deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, dagelijkse back-ups, continue monitoring en prioritaire ondersteuning bij doorlopende schemawijzigingen. Raadpleeg onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een transparante prijsopgave.
+Het **Launch Ready**-pakket (€800 - €3.500) omvat het scheiden van omgevingen, migratie-inrichting en productie-deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, dagelijkse back-ups, continue monitoring en prioritaire ondersteuning bij doorlopende schemawijzigingen. Raadpleeg onze [prijscalculator](https://launchstudio.eu/#calculator) voor een transparante prijsopgave.
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met 11+ jaar ervaring, 160+ succesvol afgeronde projecten en 120+ software engineers met diepgaande PostgreSQL-expertise op veeleisende productiesystemen. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de engineering vindt plaats in het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh City, ondersteund door onze hub aan Tras Street in Singapore.
 
@@ -187,9 +188,9 @@ LaunchStudio herstelde allereerst met spoed de operationele beschikbaarheid door
 > *"Ik dacht altijd dat een database aanpassen net zoiets was als een kolom hernoemen in Excel. Nu begrijp ik dat het meer lijkt op het verwisselen van de autobanden terwijl je honderdtwintig rijdt op de snelweg."*
 > - **Rosa Jacobs, Oprichter, Klantdossier (Amersfoort)**
 
-**Kosten & Doorlooptijd:** €3.400 (Launch Ready-pakket: incidentherstel, reconstructie migratiehistorie, omgevingsscheiding, migratie-pipeline en expand-and-contract herstructurering) - afgerond in 9 werkdagen.
+**Kosten & Doorlooptijd:** €3.400 [Launch Ready-pakket: incidentherstel, reconstructie migratiehistorie, omgevingsscheiding, migratie-pipeline en expand-and-contract herstructurering] - afgerond in 9 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Mag ik Lovable of Bolt rechtstreeks wijzigingen laten aanbrengen in mijn productiedatabase?
 
@@ -205,7 +206,7 @@ Bepaalde DDL-instructies, zoals het wijzigen van datatypes, het direct toevoegen
 
 ### Hoe ondersteunt de ervaring van Manifera bij complexe databasemigraties?
 
-Manifera beheert en evolueert al ruim 11 jaar bedrijfskritische PostgreSQL-databases voor zakelijke ondernemingen waar downtime onacceptabel is. LaunchStudio brengt die enterprise-ervaring (zoals expand-and-contract, batched backfills en veilige lock-strategieën) naar startups die bouwen met Supabase.
+Manifera beheert en evolueert al ruim 11 jaar bedrijfskritische PostgreSQL-databases voor zakelijke ondernemingen waar downtime onacceptabel is. LaunchStudio brengt die enterprise-ervaring [zoals expand-and-contract, batched backfills en veilige lock-strategieën] naar startups die bouwen met Supabase.
 
 ### Hebben databasemigraties invloed op de vindbaarheid en reputatie van mijn app?
 
@@ -215,6 +216,7 @@ Indirect zeker. Storingen, database-timeouts en foutmeldingen tijdens migraties 
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
