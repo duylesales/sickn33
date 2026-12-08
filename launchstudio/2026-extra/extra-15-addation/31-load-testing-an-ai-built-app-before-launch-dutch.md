@@ -1,5 +1,6 @@
 ---
 Titel: "Loadtesting voor een AI-Gebouwde App Vóór de Lancering"
+Beschrijving: "Ontdek wanneer loadtesting zinvol is voor AI-apps, hoe u Supabase veilig test met k6, welke metrics tellen en hoe u knelpunten oplost."
 Trefwoorden: load testing ai built app, load test supabase app, k6 load testing startup, performance testing before launch, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Loadtesting voor een AI-Gebouwde App Vóór de Lancering",
   "description": "Door AI gebouwde applicaties werken vaak vlekkeloos voor een handvol testers, maar worden traag of crashen zodra honderden echte gebruikers tegelijk inloggen. Deze gids legt uit wanneer loadtesting zinvol is, de vier testtypen, wat u moet meten, hoe u een Supabase- of Firebase-app veilig test met tools zoals k6, de knelpunten die we het vaakst tegenkomen en hoe u ze vóór de lancering oplost.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-18",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/load-testing-an-ai-built-app-before-launch" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/loadtesting-voor-een-ai-gebouwde-app-voor-de-lancering/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Grafana k6 documentatie", "url": "https://grafana.com/docs/k6/latest/" },
     { "@type": "CreativeWork", "name": "Supabase: Connection management", "url": "https://supabase.com/docs/guides/database/connection-management" },
@@ -144,7 +145,7 @@ Bij een volwaardige test meldt elke virtuele gebruiker zich aan met een eigen te
 | Koude starts (Cold starts) | Eerste verzoeken na inactiviteit duren meerdere seconden | Kritieke serverless functies warmhouden of architectuur consolideren |
 | Te grote frontend-bundles | Tergend trage initiële laadtijden op mobiele 4G/5G-verbindingen | Code splitting toepassen, afbeeldingen optimaliseren en browsercaching benutten |
 
-Row Level Security (RLS) in PostgreSQL verdient extra aandacht. RLS-policies worden geëvalueerd voor élke afzonderlijke rij die een query raakt. Een policy die per rij een subquery uitvoert naar een andere tabel, verandert een ogenschijnlijk snelle query onder piekdrukte in een zware belasting voor de CPU. Onze handleiding over [Row Level Security prestaties in Supabase](https://launchstudio.eu/nl/blog/row-level-security-performance-in-supabase) beschrijft hoe u policies snel en efficiënt houdt.
+Row Level Security (RLS) in PostgreSQL verdient extra aandacht. RLS-policies worden geëvalueerd voor élke afzonderlijke rij die een query raakt. Een policy die per rij een subquery uitvoert naar een andere tabel, verandert een ogenschijnlijk snelle query onder piekdrukte in een zware belasting voor de CPU. Onze handleiding over [Row Level Security prestaties in Supabase](https://launchstudio.eu/row-level-security-prestaties-optimaliseren-in-supabase/) beschrijft hoe u policies snel en efficiënt houdt.
 
 ## Testresultaten Analyseren en Optimaliseren
 
@@ -168,7 +169,7 @@ Bij de meeste met AI gebouwde applicaties levert een handvol gerichte optimalisa
 
 ## Wat Het Kost
 
-Het **Launch Ready**-pakket van LaunchStudio (€800 - €3.500) omvat een prestatie-audit van de belangrijkste gebruikerspaden, query- en indexoptimalisaties, paginering en gecontroleerde deployment. Een compleet loadtesting-traject - inclusief scenario-ontwerp, inrichten van een representatieve staging-omgeving met synthetische data, testruns, database-optimalisaties en hertesten - valt onder **Launch & Grow** (€2.500 - €7.500 plus €49 per maand), inclusief managed hosting en 24/7 monitoring. Gebruik de [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een gerichte prijsindicatie.
+Het **Launch Ready**-pakket van LaunchStudio (€800 - €3.500) omvat een prestatie-audit van de belangrijkste gebruikerspaden, query- en indexoptimalisaties, paginering en gecontroleerde deployment. Een compleet loadtesting-traject - inclusief scenario-ontwerp, inrichten van een representatieve staging-omgeving met synthetische data, testruns, database-optimalisaties en hertesten - valt onder **Launch & Grow** (€2.500 - €7.500 plus €49 per maand), inclusief managed hosting en 24/7 monitoring. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) voor een gerichte prijsindicatie.
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met meer dan 11 jaar ervaring, 160+ succesvolle projecten en 120+ engineers met ruime ervaring in het schalen van enterprise-applicaties (onder meer voor Vodafone). Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de software-engineering vindt plaats in het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minhstad, met een hub aan Tras Street in Singapore.
 
@@ -187,9 +188,9 @@ LaunchStudio bracht gerichte optimalisaties aan: het dienstenoverzicht werd gepa
 > *"Ik had mijn app getest met een paar vrienden. Het festival testte hem met negenduizend enthousiaste vrijwilligers tegelijk. Door vooraf een professionele loadtest uit te voeren, heeft de organisatie nooit geweten hoe dicht we bij een totale crash zaten."*
 > - **Tim Hoogland, Oprichter, Vrijwilligersrooster (Nijmegen)**
 
-**Kosten & Doorlooptijd:** €4.300 (Launch & Grow-pakket: ontwerp van de piektest, staging-omgeving met synthetische data, query- en RLS-optimalisaties, transactionele claimlogica met databasefuncties, achtergrondwachtrij voor e-mail en validatiehertest) - afgerond in 10 werkdagen.
+**Kosten & Doorlooptijd:** €4.300 [Launch & Grow-pakket: ontwerp van de piektest, staging-omgeving met synthetische data, query- en RLS-optimalisaties, transactionele claimlogica met databasefuncties, achtergrondwachtrij voor e-mail en validatiehertest] - afgerond in 10 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Moet ik mijn door AI gebouwde app altijd loadtesten vóór de lancering?
 
@@ -215,6 +216,7 @@ Jazeker. Laadsnelheid en stabiliteit zijn belangrijke rankingfactoren en bepalen
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
