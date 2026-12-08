@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 24 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements-dutch.md)
+  - **Tiêu đề EN**: *Selling SaaS to Dutch Municipalities: BIO and Security Requirements*
+  - **Tiêu đề NL**: *SaaS Verkopen aan Nederlandse Gemeenten: BIO en Beveiligingseisen*
+  - **Slug Full Title EN / NL**: `selling-saas-to-dutch-municipalities-bio-and-security-requirements` / `saas-verkopen-aan-nederlandse-gemeenten-bio-en-beveiligingseisen`
+  - **Yoast SEO Focus Keyphrase**: EN: `saas gemeente` / NL: `saas gemeente` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2655`).
+    - **Đăng tải bản EN (Post ID: 2656)**: Trạng thái `publish`, danh mục `[34, 26]` (*Security*, *Strategy*), banner ID `2655`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2657)**: Trạng thái `publish`, danh mục `[45, 43]` (*Beveiliging*, *Strategie*), kế thừa banner ID `2655`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 24 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/selling-saas-to-dutch-municipalities-bio-and-security-requirements/](https://launchstudio.eu/en/selling-saas-to-dutch-municipalities-bio-and-security-requirements/) (Post ID: `2656`)
+    - NL: [https://launchstudio.eu/saas-verkopen-aan-nederlandse-gemeenten-bio-en-beveiligingseisen/](https://launchstudio.eu/saas-verkopen-aan-nederlandse-gemeenten-bio-en-beveiligingseisen/) (Post ID: `2657`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 18 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/18-wbso-for-software-startups-claiming-the-dutch-rd-tax-credit.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/18-wbso-for-software-startups-claiming-the-dutch-rd-tax-credit.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/18-wbso-for-software-startups-claiming-the-dutch-rd-tax-credit-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/18-wbso-for-software-startups-claiming-the-dutch-rd-tax-credit-dutch.md)
