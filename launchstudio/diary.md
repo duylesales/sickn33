@@ -5,6 +5,11 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Cập nhật và đồng bộ toàn diện [`launchstudio/content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md) với dữ liệu xuất bản thực tế trên `launchstudio.eu` (516 bài viết live)**:
+  - **Đồng bộ trạng thái xuất bản (`Posted` & `Posted - Dutch`)**: Đối chiếu toàn bộ 630 dòng theo tháng với 516 bài viết đang xuất bản trên `launchstudio.eu`, đánh dấu bổ sung `✅` cho **+58 bài EN** và **+78 bài NL** (đạt tổng **80 bài EN** và **80 bài NL** đã xuất bản: Tháng 7/2026: `57/70` EN & NL; Tháng 8/2026: `22/100` EN & NL; Tháng 9/2026: `1/100` EN & NL).
+  - **Chuẩn hóa dấu tick tiêu đề**: Gỡ bỏ toàn bộ 18 dấu `✅` bị đặt nhầm vào trước tiêu đề bài viết (tuân thủ quy định chỉ đánh dấu vào cột `Posted` / `Posted - Dutch`).
+  - **Sửa lỗi dữ liệu bảng**: Xóa 1 dòng trùng lặp cho Bài 20 Tháng 8/2026 (đưa Tháng 8 về đúng 100 bài và tổng cộng về **630 bài**), cập nhật tổng số lượng ở phần mở đầu (`570` -> `630`), sửa 30 dòng lệch cột ở Tháng 12/2026 (`Bài 71 - 100` - xóa nhãn `*(chưa dịch)*` nhầm cột, điền tóm lược EN, trả đúng cột lượt xem ước tính và liên kết file `-social.md` thực tế), và chuẩn hóa lại số cột (đúng 18 cột) cho 3 dòng Tháng 1/2027.
+
 - **Tạo 10 ảnh banner siêu thực chuẩn 16:9 + Geotagging GPS Amsterdam HQ cho cụm Extra 15 Addation (Bài 88 - 97)**:
   - **Bài 88** (*Haarlem* - [`88-why-do-i-get-cors-errors-in-my-ai-built-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/88-why-do-i-get-cors-errors-in-my-ai-built-app_pic.png)): *Candid Tactile Close-Up* cận cảnh bàn tay hai kỹ sư phác thảo hai vòng tròn nguồn gốc nối nhau bằng mũi tên trên giấy cotton dày bên tách espresso gốm trên bậu cửa sổ gỗ sồi nắng sáng tại Haarlem.
   - **Bài 89** (*Maastricht* - [`89-why-does-my-app-show-a-blank-white-screen_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/89-why-does-my-app-show-a-blank-white-screen_pic.png)): *Non-Desk Outdoor Brick Courtyard Walk* góc trung rộng ngoài sân gạch cổ và vòm đá vôi ngập nắng tại Maastricht, hai kỹ sư frontend vừa đi bộ vừa trao đổi kiến trúc render bên cuốn sổ vải lanh.
