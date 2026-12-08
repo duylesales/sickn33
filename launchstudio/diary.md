@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 28 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/28-us-ai-apis-and-eu-data-transfers-what-founders-need-to-know.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/28-us-ai-apis-and-eu-data-transfers-what-founders-need-to-know.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/28-us-ai-apis-and-eu-data-transfers-what-founders-need-to-know-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/28-us-ai-apis-and-eu-data-transfers-what-founders-need-to-know-dutch.md)
+  - **Tiêu đề EN**: *US AI APIs and EU Data Transfers: What Founders Need to Know*
+  - **Tiêu đề NL**: *Amerikaanse AI API's en EU-Datadoorgifte: Wat Oprichters Moeten Weten*
+  - **Slug Full Title EN / NL**: `us-ai-apis-and-eu-data-transfers-what-founders-need-to-know` / `amerikaanse-ai-apis-en-eu-datadoorgifte-wat-oprichters-moeten-weten`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai api gdpr data transfer` / NL: `ai api gdpr data transfer` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2663`).
+    - **Đăng tải bản EN (Post ID: 2664)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2663`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2665)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2663`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 28 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/us-ai-apis-and-eu-data-transfers-what-founders-need-to-know/](https://launchstudio.eu/en/us-ai-apis-and-eu-data-transfers-what-founders-need-to-know/) (Post ID: `2664`)
+    - NL: [https://launchstudio.eu/amerikaanse-ai-apis-en-eu-datadoorgifte-wat-oprichters-moeten-weten/](https://launchstudio.eu/amerikaanse-ai-apis-en-eu-datadoorgifte-wat-oprichters-moeten-weten/) (Post ID: `2665`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 24 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/24-selling-saas-to-dutch-municipalities-bio-and-security-requirements-dutch.md)
