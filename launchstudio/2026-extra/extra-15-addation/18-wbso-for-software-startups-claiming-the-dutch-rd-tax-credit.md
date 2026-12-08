@@ -1,5 +1,6 @@
 ---
 Title: "WBSO for Software Startups: Claiming the Dutch R&D Tax Credit"
+Description: "How WBSO works for Dutch software startups: qualifying R&D criteria, AI coding tool eligibility, RVO advance applications, and audit-ready time tracking."
 Keywords: wbso software startup, wbso aanvragen software, dutch rd tax credit, wbso ai development, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-05",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/wbso-for-software-startups-claiming-the-dutch-rd-tax-credit" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/wbso-for-software-startups-claiming-the-dutch-rd-tax-credit/" },
   "citation": [
     { "@type": "CreativeWork", "name": "RVO: WBSO", "url": "https://english.rvo.nl/subsidies-financing/wbso" },
     { "@type": "CreativeWork", "name": "RVO: WBSO software development", "url": "https://www.rvo.nl/subsidies-financiering/wbso/softwareontwikkeling" },
@@ -113,7 +114,7 @@ Version control helps here. A well-organised Git history, with branches and comm
 
 **Applying late.** The most common way to lose WBSO benefit is to start work before the application period begins.
 
-**Describing features instead of technical problems.** "We will build a dashboard for our customers" is not a WBSO project. "We will develop a method to compute real-time aggregates over 50 million events within one second on modest infrastructure, where standard approaches exceed ten seconds" might be.
+**Describing features instead of technical problems.** "We will build a dashboard for our customers" is not a WBSO project. "We will develop a method to compute instant aggregates over 50 million events within one second on modest infrastructure, where standard approaches exceed ten seconds" might be.
 
 **Counting all development hours.** Only hours on the qualifying technical work count. Interface design, routine features and project management are typically excluded.
 
@@ -142,7 +143,7 @@ Companies with WBSO-approved R&D may also benefit later from the Innovation Box,
 
 LaunchStudio does not prepare WBSO applications and is not a subsidy adviser. Where we help is in the division of work. Founders often have one genuinely innovative technical problem at the heart of their product, surrounded by standard production work: authentication, payments, hosting, security, monitoring. LaunchStudio takes on the standard production layer at a fixed price, which lets the founder and their own team spend their hours on the R&D that may qualify, with a clear separation that also makes the R&D administration easier to keep.
 
-The **Launch Ready** package (€800-€3,500) covers security, deployment and 48 hours of support; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds payments, managed hosting, backups and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For other Dutch funding options, see our overview of [Innovatiekrediet and other funding for app founders](https://launchstudio.eu/en/blog/dutch-funding-for-app-founders-innovatiekrediet-and-other-options).
+The **Launch Ready** package (€800-€3,500) covers security, deployment and 48 hours of support; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds payments, managed hosting, backups and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For other Dutch funding options, see our overview of [Innovatiekrediet and other funding for app founders](https://launchstudio.eu/en/dutch-funding-for-app-founders-innovatiekrediet-and-other-options/).
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -161,9 +162,9 @@ LaunchStudio took over the production layer under a separate fixed-price engagem
 > *"Separating the routine work from the real research made the WBSO application honest and easy to defend. It also made the product better."*
 > - **Roos Visser, Founder, Wijkroute (Zwolle)**
 
-**Cost & Timeline:** €5,900 (Launch & Grow package: production layer, Mollie subscriptions, EU hosting, service separation for the optimisation engine and monitoring) - completed in 14 business days.
+**Cost & Timeline:** €5,900 [Launch & Grow package: production layer, Mollie subscriptions, EU hosting, service separation for the optimisation engine and monitoring] - completed in 14 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can a software startup qualify for WBSO?
 

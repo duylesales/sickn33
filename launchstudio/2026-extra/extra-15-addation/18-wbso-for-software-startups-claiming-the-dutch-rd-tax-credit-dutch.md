@@ -1,5 +1,6 @@
 ---
 Titel: "WBSO voor Software-startups: De Nederlandse R&D-afdrachtvermindering Aanvragen"
+Beschrijving: "Zo werkt WBSO voor Nederlandse software-startups: R&D-criteria, AI-codeertools, vooraf aanvragen bij RVO, urenadministratie en de Innovatiebox."
 Trefwoorden: wbso software startup, wbso aanvragen software, nederlandse speur en ontwikkelingswerk, wbso ai ontwikkeling, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -17,7 +18,7 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-05",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/wbso-for-software-startups-claiming-the-dutch-rd-tax-credit" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/wbso-voor-software-startups-de-nederlandse-rd-afdrachtvermindering-aanvragen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "RVO: WBSO", "url": "https://english.rvo.nl/subsidies-financing/wbso" },
     { "@type": "CreativeWork", "name": "RVO: WBSO software development", "url": "https://www.rvo.nl/subsidies-financiering/wbso/softwareontwikkeling" },
@@ -31,7 +32,7 @@ Voor Nederlandse software-startups is een van de meest waardevolle stimuleringsm
 
 De opkomst van geavanceerde AI-codeertools zoals Lovable, Cursor en Claude Code roept bovendien een nieuwe vraag op: als een AI-assistent een groot deel van de broncode genereert, is er dan nog wel sprake van speur- en ontwikkelingswerk? Het antwoord schuilt in de aard van het onderliggende technische probleem. Het begrijpen van dit fundamentele onderscheid stelt u in staat om een eerlijke, solide en maximale subsidieaanvraag in te dienen.
 
-Deze gids legt uit hoe de WBSO werkt voor softwarebedrijven. Dit is algemene operationele informatie, geen formeel belastingadvies. Percentagepercentages, urencriteria en administratieve voorwaarden worden jaarlijks geactualiseerd; raadpleeg altijd de Rijksdienst voor Ondernemend Nederland (RVO) en uw subsidieadviseur voor uw specifieke situatie.
+Deze gids legt uit hoe de WBSO werkt voor softwarebedrijven. Dit is algemene operationele informatie, geen formeel belastingadvies. Percentages, urencriteria en administratieve voorwaarden worden jaarlijks geactualiseerd; raadpleeg altijd de Rijksdienst voor Ondernemend Nederland (RVO) en uw subsidieadviseur voor uw specifieke situatie.
 
 ## Belangrijkste Punten
 
@@ -127,7 +128,7 @@ LaunchStudio schrijft zelf geen WBSO-aanvragen en treedt niet op als subsidieadv
 
 Startups hebben aan de kern van hun product doorgaans één echt innovatief technisch vraagstuk, omringd door omvangrijk routinematig productiewerk: database-autorisatie, betalingsgateways, hosting, monitoring en beveiliging. LaunchStudio neemt de complete standaard productielaag voor een vaste projectprijs van u over. Hierdoor kan de oprichter met het eigen team alle tijd en focus richten op het daadwerkelijke R&D-vraagstuk dat voor WBSO kwalificeert. Deze zuivere taakverdeling maakt de R&D-urenadministratie voor RVO bovendien buitengewoon transparant en onaanvechtbaar.
 
-Ons **Launch Ready**-pakket (€800 - €3.500) omvat de beveiligingshardening en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) breidt dit uit met betalingssystemen, managed hosting en prioriteitsondersteuning. Raadpleeg onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een eerste indicatie. Voor overige Nederlandse stimuleringsregelingen biedt ons overzicht over [Innovatiekrediet en financiering voor app-bouwers](https://launchstudio.eu/nl/blog/dutch-funding-for-app-founders-innovatiekrediet-and-other-options) aanvullende inzichten.
+Ons **Launch Ready**-pakket (€800 - €3.500) omvat de beveiligingshardening en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) breidt dit uit met betalingssystemen, managed hosting en prioriteitsondersteuning. Raadpleeg onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een eerste indicatie. Voor overige Nederlandse stimuleringsregelingen biedt ons overzicht over [Innovatiekrediet en financiering voor app-bouwers](https://launchstudio.eu/nederlandse-financiering-voor-app-oprichters-innovatiekrediet-en-andere-opties/) aanvullende inzichten.
 
 LaunchStudio wordt aangedreven door Manifera, een softwarebedrijf met 11+ jaar ervaring, 160+ gerealiseerde softwareprojecten en ruim 120 senior engineers. Oprichters ontmoeten onze adviseurs aan de Herengracht 420 in Amsterdam; de software-engineering wordt uitgevoerd vanuit ons ontwikkelingscentrum aan Pho Quang Street in Ho Chi Minh City, met een regionale hub aan Tras Street in Singapore.
 
@@ -146,13 +147,13 @@ LaunchStudio werd ingeschakeld om de complete productielaag op zich te nemen teg
 > *"Het rigoureus afsplitsen van het routinematige productiewerk van ons daadwerkelijke onderzoek maakte onze WBSO-aanvraag volkomen transparant en eenvoudig verdedigbaar. Het zorgde er bovendien voor dat ons uiteindelijke algoritme veel sneller resultaat boekte."*
 > - **Roos Visser, Oprichter, Wijkroute (Zwolle)**
 
-**Kosten & Doorlooptijd:** €5.900 (Launch & Grow-pakket: productielaag, Mollie-abonnementen, Europese hosting, architectonische afsplitsing van de optimalisatieservice en monitoring) - afgerond in 14 werkdagen.
+**Kosten & Doorlooptijd:** €5.900 [Launch & Grow-pakket: productielaag, Mollie-abonnementen, Europese hosting, architectonische afsplitsing van de optimalisatieservice en monitoring] - afgerond in 14 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Komt een software-startup in aanmerking voor WBSO?
 
-Ja, mits de onderneming zelfstandig technisch nieuwe oplossingen ontwikkelt voor reële technische knelpunten, uitgevoerd door eigen personeel of door de zelfstandige ondernemer in Nederland. Routinematige werkzaamheden (zoals standaard schermen, eenvoudige databasekoppelingen of regulier onderhoud) vallen buiten de regeling. RVO hanteert specifieke toetsingscriteria voor softwareontwikkeling.
+Ja, mits de onderneming zelfstandig technisch nieuwe oplossingen ontwikkelt voor reële technische knelpunten, uitgevoerd door eigen personeel of door de zelfstandige ondernemer in Nederland. Routinematige werkzaamheden [zoals standaard schermen, eenvoudige databasekoppelingen of regulier onderhoud] vallen buiten de regeling. RVO hanteert specifieke toetsingscriteria voor softwareontwikkeling.
 
 ### Sluit het gebruik van AI-codeertools WBSO-subsidie uit?
 
@@ -164,7 +165,7 @@ Nee. Een aanvraag moet altijd vooraf worden ingediend bij RVO, vóórdat de betr
 
 ### Wat is de rol van Manifera en LaunchStudio bij een WBSO-aanvraag?
 
-LaunchStudio, aangedreven door Manifera, bouwt de standaard productielaag (zoals authenticatie, hosting, betalingen en beveiliging) voor een vaste projectprijs en schrijft zelf geen subsidieaanvragen. Die heldere afbakening stelt u in staat om uw eigen innovatieve R&D-uren strikt gescheiden te houden, wat de beoordeling door adviseurs en RVO aanzienlijk vereenvoudigt.
+LaunchStudio, aangedreven door Manifera, bouwt de standaard productielaag [zoals authenticatie, hosting, betalingen en beveiliging] voor een vaste projectprijs en schrijft zelf geen subsidieaanvragen. Die heldere afbakening stelt u in staat om uw eigen innovatieve R&D-uren strikt gescheiden te houden, wat de beoordeling door adviseurs en RVO aanzienlijk vereenvoudigt.
 
 ### Draagt technisch R&D-werk bij aan de online vindbaarheid van mijn SaaS?
 
@@ -174,6 +175,7 @@ Zeker, op een indirecte maar krachtige wijze. Bedrijven die échte technische in
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
