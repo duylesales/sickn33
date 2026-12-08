@@ -1,5 +1,6 @@
 ---
 Titel: "SaaS Verkopen aan Nederlandse Gemeenten: BIO en Beveiligingseisen"
+Beschrijving: "Ontdek wat Nederlandse gemeenten eisen onder de BIO en GIBIT, hoe aanbesteding werkt voor startups en hoe u uw AI-SaaS voorbereidt."
 Trefwoorden: saas gemeente, bio baseline informatiebeveiliging overheid, software verkopen aan gemeenten, gibit voorwaarden, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "SaaS Verkopen aan Nederlandse Gemeenten: BIO en Beveiligingseisen",
   "description": "Nederlandse gemeenten schaffen software aan onder de Baseline Informatiebeveiliging Overheid (BIO), standaard IT-inkoopvoorwaarden (GIBIT) en formele aanbestedingsregels. Deze gids legt uit wat de BIO betekent voor een SaaS-leverancier, welke documenten en beheersmaatregelen gemeenten verwachten, hoe inkoop werkt bij kleinere contracten en hoe u een met AI gebouwd product voorbereidt op een eerste gemeentelijke klant.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-11",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/selling-saas-to-dutch-municipalities-bio-and-security-requirements" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/saas-verkopen-aan-nederlandse-gemeenten-bio-en-beveiligingseisen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Baseline Informatiebeveiliging Overheid (BIO)", "url": "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/cybersecurity/bio-en-ensia/" },
     { "@type": "CreativeWork", "name": "VNG Informatiebeveiligingsdienst (IBD)", "url": "https://www.informatiebeveiligingsdienst.nl/" },
@@ -37,7 +38,7 @@ Deze gids legt uit wat Nederlandse gemeenten verwachten van SaaS-leveranciers en
 
 - **De BIO is het normenkader voor informatiebeveiliging binnen de gehele Nederlandse overheid,** inclusief gemeenten, gebaseerd op ISO 27001 en ISO 27002. Gemeenten leggen deze normen contractueel op aan hun IT-leveranciers.
 - **Standaard IT-inkoopvoorwaarden, zoals de GIBIT,** worden breed gehanteerd en bevatten bindende bepalingen over beveiliging, privacy, bedrijfscontinuïteit, escrow en exitregelingen.
-- **Gemeenten leggen jaarlijks verantwoording af via ENSIA,** waardoor CISO's en privacy-officers formele bewijsstukken verlangen (certificaten, assurance-rapporten en audits).
+- **Gemeenten leggen jaarlijks verantwoording af via ENSIA,** waardoor CISO's en privacy-officers formele bewijsstukken verlangen [certificaten, assurance-rapporten en audits].
 - **Aanbestedingsregels zijn afhankelijk van de contractwaarde.** Kleinere opdrachten en pilots onder de drempelwaarden kunnen via enkelvoudige of meervoudige onderhandse procedures worden gegund.
 - **Het technische fundament is bepalend:** hosting binnen de EU, Single Sign-On (SSO) voor ambtenaren, strikte scheiding van data, auditlogging, geteste back-ups en een deugdelijke verwerkersovereenkomst.
 
@@ -45,7 +46,7 @@ Deze gids legt uit wat Nederlandse gemeenten verwachten van SaaS-leveranciers en
 
 De Baseline Informatiebeveiliging Overheid (BIO) is het gezamenlijke normenkader voor informatiebeveiliging voor alle overheidslagen: Rijk, provincies, waterschappen en gemeenten. De BIO rust op de fundamenten van ISO/IEC 27001 en ISO/IEC 27002, aangevuld met specifieke overheidsmaatregelen. Met de actualisaties richting de vernieuwde ISO-standaarden en de Europese NIS2-richtlijn wordt het kader continu aangescherpt.
 
-De BIO werkt risicogestuurd via Basisbeveiligingsniveaus (BBN1, BBN2 en BBN3). Gemeenten beoordelen hun informatiesystemen en wijzen een beveiligingsniveau toe. Voor u als SaaS-leverancier is de kernboodschap helder: de gemeente blijft wettelijk eindverantwoordelijk voor de veiligheid van haar data, ook wanneer deze in uw cloudapplicatie draait. Een gemeente moet daarom aantonen dat uw SaaS aan de vereiste beheersmaatregelen voldoet.
+De BIO werkt risicogestuurd via Basisbeveiligingsniveaus [BBN1, BBN2 en BBN3]. Gemeenten beoordelen hun informatiesystemen en wijzen een beveiligingsniveau toe. Voor u als SaaS-leverancier is de kernboodschap helder: de gemeente blijft wettelijk eindverantwoordelijk voor de veiligheid van haar data, ook wanneer deze in uw cloudapplicatie draait. Een gemeente moet daarom aantonen dat uw SaaS aan de vereiste beheersmaatregelen voldoet.
 
 De Informatiebeveiligingsdienst (IBD) van de Vereniging van Nederlandse Gemeenten (VNG) ondersteunt gemeenten met richtlijnen, modelvragenlijsten en handreikingen voor leveranciersmanagement. Veel gemeenten hanteren IBD-templates bij leveranciersaudits.
 
@@ -100,7 +101,7 @@ Indien burgers via uw portaal inloggen voor officiële overheidszaken of gevoeli
 
 Applicaties die zijn gebouwd met behulp van AI-assistenten moeten op een aantal cruciale technische punten worden verstevigd voordat ze aan gemeenten kunnen worden geleverd:
 
-- **Enterprise Single Sign-On (SSO):** ondersteuning voor SAML 2.0 of OpenID Connect (Azure AD / Entra ID, ADFS), zodat ambtenaren inloggen via het gemeentenetwerk en accounts centraal worden ingetrokken bij uitdiensttreding.
+- **Enterprise Single Sign-On (SSO):** ondersteuning voor SAML 2.0 of OpenID Connect [Azure AD / Entra ID, ADFS], zodat ambtenaren inloggen via het gemeentenetwerk en accounts centraal worden ingetrokken bij uitdiensttreding.
 - **Multi-Factor Authenticatie (MFA):** verplicht voor alle beheerderstoegang en ondersteunend personeel.
 - **Tenant-isolatie via Row Level Security (RLS):** strikte scheiding van gegevens tussen verschillende gemeenten en tussen afdelingen binnen één gemeente.
 - **Auditlogging:** onwijzigbare logging van wie welk dossier heeft ingezien, bewerkt of geëxporteerd.
@@ -124,7 +125,7 @@ Het gemeentelijke inkoopproces verloopt aanmerkelijk soepeler wanneer u direct d
 7. Toegankelijkheidsverklaring (WCAG 2.1 niveau AA voor publieksgerichte interfaces)
 8. Service Level Agreement (SLA) met duidelijke beschikbaarheidsgaranties en reactietijden
 
-Overheidswebsites en -applicaties moeten wettelijk voldoen aan de digitale toegankelijkheidseisen van WCAG 2.1 AA. Indien burgers meldingen via uw app doen, is toegankelijkheid een keiharde inkoopeis. Onze handleiding over [WCAG-toegankelijkheidsaanpassingen voor AI-apps](https://launchstudio.eu/nl/blog/wcag-accessibility-fixes-for-ai-built-apps) behandelt de technische uitvoering hiervan.
+Overheidswebsites en -applicaties moeten wettelijk voldoen aan de digitale toegankelijkheidseisen van WCAG 2.1 AA. Indien burgers meldingen via uw app doen, is toegankelijkheid een keiharde inkoopeis. Onze handleiding over [WCAG-toegankelijkheidsaanpassingen voor AI-apps](https://launchstudio.eu/wcag-toegankelijkheidsreparaties-voor-door-ai-gebouwde-apps/) behandelt de technische uitvoering hiervan.
 
 ## Wie U Ontmoet Binnen de Gemeente
 
@@ -154,7 +155,7 @@ Door elk van deze rollen direct van de juiste, gerichte documentatie te voorzien
 
 LaunchStudio brengt door AI gebouwde SaaS-applicaties op het beveiligingsniveau dat Nederlandse gemeenten eisen: SAML SSO, strikte tenant-isolatie via Row Level Security, auditlogging, veilige Europese hosting, afgeschermde opslag, geteste back-up- en herstelprocedures, complete data-exportmogelijkheden en veilige testdata. Tevens ondersteunen wij bij het opstellen van de BIO-beveiligingsverklaring en vragenlijsten.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat security hardening, configuratie en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en SLA-ondersteuning toe - onmisbaar voor overheidstoepassingen. Gebruik de [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een gerichte offerte.
+Het **Launch Ready**-pakket (€800 - €3.500) omvat security hardening, configuratie en deployment; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en SLA-ondersteuning toe - onmisbaar voor overheidstoepassingen. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) voor een gerichte offerte.
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met meer dan 11 jaar ervaring, 160+ opgeleverde projecten en 120+ engineers met ruime ervaring in het bouwen van complexe systemen onder formele overheidsnormen (zoals voor TNO). CEO Herre Roelevink was medeoprichter van het cybersecuritybedrijf dat tegenwoordig opereert als CFLW Cyber Strategies. Oprichters ontmoeten het team aan de Herengracht 420 in Amsterdam; de engineering wordt uitgevoerd vanuit het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minhstad, met een hub aan Tras Street in Singapore.
 
@@ -162,7 +163,7 @@ LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf m
 
 ### Een AI-Native Oprichter in Actie: De Meldingen-App Voor de Buitenruimte Die Geen Exitplan Had
 
-Martijn Koster, voormalig gemeenteambtenaar, bouwde Buitenmelder met Bolt en Supabase: een platform waarop inwoners problemen in de openbare ruimte melden (kapotte straatverlichting, zwerfafval, losliggende stoeptegels), waarna gemeentelijke buitendiensten het herstel inplannen en afhandelen. Een gemeente in Noord-Holland reageerde na een succesvolle demonstratie enthousiast en wilde overgaan tot een contract - onder voorbehoud van een audit door haar ISO en toepassing van de GIBIT-inkoopvoorwaarden.
+Martijn Koster, voormalig gemeenteambtenaar, bouwde Buitenmelder met Bolt en Supabase: een platform waarop inwoners problemen in de openbare ruimte melden [kapotte straatverlichting, zwerfafval, losliggende stoeptegels], waarna gemeentelijke buitendiensten het herstel inplannen en afhandelen. Een gemeente in Noord-Holland reageerde na een succesvolle demonstratie enthousiast en wilde overgaan tot een contract - onder voorbehoud van een audit door haar ISO en toepassing van de GIBIT-inkoopvoorwaarden.
 
 De security review bracht fundamentele knelpunten aan het licht. Ambtenaren logden in met losse gebruikersnamen en wachtwoorden zonder MFA, terwijl de gemeente verplichtte tot SSO via haar eigen Microsoft Entra ID. Alle gemeentelijke teams konden alle meldingen inzien, inclusief namen, adressen en foto's van melders. De foto's stonden in een publieke cloud-bucket en bevatten nog alle GPS-locatiedata. Er waren geen auditlogs, de database draaide in een Amerikaanse AWS-regio, er ontbrak een deugdelijke verwerkersovereenkomst en de applicatie bood geen enkele voorziening voor een geautomatiseerde data-exit bij contractbeëindiging.
 
@@ -173,9 +174,9 @@ LaunchStudio implementeerde SAML SSO voor gemeentemedewerkers met MFA via de cen
 > *"Ik kende de gemeentelijke wereld van binnenuit, dus ik wist dat ze voorzichtig waren. Ik had me alleen niet gerealiseerd hoeveel van die zorgvuldigheid direct zichtbaar moest zijn in de architectuur van mijn product."*
 > - **Martijn Koster, Oprichter, Buitenmelder (Alkmaar)**
 
-**Kosten & Doorlooptijd:** €6.900 (Launch & Grow-pakket: SAML SSO, tenant-isolatie via RLS, private bestandsopslag, auditlogging, EU-hosting, complete data-exportfunctie en documentatieondersteuning voor de BIO) - afgerond in 18 werkdagen.
+**Kosten & Doorlooptijd:** €6.900 [Launch & Grow-pakket: SAML SSO, tenant-isolatie via RLS, private bestandsopslag, auditlogging, EU-hosting, complete data-exportfunctie en documentatieondersteuning voor de BIO] - afgerond in 18 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Heb ik verplicht een ISO 27001-certificaat nodig om aan een Nederlandse gemeente te verkopen?
 
@@ -201,6 +202,7 @@ Absoluut. Gemeenten werken nauw samen en wisselen ervaringen en leveranciersbeoo
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",

@@ -1,5 +1,6 @@
 ---
 Title: "Selling SaaS to Dutch Municipalities: BIO and Security Requirements"
+Description: "Learn what Dutch municipalities require under BIO and GIBIT, how procurement works for startups, and how to prepare an AI-built SaaS."
 Keywords: saas gemeente, bio baseline informatiebeveiliging overheid, selling software to municipalities netherlands, gibit voorwaarden, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-11",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/selling-saas-to-dutch-municipalities-bio-and-security-requirements" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/selling-saas-to-dutch-municipalities-bio-and-security-requirements/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Baseline Informatiebeveiliging Overheid (BIO)", "url": "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/cybersecurity/bio-en-ensia/" },
     { "@type": "CreativeWork", "name": "VNG Informatiebeveiligingsdienst (IBD)", "url": "https://www.informatiebeveiligingsdienst.nl/" },
@@ -127,7 +128,7 @@ A municipal sales process goes much faster with a ready set of documents:
 7. Accessibility statement, since government websites and apps must meet accessibility standards
 8. Product and support description with service levels
 
-Accessibility deserves a special mention. Government bodies in the Netherlands are required to make their websites and apps accessible, and resident-facing tools you supply will be expected to meet WCAG. Our guide on [WCAG accessibility fixes for AI-built apps](https://launchstudio.eu/en/blog/wcag-accessibility-fixes-for-ai-built-apps) covers the technical work.
+Accessibility deserves a special mention. Government bodies in the Netherlands are required to make their websites and apps accessible, and resident-facing tools you supply will be expected to meet WCAG. Our guide on [WCAG accessibility fixes for AI-built apps](https://launchstudio.eu/en/wcag-accessibility-fixes-for-ai-built-apps/) covers the technical work.
 
 ## Who You Will Meet Inside a Municipality
 
@@ -176,9 +177,9 @@ LaunchStudio implemented SAML SSO for municipal staff with MFA enforced by the m
 > *"I used to work inside a municipality, so I knew they were careful. I hadn't realised how much of that care would need to be visible in my own product."*
 > - **Martijn Koster, Founder, Buitenmelder (Alkmaar)**
 
-**Cost & Timeline:** €6,900 (Launch & Grow package: SAML SSO, tenant isolation, private storage, audit logging, EU hosting, data export and security documentation support) - completed in 18 business days.
+**Cost & Timeline:** €6,900 [Launch & Grow package: SAML SSO, tenant isolation, private storage, audit logging, EU hosting, data export and security documentation support] - completed in 18 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I need ISO 27001 to sell to a Dutch municipality?
 
