@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 08
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 33 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/33-posthog-product-analytics-for-ai-built-saas-dutch.md)
+  - **Tiêu đề EN**: *PostHog Product Analytics for AI-Built SaaS*
+  - **Tiêu đề NL**: *PostHog Product Analytics voor door AI Gebouwde SaaS*
+  - **Slug Full Title EN / NL**: `posthog-product-analytics-for-ai-built-saas` / `posthog-product-analytics-voor-door-ai-gebouwde-saas`
+  - **Yoast SEO Focus Keyphrase**: EN: `posthog lovable app` / NL: `posthog lovable app` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu`, xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Tải lên banner đã được nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), focus keywords và mô tả chi tiết vào EXIF/PNG (Attachment ID: `2678`).
+    - **Đăng tải bản EN (Post ID: 2679)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2678`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2680)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2678`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Ghi nhận hoàn thành cho Bài 33 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/posthog-product-analytics-for-ai-built-saas/](https://launchstudio.eu/en/posthog-product-analytics-for-ai-built-saas/) (Post ID: `2679`)
+    - NL: [https://launchstudio.eu/posthog-product-analytics-voor-door-ai-gebouwde-saas/](https://launchstudio.eu/posthog-product-analytics-voor-door-ai-gebouwde-saas/) (Post ID: `2680`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 31 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/31-load-testing-an-ai-built-app-before-launch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/31-load-testing-an-ai-built-app-before-launch.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/31-load-testing-an-ai-built-app-before-launch-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/31-load-testing-an-ai-built-app-before-launch-dutch.md)
