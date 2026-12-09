@@ -1,5 +1,6 @@
 ---
 Title: "SaaS SLA: What to Promise B2B Customers"
+Description: "Write a realistic B2B SaaS SLA: uptime percentages, provider SLA alignment, support response targets, RPO/RTO recovery, service credits and monitoring."
 Keywords: saas sla template, uptime sla startup, service level agreement saas, sla 99.9 uptime, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-16",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/saas-sla-what-to-promise-b2b-customers" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/saas-sla-what-to-promise-b2b-customers/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google SRE Book: Service Level Objectives", "url": "https://sre.google/sre-book/service-level-objectives/" },
     { "@type": "CreativeWork", "name": "Supabase: SLA", "url": "https://supabase.com/sla" },
@@ -148,7 +149,7 @@ AI-built products often lack the foundations an SLA depends on. Before committin
 
 - **External uptime monitoring** of core journeys, from multiple locations, with alerts to a phone
 - **Error tracking** on frontend and backend, so incidents are detected quickly
-- **A status page** to communicate incidents and maintenance. Our guide on [adding a status page to your SaaS](https://launchstudio.eu/en/blog/how-do-i-add-a-status-page-to-my-saas) explains the options
+- **A status page** to communicate incidents and maintenance. Our guide on [adding a status page to your SaaS](https://launchstudio.eu/en/how-do-i-add-a-status-page-to-my-saas/) explains the options
 - **Backups with tested restores** and documented recovery procedures
 - **Staging and reviewed deployments,** because most outages in small products are caused by releases
 - **Paid plans with SLAs** for critical providers
@@ -187,7 +188,7 @@ When a customer sends its own SLA, treat it as the start of a conversation. Larg
 
 LaunchStudio puts the technical foundations for an SLA in place: monitoring, error tracking, status page, tested backups and restores, staging and deployment pipelines, provider plan review and incident procedures. We also help founders understand what their architecture can realistically support, so the SLA they sign matches reality.
 
-The **Launch Ready** package (€800-€3,500) covers monitoring, deployment improvements and security hardening; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, backups, monitoring and priority support, which helps small teams meet support commitments. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
+The **Launch Ready** package [€800 - €3,500] covers monitoring, deployment improvements and security hardening; **Launch & Grow** [€2,500 - €7,500 plus €49 per month] adds managed hosting, backups, monitoring and priority support, which helps small teams meet support commitments. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers, used to operating systems under service agreements with enterprise clients such as Vodafone. With offices in Amsterdam, Singapore and Ho Chi Minh City, Manifera's teams cover a wide range of time zones. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -206,9 +207,9 @@ LaunchStudio upgraded the critical providers to plans with published SLAs, intro
 > *"Their first draft would have bankrupted me with one bad Monday. The final SLA was something I could keep, and they trusted it more because I could explain it."*
 > - **Erik de Boer, Founder, Roosterbaas (Groningen)**
 
-**Cost & Timeline:** €4,100 (Launch & Grow package: provider plan review, staging and deployment pipeline, monitoring, status page, restore testing and SLA input) - completed in 11 business days.
+**Cost & Timeline:** €4,100 [Launch & Grow package: provider plan review, staging and deployment pipeline, monitoring, status page, restore testing and SLA input] - completed in 11 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What uptime should an early-stage SaaS promise?
 

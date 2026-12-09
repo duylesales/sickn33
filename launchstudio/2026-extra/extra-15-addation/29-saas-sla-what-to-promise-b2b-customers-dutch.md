@@ -1,5 +1,6 @@
 ---
 Titel: "SaaS SLA: Wat Kunt U B2B-Klanten Beloven?"
+Beschrijving: "Stel een realistische B2B SaaS SLA op: uptime-percentages, provider-SLA's, support-responstijden, RTO/RPO hersteldoelen, servicecredits en monitoring."
 Trefwoorden: saas sla template, uptime sla startup, service level agreement saas, sla 99.9 uptime, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "SaaS SLA: Wat Kunt U B2B-Klanten Beloven?",
   "description": "Zakelijke B2B-klanten vragen startende SaaS-bedrijven steeds vaker om een Service Level Agreement (SLA). Deze gids legt uit wat een SLA inhoudt, wat uptime-percentages in de praktijk betekenen, hoe u toezeggingen afstemt op uw hostingproviders, responstijden voor support, hersteldoelen (RTO/RPO), servicecredits en de technische maatregelen die nodig zijn vóórdat u garanties afgeeft.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-16",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/saas-sla-what-to-promise-b2b-customers" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/saas-sla-wat-kunt-u-b2b-klanten-beloven/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Google SRE Book: Service Level Objectives", "url": "https://sre.google/sre-book/service-level-objectives/" },
     { "@type": "CreativeWork", "name": "Supabase: SLA", "url": "https://supabase.com/sla" },
@@ -49,7 +50,7 @@ Een volwaardige SLA - meestal opgesteld als bijlage bij de hoofdovereenkomst - b
 | --- | --- |
 | Beschikbaarheid (Uptime) | Het gegarandeerde percentage van de tijd dat de software operationeel is, gemeten over een kalendermaand |
 | Meetmethode | Hoe beschikbaarheid extern wordt gemeten en wat exact telt als downtime |
-| Uitzonderingen | Situaties die niet meetellen als storing (gepland onderhoud, overmacht, storingen bij de klant) |
+| Uitzonderingen | Situaties die niet meetellen als storing [gepland onderhoud, overmacht, storingen bij de klant] |
 | Onderhoudsvensters | Tijdstippen waarop gepland onderhoud plaatsvindt en de voorafgaande aankondigingstermijn |
 | Support & Responstijden | Communicatiekanalen, openingstijden, incidentprioriteiten en gegarandeerde reactietijden |
 | Incidentcommunicatie | Hoe, via welk kanaal en met welke frequentie klanten op de hoogte worden gehouden tijdens een storing |
@@ -59,7 +60,7 @@ Een volwaardige SLA - meestal opgesteld als bijlage bij de hoofdovereenkomst - b
 
 ## Wat Uptime-Percentages Werkelijk Betekenen
 
-Veel niet-technische inkopers vragen standaard om "vier negens" (99,99%) zonder te beseffen wat dit operationeel inhoudt:
+Veel niet-technische inkopers vragen standaard om "vier negens" [99,99%] zonder te beseffen wat dit operationeel inhoudt:
 
 | Maandelijkse uptime | Toegestane downtime per maand (circa) | Toegestane downtime per jaar (circa) |
 | --- | --- | --- |
@@ -73,7 +74,7 @@ De sprong van 99,9% naar 99,99% is geen kleine optimalisatie; het betekent een v
 
 ## Begin Bij Uw Toeleveranciers
 
-Een moderne, door AI gebouwde SaaS leunt op een keten van clouddiensten: frontend-hosting via Vercel of Netlify, een PostgreSQL-database en authenticatielaag via Supabase, e-mailservers (Resend, SendGrid), een betaalplatform (Stripe, Mollie) en een AI-model (zoals OpenAI of Anthropic). Uw beschikbaarheid kan logischerwijs nooit groter zijn dan de zwakste schakel in deze keten.
+Een moderne, door AI gebouwde SaaS leunt op een keten van clouddiensten: frontend-hosting via Vercel of Netlify, een PostgreSQL-database en authenticatielaag via Supabase, e-mailservers [Resend, SendGrid], een betaalplatform [Stripe, Mollie] en een AI-model (zoals OpenAI of Anthropic). Uw beschikbaarheid kan logischerwijs nooit groter zijn dan de zwakste schakel in deze keten.
 
 Controleer voor elke bedrijfskritische leverancier:
 
@@ -106,7 +107,7 @@ Voor zakelijke afnemers zijn betrouwbare responstijden bij vragen en storingen v
 | P3: Gemiddeld | Functionaliteit werkt gebrekkig, maar een werkbare tijdelijke omweg is voorhanden | Binnen 1 werkdag |
 | P4: Laag | Algemene gebruikersvragen, cosmetische bugs, wensen voor nieuwe functies | Binnen 3 werkdagen |
 
-Let op: **responstijd** betekent het tijdstip waarop een bevoegde engineer de melding inhoudelijk in behandeling heeft genomen en een eerste terugkoppeling geeft, niet het moment van definitieve oplossing. Het garanderen van een vaste *oplostijd* is buitengewoon riskant, omdat de oplossing afhankelijk kan zijn van externe partijen. Definieer kantooruren expliciet (bijvoorbeeld werkdagen van 09:00 tot 17:00 uur Nederlandse tijd, met uitzondering van nationale feestdagen).
+Let op: **responstijd** betekent het tijdstip waarop een bevoegde engineer de melding inhoudelijk in behandeling heeft genomen en een eerste terugkoppeling geeft, niet het moment van definitieve oplossing. Het garanderen van een vaste *oplostijd* is buitengewoon riskant, omdat de oplossing afhankelijk kan zijn van externe partijen. Definieer kantooruren expliciet [bijvoorbeeld werkdagen van 09:00 tot 17:00 uur Nederlandse tijd, met uitzondering van nationale feestdagen].
 
 ## Hersteldoelstellingen: RPO en RTO
 
@@ -145,7 +146,7 @@ Beloof contractueel bijvoorbeeld 99,5% beschikbaarheid, terwijl uw team intern s
 Zonder de juiste technische voorzieningen is het ondertekenen van een SLA een groot risico:
 
 - **Externe uptime-monitoring:** geautomatiseerde monitoring van de login en kernprocessen met minuutcontroles vanaf meerdere locaties en directe alarmering via SMS of PagerDuty.
-- **Error tracking:** real-time foutdetectie in frontend en backend (bijv. via Sentry), zodat bugs worden gesignaleerd vóórdat klanten bellen.
+- **Error tracking:** directe foutdetectie in frontend en backend (bijv. via Sentry), zodat bugs worden gesignaleerd vóórdat klanten bellen.
 - **Een publieke statuspagina:** een transparante statuspagina (zoals status.uwdomein.nl) voor incidenten en gepland onderhoud.
 - **Geteste back-ups:** gedocumenteerde en geteste herstelprocedures met meetbare hersteltijden.
 - **Staging-omgeving en CI/CD-pijplijn:** het merendeel van de storingen bij vroege applicaties ontstaat door foutieve updates. Test altijd in een staging-omgeving vóórdat code naar productie gaat.
@@ -177,7 +178,7 @@ Wanneer een grote onderneming haar eigen omvangrijke SLA-concept voorlegt, besch
 
 LaunchStudio richt het complete technische fundament in dat nodig is om een SLA waar te maken: uptime-monitoring, error tracking, statuspagina, geteste back-up- en herstelprocedures, geautomatiseerde staging-pijplijnen en SLA-evaluatie van uw cloudproviders.
 
-Het **Launch Ready**-pakket (€800 - €3.500) dekt monitoring, deploymentverbeteringen en security hardening; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en SLA-ondersteuning toe met snelle responstijden. Gebruik de [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een gerichte schatting.
+Het **Launch Ready**-pakket (€800 - €3.500) dekt monitoring, deploymentverbeteringen en security hardening; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) voegt managed hosting, geautomatiseerde back-ups, 24/7 monitoring en SLA-ondersteuning toe met snelle responstijden. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) voor een gerichte schatting.
 
 LaunchStudio wordt ondersteund door Manifera, een softwarebedrijf met meer dan 11 jaar ervaring, 160+ projecten en 120+ software-engineers met ruime ervaring in het beheren van bedrijfskritische systemen onder strikte servicecontracten voor enterprise-opdrachtgevers (zoals Vodafone). Met vestigingen in Amsterdam, Singapore en Ho Chi Minhstad bieden onze teams een brede tijdzonedekking. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de engineering vindt plaats vanuit het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minhstad, met een hub aan Tras Street in Singapore.
 
@@ -196,9 +197,9 @@ LaunchStudio upgrade de kritieke cloudleveranciers naar tiers met contractuele S
 > *"Hun eerste concept had me bij één slechte maandagochtend failliet kunnen doen gaan. De uiteindelijke SLA was een afspraak die ik met vertrouwen kon nakomen, en de klant had er juist meer respect voor omdat ik de technische onderbouwing kon uitleggen."*
 > - **Erik de Boer, Oprichter, Roosterbaas (Groningen)**
 
-**Kosten & Doorlooptijd:** €4.100 (Launch & Grow-pakket: provider-upgrade, staging- en deploymentpijplijn, externe uptime-monitoring, statuspagina, hersteltest en technische SLA-onderbouwing) - afgerond in 11 werkdagen.
+**Kosten & Doorlooptijd:** €4.100 [Launch & Grow-pakket: provider-upgrade, staging- en deploymentpijplijn, externe uptime-monitoring, statuspagina, hersteltest en technische SLA-onderbouwing] - afgerond in 11 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Welke uptime moet een startend SaaS-bedrijf realistisch beloven?
 
@@ -224,6 +225,7 @@ Jazeker. Een openbare statuspagina en transparante servicenormen nemen bij zakel
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
