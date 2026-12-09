@@ -4,6 +4,25 @@
 
 ### Tháng 12
 
+#### Ngày 09
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 12 ảnh đại diện siêu thực chuẩn 16:9 (`1365x768` JPEG) - Cụm `december-2026` (Bài `1` - `12`)**:
+  - Áp dụng nghiêm ngặt quy tắc tương phản góc máy và bối cảnh giữa các ảnh liên tiếp (luân phiên đủ 6 archetype: kiến trúc studio rộng, cận cảnh tay & chất liệu tự nhiên, dạo bước sân gạch ngoài trời, góc cao từ gác lửng, qua vai cộng tác bên cửa kính, góc thấp hất lên trần gỗ, hành lang kính góc nhìn thứ nhất POV, phòng lounge gỗ sồi nhìn ra kênh, và đường dạo bờ kênh Leiden), tuyệt đối không phần cứng/USB/server rack, không công thức laptop trên bàn, và không chữ trên hình.
+  - 12 file ảnh đã lưu và nhúng đầy đủ EXIF GPS + Title + Description + Keywords trong `manifera/2026/december-2026/`:
+    - `1`: [`1-development-tools_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/1-development-tools_pic.jpg) (*Architectural Wide-Angle* - studio kênh Amsterdam, bảng kính luồng CI/CD thống nhất)
+    - `2`: [`2-it-companies-software-development_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/2-it-companies-software-development_pic.jpg) (*Candid Tactile Close-Up* - tay hai kiến trúc sư phân tách khối gỗ bounded contexts bên tách espresso)
+    - `3`: [`3-software-developer-stages_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/3-software-developer-stages_pic.jpg) (*Outdoor Architectural Courtyard Walk* - sân gạch kính Rotterdam, hai lãnh đạo kỹ thuật dạo bước trao đổi môi trường ephemeral)
+    - `4`: [`4-software-tools_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/4-software-tools_pic.jpg) (*High-Angle Mezzanine Overview* - góc cao 45 độ từ gác lửng gỗ sồi Utrecht xuống bảng ánh sáng kính mờ observability)
+    - `5`: [`5-developer-tooling_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/5-developer-tooling_pic.jpg) (*Over-the-Shoulder Window Collaboration* - góc qua vai tại studio công nghiệp Eindhoven bên bảng kính đôi đồng bộ môi trường cloud)
+    - `6`: [`6-software-services-managed-maintenance-black-hole_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/6-software-services-managed-maintenance-black-hole_pic.jpg) (*Low-Angle Upward Architectural Hall* - góc thấp hất lên giàn kèo gỗ sồi và giếng trời tại đại sảnh kỹ thuật Amsterdam)
+    - `7`: [`7-application-software_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/7-application-software_pic.jpg) (*First-Person POV Walking Corridor* - hành lang kính phân tầng The Hague hướng tới hai kiến trúc sư bảo mật service mesh)
+    - `8`: [`8-software-stack-hype-driven-recruitment-risk_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/8-software-stack-hype-driven-recruitment-risk_pic.jpg) (*Non-Desk Architectural Lounge* - phòng lounge ốp gỗ nhìn ra kênh Delft, hai giám đốc kỹ thuật trao đổi nền tảng công nghệ bền vững)
+    - `9`: [`9-ai-software-development_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/9-ai-software-development_pic.jpg) (*Candid Tactile Close-Up* - cận cảnh tay căn chỉnh 3 lớp kính quang học mờ phân tầng semantic caching trên bậu đá vôi)
+    - `10`: [`10-build-an-application_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/10-build-an-application_pic.jpg) (*Architectural Wide-Angle* - studio nhà kho cảng gạch-thép Rotterdam, 4 kiến trúc sư bên vách kính kiến trúc mở rộng)
+    - `11`: [`11-custom-software-development-companies-technical-debt-blackmail_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/11-custom-software-development-companies-technical-debt-blackmail_pic.jpg) (*Over-the-Shoulder Studio Pinboard* - góc qua vai CTO và kiến trúc sư tại Haarlem xem 4 bản sơ đồ C4 tối giản ghim trên bảng gỗ sồi)
+    - `12`: [`12-developer-experience_pic.jpg`](file:///Users/duyle/sickn33/manifera/2026/december-2026/12-developer-experience_pic.jpg) (*Non-Desk Outdoor Canal Walk* - hai kỹ sư Hà Lan dạo bước dọc bờ kênh gạch nắng sáng tại Leiden)
+  - **Ghi chú quota**: Tạm dừng tại Bài `13` (`13-offshore-app-development.md`) do công cụ tạo ảnh chạm giới hạn quota (`HTTP 429 RESOURCE_EXHAUSTED`, hồi lại sau ~119h52m). Còn lại 48 bài (`13` - `60`).
+
 #### Ngày 07
 
 - **Đăng tải hàng loạt 12 bài viết `november-2026` (Bài `30` - `41`) lên website Manifera (`www.manifera.com`) ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`) & Yoast SEO (`upload_to_wordpress.py`)**:
