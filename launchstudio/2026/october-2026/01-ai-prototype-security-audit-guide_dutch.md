@@ -1,5 +1,6 @@
 ---
 Titel: "10-Punten Beveiligingsaudit Checklist voor AI-Prototypes"
+Beschrijving: "Doorloop deze 10-punten beveiligingsaudit checklist voor AI-prototypes: API-sleutels, Supabase RLS, authenticatie, invoervalidatie, SSL en rate limiting."
 Trefwoorden: AI secure, AI security vulnerabilities, AI code tool, AI prototype, LaunchStudio, Manifera, Herre Roelevink
 Koperfase: Overweging
 Doelpersona: B (Technische Solo-Oprichter)
@@ -31,11 +32,11 @@ Doorloop elk van de onderstaande tien controlepunten nauwgezet vóórdat u uw pr
 
 ### 1. Scan op Blootgestelde API-Sleutels (API Key Exposure Scan)
 
-Doorzoek uw complete codebase minutieus op hardcoded API-sleutels, private tokens en databasegeheimen. Controleer zorgvuldig of alle `.env`-bestanden correct zijn opgenomen in uw `.gitignore`. Verifieer via een inspectie van uw gecompileerde client-side JavaScript-bundles dat er geen enkele geheime sleutel (zoals OpenAI API keys, Stripe secret keys of database master credentials) aan de browser van de bezoeker wordt geleverd.
+Doorzoek uw complete codebase minutieus op hardcoded API-sleutels, private tokens en databasegeheimen. Controleer zorgvuldig of alle `.env`-bestanden correct zijn opgenomen in uw `.gitignore`. Verifieer via een inspectie van uw gecompileerde client-side JavaScript-bundles dat er geen enkele geheime sleutel [zoals OpenAI API keys, Stripe secret keys of database master credentials] aan de browser van de bezoeker wordt geleverd.
 
 ### 2. Verificatie van Row Level Security (RLS) in Supabase
 
-Open uw Supabase- of PostgreSQL-dashboard en inspecteer handmatig elke afzonderlijke databasetabel. Row Level Security (RLS) moet expliciet ingeschakeld zijn (`ALTER TABLE ... ENABLE ROW LEVEL SECURITY;`). Daarnaast moet er per tabel minimaal één sluitende beleidsregel (policy) actief zijn die gegevenstoegang en mutaties strikt beperkt tot de specifiek geauthenticeerde gebruiker die eigenaar is van de desbetreffende rij (`auth.uid() = user_id`).
+Open uw Supabase- of PostgreSQL-dashboard en inspecteer handmatig elke afzonderlijke databasetabel. Row Level Security (RLS) moet expliciet ingeschakeld zijn via `ENABLE ROW LEVEL SECURITY`. Daarnaast moet er per tabel minimaal één sluitende beleidsregel (policy) actief zijn die gegevenstoegang en mutaties strikt beperkt tot de specifiek geauthenticeerde gebruiker die eigenaar is van de desbetreffende rij via `auth.uid() = user_id`.
 
 ### 3. Volledige Audit van het Authenticatieproces (Authentication Flow Audit)
 
@@ -59,7 +60,7 @@ Wanneer u gebruikmaakt van Stripe of Mollie, verifieer dan grondig dat uw betaal
 
 ### 8. Beveiliging en Isolatie van Bestandsuploads (File Upload Security)
 
-Als uw applicatie gebruikers toestaat bestanden te uploaden (zoals profielfoto's, PDF-documenten of spreadsheets), verifieer dan dat de mime-type en bestandsgrootte-validatie strikt aan de serverzijde wordt afgedwongen. Zorg ervoor dat geüploade bestanden worden opgeslagen in een afgeschermde private storage bucket met gegenereerde tijdelijke URLs (signed URLs), en dat bestanden niet standaard publiekelijk doorzoekbaar zijn.
+Als uw applicatie gebruikers toestaat bestanden te uploaden [zoals profielfoto's, PDF-documenten of spreadsheets], verifieer dan dat de mime-type en bestandsgrootte-validatie strikt aan de serverzijde wordt afgedwongen. Zorg ervoor dat geüploade bestanden worden opgeslagen in een afgeschermde private storage bucket met gegenereerde tijdelijke URLs (signed URLs), en dat bestanden niet standaard publiekelijk doorzoekbaar zijn.
 
 ### 9. API Rate Limiting en Bescherming tegen Misbruik (Rate Limiting)
 
@@ -75,14 +76,14 @@ Voer direct `npm audit`, `yarn audit` of `snyk test` uit over uw complete codeba
 
 Het overgrote deel van de met AI gegenereerde prototypes faalt bij een eerste inspectie op 6 of meer punten van deze checklist. Dat betekent geenszins dat uw idee waardeloos is of dat u uw complete softwareproject vanaf nul opnieuw moet opbouwen. Het betekent simpelweg dat u gerichte, specialistische **last-mile production engineering** nodig heeft om de software productierijp te maken.
 
-[LaunchStudio](https://launchstudio.eu/nl/) is exact in dit specialistische werkveld gespecialiseerd. Wij nemen uw met AI gebouwde prototype zoals het is over - we blijven volledig van uw bestaande frontend af en gaan uw UI niet onnodig herontwerpen. We repareren uitsluitend wat strikt noodzakelijk is: het dichten van beveiligingslekken, het configureren van waterdichte authenticatie, het implementeren van veilige betalingsgateways en het opzetten van een robuuste productie-deployment.
+[LaunchStudio](https://launchstudio.eu/) is exact in dit specialistische werkveld gespecialiseerd. Wij nemen uw met AI gebouwde prototype zoals het is over - we blijven volledig van uw bestaande frontend af en gaan uw UI niet onnodig herontwerpen. We repareren uitsluitend wat strikt noodzakelijk is: het dichten van beveiligingslekken, het configureren van waterdichte authenticatie, het implementeren van veilige betalingsgateways en het opzetten van een robuuste productie-deployment.
 
-Achter LaunchStudio staat [Manifera](https://www.manifera.com/), een internationaal softwareontwikkelingsbedrijf met ruim 11 jaar ervaring, opgericht in **2014** door **Herre Roelevink**. Met een Europees hoofdkantoor aan de **Herengracht 420 in Amsterdam**, een regionale hub aan 100 Tras Street in **Singapore** en geavanceerde ontwikkelingscentra in **Ho Chi Minhstad, Vietnam** (Floor 11, Block C, 10 Pho Quang Street), hebben onze 120+ engineers meer dan 160 complexe enterprise-projecten opgeleverd voor toonaangevende opdrachtgevers zoals Vodafone, TNO en CFLW. Diezelfde enterprise-expertise zetten we nu in om uw AI-prototype veilig, schaalbaar en succesvol te lanceren.
+Achter LaunchStudio staat [Manifera](https://www.manifera.com/), een internationaal softwareontwikkelingsbedrijf met ruim 11 jaar ervaring, opgericht in **2014** door **Herre Roelevink**. Met een Europees hoofdkantoor aan de **Herengracht 420 in Amsterdam**, een regionale hub aan 100 Tras Street in **Singapore** en geavanceerde ontwikkelingscentra in **Ho Chi Minhstad, Vietnam** [Floor 11, Block C, 10 Pho Quang Street], hebben onze 120+ engineers meer dan 160 complexe enterprise-projecten opgeleverd voor toonaangevende opdrachtgevers zoals Vodafone, TNO en CFLW. Diezelfde enterprise-expertise zetten we nu in om uw AI-prototype veilig, schaalbaar en succesvol te lanceren.
 
 ## Belangrijkste Inzichten
 
 - AI-codetools genereren broncode die geoptimaliseerd is voor snelle visuele demo's, niet voor enterprise-beveiliging en productiestabiliteit.
-- 45% van de AI-gegenereerde code bevat direct exploiteerbare beveiligingslekken - en de drie meest voorkomende kwetsbaarheden (blootgestelde API-sleutels, ontbrekende RLS-policies, ontbrekende invoervalidatie) komen in vrijwel elk prototype voor.
+- 45% van de AI-gegenereerde code bevat direct exploiteerbare beveiligingslekken - en de drie meest voorkomende kwetsbaarheden [blootgestelde API-sleutels, ontbrekende RLS-policies, ontbrekende invoervalidatie] komen in vrijwel elk prototype voor.
 - De 10-punten checklist in dit artikel biedt u een concrete, objectieve pass/fail audit die u direct kunt uitvoeren op uw eigen codebase.
 - Falen op de checklist vereist geen dure en tijdrovende herbouw; LaunchStudio repareert uitsluitend de beveiligingsgaten met behoud van uw frontend.
 - Met professionele hardening lanceert u uw software binnen 3 tot 7 werkdagen veilig voor echte betalende klanten.
@@ -105,7 +106,7 @@ Vervolgens ontdekte een alerte HR-medewerker van een van de pilotbedrijven dat h
 
 ---
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Waarom produceren AI-codegeneratoren standaard onveilige code?
 
@@ -131,6 +132,7 @@ Geen enkele beveiligingsaudit kan absolute, 100% veiligheid garanderen - dat gel
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",
