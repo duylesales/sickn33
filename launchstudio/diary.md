@@ -3,6 +3,25 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 09
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 01 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide.md)
+  - **Bài viết NL**: [`launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide_dutch.md)
+  - **Tiêu đề EN**: *10-Point AI Secure Prototype Audit Checklist*
+  - **Tiêu đề NL**: *10-Punten Beveiligingsaudit Checklist voor AI-Prototypes*
+  - **Slug Full Title EN / NL**: `10-point-ai-secure-prototype-audit-checklist` / `10-punten-beveiligingsaudit-checklist-voor-ai-prototypes`
+  - **Yoast SEO Focus Keyphrase**: EN: `AI secure` / NL: `AI secure` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `01-ai-prototype-security-audit-guide_pic.png` và tải lên thư viện media (Attachment ID: `2710`).
+    - **Đăng tải bản EN (Post ID: 2711)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2710`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2712)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2710`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` vào cột `Posted` và `Posted - Dutch` cho Bài 01 (October 2026) trong [`launchstudio/content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/10-point-ai-secure-prototype-audit-checklist/](https://launchstudio.eu/en/10-point-ai-secure-prototype-audit-checklist/) (Post ID: `2711`)
+    - NL: [https://launchstudio.eu/10-punten-beveiligingsaudit-checklist-voor-ai-prototypes/](https://launchstudio.eu/10-punten-beveiligingsaudit-checklist-voor-ai-prototypes/) (Post ID: `2712`)
+
 #### Ngày 08
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 43 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
