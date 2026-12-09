@@ -1,5 +1,6 @@
 ---
 Titel: "Supabase Connection Pooling en Limieten Uitgelegd"
+Beschrijving: "Los 'too many connections' in Supabase op: Data API, Supavisor transaction vs session mode, compute-limieten, Prisma/Drizzle pools en timeouts."
 Trefwoorden: supabase connection pooling, supavisor transaction mode, too many connections supabase, prisma supabase pooler, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Supabase Connection Pooling en Limieten Uitgelegd",
   "description": "Foutmeldingen zoals 'too many connections' of 'remaining connection slots are reserved' duiken vaak op zodra een door AI gebouwde app groeit, vooral bij serverless functies en ORM's. Deze gids legt uit hoe PostgreSQL-verbindingen werken in Supabase, het verschil tussen de Data API, directe verbindingen en de Supavisor-pooler, transactie- en sessiemodi, en veilige configuraties.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-31",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/supabase-connection-pooling-and-limits-explained" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/supabase-connection-pooling-en-limieten-uitgelegd/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Verbinden met uw database", "url": "https://supabase.com/docs/guides/database/connecting-to-postgres" },
     { "@type": "CreativeWork", "name": "Supabase: Verbindingsbeheer", "url": "https://supabase.com/docs/guides/database/connection-management" },
@@ -63,7 +64,7 @@ Supabase levert een geavanceerde connection pooler genaamd **Supavisor**. In pla
 
 Supavisor ondersteunt twee specifieke gebruiksmodi:
 
-**1. Transaction Mode (Transactiemodus).** Een databaseverbinding wordt uitsluitend aan een client toegewezen voor de exacte duur van een database-transactie of query, en keert direct daarna terug naar de centrale pool. Hierdoor kunnen duizenden gelijktijdige serverloze functies probleemloos een pool van slechts twintig fysieke databaseverbindingen delen. Dit is de enige juiste modus voor serverless architecturen. De concessie: functionaliteiten die afhankelijk zijn van een permanente sessie (zoals session-level parameters, `LISTEN/NOTIFY` of sessie-gebonden prepared statements) functioneren in deze modus niet betrouwbaar.
+**1. Transaction Mode (Transactiemodus).** Een databaseverbinding wordt uitsluitend aan een client toegewezen voor de exacte duur van een database-transactie of query, en keert direct daarna terug naar de centrale pool. Hierdoor kunnen duizenden gelijktijdige serverloze functies probleemloos een pool van slechts twintig fysieke databaseverbindingen delen. Dit is de enige juiste modus voor serverless architecturen. De concessie: functionaliteiten die afhankelijk zijn van een permanente sessie [zoals session-level parameters, `LISTEN/NOTIFY` of sessie-gebonden prepared statements] functioneren in deze modus niet betrouwbaar.
 
 **2. Session Mode (Sessiemodus).** Een databaseverbinding blijft gekoppeld aan de client zolang diens sessie openstaat. Dit gedraagt zich functioneel identiek aan een directe verbinding, maar loopt netjes via de pooler. Deze modus is bedoeld voor permanente achtergrondservers die zelf al een kleine interne pool beheren, en voor het uitvoeren van databasemigraties.
 
@@ -155,7 +156,7 @@ Voorkom dat u pas door boze klanten wordt geattendeerd op verbindingsproblemen d
 
 LaunchStudio saneert en optimaliseert databasetoegang voor door AI gebouwde applicaties: het inventariseren van alle actieve databaseverbindingen, het migreren van serverloze functies naar de juiste Supavisor transaction pooler, het nauwkeurig instellen van Prisma en Drizzle, het afstemmen van poolgroottes voor achtergrondworkers, het scheiden van migratiekanalen, het configureren van statement timeouts en het inrichten van continue monitoring met scherpe drempelwaarden.
 
-Het **Launch Ready**-pakket (€800 - €3.500) omvat het optimaliseren van uw databaseverbindingen als integraal onderdeel van de productielancering; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, continue monitoring en prioritaire ondersteuning. Gebruik onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een heldere kostenindicatie. Lees voor gerelateerde databasethema's ook onze gids over [Prisma of Drizzle in een door AI geschreven Next.js-app](https://launchstudio.eu/nl/blog/prisma-or-drizzle-in-an-ai-written-nextjs-app).
+Het **Launch Ready**-pakket (€800 - €3.500) omvat het optimaliseren van uw databaseverbindingen als integraal onderdeel van de productielancering; **Launch & Grow** (€2.500 - €7.500 plus €49 per maand) vult dit aan met beheerde hosting, continue monitoring en prioritaire ondersteuning. Gebruik onze [prijscalculator](https://launchstudio.eu/#calculator) voor een heldere kostenindicatie. Lees voor gerelateerde databasethema's ook onze gids over [Prisma of Drizzle in een door AI geschreven Next.js-app](https://launchstudio.eu/prisma-of-drizzle-in-een-door-ai-geschreven-nextjs-app/).
 
 LaunchStudio wordt ondersteund door Manifera, een softwareontwikkelingsbedrijf met 11+ jaar ervaring, 160+ succesvolle projecten en 120+ software engineers met diepgaande operationele PostgreSQL-expertise. Oprichters ontmoeten ons team aan de Herengracht 420 in Amsterdam; de engineering vindt plaats in het ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh City, ondersteund door onze hub aan Tras Street in Singapore.
 
@@ -174,9 +175,9 @@ LaunchStudio migreerde de Next.js-applicatie naar de Supavisor transaction mode 
 > *"Ik dacht dat ik een grotere en duurdere database nodig had. Wat ik echt nodig had, was code die ophield met het openen van een nieuwe voordeur telkens als er iemand aanbelde."*
 > - **Mila Pauwels, Oprichter, Urenregistratie Pro (Rotterdam)**
 
-**Kosten & Doorlooptijd:** €2.600 (Launch Ready-pakket: pooler-inrichting, Drizzle- en worker-optimalisatie, transactieherstructurering, read-only BI-rol en continue verbindingsmonitoring) - afgerond in 7 werkdagen.
+**Kosten & Doorlooptijd:** €2.600 [Launch Ready-pakket: pooler-inrichting, Drizzle- en worker-optimalisatie, transactieherstructurering, read-only BI-rol en continue verbindingsmonitoring] - afgerond in 7 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Waarom toont mijn Supabase-applicatie de melding "too many connections"?
 
@@ -188,7 +189,7 @@ Gebruik transaction mode voor serverless functies (zoals op Vercel of Netlify) e
 
 ### Heeft de officiële Supabase JavaScript-client ook connection pooling nodig?
 
-Niet op dezelfde manier. De Supabase JS-client communiceert over HTTP met de PostgREST Data API, waarbij Supabase de onderliggende databaseverbindingen zelfstandig en efficiënt beheert. Pooling via Supavisor is specifiek vereist zodra uw code rechtstreeks verbinding maakt via een PostgreSQL-connectiestring, zoals bij het gebruik van ORM's (Prisma, Drizzle) of backend-workers.
+Niet op dezelfde manier. De Supabase JS-client communiceert over HTTP met de PostgREST Data API, waarbij Supabase de onderliggende databaseverbindingen zelfstandig en efficiënt beheert. Pooling via Supavisor is specifiek vereist zodra uw code rechtstreeks verbinding maakt via een PostgreSQL-connectiestring, zoals bij het gebruik van ORM's [Prisma, Drizzle] of backend-workers.
 
 ### Hoe ondersteunt de ervaring van Manifera bij het oplossen van databaseverbindingsproblemen?
 
@@ -202,6 +203,7 @@ Jazeker, indirect heeft dit grote impact. Verbindingsfouten leiden tot trage res
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",

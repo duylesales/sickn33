@@ -1,5 +1,6 @@
 ---
 Title: "Supabase Connection Pooling and Limits Explained"
+Description: "Fix 'too many connections' in Supabase: understand Data API, Supavisor transaction vs session mode, compute limits, Prisma/Drizzle pools and timeouts."
 Keywords: supabase connection pooling, supavisor transaction mode, too many connections supabase, prisma supabase pooler, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-31",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/supabase-connection-pooling-and-limits-explained" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/supabase-connection-pooling-and-limits-explained/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Connect to your database", "url": "https://supabase.com/docs/guides/database/connecting-to-postgres" },
     { "@type": "CreativeWork", "name": "Supabase: Connection management", "url": "https://supabase.com/docs/guides/database/connection-management" },
@@ -157,7 +158,7 @@ Alert when connections exceed a safe threshold, for example 70% to 80% of the li
 
 LaunchStudio reviews database connectivity in AI-built apps: identifying every component that connects to Postgres, switching serverless code to the right pooler mode, configuring ORMs correctly, sizing pools for servers and workers, separating migration connections, setting statement timeouts and adding connection monitoring and alerts. Where needed, we also advise on compute sizing.
 
-The **Launch Ready** package (€800-€3,500) covers connection configuration as part of a production launch; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For ORM-specific issues, see our guide on [Prisma or Drizzle in an AI-written Next.js app](https://launchstudio.eu/en/blog/prisma-or-drizzle-in-an-ai-written-nextjs-app).
+The **Launch Ready** package [€800 - €3,500] covers connection configuration as part of a production launch; **Launch & Grow** [€2,500 - €7,500 plus €49 per month] adds managed hosting, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate. For ORM-specific issues, see our guide on [Prisma or Drizzle in an AI-written Next.js app](https://launchstudio.eu/en/prisma-or-drizzle-in-an-ai-written-nextjs-app/).
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers, with extensive PostgreSQL operations experience on enterprise systems. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -176,9 +177,9 @@ LaunchStudio moved the Next.js app to the Supavisor transaction mode connection 
 > *"I thought I needed a bigger database. I needed my code to stop opening a new door every time someone knocked."*
 > - **Mila Pauwels, Founder, Urenregistratie Pro (Rotterdam)**
 
-**Cost & Timeline:** €2,600 (Launch Ready package: pooler configuration, ORM and worker fixes, transaction restructuring, read-only BI role and connection monitoring) - completed in 7 business days.
+**Cost & Timeline:** €2,600 [Launch Ready package: pooler configuration, ORM and worker fixes, transaction restructuring, read-only BI role and connection monitoring] - completed in 7 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Why does my Supabase app show "too many connections"?
 
