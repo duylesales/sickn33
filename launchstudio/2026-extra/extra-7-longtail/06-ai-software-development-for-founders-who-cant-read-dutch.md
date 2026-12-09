@@ -1,5 +1,6 @@
 ---
 Titel: "AI-softwareontwikkeling voor oprichters die de code van hun eigen tool niet kunnen lezen"
+Beschrijving: "Eerlijke kostenopbouw voor niet-technische oprichters van AI-apps: vergelijk niets doen, freelancers, traditionele bureaus en vaste productiespecialisten."
 Trefwoorden: ai software development, develop ai software, ai saas, software ai, ai software developers
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-technisch)
@@ -13,10 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-technisch)
   "@type": "Article",
   "headline": "AI-softwareontwikkeling voor oprichters die de code van hun eigen tool niet kunnen lezen",
   "description": "AI-softwareontwikkeling stelt niet-technische oprichters in staat om te bouwen zonder code te schrijven, maar het betekent ook blind begroten. Dit is een echte kostenopbouw voor wat er daarna komt.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-13",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/ai-software-development-for-founders-who-cant-read" }
+  "inLanguage": "nl-NL",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/ai-softwareontwikkeling-voor-oprichters-die-de-code-van-hun-eigen-tool-niet-kunnen-lezen/" }
 }
 </script>
 
@@ -46,11 +48,11 @@ Een traditioneel softwarebureau zal doorgaans aanzienlijke delen van uw product 
 
 ## Optie 4: een vast-omvangelijke productiespecialist
 
-Hier past LaunchStudio, en de prijsstelling werkt anders omdat de scope anders is: in plaats van herbouwen is het werk specifiek de productielaag onder uw bestaande frontend - beveiliging, database, betalingen, hosting - geoffreerd als een vast getal na een korte technische beoordeling. Oprichters die het [Launch Ready-pakket](https://launchstudio.eu/nl/#packages) gebruiken, betalen doorgaans tussen € 800 en € 3.500, geleverd in één tot drie weken, omdat het werk nauw afgebakend is tot wat daadwerkelijk ontbreekt in plaats van geprijsd alsof er nog niets bestond. LaunchStudio draait op Manifera's engineeringruggengraat - meer dan 11 jaar productiesoftware-ervaring, geen weekendhobbyproject - wat de kwaliteit hoog houdt terwijl de prijs een fractie blijft van bureautarieven. U kunt uw eigen cijfers doorrekenen via de [prijscalculator](https://launchstudio.eu/nl/#calculator) voordat u met iemand praat, en het bredere engineeringtrackrecord erachter bekijken op [Manifera's pagina voor maatwerksoftwareontwikkeling](https://www.manifera.com/services/custom-software-development/).
+Hier past LaunchStudio, en de prijsstelling werkt anders omdat de scope anders is: in plaats van herbouwen is het werk specifiek de productielaag onder uw bestaande frontend - beveiliging, database, betalingen, hosting - geoffreerd als een vast getal na een korte technische beoordeling. Oprichters die het [Launch Ready-pakket](https://launchstudio.eu/#packages) gebruiken, betalen doorgaans tussen € 800 en € 3.500, geleverd in één tot drie weken, omdat het werk nauw afgebakend is tot wat daadwerkelijk ontbreekt in plaats van geprijsd alsof er nog niets bestond. LaunchStudio draait op Manifera's engineeringruggengraat - meer dan 11 jaar productiesoftware-ervaring, geen weekendhobbyproject - wat de kwaliteit hoog houdt terwijl de prijs een fractie blijft van bureautarieven. U kunt uw eigen cijfers doorrekenen via de [prijscalculator](https://launchstudio.eu/#calculator) voordat u met iemand praat, en het bredere engineeringtrackrecord erachter bekijken op [Manifera's pagina voor maatwerksoftwareontwikkeling](https://www.manifera.com/services/custom-software-development/).
 
 ## Wat uw specifieke getal daadwerkelijk bepaalt
 
-Binnen de range van € 800–€ 7.500 hangt uw specifieke getal af van een paar concrete factoren, en die kennen helpt u elke offerte die u ontvangt te toetsen. Wat u bouwt, doet het meest ter zake - een eenvoudige website-achtige tool kost minder om te verharden dan een volledig SaaS-platform met meerdere gebruikersrollen en een database vol echte klantgegevens. Wat u al heeft, doet er ook toe: een werkend prototype kost minder om af te maken dan een alleen-ontwerp-mockup of een idee waar nog niets van gebouwd is, aangezien meer van de basis al aanwezig is. En wat u specifiek nodig heeft, bepaalt de rest - het toevoegen van betalingsverwerking, gebruikersaccounts, beveiligingsverharding en hosting voegt elk een gedefinieerd bedrag aan het totaal toe, in plaats van weggestopt te worden in een vaag "dat hangt ervan af"-antwoord.
+Binnen de range van € 800 - € 7.500 hangt uw specifieke getal af van een paar concrete factoren, en die kennen helpt u elke offerte die u ontvangt te toetsen. Wat u bouwt, doet het meest ter zake - een eenvoudige website-achtige tool kost minder om te verharden dan een volledig SaaS-platform met meerdere gebruikersrollen en een database vol echte klantgegevens. Wat u al heeft, doet er ook toe: een werkend prototype kost minder om af te maken dan een alleen-ontwerp-mockup of een idee waar nog niets van gebouwd is, aangezien meer van de basis al aanwezig is. En wat u specifiek nodig heeft, bepaalt de rest - het toevoegen van betalingsverwerking, gebruikersaccounts, beveiligingsverharding en hosting voegt elk een gedefinieerd bedrag aan het totaal toe, in plaats van weggestopt te worden in een vaag "dat hangt ervan af"-antwoord.
 
 Dit is de moeite waard om specifiek te weten, omdat het betekent dat een legitieme offerte zichzelf in deze termen zou moeten kunnen uitleggen. Als een offerte u niet kan vertellen welke van deze factoren het getal bepaalt - wat u bouwt, wat u al heeft en wat u specifiek nodig heeft toegevoegd - is dat een teken dat de afbakening niet zorgvuldig gedaan is, ongeacht of het getal zelf redelijk klinkt.
 
@@ -73,9 +75,9 @@ Bram kreeg een tweede mening van LaunchStudio voordat hij zich vastlegde. Een ko
 > "Ik tekende bijna een contract van € 18.000 om een probleem op te lossen dat uiteindelijk een fractie daarvan kostte, omdat niemand daadwerkelijk goed genoeg gekeken had om het verschil te zien tussen 'kapot' en 'onbekend'."
 > - **Bram Hendriks, oprichter, MealMatch (Den Haag)**
 
-**Kosten en tijdlijn:** € 2.650 (databasebeveiliging, abonnementsbetalingsintegratie en productiehosting) - voltooid in 10 werkdagen.
+**Kosten en tijdlijn:** € 2.650 [databasebeveiliging, abonnementsbetalingsintegratie en productiehosting] - voltooid in 10 werkdagen.
 
-## Veelgestelde vragen
+## FAQs
 
 ### Waarom variëren freelance-offertes voor door AI gebouwde apps zo sterk?
 
@@ -101,6 +103,7 @@ Dat risico daalt aanzienlijk wanneer het beoordelende team zich specifiek specia
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     { "@type": "Question", "name": "Waarom variëren freelance-offertes voor door AI gebouwde apps zo sterk?", "acceptedAnswer": { "@type": "Answer", "text": "Freelancers die onbekend zijn met door AI gegenereerde code gaan er vaak van uit dat er meer herbouwd moet worden dan daadwerkelijk het geval is, wat zowel de prijs als de tijdlijn opblaast." } },
     { "@type": "Question", "name": "Is het goedkoper om mijn app door een traditioneel bureau te laten herbouwen in plaats van te repareren?", "acceptedAnswer": { "@type": "Answer", "text": "Bijna nooit, als de frontend al werkt. Bureaus prijzen doorgaans rond een volledige herbouw, wat onnodig is voor een ontbrekende productielaag." } },
