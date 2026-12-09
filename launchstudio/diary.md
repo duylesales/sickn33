@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 03 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences.md)
+  - **Bài viết NL**: [`launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences_dutch.md)
+  - **Tiêu đề EN**: *Transitioning AI To Code Projects into Production*
+  - **Tiêu đề NL**: *AI-Code versus Productiecode: De 7 Cruciale Verschillen bij het Bouwen van SaaS*
+  - **Slug Full Title EN / NL**: `transitioning-ai-to-code-projects-into-production` / `ai-code-versus-productiecode-de-7-cruciale-verschillen-bij-het-bouwen-van-saas`
+  - **Yoast SEO Focus Keyphrase**: EN: `AI To Code` / NL: `AI To Code` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `03-ai-code-vs-production-code-key-differences_pic.png` và tải lên thư viện media (Attachment ID: `2720`).
+    - **Đăng tải bản EN (Post ID: 2721)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2720`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2722)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2720`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` vào cột `Posted` và `Posted - Dutch` cho Bài 03 (October 2026) trong [`launchstudio/content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/transitioning-ai-to-code-projects-into-production/](https://launchstudio.eu/en/transitioning-ai-to-code-projects-into-production/) (Post ID: `2721`)
+    - NL: [https://launchstudio.eu/ai-code-versus-productiecode-de-7-cruciale-verschillen-bij-het-bouwen-van-saas/](https://launchstudio.eu/ai-code-versus-productiecode-de-7-cruciale-verschillen-bij-het-bouwen-van-saas/) (Post ID: `2722`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 02 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app.md)
   - **Bài viết NL**: [`launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app_dutch.md)
