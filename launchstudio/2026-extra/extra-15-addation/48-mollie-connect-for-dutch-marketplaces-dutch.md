@@ -1,5 +1,6 @@
 ---
 Titel: "Mollie Connect voor Nederlandse Marktplaatsen"
+Beschrijving: "Bouw Mollie Connect voor Nederlandse marktplaatsen: OAuth-koppelingen, onboarding, application fees, iDEAL & SEPA-mandaten, webhooks en Stripe Connect."
 Trefwoorden: mollie connect marketplace, mollie platform payments, mollie application fee, split payments ideal marketplace, LaunchStudio, Manifera
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -13,11 +14,11 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@type": "Article",
   "headline": "Mollie Connect voor Nederlandse Marktplaatsen",
   "description": "Mollie is dé standaard betaalprovider voor talloze Nederlandse ondernemingen. Mollie Connect stelt platforms in staat betalingen te verwerken voor aangesloten handelaren en automatisch commissie in te houden. Deze gids legt uit hoe Mollie Connect werkt voor met AI gebouwde marktplaatsen: OAuth-koppelingen, onboarding, application fees, split payments, iDEAL en SEPA-incasso, terugbetalingen, webhooks en een vergelijking met Stripe Connect.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-06-04",
   "inLanguage": "nl-NL",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/mollie-connect-for-dutch-marketplaces" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/mollie-connect-voor-nederlandse-marktplaatsen/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Mollie Connect documentation", "url": "https://docs.mollie.com/docs/connect-platforms" },
     { "@type": "CreativeWork", "name": "Mollie: Application fees", "url": "https://docs.mollie.com/docs/application-fees" },
@@ -50,7 +51,7 @@ Mollie Connect is de ideale oplossing wanneer:
 - **Handelaren fungeren als de officiële verkoper (merchant of record),** waarbij zij het geld rechtstreeks op hun eigen Mollie-rekening ontvangen en uw platform uitsluitend optreedt als facilitator.
 - **U de voorkeur geeft aan een Europese betalingspartner** met Nederlandstalige klantenservice en documentatie.
 
-Richt uw platform zich op een internationaal publiek met complexe winkelmandjes over tientallen landen of zoekt u een volledig onzichtbare white-label onboarding? Vergelijk dan uw wensen met Stripe Connect, zoals besproken in onze gids over [Stripe Connect voor marktplaatsen gebouwd met AI](https://launchstudio.eu/nl/blog/stripe-connect-for-marketplaces-built-with-ai).
+Richt uw platform zich op een internationaal publiek met complexe winkelmandjes over tientallen landen of zoekt u een volledig onzichtbare white-label onboarding? Vergelijk dan uw wensen met Stripe Connect, zoals besproken in onze gids over [Stripe Connect voor marktplaatsen gebouwd met AI](https://launchstudio.eu/stripe-connect-voor-marktplaatsen-gebouwd-met-ai/).
 
 ## Hoe Mollie Connect Werkt
 
@@ -72,7 +73,7 @@ De standaard transactiestroom:
 
 Voordat een handelaar uitbetalingen kan ontvangen, verplicht toezichthouder DNB (De Nederlandsche Bank) Mollie om de bedrijfsgegevens, het KvK-uittreksel, de UBO's en de bankrekening (IBAN) te verifiëren. Voor uw platform betekent dit:
 
-- **Transparante uitleg:** leg duidelijk uit waarom een Mollie-koppeling verplicht is en welke documenten klaargelegd moeten worden (KvK-nummer, legitimatiebewijs, zakelijke IBAN).
+- **Transparante uitleg:** leg duidelijk uit waarom een Mollie-koppeling verplicht is en welke documenten klaargelegd moeten worden [KvK-nummer, legitimatiebewijs, zakelijke IBAN].
 - **Inzichtelijke statusweergave:** toon handelaren direct in hun dashboard of hun Mollie-koppeling actief is of dat er nog actiepunten openstaan.
 - **Functionele restricties:** blokkeer actieve checkoutknoppen totdat de handelaar zijn onboarding volledig heeft voltooid.
 - **Ontkoppelingen opvangen:** handelaren kunnen een OAuth-machtiging te allen tijde intrekken; uw platform moet dit registreren en verdere betalingen direct pauzeren.
@@ -81,9 +82,9 @@ Sla OAuth-tokens altijd zwaar versleuteld op op de server en vernieuw verlopen a
 
 ## Application Fees en Periodieke Betalingen
 
-**Application fees** vormen het eenvoudigste businessmodel voor platforms. Bij het aanmaken van een betaling geeft uw backend de gewenste vergoeding mee (`applicationFee`). Mollie houdt dit bedrag automatisch in en crediteert uw zakelijke rekening. Gangbare modellen zijn een vast bedrag per bestelling (bijvoorbeeld €1,00), een percentage (zoals 5%) of een combinatie. Bereken dit bedrag altijd serverside.
+**Application fees** vormen het eenvoudigste businessmodel voor platforms. Bij het aanmaken van een betaling geeft uw backend de gewenste vergoeding mee (`applicationFee`). Mollie houdt dit bedrag automatisch in en crediteert uw zakelijke rekening. Gangbare modellen zijn een vast bedrag per bestelling [bijvoorbeeld €1,00], een percentage (zoals 5%) of een combinatie. Bereken dit bedrag altijd serverside.
 
-Voor doorlopende abonnementen of verenigingscontributies ondersteunt Mollie **terugkerende SEPA-incasso's via mandaten**. Hierbij verricht de klant een eerste verificatiebetaling via iDEAL of creditcard, waarna uw applicatie periodieke incasso's kan uitvoeren. Onze handleiding over [terugkerende iDEAL-betalingen met SEPA-incasso](https://launchstudio.eu/nl/blog/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie) biedt een diepgaande technische toelichting.
+Voor doorlopende abonnementen of verenigingscontributies ondersteunt Mollie **terugkerende SEPA-incasso's via mandaten**. Hierbij verricht de klant een eerste verificatiebetaling via iDEAL of creditcard, waarna uw applicatie periodieke incasso's kan uitvoeren. Onze handleiding over [terugkerende iDEAL-betalingen met SEPA-incasso](https://launchstudio.eu/terugkerende-ideal-betalingen-voor-saas-sepa-incasso-met-mollie/) biedt een diepgaande technische toelichting.
 
 Vergeet niet de btw-aspecten: over uw platformcommissie factureert u doorgaans btw aan de aangesloten handelaar. Stem dit vooraf af met uw fiscalist.
 
@@ -121,7 +122,7 @@ Het webhook-mechanisme van Mollie verschilt wezenlijk van systemen zoals Stripe.
 
 LaunchStudio realiseert complete en betrouwbare Mollie Connect-koppelingen voor met AI gebouwde platforms: we bouwen veilige OAuth-autorisaties met versleutelde tokenopslag, ontwikkelen overzichtelijke onboarding-dashboards voor aangesloten handelaren, implementeren server-side betalingscreatie met application fees, richten waterdichte webhook-handlers in die statussen via de Mollie API valideren en configureren SEPA-machtigingen en automatische reconciliatie.
 
-Dergelijke platformimplementaties worden doorgaans uitgevoerd binnen het **Launch & Grow**-pakket (€2.500 - €7.500 plus €49 per maand), inclusief betrouwbare cloudhosting, geautomatiseerde back-ups en proactief onderhoud. Gebruik onze [prijscalculator](https://launchstudio.eu/nl/#calculator) voor een helder overzicht.
+Dergelijke platformimplementaties worden doorgaans uitgevoerd binnen het **Launch & Grow**-pakket (€2.500 - €7.500 plus €49 per maand), inclusief betrouwbare cloudhosting, geautomatiseerde back-ups en proactief onderhoud. Gebruik onze [prijscalculator](https://launchstudio.eu/#calculator) voor een helder overzicht.
 
 LaunchStudio is een initiatief van Manifera, een ervaren softwareontwikkelingsbedrijf met 11+ jaar ervaring, 160+ succesvolle projecten en 120+ software engineers. Oprichters ontmoeten ons aan de Herengracht 420 in Amsterdam; de engineering wordt uitgevoerd vanuit ons ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh City, ondersteund door onze hub aan Tras Street in Singapore.
 
@@ -140,9 +141,9 @@ LaunchStudio vernieuwde de betaalarchitectuur met Mollie Connect. Elke verenigin
 > *"De clubs vertrouwden mij hun geld toe, en dat was precies het gevaar. Nu beheert Mollie de geldstromen volgens de wet en kan ik me volledig richten op de groei van het platform."*
 > - **Kees Verbruggen, Oprichter, Clubkas (Eindhoven)**
 
-**Kosten & Doorlooptijd:** €6.200 (Launch & Grow-pakket: Mollie Connect OAuth, application fees, SEPA-mandaten, webhookafhandeling, terugbetalingen, reconciliatie en beveiligingsfixes) - afgerond in 15 werkdagen.
+**Kosten & Doorlooptijd:** €6.200 [Launch & Grow-pakket: Mollie Connect OAuth, application fees, SEPA-mandaten, webhookafhandeling, terugbetalingen, reconciliatie en beveiligingsfixes] - afgerond in 15 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat is Mollie Connect precies?
 
@@ -168,6 +169,7 @@ Absoluut. Mollie is een gevestigde en betrouwbare naam binnen het Nederlandse mk
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     {
       "@type": "Question",

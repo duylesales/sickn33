@@ -1,5 +1,6 @@
 ---
 Title: "Mollie Connect for Dutch Marketplaces"
+Description: "Implement Mollie Connect for Dutch marketplaces: OAuth merchant onboarding, application fees, iDEAL & SEPA mandates, Mollie webhooks and Stripe Connect."
 Keywords: mollie connect marketplace, mollie platform payments, mollie application fee, split payments ideal marketplace, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -17,7 +18,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-06-04",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/mollie-connect-for-dutch-marketplaces" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/mollie-connect-for-dutch-marketplaces/" },
   "citation": [
     { "@type": "CreativeWork", "name": "Mollie Connect documentation", "url": "https://docs.mollie.com/docs/connect-platforms" },
     { "@type": "CreativeWork", "name": "Mollie: Application fees", "url": "https://docs.mollie.com/docs/application-fees" },
@@ -50,7 +51,7 @@ Mollie Connect is a strong fit when:
 - **Merchants are the seller of record,** receiving payments in their own Mollie account, with your platform as a facilitator collecting a fee.
 - **You want a European provider** with Dutch-language support for your merchants.
 
-It may be less suitable if your platform needs complex multi-seller carts across many countries, deeply customised white-label onboarding, or global payment methods beyond Mollie's offering. In those cases, compare with Stripe Connect, covered in our guide on [Stripe Connect for marketplaces built with AI](https://launchstudio.eu/en/blog/stripe-connect-for-marketplaces-built-with-ai).
+It may be less suitable if your platform needs complex multi-seller carts across many countries, deeply customised white-label onboarding, or global payment methods beyond Mollie's offering. In those cases, compare with Stripe Connect, covered in our guide on [Stripe Connect for marketplaces built with AI](https://launchstudio.eu/en/stripe-connect-for-marketplaces-built-with-ai/).
 
 ## How Mollie Connect Works
 
@@ -104,7 +105,7 @@ Mollie supports the payment methods Dutch and Belgian customers expect:
 
 Connected merchants must have the relevant methods activated in their Mollie accounts. Your platform should show only methods available for each merchant.
 
-For subscriptions and memberships, Mollie supports recurring payments through mandates, typically established with a first payment via iDEAL or card. Our guide on [iDEAL recurring payments with SEPA direct debit](https://launchstudio.eu/en/blog/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie) explains that flow.
+For subscriptions and memberships, Mollie supports recurring payments through mandates, typically established with a first payment via iDEAL or card. Our guide on [iDEAL recurring payments with SEPA direct debit](https://launchstudio.eu/en/ideal-recurring-payments-for-saas-sepa-direct-debit-with-mollie/) explains that flow.
 
 ## Webhooks the Mollie Way
 
@@ -174,7 +175,7 @@ For platforms serving Dutch merchants who sell to Dutch and Belgian customers, M
 
 LaunchStudio implements Mollie Connect in AI-built platforms: OAuth connection flows with secure token storage, merchant onboarding status tracking, server-side payment creation with application fees, robust webhook handling that fetches status from the API, recurring payments with mandates, refund and chargeback flows, reconciliation jobs and access control for merchants and customers.
 
-Implementations typically fall within **Launch & Grow** (€2,500-€7,500 plus €49 per month), which includes managed hosting, backups, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
+Implementations typically fall within **Launch & Grow** [€2,500 - €7,500 plus €49 per month], which includes managed hosting, backups, monitoring and priority support. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at Manifera's development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -193,9 +194,9 @@ LaunchStudio rebuilt the payment layer on Mollie Connect. Each club connected it
 > *"My clubs trusted me with their money, which was exactly the problem. Now Mollie holds it and I just make the platform work."*
 > - **Kees Verbruggen, Founder, Clubkas (Eindhoven)**
 
-**Cost & Timeline:** €6,200 (Launch & Grow package: Mollie Connect OAuth, application fees, SEPA mandates, webhook handling, refunds, reconciliation and security fixes) - completed in 15 business days.
+**Cost & Timeline:** €6,200 [Launch & Grow package: Mollie Connect OAuth, application fees, SEPA mandates, webhook handling, refunds, reconciliation and security fixes] - completed in 15 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What is Mollie Connect?
 
