@@ -5,6 +5,47 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 04 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/04-choosing-the-right-ai-code-tool-when-your.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/04-choosing-the-right-ai-code-tool-when-your.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/04-choosing-the-right-ai-code-tool-when-your-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/04-choosing-the-right-ai-code-tool-when-your-dutch.md)
+  - **Tiêu đề EN**: *Choosing the Right AI Code Tool When Your Prototype Needs to Ship*
+  - **Tiêu đề NL**: *De juiste AI-codeertool kiezen wanneer uw prototype moet lanceren*
+  - **Slug Full Title EN / NL**: `choosing-the-right-ai-code-tool-when-your-prototype-needs-to-ship` / `de-juiste-ai-codeertool-kiezen-wanneer-uw-prototype-moet-lanceren`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai code tool` / NL: `ai code tool` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `04-choosing-the-right-ai-code-tool-when-your_pic.png` và tải lên thư viện media (Attachment ID: `2745`).
+    - **Đăng tải bản EN (Post ID: 2746)**: Trạng thái `publish`, danh mục `[28, 4]` (*Comparison*, *Technical*), banner ID `2745`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2747)**: Trạng thái `publish`, danh mục `[59, 41]` (*Vergelijking*, *Technisch*), kế thừa banner ID `2745`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 04 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/choosing-the-right-ai-code-tool-when-your-prototype-needs-to-ship/](https://launchstudio.eu/en/choosing-the-right-ai-code-tool-when-your-prototype-needs-to-ship/) (Post ID: `2746`)
+    - NL: [https://launchstudio.eu/de-juiste-ai-codeertool-kiezen-wanneer-uw-prototype-moet-lanceren/](https://launchstudio.eu/de-juiste-ai-codeertool-kiezen-wanneer-uw-prototype-moet-lanceren/) (Post ID: `2747`)
+
+- **Viết lại 60 bài social EN (`-social.md`) cho cụm Extra 5 Local, mỗi bài một phong cách khác nhau**:
+  - **Thư mục**: [`launchstudio/2026-extra/extra-5-local/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-5-local/) (60 file `NN-slug-social.md`).
+  - **9 phong cách luân phiên** giống cụm Extra 15 và Extra 7 (TIMELINE, MYTH/FACT, CASE FILE, BEFORE ➜ AFTER, STORY, SCRIPT, LETTER, QUIZ, NUMBERS); mỗi phong cách chỉ lặp lại sau 5-10 bài (đã kiểm tra: min 5, max 10).
+  - **Đồng nhất dữ liệu**: Tên, thành phố, con số, giá, thời gian và câu trích dẫn lấy nguyên văn từ phần "Real example"; script xác nhận mọi con số đều có trong bài chính và câu trích dẫn xuất hiện nguyên văn. Bỏ các chi tiết social cũ tự thêm (ví dụ "Manifera's 11+ years ... Vodafone and TNO").
+  - **Giữ nguyên**: Link CTA và dòng hashtag của từng bài; không dùng em dash/en dash; độ dài 191-297 từ (trung bình 239).
+  - **Không đụng tới**: Bài chính EN, bản Dutch và social Dutch (social Dutch vẫn theo phong cách cũ).
+  - **Trạng thái**: Chưa commit.
+
+- **Viết lại 60 bài social EN (`-social.md`) cho cụm Extra 7 Longtail, mỗi bài một phong cách khác nhau**:
+  - **Thư mục**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/) (60 file `NN-slug-social.md`).
+  - **9 phong cách luân phiên** giống cụm Extra 15 (TIMELINE, MYTH/FACT, CASE FILE, BEFORE ➜ AFTER, STORY, SCRIPT, LETTER, QUIZ, NUMBERS); mỗi phong cách chỉ lặp lại sau 5-10 bài (đã kiểm tra tự động: min 5, max 10).
+  - **Đồng nhất dữ liệu**: Mọi tên, thành phố, con số, giá, thời gian và câu trích dẫn lấy nguyên văn từ phần "Real example" của bài chính; script xác nhận mọi con số đều có trong bài chính và câu trích dẫn xuất hiện nguyên văn. Bỏ các chi tiết bài social cũ tự thêm không có trong Real example (ví dụ kết quả "never lost another shift", "Manifera 11+ years").
+  - **Giữ nguyên**: Link CTA `https://launchstudio.eu/en/blog/{slug}` và dòng hashtag của từng bài; không dùng em dash/en dash; độ dài 205-327 từ (trung bình 256).
+  - **Không đụng tới**: Bài chính EN, bản Dutch và social Dutch (social Dutch vẫn theo phong cách cũ).
+  - **Trạng thái**: Chưa commit.
+
+- **Viết lại 100 bài social EN (`-social.md`) cho cụm Extra 15 Addation, mỗi bài một phong cách khác nhau**:
+  - **Thư mục**: [`launchstudio/2026-extra/extra-15-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/) (100 file `NN-slug-social.md`).
+  - **9 phong cách luân phiên**: TIMELINE (giai đoạn), MYTH/FACT, CASE FILE, BEFORE ➜ AFTER, STORY (góc nhìn khách hàng/người dùng), SCRIPT (đối thoại dramatized, real facts), LETTER (thư ngỏ + P.S.), QUIZ (tự kiểm tra ☐), NUMBERS (con số dẫn dắt). Mỗi phong cách chỉ lặp lại sau 5-10 bài (đã kiểm tra tự động: khoảng cách min 5, max 10).
+  - **Đồng nhất dữ liệu**: Mọi tên người, sản phẩm, thành phố, con số, giá, thời gian và câu trích dẫn lấy nguyên văn từ phần "Real example" của bài chính; script kiểm tra mọi con số trong bài social đều có trong bài chính, và câu trích dẫn của founder xuất hiện nguyên văn.
+  - **Giữ nguyên**: Link CTA `https://launchstudio.eu/en/blog/{slug}` và dòng hashtag của từng bài; không dùng em dash/en dash; độ dài 253-373 từ (trung bình 310).
+  - **Không đụng tới**: Bài chính EN, bản Dutch (`-dutch.md`) và social Dutch (`-social-dutch.md`). Lưu ý: social Dutch hiện vẫn theo phong cách cũ, khác với bản EN mới.
+  - **Trạng thái**: Chưa commit.
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 29 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers-dutch.md)
