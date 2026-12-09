@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 06 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read-dutch.md)
+  - **Tiêu đề EN**: *AI Software Development for Founders Who Can't Read the Code Their Tool Wrote*
+  - **Tiêu đề NL**: *AI-softwareontwikkeling voor oprichters die de code van hun eigen tool niet kunnen lezen*
+  - **Slug Full Title EN / NL**: `ai-software-development-for-founders-who-cant-read-the-code-their-tool-wrote` / `ai-softwareontwikkeling-voor-oprichters-die-de-code-van-hun-eigen-tool-niet-kunnen-lezen`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai software development` / NL: `ai software development` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `06-ai-software-development-for-founders-who-cant-read_pic.png` và tải lên thư viện media (Attachment ID: `2756`).
+    - **Đăng tải bản EN (Post ID: 2757)**: Trạng thái `publish`, danh mục `[26, 28]` (*Strategy*, *Comparison*), banner ID `2756`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2758)**: Trạng thái `publish`, danh mục `[43, 59]` (*Strategie*, *Vergelijking*), kế thừa banner ID `2756`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 06 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/ai-software-development-for-founders-who-cant-read-the-code-their-tool-wrote/](https://launchstudio.eu/en/ai-software-development-for-founders-who-cant-read-the-code-their-tool-wrote/) (Post ID: `2757`)
+    - NL: [https://launchstudio.eu/ai-softwareontwikkeling-voor-oprichters-die-de-code-van-hun-eigen-tool-niet-kunnen-lezen/](https://launchstudio.eu/ai-softwareontwikkeling-voor-oprichters-die-de-code-van-hun-eigen-tool-niet-kunnen-lezen/) (Post ID: `2758`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 05 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/05-how-to-develop-ai-software-without-an-in.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/05-how-to-develop-ai-software-without-an-in.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/05-how-to-develop-ai-software-without-an-in-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/05-how-to-develop-ai-software-without-an-in-dutch.md)
