@@ -1,5 +1,6 @@
 ---
 Title: "Transitioning AI To Code Projects into Production"
+Description: "Close the 7 production gaps in AI-generated code: env vars, error handling, Supabase RLS, httpOnly auth, rate limiting, build optimization and monitoring."
 Keywords: AI To Code, AI coding, AI code tool, AI software engineering, code with AI, LaunchStudio, Manifera, Herre Roelevink, Cursor, Lovable
 Buyer Stage: Consideration
 Target Persona: B (Technical Solo Founder)
@@ -34,7 +35,7 @@ AI code hardcodes configuration values - API keys, database URLs, third-party se
 
 ### 2. Error Handling Architecture
 
-AI code uses basic try-catch blocks or ignores errors entirely. Production code implements structured error boundaries at the component level, centralized error logging (Sentry, LogRocket), user-friendly error messages, and automatic retry logic for transient failures. Without this layer, a single unhandled exception in a checkout flow can white-screen the entire app for a paying customer, and you find out only when they email you - not when it happens.
+AI code uses basic try-catch blocks or ignores errors entirely. Production code implements structured error boundaries at the component level, centralized error logging [Sentry, LogRocket], user-friendly error messages, and automatic retry logic for transient failures. Without this layer, a single unhandled exception in a checkout flow can white-screen the entire app for a paying customer, and you find out only when they email you - not when it happens.
 
 ### 3. Database Access Control
 
@@ -54,7 +55,7 @@ AI code ships unminified JavaScript bundles with development-mode warnings and d
 
 ### 7. Monitoring and Observability
 
-AI code provides no visibility into what happens after deployment. Production code includes uptime monitoring, performance tracking, error alerting, and usage analytics from day one. Without it, the first sign of an outage is a customer complaint, not an alert - and by the time a founder notices, the damage to trust is already done.
+AI code provides no visibility into what happens after deployment. Production code includes uptime monitoring, performance tracking, error alerting, and usage analytics from day one. Without it, the first sign of an outage is a customer complaint, not an alert - and when a founder notices, the damage to trust is already done.
 
 ## The Cost of Closing the Gap
 
@@ -62,9 +63,9 @@ The seven differences listed above might seem overwhelming, but they represent a
 
 | Approach | Cost | Timeline |
 |---|---|---|
-| Traditional agency (full rebuild) | €20,000–€500,000+ | 3–12 months |
-| Freelancer | €5,000–€20,000 | 1–3 months |
-| AI prototype + [LaunchStudio](https://launchstudio.eu/en/) | €800–€7,500 | 1–3 weeks |
+| Traditional agency (full rebuild) | €20,000-€500,000+ | 3-12 months |
+| Freelancer | €5,000-€20,000 | 1-3 months |
+| AI prototype + [LaunchStudio](https://launchstudio.eu/en/) | €800-€7,500 | 1-3 weeks |
 
 LaunchStudio, powered by [Manifera's](https://www.manifera.com/) engineering teams operating from 100 Tras Street in Singapore and development centers across Vietnam, specializes exclusively in this gap-closing work - roughly 20% of what a traditional agency rebuild costs, because we are never re-doing the 60-70% of the app that AI already built correctly. We do not redesign your frontend. We do not question your product decisions. We add the seven layers of production infrastructure listed above so your AI-built product can safely serve real users. If you want to see where your own prototype stands before committing to anything, [LaunchStudio's calculator](https://launchstudio.eu/en/#calculator) gives a fixed-price estimate based on your specific stack.
 
@@ -89,7 +90,7 @@ Priya, a supply chain manager at a mid-size logistics company in Singapore, buil
 
 Her manager was impressed by the demo. The company approved a pilot with 15 drivers.
 
-On day two of the pilot, the dashboard exposed every driver's real-time location to every other driver - including drivers from a competing logistics partner sharing the same API. The Supabase database had no Row Level Security. Worse, the Google Maps API key was embedded in the frontend JavaScript. Within 48 hours, the company's API quota was exhausted by unauthorized external requests scraping the key from the source code.
+On day two of the pilot, the dashboard exposed every driver's live location to every other driver - including drivers from a competing logistics partner sharing the same API. The Supabase database had no Row Level Security. Worse, the Google Maps API key was embedded in the frontend JavaScript. Within 48 hours, the company's API quota was exhausted by unauthorized external requests scraping the key from the source code.
 
 **LaunchStudio (by Manifera)** addressed all seven production gaps in Priya's dashboard: environment variables for all API keys, RLS policies isolating each company's fleet data, httpOnly cookie-based authentication with short-lived tokens, rate limiting on API endpoints, error monitoring via Sentry, build optimization that reduced the JavaScript bundle by 72%, and uptime monitoring with automated alerts.
 
@@ -99,7 +100,7 @@ On day two of the pilot, the dashboard exposed every driver's real-time location
 
 ---
 
-## Frequently Asked Questions
+## FAQs
 
 ### Does AI-generated code need to be completely rewritten for production?
 No. AI-generated code - particularly from tools like Lovable, Cursor, and Bolt - produces well-structured frontend code that is perfectly suitable for production use. What needs to be added is the infrastructure layer: environment variable management, database security policies, error handling, authentication hardening, rate limiting, and deployment optimization. LaunchStudio preserves your AI-generated frontend and adds only these production layers.
