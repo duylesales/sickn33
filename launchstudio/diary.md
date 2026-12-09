@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 29 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/29-saas-sla-what-to-promise-b2b-customers-dutch.md)
+  - **Tiêu đề EN**: *SaaS SLA: What to Promise B2B Customers*
+  - **Tiêu đề NL**: *SaaS SLA: Wat Kunt U B2B-Klanten Beloven?*
+  - **Slug Full Title EN / NL**: `saas-sla-what-to-promise-b2b-customers` / `saas-sla-wat-kunt-u-b2b-klanten-beloven`
+  - **Yoast SEO Focus Keyphrase**: EN: `saas sla template` / NL: `saas sla template` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `29-saas-sla-what-to-promise-b2b-customers_pic.png` và tải lên thư viện media (Attachment ID: `2740`).
+    - **Đăng tải bản EN (Post ID: 2741)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2740`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2742)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2740`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 29 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/saas-sla-what-to-promise-b2b-customers/](https://launchstudio.eu/en/saas-sla-what-to-promise-b2b-customers/) (Post ID: `2741`)
+    - NL: [https://launchstudio.eu/saas-sla-wat-kunt-u-b2b-klanten-beloven/](https://launchstudio.eu/saas-sla-wat-kunt-u-b2b-klanten-beloven/) (Post ID: `2742`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 48 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces-dutch.md)
