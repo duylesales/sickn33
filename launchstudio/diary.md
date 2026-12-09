@@ -5,6 +5,30 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 44 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained-dutch.md)
+  - **Tiêu đề EN**: *Supabase Connection Pooling and Limits Explained*
+  - **Tiêu đề NL**: *Supabase Connection Pooling en Limieten Uitgelegd*
+  - **Slug Full Title EN / NL**: `supabase-connection-pooling-and-limits-explained` / `supabase-connection-pooling-en-limieten-uitgelegd`
+  - **Yoast SEO Focus Keyphrase**: EN: `supabase connection pooling` / NL: `supabase connection pooling` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `44-supabase-connection-pooling-and-limits-explained_pic.png` và tải lên thư viện media (Attachment ID: `2730`).
+    - **Đăng tải bản EN (Post ID: 2731)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2730`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2732)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2730`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 44 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/supabase-connection-pooling-and-limits-explained/](https://launchstudio.eu/en/supabase-connection-pooling-and-limits-explained/) (Post ID: `2731`)
+    - NL: [https://launchstudio.eu/supabase-connection-pooling-en-limieten-uitgelegd/](https://launchstudio.eu/supabase-connection-pooling-en-limieten-uitgelegd/) (Post ID: `2732`)
+
+- **Viết 60 bài viết tiếng Anh mới cho thư mục [`launchstudio/2027/feb-2027/`](file:///Users/duyle/sickn33/launchstudio/2027/feb-2027/)** (chuẩn SEO/GEO theo mẫu jan-2027, chưa có bản Dutch/social):
+  - **Chọn chủ đề**: đối chiếu khoảng 1.690 tiêu đề và slug EN hiện có trong `launchstudio/`, loại các chủ đề đã viết. Keyword chính có trong Title, H1 và đoạn đầu.
+  - **Nhóm bài**: tích hợp Lovable/Bolt/v0/Next.js (01-14), bảo mật (15-28), thanh toán & giá (29-35), pháp lý EU/NL (36-44: Consent Mode v2, ROPA Art. 30, email consent NL, Omnibus 30-day price rule, geo-blocking 2018/302, age verification Art. 8 + DSA, AI literacy Art. 4, AUP cho AI SaaS, account deletion GDPR/Apple/Google Play), hạ tầng & vận hành (45-58: Supabase PITR, SPF/DKIM/DMARC, error boundaries, sitemap, Lighthouse, Kubernetes, R2 vs Supabase Storage, React Email, state management, read replicas, OpenTelemetry, DR plan, Convex vs Supabase, public API/OpenAPI), dịch vụ/thuê người (59-60).
+  - **Chuẩn**: thân bài 2.030-2.130 từ (không tính FAQ/JSON-LD), `## Real example` + `### An AI-Native Founder in Action`, 5 FAQ + JSON-LD Article (citation) + FAQPage, 0 em dash/en dash, nhắc Manifera + Herengracht 420 / Pho Quang / Tras Street, link LaunchStudio + Manifera. 60 nhân vật case study mới, không trùng tên với bài cũ. Ngày đăng 01/02/2027 đến 28/02/2027.
+  - **Xác minh nguồn**: 302 URL trích dẫn duy nhất đều kiểm tra bằng curl (200/202); loại các link 404 hoặc chuyển hướng sai (Belastingdienst, ACM, business.gov.nl, KVK, ICO, youreurope geo-blocking, EC review consumer law...).
+  - **Cập nhật**: thêm mục `## Tháng: February 2027` (60 dòng) vào [`content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md).
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 03 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences.md)
   - **Bài viết NL**: [`launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/03-ai-code-vs-production-code-key-differences_dutch.md)
