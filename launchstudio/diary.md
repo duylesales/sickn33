@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 48 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/48-mollie-connect-for-dutch-marketplaces-dutch.md)
+  - **Tiêu đề EN**: *Mollie Connect for Dutch Marketplaces*
+  - **Tiêu đề NL**: *Mollie Connect voor Nederlandse Marktplaatsen*
+  - **Slug Full Title EN / NL**: `mollie-connect-for-dutch-marketplaces` / `mollie-connect-voor-nederlandse-marktplaatsen`
+  - **Yoast SEO Focus Keyphrase**: EN: `mollie connect marketplace` / NL: `mollie connect marketplace` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `48-mollie-connect-for-dutch-marketplaces_pic.png` và tải lên thư viện media (Attachment ID: `2733`).
+    - **Đăng tải bản EN (Post ID: 2734)**: Trạng thái `publish`, danh mục `[2, 4]` (*Payment*, *Technical*), banner ID `2733`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2735)**: Trạng thái `publish`, danh mục `[51, 41]` (*Betaling*, *Technisch*), kế thừa banner ID `2733`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 48 (extra-15-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/mollie-connect-for-dutch-marketplaces/](https://launchstudio.eu/en/mollie-connect-for-dutch-marketplaces/) (Post ID: `2734`)
+    - NL: [https://launchstudio.eu/mollie-connect-voor-nederlandse-marktplaatsen/](https://launchstudio.eu/mollie-connect-voor-nederlandse-marktplaatsen/) (Post ID: `2735`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 44 - Cụm Extra 15 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/44-supabase-connection-pooling-and-limits-explained-dutch.md)
