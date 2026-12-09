@@ -1,21 +1,25 @@
-🚨 "Just hire someone senior," a fellow founder told Sanne over drinks - true and useless, since she couldn't tell a confident interview answer from a correct one. 😬
+Hiring your first engineer as a non-technical founder? Tick what applies:
 
-The gap isn't deciding to hire. It's evaluating a skill you don't have yourself: 🧠
+☐ You'll pick mainly on the strength of the resume
+☐ You can't judge a take-home submission against your own codebase
+☐ You wouldn't spot a candidate introducing a redundant pattern
+☐ Nobody technical you trust is sitting in on the final interview
 
-❌ Interview confidence and a polished resume correlate weakly with real job performance
-❌ A generic algorithm test predicts almost nothing about maintaining messy, AI-assisted production code
-❌ Reference checks that only ask "did it ship" miss what happened after
-❌ A non-technical founder has no reliable way to tell polish from competence alone
+How many did you tick? Sanne Willems, founder of a physiotherapy scheduling platform in Utrecht, did something about it. She asked the LaunchStudio team that had hardened her platform to sit in on the final technical interview for her top two candidates and review both take-home submissions against her actual codebase.
 
-✅ Bring in a technical partner who already knows your codebase to sit in on the interview
-✅ Pay candidates for a small, real, bounded task pulled from your actual backlog
-✅ Ask every reference the same question: "would you hire them again, today"
-✅ Use a Dutch proeftijd and a fixed-term first contract so a bad fit isn't permanent
+What the review showed:
+✔ The stronger resume was the weaker fit
+✔ That candidate's take-home ignored the existing authentication pattern entirely and introduced a second, redundant session-handling approach
+✔ The reviewing engineer flagged it within twenty minutes of reading the diff, a red flag Sanne would never have caught herself
+✔ The second candidate's solution was less polished but worked cleanly within the existing structure
+✔ That candidate asked clarifying questions about the codebase's history before writing any code
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, we sit in on technical interviews and grade take-home tests against your real codebase. 🔎
+Sanne hired the second candidate, who independently shipped a real feature, automated appointment reminders, within five weeks of starting, with no significant issues traced back to unfamiliarity with the codebase.
 
-Her result: the stronger resume was the weaker fit - the candidate she hired shipped a real feature solo within five weeks, no issues traced back. 🚀
+"I would have hired the person with the better resume. The review probably saved me from a six-month mess I wouldn't have known how to fix myself." - Sanne Willems
 
-👉 Talk to an engineer about sitting in on your next technical interview: https://launchstudio.eu/en/blog/hiring-your-first-engineer-after-youve-launched
+Who will read your candidates' code before you make the offer?
+
+https://launchstudio.eu/en/blog/hiring-your-first-engineer-after-youve-launched
 
 #SaaS #Hiring #TechTalent #FounderLife #LaunchStudio #Manifera

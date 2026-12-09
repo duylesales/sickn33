@@ -1,21 +1,27 @@
-🔓 €4.45 million. That's the number every "data breach cost" search throws at founders, from a report on large companies. A two-person startup reads that and stops thinking about risk. 😳
+The bucket that was public for nine days (dramatized, real facts)
 
-Panic and dismissal skip the question: what would a breach cost *you*, at your scale - worth acting on now? 🧠
+REVIEWER: Your storage bucket for uploaded client invoices. It's set to public read.
+BRAM: Since when?
+REVIEWER: Since it was created. Nine days ago. A Bolt-generated default nobody reviewed.
+BRAM: What's in it?
+REVIEWER: PDFs. Names, IBANs, VAT numbers. Roughly 1,100 end customers of your bookkeeper users.
 
-❌ The 72-hour GDPR clock is for filing, not investigating - most teams can't say "how many records"
-❌ Forensics for a small, contained incident realistically runs €2,000-€8,000
-❌ Research commonly cites one in four to one in three customers churning after notification
-❌ The costliest line: an enterprise deal that stalls in a security review
+Bram Voskuijlen and his co-founder run Ledgerlytics, an invoice-reconciliation SaaS for freelance bookkeepers, built on Bolt and hosted on Supabase and Vercel. He'd commissioned the review after reading about a competitor's breach.
 
-✅ A one-page inventory of what personal data you hold and where - an afternoon's work
-✅ Regulators weigh cooperation - prompt notification usually means a warning, not a fine
-✅ A realistic total for a small, contained incident lands around €15,000-€75,000
-✅ Cyber insurance covers forensics and notification, rarely churn or lost deals - read exclusions
+BRAM: Any sign someone accessed it?
+REVIEWER: No evidence in the access logs.
+BRAM: So we're fine.
+REVIEWER: "No evidence" isn't "no risk". Under GDPR, the duty to assess and possibly notify is triggered by the exposure itself, not proof of harm.
+BRAM: Then we confirm the logs are complete, and we notify.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we apply enterprise-grade access controls to AI-generated prototypes. 🔒
+A forensic review confirmed the logs were complete. A precautionary notification went to the Autoriteit Persoonsgegevens within the 72-hour window, plus direct notices to the few end users whose full IBAN was visible.
 
-His result: a public bucket exposed nine days was caught, notified within 72 hours, closed with zero lost customers. 🚀
+The regulator closed the matter with a written acknowledgment and no further action, citing the prompt notification and remediation. Ledgerlytics lost zero paying customers. But the review, the notification process and two days of paused product work cost roughly €4,800 in direct spend and founder time.
 
-👉 Describe your setup and we'll tell you what's exposed within one business day: https://launchstudio.eu/en/blog/what-a-data-breach-would-actually-cost-a-two-person-startup
+"I'd read the €4 million headline number a dozen times and it never made me do anything. Getting an actual bill for €4,800 for something that could have been a lot worse - that's what got the storage permissions audit into our monthly routine." - Bram Voskuijlen
+
+When did you last check which of your storage buckets are public?
+
+https://launchstudio.eu/en/blog/what-a-data-breach-would-actually-cost-a-two-person-startup
 
 #SaaS #GDPR #LaunchStudio #Manifera #DataSecurity #StartupGrowth

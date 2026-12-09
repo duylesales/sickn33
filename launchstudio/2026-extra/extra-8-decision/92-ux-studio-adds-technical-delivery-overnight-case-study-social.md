@@ -1,21 +1,27 @@
-🚨 A UX studio spent weeks perfecting a client's design system, handed off the files - and months later found their beautiful UI butchered by a third-party dev shop, their own name still on the proposal. 😳
+Design studio owners: tick what's true about your handoffs:
 
-Over 60% of a typical project budget was leaking to outside developers while the design studio only captured the design slice. So they stopped handing off. 🧠
+☐ Clients get stuck trying to find trustworthy developers to build what you designed
+☐ Projects stall in development for months, so you can't show live case studies
+☐ Most of the project budget goes to an outside development agency
+☐ The shipped product drifts from your design system: spacing, component states, contrast
+☐ Your reputation depends on a vendor's timeline you don't control
 
-❌ Clients were paralyzed trying to find trustworthy developers to build what VormVast designed
-❌ Projects stalled in development for months, blocking live portfolio case studies
-❌ Handoff builds regularly deviated from the design system - wrong spacing, wrong component states, accessibility failures
-❌ Zero visibility or leverage over an external dev shop's timeline, even though the studio's reputation was on the line
+How many did you tick? Marloes de Wit, founder and Principal Designer of VormVast in Rotterdam, ticked all five. Over 60% of budgets went to external dev agencies, while VormVast captured only the design portion.
 
-✅ Designers build interactive React/Tailwind frontends themselves in Lovable/v0 - zero fidelity loss
-✅ LaunchStudio engineers the invisible backend under a strict white-label NDA, matched exactly to the frontend's data contracts
-✅ Client gets one invoice, one point of contact - Manifera's engineers work entirely behind the scenes
-✅ Repriced "UX/UI Design" as "Product Launch" - a €28,000 quote instead of a €9,000 design-only one
+So she changed the delivery model:
+✔ Designers build interactive, pixel-perfect React/Tailwind frontends in Lovable and v0, so the design file and the shipped product match
+✔ LaunchStudio builds the invisible backend under a strict white-label NDA, matching the data contracts VormVast's interface expects
+✔ Clients get one invoice from VormVast and a live, production-hardened app
+✔ "Product Launch" replaced "UX/UI Design" as the unit of sale, with 40% invoiced upfront
 
-At **LaunchStudio**, powering design agencies as a white-label backend partner backed by Manifera's 11+ years of engineering. 🔍
+The first real test: MediConnect NL, a Dutch healthcare staffing network needing a secure locum doctor booking portal. Old model: €9,000 for design only. New model: €28,000 for end-to-end delivery in 4 weeks. LaunchStudio delivered a GDPR-compliant Supabase backend with Row-Level Security, licence verification integrations, Twilio SMS, Mollie split payouts, EU hosting, staging and audit logging on every record access. Launch & Grow Custom Scope: live in 22 business days, €6,400.
 
-MediConnect NL launched in 22 business days with 100% design fidelity - VormVast's engineering cost was €6,400, leaving €21,600 in gross margin, a 140% increase over their old design-only fee. 🚀
+VormVast kept €21,600 in gross margin, 140% more than its design-only fee, and the compliance officer signed off without a single revision.
 
-👉 Expand your design studio's service offerings with LaunchStudio: https://launchstudio.eu/en/blog/ux-studio-adds-technical-delivery-overnight-case-study
+"We stopped selling design files and started selling launched businesses. LaunchStudio gave us an enterprise-grade backend engineering department overnight with zero hiring risk. Our clients are thrilled because they get exactly what we designed, live in weeks." - Marloes de Wit
+
+Are you selling design files, or launched products?
+
+https://launchstudio.eu/en/blog/ux-studio-adds-technical-delivery-overnight-case-study
 
 #LaunchStudio #Manifera #UXDesign #WhiteLabel #AgencyGrowth #DesignStudio #ProductLaunch

@@ -1,21 +1,23 @@
-🚨 Jasper was spending three days a week answering support tickets and hadn't shipped a feature in two months. Then he counted his messages. 😳
+Myths about doing support alone.
 
-Answering every ticket by hand feels like good service. Here's what it was actually costing him: 🧠
+Jasper Middelkoop runs Bonnenbox, an expense-capture tool for small accountancy firms, built in Lovable. Six months after launch, with 95 customers, support took roughly three days a week. He hadn't shipped a feature in two months.
 
-❌ 61% of three months of messages fell into just four repeated categories - he'd been answering the same things over and over
-❌ His import only accepted one file format, so every customer switching from their old system needed hand-holding
-❌ A timezone defect was quietly placing late-evening receipts in the wrong month, and nobody could self-serve a colleague's password reset
-❌ The export people needed most was buried on a settings page nobody could find
+MYTH: Support volume is just the cost of having customers.
+FACT: Categorising three months of messages took one afternoon. 61% fell into four groups: importing receipts from the previous system, finding the monthly export, receipts landing in the wrong month, and resetting a colleague's password.
 
-✅ Treat the third occurrence of any question as a product or documentation defect, not another support reply
-✅ Categorise messages monthly and count them - a handful of issues usually account for most of your volume
-✅ Build the self-service paths that remove routine support: password reset, invoice access, exports, account settings
-✅ Check whether your error tracking has account context - one complaint can reveal a bug affecting everyone silently
+MYTH: Those are user questions, not product problems.
+FACT: Each had a specific cause. The import expected a format customers' previous system didn't produce. The export sat on a settings page nobody found. The month problem was a timezone defect placing late-evening receipts in the next month. And firm administrators had no way to reset a colleague's password.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the self-service paths that turn a support-swamped week back into development time. 📬
+MYTH: Fixing support means hiring support.
+FACT: The import now accepts the two common formats with a mapping step, the export is in the main navigation, the timezone defect is fixed, and administrators can reset passwords. Four days of work. Support volume fell by roughly two thirds within a month.
 
-His result: the import extended to two formats, the export relocated, the timezone bug fixed, and admin password reset added - four days of work that cut support volume by roughly two thirds within a month, and fixed historical data for 31 firms who'd never even reported the bug. 🚀
+MYTH: Customers report the bugs that affect them.
+FACT: The timezone fix also corrected historical data for 31 firms who had never reported it. Self-service paths and defect fixes: 4 business days.
 
-👉 Find out which four fixes would free your week: https://launchstudio.eu/en/blog/support-when-you-are-the-only-person-answering
+"Three days a week of support, and two thirds of it was four things I could have fixed in four days. One of them was a bug that thirty-one customers had lived with without mentioning." - Jasper Middelkoop
+
+What four questions fill most of your support inbox?
+
+https://launchstudio.eu/en/blog/support-when-you-are-the-only-person-answering
 
 #SaaS #IndieHacker #CustomerSupport #FounderLife #LaunchStudio #Manifera

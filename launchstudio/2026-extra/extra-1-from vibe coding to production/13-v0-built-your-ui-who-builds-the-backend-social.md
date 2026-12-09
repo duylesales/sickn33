@@ -1,21 +1,28 @@
-🚨 She showed 3 friends her "finished" product. Clicking "save my style profile" did... an animation. No database. Nothing. 😅
+CASE FILE: The save button that only animated
 
-v0 generates genuinely polished interfaces. It also generates ZERO backend, by design. Here's the trap: 🧠
+SUBJECT: StijlAdvies, designed by Anouk Bergman, a former interior stylist in Gouda, entirely in v0 over several weeks. A tool meant to generate personalised home decor recommendations from uploaded room photos and style preferences. Every screen, interaction and visual detail refined until it looked "completely done".
 
-❌ "Looks perfect" and "does anything" are two completely separate projects
-❌ Interface polish and backend completeness are almost entirely uncorrelated
-❌ A beautiful interface can sit in front of literally no real data layer at all
-❌ Every interaction is powered by placeholder content that was never meant to survive real use
+INCIDENT: Mid-demo for three friends, Anouk clicked "save my style profile". Nothing happened beyond a visual animation.
 
-✅ v0-based = building an entire layer that doesn't exist yet, not hardening what's there
-✅ The design work - often the hardest, most subjective part - is likely already done
-✅ Real database, real auth, real business logic connect into your EXISTING interface
-✅ Zero visual changes required if the design work was done properly upfront
+EVIDENCE:
+- No database behind the button.
+- Every screen filled with placeholder content from the design phase.
+- No real functionality connecting any of it beneath the polished surface.
 
-At **LaunchStudio**, we build the complete backend layer around your existing v0 interface - no design changes. Backed by Manifera's full-stack experience across 160+ projects. 🛡️
+ASSESSMENT: The design was finished. The product didn't exist yet. Two separate projects.
 
-Her result: launched 6 weeks later with the identical design, now genuinely functional behind every screen. 🚀
+REMEDY (LaunchStudio, Launch & Grow Package, 14 business days, €3,100):
+- A proper database schema for style profiles and room photo analysis.
+- Authentication tied into the existing login screen's design.
+- Integration with an AI image analysis service.
+- All wired into Anouk's exact interface, with zero visual changes.
 
-👉 Bring us your v0 interface and describe what it needs to actually do: https://launchstudio.eu/en/blog/v0-built-your-ui-who-builds-the-backend
+VERDICT: StijlAdvies launched six weeks later with the identical design, now genuinely functional behind every screen. Because the design was done upfront, the backend was built against a stable, already-validated target.
+
+STATEMENT: "I thought I was basically done because everything looked perfect. It turns out 'looks perfect' and 'does anything' were two completely separate projects. The good news was the first one was already finished." - Anouk Bergman
+
+Behind your nicest screen, is there a database, or a placeholder?
+
+https://launchstudio.eu/en/blog/v0-built-your-ui-who-builds-the-backend
 
 #v0 #AINativeFounder #LaunchStudio #Manifera #Backend

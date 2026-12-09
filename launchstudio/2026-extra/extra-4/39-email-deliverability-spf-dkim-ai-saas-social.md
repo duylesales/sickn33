@@ -1,20 +1,22 @@
-🚨 Sem Verstraeten's booking confirmation emails all showed "delivered" in the provider dashboard. What the dashboard couldn't show was where they actually landed - straight into spam, within days of launch. Customers who'd just booked a venue assumed the app was broken and called to double-check, undermining the entire point of an automated system. 📧
+Picture booking a venue online, then waiting for a confirmation email that never comes.
 
-Sending an email is not the same as delivering one - and "delivered" in your dashboard doesn't mean it reached an inbox. 🧠
+No email. No receipt. No confidence your booking went through. So you phone the venue to double-check.
 
-❌ AI code tools make it trivial to wire up transactional email through a provider, but almost never configure the domain-level authentication that tells receiving mail servers the email is legitimate
-❌ Without SPF and DKIM records, Gmail, Outlook, and Yahoo have no strong signal your app's emails are real - their spam filters default to caution
-❌ These records live in DNS, not application code, which is precisely why an AI generator never touches them
-❌ A brand-new sending domain has zero reputation history, making the first weeks after launch the highest-risk window - exactly when you're onboarding your first real customers
+That's what customers of BoekingsMail did. Sem Verstraeten, a founder in Kampen, built it with Cursor: a booking confirmation system for small venues. The booking flow worked well, and every log in the sending provider's dashboard showed confirmation emails as "delivered". What the dashboard couldn't show was where they actually landed after leaving the provider's servers.
 
-✅ Configure SPF, DKIM, and DMARC records correctly on the sending domain from day one
-✅ Set up bounce and spam-complaint monitoring through your email provider
-✅ Run test sends against major inbox providers to confirm actual inbox placement, not just "delivered" status
+The sending domain had never had SPF or DKIM records configured. Within days of launch, most booking confirmations were landing straight in recipients' spam folders. Customers assumed the app was broken. Several called the venues directly, which defeated the whole point of automated confirmation. Sem spent weeks debugging the booking logic, thinking that was the problem.
 
-At **LaunchStudio**, email authentication is a standard pre-launch checklist item - invisible until it silently costs a founder their first impression. Backed by engineering built out of our Ho Chi Minh City office. 🛡️
+LaunchStudio:
+- configured proper SPF, DKIM and DMARC records for the sending domain,
+- set up bounce and spam-complaint monitoring through the email provider,
+- ran test sends against major inbox providers to confirm actual inbox placement, not just "delivered" status.
 
-His result: Sem's confirmation emails now land in the primary inbox at major providers, and support calls asking "did my booking go through" have dropped to nearly zero. 🚀
+SPF, DKIM and DMARC configuration plus deliverability testing: 3 business days, €500. Confirmations now land in the primary inbox at major providers, and "did my booking go through" calls have dropped to nearly zero.
 
-👉 Never checked your emails against a spam-scoring tool? Talk to an engineer who has: https://launchstudio.eu/en/blog/email-deliverability-spf-dkim-ai-saas
+"I spent weeks debugging the booking logic thinking that was broken. The actual bug was in DNS settings I didn't even know existed." - Sem Verstraeten
+
+"Delivered" according to whom? Have you checked where your emails actually land?
+
+https://launchstudio.eu/en/blog/email-deliverability-spf-dkim-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #EmailDeliverability #SPFDKIM

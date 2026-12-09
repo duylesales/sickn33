@@ -1,20 +1,24 @@
-⏱️ Roos Dijkstra built PersoneelPlan, a shift-scheduling tool for HR teams, with Bolt. Her technical co-founder decided AI-generated code couldn't be trusted at any level and pushed for a full rewrite from scratch - six weeks rebuilding an entire scheduling engine, including the 90% that had never caused a single problem.
+The six-week rewrite that didn't need to happen (dramatized, real facts)
 
-"Rewrite it from scratch" feels like the responsible engineering answer. In most cases we review, it's actually the slower, more expensive one. 🧠
+ROOS: PersoneelPlan works. We have paying pilot customers. One real problem: sometimes two managers can assign the same employee to overlapping shifts without a warning.
+CO-FOUNDER: The code is AI-generated. I don't trust any of it. We rewrite from scratch in a framework I know.
+ROOS: The whole thing?
+CO-FOUNDER: The whole thing.
 
-❌ The actual defect was a single missing conflict check in one function - not evidence every line needed replacing
-❌ A rewrite discards the 90% that already worked and was already tested by real users
-❌ A rushed rewrite under time pressure introduces its own new, less visible bugs
-❌ Six weeks were spent proving a point that didn't need proving
+Six weeks later, the team had rebuilt the entire scheduling engine, including the ninety percent that had never caused a single problem. Before a second pilot, LaunchStudio reviewed the new version.
 
-✅ Ask what's specifically broken - a concrete list of defects, not a vague feeling
-✅ Check whether the defect is isolated or systemic before deciding to rewrite
-✅ Compare the real cost of a scoped fix (days) against a full rewrite (weeks)
+ENGINEER: The rebuilt version is functionally equivalent to what a scoped fix would have delivered.
+ROOS: And the original defect?
+ENGINEER: A single missing conflict check in the shift-assignment function. A few days to isolate, test and ship, without touching anything else.
+ROOS: So the six weeks...
+ENGINEER: Proved a point you didn't need to prove. Let's put a lighter review process in place, so the next objection doesn't default straight to "rewrite everything".
 
-At **LaunchStudio**, backed by Manifera's team of 120+ engineers, we review this exact "fix or rewrite" fork nearly every week for technical co-founders evaluating a Bolt or Lovable prototype. 🛡️
+Roos Dijkstra, a founder in Den Bosch, built PersoneelPlan with Bolt: a scheduling tool for HR teams managing shift workers. Post-rewrite review, conflict-check validation and lightweight review process: 4 business days, €900.
 
-LaunchStudio confirmed the rebuilt version was functionally equivalent to what a scoped fix would have delivered in days, not six weeks. 🚀
+"My co-founder wasn't wrong to be cautious about AI-written code. He was wrong about what the caution should have led us to do. We lost six weeks proving a point we didn't need to prove." - Roos Dijkstra
 
-👉 Mid-argument with your technical co-founder right now? Get a scoped assessment before either side commits: https://launchstudio.eu/en/blog/technical-cofounder-objection
+Before you rewrite everything, do you know exactly what's broken?
+
+https://launchstudio.eu/en/blog/technical-cofounder-objection
 
 #AINativeFounder #LaunchStudio #Manifera #TechnicalCofounder #CodeReview

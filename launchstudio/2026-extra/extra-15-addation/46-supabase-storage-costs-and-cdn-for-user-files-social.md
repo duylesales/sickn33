@@ -1,28 +1,23 @@
-🏡 FOR VIEWING: one photo storage setup (before renovation)
+A family is selling their house. The photographer has been, the photos are in, the listing isn't live yet.
 
-Features include:
-• Spacious originals of 8 to 15 MB each, served everywhere, even in thumbnail grids
-• An open-plan public bucket, with paths based on listing addresses
-• Interior photos of unsold homes, viewable by anyone who guesses a path
-• Original GPS metadata, preserved in every photo
-• Photos of sold and withdrawn listings, kept forever
-• About 30% of storage taken up by orphaned uploads from abandoned forms
-• A Supabase bill growing several times faster than revenue, mostly storage egress
+Anyone who guessed the right path could already look inside their living room.
 
-This was Woningfoto. Lieke Mol built it with Bolt and Supabase so estate agents can upload property photos, organise them per listing, share galleries with sellers and export them to listing websites. After a year: 60 agencies, and that bill.
+That was one of the findings at Woningfoto, Lieke Mol's tool for estate agents, built with Bolt and Supabase. Agents upload property photos, organise them per listing, share galleries with sellers and export to listing websites. After a year with 60 agencies, her Supabase bill was growing several times faster than revenue, mostly from storage egress.
 
-THE RENOVATION (LaunchStudio, 8 business days, €2,900)
-🔨 Browser-side resizing to 2,400 pixels, with compression and metadata stripping before upload
-🔨 Thumbnail and medium variants generated at upload
-🔨 Gallery and seller photos in a private bucket, with organisation-based storage policies and signed URLs valid for a few hours
-🔨 Photos for public listings copied to a public bucket with long cache durations
-🔨 A metadata table linking every file to a listing
-🔨 A nightly job removing orphaned uploads, and sold listings' photos deleted after an agreed retention period
+Why? Photographers uploaded originals of 8 to 15 MB, and those originals were served everywhere, including the thumbnail grid. Everything sat in a public bucket, with paths based on listing addresses. Photos kept their GPS metadata. Photos of sold or withdrawn listings were never deleted. And about 30% of storage was orphaned uploads from abandoned forms.
 
-AFTER RENOVATION
-Storage down about 70%. Egress down over 80%. The bill back to a sensible share of revenue. And interior photos of unsold homes no longer public, which two agencies checked before renewing.
+LaunchStudio's fix (8 business days, €2,900):
+🖼️ Browser-side resizing to 2,400 pixels, compression and metadata stripping before upload, with thumbnail and medium variants created at upload
+🔐 Gallery and seller photos in a private bucket, with organisation-based storage policies and signed URLs valid for a few hours
+🌍 Photos for public listings copied to a public bucket with long cache durations
+🗃️ A metadata table linking every file to a listing
+🧹 A nightly job removing orphans, and deletion of sold listings' photos after an agreed retention period
+
+Storage dropped about 70%. Egress fell over 80%. The bill went back to a sensible share of revenue. And interior photos of unsold homes are no longer public, something two agencies checked before renewing.
 
 "I was paying to send fifteen-megabyte photos to thumbnails the size of a stamp, and anyone could see inside my clients' homes. Fixing it saved money and my reputation." - Lieke Mol
+
+What is your storage bill really paying for?
 
 https://launchstudio.eu/en/blog/supabase-storage-costs-and-cdn-for-user-files
 

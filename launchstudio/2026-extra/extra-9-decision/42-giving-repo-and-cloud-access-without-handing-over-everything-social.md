@@ -1,21 +1,22 @@
-🚨 A Firebase service account key was still live eight months after the code using it was deleted. Nobody had told it to stop working. 😳
+Eight months of moving fast vs scoped access. Routewise, before and after.
 
-Trust is not an access model. Clicking Invite and picking the highest role is how founders get here: 🧠
+Thijs Bakker, a solo founder in Eindhoven, built Routewise with Cursor, a Supabase backend and Stripe subscriptions: a route-planning and proof-of-delivery tool for independent couriers. Before bringing in outside help for security and payment hardening, he ran a credential audit as part of setting up scoped access.
 
-❌ A `service_role` key pasted into a Cursor chat and a Discord thread
-❌ A former designer still holding Write access, plus an unexplained deploy key
-❌ A personal repo with no audit log and no clean way to offboard anyone
-❌ A registrar login shared over chat - the credential that can take your identity
+BEFORE ➜ AFTER
 
-✅ Grant capability, not ownership: Write on GitHub, Developer on Supabase, never Admin
-✅ Move contracted work into its own GitHub org and Supabase organisation first
-✅ Use restricted Stripe keys and a scoped Cloudflare zone role, not the registrar login
-✅ Write the revocation checklist the day you grant access, while you remember every click
+A Firebase service account JSON from an abandoned early version, still in git history, key still enabled in IAM eight months later ➜ Firebase key disabled at source
+The Supabase service_role key pasted into a Cursor chat and a Discord thread while debugging ➜ Supabase keys rotated
+A former freelance designer still holding Write access to the repo ➜ Stale collaborator removed
+A 2025 deploy key nobody could account for ➜ Deploy key removed
+Broad access by default ➜ Write on a protected main, Developer on a dedicated Supabase org, and a restricted Stripe key limited to Checkout and Customers
+No offboarding plan ➜ Offboarding on the final day in eleven minutes, against a written list
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we set up scoped access service by service so you keep control while your engineer gets real capability. 🔐
+None of it was malicious. Every one was a real exposure he would have carried into launch without noticing. Launch Ready package, RLS hardening, webhook verification and credential rotation: live in 9 business days, €2,900.
 
-His result: all three exposures resolved before the engagement began, run on scoped roles, offboarding done in eleven. 🚀
+"None of what I found was malicious. It was just eight months of moving fast, and every one of those credentials was a real exposure I'd have carried into launch without noticing." - Thijs Bakker
 
-👉 Talk to an engineer who reads AI-generated code daily - bring your repo and permissions: https://launchstudio.eu/en/blog/giving-repo-and-cloud-access-without-handing-over-everything
+Who still holds a key to your repo or database that shouldn't?
+
+https://launchstudio.eu/en/blog/giving-repo-and-cloud-access-without-handing-over-everything
 
 #IndieHacker #SupabaseSecurity #LaunchStudio #Manifera #AICoding #DevSecOps

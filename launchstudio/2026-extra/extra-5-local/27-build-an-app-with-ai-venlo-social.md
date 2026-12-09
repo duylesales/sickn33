@@ -1,21 +1,27 @@
-📰 BREAKING FROM VENLO: Cross-border freight tool gets cross-border tax wrong
+An open letter to every founder whose customers cross a border
 
-VENLO - A booking and documentation tool built specifically for freight between the Netherlands and Germany failed its first German customer within a single billing cycle, on exactly the cross-border rules it was built for.
+Dear founder,
 
-The tool, GrensVracht, was built in Cursor in about three weeks by Stijn Gerrits, who previously worked in cross-border freight coordination. It handles shipment booking, customs documentation checklists and invoicing. Carriers on the Dutch side loved it.
+Stijn Gerrits built his product specifically for a cross-border problem. His own invoicing still got the cross-border rules wrong.
 
-WHAT HAPPENED
-The first German carrier's accountant flagged GrensVracht's invoices as non-compliant. Cursor had built the invoicing module on Dutch VAT rules throughout, with no logic for intra-EU cross-border freight, which follows different VAT rules than domestic transactions.
+Based in Venlo, with a background in cross-border freight coordination, Stijn built GrensVracht with Cursor in about three weeks: booking and documentation for small freight carriers moving goods between the Netherlands and Germany, covering shipment booking, customs documentation checklists and invoicing. Dutch carriers loved it. The first German carrier to sign up hit a wall almost immediately.
 
-THE RESPONSE
-LaunchStudio engineers rebuilt the invoicing logic to apply reverse-charge VAT correctly to qualifying cross-border freight, added country-aware address validation, and added SEPA direct debit next to the existing iDEAL option. The work took 7 business days and cost €1,400.
+Cursor had built the invoicing module assuming Dutch VAT rules throughout. There was no logic for intra-EU cross-border freight, which follows different VAT rules from domestic transactions. The German carrier's accountant flagged the invoices as non-compliant within the first billing cycle.
 
-LATEST
-GrensVracht's German carrier segment has since grown from one customer to seven in two months. Two of them named compliant invoicing as a condition of signing.
+In 7 business days, for €1,400, LaunchStudio:
+- rebuilt the invoicing logic to apply reverse-charge VAT correctly to qualifying cross-border freight transactions,
+- added country-aware address validation,
+- and added SEPA direct debit as a payment option next to his existing iDEAL integration.
 
-FOUNDER COMMENT
+Over the following two months, GrensVracht's German carrier segment grew from one customer to seven. Two of them cited compliant invoicing directly as a condition of signing.
+
 "I built GrensVracht for exactly this cross-border problem, and my own invoicing still got the cross-border tax rules wrong. LaunchStudio caught what I couldn't see from the inside." - Stijn Gerrits
 
-More on this story: https://launchstudio.eu/en/blog/27-build-an-app-with-ai-venlo
+With respect for your customers' accountants,
+The LaunchStudio team
+
+P.S. Which country's rules did your AI tool assume when it built your invoices?
+
+https://launchstudio.eu/en/blog/27-build-an-app-with-ai-venlo
 
 #AINativeFounder #LaunchStudio #Manifera #CrossBorderVAT #Venlo

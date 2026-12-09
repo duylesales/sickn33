@@ -1,35 +1,29 @@
-🔍 CASE FILE: The Policies That Were Never Consulted
+🧾 BEFORE ➜ AFTER: the invoice portal with perfect policies nobody used
 
-THE CLIENT
-Ahmed Benali, Den Haag. Built Factuurportaal with v0, Next.js and Supabase: freelancers and small agencies send invoices to clients, who view and pay them online.
+Ahmed Benali built Factuurportaal with v0, Next.js and Supabase: freelancers and small agencies send invoices, clients view and pay them online. He'd carefully written Row Level Security policies. Then, adding reporting with Cursor, the agent installed Prisma and moved most data access into server actions.
 
-THE ALIBI
-Ahmed had done his homework. After reading about Supabase security, he carefully wrote Row Level Security policies.
+A client changed the invoice number in a URL and saw another freelancer's invoice.
 
-THE INCIDENT
-A client changed the invoice number in a URL, by accident, and saw another freelancer's invoice meant for a different client.
+BEFORE: Prisma connected with the postgres role from the default connection string, bypassing every RLS policy
+AFTER: one clear pattern. Prisma on the server with authorisation enforced in code through scoped helpers, the browser client only for reads protected by RLS
 
-THE INVESTIGATION
-While adding reporting features, Cursor had installed Prisma and moved most data access into server actions. Prisma connected with the postgres role from the default connection string. That role bypasses every RLS policy. The policies were there. Nobody was asking them.
+BEFORE: 14 of 23 server actions and API routes loaded or updated records by ID without an ownership check
+AFTER: all 23 rewritten with helpers that require the user's organisation scope, each with negative authorisation tests
 
-FURTHER EVIDENCE
-• 14 of 23 Prisma server actions and routes loaded or updated records by ID with no ownership check
-• Some screens used the Supabase client in the browser as well
-• Schema changes made both in the dashboard and through Prisma migrations
-• Direct connections from serverless functions, failing at month-end invoice peaks
+BEFORE: schema changes made in both the Supabase dashboard and Prisma migrations
+AFTER: one migration history, with RLS policies kept in SQL migrations as a second layer
 
-THE RESOLUTION (LaunchStudio, €3,500)
-• Exposure closed within a day
-• Every data access path documented, and one clear pattern chosen: Prisma server-side with authorisation in scoped helper functions, the browser client only for RLS-protected reads
-• All 23 server actions rewritten to require the user's organisation scope, each with negative authorisation tests
-• One migration history, with RLS kept in SQL as a second layer
-• Prisma through the Supabase pooler, and project instructions telling Cursor which pattern to follow
-Full cleanup: 9 business days.
+BEFORE: serverless functions opening direct connections that failed at month-end invoice peaks
+AFTER: Prisma through the Supabase pooler with suitable settings
 
-CASE CLOSED
-Month-end connection errors disappeared. The new tests have since caught two AI-generated changes that would have brought unscoped queries back.
+BEFORE: Cursor choosing patterns on its own
+AFTER: project instructions telling it which pattern to follow
+
+LaunchStudio closed the exposure within a day. The full cleanup took nine business days, €3,500. Month-end connection errors disappeared, and the tests have since caught two AI-generated changes that would have brought unscoped queries back.
 
 "I had written all the right policies. I just didn't know that the code doing most of the work wasn't using them." - Ahmed Benali
+
+Prisma or Drizzle in an AI-written app?
 
 https://launchstudio.eu/en/blog/prisma-or-drizzle-in-an-ai-written-nextjs-app
 

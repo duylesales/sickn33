@@ -1,21 +1,31 @@
-🚨 By editing the API payload in browser DevTools, any logged-in driver could pull up GPS coordinates for rival transport companies' vehicles - no hack, just a missing WHERE clause. 😳
+One missing WHERE clause away from a breach. VlootSlim, phase by phase.
 
-The scariest part: this bug works perfectly in every demo and every single-customer pilot. It only becomes visible the moment a second paying customer's data lands in the same table. 🧠
+PHASE 1: The pilots
+Liesbeth Koeman, a founder in Rotterdam, built VlootSlim: a fleet telematics and vehicle maintenance SaaS, with 8 small logistics pilot customers.
 
-❌ AI scaffolding tools model data around `user_id = auth.uid()`, which collapses the moment a company has multiple team members and permission tiers
-❌ Application-level tenant filtering requires perfect discipline on every single query, forever - one missed filter in an export endpoint exposes every tenant
-❌ A national transport carrier's pre-pilot security audit found exactly that: client-side filtering anyone could bypass
-❌ Teams that lock down the database often leave file storage buckets world-readable with guessable URLs - the same breach with extra steps
+PHASE 2: The big prospect
+A national transport carrier with 180 vehicles requested a pilot. First, an external cybersecurity architecture review before connecting their fleet API.
 
-✅ Every record carries a foreign key to a tenants table with junction tables for roles and memberships
-✅ Database-enforced Row-Level Security - PostgreSQL refuses to return cross-tenant rows no matter what the application code does or forgets
-✅ Tenant-scoped storage buckets, not just database tables
-✅ Automated tests that spin up two fake tenants and fail the deploy pipeline if any cross-tenant read succeeds
+PHASE 3: The finding
+VlootSlim's vehicle locations table relied on client-side filtering. By modifying the API payload in browser DevTools, any logged-in driver could query GPS coordinates for vehicles belonging to rival transport companies.
 
-At **LaunchStudio**, backed by Manifera's 11+ years building secure multi-tenant architectures for European industry leaders. 🔍
+PHASE 4: The re-architecture
+Liesbeth engaged LaunchStudio to rebuild the multi-tenant foundation:
+- every database table restructured to enforce strict tenant_id foreign keys,
+- PostgreSQL Row-Level Security restricting all reads, inserts and updates to the authenticated organisation,
+- a secure workspace-switching mechanism so fleet managers can oversee multiple subsidiaries cleanly.
+Launch Ready Package, multi-tenant database restructuring, RLS policies and workspace switching: completed in 6 business days, €2,400.
 
-Liesbeth's VlootSlim passed the enterprise re-audit with zero findings and closed a €32,000 annual contract - rebuilt in 6 business days for €2,400. 🚀
+PHASE 5: The re-audit
+VlootSlim passed the enterprise security re-audit with zero findings.
 
-👉 Audit your multi-tenant security before onboarding enterprise clients: https://launchstudio.eu/en/blog/multi-tenant-trap-saas-architecture-isolation
+PHASE 6: The contract
+A €32,000 annual recurring contract with the national logistics provider.
+
+"We were one missing WHERE clause away from a catastrophic privacy breach. LaunchStudio turned our fragile prototype into a fortress where tenant data is isolated at the database level. That gave our enterprise clients the confidence to sign." - Liesbeth Koeman
+
+Is your tenant isolation enforced in the database, or filtered in the browser?
+
+https://launchstudio.eu/en/blog/multi-tenant-trap-saas-architecture-isolation
 
 #LaunchStudio #Manifera #SaaSSecurity #MultiTenant #RowLevelSecurity #Supabase #B2BSaaS

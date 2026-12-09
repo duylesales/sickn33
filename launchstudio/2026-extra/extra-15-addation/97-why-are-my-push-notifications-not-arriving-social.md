@@ -1,27 +1,23 @@
-🔔 Afhaalklaar
-"Your order is ready to collect!"
+"No more queues" was the promise. Here's why it didn't hold, and what changed.
 
-Delivered to: Android users who'd used that device last.
-Not delivered to: most iPhone users. Or anyone after the keys changed. Or anyone after the push handler disappeared.
+Lars Visser built Afhaalklaar with Lovable and Supabase: a PWA for bakeries and delis where customers order ahead and get a notification when their order is ready. Eleven shops used it. Yet many customers still waited at the counter, or came far too late, saying the notification never arrived. On Lars's Android phone, it always did.
 
-Lars Visser built Afhaalklaar with Lovable and Supabase: a PWA where customers of bakeries and delis order ahead and get a notification when their order is ready. Eleven shops used it, and the shop owners' pitch was simple: no more queues.
+BEFORE ➜ AFTER
 
-But customers kept waiting at the counter, or arriving far too late, saying they never got the message. On Lars's Android phone, everything worked. What the investigation found:
-• iPhone users, about 60% of customers, mostly ordered from Safari without adding the app to their home screen, so web push could never reach them
-• The subscription was one field on the user profile, so people with a laptop and a phone only got notifications on whichever device they'd used last
-• A prompt had regenerated the VAPID keys, silently breaking every older subscription, and the sending function ignored the errors
-• A later prompt had replaced the service worker with a caching-only version that had no push handler
+iPhone users, about 60% of customers, ordered from Safari without installing the app, so web push could never reach them ➜ Customers choose push or SMS at checkout. iPhone users without the app see a short guide and default to SMS through a Dutch SMS provider
+One subscription field per user, so only the last-used device got notified ➜ A table with one row per device, refreshed on each app open
+A prompt regenerated the VAPID keys and older subscriptions silently died ➜ Stable VAPID keys in server secrets
+The sending function ignored error responses ➜ Subscriptions removed on 404 or 410, and every send logged with its result
+A later prompt swapped in a caching-only service worker with no push handler ➜ A Workbox-based service worker with a push handler
+No idea what was delivered ➜ A simple dashboard showing delivery rates per channel
 
-The fix (LaunchStudio, 6 business days, €2,000):
-✓ Stable VAPID keys in server secrets, and a push handler in a Workbox-based service worker
-✓ Subscriptions in a table with one row per device, refreshed on every app open and removed on 404 or 410 responses
-✓ Every send logged with its result
-✓ A choice at checkout between push and SMS, with iPhone users who haven't installed the app getting a short guide and SMS by default, through a Dutch SMS provider
-✓ A simple dashboard showing delivery rates per channel
+The result: more than 95% of "order ready" messages now reach customers, by push or SMS. Shop owners reported shorter queues within weeks, and the share of orders collected within 15 minutes of being ready rose from about half to over 80%.
 
-More than 95% of "order ready" messages now arrive, by push or SMS. Queues shortened within weeks, and orders collected within 15 minutes of being ready rose from about half to over 80%.
+6 business days. €2,000.
 
 "My notification feature worked perfectly, on my phone. For most of my customers' customers, it didn't exist." - Lars Visser
+
+Have you tested your notifications on an iPhone that never installed your app?
 
 https://launchstudio.eu/en/blog/why-are-my-push-notifications-not-arriving
 

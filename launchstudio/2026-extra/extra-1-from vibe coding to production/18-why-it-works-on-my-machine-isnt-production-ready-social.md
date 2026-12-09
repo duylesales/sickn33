@@ -1,21 +1,24 @@
-🚨 Route optimization ran in under a second - every single local test. At real order volume, the same logic took over 4 minutes. The code wasn't wrong. The scale was invisible. 📊
+Does your app work at your customers' scale, or only at yours? Tick what's true:
 
-"It works on my machine" is a real, specific gap - not a joke about carelessness. 🧠
+☐ You test with a small local dataset you entered yourself.
+☐ Performance has been excellent in every test.
+☐ Your real customers' data volume is many times bigger.
+☐ You've never tested at that volume.
+☐ The tool has to finish in a fixed time window.
 
-❌ Your local connection, data, and traffic have nothing in common with production
-❌ Small, clean test data hides how code behaves at real volume
-❌ Local testing is inherently sequential - it can't reproduce concurrent access AT ALL
-❌ "More local testing" doesn't close this gap - it's a different category of condition
+How many did you tick? Bas Dekker's PakketPlanner ticked them all.
 
-✅ Test against realistic data VOLUME, not just data that confirms the feature works
-✅ Simulate degraded network conditions, not just your fast stable connection
-✅ Concurrent access bugs only surface under genuinely simultaneous use
-✅ Fixing scale issues is often a targeted fix, not a full rearchitect
+Bas, a former warehouse logistics analyst in Almere, built PakketPlanner with Cursor: an AI tool that sequences delivery routes for small parcel delivery businesses from daily order volumes. Against his test set of about 50 orders, optimisation finished in under a second, every time. He launched with confidence. Then a delivery company uploaded its real daily volume of roughly 800 orders. Route planning took over four minutes, unusable for a tool meant to run each morning before drivers leave.
 
-At **LaunchStudio**, we test against exactly these production-specific conditions your local machine structurally can't simulate. Backed by Manifera's real-world deployment experience. 🛡️
+What LaunchStudio found and fixed in 6 business days, for €1,550:
+✔ The diagnosis: the optimisation output was entirely correct, but its processing time grew disproportionately with order count
+✔ A more efficient optimisation approach designed to scale with realistic volumes
+✔ 800 orders now processed in under eight seconds, instead of over four minutes
 
-His result: 800-order processing time cut from 4+ minutes to under 8 seconds - before a client ever hit the wall. 🚀
+"It worked perfectly every single time I tested it. I just never tested it with anything close to real volume, because I never had real volume to test with. The bug wasn't in the logic - the logic was completely correct - it just fell apart at a scale I couldn't reproduce on my own laptop." - Bas Dekker
 
-👉 Get tested against conditions your local setup can't reproduce: https://launchstudio.eu/en/blog/why-it-works-on-my-machine-isnt-production-ready
+Have you tested your app at your biggest customer's volume?
+
+https://launchstudio.eu/en/blog/why-it-works-on-my-machine-isnt-production-ready
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #ProductionReady

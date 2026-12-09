@@ -1,20 +1,23 @@
-🚨 One customer's "export all records" request began taking noticeably longer as their data grew. During one particularly large export, several unrelated customers experienced a platform-wide slowdown. It worked flawlessly for months - right up until their biggest customer's data actually got big. 📊
+Scale myths, from a farm management SaaS whose biggest customer slowed everyone down.
 
-AI for software engineering multiplies whatever discipline a team already has. It doesn't supply the missing discipline - it just accelerates whatever's already there, gaps included. 🧠
+Nina Postma, a former agricultural cooperative administrator in Assen, built AkkerData with Bolt: an AI-assisted farm management SaaS helping farms track crop cycles, equipment logs and yield data. Over several months it grew from a small pilot to dozens of farms.
 
-❌ "Export all my data" is a common, reasonable feature AI tools implement readily - the risk is whether the query has ANY limit on how much it pulls at once
-❌ At launch, with a modest dataset, an unbounded query returns quickly regardless of whether a limit exists - nothing yet to strain
-❌ As real data accumulates over months, that same query against a much larger dataset can strain shared infrastructure platform-wide
-❌ The endpoint did exactly what it was built to do at every scale it was tested against - this is a missing safeguard, not a bug
+MYTH: If it worked for months, it will keep working.
+FACT: As one larger customer's data grew substantially, their routine "export all records" request got noticeably slower.
 
-✅ Add sensible pagination and resource limits to every data-heavy endpoint
-✅ A bounded, well-understood engineering task - the real cost is identifying every endpoint where this discipline was never applied
-✅ The same pattern applies to CRM records, transaction histories, or any steadily growing dataset, not just one vertical
+MYTH: One customer's heavy use only affects that customer.
+FACT: During one particularly large export, several unrelated customers saw a temporary but noticeable slowdown across the entire platform.
 
-At **LaunchStudio**, we perform exactly this kind of scale-readiness audit for growing SaaS products. Backed by Manifera's 11+ years building systems that handle genuinely large production datasets. 🛡️
+MYTH: Exports are a harmless convenience feature.
+FACT: LaunchStudio's review found the export endpoint had no pagination or resource limit at all. It pulled an unbounded number of records into memory in a single request.
 
-Her result: pagination and resource limits implemented across every export and reporting endpoint - zero change to how customers use the feature. 🚀
+MYTH: Fixing it means changing the feature customers rely on.
+FACT: LaunchStudio added pagination and sensible resource limits across AkkerData's export and reporting endpoints. From each customer's perspective, the export works the same. Scale-readiness audit and resource-limit implementation: 8 business days, €2,500.
 
-👉 Start now - from prototype to a live product in weeks, not months: https://launchstudio.eu/en/blog/ai-for-software-engineering-force-multiplier-not-replacement
+"It worked flawlessly for months at our original scale, which is exactly why nobody thought to revisit it. It only became a real problem once our biggest customer's data actually got big." - Nina Postma
+
+What happens to everyone else when your biggest customer clicks "export all"?
+
+https://launchstudio.eu/en/blog/ai-for-software-engineering-force-multiplier-not-replacement
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #ProductionReady

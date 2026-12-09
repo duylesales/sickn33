@@ -1,20 +1,22 @@
-🤖 Lisanne Beumer was building "EigenModel," a support-ticket triage tool. Convinced accurate routing needed a model trained on her own domain, she spent six weeks training a custom model from scratch with limited ML experience of her own. 😅
+Lisanne Beumer spent six weeks trying to train her own AI model. The problem it was meant to solve didn't need one.
 
-Wanting to "make your own AI" usually disguises a much smaller, much more solvable problem. 🧠
+Lisanne, a founder in Sliedrecht, was building EigenModel: a customer-support triage tool to route incoming tickets to the right team automatically. She was convinced accurate routing needed a model trained specifically on her domain. So, with limited machine learning experience of her own, she gathered historical ticket data, tried to label it, and iterated on training run after training run.
 
-❌ Six weeks gathering historical ticket data and attempting to label it
-❌ Training runs that never beat a well-configured off-the-shelf model
-❌ The real issue was never a knowledge gap - it was missing categories and examples in the prompt
-❌ The training detour pushed her launch back by over a month
+Six weeks in, her custom model still wasn't performing better than a well-configured off-the-shelf option.
 
-✅ Try a seriously engineered prompt and context pipeline before ever training from scratch
-✅ Feed the existing model structured examples of correctly-routed past cases
-✅ Solve accuracy, differentiation, or trust problems at the prompt layer, not the training layer
+The actual problem was much smaller. Tickets weren't being routed correctly because the prompts given to an off-the-shelf model lacked the specific categories, edge cases and examples it needed to route accurately out of the box. Not a knowledge gap that required training data. A prompt-design and context problem.
 
-At **LaunchStudio**, our team - including engineers based in Singapore - brings Manifera's enterprise-grade engineering to walk founders back from training detours toward pipelines that actually ship. 🛡️
+She brought the project to LaunchStudio. Engineers built a proper prompt and context pipeline on an existing capable model:
+- structured examples of past correctly-routed tickets,
+- clear categorical definitions,
+- replacing the entire custom-training effort.
 
-Her result: EigenModel's ticket routing beat her custom training attempts, built in days instead of the six weeks already spent. 🚀
+Prompt pipeline and routing logic build: 4 business days, €900. EigenModel's routing reached higher accuracy than the custom training attempts had achieved, built in days instead of weeks. But the detour had already pushed her launch back by over a month.
 
-👉 About to start training your own model? Book a free 15-minute intro call first: https://launchstudio.eu/en/blog/make-own-ai-wrong-problem
+"I thought training my own model would make the product more mine. It just made it later." - Lisanne Beumer
+
+Is the problem you're about to train a model for really a prompt and context problem?
+
+https://launchstudio.eu/en/blog/make-own-ai-wrong-problem
 
 #AINativeFounder #LaunchStudio #Manifera #PromptEngineering #AIStrategy

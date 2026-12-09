@@ -1,20 +1,17 @@
-🚨 A volunteer with a technical background, testing out of idle curiosity, modified the filename portion of a download URL - and retrieved a server configuration file that had nothing to do with any uploaded document at all. He genuinely wasn't trying to cause trouble, just curious what would happen. 📁
+A church volunteer wondered what would happen if he changed a filename in a download link.
 
-A weekly, incident-free download is exactly the kind of ordinary success that makes it easy to assume a feature is simply fine. What it never tests: a deliberately crafted filename. 🧠
+He wasn't trying to cause trouble. He had a technical background and some idle curiosity. He modified the filename part of a download URL in GemeenteBeheer, and got back a server configuration file that had nothing to do with any uploaded document.
 
-❌ Constructing a file path by combining a base folder with whatever filename was requested works correctly for every legitimate filename tested
-❌ Without validation against directory traversal ("../" sequences), a crafted filename can point outside the intended folder entirely
-❌ Every legitimate download produces the correct result every time - no version of honest use ever constructs a traversal sequence
-❌ Community and nonprofit tools are just as exposed as any other - automated scanners don't discriminate by size or perceived importance
+GemeenteBeheer is an AI-assisted church and community organisation management tool, built with Bolt by Max Hoekstra, a former church volunteer coordinator in Zutphen. Administrators upload and share meeting minutes and internal documents through a straightforward file-download feature.
 
-✅ Validate that any requested filename resolves strictly within the intended folder
-✅ Reject anything that would resolve outside it, regardless of how the traversal attempt is disguised or encoded
-✅ This shows up anywhere user input influences which file gets accessed - not just explicit "download" features
+LaunchStudio's review found why the volunteer could reach that file. The download feature built file paths directly from the requested filename, without checking that the result stayed inside the intended documents folder.
 
-At **LaunchStudio**, we check for exactly this pattern across file-handling features as standard in our security review. Backed by Manifera's 11+ years securing file-handling logic across production systems. 🛡️
+The fix: strict path validation, so every download request resolves only within the intended folder. Administrators upload and download their documents exactly as before. Path traversal remediation and file access validation: 7 business days, €2,200.
 
-His result: strict path validation implemented, every request confined to the intended folder - legitimate uploads and downloads unchanged. 🚀
+"He genuinely wasn't trying to cause trouble, just curious what would happen. It could just as easily have been someone with much less good-natured intentions poking at the exact same thing." - Max Hoekstra
 
-👉 Forward us your prototype link for a free assessment: https://launchstudio.eu/en/blog/the-ai-security-vulnerabilities-hiding-in-a-working-prototype
+What can your download feature reach if someone edits the filename?
+
+https://launchstudio.eu/en/blog/the-ai-security-vulnerabilities-hiding-in-a-working-prototype
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #WebSecurity

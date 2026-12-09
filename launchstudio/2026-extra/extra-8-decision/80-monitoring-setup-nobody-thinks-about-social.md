@@ -1,21 +1,30 @@
-📉 His API returned 500 errors to every user outside the Netherlands for 72 straight hours. He found out through a casual conversation with a user - not his dashboard, which looked fine every single morning. 😳
+Myths about "I check my app every morning".
 
-"Works for me" is structurally biased toward missing exactly the problems that matter - because your own browser always sends the header a broken endpoint was silently rejecting. Here's the gap: 🧠
+Jeroen Smit, an indie hacker in Groningen, had run his Lovable-built SaaS for six weeks.
 
-❌ Personal testing checks from a fast connection, cached assets, and your own location - never the failure mode a real user hits
-❌ No external uptime checks means outages get discovered by users, hours or days later
-❌ No error tracking turns "a user says something broke" into a guessing game with no stack trace
-❌ Database storage, function quotas, and API rate limits fail as total surprises instead of visible runway
+MYTH: If the app works when you check it, it works for everyone.
+FACT: Through a casual conversation with a user, Jeroen discovered the API had been returning 500 errors for the previous 72 hours to every user outside the Netherlands.
 
-✅ External uptime checks from multiple global locations hitting your core user flows, not just the homepage
-✅ Sentry-style error tracking capturing frontend and backend exceptions with full context
-✅ Alerts routed by severity - critical issues page immediately, everything else goes to a digest
-✅ €600 add-on (monitoring + alerting configuration) - configured in 2 business days
+MYTH: An outage that big would get reported straight away.
+FACT: Nobody reported it. He found out by chance.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, monitoring is calibrated from having seen what actually predicts an incident versus what's just noise. 🔍
+MYTH: Bugs show up for the founder too.
+FACT: A Vercel edge function crashed on requests without an Accept-Language header, which only affected users whose browsers didn't send one. Jeroen's own browser always did, so his manual checks showed a perfectly working product.
 
-Jeroen Smit's monitoring stack has since caught three issues before a single user reported them - including a certificate warning that would have made his site look unsafe within 72 hours. 🚀
+MYTH: Monitoring is something for later.
+FACT: LaunchStudio set up monitoring that would have caught the error within 5 minutes:
+- external health checks from multiple global locations,
+- Sentry error tracking configured to alert on any spike in 500 responses,
+- a Vercel log drain capturing function errors with full request context.
+A €600 add-on, configured in 2 business days.
 
-👉 Set up monitoring before your next user discovers a problem you could have caught: https://launchstudio.eu/en/blog/monitoring-setup-nobody-thinks-about
+MYTH: Once it's set up, it rarely matters.
+FACT: The monitoring stack has since caught three issues before any user reported them, including a certificate warning that would have made the site look unsafe to visitors within 72 hours.
+
+"I checked my app every morning and it worked fine. Turns out 'works for me' and 'works for everyone' are different things." - Jeroen Smit
+
+How would you know if your app broke only for users who aren't you?
+
+https://launchstudio.eu/en/blog/monitoring-setup-nobody-thinks-about
 
 #LaunchStudio #Manifera #Monitoring #Observability #IndieHacker #ProductionReady #SaaSFounders

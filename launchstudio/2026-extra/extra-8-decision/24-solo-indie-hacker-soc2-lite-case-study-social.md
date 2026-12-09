@@ -1,21 +1,26 @@
-🚨 A security questionnaire landed in his inbox with a two-week deadline. He built his SaaS entirely alone. There was no one else to hand it to. 😳
+One founder, one questionnaire, one deadline (dramatized, real facts)
 
-"SOC 2" sounds like something only big companies with compliance teams need. Here's why solo founders keep getting this wrong: 🧠
+FREIGHT BROKERAGE: We'll do a paid enterprise trial. First, complete this lightweight security questionnaire: access controls, encryption, incident response. You have two weeks.
+MILAN: (alone at his desk) I have no team.
 
-❌ Assuming full audited SOC 2 is the bar an enterprise trial actually requires
-❌ Trying to DIY compliance controls over a few late nights under deadline
-❌ A self-taught implementation can look complete to the person who built it
-❌ Treating each new enterprise ask as a fresh scramble instead of reusable work
+Day three.
 
-✅ "SOC 2 Lite" is a bounded, specific set of controls - not an open-ended project
-✅ Access control, encryption, logging, documented incident response
-✅ Scoped against the buyer's actual questionnaire, not a generic checklist
-✅ Do it right once and every future enterprise conversation gets easier
+MILAN: I've implemented what I believe is proper role-based access control. But how do I know it would satisfy their reviewer, and not just look complete to me, the person who built it?
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we close this exact gap fast - even with days, not weeks, left on the clock. 🛡️
+Six business days left. Milan brings AuditTrail to LaunchStudio.
 
-His result: passed his freight brokerage's security review with two days to spare - trial started on schedule. 🚀
+ENGINEER: Send us the actual questionnaire.
+MILAN: Here.
+ENGINEER: Your access control is partially correct. It's missing consistent enforcement across two of AuditTrail's five core modules.
+MILAN: Can it be done in time?
+ENGINEER: We'll complete the remaining controls and the documentation directly against the questionnaire's specific requirements.
 
-👉 Send us your buyer's questionnaire: https://launchstudio.eu/en/blog/solo-indie-hacker-soc2-lite-case-study
+Milan de Vries, a solo indie hacker in Venlo, built AuditTrail with Cursor, entirely alone over eight months: a compliance logging tool for small logistics companies. Launch & Grow Package, access control and SOC 2 Lite readiness: live in 6 business days, €3,200. AuditTrail passed the freight brokerage's security review with two days to spare, the paid trial began on schedule, and Milan now has documented controls ready to reuse for his next enterprise inbound.
+
+"I thought I'd have to become a compliance expert overnight, alone, with a clock running. Instead I sent someone the actual questionnaire and they told me exactly what was missing." - Milan de Vries
+
+How would you verify your own security work against a buyer's questionnaire?
+
+https://launchstudio.eu/en/blog/solo-indie-hacker-soc2-lite-case-study
 
 #IndieHacker #SOC2 #LaunchStudio #Manifera #SoloFounder #SaaS

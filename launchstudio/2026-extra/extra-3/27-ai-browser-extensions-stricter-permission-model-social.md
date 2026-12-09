@@ -1,20 +1,22 @@
-🚨 Sander submitted PaginaSamenvatter to the Chrome Web Store expecting a routine approval. Instead: rejected. The extension requested access to read and modify content on every website a user visited - for a tool that only ever needed to summarize the one page someone actively chose. He'd never thought about the difference. 🧩
+An open letter to every founder building a browser extension with AI tools
 
-"Works on every site" and "has standing access to everything on every site" feel identical while you're building. They are not the same claim. 🧠
+Dear founder,
 
-❌ AI coding tools default to requesting broad, all-sites host permissions - the simplest path to guaranteed functionality
-❌ The extension read full page content when a narrower, targeted extraction would have done the job
-❌ No clear boundary around what data actually left the browser versus what stayed local
-❌ Functional testing confirms an extension works - it never checks whether its permission scope is proportionate
+Does your extension ask for access to every website your users visit? Sander Kloosterman's did, by default.
 
-✅ Request access only when the user explicitly activates the feature on a specific page, not standing broad access
-✅ Compare every requested permission against a concrete justification for why the functionality needs it
-✅ Process data locally wherever genuinely possible, and disclose clearly what does leave the browser and why
+Sander, a former research analyst in Wageningen, built PaginaSamenvatter with Cursor: an AI browser extension that summarises long articles and research papers into concise key points. As generated, it requested permission to read and modify content on every website the user visited.
 
-At **LaunchStudio**, we review AI browser extensions specifically for permission scope proportionality before store submission - closing the gap between an AI tool's default broad-access pattern and what reviewers and users actually expect. Backed by Manifera's experience navigating platform-specific review processes. 🛡️
+The Chrome Web Store rejected the first submission. Its review flagged that the broad, all-sites permission wasn't proportionate to the stated summarisation function, which reasonably only needed access to the specific page a user chose to summarise. Not standing access to every site they might ever visit.
 
-His result: PaginaSamenvatter passed store review on resubmission, with a permission model that's clearer for privacy-conscious users too. 🚀
+LaunchStudio restructured the permission model so the extension requests access only when a user explicitly activates summarisation on a specific page. PaginaSamenvatter passed store review on resubmission. A bonus: privacy-conscious users now get a clearer, more accurate picture of what the extension does and doesn't access. Permission scoping and store resubmission: 3 business days, €850.
 
-👉 About to submit your extension? Let's scope its permissions before a store review flags them: https://launchstudio.eu/en/blog/ai-browser-extensions-stricter-permission-model
+"I genuinely didn't think about the difference between 'works on every site' and 'has standing access to everything on every site,' since functionally they felt the same to me while building it. The store review's rejection was the first time anyone had actually pushed back on that specific distinction." - Sander Kloosterman
+
+Ask only for what you need,
+The LaunchStudio team
+
+P.S. Which permissions does your extension request that it doesn't strictly need?
+
+https://launchstudio.eu/en/blog/ai-browser-extensions-stricter-permission-model
 
 #AINativeFounder #LaunchStudio #Manifera #BrowserExtensions #PrivacyByDesign

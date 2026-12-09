@@ -1,20 +1,24 @@
-🚨 Sem's AI coding tool, Cursor, recommended a geolocation library early on - confidently, the same way it recommends everything. He accepted it without a second thought. Turns out the library had already been deprecated by its maintainers months before he even started building RouteCalc. 📦
+RouteCalc and the library that was already deprecated, step by step.
 
-A confident recommendation and a current one aren't automatically the same claim. 🧠
+STEP 1: The recommendation
+Sem Vermeer, a former logistics analyst in Zwolle, built RouteCalc with Cursor: an AI tool optimising multi-stop delivery routes for small courier businesses. Early on, Cursor recommended and implemented a specific geolocation calculation library.
 
-❌ AI tools' training data has a fixed cutoff - they have no built-in way of knowing their own suggestion has gone stale
-❌ A deprecated package can keep working exactly as before for a long time, with the real risk being zero future security patches - invisible in normal testing
-❌ It's not just packages - entire recommended approaches (like an auth pattern) can be quietly superseded the same way
-❌ AI tools never hedge or flag "this was current as of training" - the confident tone is identical whether the suggestion is fresh or stale
+STEP 2: The trust
+Sem accepted it without checking its current status. The recommendation was confident and fluent, like every recommendation the tool makes.
 
-✅ Cross-check any significant AI-suggested dependency against its actual current maintenance status before adopting it
-✅ Treat this as a check at the moment of adoption, alongside (not instead of) your regular dependency audits
-✅ A quick look at the package's repo or registry status barely costs more time than accepting the suggestion blind
+STEP 3: The review
+Ahead of launch, LaunchStudio ran a dependency review.
 
-At **LaunchStudio**, we check both the currency of AI-suggested dependencies at adoption and their ongoing maintenance status over time. Backed by Manifera's 11+ years of engineering discipline staying current with evolving ecosystem standards. 🛡️
+STEP 4: The finding
+The library had been officially deprecated by its maintainers several months before Sem even started building. The deprecation notice recommended a different, actively maintained alternative. The information was public and easy to check, but Cursor's training data simply predated it.
 
-His result: the deprecated library was replaced with the actively-maintained alternative before launch - closing a gap that would've meant RouteCalc's core routing depended on an unmaintained package from version one. 🚀
+STEP 5: The fix
+LaunchStudio replaced the deprecated library with the recommended, actively maintained alternative before launch. Without that, RouteCalc's core routing would have depended on a package with no ongoing security maintenance from its very first version. Dependency currency review and replacement: 2 business days, €650.
 
-👉 Wondering what your AI tool quietly recommended that's already outdated? Send us your prototype link: https://launchstudio.eu/en/blog/ai-coding-tool-suggests-deprecated-library
+"Cursor recommended it with total confidence, the same way it recommends anything, and I had no reason to question it. It turned out the library had already been deprecated for months by the time I started building, which the tool itself had no way of knowing since its training simply predated that deprecation." - Sem Vermeer
+
+Have you checked whether the libraries your AI tool chose are still maintained?
+
+https://launchstudio.eu/en/blog/ai-coding-tool-suggests-deprecated-library
 
 #AINativeFounder #LaunchStudio #Manifera #DependencyRisk #IndieHacker

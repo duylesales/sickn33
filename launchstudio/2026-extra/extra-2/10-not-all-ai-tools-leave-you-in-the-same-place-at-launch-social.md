@@ -1,20 +1,21 @@
-🚨 An agency almost quoted a client handoff the same way they quote every Lovable project, purely out of habit. It was a Cursor-built app instead - completely different kind of gap. They'd have been wrong in a way that made them look bad to the client. 😳
+An agency nearly quoted a Cursor project like a Lovable one. DineSlot, before and after.
 
-Not all AI tools leave the same gap behind. Knowing which one built it changes where you look first. 🧠
+Fleur Aarts runs a small digital agency in Arnhem. Her team took on DineSlot, a client's restaurant reservation app built entirely with Cursor by the client's technical cofounder, who then left the project. Fleur's team had to take it to launch without the original developer's context.
 
-❌ Lovable: strong full-stack scaffolding, but backend hardening (authz, rate limiting, validation) lags behind frontend polish
-❌ Bolt: fast iteration, but deployment config - env vars, build settings - is a common weak point for whoever takes it live
-❌ Cursor: developer-grade code, but a solo founder is both author and only reviewer - nothing gets an independent second look
-❌ v0: excellent UI generation, often no backend at all - whoever inherits it is starting from the interface inward
+BEFORE ➜ AFTER
 
-✅ Identify which tool built the existing prototype BEFORE quoting - mismatched assumptions lead to badly under- or over-scoped work
-✅ A Cursor project needing review isn't the same job as a v0 project needing a backend built from scratch
-✅ White-label partnership: your branding, our engineering, NDA-covered as standard
+A quote based on past Lovable-built clients: mostly cosmetic and deployment work ➜ A quick technical audit with LaunchStudio first
+"Cursor-built, so it's probably fine" ➜ Solid backend logic, but no independent security review at any point
+A solo cofounder as sole author and sole reviewer ➜ The independent review DineSlot had never received, under Fleur's agency branding
+Authorisation gaps nobody had a second perspective to catch ➜ Several authorisation gaps closed
+A quote built on habit ➜ An accurate scope to quote the client correctly
 
-At **LaunchStudio**, we work as a silent production partner across all four tools' outputs. Backed by Manifera's 11+ years across Node.js, Next.js, React, and beyond. 🛡️
+White-label independent security review: 5 business days, €1,500.
 
-Her result: the independent review the app never had, under her agency's branding - and an accurate scope to quote the client correctly. 🚀
+"We almost quoted this the same way we quote a Lovable handoff, purely out of habit. It's a completely different kind of gap, and we'd have been wrong in a way that made us look bad to the client." - Fleur Aarts
 
-👉 Freelancer or agency? We also work as your silent production partner: https://launchstudio.eu/en/blog/not-all-ai-tools-leave-you-in-the-same-place-at-launch
+Agencies: does your quote depend on which tool built the app, or on what's actually in it?
+
+https://launchstudio.eu/en/blog/not-all-ai-tools-leave-you-in-the-same-place-at-launch
 
 #Agency #Freelancer #LaunchStudio #Manifera #WhiteLabel

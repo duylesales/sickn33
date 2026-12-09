@@ -1,20 +1,26 @@
-📩 Wesley Dijkhuizen built "WerkAgenda," a staffing scheduling app, using Bolt - with an AI model auto-generating shift suggestions from uploaded schedules. Then a customer asked, in writing, exactly what data the AI provider retained from those schedules, and for how long. Wesley realized he genuinely didn't know - he'd never read the provider's retention terms himself.
+Your app sends customer data to an AI provider? Tick what's true:
 
-"I use a reputable AI provider" is a feeling. It's not an answer a customer can act on. 🧠
+☐ You chose the provider early, mainly for ease of integration
+☐ You've never read its data retention terms in detail
+☐ You don't know which plan tier you're on, or what it retains
+☐ You couldn't answer, in writing, how long the provider keeps your customers' data
+☐ You have no customer-facing explanation of how that data is handled
 
-❌ Wesley chose his AI provider based on ease of integration, never reading the retention terms
-❌ Nothing in building with Bolt prompts you to stop and check what a provider retains
-❌ The customer's question was reasonable - an ops team handling scheduling data, thinking about where it lands
-❌ The default plan tier didn't even offer a no-retention option
+How many did you tick? Wesley Dijkhuizen ticked all five, the day a customer asked.
 
-✅ Read the specific data retention and usage terms for your exact provider and plan
-✅ Confirm whether a no-retention or opt-out option exists on a paid or enterprise tier
-✅ Draft a plain-language, customer-facing data explanation before you're asked, not after
+Wesley, a founder in Heemskerk, built WerkAgenda with Bolt: a staffing scheduling app that uses an AI model to auto-generate shift suggestions from uploaded schedules. Customers liked it because it saved real planning time. Then one asked, in writing, exactly what data the provider retained from those schedules, and for how long. Not a hostile question: a reasonable one from an operations team handling employee scheduling data.
 
-At **LaunchStudio**, Manifera's Ho Chi Minh City-based engineers routinely help AI-native founders work through exactly this kind of provider-level privacy review. 🛡️
+Wesley brought WerkAgenda to LaunchStudio before responding:
+✔ The provider's terms reviewed for the exact plan WerkAgenda used, confirming what was and wasn't retained
+✔ A move to a plan tier with an explicit data-retention opt-out, since the default tier didn't offer one
+✔ A plain-language data-handling explanation to give customers proactively, not reactively
 
-His result: WerkAgenda now runs on a plan with confirmed no-retention terms, and Wesley has a documented answer ready for the next customer who asks. 🚀
+Provider terms review, plan migration and customer-facing data documentation: 3 business days, €650. WerkAgenda now runs on confirmed no-retention terms.
 
-👉 Send us your prototype link for free advice on what to check first: https://launchstudio.eu/en/blog/ai-privacy-issues-founders-dont-see-coming
+"I'd answered every question about my product with confidence except this one. The honest answer was that I'd never actually checked, and that was worse than any answer I could have made up." - Wesley Dijkhuizen
+
+What does your AI provider keep from your customers' data?
+
+https://launchstudio.eu/en/blog/ai-privacy-issues-founders-dont-see-coming
 
 #AINativeFounder #LaunchStudio #Manifera #AIPrivacy #DataRetention

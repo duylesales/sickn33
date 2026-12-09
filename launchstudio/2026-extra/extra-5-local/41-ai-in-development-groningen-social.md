@@ -1,25 +1,24 @@
-👻 A two-sentence horror story for founders:
+StudyStack, Groningen: how one schema change during exam season changed the process.
 
-Two days before exam period, with hundreds of students registering for study groups, a founder pushed one small database change straight to live. The sign-up lists began filling with duplicates in real time.
+STAGE ONE: Three weekends
+Sander de Boer built StudyStack almost entirely in Lovable over three intense weekends: a platform where university and Hanze students share course notes and exam timetables and sign up for study groups. Polished, and great in demos.
 
-The scary part: it really happened.
+STAGE TWO: Straight to live
+Two days before exam period, while hundreds of students were registering for study groups, Sander pushed a database schema change directly to the live environment.
 
-Sander de Boer built StudyStack in Groningen, almost entirely in Lovable, over three intense weekends. University and Hanze students use it to share course notes, exam timetables and study group sign-ups. It looked polished and worked well in demos.
+STAGE THREE: Silent corruption
+The change silently dropped a foreign key constraint. Duplicate group entries started corrupting the sign-up lists in real time.
 
-What happened: a schema change went directly to the live environment and silently dropped a foreign key constraint. Duplicate group entries started corrupting the sign-up lists while students were using them.
+STAGE FOUR: A real process
+LaunchStudio's engineers set up a staging environment separate from production, added automated checks that block risky schema changes before they go live, and cleaned up the underlying database structure. Sander's Lovable frontend wasn't touched. 4 business days, €650.
 
-What made it scary: no staging environment, and no guardrail between "I made a change" and "everyone sees it."
-
-How LaunchStudio ended the nightmare (4 business days, €650):
-🕯️ A staging environment separate from production
-🕯️ Automated checks that block risky schema changes before they go live
-🕯️ A cleaned-up database structure
-🕯️ Sander's Lovable frontend left untouched
-
-The sequel: zero downtime during the next exam period, with 600+ concurrent student sign-ups and not a single data conflict.
+STAGE FIVE: The next exam period
+Zero downtime, and over 600 concurrent student sign-ups handled without a single data conflict.
 
 "I thought 'AI in development' meant I didn't need a real process. LaunchStudio showed me the process was the missing piece, not the code." - Sander de Boer
 
-Don't write your own horror story: https://launchstudio.eu/en/blog/ai-in-development-groningen
+Where do your schema changes go first: staging, or straight to your users?
+
+https://launchstudio.eu/en/blog/ai-in-development-groningen
 
 #AINativeFounder #LaunchStudio #Manifera #AIinDevelopment #Groningen

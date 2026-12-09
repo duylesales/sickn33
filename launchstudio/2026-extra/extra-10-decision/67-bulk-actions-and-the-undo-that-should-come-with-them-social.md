@@ -1,21 +1,26 @@
-🚨 Tomas's recruiter filtered to 43 dormant contacts, ticked select-all, and hit delete. Select-all had actually grabbed every contact id the frontend had loaded - 214 records, including active clients on other pages. 😳
+"Are you sure?" vs a delete you can actually undo. Adresboek Pro, before and after.
 
-Founders ship bulk actions as a checkbox column and a delete button. Here's why that's the riskiest control in most products: 🧠
+Tomas Rietveld runs Adresboek Pro, a contact-management tool for recruitment agencies, built in Lovable. A customer asked for bulk delete to clean up dormant contacts. It was added in an afternoon: checkboxes, select-all, a delete button and an "Are you sure?" dialog.
 
-❌ Select-all was ambiguous - it looked like it meant the 43 filtered rows and actually meant every id the page had loaded
-❌ "Are you sure?" told her nothing about the real number about to be affected
-❌ The deletion ran inside the request, timed out at 180 of 214 records, and she clicked delete again on what remained
-❌ Related notes and placement history vanished through cascade rules nobody had reviewed
+A recruiter filtered to contacts untouched for two years, saw 43 results, ticked select-all and deleted.
 
-✅ State the exact count in words before any destructive action: "Delete 214 clients?" not "Are you sure?"
-✅ Default to soft deletion with a recovery window instead of permanent removal
-✅ Run bulk operations in the background, in batches, with honest partial-failure reporting
-✅ Check authorisation per record, not once per request, so a modified request can't reach another account's data
+BEFORE ➜ AFTER
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build bulk operations that can survive a misjudged click. 🗑️
+Select-all sending every contact ID the frontend had loaded: 214 records, including active clients ➜ Explicit page-versus-filter selection, with the affected count stated
+Permanent deletion ➜ Soft delete with a 30-day recovery window
+Notes and placement history removed by cascade rules nobody had reviewed ➜ Recoverable records
+An "Are you sure?" dialog that couldn't count ➜ Typed confirmation for deletions over 50 records
+Running inside the request, timing out after 180 of 214, prompting a second click on what remained ➜ Background execution with progress and partial-failure reporting
+No record of what was affected ➜ Operation tagging enabling one-click undo
+No per-record checks ➜ Per-record authorisation
+Recovery by restoring a morning backup into a separate database, losing notes added since ➜ Undo in one click
 
-His result: soft delete with a 30-day recovery window, explicit page-versus-filter selection with the count stated, and one-click undo on any bulk operation. 🚀
+Bulk operation rebuild with soft delete and undo: 4 business days.
 
-👉 See what a safe bulk delete actually needs: https://launchstudio.eu/en/blog/bulk-actions-and-the-undo-that-should-come-with-them
+"The dialog said 'Are you sure?'. It could not tell her she was about to delete 214 records instead of 43, because nobody had asked it to count." - Tomas Rietveld
+
+Does your bulk action act on what the user sees, or on everything loaded?
+
+https://launchstudio.eu/en/blog/bulk-actions-and-the-undo-that-should-come-with-them
 
 #SaaS #ProductSafety #IndieHacker #FounderLife #LaunchStudio #Manifera

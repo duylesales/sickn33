@@ -1,21 +1,29 @@
-🚨 A DNS change quietly broke Youssef's certificate renewal. On a Saturday morning, every browser hitting his check-in system threw a full-page security warning. 😳
+The certificate expired on a Saturday. The audit found something worse. Wachtkamer, stage by stage.
 
-"Renewal is automated" feels like a solved problem - until it fails silently for weeks first. Here's what the outage uncovered: 🧠
+STAGE 1: The setup
+Youssef Hamdi runs Wachtkamer, a check-in system for medical practices, built in Cursor. Certificate renewal was automated and had worked reliably for over a year.
 
-❌ Renewal failed silently at 60 days and again at 75 days after a DNS record was removed - nobody was watching
-❌ Practices couldn't check patients in on a Saturday; the fix took an hour once he found out, two hours later
-❌ The audit found the payment provider's secret key sitting in his repository history for 14 months, never rotated
-❌ A storage key with full read-and-write access was embedded in the frontend bundle, and an OAuth secret was 22 months into a two-year expiry
+STAGE 2: The change
+Adding a subdomain, a DNS change removed a record the renewal process relied on.
 
-✅ Monitor certificate expiry with an alert at two weeks out - don't just trust that renewal worked
-✅ Rotate first, investigate second, whenever a credential may have leaked - the window it's valid is the risk
-✅ Keep an inventory of every credential, where it's used, and its expiry date, reviewed quarterly
-✅ Replace embedded keys with short-lived, server-issued credentials, and enable automated secret scanning on your repo
+STAGE 3: The silent failures
+Renewal failed silently at 60 days, and again at 75.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit credential handling - including what's quietly sitting in repository history - as part of launch preparation. 🔐
+STAGE 4: Saturday morning
+The certificate expired. Every browser showed a full-page security warning. Practices open on Saturday couldn't check patients in. The first message reached him two hours later. The fix took another hour once identified.
 
-His result: every credential rotated, a full inventory built, expiry monitoring added, uploads reworked off the embedded key, and secret scanning enabled - delivered in 2 business days. 🚀
+STAGE 5: The audit
+- The payment provider's secret key in the repository history, committed 14 months earlier in a config file deleted three days later, never rotated.
+- A storage access key with full read and write permissions in the frontend bundle, used for uploads.
+- An OAuth client secret for the practice-management integration, 22 months old on a two-year expiry, due to fail within eight weeks.
 
-👉 Find out what's hiding in your repository history: https://launchstudio.eu/en/blog/secrets-keys-and-certificates-that-expire
+STAGE 6: The fix
+All credentials rotated. An inventory of where each is used and when it expires. Reminders and monitoring for certificate expiry at 14 days. Uploads reworked to use short-lived server-issued credentials instead of an embedded key. Secret scanning enabled on the repository. Credential audit, rotation and expiry monitoring: 2 business days.
+
+"The certificate was the visible problem. The audit it triggered found a payment key that had been sitting in my repository for over a year, which was the actual one." - Youssef Hamdi
+
+Do you have a list of every secret in your product and when each one expires?
+
+https://launchstudio.eu/en/blog/secrets-keys-and-certificates-that-expire
 
 #SaaS #IndieHacker #DevOps #CyberSecurity #LaunchStudio #Manifera

@@ -1,21 +1,27 @@
-💳 Everyone tells Dutch founders "just use Stripe." Robin did - his Facebook ads pulled steady sign-ups with oddly weak paid conversion. The ads weren't the problem. 🤔
+The checkout that looked fine (dramatized, real facts)
 
-AI tools default to card-first checkout because that's their training data - not how most Dutch consumers expect to pay: 🧠
+ROBIN: Payments are live. Stripe's integrated. That's handled.
+(Weeks pass. A local Facebook campaign brings steady sign-ups from Utrecht homeowners.)
+ROBIN: Lots of interest. So why are so few paying?
 
-❌ iDEAL is typically the method Dutch consumers reach for by habit, not cards
-❌ AI-generated Stripe integrations often bury iDEAL under a card form nobody chose
-❌ SEPA direct debit carries a longer dispute window than chargebacks - dunning must know
-❌ Running two processors roughly doubles your webhook and billing complexity
+Robin Achterberg built Huisplan, a home-maintenance scheduling app for Dutch homeowners, in Lovable, launching with the default Stripe checkout the tool generated. Robin isn't technical. The demo worked.
 
-✅ Mostly Dutch or Belgian customers? Put iDEAL front and center, not buried
-✅ Mollie's flat fee favors small iDEAL volume; Stripe deepens for international, card-heavy business
-✅ Test your checkout as a Dutch consumer with no card habit before spending on traffic
-✅ Switching processors later is real work, but normal - don't let it block launch
+LaunchStudio scoping call.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we check if your checkout fits the market you're selling into. 🇳🇱
+REVIEWER: iDEAL is enabled in your Stripe account.
+ROBIN: Good, so that's covered.
+REVIEWER: It's buried under a default card-entry form. Most visitors never scroll past it.
+ROBIN: Who chose that layout?
+REVIEWER: Nobody. It's just the tool's default.
+ROBIN: And my customers...
+REVIEWER: Are Dutch homeowners. Most don't reach for a credit card by habit. They're abandoning checkout instead of looking for iDEAL.
 
-His result: reordering checkout to lead with iDEAL and SEPA lifted completion rate noticeably in two weeks, nothing else touched. 🚀
+The fix: iDEAL first, with SEPA direct debit for the subscription tier. Checkout completion rose noticeably within two weeks, with no other part of the funnel touched. Launch Ready Package, checkout and payment method reconfiguration: live in 6 business days, €950.
 
-👉 Send us your prototype link and we'll tell you, for free, if your checkout fits your market: https://launchstudio.eu/en/blog/stripe-or-mollie-the-payment-decision-for-nl-founders
+"I thought 'payments are working' meant the same thing as 'payments are working for my actual customers.' It didn't. My Dutch homeowners just wanted to see the button they recognized." - Robin Achterberg
+
+What's the first payment option a Dutch customer sees on your checkout?
+
+https://launchstudio.eu/en/blog/stripe-or-mollie-the-payment-decision-for-nl-founders
 
 #IndieHacker #iDEAL #LaunchStudio #Manifera #EUStartups #AICoding

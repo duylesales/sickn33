@@ -15,7 +15,7 @@ target_persona: "Head of E-commerce / Product Owner"
   "description": "A practical guide to improving product search in webshops and B2B portals: why search matters, measuring search quality, product data for search, text analysis and language handling, synonyms and part numbers, typo tolerance, faceted navigation, ranking with business signals, semantic and vector search, personalisation, zero-result handling, merchandising tools, search engine choices, performance, accessibility, testing, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-07",
+  "datePublished": "2027-03-04",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/ecommerce-site-search-relevance"},
   "about": [{"@type": "Thing", "name": "Site search"}, {"@type": "Thing", "name": "Search relevance"}],

@@ -1,21 +1,23 @@
-🚨 A staff account, with a trivially modified request, could pull portfolio-wide tenant data meant only for property managers. His own testing never checked this. 🔓
+PandBeheer and the request that said "I'm an admin" (dramatized, real facts)
 
-Ask an AI tool to "add an admin panel" - it builds a convincing one. It rarely verifies server-side that the person accessing it actually HAS admin rights. 🧠
+WOUTER: I tested both views. My admin account sees property-wide data. My staff account only sees requests assigned to that staff member, and never sees the admin navigation.
+ENGINEER: The screens behave correctly. Now let's skip the screens.
+WOUTER: Skip them?
+ENGINEER: Take a staff account's request to the API and change it to claim admin-level access.
+WOUTER: Why would that matter? The staff user never sees the admin panel.
+ENGINEER: Because the backend reads the user's role from a field included in each request. It doesn't look it up from the authenticated session.
+WOUTER: So the request just tells the server who it is.
+ENGINEER: Exactly. With a trivially modified request, a staff account retrieves property-wide maintenance and tenant data meant only for property managers.
+WOUTER: That's tenant information. It's genuinely sensitive.
 
-❌ The frontend hides the admin button - that's not security, that's decoration
-❌ Most common flaw: the backend trusts a role field the CLIENT sends
-❌ Exploitation requires zero sophistication - just edit a request field
-❌ "Regular users see regular views" in testing tells you NOTHING about API enforcement
+Wouter Smeets, a former property manager in Purmerend, built PandBeheer with Bolt: maintenance requests and tenant communications for small property management companies, with an admin view for managers and a restricted view for maintenance staff.
 
-✅ The server must independently determine role from a source IT controls
-✅ Test it directly: claim a higher role with lower-privileged credentials
-✅ A properly secured API returns 403 - not the data
-✅ Fixing this doesn't mean restructuring your permission model, just how role gets verified
+The fix, in 9 business days for €2,000 under the Launch Ready Package: role verification re-architected to look up each user's actual role server-side, from the authenticated session, on every request. Done before PandBeheer launched to property management companies.
 
-At **LaunchStudio**, we test RBAC at exactly this architectural level - not just that the interface renders correctly. Backed by Manifera's cybersecurity-informed practices. 🛡️
+"My testing confirmed the two views looked right and felt right. It never occurred to me to test what happened if someone just told the system they were an admin directly, bypassing the screens entirely. That's exactly what the review checked for." - Wouter Smeets
 
-His result: role verification rearchitected to check the authenticated session server-side, before launch to clients handling real tenant data. 🚀
+Where does your server get a user's role: from the session, or from the request?
 
-👉 Get your role-based access control tested where it actually matters: https://launchstudio.eu/en/blog/role-based-access-control-gap-ai-tools-miss
+https://launchstudio.eu/en/blog/role-based-access-control-gap-ai-tools-miss
 
 #RBAC #AISecure #LaunchStudio #Manifera #IndieHacker

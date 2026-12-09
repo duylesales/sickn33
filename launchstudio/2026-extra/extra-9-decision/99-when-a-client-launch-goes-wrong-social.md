@@ -1,21 +1,21 @@
-🚨 9:14am, launch day. The client's voice is tight on the phone: "Users can't check out. Some people got charged twice." What Niels does in the next twenty minutes matters more than anything after. 😰
+Two hours after launch, customers were being charged and their orders weren't registering.
 
-A launch-day incident is a communication problem first, an engineering one second: 📞
+Niels Kramer runs a small e-commerce-focused agency in Haarlem. His client's Lovable-built marketplace app went live on a Tuesday morning. Two hours in, a payment webhook misconfiguration started silently failing order confirmations.
 
-❌ Reassuring the client before you actually know anything, then being proven wrong minutes later
-❌ Going quiet while you wait for a complete picture - silence reads as incompetence
-❌ Assigning blame mid-crisis, even implicitly, when the client needs it solved
-❌ Over-committing to a fix timeline you're not actually confident in
+By the time the client called Niels, they had already fielded three angry customer emails. The panic was genuine.
 
-✅ Acknowledge specifics, get engineering on it in parallel, promise a real update in 15 minutes
-✅ Resolve customer-facing fallout - refunds especially - without waiting for the root cause
-✅ Send a short debrief within days: what happened, what's fixed, what prevents repeats
-✅ Ask the client directly, after the dust settles, how they're feeling about the relationship
+Niels resisted the urge to over-promise. He confirmed the specifics with the client, looped in his technical partner immediately, and came back with a real update within fifteen minutes. The webhook issue had been identified. A fix was in progress. And every affected order was being manually reconciled in parallel, so no customer would be left without their purchase recorded.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering for regulated clients like TNO and CFLW, incident response is a standing part of every engagement. 🛡️
+By the end of the day, all affected orders were confirmed. A brief customer-facing apology email went out with the client's approval. Niels sent a written incident summary before the client even asked for one.
 
-His result: Niels handled a payment webhook failure so transparently the client, initially rattled enough to question launching at all, retained the account for two more launches. 🚀
+The client had been rattled enough to question whether launching had been the right call at all. A week later, he told Niels that watching the incident handled competently made him trust the relationship more than the smooth weeks before it.
 
-👉 Get an engineer on it: https://launchstudio.eu/en/blog/when-a-client-launch-goes-wrong
+The agency has kept the account for two product launches since.
+
+"The bug scared me. How fast and honestly it got handled is the reason I didn't look for someone else the next week." - Niels Kramer's client, marketplace founder
+
+If a client launch broke tomorrow, could you give a real update within fifteen minutes?
+
+https://launchstudio.eu/en/blog/when-a-client-launch-goes-wrong
 
 #AgencyLife #WhiteLabel #ClientTrust #IncidentResponse #LaunchStudio #Manifera

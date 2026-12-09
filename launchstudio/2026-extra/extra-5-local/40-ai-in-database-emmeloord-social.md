@@ -1,35 +1,27 @@
-🏗️ SURVEYOR'S REPORT: Perceelbeheer, Emmeloord
+Database myths, from a Noordoostpolder farmer who let the AI design his schema.
 
-PROPERTY
-A land parcel management tool tracking soil data, crop history and lease agreements for farmers across the Noordoostpolder.
+Gijs Veenstra, a farmer with a software background, built Perceelbeheer with Bolt: land parcel management tracking soil data, crop history and lease agreements for farmers across the polder. He wrote most of the application logic himself, but let the AI tool generate the initial database schema and never reviewed it structurally.
 
-OWNER
-Gijs Veenstra, a polder farmer with a software background. He wrote most of the application logic himself in Bolt, but let the AI generate the initial database schema and never went back to review its structure.
+MYTH: The AI knows how to design a production schema.
+FACT: LaunchStudio's schema audit found three of the four common issues.
 
-INSPECTION
-Scope: the foundation (the database schema)
-Common defects checked: 4
-Defects found: 3
+MYTH: Foreign keys make lookups fast.
+FACT: The parcels table had a foreign key to farmers with no index, so lookups slowed noticeably once test data passed a few thousand rows.
 
-DEFECT 1: MISSING SUPPORT
-The parcels table had a foreign key to farmers with no index. Once test data crossed a few thousand rows, lookups slowed noticeably.
+MYTH: Sequential IDs are harmless.
+FACT: Parcel IDs were sequential integers exposed in the API. A farmer could guess neighbouring parcel IDs and view lease details for parcels that weren't theirs.
 
-DEFECT 2: UNLOCKED DOORS
-Parcel IDs were sequential integers, exposed directly in the API. A farmer could guess a neighboring parcel's ID and view lease details that weren't theirs.
+MYTH: Schema changes through the AI chat are good enough.
+FACT: There was no migration history at all. Every change had been applied ad hoc.
 
-DEFECT 3: NO BUILDING RECORDS
-No migration history at all. Every schema change had been applied ad hoc through the AI chat interface.
+The fix, in 8 business days for €1,550: the missing indexes added, parcel identifiers migrated to non-sequential UUIDs with authorisation checks at the query level, and a version-controlled migration workflow using Prisma.
 
-REPAIRS (LaunchStudio, 8 business days, €1,550)
-• Missing indexes added
-• Parcel identifiers migrated to non-sequential UUIDs, with authorization checks at the query level
-• A version-controlled migration workflow using Prisma
+The result: Perceelbeheer now handles over 3,000 land parcels with query response times under 100ms, and Gijs can push schema updates without risking data integrity.
 
-CONDITION AFTER REPAIR
-3,000+ parcels across the Noordoostpolder, with query responses under 100ms. Schema updates now ship without risking data integrity.
+"I could write the application code, but I'd never actually designed a production database schema before - I just let the AI figure it out and assumed it knew what it was doing. It didn't, not really. LaunchStudio fixed the foundation without touching anything I'd built on top of it." - Gijs Veenstra
 
-"I'd never actually designed a production database schema before - I just let the AI figure it out and assumed it knew what it was doing. It didn't, not really." - Gijs Veenstra
+Has anyone reviewed the schema your AI tool designed?
 
-Get your AI database surveyed: https://launchstudio.eu/en/blog/ai-in-database-emmeloord
+https://launchstudio.eu/en/blog/ai-in-database-emmeloord
 
 #AINativeFounder #LaunchStudio #Manifera #Emmeloord #DatabaseDesign

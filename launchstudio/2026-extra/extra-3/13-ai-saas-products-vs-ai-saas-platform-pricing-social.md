@@ -1,20 +1,27 @@
-🚨 Daniël called WerkflowMotor a "platform" in his pitch deck because it sounded more ambitious - while pricing it with a single flat monthly fee the entire time. Then a few customers started building genuinely platform-scale usage on top of it. His pricing never caught up. 📉
+CASE FILE: A product priced flat, used like a platform
 
-A product and a platform aren't just different words - they're different pricing questions entirely. 🧠
+SUBJECT: WerkflowMotor, built by Daniël Post, a former operations consultant in Groningen. Originally positioned as a simple AI SaaS product automating small business approval workflows, with a single flat monthly fee regardless of usage.
 
-❌ Platform language shows up in a pitch deck before the architecture - real extensibility, stable APIs, flexible pricing - is actually built to support it
-❌ A flat, per-seat SaaS price works for predictable usage per customer; it breaks down when one customer's usage is 100x another's
-❌ Platforms serving other developers' systems need higher-stakes auth, rate limiting, and versioning than a single-purpose product ever does
-❌ Flat pricing quietly creates a margin problem as your heaviest users scale past what the price was ever set for
+ASSUMPTION: One contained product, with roughly similar usage across every customer.
 
-✅ Honestly identify whether you're building a contained product or a genuine platform before you price it
-✅ Restructure pricing around actual usage volume for platform-scale segments, keeping flat pricing where usage stays predictable
-✅ Review API stability and versioning to confirm your architecture can actually support the usage it's now being asked to carry
+EVIDENCE:
+- As WerkflowMotor grew, several larger customers built increasingly complex, high-volume workflow chains on the same underlying engine.
+- That was genuinely platform-scale usage.
+- The flat price had never anticipated it.
+- A growing margin problem was quietly building as the heaviest users scaled.
+- The pitch deck already said "platform". The pricing still said "simple product".
 
-At **LaunchStudio**, we help founders make this distinction concretely during scoping - pricing and architecting for what's actually being built. 🛡️
+REMEDY (LaunchStudio, usage-based pricing architecture and tiered restructuring, 8 business days, €1,900):
+- Recognition that WerkflowMotor had organically become a platform for its heaviest customers.
+- Pricing restructured around actual usage volume for that segment.
+- The simpler flat price kept for customers using it as originally intended.
 
-Daniël's result: usage-based pricing for his heaviest segment, flat pricing preserved for everyone else - a growing margin problem resolved. 🚀
+VERDICT: Margin problem resolved.
 
-👉 Get clear on which one you're actually building before you price it: https://launchstudio.eu/en/blog/ai-saas-products-vs-ai-saas-platform-pricing
+STATEMENT: "I was calling it a platform in my pitch deck because it sounded better, while pricing it like a simple product the whole time. It took someone pointing out that a few customers were genuinely using it like a platform, at platform-scale usage, for me to realize my pricing had never actually caught up to what a chunk of my customer base was actually doing with it." - Daniël Post
+
+Does your pricing match how your heaviest customers actually use your product?
+
+https://launchstudio.eu/en/blog/ai-saas-products-vs-ai-saas-platform-pricing
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSPricing #APIDesign

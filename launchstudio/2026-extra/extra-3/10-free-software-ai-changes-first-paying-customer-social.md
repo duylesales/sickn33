@@ -1,20 +1,21 @@
-🚨 Coen built TeamRooster entirely on a free-tier AI model API - months of solo testing, zero issues. Then, on the day it opened to its first eight paying pilot customers simultaneously, several hit the free tier's daily request cap within hours. The app simply stopped generating schedules for the rest of the day, with no warning to Coen and no explanation to anyone affected. 😬
+Launch day hit a free-tier limit nobody had checked. TeamRooster, before and after.
 
-A free tier is calibrated for one developer's testing activity - not for the exact moment your product actually starts working. 🧠
+Coen Hendriksen, a former hospitality trainer in Zwolle, built TeamRooster with Cursor: an AI tool generating fair, balanced staff schedules for small hospitality businesses. It ran on a free-tier AI model API throughout development and testing, with no issues during his own solo use. Then it opened to its first eight paying pilot customers, all at once.
 
-❌ Free tiers are priced and rate-limited around evaluation and prototyping, not around serving real, paying customers who expect reliability
-❌ Rate limits generous for solo testing become a customer-facing outage risk the moment even a modest number of real users show up at once
-❌ Some free tiers don't degrade gracefully at their limit - they stop functioning entirely until the next reset, with zero warning
-❌ Free tiers typically carry no support guarantee at all - fine for prototyping, a real liability once a paying customer depends on uptime
+BEFORE ➜ AFTER
 
-✅ Compare your free tier's specific rate limits against a realistic estimate of simultaneous real-customer usage - not just your own solo testing volume
-✅ Move to a paid tier before any launch involving multiple real, simultaneous users, since that's exactly what free tiers were never designed to handle
-✅ Add usage monitoring that alerts you before a limit is approached, not after it's already been hit
+Solo testing volume ➜ Eight real businesses generating schedules at the same time
+A free tier's shared daily request cap, hit within the first few hours ➜ A paid tier with usage limits sized for real customer volume
+The app simply stopped generating schedules for the rest of the day ➜ Schedules keep generating
+No warning to Coen, no explanation to customers ➜ Monitoring that alerts Coen before any limit is approached, not after
+An embarrassing first impression with his very first paying customers ➜ A gap closed
 
-At **LaunchStudio**, we review this exact transition as part of every launch-readiness engagement - checking whether your current tier's terms and limits are actually compatible with real paying customers. Backed by Manifera's experience helping founders make this evaluation across a wide range of AI providers. 🛡️
+Tier upgrade and usage monitoring setup: 3 business days, €800.
 
-His result: TeamRooster was upgraded to a paid tier with usage limits matched to real customer volume, plus monitoring that now warns Coen before any future limit is approached. 🚀
+"Everything worked perfectly for months of my own testing, because it was just me. The exact day real customers actually used it at the same time, the free tier just stopped working, with zero warning and zero explanation for anyone affected." - Coen Hendriksen
 
-👉 Find out if your free tier is actually ready for a paying customer: https://launchstudio.eu/en/blog/free-software-ai-changes-first-paying-customer
+What happens to your app when real customers use it all at once?
+
+https://launchstudio.eu/en/blog/free-software-ai-changes-first-paying-customer
 
 #AINativeFounder #LaunchStudio #Manifera #FreeTier #LaunchDay

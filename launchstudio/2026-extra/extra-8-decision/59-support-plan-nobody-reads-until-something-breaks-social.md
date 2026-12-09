@@ -1,21 +1,27 @@
-🚨 TalentPuls went down at 1:40 AM. She found out at 7:15 AM - from three paying customers emailing to ask why they couldn't reach their candidate pipelines. 😳
+At 1:40 AM on a Tuesday, TalentPuls went down. Maaike Janssen found out at 7:15 AM, from her customers.
 
-She'd declined the €49/month support plan to "figure out hosting herself." Here's what that actually meant six weeks later: 🧠
+Maaike, a former HR recruiter in Breda, built TalentPuls with Lovable: an AI-powered candidate matching tool for small Dutch recruitment agencies. She launched with LaunchStudio's Launch Ready Package and declined the ongoing support plan. She'd figure out hosting herself.
 
-❌ A Supabase connection pool got exhausted by concurrent users plus a missing connection-release bug - no monitoring caught it before customers did
-❌ SSL certificates expire silently if renewal isn't automated - no warning, just a broken site on the expiration date
-❌ Dependency updates and external outages (Stripe, Supabase, SendGrid) break production code that only ever assumed things would work
-❌ She spent four hours Googling errors and posting on Discord before reaching out for help
+Six weeks later, the Supabase connection pool was exhausted by a mix of concurrent users and a missing connection-release bug in one API endpoint.
 
-✅ Manifera identified and fixed the connection pooling issue within 90 minutes of getting access
-✅ The Launch & Grow plan adds automated certificate renewal, tested backups, and 5-minute uptime monitoring
-✅ Since signing up, monitoring caught two issues before they became outages - an expiring certificate and a database nearing its storage limit
-✅ €49/month - roughly what a founder spends on coffee, versus a database loss with no backup happening to 1 in 20 self-hosted apps
+Three recruitment agencies, her paying customers, emailed asking why they couldn't reach their candidate pipelines.
 
-**LaunchStudio** launches your product and keeps it running - Manifera's engineering team doesn't disappear after deployment. 11+ years of production experience behind the dashboard. 🔍
+Then came four hours of Googling error messages, attempting to restart services, and posting on Supabase's community Discord.
 
-Her result: she signed up for Launch & Grow the same day, and now sleeps through the night because someone's watching the dashboard when she isn't. 🚀
+At 11:30 AM, she contacted LaunchStudio. The connection pooling issue was identified and fixed within 90 minutes of receiving access, a fix that monitoring would have triggered proactively.
 
-👉 Ask about the Launch & Grow Package with your quote: https://launchstudio.eu/en/blog/support-plan-nobody-reads-until-something-breaks
+Maaike signed up for the Launch & Grow support plan the same day, at €49/month.
+
+In the six months since, monitoring has caught and resolved two potential issues before they affected users:
+- a certificate approaching expiration,
+- a database approaching its storage limit.
+
+She wouldn't have noticed either until it became an outage.
+
+"I thought I was saving €49 a month. I was actually gambling that nothing would break. Something broke. Now I sleep through the night because someone's watching the dashboard even when I'm not." - Maaike Janssen
+
+If your app went down at 1:40 AM tonight, who would notice first?
+
+https://launchstudio.eu/en/blog/support-plan-nobody-reads-until-something-breaks
 
 #LaunchStudio #Manifera #SaaSSupport #ProductionMonitoring #VibeCoding #StartupTech #Uptime

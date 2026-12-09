@@ -1,20 +1,23 @@
-📉 Femke Nieuwkoop built "SoftwareBouw," a multi-tenant scheduling SaaS, with Cursor. She added an AI summarization feature for staff dashboards - wired inline so bookings weren't complete until the summary call also returned. 😬
+Myths about where an AI feature belongs in your architecture.
 
-An AI call sharing the same request path as a core transaction inherits its uptime requirements without any of the guarantees. 🧠
+Femke Nieuwkoop, a founder in Nieuwkoop, built SoftwareBouw with Cursor: a multi-tenant scheduling SaaS. Alongside the booking logic, she added an AI feature that writes a short natural-language summary of each new booking for staff dashboards.
 
-❌ It worked fine at normal traffic - until a real spike hit
-❌ The AI provider slowed down under its own load across all its customers
-❌ Every booking now waited on a slow, congested AI call before confirming
-❌ Bookings started timing out entirely - the scheduling SaaS went down over a summarization feature
+MYTH: If the AI feature works, it doesn't matter where it sits.
+FACT: The summary call was wired into the same request path as the booking confirmation. A booking wasn't complete until the summarisation call had also returned.
 
-✅ Ask: if this call fails or slows down, does the core function fail with it?
-✅ Treat AI enhancements as parallel additions, not serial dependencies
-✅ Let the core transaction confirm independently; the AI output arrives after, or not at all
+MYTH: A setup that works at normal traffic will hold during a spike.
+FACT: During a real traffic spike, the AI provider slowed significantly under its own increased load across all its customers. Every booking now waited on a slow, congested AI call before confirming.
 
-"The architecture and security needed to bring products to maturity" is exactly this kind of placement decision, says **Herre Roelevink**, CEO of LaunchStudio and Managing Director of Manifera - 11+ years of experience in exactly that. 🛡️
+MYTH: An enhancement feature can't take down your core function.
+FACT: When the provider's response times degraded far enough, bookings started timing out entirely. Scheduling didn't break. An unrelated enhancement sharing its request path took it down.
 
-Her result: SoftwareBouw's booking flow now completes independently of the AI summary, verified under a simulated spike with the provider intentionally slowed. 🚀
+MYTH: The fix is to remove the AI feature.
+FACT: LaunchStudio re-architected the request flow instead. Bookings now confirm and complete independently, and the summary is produced asynchronously afterwards, appearing on the staff dashboard once ready, or not, without ever blocking the booking. Request path re-architecture and async summarisation: 6 business days, €1,600. Verified under a simulated traffic spike with the AI provider intentionally slowed.
 
-👉 Got an AI feature sitting inside a critical request path? Talk to an engineer: https://launchstudio.eu/en/blog/ai-in-saas-architecture-diagram
+"The AI feature was never the problem. Where I put it in the request path was." - Femke Nieuwkoop
+
+Is any AI call sitting inline with your app's core function?
+
+https://launchstudio.eu/en/blog/ai-in-saas-architecture-diagram
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSArchitecture #AIatScale

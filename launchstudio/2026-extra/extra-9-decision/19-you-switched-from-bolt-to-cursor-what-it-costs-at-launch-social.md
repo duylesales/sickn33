@@ -1,21 +1,39 @@
-🚨 Sem spent two weeks chasing an email deliverability bug in Rittenboek. His accountant-facing export was never being generated in the first place. 😳
+Rittenboek: what switching from Bolt to Cursor left behind, in numbers.
 
-Switching Bolt to Cursor mid-build is the right call - and it leaves seven kinds of debris neither tool cleans up: 🧠
+1 weekend
+Sem Vaandrager, a founder in Zwolle, built Rittenboek with Bolt: a mileage and expense logger for Dutch ZZP'ers, with automatic categorisation and a quarterly export for their accountant.
 
-❌ A stale Netlify deployment still built from an old branch, still connected to production
-❌ Two RLS policies referenced a column a later refactor had already re-scoped
-❌ The export job used an unawaited async call, so one in fifteen never ran
-❌ Environment variables existed in four places, agreeing on nothing
+3 weeks later
+He exported to a repo and continued in Cursor, adding multi-vehicle support, accountant sharing and Mollie subscriptions.
 
-✅ Document the origin of an imported codebase - tool, date, framework - as a paper trail
-✅ Audit every hosting provider for sites still connected to your repo, delete unused ones
-✅ Read every RLS policy against the current schema rather than trust it exists
-✅ A short rules file stops the model from entrenching two competing conventions
+240 paying users at €7 a month
+By January.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we clear a tool-switch's debris without touching the interface underneath. 🧹
+1 forgotten deployment
+The original Netlify site was still building from a stale branch, still connected to the production Supabase project. Four months of code drift, live on a URL some early users had bookmarked.
 
-His result: the stale deployment removed, policies rewritten, the export job moved onto a real queue - five days, no interface changes, 240 paying users. 🚀
+2 Bolt-era RLS policies
+Referencing a user_id column on a table since re-scoped to organisations. They matched nothing, so table behaviour depended on which client connected.
 
-👉 See how mixed-tool codebases went live, then send yours over: https://launchstudio.eu/en/blog/you-switched-from-bolt-to-cursor-what-it-costs-at-launch
+1 in 15 exports
+Never arrived. The quarterly export, the feature accountants actually cared about, was started with an unawaited async call.
+
+2 weeks
+Sem spent on SPF and DKIM records, convinced it was an email problem.
+
+4 fixes from LaunchStudio
+1. Stale Netlify site removed.
+2. Environment variables reconciled to a single committed .env.example.
+3. RLS rewritten and verified against the current schema, with a squashed baseline migration.
+4. The export moved onto a real queue with retries.
+
+5 working days, €2,300
+Launch Ready. No changes to the interface.
+
+"The export bug was the funny one. I'd spent two weeks on SPF and DKIM records convinced it was email. The report was never being generated in the first place - the function had already returned." - Sem Vaandrager
+
+What did your tool switch leave running that you've forgotten about?
+
+https://launchstudio.eu/en/blog/you-switched-from-bolt-to-cursor-what-it-costs-at-launch
 
 #IndieHacker #AICoding #LaunchStudio #Manifera #ProductionReady #StartupGrowth

@@ -1,20 +1,27 @@
-🎭 Jesse van Dam, founder of MeldPunt, a municipal reporting app in Vlaardingen built with v0, told early stakeholders confidently that the app worked. What he meant, without realizing it, was: it worked for his own admin test account. He'd never tested it as anyone else. 😳
+Saying your app "works"? Tick what's true:
 
-Three founders can say "it works" and mean three completely different things. 🧠
+☐ You've only ever tested with your own account
+☐ Your test account has had admin permissions from the start
+☐ Nothing has ever looked broken to you
+☐ You've never logged in as a standard user
+☐ A failed submission wouldn't show any error message
 
-❌ Type one - "it works for me" - proves it works for one account, one path, one occasion
-❌ Jesse's admin account had every permission, so nothing ever appeared broken to him
-❌ The reporting form silently failed for any non-admin account - no error, just a submission that vanished
-❌ A permissions check was scoped correctly for admins but never extended to standard roles
+How many did you tick? Jesse van Dam ticked all five.
 
-✅ Traced the issue to the role-based permission logic
-✅ Corrected the permission check so submissions worked across every account type
-✅ Added structured testing across every role MeldPunt actually needed to support
+Jesse, a founder in Vlaardingen, built MeldPunt with v0: a municipal reporting app. He told early stakeholders confidently that it worked, and he believed it, because it always had, for his own admin-level test account. Then a municipal employee tried it with a standard, non-admin account. The reporting form silently failed to submit for any account type except admin. No error, no feedback: the submission seemed to go through, then vanished.
 
-At **LaunchStudio**, Manifera's team of 120+ engineers, with a hub in Singapore, is trained to explicitly test for what "it works" hasn't actually verified yet - not just whether it works for you. 🛡️
+What LaunchStudio found and fixed, in 5 business days for €890:
+✔ A permissions check scoped correctly for admin accounts but never extended to standard roles
+✔ Submission logic that failed silently instead of returning a clear error
+✔ Role-based permission logic corrected
+✔ Structured testing added for every account type MeldPunt actually needs to support
 
-His result: MeldPunt's reporting form was fixed across all account types and re-tested under each role, with no further submission failures reported. 🚀
+MeldPunt was re-tested under each role before going back to municipal staff, with no further submission failures reported.
 
-👉 Said "it works" about a feature recently, but only tested it as yourself: https://launchstudio.eu/en/blog/three-types-of-ai-works-claims
+"I said it worked and I believed it completely, because it always had - for me. I just never tested it as anyone else." - Jesse van Dam
+
+Have you tested your app as every type of user, not just yourself?
+
+https://launchstudio.eu/en/blog/three-types-of-ai-works-claims
 
 #AINativeFounder #LaunchStudio #Manifera #RoleBasedTesting #ProductionReady

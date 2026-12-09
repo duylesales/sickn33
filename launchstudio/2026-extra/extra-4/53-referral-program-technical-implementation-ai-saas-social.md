@@ -1,20 +1,20 @@
-🚨 For months, Anne-Fleur Timmer manually credited referrals by cross-referencing support emails and her own memory - unaware her "automated" referral program had never actually attributed a single signup at the database level. 😅
+The referral program that was running on one person (dramatized, real facts)
 
-🧠 A referral program has three moving pieces, and AI tools build all three - the bug is almost always in the invisible middle one: does the code actually connect them.
+ANNE-FLEUR: GroeiBoost's referral program is fine. Codes generate correctly. The signup page shows "You were referred by" with the name. There's a credits table in the database.
+ENGINEER: And how do credits get applied?
+ANNE-FLEUR: Well... I've been adding them by hand. Cross-referencing support emails and my memory of who referred whom.
+ENGINEER: How long?
+ANNE-FLEUR: Months. Since launch.
+ENGINEER: Here's why. The signup handler reads the ref parameter to display it on the form. It never writes it to the new user's account record.
+ANNE-FLEUR: So the automation has never worked.
+ENGINEER: Not once. We'll capture the referral code server-side so it survives both email signup and Google sign-in, reconstruct the missing referral relationships from signup timestamps and marketing link data where possible, and add a weekly reconciliation job that flags any referral-link signup that wasn't attributed.
 
-❌ The `?ref=` parameter displayed correctly on the signup form - but the actual signup handler never wrote it to the new user's database record
-❌ Every screen a founder checks looks fully functional while attribution silently fails at the data layer
-❌ Two signup paths (email vs. Google) existed, and only one of them threaded the referral code through - a classic AI "happy path" gap
-❌ This is a data-linking bug, not a marketing problem - a foreign key that never gets set, a session that doesn't survive a redirect
+Anne-Fleur Timmer, a founder in Oosterhout, built GroeiBoost with Bolt: marketing automation SaaS with a referral program offering account credits to both referrer and new signup. LaunchStudio's referral attribution fix, alternate signup path audit and reconciliation job took 8 business days and cost €1,300. Referrals are now attributed and credited automatically.
 
-✅ Add persistent server-side capture of the referral code that survives every signup entry point, not just the obvious one
-✅ Reconstruct missed referral relationships from signup timestamps and marketing link data where possible
-✅ Run a weekly reconciliation job that flags any signup arriving via referral link but not correctly attributed
+"I genuinely thought the referral program was running itself. Finding out I'd been the referral program, by hand, for months, was not a fun afternoon." - Anne-Fleur Timmer
 
-At **LaunchStudio**, tracing exactly this kind of silent attribution failure back to the line where data stops flowing is close to daily work, backed by Manifera's 160+ delivered projects. 🛡️
+Is your automation actually automated, or are you quietly doing it by hand?
 
-Her result: GroeiBoost's referral program now attributes and credits automatically - Anne-Fleur no longer reconciles rewards by hand. 🚀
-
-👉 If your referral numbers feel off, get an attribution audit: https://launchstudio.eu/en/blog/referral-program-technical-implementation-ai-saas
+https://launchstudio.eu/en/blog/referral-program-technical-implementation-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSGrowth #ReferralProgram

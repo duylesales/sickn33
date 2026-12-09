@@ -1,21 +1,23 @@
-🚨 A ninety-minute outage at Shelfmark's recommendation API took down the entire inventory dashboard for every bookshop - not just the recommendation widget. 😳
+Myths about third-party APIs in your product.
 
-Every product depends on services that will eventually have a bad day - the decision your prototype never made is what happens to you when they do: 🧠
+Anouk Dekker runs Shelfmark, a SaaS inventory and reordering tool for independent bookshops, originally built in Lovable and now serving several hundred paying shops. The dashboard included a "customers also ordered" widget powered by a third-party AI API, called synchronously while loading the main inventory view, with no timeout and no fallback.
 
-❌ The recommendation call had no timeout set, so a degraded API left requests hanging until the platform's own multi-minute limit killed them
-❌ Dashboard data loading awaited that one call before rendering anything, so a "nice to have" widget could break the whole page
-❌ Nobody had classified the dependency as essential versus enhancing, so it got treated with the weight of the core product
-❌ No one was watching the provider's own status page, so the first signal was customer complaints, not an internal alert
+MYTH: If a nice-to-have feature fails, only that feature breaks.
+FACT: During a partial provider outage of roughly ninety minutes, the recommendation call timed out after the platform's default multi-minute limit instead of failing fast. The dashboard waited on it before rendering anything, so it became unusable for every shop, even though inventory and reordering had nothing wrong with them.
 
-✅ Set an explicit, appropriately sized timeout on every outbound API call - 2 seconds, not an unbounded default
-✅ Load enhancing calls asynchronously after core content renders, with an empty state instead of a blocked page
-✅ Add a circuit breaker that stops retrying after three consecutive failures for a five-minute cooldown
-✅ Subscribe to the provider's status page feed and route it into the same channel you use for your own incidents
+MYTH: You'll know about a provider outage when customers tell you.
+FACT: The incident was visible on the provider's own status page the whole time. The team now has that feed routed into their incident Slack channel.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we classify your dependencies as essential or enhancing before someone else's outage becomes your outage. 🔌
+MYTH: Resilience means a big rebuild.
+FACT: The recommendation call now loads asynchronously after the core dashboard renders, with a 2-second timeout and a circuit breaker that stops trying for five minutes after three consecutive failures. It's explicitly classed as enhancing, with an empty section shown if it fails. Launch & Grow engagement, dependency resilience review: delivered in 6 business days.
 
-Her result: a comparable provider incident four weeks later was invisible to customers entirely, and the team had a proactive alert twelve minutes before their first related support message came in. 🚀
+MYTH: The next outage will hurt just as much.
+FACT: A comparable incident four weeks later was invisible to customers: the dashboard loaded normally, minus a blank recommendation section. The team got a proactive alert twelve minutes before their first and only related support message.
 
-👉 Find out which of your dependencies would take the whole product down tomorrow: https://launchstudio.eu/en/blog/when-a-third-party-api-fails-decisions-your-prototype-never-made
+"We lost ninety minutes of a fully working core product because of a feature that's genuinely nice to have but has never once been the reason someone pays us. That's the moment I understood 'essential' and 'enhancing' weren't a nice-to-have distinction, they were the whole fix." - Anouk Dekker
+
+Which of your API calls could take your whole product down with them?
+
+https://launchstudio.eu/en/blog/when-a-third-party-api-fails-decisions-your-prototype-never-made
 
 #IndieHacker #SaaS #ProductionReady #ScaleUp #LaunchStudio #Manifera

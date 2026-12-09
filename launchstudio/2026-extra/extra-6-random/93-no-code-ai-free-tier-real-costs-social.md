@@ -1,20 +1,25 @@
-🌷 Amara Aalsmeer built BloemVeiling, an auction-notification tool for flower auctions, on the free tier of a no-code AI platform - not knowing her data sat on the same unpartitioned infrastructure as thousands of other free apps. 😳
+CASE FILE: An auction notification silenced by someone else's outage
 
-"Free" often just means "shared," and you find out during your busiest week. 🧠
+SUBJECT: BloemVeiling, an auction-notification tool for flower auctions, built by Amara Aalsmeer, a founder in Aalsmeer, on the free tier of a no-code AI platform.
 
-❌ A platform-wide outage, unrelated to anything Amara built, took every free-tier app offline at once
-❌ It hit during peak flower-auction season, the single busiest week of her users' year
-❌ Bidders lost live auction notifications with no warning and no way for Amara to fix it herself
-❌ The failure wasn't in her code at all - it was the free tier's shared infrastructure
+BACKGROUND: The free tier ran on shared infrastructure. BloemVeiling's data lived in the same unpartitioned database as thousands of other free-tier apps on the platform. Amara only learned this when it mattered.
 
-✅ Migrate off shared free-tier infrastructure onto an isolated database and hosting environment
-✅ Set up independent uptime monitoring
-✅ Move before the next predictable peak season, not during it
+INCIDENT:
+- Timing: peak flower-auction season, historically the busiest and most time-sensitive week of the year for her users.
+- A platform-wide outage, unrelated to anything Amara built, took every free-tier app offline at once, BloemVeiling included.
+- Users bidding in real time lost live auction notifications in the exact window they needed them most.
+- No warning, and no way for Amara to fix it herself, because the failure wasn't in her code at all.
 
-At **LaunchStudio**, we work with founders across Ho Chi Minh City to give free-tier prototypes their own production-grade infrastructure before it's tested by real demand, backed by Manifera's software development experience. 🛡️
+REMEDY (LaunchStudio, infrastructure migration and independent monitoring setup, 5 business days, €1,100):
+- BloemVeiling moved off the shared free-tier infrastructure onto its own isolated database and hosting environment.
+- Independent uptime monitoring set up, so a platform-wide issue elsewhere can no longer take her notifications down with it.
 
-Her result: BloemVeiling ran through the next peak auction season without a single shared-infrastructure incident. 🚀
+VERDICT: BloemVeiling ran through the next peak auction season without a single shared-infrastructure incident.
 
-👉 Want to know what a migration off your free tier would cost? Check our pricing calculator: https://launchstudio.eu/en/blog/no-code-ai-free-tier-real-costs
+STATEMENT: "I didn't know 'free' meant I was sharing a database with thousands of strangers' apps until the week I most needed my own." - Amara Aalsmeer
+
+Who else is sharing the database your app runs on?
+
+https://launchstudio.eu/en/blog/no-code-ai-free-tier-real-costs
 
 #AINativeFounder #LaunchStudio #Manifera #NoCodeAI #Infrastructure

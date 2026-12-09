@@ -1,24 +1,26 @@
-📢 CONGRATULATIONS ON YOUR PROMOTION!
+Could a regular user make themselves an admin in your app? Tick what's true:
 
-You are now a manager in ShiftHub. You can view your coworkers' shift and pay data.
+☐ The browser sends the user's role along with requests.
+☐ The server trusts that value instead of checking the database.
+☐ Managers can see payroll-adjacent data for their teams.
+☐ Nobody has tried editing a request to see what happens.
+☐ There's no logging for privilege escalation attempts.
 
-How did you earn it? You edited one value in a request your browser sends.
+How many did you tick? Sietse Postma's ShiftHub ticked all five.
 
-(Nobody ever received this announcement. But before LaunchStudio's security review, anyone could have promoted themselves.)
+Sietse built ShiftHub with v0, moving fast on a tool his former employer had asked him to pilot: shift scheduling for manufacturing employers around Drachten. During a security review, LaunchStudio found that a user's role, employee or manager, was read straight from a value the browser sent. Any regular employee could edit a request and grant themselves manager-level access to their coworkers' shift and pay data.
 
-Sietse Postma built ShiftHub in v0: a shift-scheduling app for manufacturing employers around Drachten, piloted at the request of his own former employer. Managers use it to view payroll-adjacent shift data for their teams.
+What LaunchStudio did in 4 business days, for €740:
+✔ The authorisation system rebuilt so every role check happens server-side
+✔ Roles verified against account data, with no reliance on anything the client sends
+✔ Logging that flags any future privilege escalation attempt
 
-The security review found that a user's role, employee or manager, was read straight from a value sent by the browser. It was never verified against the database. So any regular employee could modify a request and grant themselves manager-level access.
-
-How the self-promotion path was closed (4 business days, €740):
-✔ Every role check now happens server-side, against verified account data
-✔ Nothing the client sends is trusted for permissions
-✔ Logging flags any future attempt at privilege escalation
-
-The result: role-based access enforced entirely on the server, closed before it reached any live manufacturing client.
+The result: the escalation path was closed before ShiftHub reached any live manufacturing client.
 
 "I had no idea someone could just edit a request and become a manager in my own app. LaunchStudio found it before I signed my first real employer client." - Sietse Postma
 
-In your app, who decides roles: the server or the browser? https://launchstudio.eu/en/blog/ai-security-issues-drachten
+Where does your app get a user's role from?
+
+https://launchstudio.eu/en/blog/ai-security-issues-drachten
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurityIssues #Drachten

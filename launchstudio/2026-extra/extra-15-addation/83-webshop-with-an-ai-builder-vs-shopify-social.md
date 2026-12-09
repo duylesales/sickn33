@@ -1,30 +1,27 @@
-👟 Build or buy? One sneaker brand's answer: both, split down the middle.
+CASE FILE: The custom sneaker shop that sold premium for the price of basic
 
-Kevin Achterberg makes handmade leather sneakers in a workshop in Waalwijk, with a configurator for colours, leather types and sizes. Shopify themes couldn't show that configurator the way he wanted, so he built the whole shop in Lovable, with Mollie payments. Sales grew, mostly in the Netherlands, Belgium and Germany. So did the gaps:
-• Prices calculated in the browser, and one customer paid for a basic model while configuring premium leather
-• Orders confirmed on the payment redirect, so some failed payments became "orders"
-• Dutch VAT charged to every EU customer, although Kevin had passed the EU distance sales threshold
-• No withdrawal information or returns process, while his accountant warned that personalised products and standard sizes need different treatment
-• Slow configurator pages, invisible to search engines, because everything rendered in the browser
+SUBJECT: The webshop of Kevin Achterberg's handmade leather sneaker brand, built from a workshop in Waalwijk. Built entirely in Lovable with Mollie payments, because Shopify themes couldn't show his configurator for colours, leather types and sizes the way he wanted. Sales growing in the Netherlands, Belgium and Germany.
 
-After comparing options with LaunchStudio, Kevin split the shop in two (16 business days, €6,400):
+EVIDENCE:
+- Prices calculated in the browser. A customer once paid for a basic model while configuring premium leather.
+- Orders confirmed on the payment redirect, so some failed payments appeared as orders.
+- Dutch VAT charged to all EU customers, although Kevin had passed the EU distance sales threshold.
+- No withdrawal information or returns process, while his accountant warned that personalised products and standard sizes needed different treatment.
+- Configurator pages slow and invisible to search engines, because everything rendered in the browser.
 
-HANDED TO SHOPIFY
-🛍️ Products, variants and inventory
-🛍️ Checkout and orders
-🛍️ EU VAT through the One Stop Shop
-🛍️ Mollie-supported payment methods, including iDEAL and Bancontact
-🛍️ A returns flow through a Shopify app
+OPTIONS WEIGHED: After comparing options with LaunchStudio, Kevin chose a headless setup.
 
-KEPT CUSTOM
-🎨 The configurator, rebuilt with server rendering for product pages
-🎨 Connected to Shopify's Storefront API, so price and options come from Shopify at checkout
-🎨 Withdrawal information that separates standard and personalised products
-🎨 Structured data and optimised images on product pages
+REMEDY (16 business days, €6,400):
+- Products, variants, inventory, checkout, taxes and orders moved to Shopify, configured for EU VAT with the One Stop Shop and Mollie-supported payment methods including iDEAL and Bancontact.
+- The configurator stayed custom, rebuilt with server rendering for product pages and connected to Shopify's Storefront API, so price and options came from Shopify at checkout.
+- Withdrawal information distinguishing standard and personalised products, and a returns flow through a Shopify app.
+- Structured data and optimised images on product pages.
 
-The result: pricing and VAT errors gone, better conversion after the move to Shopify's checkout, and steadily growing organic traffic to the server-rendered configurator pages. Kevin now spends his time on product, not checkout code.
+VERDICT: Pricing and VAT errors disappeared. Conversion improved after the switch to Shopify's checkout. Organic traffic to configurator pages grew steadily once they were server-rendered. Kevin now spends his time on product, not checkout code.
 
-"I built a custom shop because I wanted a custom configurator. It turned out I only needed the configurator to be custom." - Kevin Achterberg
+STATEMENT: "I built a custom shop because I wanted a custom configurator. It turned out I only needed the configurator to be custom." - Kevin Achterberg
+
+Which part of your shop actually needs to be custom?
 
 https://launchstudio.eu/en/blog/webshop-with-an-ai-builder-vs-shopify
 

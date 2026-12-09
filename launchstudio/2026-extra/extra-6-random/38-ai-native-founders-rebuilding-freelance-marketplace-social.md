@@ -1,20 +1,27 @@
-💼 Bram Visser runs a small development agency in Laren. Over the past year, he watched clients start hiring freelancers using Cursor who quoted a fraction of what his agency charged for the same scope - and the output looked finished, not just cheap. His old pitch, "we do this properly," stopped landing. 😳
+Agency owners: is this you? Tick what's true:
 
-🧠 The build stage got commoditized. The production stage didn't.
+☐ Clients are using AI coding tools themselves, or hiring freelancers who do
+☐ You're losing bids at a fraction of your hourly-model price
+☐ Your actual costs haven't changed
+☐ Matching freelancer pricing would mean working at a loss
+☐ Your team is strongest at front-end, UX and client relationships
 
-❌ Freelancers using AI coding tools can now produce demo-ready work in hours, not days
-❌ Clients see a working demo at freelancer prices and assume the job is done
-❌ Matching freelancer pricing on the old hourly model meant working at a loss
-❌ "We do this properly" doesn't land when "properly" looks identical to "quickly" at the point of sale
+How many did you tick? Bram Visser ticked all five.
 
-✅ Stop competing on speed - that fight is already lost to the tools
-✅ Reposition around the layer AI tools don't reliably get right: security, data handling, deployment
-✅ Route that layer through a specialized white-label partner under your own branding
+Bram runs a small development agency in Laren, Visser Development. Over the past year, a growing share of his smaller clients, businesses needing scoped tools rather than full products, started building with tools like Cursor or hiring freelancers who did, at a fraction of what his agency would charge for the same scope. Bidding lower wasn't sustainable.
 
-At **LaunchStudio**, we run exactly this kind of white-label partnership for agencies navigating this shift, backed by Manifera's 120+ engineers and 11+ years of production engineering experience, with our Singapore hub supporting partners across Southeast Asia. 🛡️
+So he changed what his agency sells:
+✔ A white-label partnership with LaunchStudio, whose engineers handle security hardening, data handling and deployment behind the scenes, under Bram's branding
+✔ The agency keeps the client relationship and project management
+✔ It keeps the front-end and UX work it was always strong at, the layer clients see and evaluate every day
+✔ The hard-to-replicate production layer goes to a specialised partner instead of being lost to a freelancer
 
-His result: Bram's agency stopped trying to win on price against freelancers it couldn't beat, and started winning on a layer of the work those freelancers weren't offering at all. 🚀
+The partnership is scoped per client project, typically €800 to €7,500 per engagement, delivered in 1 to 3 weeks under the agency's branding. Bram stopped competing on price and started winning on a layer of the work freelancers weren't offering at all.
 
-👉 Losing bids to freelancers quoting a fraction of your rate? There's a layer you can still own: https://launchstudio.eu/en/blog/ai-native-founders-rebuilding-freelance-marketplace
+"I was losing bids to freelancers charging a third of my rate for something that looked done. I stopped trying to be cheaper and started being the one who makes it actually safe to launch." - Bram Visser
+
+Which layer of the work could your agency own that cheaper bids don't cover?
+
+https://launchstudio.eu/en/blog/ai-native-founders-rebuilding-freelance-marketplace
 
 #AINativeFounder #LaunchStudio #Manifera #WhiteLabelPartner #ProductionReady

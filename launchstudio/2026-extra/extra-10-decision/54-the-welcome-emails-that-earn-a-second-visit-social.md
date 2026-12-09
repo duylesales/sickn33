@@ -1,21 +1,31 @@
-🚨 Bram Oosterhuis had 412 signups and a 6% return rate, and was about to rebuild his entire onboarding flow - the real problem was a missing DKIM record. 😳
+CASE FILE: Four hundred signups, no second visits
 
-Low engagement tempts founders to redesign the product. Check the plumbing first: 🧠
+SUBJECT: Trainly, a session-planning tool for independent sports coaches, built in Bolt by Bram Oosterhuis.
 
-❌ SPF was present, DKIM was never completed, and there was no DMARC record at all
-❌ Delivery to Gmail - 71% of his signups - was landing straight in spam
-❌ His own address was on a domain that accepted the mail, so he never noticed
-❌ The sequence was purely scheduled, so the 6% who did return got a day-three email telling them to do something they'd already done
+SYMPTOM: A launch push brought 412 signups in three weeks. Second-session return rate: 6%.
 
-✅ Authenticate your sending domain with SPF, DKIM, and DMARC before judging any email sequence
-✅ Test delivery to Gmail, Outlook, and a corporate mail system - not just your own inbox
-✅ Trigger onboarding emails on behaviour, not a fixed schedule, and suppress steps already completed
-✅ Keep transactional and onboarding on separate streams so one spam complaint doesn't sink the other
+INITIAL DIAGNOSIS: The onboarding flow. A rebuild was planned.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit deliverability before anyone touches your onboarding copy. 📬
+AUDIT, BEFORE THE REBUILD: Did the emails even arrive?
 
-His result: audit, authentication, and a triggered sequence delivered in 2 business days - second-session return rate rose from 6% to 29% over six weeks. 🚀
+EVIDENCE:
+- The welcome email went through a provider configured months earlier.
+- SPF was present. DKIM had never been completed. No DMARC record at all.
+- Delivery to Gmail, 71% of his signups, was landing in spam.
+- Bram never noticed, because his own address was on a domain that accepted the mail.
+- The sequence was purely scheduled, so the 6% who did return got a day-three email telling them to create their first session plan, which they'd already done.
 
-👉 Find out if your onboarding emails are actually arriving: https://launchstudio.eu/en/blog/the-welcome-emails-that-earn-a-second-visit
+REMEDY (email infrastructure audit, authentication setup and triggered sequence, delivered in 2 business days):
+- Authentication completed for a dedicated sending subdomain.
+- Transactional and onboarding streams separated.
+- Day-one and day-three messages made conditional on whether a session plan existed.
+
+VERDICT: Over the next six weeks, on comparable traffic, second-session return rate rose from 6% to 29%. The onboarding rebuild was never needed.
+
+STATEMENT: "I was ready to rebuild the entire onboarding because of a DNS record I did not know I was missing. The emails were fine. Nobody was getting them." - Bram Oosterhuis
+
+Have you checked whether your welcome email reaches a Gmail inbox, not spam?
+
+https://launchstudio.eu/en/blog/the-welcome-emails-that-earn-a-second-visit
 
 #SaaS #EmailMarketing #Onboarding #Deliverability #LaunchStudio #Manifera

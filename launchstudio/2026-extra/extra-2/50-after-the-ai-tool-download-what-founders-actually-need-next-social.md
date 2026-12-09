@@ -1,20 +1,23 @@
-🚨 A national auto parts supplier's due-diligence process specifically asked about encryption across ALL internal service communication - a question he hadn't previously considered beyond his product's user-facing HTTPS setup. The connection carrying customer names and vehicle details between his own two systems traveled entirely unencrypted. 🔌
+Encryption myths, from a car repair booking tool.
 
-"I genuinely only ever thought about encryption in terms of the padlock icon a customer sees." His own two systems talking to each other behind the scenes never crossed his mind as a separate thing. 🧠
+Ivo Bakker, a former auto shop service advisor in Veenendaal, built GarageAgenda with Cursor: an AI-assisted car repair shop booking tool. Its main backend talks to a separate internal service that sends appointment reminder notifications.
 
-❌ HTTPS between user and app is genuinely important and usually handled correctly by default - but it's only one of several connections a modern app makes
-❌ A main backend calling an internal service, a background job processor, or a separate database is a fresh opportunity for unencrypted data if not deliberately configured
-❌ User-facing security can look completely correct - valid HTTPS, no warnings - while an internal connection between your own services travels in plaintext
-❌ Interception risk on shared infrastructure or a partially compromised network is meaningfully different from, and often underestimated compared to, open-internet risk
+MYTH: HTTPS in the browser means your data is encrypted.
+FACT: Preparing for a potential integration with a national auto parts supplier, their technical due diligence asked about encryption across all internal service communication. Ivo had only ever thought about user-facing HTTPS.
 
-✅ Map every connection your application makes, not just the user-facing one
-✅ Confirm each internal connection is encrypted appropriately - platform-level network encryption or explicit application-level configuration
-✅ This can be checked proactively through a dedicated review rather than waiting for a partner's due diligence to surface it
+MYTH: Traffic between your own systems is internal, so it's safe.
+FACT: LaunchStudio's review found the connection between GarageAgenda's main backend and its notification service carried customer names, vehicle details and appointment information entirely unencrypted.
 
-At **LaunchStudio**, we perform exactly this kind of full connection-mapping review. Backed by Manifera's 11+ years with production infrastructure across AWS, Azure, and DigitalOcean. 🛡️
+MYTH: Encrypting internal connections disrupts the product.
+FACT: LaunchStudio encrypted the internal service-to-service connection properly, with no disruption to how appointment reminders reach customers. Internal connection mapping and encryption implementation: 7 business days, €2,300.
 
-His result: proper encryption implemented on the internal service-to-service connection - zero disruption to how reminders were sent. 🚀
+MYTH: You'll only need this at enterprise scale.
+FACT: The gap was closed before the supplier integration's due diligence concluded.
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/after-the-ai-tool-download-what-founders-actually-need-next
+"I genuinely only ever thought about encryption in terms of the padlock icon a customer sees in their browser. It never crossed my mind that my own two systems talking to each other behind the scenes was a separate thing to think about at all." - Ivo Bakker
+
+Is the traffic between your own services encrypted?
+
+https://launchstudio.eu/en/blog/after-the-ai-tool-download-what-founders-actually-need-next
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #CloudSecurity

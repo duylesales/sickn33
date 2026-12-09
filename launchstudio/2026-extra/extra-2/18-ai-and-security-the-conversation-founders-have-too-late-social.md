@@ -1,20 +1,27 @@
-🚨 A banking-partner contact asked a routine question about log retention. A quick internal check found full transaction details - merchant names, amounts, account references - sitting in plaintext logs since launch, no expiration or masking applied. 🏦
+Does your app handle financial data? Tick what's true:
 
-Everyone says AI can code your entire app. Nobody mentions how casually sensitive data ends up written into a plaintext log file along the way. 🧠
+☐ You added a logging line early on because it made debugging easier
+☐ It's still running, unchanged, against real user data
+☐ Your hosting platform keeps logs under its default settings
+☐ No masking or expiration is applied to what gets logged
+☐ You couldn't quickly answer a partner's question about log retention
 
-❌ Logging full request details is a genuinely useful debugging technique - and has no natural expiration date once the feature ships
-❌ "Is my app secure" is the wrong question. The real one: what data does this feature touch, and where does it end up written down?
-❌ Debug logging is one of the most common places sensitive data ends up somewhere nobody intended
-❌ Logs are read only when something goes wrong - a statement quietly capturing sensitive data can sit unnoticed for months or years
+How many did you tick? Roos Bakker ticked all five.
 
-✅ Audit every logging statement in your codebase for sensitive fields
-✅ Remove or mask anything that shouldn't be logged in plain form
-✅ Establish a policy - ideally enforced through code review or automated scanning - preventing the pattern from creeping back in
+Roos, a former accountant in Zaandam, built BudgetBase with Cursor: an AI-assisted personal budgeting and expense-tracking app that connects to users' bank transaction feeds to categorise spending automatically. While preparing documentation for a potential banking-partner integration, her contact asked a routine question about log retention and data handling.
 
-At **LaunchStudio**, this logging audit is part of our security review process. Backed by Manifera's 11+ years handling sensitive data across regulated industries. 🛡️
+A quick internal check, escalated to LaunchStudio, found that full transaction details (merchant names, amounts, account references) had been written to application logs since launch, kept under the hosting platform's default settings with no expiration or masking.
 
-Her result: every logging statement audited, sensitive fields masked, a retention policy applied - before the banking-partner conversation went further. 🚀
+What was done, in 7 business days for €2,100:
+✔ Every logging statement in BudgetBase audited
+✔ Sensitive transaction fields removed or masked from all future logs
+✔ A retention policy applied to existing log data
+✔ Closed before the banking-partner conversation went further
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-and-security-the-conversation-founders-have-too-late
+"I added that logging line myself early on because it made debugging so much easier. I never once circled back to think about what it meant that it was still running exactly the same way against real bank data." - Roos Bakker
+
+What sensitive data is sitting in your logs right now?
+
+https://launchstudio.eu/en/blog/ai-and-security-the-conversation-founders-have-too-late
 
 #IndieHacker #LaunchStudio #Manifera #AIPrivacy #AISecure

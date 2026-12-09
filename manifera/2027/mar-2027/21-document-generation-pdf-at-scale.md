@@ -15,7 +15,7 @@ target_persona: "CTO / Software Architect"
   "description": "An architecture guide to generating documents and PDFs at scale: use cases, rendering approaches (HTML and CSS with headless browsers, dedicated HTML renderers, typesetting systems, PDF libraries), template management, data binding, pagination and print CSS, fonts and localisation, accessibility, archiving formats, batch and on-demand generation with queues, storage and delivery, signing and sealing, performance, testing with visual regression, security, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-17",
+  "datePublished": "2027-03-11",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/document-generation-pdf-at-scale"},
   "about": [{"@type": "Thing", "name": "PDF generation"}, {"@type": "Thing", "name": "Document generation"}],

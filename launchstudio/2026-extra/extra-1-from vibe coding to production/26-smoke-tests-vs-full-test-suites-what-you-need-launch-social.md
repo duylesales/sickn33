@@ -1,21 +1,30 @@
-🚨 Former QA engineer. 3 weeks in, comprehensive test coverage for maybe a third of the app, no end in sight. His professional instinct was the wrong target for a solo pre-launch founder. 🧪
+KwaliteitsCheck, in numbers.
 
-"You need tests before launch" leads founders to two equally bad extremes: build everything, or skip it entirely. 🧠
+Three weeks
+Spent by Jasper Willemse, a former quality assurance engineer in Breda, building comprehensive test coverage for KwaliteitsCheck before allowing himself to launch. Built with Cursor, it helps small manufacturing businesses track and report production quality control checks.
 
-❌ Full comprehensive coverage (unit + integration + edge cases) takes months to years, not days
-❌ Waiting for "complete" testing means never actually shipping
-❌ "Smoke tests aren't comprehensive" ≠ "smoke tests aren't real testing"
-❌ Zero automated testing is dramatically riskier than 3-5 critical flows covered
+Maybe a third
+Of the application covered after those three weeks. No clear end in sight.
 
-✅ Smoke test = does core functionality work at all, not every edge case perfectly
-✅ Cover your critical few: signup, core feature, payment/checkout
-✅ This catches the highest-consequence failure - a change that silently breaks something that worked
-✅ Full coverage earns its cost LATER, as the product and team actually grow
+One outside perspective
+Jasper asked LaunchStudio whether his testing approach matched his actual stage. The answer: his comprehensive-coverage instinct is professionally reasonable in a larger engineering organisation, but for a single founder before revenue, it was eating time out of proportion to the real near-term risk.
 
-At **LaunchStudio**, we implement exactly this right-sized coverage as standard on every Launch Ready engagement. Backed by Manifera's experience across products at every stage. 🛡️
+Three critical flows
+Where he redirected his effort, with smoke tests: quality check entry, report generation and the subscription payment flow.
 
-His result: launched 3 weeks earlier, without meaningfully increasing his real risk. 🚀
+Under a week
+To finish meaningful, genuinely protective coverage of those flows.
 
-👉 Get the right amount of testing for where you actually are: https://launchstudio.eu/en/blog/smoke-tests-vs-full-test-suites-what-you-need-launch
+Three weeks earlier
+Than his comprehensive-coverage timeline would have allowed, KwaliteitsCheck launched, without meaningfully raising the risk of a serious launch-time failure.
+
+3 business days, €950
+For the smoke test scoping and implementation guidance.
+
+"My QA background made me want to do this properly, which in my head meant doing it completely. It took someone pointing out that 'properly' for a pre-launch solo founder and 'properly' for the QA team I used to work on are completely different targets. The smaller target still caught what actually mattered." - Jasper Willemse
+
+Is your testing target sized for your stage, or for a team you don't have?
+
+https://launchstudio.eu/en/blog/smoke-tests-vs-full-test-suites-what-you-need-launch
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

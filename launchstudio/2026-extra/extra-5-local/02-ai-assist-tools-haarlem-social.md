@@ -1,20 +1,25 @@
-😬 Bram Kuiper built Bloomroute - a flower marketplace connecting bollenstreek growers with local florists - entirely in Lovable, without writing a line of code. It looked ready. Then a florist called asking why her card hadn't been billed for three orders.
+Myths about "done", from a Haarlem marketplace whose checkout never charged a card.
 
-The Stripe integration was still pointing at test keys. Every "successful" order during a soft launch to twelve florists never actually charged a cent. 🧠
+Bram Kuiper, a Haarlem florist turned founder, built Bloomroute with Lovable over a few weekends, without writing a line of code: a marketplace connecting independent flower growers in the bollenstreek with local florists needing same-week delivery.
 
-❌ Test-mode Stripe keys stayed active straight through a live soft launch
-❌ No transactional email service configured, so order confirmations silently failed
-❌ Growers had no record of which orders to actually fulfill
-❌ Nobody noticed until a customer's card statement didn't match what she'd ordered
+MYTH: If it looks done, it is done.
+FACT: The Stripe integration still pointed at test keys. Every "successful" order during a soft launch to twelve florists never actually charged a card.
 
-✅ Verify payment keys are live, not test, before any real customer transacts
-✅ Set up a proper transactional email pipeline for confirmations and resets
-✅ Audit and reprocess any orders affected before they become customer complaints
+MYTH: You'd notice if payments weren't coming in.
+FACT: Bram found out when a florist called to ask why her card hadn't been billed for three orders.
 
-At **LaunchStudio**, we're backed by Manifera's 120+ engineers and 160+ delivered projects for clients like Vodafone and TNO - the same rigor applied to a Lovable weekend build. 🛡️
+MYTH: Once an order is placed, everyone knows about it.
+FACT: No transactional email service was configured, so confirmation emails never sent. Growers had no record of which orders to fulfil.
 
-Bloomroute switched to live payment keys, added the missing email pipeline, and reprocessed every missed order within four business days, with zero payment failures since. 🚀
+MYTH: Fixing it means starting over.
+FACT: LaunchStudio switched Bloomroute to live payment keys, set up a proper transactional email pipeline, audited the order data and reprocessed the missed orders. 4 business days, €950.
 
-👉 Non-technical founder about to launch on Lovable? Have us check the plumbing first: https://launchstudio.eu/en/blog/ai-assist-tools-haarlem
+The result: no further payment failures in the following two months.
+
+"I genuinely thought 'it looks done' meant 'it is done.' Nobody tells you a demo can lie to you that convincingly." - Bram Kuiper
+
+Are your production payment keys really live?
+
+https://launchstudio.eu/en/blog/ai-assist-tools-haarlem
 
 #AINativeFounder #LaunchStudio #Manifera #AIAssist #Haarlem

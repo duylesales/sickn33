@@ -1,20 +1,29 @@
-🚨 A customer upgrading mid-cycle got charged the FULL top-tier price on top of what he'd already paid for the mid-tier. No proration, no credit. "Upgrade anytime" was a selling point they pitched constantly - and had never once actually tested. 💳
+An open letter to every SaaS founder who sells "upgrade anytime"
 
-A demo showing signup → charge → done proves the simplest, single-transaction case works. It says nothing about what happens when a customer changes their mind mid-cycle. 🧠
+Dear founder,
 
-❌ Testing a mid-cycle upgrade requires deliberately constructing a multi-step scenario - considerably more setup than a clean signup
-❌ Founders demoing to themselves rarely simulate a multi-week billing cycle just to check the upgrade path
-❌ Unlike a UI bug, a billing miscalculation is a direct, unambiguous claim on a customer's money
-❌ Getting it wrong - over or undercharging - erodes trust far more than an unrelated cosmetic issue would
+It's on your pricing page. You mention it on sales calls. Have you tested it?
 
-✅ Explicitly test mid-cycle upgrade and downgrade paths against your real payment provider's proration and credit mechanisms
-✅ Don't assume simple, single-transaction logic automatically extends correctly to a more complex scenario
-✅ The entire fix lives in backend billing logic - the customer-facing UI stays untouched
+Stijn van Rijn, a former radio producer in Hilversum, built PodCraft with Lovable: an AI-assisted podcast production and distribution SaaS with three subscription tiers and mid-cycle upgrade and downgrade support, advertised as a core feature.
 
-At **LaunchStudio**, this billing-logic completeness review is part of our Launch & Grow package. Backed by Manifera's 11+ years integrating Stripe and Mollie into production billing systems. 🛡️
+Then a customer upgraded from the mid tier to the top tier two weeks into their cycle. They were charged the full top-tier price on top of what they'd already paid for the mid tier. No proration. No credit.
 
-His result: correct proration implemented, tested against real mid-cycle scenarios, a corrective credit issued for the affected customer. 🚀
+LaunchStudio's review found why. The upgrade flow had only ever been tested by signing up for each tier fresh, never by switching between them mid-cycle.
 
-👉 Get your payment flow tested against real-world failure conditions: https://launchstudio.eu/en/blog/your-saas-ai-prototype-is-ready-to-demo-not-ready-to-bill
+The fix:
+- correct proration logic for plan changes,
+- explicit testing against real mid-cycle upgrade and downgrade scenarios,
+- a corrective credit for the affected customer.
+
+Billing logic audit and proration implementation: 9 business days, €2,800.
+
+"We demoed 'upgrade anytime' constantly as a selling point in sales calls. We had genuinely never once tested what actually happened when someone did it partway through a billing cycle." - Stijn van Rijn
+
+Test the promise, not just the plans,
+The LaunchStudio team
+
+P.S. What happens to your customer's bill if they upgrade halfway through the month?
+
+https://launchstudio.eu/en/blog/your-saas-ai-prototype-is-ready-to-demo-not-ready-to-bill
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #Billing

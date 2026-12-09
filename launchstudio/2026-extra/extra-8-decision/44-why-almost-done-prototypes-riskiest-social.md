@@ -1,21 +1,26 @@
-😅 She literally named her app "BijnaKlaar" - Dutch for "almost done." Then a colleague asked one question she couldn't answer, and she found out how far from done it actually was.
+CASE FILE: What "almost done" actually meant
 
-A prototype at 95% feels safer than one at 30%. That feeling is exactly the trap. 🧠
+SUBJECT: BijnaKlaar ("almost done" in Dutch, a name picked half-jokingly), an appointment and intake management tool for small allied-health practices, built with Lovable by Marthe IJsselstijn, a physiotherapy clinic manager turned founder in Hellevoetsluis.
 
-❌ The visible 95% is validated just by you clicking through it repeatedly
-❌ The invisible 5% is the part your own testing structurally never touches
-❌ Careful, thorough testing inside the interface builds confidence pointed at the wrong target
-❌ "Almost done" often means the whole security layer hasn't started yet
+CONTEXT: Marthe had tested every flow dozens of times: booking, rescheduling, intake forms, patient records. All worked as designed. For two weeks she had been telling people it was "basically ready".
 
-✅ Ask: is auth enforced at the API level, not just the login screen?
-✅ Ask: do payment webhooks actually verify their signatures?
-✅ Ask: what happens when a dependency goes down mid-request?
-✅ Vague answers to these mean you're likely in the risk zone right now
+TRIGGER: During a demo, a colleague at another practice asked: could one practice's staff account, if guessed or leaked, ever see another practice's patient records?
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, we close exactly this invisible last mile - without touching your frontend. 🛡️
+EVIDENCE:
+- Marthe didn't know.
+- She had never tested it. Every test session used her own practice's data, from her own account, exactly as the interface intended.
+- Her "basically ready" estimate had only ever covered the features she could see, never the layer underneath.
 
-Her result: multi-tenant authorization fixed in 8 days, before the next practice demo. 🚀
+FINDINGS (LaunchStudio audit, before the question came up with an actual prospective client): Authorisation checks existed only in the frontend routing, not in the API. A request crafted with a different practice's ID would return that practice's patient data.
 
-👉 Find out how "almost done" you actually are: https://launchstudio.eu/en/blog/why-almost-done-prototypes-riskiest
+REMEDY (Launch Ready Package, multi-tenant authorisation hardening, live in 8 business days, €1,600): Proper multi-tenant authorisation implemented at the API layer.
+
+VERDICT: Gap closed before BijnaKlaar's next practice demo. Marthe can now answer the exact question that exposed the risk with a specific, verified answer.
+
+STATEMENT: "I thought 'almost done' meant a few weeks of polish. It actually meant the entire security layer hadn't started yet - I just couldn't see that from inside my own testing." - Marthe IJsselstijn
+
+Does your "almost done" include the layer you can't see?
+
+https://launchstudio.eu/en/blog/why-almost-done-prototypes-riskiest
 
 #AINativeFounder #StartupRisk #LaunchStudio #Manifera #ProductionReady #SaaS

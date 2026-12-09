@@ -1,20 +1,24 @@
-🚨 Three days after launch, her hosting bill alert fired for several times the expected monthly cost. Traced to ONE uploaded file, over a gigabyte, submitted through a profile photo field with zero size restriction. 💸
+Three days after launch, Julia Meijer's hosting bill alert fired.
 
-Founders rarely get surprised by the initial build going well anymore. The surprise arrives later, the moment real, uncontrolled users touch a feature only ever tested with small, well-behaved data. 🧠
+The amount was several times her expected monthly cost.
 
-❌ AI-generated upload handling often accepts whatever is sent without restricting size, type, or rate - none of that was in the original description
-❌ Unrestricted uploads don't just risk disk space - every stored file incurs bandwidth and processing costs
-❌ A small number of unusually large uploads can produce a cost spike wildly disproportionate to your actual user count
-❌ Testing your own upload feature with your own reasonable photos looks completely normal - nothing resembles an unrestricted endpoint reachable by anyone
+Julia, a former veterinary technician in Alkmaar, had built PetPals: an AI-assisted pet-sitting marketplace connecting owners with local sitters. The interface was built mainly with v0, with a connected backend handling bookings and profile photo uploads. She'd just done a modest local launch.
 
-✅ Set explicit limits - maximum file size, allowed file types, reasonable rate limits per user
-✅ Enforced on the server, not just suggested in the frontend's file picker
-✅ The pattern of unrestricted uploads by default is common across every AI coding tool, not specific to one
+The investigation traced the bill to one thing: a single uploaded file, well over a gigabyte, submitted through the profile photo field. That field had no size restriction at all. The file was processed and stored without any check.
 
-At **LaunchStudio**, this upload hardening is part of our standard review. Backed by Manifera's 11+ years of production infrastructure experience across AWS, Azure, and DigitalOcean. 🛡️
+Julia had tested the upload feature maybe a dozen times. Normal phone photos, every time.
 
-Her result: server-side size limits, type restrictions, and rate limiting across every upload feature - legitimate photo uploads unchanged. 🚀
+LaunchStudio put three things in place across every upload feature in PetPals:
+- server-side file size limits,
+- file type restrictions,
+- per-user upload rate limiting.
 
-👉 Share your prototype link - we'll take a free look: https://launchstudio.eu/en/blog/what-happens-after-you-build-app-with-ai-and-try-to-launch
+Legitimate photo uploads work exactly as before for real users. Upload validation and rate limiting: 5 business days, €1,500.
+
+"I tested that upload feature with normal phone photos maybe a dozen times. It never crossed my mind that nothing was stopping someone from uploading something enormous instead." - Julia Meijer
+
+What's stopping someone from uploading something enormous to your app?
+
+https://launchstudio.eu/en/blog/what-happens-after-you-build-app-with-ai-and-try-to-launch
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #ProductionReady

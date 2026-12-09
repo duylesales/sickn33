@@ -1,20 +1,22 @@
-⚙️ Guus Peters had a working prototype of TransportGrip within days of starting in Cursor - but decided to build authentication fully himself, thinking it was a small, contained problem. Three weeks later, he had a login system that worked for the demo but had never been tested against session expiry, concurrent logins, or double-used password reset links. 😅
+Three weeks building login vs one afternoon swapping it in. TransportGrip, before and after.
 
-"I could build this" and "I should build this" are different questions. 🧠
+Guus Peters, a founder in Ede, had a working TransportGrip prototype within days of starting in Cursor. Drivers could log paperwork, dispatchers could review it, and the core workflow looked solid. Authentication was the one piece he decided to build fully himself: a small, contained problem, he reasoned, that he could knock out quickly.
 
-❌ Three weeks spent reinventing what Auth0 already solved
-❌ Session handling, password reset, and multi-device login each needed more iteration than expected
-❌ None of that time touched what actually made TransportGrip useful to fleet operators
-❌ A solved problem treated like a core differentiator
+BEFORE ➜ AFTER
 
-✅ Run every feature through one question: is this solved, and is it your differentiator?
-✅ Delegate authentication, payments, and email delivery - solved problems, not your edge
-✅ Swap in a managed provider wired directly into the existing frontend, no rebuild needed
+Three weeks of iteration on a custom login ➜ A managed authentication provider wired into the existing frontend
+Untested session expiry edge cases ➜ A system backed by infrastructure tested across millions of logins
+Unclear behaviour for concurrent logins on a driver's phone and the dispatch office's desktop ➜ Handled by the provider
+A password reset link that could be used twice, with no defined outcome ➜ Covered
+Login that worked for the demo ➜ Authentication fleet operators' IT departments could approve without a second look
+Founder time spent on login ➜ Founder time redirected to the paperwork automation that actually sets TransportGrip apart
 
-At **LaunchStudio**, we review exactly this kind of build-vs-delegate decision on incoming prototypes - it's often the single biggest lever for shortening a founder's path to launch. 🛡️
+When Guus brought the project to LaunchStudio ahead of onboarding real fleet clients, engineers made the swap with no visible change for users. Authentication migration and integration: 6 business days, €900.
 
-His result: TransportGrip launched with authentication fleet operators' IT departments approved without a second look, and Guus redirected his time to the paperwork automation that actually sets TransportGrip apart. 🚀
+"I spent three weeks building something I could have swapped in in an afternoon. That's the lesson that stuck with me." - Guus Peters
 
-👉 Not sure which quadrant your build sits in: https://launchstudio.eu/en/blog/build-yourself-vs-delegate-framework
+Which part of your app are you building yourself that a proven service already does better?
+
+https://launchstudio.eu/en/blog/build-yourself-vs-delegate-framework
 
 #AINativeFounder #LaunchStudio #Manifera #BuildVsBuy #TechnicalFounder

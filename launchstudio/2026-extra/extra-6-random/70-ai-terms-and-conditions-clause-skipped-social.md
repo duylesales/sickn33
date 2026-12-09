@@ -1,20 +1,25 @@
-📄 Marit Steensma built "ContractCheck," a contract-review tool for small businesses, with Lovable - and never read her AI model provider's terms closely enough to notice one clause: customer-uploaded content was used for training by default, opt-out only. 😳
+Myths about the AI provider terms you clicked through.
 
-The clause that matters most is buried several screens deep, worded to sound routine - and defaulted to whatever benefits the provider. 🧠
+Marit Steensma, a founder in Houten, built ContractCheck with Lovable: a small-business contract review tool.
 
-❌ For months, every contract a customer uploaded was used as training data
-❌ The setting had never been actively agreed to - she'd simply never found the toggle
-❌ ContractCheck's entire premise was reviewing confidential small-business contracts
-❌ She only found out when a customer asked, mid sales-call, exactly how their contracts were handled
+MYTH: If you didn't actively agree to something, your provider isn't doing it.
+FACT: Her AI model provider's terms said customer-uploaded content was used for model training by default, opt-out only. It needed an active setting change that nothing in the signup flow prompted her to make. She'd simply never found the toggle.
 
-✅ Confirm the actual setting and disable training use going forward
-✅ Draft clear documentation of what happened and what changed
-✅ Have it ready to share with any customer or partner who asks the same question
+MYTH: A training clause is a minor detail.
+FACT: For months, every contract customers uploaded for review was used as training data. ContractCheck's entire premise was reviewing sensitive small-business contracts, so the uploaded content was, by definition, confidential business documents.
 
-At **LaunchStudio**, Manifera's engineers - 11+ years across 160+ delivered projects - bring exactly this kind of terms-of-service review to founders building on AI coding platforms. 🛡️
+MYTH: You'd find a clause like that on your own.
+FACT: Marit discovered it only when a customer asked, during a sales conversation, exactly how their uploaded contracts were handled. She couldn't answer with certainty until she went back and read the terms in full.
 
-Her result: ContractCheck no longer sends customer-uploaded contracts to the model provider for training, with the setting confirmed disabled and documented. 🚀
+MYTH: Fixing it is a big project.
+FACT: She brought ContractCheck to LaunchStudio immediately. Engineers confirmed the setting, disabled training use going forward, and helped Marit draft clear documentation of what had happened and what had changed, ready for customers asking the same question. Terms audit, setting correction and customer documentation: 2 business days, €560.
 
-👉 Haven't read your AI tool's terms closely? Describe your project and we'll respond within one business day: https://launchstudio.eu/en/blog/ai-terms-and-conditions-clause-skipped
+ContractCheck no longer sends customer-uploaded contracts to the model provider for training.
+
+"I agreed to terms I never actually read. My customers' contracts paid the price for months before I found out." - Marit Steensma
+
+Is your AI provider training on your customers' uploads right now?
+
+https://launchstudio.eu/en/blog/ai-terms-and-conditions-clause-skipped
 
 #AINativeFounder #LaunchStudio #Manifera #DataPrivacy #TermsOfService

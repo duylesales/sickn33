@@ -1,21 +1,27 @@
-🚨 One unrelated change silently broke her checkout button. It sat broken for 2 FULL DAYS before a customer finally emailed to ask why. 💸
+Could your next small change silently break checkout? Tick what's true:
 
-Every code push without CI is a small, unmeasured gamble. Here's what a minimal pipeline actually catches: 🧠
+☐ You ship small changes almost daily.
+☐ Changes go straight from your prompt to production.
+☐ You check only the page you changed.
+☐ Several pages share layout components.
+☐ There are no automated tests between you and the live product.
 
-❌ Nothing verifies a new change didn't quietly break yesterday's working feature
-❌ Manual testing checks whatever you happen to think of - inconsistent by nature
-❌ A shared component change can break checkout without touching checkout code
-❌ "I'll just push this fix and check after" is how silent regressions happen
+How many did you tick? Yara Hendriks ticked all five.
 
-✅ Build, lint, smoke tests - automatically, on every single push
-✅ If the pipeline fails, NOTHING ships. No exceptions, even under deadline pressure
-✅ Preview environments let a human eye catch what no test was written to expect
-✅ Setup takes 1-2 hours - a small investment against every future regression
+Yara, a former retail buyer in Alkmaar, built KledingKast with Lovable: an AI tool that suggests outfits from users' uploaded wardrobe photos, with a small affiliate-commerce checkout. One routine change adjusted how recommendations were displayed. It also altered a shared layout component the checkout flow depended on, and silently broke the "complete purchase" button. It stayed broken for two full days, until a user emailed to ask why nothing happened when they clicked it.
 
-At **LaunchStudio**, we set up CI pipelines and preview environments matched to your exact stack - standard on every Launch Ready engagement. 🛡️
+What LaunchStudio set up in 4 business days, for €1,150:
+✔ A CI pipeline
+✔ Smoke tests covering the core recommendation flow
+✔ Smoke tests covering the checkout flow specifically
+✔ A preview environment for every future change
 
-Her result: the new pipeline caught 2 more checkout-breaking changes the following month - quietly, before a single customer ever noticed. 🚀
+The result: within the following month, the pipeline caught two more changes that would have broken checkout the same way. Both were fixed before reaching the live product.
 
-👉 Get a CI pipeline that catches problems before they ship: https://launchstudio.eu/en/blog/lovable-prototype-needs-ci-pipeline-before-launch
+"I had no idea a completely unrelated change had broken checkout until a customer told me. Two days of lost sales for a bug I'd never have caught myself. The pipeline has already caught two more since - quietly, before anyone but me ever saw them." - Yara Hendriks
+
+What checks stand between your next change and your checkout?
+
+https://launchstudio.eu/en/blog/lovable-prototype-needs-ci-pipeline-before-launch
 
 #CI #IndieHacker #LaunchStudio #Manifera #VibeCoding #DevOps

@@ -1,20 +1,27 @@
-📝 Charlotte Wolters built DataKoppel, an enterprise data-sync SaaS, using Lovable. She'd already answered dozens of security questions confidently - encryption, access controls, backup frequency - until one question stopped her cold: describe your incident-response and breach-notification process. 😳
+A letter to the founder facing their first enterprise security questionnaire
 
-There was no document. No plan. Nothing to send. 🧠
+Dear founder,
 
-❌ The question wasn't about what protections exist - it was about what happens when they fail anyway
-❌ No line of code represents "notify affected customers within 72 hours of a breach"
-❌ Nothing about shipping features ever forces this policy to get written
-❌ The deal stalled for three weeks while Charlotte scrambled to produce something from scratch under pressure
+You'll probably ace the technical questions. It's the one about a process you've never had to write down that can stall the deal.
 
-✅ Define a clear severity classification instead of treating every incident the same
-✅ Set a specific customer-notification timeline and a named internal owner
-✅ Write the policy once, in advance, and reuse it for every future questionnaire
+Charlotte Wolters, a founder in Castricum, built DataKoppel with Lovable: an enterprise data-sync SaaS handling sensitive customer integrations. By her first serious enterprise prospect, she'd answered dozens of security questions confidently: encryption, access controls, backup frequency. Then the questionnaire asked for her incident-response and breach-notification process, in writing. She had never had to define one. No document, no plan, nothing to send.
 
-At **LaunchStudio**, our engineers working out of Amsterdam have helped AI-native SaaS founders draft exactly this kind of incident-response and breach-notification policy ahead of enterprise deals, grounded in what the actual infrastructure can support. 🛡️
+The deal didn't die. It stalled for three weeks while she scrambled to produce something from scratch, unsure whether it would satisfy the prospect's security team or just invite more questions. DataKoppel's technical security had already passed review. The stall was entirely about a missing written process for a scenario that hadn't happened yet.
 
-Her result: DataKoppel now has a documented incident-response process ready for any future questionnaire, and Charlotte closed the stalled deal within a week of submitting it. 🚀
+Partway through the scramble, she brought it to LaunchStudio. Together we drafted an incident-response and breach-notification policy with:
+- severity tiers,
+- escalation steps,
+- a defined notification timeline,
+- a designated internal owner,
+grounded in what DataKoppel's actual infrastructure could support, not a generic template. Policy drafting: 5 business days, €900. Charlotte closed the stalled deal within a week of submitting it.
 
-👉 Ever been asked for an incident-response plan you didn't have written down yet: https://launchstudio.eu/en/blog/data-security-questionnaire-question-trips-founders
+"Every technical question I could answer on the spot. This was the first one where I realized confidence wasn't enough - I actually needed something written down that didn't exist yet." - Charlotte Wolters
+
+Write it before they ask,
+The LaunchStudio team
+
+P.S. If a prospect asked for your breach-notification process today, what would you send?
+
+https://launchstudio.eu/en/blog/data-security-questionnaire-question-trips-founders
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #ProductionReady

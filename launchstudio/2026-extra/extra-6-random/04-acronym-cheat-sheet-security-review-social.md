@@ -1,20 +1,20 @@
-🧩 Thijs Overmars built "FactuurGrip," an invoicing tool for freelancers, using Bolt. On a call with a potential technical advisor, he was asked whether FactuurGrip had "RLS set up." Thijs didn't know what RLS even stood for - and admitted it honestly. 😳
+"Do you have RLS set up?" FactuurGrip, before and after.
 
-Not knowing the term was never the real problem. Not having the protection was. 🧠
+Thijs Overmars, a founder in Tilburg, built FactuurGrip with Bolt: an invoicing tool for freelancers. On a call with a potential technical advisor, he was asked whether FactuurGrip had "RLS set up". He didn't know what RLS stood for, said so honestly, and the advisor suggested getting it checked. It turned out FactuurGrip didn't have it, and the gap was exactly the kind RLS is meant to close.
 
-❌ Any logged-in customer could view another customer's invoices just by changing a URL parameter
-❌ There was no database-level rule stopping the request - the frontend just never normally built URLs that way
-❌ It looked completely safe in every regular use of the app while being wide open to anyone who tried
-❌ Nobody flagged it because nothing in the build process surfaces "you might want RLS here"
+BEFORE ➜ AFTER
 
-✅ Implement row-level security policies directly at the database layer
-✅ Scope every table's records to the authenticated account regardless of what ID appears in the request
-✅ Audit the rest of the schema for the same missing pattern before it's found the same way
+Any logged-in customer could view another customer's invoices by changing a URL parameter ➜ Row-level security policies at the database layer
+No database rule stopping the request ➜ Invoice records scoped to the authenticated account, whatever ID appears in the request
+Safe-looking in normal use, wide open to anyone who tried ➜ Ownership enforced by the database itself, independent of what the frontend shows
+One known gap ➜ All data tables audited, and two more instances closed before anyone found them
 
-At **LaunchStudio**, our engineers run through exactly this checklist - RLS, RBAC, JWT handling, CORS, credential exposure - on every prototype review, a standard shaped by CEO Herre Roelevink's 11+ years of experience. 🛡️
+Row-level security implementation across all tables: 4 business days, €800.
 
-His result: every data table in FactuurGrip now enforces row-level ownership checks at the database itself, independent of what the frontend chooses to display. 🚀
+"I didn't even know what to Google. Once someone explained RLS in plain English, I realized I'd been assuming a protection that simply didn't exist." - Thijs Overmars
 
-👉 Not sure which of these five terms apply to your app? Book a free 15-minute intro call: https://launchstudio.eu/en/blog/acronym-cheat-sheet-security-review
+Which protections are you assuming your app has, without checking?
+
+https://launchstudio.eu/en/blog/acronym-cheat-sheet-security-review
 
 #AINativeFounder #LaunchStudio #Manifera #RowLevelSecurity #AppSecurity

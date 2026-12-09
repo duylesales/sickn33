@@ -1,21 +1,27 @@
-🚨 Fenna's v0 dashboard was genuinely lovely - heatmaps, utilisation bars, an invoice forecast. Two studio owners asked when they could start paying. None of the numbers were real. 😳
+Fenna Kuipers' dashboard was genuinely lovely. It was also completely empty.
 
-A finished-looking v0 interface is one layer of about seven, and believing you're 80% done is backwards: 🧠
+Fenna, a former agency account director in Haarlem, used v0 to build the interface for Studiobalans: a workload and capacity dashboard for small creative studios. Capacity heatmaps, per-person utilisation bars, a booking modal, an invoice-forecast panel. Two studio owners saw a demo and asked when they could start paying.
 
-❌ The utilisation numbers came from an array typed into a file - nothing read or wrote
-❌ No data model decision existed yet for freelancers working across multiple studios
-❌ Permissions existed nowhere - an address-bar ID guarded other studios' data
-❌ A Vercel preview URL carries none of the email, monitoring or backups a product needs
+The demo ran entirely on invented data.
 
-✅ Take the credit for the interface layer - it's real code, your taste matters most
-✅ The remaining 60–75% of engineering sits invisibly beneath a finished-looking screen
-✅ Permissions and server-side validation can't wait - they govern day-one behaviour
-✅ Keeping the v0 frontend untouched means the work below it is additive, never a rewrite
+No accounts. No database. No notion of a studio owning anything. The utilisation numbers came from an array in a file.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the six layers under your v0 interface without touching a component. 🏗️
+The scoping conversation spent most of its time on one tricky data question buried in the product: freelancers work across multiple studios. A person's capacity had to be shared between organisations, while their rates and notes stayed private to each studio. Getting that wrong would have been very expensive to undo later.
 
-Her result: Studiobalans went live with a real data model for cross-studio freelancers, database-enforced permissions, and Mollie subscriptions - interface unchanged. 🚀
+So LaunchStudio built what sat underneath the picture:
+- a real data model handling cross-studio freelancers,
+- Supabase Auth with per-organisation permissions enforced in the database,
+- Mollie subscriptions with cancellation and failed-payment handling,
+- daily backups.
 
-👉 Get a real number from the price calculator in ninety seconds: https://launchstudio.eu/en/blog/from-v0-ui-to-actual-product-what-sits-between
+Launch & Grow: live in 13 business days, €3,400.
+
+The v0 interface stayed pixel-for-pixel unchanged, still reading the same component props, now filled with real numbers.
+
+"I thought I'd built a product with placeholder data in it. What I'd actually built was a very convincing picture of one. The thing that unsettled me was how few people could tell the difference - including me." - Fenna Kuipers
+
+Is your product running on real data, or on a very convincing picture of it?
+
+https://launchstudio.eu/en/blog/from-v0-ui-to-actual-product-what-sits-between
 
 #AICoding #NoCode #LaunchStudio #Manifera #ProductionReady #FounderLife

@@ -1,30 +1,18 @@
-🔧 WORK ORDER: Warmteplanner
+Picture a heat pump technician on a job in Brabant.
 
-CUSTOMER
-A heat pump installation company in Brabant with 22 technicians. Co-owner Niels Hermans built Warmteplanner with Bolt and Supabase to replace the whiteboard and the WhatsApp groups.
+They're in an attic, or a basement. No connection. The work order on their phone won't load, so the notes go on paper, to be typed in later, or not at all. They fit some extra piping, a couple of valves, a few brackets. Nobody records it. The invoice will go out without those parts.
 
-REPORTED FAULTS
-In the office, the planning board worked well. In the field:
-1. Work orders needed a connection, so technicians in attics and basements wrote notes on paper and entered them later, or never
-2. Materials used on site weren't recorded, so invoices kept missing extra piping, valves and brackets: thousands of euros a month, by Niels's estimate
-3. Technicians without the required refrigerant certification were sometimes assigned to jobs that needed it
-4. Customers often weren't home, because nobody told them an arrival window
-5. Continuous GPS tracking of every technician's phone, which the works council objected to once it found out
+Tomorrow, they might be sent to a job that needs a refrigerant certification they don't have. The customer might not be home, because nobody told them when to expect anyone. And all day, their phone reports their GPS location to the office.
 
-WORK CARRIED OUT (LaunchStudio, 18 business days, €7,100)
-1. An offline-capable PWA work order: checklists per installation type, photos, serial numbers, commissioning measurements and customer signatures, syncing automatically
-2. Materials planned from quotes and confirmed on site, feeding invoices directly
-3. Certifications with expiry dates per technician, enforced when assigning jobs
-4. Confirmations, reminders and on-the-way messages with arrival windows for customers
-5. Location shared only during an active job or on the way, with clear information for employees, a DPIA and the works council's agreement
+That was daily life at a heat pump installation company in Brabant with 22 technicians. Co-owner Niels Hermans had built Warmteplanner with Bolt and Supabase to replace the whiteboard and WhatsApp groups. The planning board worked in the office. In the field, it didn't. Niels estimated the missing parts cost thousands of euros a month. And when the works council found out about the continuous GPS tracking, it objected.
 
-PLUS
-Invoice exports to the accounting software, with the documentation homeowners need for subsidy applications.
+LaunchStudio rebuilt the field side in 18 business days, for €7,100. The work order became an offline-capable PWA with checklists per installation type, photos, serial numbers, commissioning measurements and customer signatures, syncing automatically. Materials were planned from quotes and confirmed on site, feeding invoices directly. Certifications with expiry dates were enforced in assignment. Customers got confirmations, reminders and on-the-way messages with arrival windows. Continuous tracking was replaced by location sharing only during an active job or while en route, with clear information for employees, a DPIA and the works council's agreement. Invoices were exported to the accounting software with the documentation homeowners needed for subsidy applications.
 
-SIGN-OFF
-Missed materials dropped sharply in the first month, recovering significant revenue. Missed appointments fell by more than half. The works council approved the new location approach, and two other installers are piloting Warmteplanner.
+Now the technician's day looks different. Missed materials on invoices dropped sharply in the first month. Missed appointments fell by more than half. The works council approved the new location approach. Two other installation companies now pilot Warmteplanner.
 
 "We were installing heat pumps faster than ever and quietly giving away the parts. The app paid for itself in the first month of correct invoices." - Niels Hermans
+
+What does your app do when your team has no signal?
 
 https://launchstudio.eu/en/blog/field-service-scheduling-app-for-installers
 

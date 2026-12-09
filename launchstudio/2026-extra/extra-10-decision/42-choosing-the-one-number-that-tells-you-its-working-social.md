@@ -1,21 +1,23 @@
-🚨 Lars Bakker was proudly reporting signup growth - 340, then 410, then 480 a month - while Ordis's real business was quietly stalling underneath the good news. 😳
+Celebrating signups vs tracking the number that predicts revenue. Ordis, before and after.
 
-A crowded dashboard tempts founders to lead with whatever number is climbing. Here's why that's the wrong one: 🧠
+Lars Bakker runs Ordis, a small SaaS tool helping independent contractors manage quotes and invoices, at roughly €14,000 MRR with steady but unspectacular growth.
 
-❌ Of 480 signups, only 61 sent a single invoice within two weeks - the number that actually predicts revenue
-❌ MRR alone fails the "would I act differently" test - it blends signups, churn and expansion into one unreadable figure
-❌ A recent ad campaign was inflating signups with curious browsers, not contractors ready to invoice
-❌ "Would you do something differently if this moved 20%?" eliminates almost everything on a typical dashboard
+BEFORE ➜ AFTER
 
-✅ Pick the one number that would change Monday's decision, not the one that looks best on a slide
-✅ Work backward from the earliest action that predicts retention, not forward from data you already have
-✅ Validate any candidate metric against 6-8 weeks of real cohort data before steering by it
-✅ Reallocate spend toward the channel that converts on your real metric, even with fewer raw signups
+Investor updates led with monthly signups: 340, then 410, then 480 ➜ The weekly number became "accounts sending their first invoice within 14 days of signup"
+Morale good, growth "looking" real ➜ A metric that actually predicted a paying customer
+Only 61 of 480 signups had sent a single invoice in their first two weeks, and that ratio was falling ➜ First-invoice conversion up from 12.7% to 21% within two months
+An ad campaign bringing in curious browsers, not contractors with an immediate invoicing need ➜ Spend moved to a referral channel converting at nearly triple the rate on that metric, despite fewer signups per euro
+A wide, noisy top of funnel ➜ A smaller but sharper one
+MRR growth steady but flat ➜ MRR growth accelerating for the first time in a quarter
+Roadmap arguments ➜ Half of them gone
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help scale-up founders build the measurement layer that makes a single number trustworthy enough to steer by. 📈
+Metric redefinition and instrumentation review: completed in one week alongside an existing Launch & Grow engagement.
 
-His result: first-invoice conversion rose from 12.7% to 21% in two months, and MRR growth accelerated for the first time in a quarter, redefined in one week alongside an existing engagement. 🚀
+"We were celebrating a number that had stopped meaning anything. Once we switched to the one that actually predicted a paying customer, half our roadmap arguments just disappeared." - Lars Bakker
 
-👉 Find the one number your dashboard is hiding: https://launchstudio.eu/en/blog/choosing-the-one-number-that-tells-you-its-working
+Is the number you report every week the one that predicts revenue?
+
+https://launchstudio.eu/en/blog/choosing-the-one-number-that-tells-you-its-working
 
 #NorthStarMetric #SaaSMetrics #FounderLife #StartupAnalytics #LaunchStudio #Manifera

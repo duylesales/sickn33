@@ -1,20 +1,30 @@
-🚨 Teun switched from Bolt to Cursor partway through building WerkUrenApp - a reasonable call, Cursor genuinely handled his next features better. Functionally, everything still worked. Nobody checked whether the new code followed the same security pattern as what Bolt had already built. It didn't. 🔀
+WerkUrenApp after a mid-project tool switch, in numbers.
 
-"Still works" after a tool switch isn't the same as verified consistent. 🧠
+One product
+Teun Willemsen, a founder in Nijmegen, runs WerkUrenApp, an AI tool tracking billable hours for small freelance consultancies.
 
-❌ The original Bolt-generated sections and newer Cursor-generated sections implemented authentication using two genuinely different, inconsistent approaches
-❌ A new tool can introduce its own preferred package for something your old tool had already solved differently - redundant dependencies doing overlapping work
-❌ Habits or lightweight checks tied to your old tool's specific workflow can silently drop when you switch, if they were never tool-independent practices
-❌ Code the new tool generates for existing features can follow a meaningfully different internal structure than what's already built - functionally fine, architecturally inconsistent
+Two AI coding tools
+He started with Bolt, then switched to Cursor partway through for finer control over features Bolt handled less flexibly. Several newer features were built with Cursor on top of the Bolt-generated foundation.
 
-✅ Specifically review security-relevant pattern consistency across old and new sections after any mid-project tool switch
-✅ Check for duplicate or conflicting dependencies the new tool introduced
-✅ Standardize on one verified pattern across the whole codebase, not two coexisting ones
+One mention
+Teun brought up the tool switch during LaunchStudio's initial scoping, and that prompted a targeted check.
 
-At **LaunchStudio**, we review mixed-origin codebases from mid-project tool switches for exactly this consistency and redundancy risk. Backed by Manifera's experience across genuinely varied, sometimes mixed-origin client codebases. 🛡️
+Two authentication patterns
+The Bolt-generated sections and the Cursor-generated sections verified authentication in two genuinely different, inconsistent ways.
 
-His result: authentication handling standardized across both the original and newly-added sections to a single, consistent, verified pattern. 🚀
+Zero broken individually
+Neither pattern was broken on its own. The inconsistency itself was the problem: it was unclear which one represented the product's real security posture, a trap for any future maintenance that assumed one pattern applied everywhere.
 
-👉 Switched tools mid-build? Get your mixed-tool codebase checked for consistency, not just functionality: https://launchstudio.eu/en/blog/founders-checklist-switching-ai-coding-tools-mid-project
+One standard
+Authentication handling standardised across old and new sections to a single, consistent, verified pattern.
+
+4 business days, €1,000
+Mixed-origin authentication consistency review.
+
+"I switched tools because Cursor genuinely worked better for what I needed next, which was the right call functionally. It never occurred to me to specifically check whether the new code followed the same security pattern as what Bolt had already built, and it turned out it didn't, quietly, in a way nothing in my own testing would have caught." - Teun Willemsen
+
+Switched AI tools mid-project? Does your new code follow the same security patterns as the old?
+
+https://launchstudio.eu/en/blog/founders-checklist-switching-ai-coding-tools-mid-project
 
 #AINativeFounder #LaunchStudio #Manifera #DevTools #CodeReview

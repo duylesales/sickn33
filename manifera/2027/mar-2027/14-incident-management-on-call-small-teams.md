@@ -15,7 +15,7 @@ target_persona: "Engineering Manager / CTO"
   "description": "A practical guide to incident management and on-call for small and mid-sized engineering teams: defining incidents and severity, detection and alerting, on-call rotations that people can sustain, roles during incidents, communication internally and with customers, the incident lifecycle, tooling, blameless postmortems, follow-up actions, distributed and follow-the-sun teams, working with vendors and partners, metrics, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-11",
+  "datePublished": "2027-03-07",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/incident-management-on-call-small-teams"},
   "about": [{"@type": "Thing", "name": "Incident management"}, {"@type": "Thing", "name": "On-call"}],

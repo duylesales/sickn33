@@ -1,21 +1,27 @@
-🚨 11 PM before your Product Hunt launch. Someone in a founder Slack asks: "is your privacy policy accurate, or did you paste a template?" You genuinely don't know. 😳
+From "I agree" checkbox to a deletion path that works. Huisly, stage by stage.
 
-These aren't legal theory - several belong in your database schema before your first real user exists: 🧠
+STAGE 1: The build
+Tobias Verstappen built Huisly, a rental-viewing scheduling app for small Dutch property managers, entirely in Lovable over six weeks, with zero prior coding experience.
 
-❌ ID uploads sitting in a storage bucket the app never referenced again
-❌ One "I agree to terms" checkbox with no record of what was consented to
-❌ A signup form collecting phone number and company size nobody decided was necessary
-❌ No path from "delete my account" to the other systems holding that data
+STAGE 2: The assumption
+The signup flow had a single "I agree to the terms" checkbox. The database stored tenant phone numbers, viewing history and ID document uploads, with no distinction between what tenants had consented to share and what property managers were required to collect for the viewing itself.
 
-✅ Assign a lawful basis to every data category before writing the privacy policy
-✅ Give every consent purpose its own checkbox, stored and revocable as easily as given
-✅ Ask "does the product break without this field" before adding it to signup
-✅ Build one documented path from a user ID to every system holding their data
+STAGE 3: The review
+Ahead of a wider rollout, Tobias approached LaunchStudio. The review found no working path to actually delete a tenant's data on request.
 
-At **LaunchStudio**, backed by Manifera's 11+ years building compliant systems, we find these gaps in AI-generated signup flows first. 🔍
+STAGE 4: The hidden corner
+The ID uploads lived in a storage bucket the app never referenced again after upload, invisible to any deletion logic. And the single checkbox gave no record of what a tenant had agreed to versus simply been required to provide.
 
-His result: a defensible consent record and a deletion path that worked end to end, before his first enterprise call. 🚀
+STAGE 5: The rebuild
+The engineers rebuilt consent as separate, purpose-specific flags. They wired a real deletion path that reached the database, the storage bucket and the email provider together, and flagged which fields were genuinely necessary for the service versus added by default.
 
-👉 Describe your project - a reply within one day on what your signup flow is missing: https://launchstudio.eu/en/blog/gdpr-decisions-before-your-first-eu-user
+STAGE 6: The result
+Huisly launched with a defensible, auditable consent record and a deletion process that worked end to end. When a property manager's own compliance team asked how tenant data was handled, Tobias could answer specifically and correctly.
+
+"I thought I had 'done GDPR' because I had a checkbox. I had no idea the actual data was sitting in a corner of my storage bucket that nothing in my app could reach again." - Tobias Verstappen
+
+If a user asked you to delete their data today, would it really disappear everywhere?
+
+https://launchstudio.eu/en/blog/gdpr-decisions-before-your-first-eu-user
 
 #AINativeFounder #GDPR #LaunchStudio #Manifera #EUStartups #FounderLife

@@ -1,6 +1,5 @@
 ---
 Title: "How to Develop AI Software Without an In-House Engineering Team"
-Description: "Ship AI software for clients without hiring an in-house engineering team: scope the backend gap, use a white-label partner under NDA and keep the account."
 Keywords: develop ai software, ai software development, ai and software development, ai saas, ai software developers
 Buyer Stage: Consideration
 Target Persona: Agency / Freelancer (White-Label Partner)
@@ -17,8 +16,7 @@ Target Persona: Agency / Freelancer (White-Label Partner)
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-12",
-  "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/how-to-develop-ai-software-without-an-in-house-engineering-team/" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/how-to-develop-ai-software-without-an-in" }
 }
 </script>
 
@@ -26,9 +24,9 @@ A client walks into your agency with a working prototype they built themselves u
 
 ## Step 1: Separate What the Client Actually Built From What Still Needs Building
 
-Before you commit to anything, get access to the client's prototype and do a plain-language inventory: what works, what is clickable-but-fake, and what is entirely missing. Most AI-built prototypes have a real, working frontend and partial backend logic, but gaps in the areas that don't show up in a demo - persistent data storage, authorization between user accounts, payment processing, and production hosting. Naming this gap clearly, in terms the client can understand, is what separates a controlled scope from an open-ended mess later.
+Before you commit to anything, get access to the client's prototype and do a plain-language inventory: what works, what's clickable-but-fake, and what's entirely missing. Most AI-built prototypes have a real, working frontend and partial backend logic, but gaps in the areas that don't show up in a demo - persistent data storage, authorization between user accounts, payment processing, and production hosting. Naming this gap clearly, in terms the client can understand, is what separates a controlled scope from an open-ended mess later.
 
-This inventory doesn't need to be technical in language, even if the client is more sophisticated than most. A simple framing works well: "here is what is genuinely built and working, here is what looks built but isn't wired up yet, and here is what hasn't been started." Clients who arrive with an AI-built prototype are often surprised to learn how much of it is frontend polish versus functioning infrastructure - many assume that because it looks finished, it mostly is, and correcting that assumption early, gently, protects the relationship far more than discovering it together after a missed deadline.
+This inventory doesn't need to be technical in language, even if the client is more sophisticated than most. A simple framing works well: "here's what's genuinely built and working, here's what looks built but isn't wired up yet, and here's what hasn't been started." Clients who arrive with an AI-built prototype are often surprised to learn how much of it is frontend polish versus functioning infrastructure - many assume that because it looks finished, it mostly is, and correcting that assumption early, gently, protects the relationship far more than discovering it together after a missed deadline.
 
 ## Step 2: Decide What You Build In-House and What You Don't
 
@@ -66,16 +64,16 @@ This is worth treating as ongoing infrastructure for your agency, not a one-time
 
 ### An AI-Native Founder in Action: The Agency That Said Yes Before Checking the Backend
 
-Elise Dubois runs Dubois Digital, a small branding and web agency based in Antwerp. A client came to her with "FleetTrack," a logistics dashboard prototype they'd built themselves in Lovable, and asked her agency to take it to production within a month for an upcoming pilot with a regional delivery company. Elise's three-person team had strong design and frontend chops but no in-house backend engineer, and she'd already verbally committed to the timeline before realizing how much production work the prototype actually needed - instant data syncing, role-based permissions for drivers versus dispatchers, and secure API connections to the client's existing fleet-tracking hardware.
+Elise Dubois runs Dubois Digital, a small branding and web agency based in Antwerp. A client came to her with "FleetTrack," a logistics dashboard prototype they'd built themselves in Lovable, and asked her agency to take it to production within a month for an upcoming pilot with a regional delivery company. Elise's three-person team had strong design and frontend chops but no in-house backend engineer, and she'd already verbally committed to the timeline before realizing how much production work the prototype actually needed - real-time data syncing, role-based permissions for drivers versus dispatchers, and secure API connections to the client's existing fleet-tracking hardware.
 
 She spent the first few days after the client meeting quietly panicking, running through whether to tell the client the timeline wasn't realistic or to try piecing together the backend herself using tutorials, neither of which felt like a real option with a regional delivery company's pilot on the line. Rather than either overcommitting her small team or turning the client away, Elise brought FleetTrack to LaunchStudio as a white-label engineering partner. The team built the backend, role-based authorization, and hardware API integration under NDA, delivering documented, client-owned code that Elise's agency presented as its own delivery - including a technical handoff document Elise's team could speak to confidently in client meetings without needing to have written the code themselves.
 
 > "My client never knew there was a second team involved. All they saw was my agency hitting a deadline I genuinely wasn't sure we could hit on our own."
 > - **Elise Dubois, Founder, Dubois Digital (Antwerp)**
 
-**Cost & Timeline:** €4,500 [backend build, role-based permissions, and hardware API integration under Launch & Grow, white-label] - completed in 3 weeks.
+**Cost & Timeline:** €4,500 (backend build, role-based permissions, and hardware API integration under Launch & Grow, white-label) - completed in 3 weeks.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can a small agency really deliver AI software production work without hiring engineers?
 

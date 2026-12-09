@@ -1,19 +1,21 @@
-🚨 A retail chain's IT security team asked Boaz for WinkelKassa's PCI compliance documentation during due diligence - and that's when he found out his checkout form had quietly turned his entire app into a card processor. 💳
+The checkout form that put the whole app in PCI scope (dramatized, real facts)
 
-🧠 The easiest thing for an AI tool to generate is often the most expensive architecture decision you'll make all year.
+PROSPECT'S IT SECURITY: Before we sign, we need WinkelKassa's PCI compliance documentation.
+BOAZ: Our checkout works perfectly. Customers type their card number, expiry and CVC on our payment page, and the transaction goes through.
+ENGINEER: On your own form fields?
+BOAZ: Yes, our own page.
+ENGINEER: And then?
+BOAZ: The card data goes server-side to the payment processor's direct API.
+ENGINEER: No Stripe Elements, no hosted payment method. That one choice puts your entire application inside full PCI DSS scope.
+BOAZ: I had no idea. I haven't budgeted a single hour for that.
+ENGINEER: Then we change the architecture instead. Stripe Elements moves all card data collection into Stripe's PCI-compliant iframe, so it never touches your servers. We'll audit your logs to confirm no historical card data was stored, and document the new setup so you can complete a standard SAQ A self-assessment instead of a full audit.
 
-❌ Bolt generated a standard HTML checkout form - card number, expiry, CVC - submitted straight to WinkelKassa's own backend
-❌ That single choice put the entire application inside full PCI DSS scope: network segmentation, quarterly vulnerability scans, penetration testing, a possible Qualified Security Assessor audit
-❌ Boaz had no visibility into any of it and hadn't budgeted a single hour, let alone euro, to address it
+Boaz Dekker, a founder in Goes, built WinkelKassa with Bolt: a point-of-sale add-on SaaS for small retailers. LaunchStudio's Stripe Elements migration, log audit and SAQ A documentation support took 6 business days and cost €1,400. WinkelKassa closed the enterprise retail deal with compliance documentation that took a day to complete instead of months.
 
-✅ Move card data collection into Stripe Elements' PCI-compliant iframe so it never touches your own servers
-✅ Audit existing logs to confirm no historical card data was ever persisted
-✅ Document the new architecture so a standard SAQ A self-assessment replaces a full audit
+"I had no idea a checkout form could quietly turn my whole app into a PCI liability. Once it was explained to me, the fix felt almost too simple compared to the risk it removed." - Boaz Dekker
 
-At **LaunchStudio**, payment flow architecture is one of the first things we audit when preparing an AI-built SaaS product for production - backed by Manifera's 11+ years turning good ideas into mature, secure software. 🛡️
+Does raw card data ever touch your servers?
 
-His result: WinkelKassa closed the enterprise retail deal with compliance documentation that took a day to complete instead of months. 🚀
-
-👉 Not sure which PCI category your checkout falls into? Get a fixed-scope security review: https://launchstudio.eu/en/blog/pci-scope-stripe-elements-ai-checkout
+https://launchstudio.eu/en/blog/pci-scope-stripe-elements-ai-checkout
 
 #AINativeFounder #LaunchStudio #Manifera #PCIDSS #StripeElements

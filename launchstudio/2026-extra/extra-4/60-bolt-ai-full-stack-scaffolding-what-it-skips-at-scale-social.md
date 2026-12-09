@@ -1,20 +1,25 @@
-🚨 Eighty beta users: flawless. A hundred concurrent users: intermittent database errors with no pattern - fails, refresh, works, fails again for someone else ten minutes later. Elin Rutten spent days suspecting her own booking logic before anyone traced it to a single hardcoded number in Bolt's scaffolding. 🔌
+Scaling myths, from a scheduling SaaS that broke at about 100 users.
 
-🧠 Bolt generates a genuinely impressive full-stack app in minutes - including a database connection pool defaulted low for demo-scale traffic, and never surfaced anywhere as something you'd need to change.
+Elin Rutten, a founder in Steenwijk, built AgendaKoppel entirely with Bolt, including the full backend scaffolding generated from her first prompts.
 
-❌ The connection pool limit is invisible for the first wave of users because a handful of beta testers never generate enough simultaneous queries to exhaust it
-❌ The ceiling only appears once concurrent usage - not total signups - climbs past whatever the limit happens to be
-❌ Load-dependent failures look like flakiness, not a code bug - nothing in the logs points at the culprit unless you know to check connection metrics specifically
-❌ Raising the number isn't simple either - set it too high relative to your database plan's real ceiling and you trade one failure mode for another
+MYTH: If it's flawless in beta, it's ready for launch.
+FACT: AgendaKoppel performed flawlessly through a beta with around 80 active users. Once concurrent usage crossed roughly 100, intermittent database connection errors began.
 
-✅ Right-size the pool against your actual database plan's connection limits
-✅ Add proper connection pooling middleware so connections get reused instead of exhausted
-✅ Set up monitoring on connection usage so the next ceiling shows up as a metric trend, not user-facing errors
+MYTH: Intermittent errors mean a bug in your own logic.
+FACT: A booking would fail to save, a refresh would fix it, then the same error hit another user minutes later. Elin spent several frustrating days suspecting her booking logic. The error messages pointed nowhere near infrastructure.
 
-At **LaunchStudio**, we run into some version of this connection ceiling on a meaningful share of Bolt-built products once real usage climbs - pre-scale hardening backed by Manifera's 160+ delivered projects. 🛡️
+MYTH: Your AI tool shows you every setting that matters.
+FACT: The cause was Bolt's default backend template: a hardcoded, low database connection-pool limit, never surfaced anywhere as a setting she could adjust.
 
-Her result: AgendaKoppel now handles several times its previous concurrent load without a single connection error, and Elin has visibility before it becomes a problem again. 🚀
+MYTH: Handling more users means rebuilding the backend.
+FACT: LaunchStudio right-sized the connection pool against AgendaKoppel's actual database plan limits, added connection pooling middleware so connections are reused instead of exhausted under load, and set up monitoring on connection usage. Connection pool right-sizing, pooling middleware and usage monitoring setup: 4 business days, €800.
 
-👉 Scaling past your beta users soon? Get your infrastructure checked first: https://launchstudio.eu/en/blog/bolt-ai-full-stack-scaffolding-what-it-skips-at-scale
+AgendaKoppel now handles several times its previous concurrent load without a single connection error.
+
+"Eighty users, everything was perfect. A hundred users, and I was convinced I'd broken something myself. I never would have guessed the number was just hardcoded somewhere I couldn't see." - Elin Rutten
+
+Which hidden default in your AI-generated backend will you hit first as you grow?
+
+https://launchstudio.eu/en/blog/bolt-ai-full-stack-scaffolding-what-it-skips-at-scale
 
 #AINativeFounder #LaunchStudio #Manifera #BoltAI #ScalingUp

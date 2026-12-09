@@ -1,20 +1,25 @@
-🎫 Fien Kramer built TicketVolg, a support ticket app in Harderwijk, using Bolt. As it grew, she hired a developer to help maintain it - and during onboarding, asked a simple question about how tickets were routed and prioritized. The new hire couldn't clearly explain it. Neither, it turned out, could anyone else. 😳
+A letter to the founder onboarding a new developer
 
-🧠 "Do you understand the codebase" gets a yes from everyone. It tells you nothing.
+Dear founder,
 
-❌ Vague, confident answers like "it's all handled" or "that's standard" are riskier than "I don't know"
-❌ AI-generated code often handles the success path clearly but leaves failure handling vague or absent
-❌ Nobody - not the new developer, not the AI tool's original output - had ever verified the routing logic
-❌ A core piece of the product had been running on logic nobody could currently explain
+Here is a test worth running during onboarding: ask your new hire to explain one core part of your product. Then listen to how specific the answer is.
 
-✅ Ask about one specific feature, in plain language, not "do you understand the codebase"
-✅ Follow up with a failure-case question: what happens if this fails, or a user submits something unexpected
-✅ Bring in an independent review when the answers don't get specific
+Fien Kramer, a founder in Harderwijk, did exactly that. She had grown TicketVolg, a support ticket tool built with Bolt, to the point where a second developer made sense as ticket volume grew. She walked through the ticket routing logic with the new hire, expecting a quick confirmation. Instead, the answers stayed vague: "it prioritizes based on some rules," with no specifics on what the rules were or how conflicts between them were resolved.
 
-At **LaunchStudio**, our Amsterdam team, backed by Manifera's 120+ engineers, regularly steps into exactly this kind of gap - reading AI-generated code nobody has fully verified and documenting what it actually does, the same standard behind Manifera's 160+ delivered projects. 🛡️
+So she brought the codebase to LaunchStudio for an independent read. Engineers traced the routing logic and found:
+- it handled common cases reasonably well,
+- it had no defined behaviour for tickets matching multiple priority rules at once,
+- it silently picked whichever rule was checked last in the code, a behaviour nobody, including Bolt's original output, had ever explicitly decided on.
 
-Her result: TicketVolg's routing logic now behaves predictably and is documented clearly enough that any future developer can be tested against it the same way Fien tested her new hire. 🚀
+The team documented the actual logic, replaced the ambiguous case with an explicit, intentional priority order, and gave Fien and her new developer a clear written reference. Code comprehension audit and routing logic documentation: 8 business days, €1,300. Now any future developer can be tested against it the same way.
 
-👉 Ever asked your developer a simple question and gotten a vague answer? Here's what that might mean: https://launchstudio.eu/en/blog/developer-understood-code-they-maintain
+"I asked a simple question expecting a simple answer, and instead I found out nobody actually knew how a core part of my own product worked." - Fien Kramer
+
+Ask the simple question,
+The LaunchStudio team
+
+P.S. Which part of your product could you, or your developer, not explain in specifics?
+
+https://launchstudio.eu/en/blog/developer-understood-code-they-maintain
 
 #AINativeFounder #LaunchStudio #Manifera #CodeComprehension #ProductionReady

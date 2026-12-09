@@ -1,20 +1,27 @@
-🎙️ Milan Verhagen, a founder in Zwolle, built KlantStroom - a CRM tool for small sales teams - using Cursor. Pull request after pull request looked clean at a glance. Every manual test he ran passed cleanly. 😳
+An open letter to every founder whose app is about to connect to a billing provider
 
-A clean-looking app and a safe app are not the same thing. 🧠
+Dear founder,
 
-❌ A webhook could fire twice for the same event and create a duplicate customer record
-❌ No unique constraint was stopping it, and no idempotency check existed on the incoming event
-❌ It never showed up in testing because nobody tested the exact timing that triggers it
-❌ Left unchecked, it was a matter of time before duplicate records started corrupting reports and billing
+Every manual test you've run passes. Have you tested what happens when a webhook arrives twice?
 
-✅ Added an idempotency key check on the webhook handler
-✅ Added a unique constraint on the customer table to prevent duplicates outright
-✅ Cleaned up the handful of duplicate records that had already quietly accumulated
+Milan Verhagen, a founder in Zwolle, built KlantStroom with Cursor: a CRM for small sales teams handling leads, deals and customer records. Several paying teams were onboard. Every manual test passed cleanly, and he had no reason to suspect anything structural.
 
-At **LaunchStudio**, Manifera brings 11+ years of production engineering experience to exactly this kind of review, done daily by our Amsterdam-based engineers across Lovable, Bolt, Cursor, and v0 projects. 🛡️
+Before integrating a billing provider, he scheduled a LaunchStudio review. Tracing the webhook handler that creates customer records showed the problem. Most integration providers routinely retry a webhook when a response is slow. In KlantStroom, a retried delivery could create two identical customer records instead of one, because there was no unique constraint and no idempotency check on incoming events. It hadn't caused visible damage yet, but duplicates would eventually corrupt reports, and then billing.
 
-His result: KlantStroom now processes retried webhooks safely, with duplicate creation structurally impossible rather than merely unlikely. 🚀
+LaunchStudio:
+- added an idempotency key check on the webhook handler,
+- added a unique constraint on the customer table,
+- cleaned up the handful of duplicate records that had already quietly built up.
 
-👉 Confident your vibe-coded app is production-ready because it passed every test you thought to run: https://launchstudio.eu/en/blog/engineer-interview-reviewing-vibe-coded-apps
+Nothing else in KlantStroom had to change. The fix was isolated to exactly where the risk lived. Webhook idempotency fix, unique constraint and duplicate cleanup: 3 business days, €750. Duplicate creation is now structurally impossible, not just unlikely.
+
+"I'd tested that flow a dozen times myself and never hit the bug. It only showed up when the review traced what happens under conditions I'd never have thought to simulate." - Milan Verhagen
+
+Expect every event twice,
+The LaunchStudio team
+
+P.S. What would your app do with the same webhook delivered twice?
+
+https://launchstudio.eu/en/blog/engineer-interview-reviewing-vibe-coded-apps
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #ProductionReady

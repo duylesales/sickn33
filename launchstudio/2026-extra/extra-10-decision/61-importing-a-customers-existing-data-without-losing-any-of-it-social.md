@@ -1,21 +1,30 @@
-🚨 Pieter's import worked flawlessly - on the file he made himself. Then a real customer arrived with 1,240 members, semicolon-separated, Windows-1252 encoded, and eleven re-import attempts later she had roughly 3,000 records for a club of 620. 😳
+The import worked on one file: the founder's own. Ledenlijst, step by step.
 
-Founders assume "the import works" once it survives their own test file. Here's why real customer files say otherwise: 🧠
+STEP 1: The product
+Pieter Vandenberghe launched Ledenlijst, a membership-administration tool for Belgian sports clubs, built in Lovable. The import worked flawlessly in testing, with a file he'd made himself.
 
-❌ A naive loop writes each row as it reads it, so row 431's bad date leaves 430 records half-saved and the customer with no idea what happened
-❌ European Excel exports arrive semicolon-separated and Windows-1252 encoded, not comma-separated UTF-8
-❌ Re-importing a "failed" file after fixing one row produces hundreds of silent duplicates
-❌ 03/04/2027 means 3 April to a Dutch customer and 4 March to an American one - guessing is dangerous
+STEP 2: Customer one
+1,240 members exported from Excel on a Dutch-language Windows machine: semicolon-separated, Windows-1252 encoded, dates as DD/MM/YYYY, a summary row at the bottom. The import read it as one column, failed, and left nothing behind. As it turned out, the better of the two outcomes.
 
-✅ Validate the entire file first and report exactly what's wrong, by row, before writing a single record
-✅ Write inside a transaction so a failure halfway leaves no trace
-✅ Add a preview step showing customers what each column becomes in your product's terms
-✅ Tag every record from an import so the whole batch can be undone in one click
+STEP 3: Customer two
+A comma-separated file that parsed. It failed on row 380, at a member with no email address, after writing 379 records.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build imports that survive the messy file a real customer actually has, not the tidy one you tested with. 📥
+STEP 4: The retry
+She fixed that row and re-imported, creating 379 duplicates.
 
-Her result: the import was rebuilt with encoding detection, validate-then-write, and undo - the customer who had asked to cancel migrated successfully on the second attempt and stayed. 🚀
+STEP 5: Two days later
+Eleven attempts. Roughly 3,000 records for a club of 620 members. Then she asked to cancel.
 
-👉 See what a production-grade import actually requires: https://launchstudio.eu/en/blog/importing-a-customers-existing-data-without-losing-any-of-it
+STEP 6: The rebuild
+Encoding and separator detection. A validate-then-write structure. A mapping and preview step. Duplicate matching on email, with a stated behaviour. Transactional writes. Per-import tagging, enabling undo.
+
+STEP 7: The outcome
+The customer who'd asked to cancel migrated successfully at the second attempt, and stayed. Import rebuild: 4 business days, fixed price.
+
+"My import worked on my file. It turned out that was the only file in the world it worked on." - Pieter Vandenberghe
+
+Have you tested your import with a real customer's Excel export?
+
+https://launchstudio.eu/en/blog/importing-a-customers-existing-data-without-losing-any-of-it
 
 #SaaS #DataMigration #IndieHacker #FounderLife #LaunchStudio #Manifera

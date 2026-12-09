@@ -1,20 +1,24 @@
-🚨 A security-conscious prospective enterprise client, running routine due diligence, found backup files sitting in a storage location with no meaningfully different access restriction than an open, publicly reachable folder. Discoverable by anyone who guessed or found the path. 💾
+BoekhoudBasis: responsible backups, unsecured storage, stage by stage.
 
-"We'd genuinely done the responsible thing by setting up backups at all." That's exactly why this was such a frustrating blind spot to discover. 🧠
+STAGE ONE: The responsible choice
+Charlotte de Vries, a former bookkeeper in Katwijk, built BoekhoudBasis with Bolt: an AI-assisted bookkeeping and invoicing SaaS holding sensitive financial records for dozens of small freelance business clients. Automated daily backups were configured early in development.
 
-❌ Automated backups are a genuinely important step many founders do get right - a responsible, well-understood risk many address by default
-❌ Backup configuration and backup storage security get treated as one completed task, not two separate ones
-❌ A backup exists to protect against data loss - but stored somewhere insufficiently protected, it becomes a second full copy that's also a second exposure point
-❌ Backup storage isn't something founders interact with daily - it runs silently, with no natural feedback loop revealing its own access controls
+STAGE TWO: The due diligence
+A security-conscious prospective enterprise client ran a routine due-diligence check ahead of a larger contract.
 
-✅ Confirm backup storage requires the same authentication as production data
-✅ Verify backup files aren't reachable through predictable or public URLs
-✅ Test that access controls actually work as intended, not just assume a platform's defaults are sufficient
+STAGE THREE: The finding
+The backup files sat in a storage location with no meaningfully different access restriction than an open, publicly reachable folder. Anyone who guessed or found the storage path could discover them.
 
-At **LaunchStudio**, this backup security review is included in our Launch & Grow package. Backed by Manifera's 11+ years managing production data infrastructure. 🛡️
+STAGE FOUR: The diagnosis
+LaunchStudio's review confirmed the backups ran automatically, exactly as configured. But the storage location securing them had never been separately reviewed.
 
-Her result: backup storage reconfigured to require the same authenticated access as production data - existing backup schedule undisrupted. 🚀
+STAGE FIVE: The fix
+Backup storage reconfigured to require the same authenticated access as production data, plus verification that no backup files remained reachable through any public or guessable path. The existing backup schedule kept running undisturbed. Backup storage security audit and access control remediation: 8 business days, €2,600.
 
-👉 Get your payment flow tested against real-world failure conditions: https://launchstudio.eu/en/blog/turning-a-prototype-into-an-ai-saas-platform-customers-can-trust
+"We'd genuinely done the responsible thing by setting up backups at all, which is exactly why this was such a frustrating blind spot to discover. Having backups and having secured backups turned out to be two completely different checkboxes." - Charlotte de Vries
+
+Your backups exist. Who can reach them?
+
+https://launchstudio.eu/en/blog/turning-a-prototype-into-an-ai-saas-platform-customers-can-trust
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #DataProtection

@@ -1,21 +1,32 @@
-💰 Nick Dekkers built "ReviewFlow," an internal QA checklist tool, with Cursor. His habit: merge every AI-generated function the moment it compiles, no diff review. It cost him nothing - until it hit a payment-calculation function. 😬
+ReviewFlow, a cent at a time, in numbers.
 
-The AI's fee-calculation code used integer division where decimal precision was needed, silently rounding down every transaction by a single cent. 🧠
+0 diffs read
+Nick Dekkers, a founder in Papendrecht, built ReviewFlow with Cursor: an internal QA checklist tool. His habit, formed early and never questioned, was to merge every AI-generated function the moment it compiled. If the app ran and the feature looked right, it shipped.
 
-❌ No test failed, no error appeared - every demo looked perfectly normal
-❌ A one-cent discrepancy per transaction is invisible to a human eyeballing the result
-❌ It surfaced only when his accountant found the totals didn't balance, weeks later
-❌ The gap traced straight back to the AI-generated calculation function
+1 payment-calculation function
+Where the habit caught up with him. The generated fee calculation used integer division at one step where decimal precision was needed.
 
-✅ Read the diff before testing the feature - evaluate the logic, not just the demo
-✅ Treat anything touching money or state changes as high-risk, read line by line
-✅ Check specifically for rounding, truncation, and type coercion in financial code
-✅ Test a case you didn't originally prompt for before you merge
+1 cent
+Silently rounded down on every transaction.
 
-At **LaunchStudio**, our Ho Chi Minh City-based engineers run this exact review routine on every piece of AI-generated code, backed by Manifera's trust with Vodafone, TNO, and CFLW. 🛡️
+0 failed tests, 0 errors
+The app behaved exactly as expected in every demo and click-through. A one-cent discrepancy per transaction is invisible to a human eyeballing a result.
 
-His result: ReviewFlow's transaction totals now reconcile exactly, with tests in place to catch future precision errors before they reach production. 🚀
+Weeks later
+Nick's accountant, reconciling the books, found the totals didn't balance and traced the gap back to the calculation function.
 
-👉 Want a second set of eyes on your AI-generated code before launch? Describe your project - we respond within one business day: https://launchstudio.eu/en/blog/review-code-ai-generates-how-to
+1 bug pattern, rarely just once
+So LaunchStudio fixed the immediate rounding bug, then reviewed the rest of ReviewFlow's financial logic for the same class of silent truncation errors:
+- integer division replaced with decimal-safe arithmetic across every money-handling function,
+- targeted tests added for rounding direction and precision.
+
+3 business days, €700
+Rounding fix and financial logic audit. Transaction totals now reconcile exactly, verified against Nick's actual accounting records.
+
+"A cent doesn't sound like a real bug until an accountant is on the phone asking where it went." - Nick Dekkers
+
+Who reads the diff before AI-generated money logic ships?
+
+https://launchstudio.eu/en/blog/review-code-ai-generates-how-to
 
 #AINativeFounder #LaunchStudio #Manifera #CodeReview #AICodingTools

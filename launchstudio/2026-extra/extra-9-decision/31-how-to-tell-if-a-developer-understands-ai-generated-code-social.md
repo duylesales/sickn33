@@ -1,21 +1,27 @@
-🚨 "So you built this in Lovable?" "Yes, twelve people use it." "Fastest thing is to start clean - rebuild it, three months." Neither developer had opened her repository. 😳
+How to tell which developer actually read your code, step by step.
 
-You can't judge code you can't read - but you can judge whether someone's read yours: 🧠
+STEP 1: The app
+Sanne Bakkers, a former physiotherapy clinic manager in Utrecht, built RehabTrack with Bolt: an app where clinics assign home exercise programmes to patients.
 
-❌ A rebuild recommendation arrives before anyone opens the repository
-❌ Answers stay at the altitude of category names - "standard auth flow"
-❌ Bad news is either "completely insecure" or "looks fine, we'll clean it up"
-❌ Every question is about budget and deadline, never who can see whose data
+STEP 2: The interviews
+She spoke to three developers over two weeks, having sent each the repository four days in advance.
 
-✅ Ask them to trace one path aloud - button to database row, real files
-✅ Ask what they'd keep, not just change - it separates cosmetic mess from risk
-✅ Plant a bug you already know about, see if they surface it unprompted
-✅ Listen for proportion: a few real problems, priced, not catastrophe or shrug
+STEP 3: Two rebuild pitches
+Two opened the call by recommending a full rebuild. Neither had opened the repository.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we'll run the same trace test before you hire anyone. 🔍
+STEP 4: The one who named the file
+The third traced her patient-invite flow out loud, named the route file it lived in, and pointed out that the invite link contained the patient's internal ID in plain text. Change one digit in the URL and a different patient's exercise plan loaded. Sanne hadn't known. It was exactly the kind of thing she had feared and couldn't check.
 
-Her result: tracing the invite flow surfaced a plain-text patient ID in the URL, missed by two rebuild-first candidates who never read the code. 🚀
+STEP 5: The benchmark question
+She used that finding with every developer she spoke to afterwards, including the team she eventually hired: "There's a broken access check on the invite route - what would you do about it?" The difference between answers was immediately obvious.
 
-👉 Send your prototype link, we'll trace your signup path in writing, free: https://launchstudio.eu/en/blog/how-to-tell-if-a-developer-understands-ai-generated-code
+STEP 6: The fix
+Invite links moved to signed, expiring tokens, and clinic-level data separation rebuilt server-side, with the original Bolt frontend untouched. Nine working days, €2,400 fixed.
+
+"I stopped trying to work out who was the better developer. I just started asking all of them the same question about my own broken link, and the difference between the answers was immediately obvious." - Sanne Bakkers
+
+What specific question about your own app could you ask every candidate?
+
+https://launchstudio.eu/en/blog/how-to-tell-if-a-developer-understands-ai-generated-code
 
 #AIFounder #NoCode #LaunchStudio #Manifera #HiringADeveloper #AICoding

@@ -1,24 +1,26 @@
-MYTH: "I own the code, so I'm ready to sell."
-FACT: Ownership answers one question. Procurement asks several more. 📑
+FlexCrew and the procurement question (dramatized, real facts)
 
-Sander Kuipers built FlexCrew in Cursor over several evenings after his day job: a shift-scheduling and timesheet app for staffing agencies around Hoogeveen. Under Cursor's standard terms, he owned the code outright. That was never in question.
+PROCUREMENT CONTACT: Before we sign, Sander: how is our employees' data stored and secured in FlexCrew?
+SANDER: It works well. Our shift scheduling and timesheets run smoothly.
+PROCUREMENT CONTACT: That's not quite what I asked.
+SANDER: I own the code outright, under Cursor's standard terms.
+PROCUREMENT CONTACT: Ownership isn't the question either. Security is.
 
-MYTH: "If nobody has complained, it must be secure."
-FACT: A mid-sized logistics client in the area asked, before signing, how employee data was stored and secured. Sander didn't have confident answers, because the code had never been reviewed for anything beyond "does it work."
+Sander Kuipers built FlexCrew with Cursor over evenings after his day job: shift scheduling and timesheets for staffing agencies around Hoogeveen. The client asking was a mid-sized logistics company in the area. Sander had never had the code reviewed for anything beyond "does it work".
 
-MYTH: "A review means a rebuild."
-FACT: LaunchStudio's review found two specific issues:
-• Employee personal data stored without row-level security
-• Session tokens that never expired
-Both were fixed in 5 business days, for €1,100 in total.
+SANDER: Can you tell me what's actually in there?
+ENGINEER: Two things need fixing. Employee personal data has no row-level security, and session tokens never expire.
+SANDER: And after the fixes, what do I tell procurement?
+ENGINEER: We'll write you a short summary of your data-handling practices that you can hand straight to procurement contacts.
+SANDER: How long?
+ENGINEER: 5 business days. €1,100.
 
-MYTH: "Clients only care about features."
-FACT: Alongside the fixes, LaunchStudio produced a short written summary of FlexCrew's data-handling practices that Sander could hand straight to procurement. The client signed within a week of receiving it.
-
-The result: FlexCrew closed its first paying logistics client, and the same security summary now goes into every sales conversation.
+Epilogue: the logistics client signed within a week of receiving the summary. Sander now reuses it in every sales conversation.
 
 "I owned the code the whole time, that was never the issue. What I didn't have was proof it was actually safe, and that's what actually closed the deal." - Sander Kuipers
 
-Read the AI terms and conditions, then read your own code: https://launchstudio.eu/en/blog/ai-terms-and-conditions-hoogeveen
+Can you prove your app is safe, not just that it's yours?
+
+https://launchstudio.eu/en/blog/ai-terms-and-conditions-hoogeveen
 
 #AINativeFounder #LaunchStudio #Manifera #AITermsAndConditions #Hoogeveen

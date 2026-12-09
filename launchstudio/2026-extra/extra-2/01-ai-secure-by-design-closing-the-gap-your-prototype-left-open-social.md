@@ -1,20 +1,24 @@
-🚨 A client accessed his premium plan builder without paying - just by calling the same API endpoint the premium UI used, through his browser's dev tools. The paywall looked completely correct in every demo. 🔓
+FitTrack Pro's paywall, step by step.
 
-"Is it secure?" isn't a yes/no question. It's a long list of specific, checkable claims - and most of them nobody's verified yet. 🧠
+STEP 1: The build
+Daan Vermeulen, a former personal trainer in Rotterdam, built FitTrack Pro with Lovable: an AI-assisted coaching platform that generates personalised workout plans. A paid premium tier gated advanced plan customisation behind a subscription check, built the way Lovable suggested.
 
-❌ Role checks and premium gating frequently live only in the frontend - convenient to build, trivially bypassed
-❌ A demo is a cooperative scenario. Nothing about testing your own app naturally exercises an attacker's perspective
-❌ Automated bots scan the open internet for exactly these gaps - your product doesn't need to be famous, just reachable
-❌ Secrets hardcoded into frontend code sit fully visible in the bundled JavaScript, sometimes for months
+STEP 2: The demos
+It looked completely correct in every demo he ran.
 
-✅ Becoming AI secure doesn't mean rebuilding - it means a specific, targeted pass on what a demo never tested
-✅ Move authorization checks server-side, move secrets into proper config, test the boundary of what's actually enforced
-✅ Confirm a rejected request fails safely instead of leaking why it failed
+STEP 3: The curious client
+Two weeks after a soft launch, a technically curious client mentioned he'd opened the premium plan builder without paying. He had simply called the same API endpoint the premium UI used, through his browser's developer tools.
 
-At **LaunchStudio**, powered by Manifera's 11+ years securing production applications for clients including Vodafone and TNO, we close exactly this gap. 🛡️
+STEP 4: The review
+LaunchStudio confirmed it. The subscription check existed only in the frontend. The API served premium data to any authenticated user, whatever their payment status.
 
-His result: every premium API call now independently verifies subscription status, regardless of what the frontend shows - core logic and UI untouched. 🚀
+STEP 5: The fix
+The subscription check moved server-side. Every premium API call now independently verifies an active subscription, whatever the frontend shows. Daan's core coaching logic and UI were untouched. Launch Ready package, server-side authorisation hardening: 6 business days, €1,600.
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-secure-by-design-closing-the-gap-your-prototype-left-open
+"I built the paywall the way Lovable suggested and it looked completely correct in every demo I ran. It took one curious client to show me it was basically decorative." - Daan Vermeulen
+
+Would your paywall survive one curious user with developer tools open?
+
+https://launchstudio.eu/en/blog/ai-secure-by-design-closing-the-gap-your-prototype-left-open
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #AISecure

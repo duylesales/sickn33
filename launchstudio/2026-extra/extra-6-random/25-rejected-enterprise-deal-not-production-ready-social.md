@@ -1,20 +1,21 @@
-📧 The email landed on a Tuesday, three weeks after what had felt like the best sales call of the quarter for Marit Loots, founder of PersoneelsPortaal. It didn't say no outright - it said the deal was "on hold pending further review of our security posture." Corporate for no, not yet, maybe never. 😬
+A rejected enterprise deal, and a second pass. PersoneelsPortaal, before and after.
 
-An enterprise buyer's user saying yes and procurement saying yes are two completely separate gates. 🧠
+Marit Loots, a founder in Amstelveen, runs PersoneelsPortaal. An enterprise deal stalled at procurement's security questionnaire. The sales relationship was still warm, so she brought the product to LaunchStudio to prepare for a second pass with the same procurement team. The audit confirmed procurement's instincts were right.
 
-❌ Data was encrypted in transit but not consistently at rest across all storage
-❌ There was no centralized access logging for who viewed employee records
-❌ There was no written incident response plan at all - not even an informal one
-❌ None of this showed up in the demo the champion user loved
+BEFORE ➜ AFTER
 
-✅ Implement encryption at rest across the entire database
-✅ Build structured access logging tied to individual user accounts
-✅ Document a concrete incident response process, including notification timelines and escalation steps
+Data encrypted in transit, but not consistently at rest across all storage ➜ Encryption at rest across the database
+No centralised log of who viewed employee records ➜ Structured access logging tied to individual user accounts, so every record view can be traced
+No written incident response plan, not even an informal one ➜ A documented incident response process with notification timelines and escalation steps
+A broad rebuild assumed ➜ Work scoped tightly to what the questionnaire actually asked
+A deal gone quiet ➜ Documentation resubmitted six weeks after the original rejection, and approved by the same procurement team
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers with direct enterprise experience serving clients like Vodafone, we close exactly this gap between "it works" and "it's ready for procurement." 🛡️
+Encryption implementation, access logging and incident response documentation: 12 business days, €2,400. PersoneelsPortaal passed enterprise security review on its second submission and closed its first six-figure logistics-sector contract.
 
-Her result: PersoneelsPortaal passed enterprise security review on its second submission and closed its first six-figure logistics-sector contract. 🚀
+"I thought I'd lost the deal because of something in the demo. I'd actually lost it before procurement ever opened my product - because I couldn't answer three questions about what was happening underneath it." - Marit Loots
 
-👉 Deal stuck in security review for reasons like this? Describe your project and we'll respond within one business day: https://launchstudio.eu/en/blog/rejected-enterprise-deal-not-production-ready
+Could you answer an enterprise security questionnaire about your product today?
+
+https://launchstudio.eu/en/blog/rejected-enterprise-deal-not-production-ready
 
 #AINativeFounder #LaunchStudio #Manifera #EnterpriseSales #SaaSFounder

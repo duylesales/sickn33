@@ -1,20 +1,24 @@
-🚨 Casper Lindqvist built "ShiftSync," a scheduling tool for healthcare clinics in Malmö, largely in Cursor - reviewing every AI suggestion line by line and confident that counted as solid engineering. Then a shift swap silently failed during a brief connectivity issue, and two nurses each believed they'd successfully swapped shifts. One missed her slot entirely; the other showed up to a shift she thought she'd given away. 😳
+"I reviewed every line" is not the same as "this is properly engineered". ShiftSync, before and after.
 
-Reviewing every line and testing every failure mode are two different jobs. 🧠
+Casper Lindqvist, a founder in Malmö, built ShiftSync largely in Cursor: employee scheduling for healthcare clinics. He reviewed every AI suggestion line by line and pitched the tool to two clinics on that confidence. Then a clinic's shift swap request silently failed during a brief connectivity issue. Two nurses believed they had swapped shifts. Neither change had saved. One missed her scheduled slot entirely, the other showed up for a shift she thought she'd given away. The clinic's administrator called Casper directly.
 
-❌ No automated tests covering failure or edge cases anywhere in the codebase
-❌ No error monitoring or alerting set up at all
-❌ Nobody had verified how the system behaved under a dropped connection or a failed database write
-❌ "I approved every change" felt like engineering rigor but never actually tested what happens outside the happy path
+BEFORE ➜ AFTER
 
-✅ Added an automated test suite covering failure and edge cases specifically
-✅ Set up error monitoring and alerting so failures surface before a customer does
-✅ Hardened the shift-swap logic to fail visibly with a clear message instead of failing silently
+Every AI suggestion reviewed, no automated tests ➜ An automated test suite covering failure and edge cases specifically
+No error monitoring ➜ Error monitoring and alerting
+A failed database write during a dropped connection went unnoticed ➜ Shift-swap logic that fails visibly and safely
+Both nurses believing a swap had gone through ➜ A clear "swap failed, try again" message for both
+Behaviour under failure never verified ➜ Failure modes deliberately tested
+Confidence based on careful prompting ➜ Engineering that covers what prompting doesn't
 
-At **LaunchStudio**, we add exactly this review-and-hardening layer on top of AI-generated first drafts - engineers who've already shipped 160+ projects for enterprise clients, under Manifera's technology practice. 🛡️
+LaunchStudio did it in 11 business days, for €2,800.
 
-Casper's result: ShiftSync now fails safely and visibly instead of silently, with both clinics back to trusting the schedule. 🚀
+For a healthcare team, a scheduling error isn't a minor inconvenience. That's why the failure path matters as much as the happy path.
 
-👉 Confident your AI-built app is solid because you reviewed every line yourself: read why that's not the same as engineering: https://launchstudio.eu/en/blog/ai-software-engineering-vs-prompting-where-the-line
+"I thought careful prompting was the engineering. It took a real incident to show me that reviewing suggestions and testing failure modes are two completely different jobs." - Casper Lindqvist
+
+What does your app do when a save fails halfway?
+
+https://launchstudio.eu/en/blog/ai-software-engineering-vs-prompting-where-the-line
 
 #AINativeFounder #LaunchStudio #Manifera #SoftwareEngineering #QATesting

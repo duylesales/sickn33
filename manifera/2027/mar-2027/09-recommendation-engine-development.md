@@ -15,7 +15,7 @@ target_persona: "Head of E-commerce / Head of Data"
   "description": "A practical guide to building recommendation engines for webshops, B2B portals, media and SaaS: use cases and placements, data requirements, approaches from rules and popularity to collaborative filtering, content-based and hybrid models, embeddings, the cold start problem, B2B specifics, business rules and diversity, evaluation offline and online, real-time serving architecture, privacy, consent and transparency obligations, build versus buy, a worked example, rollout and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-07",
+  "datePublished": "2027-03-05",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/recommendation-engine-development"},
   "about": [{"@type": "Thing", "name": "Recommender system"}, {"@type": "Thing", "name": "Personalisation"}],

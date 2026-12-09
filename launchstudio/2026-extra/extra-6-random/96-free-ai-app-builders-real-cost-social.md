@@ -1,20 +1,27 @@
-📦 Loïs Landsmeer built BuurtBezorg, a neighborhood delivery-coordination app, on a free-tier AI app builder - fine for months, until the holiday season hit her single busiest delivery week of the year. 😳
+The free tier that failed in the one week that mattered, phase by phase.
 
-Free tiers don't lie about their limits. They just never tell you when those limits will bind. 🧠
+PHASE 1: Quiet months
+Loïs Landsmeer, a founder in Landsmeer, built BuurtBezorg on the free tier of an AI app builder: a neighbourhood delivery-coordination app. Through months of quiet, steady use the free tier worked fine, which gave her no urgency to upgrade.
 
-❌ Request throttling kicked in hardest exactly during peak delivery week
-❌ Deliveries fell out of sync with the app's coordination requests as demand peaked
-❌ Loïs had to upgrade mid-crisis, under pressure, with neighbors messaging about missed deliveries
-❌ The days lost to throttling during peak week were gone regardless of what she paid afterward
+PHASE 2: Peak week
+The holiday season brought BuurtBezorg's single busiest delivery week of the year. Exactly then, the free tier's request throttling kicked in hardest, capping the API calls the app needed to coordinate deliveries in real time.
 
-✅ Move onto dedicated infrastructure sized for actual peak load, not average load
-✅ Set up capacity alerts ahead of the next known busy season
-✅ Plan the upgrade the week before the peak, not the week it happens
+PHASE 3: Out of sync
+Deliveries started falling out of sync with the app's coordination requests right as demand peaked. Neighbours messaged her about missed deliveries.
 
-At **LaunchStudio**, powered by Manifera's 11+ years of software development experience, we help founders across Ho Chi Minh City plan this move before the predictable busy period arrives. 🛡️
+PHASE 4: A forced upgrade
+Loïs had to upgrade to a paid tier mid-crisis, under time pressure. The upgrade itself was straightforward, but it came at the worst moment to negotiate calmly or plan a clean migration, and the days lost to throttling during peak week were gone regardless of what she paid afterwards.
 
-Her result: BuurtBezorg handled the following holiday season's delivery volume without a single throttling incident. 🚀
+PHASE 5: Sized for the peak
+LaunchStudio moved BuurtBezorg onto dedicated infrastructure sized for its actual peak load, not its average load, and set up capacity alerts ahead of the next holiday season, so a request ceiling is visible weeks in advance instead of discovered mid-crisis. Infrastructure migration and capacity alerting: 4 business days, €950.
 
-👉 Got a busy season coming? Run the numbers with our pricing calculator: https://launchstudio.eu/en/blog/free-ai-app-builders-real-cost
+PHASE 6: The next season
+BuurtBezorg handled the following holiday season's delivery volume without a single throttling incident.
+
+"The free tier didn't fail on a random Tuesday. It failed during the one week of the entire year I most needed it to hold." - Loïs Landsmeer
+
+Is your infrastructure sized for your average week, or your busiest one?
+
+https://launchstudio.eu/en/blog/free-ai-app-builders-real-cost
 
 #AINativeFounder #LaunchStudio #Manifera #AIAppBuilder #ScalingUp

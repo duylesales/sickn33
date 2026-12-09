@@ -1,20 +1,25 @@
-🚨 Nikolai Petrov, a solo developer in Vilnius, built "CodeCrate," an API key rotation tool, mostly in Cursor. Three weeks after launch, two pilot team members rotated the same shared key within the same second during a deploy - the key ended up half-rotated, old value invalidated, new value not propagated, breaking their production integration for twenty minutes. 😳
+An open letter to every founder who mixes AI-generated code with their own
 
-Two pieces of correct code can still collide where they meet. 🧠
+Dear founder,
 
-❌ AI-generated validation logic correctly assumed keys were rotated one at a time - nobody told it otherwise
-❌ His own hand-written batch-rotation feature, added a week later, let multiple keys rotate at once without revisiting that assumption
-❌ Neither piece looked wrong on its own when reviewed separately, a dozen times over
-❌ The race condition was invisible in testing, because it only appeared under one exact timing collision
+You've probably reviewed both halves carefully. So had Nikolai Petrov, founder of CodeCrate in Vilnius. He could read every line of the AI-generated validation logic and every line of his own batch-rotation feature. Neither looked wrong.
 
-✅ Ran a full audit specifically targeting the seams between AI-generated and hand-written logic
-✅ Made key rotation fully transactional so a failure halfway through can't leave the system in a broken state
-✅ Added integration tests that specifically exercise concurrent operations, the exact scenario that caused the incident
+Three weeks after launch, two members of a five-person pilot team happened to rotate the same shared API key within the same second, during a deploy. The old value was invalidated, the new one hadn't fully propagated, and their production integration was broken for twenty minutes before anyone realised why.
 
-At **LaunchStudio**, our engineers review exactly these seams as routine practice - spotting where two individually reasonable pieces of code quietly conflict, backed by Manifera's bench of 120+ engineers. 🛡️
+Nikolai spent most of that first evening assuming it was a fluke. Re-running the same rotation by hand worked fine. The timing collision wasn't something he could easily reproduce on demand. The bug didn't live in either piece of code. It lived in how they interacted.
 
-Nikolai's result: CodeCrate now handles concurrent rotations safely, with two other latent inconsistencies caught before they became incidents. 🚀
+He brought CodeCrate to LaunchStudio for a review aimed specifically at the seams between AI-generated and hand-written logic. In 12 business days, for €2,300, engineers:
+- found two other latent inconsistencies of the same type,
+- made key rotation fully transactional,
+- and added integration tests that exercise concurrent operations, the exact scenario behind the original incident.
 
-👉 Mixing AI-generated and hand-written code in your own project: find out where your seams are: https://launchstudio.eu/en/blog/what-ai-and-software-development-actually-split-between
+His words are worth keeping: "I'd reviewed both pieces of code separately a dozen times. It took someone looking at where they met to see what I couldn't." - Nikolai Petrov
+
+With respect for your careful reviews,
+The LaunchStudio team
+
+P.S. Where does your own code meet your AI tool's code, and has anyone tested what happens there at the same second?
+
+https://launchstudio.eu/en/blog/what-ai-and-software-development-actually-split-between
 
 #AINativeFounder #LaunchStudio #Manifera #AICoding #RaceCondition

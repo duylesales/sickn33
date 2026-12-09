@@ -1,29 +1,29 @@
-🚚 How a shipper's IT manager tested a tracking link, in three steps
+Does your tracking link show one delivery, or everyone's? Tick what applies:
 
-STEP 1: Open the tracking link for one delivery.
-STEP 2: Change the number in the URL.
-STEP 3: Read another recipient's name, full address, delivery contents and sender.
+☐ The tracking URL contains a sequential shipment number.
+☐ Changing that number shows another recipient's details.
+☐ Proof of delivery photos sit in a public bucket.
+☐ Your driver app needs a connection to mark a delivery.
+☐ You record vehicle positions permanently, including outside working hours.
+☐ Your location table keeps growing, and your dashboard keeps slowing.
 
-Erik Janssen works at his family's regional transport company in Venlo, around 60 trucks delivering for wholesalers and webshops. He built Leverstatus with Cursor and Supabase: shipments imported from the planning system, drivers marking deliveries in a web app, recipients receiving tracking links. Shippers loved it, and the company planned to sell it as a premium service. Then, before launch, came those three steps. And more:
-• Proof of delivery photos in a public bucket
-• A driver app that needed a connection, so drivers in industrial areas with weak signal marked deliveries later, from memory
-• Truck positions recorded every five seconds, forever, even when drivers took vans home at night
-• A location table of tens of millions of rows, slowing the dashboard
+How many did you tick? Leverstatus ticked all six.
 
-The same three steps, after LaunchStudio (17 business days, €6,900):
-STEP 1: Open a tracking link with a random token. See status, an ETA window and a partial address.
-STEP 2: Change the token. Nothing. Links expire two weeks after delivery, and the endpoint is rate-limited.
-STEP 3: Want full details? Log in to a shipper portal, where Row Level Security shows only your own shipments.
+Erik Janssen works at his family's regional transport company in Venlo, with around 60 trucks delivering for wholesalers and webshops. He built Leverstatus with Cursor and Supabase: shipments imported from the planning system, drivers marking deliveries in a web app, recipients getting tracking links. Before launching it as a premium service, a shipper's IT manager changed the number in a tracking URL and saw other recipients' names, full addresses, delivery contents and senders. Positions were logged every five seconds, permanently, even when drivers took vans home at night, and the location table had grown to tens of millions of rows.
 
-Plus:
-✓ Proof of delivery in private storage with signed links
-✓ An offline-capable PWA for drivers, with signatures, photos and exception codes
-✓ Location collected only on active routes during working hours, detailed tracks kept 30 days then aggregated, live positions visible to planners only
-✓ The location table partitioned by day, and the approach agreed with drivers and the works council
+LaunchStudio's fix, 17 business days, €6,900:
+✔ Random tokens in tracking links, showing only status, ETA window and a partial address, expiring two weeks after delivery, rate-limited
+✔ Shipper portals with Row Level Security, full details only for their own shipments
+✔ Private storage with signed links for proof of delivery
+✔ An offline-capable driver PWA with signatures, photos and exception codes
+✔ Location collected only on active routes during working hours, detailed tracks kept 30 days then aggregated, live positions for planners only
+✔ A location table partitioned by day, and the approach agreed with the works council
 
-The premium service launched with eight shippers and grew to 23 in six months. Proof of delivery completeness is near 100%, the dashboard loads in under a second, and the IT manager who found the hole now recommends the service.
+The result: the premium service launched with eight shippers and grew to 23 within six months. Proof of delivery completeness rose to nearly 100%. The dashboard loads in under a second. And the IT manager who found the problem now recommends the service.
 
 "We built tracking so customers could see their deliveries. For a while, anyone could see everyone's. Fixing that turned a risk into a product we can sell." - Erik Janssen
+
+What happens if someone edits the number in your links?
 
 https://launchstudio.eu/en/blog/logistics-tracking-dashboard-for-transport-companies
 

@@ -1,21 +1,22 @@
-🚨 A buyer disputed Kacper's €180 template purchase two weeks after the creator was already paid. His "balance" field had no memory of which sale it came from - no way to claw back just that one amount. 😳
+A balance field vs a real ledger. Twórcy, before and after.
 
-Add Stripe Connect and you've handled money movement. You haven't handled owing that money to someone else: 🧠
+Kacper Nowicki built Twórcy with Cursor and a Supabase backend: a marketplace where independent designers sell digital templates and creative assets, with payouts through Stripe Connect. Sales went well for months. Then a buyer disputed a €180 template purchase two weeks after the creator had already been paid.
 
-❌ A single mutable balance field, incremented on sale, with no record of which specific sale it came from
-❌ No identity verification on creators before their first payout request
-❌ No holdback period, so a refund after payout had nowhere to be clawed back from
-❌ No per-creator annual earnings export, despite DAC7 reporting obligations already applying
+BEFORE ➜ AFTER
 
-✅ Replace the balance field with an append-only ledger recording every sale's split and payout status
-✅ Add Stripe Identity verification before any creator's first payout request
-✅ Introduce a clearly disclosed 14-day holdback before payout release
-✅ Build a structured per-creator annual earnings export ready for accountant review
+One "balance" number per creator, incremented on each sale with no memory of where it came from ➜ An append-only ledger recording every sale, its split between platform fee and creator share, and its payout status
+No way to claw back one disputed sale without rebuilding the creator's whole sales history by hand ➜ A dispute resolved by reversing a single traceable ledger entry
+Payouts released immediately ➜ A 14-day holdback before release, clearly disclosed to creators at onboarding with the reasoning explained
+No identity checks ➜ Stripe Identity verification before any creator's first payout request
+No earnings reporting ➜ A per-creator annual earnings export, structured for an accountant assessing DAC7 obligations
+Days of manual reconciliation ➜ Under ten minutes, for the next dispute three months later
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the payout ledger that can actually explain itself the day a dispute lands. 💸
+Launch & Grow Package, payout ledger rebuild, KYC integration and earnings reporting: live in 15 business days, €4,900 plus €49/month managed monitoring.
 
-His result: Twórcy's next dispute, three months later, resolved in under ten minutes by reversing one traceable ledger entry instead of days of manual reconciliation. 🚀
+"I'd built a marketplace that could take money beautifully and had no real idea how to take it back. The ledger rebuild wasn't glamorous, but it's the part of the product I now trust completely." - Kacper Nowicki
 
-👉 See what your payout system is missing before the first refund hits: https://launchstudio.eu/en/blog/creator-tools-paying-out-to-other-people-changes-your-build
+If a buyer disputed one sale tomorrow, could you reverse just that one?
+
+https://launchstudio.eu/en/blog/creator-tools-paying-out-to-other-people-changes-your-build
 
 #CreatorEconomy #Marketplace #StartupFounders #FinTech #LaunchStudio #Manifera

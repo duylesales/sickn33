@@ -1,21 +1,24 @@
-🚨 Debug logging added months earlier to fix one bug. Never removed. Every failed login since - including simple typos - silently wrote the attempted PASSWORD into a plain-text log file he'd basically forgotten existed. 📝
+Marnix Wolters added some logging to fix one bug. Then he forgot about it.
 
-Logs are essential for debugging. Implemented carelessly, they're also a specific, easily-overlooked data exposure risk. 🧠
+Marnix, a former hotel operations manager in Bergen, built HotelBeheer with Cursor: an AI tool helping small independent hotels manage room availability and staff scheduling. Early on, an authentication bug showed up, so he added debug logging around the login flow that captured full request details. The bug got fixed. The logging stayed. Maybe it would be useful again someday.
 
-❌ "Log the entire request when an error occurs" captures passwords, payment details, everything - by default
-❌ Debug logging around auth flows often includes the actual token or session value being processed
-❌ Logging full details of external API calls can accidentally include the API key itself
-❌ Unlike a single exposed credential, logs accumulate CONTINUOUSLY - the exposure keeps growing
+Several months later, LaunchStudio ran a general production-readiness review, including a logging audit.
 
-✅ Explicitly exclude known-sensitive fields, even during errors when "log everything" feels tempting
-✅ Use redaction/masking for fields needing partial debug visibility without full exposure
-✅ Periodically audit existing logs for sensitive data that already accumulated under old patterns
-❌ Anyone with basic infra access - or your hosting provider's support staff - may be able to read your logs
+Every failed login attempt in that whole period had been logged in plain text. Including the attempted password itself. Including every case where a user had simply mistyped their password. All of it accumulated in a log file that anyone with basic access to Marnix's hosting dashboard could open.
 
-At **LaunchStudio**, we review and harden logging specifically for sensitive data exposure as part of production readiness. Backed by Manifera's data-security-conscious practices. 🛡️
+Nothing about how HotelBeheer worked ever revealed it. The app behaved normally the entire time.
 
-His result: months of plain-text password attempts purged, proper redaction implemented - a gap that never showed up anywhere in normal use. 🚀
+LaunchStudio:
+- removed the sensitive-data logging pattern,
+- implemented proper redaction for authentication-related debug logs going forward,
+- and helped Marnix purge the several months of historical plain-text password attempts.
 
-👉 Get your logs checked for what shouldn't be sitting in them: https://launchstudio.eu/en/blog/logging-without-leaking-what-belongs-in-your-logs
+Logging audit and remediation: 2 business days, €700.
+
+"I added that logging to fix one specific bug months earlier and just... never removed it once the bug was fixed. It never occurred to me that leaving it running meant every failed login attempt was quietly writing someone's attempted password into a log file I basically forgot existed." - Marnix Wolters
+
+What is your debug logging writing down right now?
+
+https://launchstudio.eu/en/blog/logging-without-leaking-what-belongs-in-your-logs
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #AISecure

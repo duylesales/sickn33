@@ -1,21 +1,33 @@
-🚨 "Can you just quote it higher, so it's worth the hassle?" a delivery lead asked, after reading a brief for a Lovable marketplace app with no paying users and an announced launch date. 😐
+The project that should have been a no, in numbers.
 
-Some projects aren't underpriced - they're the wrong project, at any price: 🚩
+1 client app
+A Lovable-built health-tracking app for teenagers, taken on by Rick Feenstra's small marketing agency in Zwolle.
 
-❌ No validated demand - a founder's conviction isn't a waitlist or a pilot customer
-❌ A client expecting a rebuild at prototype prices, reading the real number as padding
-❌ Unclear data or regulatory exposure the founder can't name a legal basis for
-❌ A client who won't grant real access before committing to a fixed price
+1 vague answer
+The founder couldn't say clearly how the app's mood and symptom data was stored, or who could access it.
 
-✅ Ask what validation exists before quoting, not after a disappointing launch
-✅ A 3x cost gap is informative - the client's reaction to it, more so
-✅ Require a documented legal basis for sensitive data before work starts
-✅ Decline specifically and respectfully - it often produces a referral later
+1 publicly announced launch date
+The pressure that pushed the engagement forward with a subcontracted partner, instead of pausing to resolve the data question first.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we run this filter on every prototype before quoting - worth trusting because we're willing to say no. ⚠️
+3 weeks after launch
+A parent of a teenage user raised a data-privacy concern directly with the client.
 
-His result: Rick now requires a documented answer to data-handling questions before quoting, and has declined two engagements that would've cost more in fallout than the fee. 🚀
+0 clear answers
+The client had none about the legal basis for processing minors' health-adjacent data, a gap nobody had forced the founder to resolve before engineering began.
 
-👉 Describe the project giving you pause: https://launchstudio.eu/en/blog/when-to-turn-down-a-clients-prototype-project
+1 month
+Spent by Rick's agency fielding anxious client calls and helping retroactively address the compliance gap, despite having delivered the technical build competently.
+
+3 categories
+Health, financial and minors' data. Rick now requires a documented, specific answer to data-handling questions before quoting any project that touches them.
+
+2 engagements declined
+Since then, outright, over unresolved regulatory exposure. He estimates they would have cost more in fallout management than the fees would have covered.
+
+"We delivered exactly what was asked. That didn't protect us from a month of cleanup that had nothing to do with our actual work. I check for this now before I ever quote." - Rick Feenstra
+
+Do you ask how sensitive data is handled before you quote, or after launch?
+
+https://launchstudio.eu/en/blog/when-to-turn-down-a-clients-prototype-project
 
 #AgencyLife #WhiteLabel #ClientManagement #AgencyOwner #LaunchStudio #Manifera

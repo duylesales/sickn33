@@ -1,21 +1,27 @@
-🚨 An agency owner was about to quote a client nearly the price of a full rebuild. The audit found she needed maybe a fifth of that. He almost lost the client over a guess instead of a look. 🏢
+An open letter to every agency asked to "properly launch" a client's AI-built app
 
-Clients now show up with a working AI-generated prototype, not a blank brief. Traditional agency intake wasn't built for this. 🧠
+Dear agency owner,
 
-❌ Scoping a rebuild for a codebase that just needs targeted hardening loses you the client
-❌ Assuming "it already works" means minimal effort underscopes systemic gaps
-❌ Full-stack tools (Lovable, Bolt) vs. interface-only tools (v0) need totally different proposals
-❌ Treating every AI-assisted client as a confusing edge case leaves money on the table
+Your intake process probably says: if we didn't build it, we rebuild it. Diederik Voskuijlen's did too.
 
-✅ Step 1: a rapid, structured audit - check for the recurring patterns, not "how good is this code"
-✅ Step 2: separate "needs hardening" from "needs building" before pricing anything
-✅ Step 3: price around the audit's specific findings, not a generic package
-✅ Fluency with AI-generated code patterns is a learnable, differentiating skill
+Diederik runs a small digital agency in Rotterdam. A client had built a working booking and scheduling tool for her physiotherapy practice with Bolt and wanted it "properly launched". Following his standard process, he scoped a full rebuild.
 
-At **LaunchStudio**, we're a white-label production partner for exactly this - audit and hardening delivered under YOUR branding. Backed by Manifera's team across 160+ delivered projects. 🛡️
+She balked. The quote nearly matched what she estimated the original build would have cost from scratch, for a product she felt was "basically done". Diederik saw that the friction wasn't about price. It was a genuine mismatch between his proposal and what her prototype actually needed. So before re-scoping, he brought the codebase to LaunchStudio for a structured audit: €600, 2 business days.
 
-His result: won the engagement at a fair price, and now runs every AI-native client through audit-first. 🚀
+The audit found a well-structured, largely sound Bolt codebase that needed targeted hardening, not a rebuild:
+- authentication moved server-side,
+- error handling added for the calendar sync dependency,
+- and a CI pipeline set up.
 
-👉 Explore a white-label partnership for your AI-native clients: https://launchstudio.eu/en/blog/agency-playbook-taking-client-vibe-coded-apps-live
+That hardening came to €1,750 and 7 business days. Diederik re-proposed based on the audit's specific findings and won the engagement at a price the client considered fair. Since then, he has brought two more AI-native clients through the same audit-first process.
+
+"I was about to quote her almost what a full build would cost, for work that turned out to need maybe a fifth of that effort once someone actually looked at what was there instead of assuming. That mis-scoped quote would have lost me the client and, honestly, would have been the wrong advice anyway." - Diederik Voskuijlen
+
+Audit first, quote second,
+The LaunchStudio team
+
+P.S. When did you last quote a rebuild without opening the code first?
+
+https://launchstudio.eu/en/blog/agency-playbook-taking-client-vibe-coded-apps-live
 
 #Agency #LaunchStudio #Manifera #WhiteLabel #VibeCoding

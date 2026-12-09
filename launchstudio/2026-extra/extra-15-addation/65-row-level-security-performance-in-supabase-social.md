@@ -1,31 +1,32 @@
-Would you rather have a helpdesk that's secure, or one that's fast? 🤔
+Servicedesk Lite, by the numbers.
 
-Trick question. Lars Willemsen got both, but only after almost giving up the first one.
+400,000
+Tickets for one growing customer. Lars Willemsen built Servicedesk Lite with Lovable and Supabase: a helpdesk for small IT service providers, where engineers handle tickets for many client organisations. He had followed security advice carefully, with policies on every table.
 
-Lars built Servicedesk Lite with Lovable and Supabase: a helpdesk for small IT service providers whose engineers handle tickets for many client organisations. He followed security advice carefully and put policies on every table. Then one customer grew to around 400,000 tickets, and the ticket list took over six seconds to load, sometimes timing out.
+Over six seconds
+The ticket list's load time. Sometimes it timed out.
 
-The tempting answer came from a freelancer: switch the list to the service role key. Fast, yes. But it would have removed tenant isolation entirely.
+Four tables
+Joined by the select policy on tickets: tickets, client organisations, teams and team memberships, with auth.uid() called inside the join without a subselect. No indexes on the join columns. A memberships policy that queried memberships again, causing heavy recursive evaluation. And unfiltered queries sorted on an unindexed column.
 
-The real reasons it was slow:
-• The ticket policy joined tickets to client organisations, teams and team memberships to decide visibility
-• auth.uid() was called inside that join without a subselect
-• No indexes on the columns used in the join
-• The memberships table had its own policy that queried memberships again, causing heavy recursive evaluation
-• The frontend fetched tickets with no filters, sorted on an unindexed column
+One dangerous shortcut
+A freelancer suggested switching the list to the service role key. That would have removed tenant isolation entirely.
 
-The "both" answer (LaunchStudio, 8 business days, €3,000):
-1. Access tests for every role and table, first
-2. organisation_id and team_id added directly to tickets and backfilled
-3. Membership checked through a small security definer function in a private schema with a fixed search path
-4. auth.uid() wrapped in subselects, and policies limited to the authenticated role
-5. Composite indexes for team, status and update time
-6. Matching filters and keyset pagination in the frontend
-7. A simpler memberships policy, without recursion
-8. The access tests run before and after every change
+8 business days, €3,000
+LaunchStudio first wrote access tests for every role and table. Then organisation_id and team_id went directly on tickets and were backfilled. Policies checked team membership through a small security definer function in a private schema with a fixed search path, auth.uid() was wrapped in subselects, and policies were limited to the authenticated role. Composite indexes for team, status and update time, matching frontend filters, keyset pagination and a simplified memberships policy followed. Access tests ran before and after every change.
 
-The result: the ticket list loads in about 200 milliseconds for the largest customer, with identical access rules proven by tests. Database CPU during office hours down around 60%. The service role shortcut was never needed.
+About 200 milliseconds
+The ticket list's load time now, for the largest customer, with identical access rules verified by tests.
+
+Around 60%
+The drop in database CPU during office hours.
+
+Zero
+Times the service role shortcut was needed.
 
 "I thought I had to choose between secure and fast. It turned out my policies were secure and badly written, and they could be both." - Lars Willemsen
+
+How long does your biggest customer's list take to load?
 
 https://launchstudio.eu/en/blog/row-level-security-performance-in-supabase
 

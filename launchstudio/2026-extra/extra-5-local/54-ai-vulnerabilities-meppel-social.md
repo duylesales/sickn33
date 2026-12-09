@@ -1,25 +1,24 @@
-True or false? 🤔
+CASE FILE: A fake payment that almost worked
 
-1. "If my checkout works every time I test it, it's safe."
-2. "Only Stripe can tell my app a payment succeeded."
-3. "If the UI hides other carriers' bookings, they can't see them."
+SUBJECT: RailDock, built by Femke Bosman with v0 over roughly three weeks of evenings. A freight scheduling and carrier-matching platform for transport companies around Meppel. It connects local carriers with shippers and takes booking deposits through Stripe.
 
-Answers at the bottom. First, a story from Meppel.
+FINDING (pre-launch review by LaunchStudio): The webhook endpoint that marked a booking as "paid" never verified that incoming requests actually came from Stripe.
 
-Femke Bosman built RailDock in v0 across roughly three weeks of evenings: a freight scheduling and carrier-matching platform for transport companies around Meppel. It connects local carriers with shippers and takes booking deposits through Stripe. She tested the checkout flow, by her own estimate, about fifty times. It always worked.
+EXPLOIT PATH: Anyone who knew or guessed the endpoint URL could send a fake "payment succeeded" event and get a booking marked paid without transferring any money. In other words, book freight for free.
 
-During a routine pre-launch review, LaunchStudio's engineers looked at the webhook endpoint, the one that marks a booking as "paid." It never verified that incoming requests actually came from Stripe. Anyone who knew or guessed the endpoint URL could send a fake "payment succeeded" event and get a booking marked paid without moving any money.
+SECONDARY FINDING: Role-based access, with carriers seeing only their bookings and shippers only theirs, needed to be confirmed on the backend, not just hidden in the UI.
 
-The fix (4 business days, €1,050):
-✓ Signature verification on every incoming webhook request
-✓ A broader check that role-based access is enforced on the backend: carriers see only their own bookings, shippers only theirs
+WHY IT WAS MISSED: Both flows worked flawlessly in Femke's own testing.
 
-RailDock launched with verified payment handling and correctly isolated carrier data, closing a hole that would have let anyone book freight for free.
+REMEDY (4 business days, €1,050):
+- Signature verification on every incoming webhook request.
+- A backend pass confirming role-based access is enforced server-side.
 
-ANSWERS
-1. False. 2. False, unless you verify the signature. 3. False, unless the backend enforces it.
+VERDICT: RailDock launched with verified payment handling and correctly isolated carrier data.
 
-"I tested my checkout flow probably fifty times and it always worked. It never occurred to me that 'always works for me' and 'can't be faked by someone else' are two completely different things." - Femke Bosman
+STATEMENT: "I tested my checkout flow probably fifty times and it always worked. It never occurred to me that 'always works for me' and 'can't be faked by someone else' are two completely different things." - Femke Bosman
+
+Does your app check who is really sending a "payment succeeded" message?
 
 https://launchstudio.eu/en/blog/ai-vulnerabilities-meppel
 

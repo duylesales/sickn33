@@ -1,21 +1,23 @@
-🚨 A patient booked an appointment for January 1, 1970. The treatment type didn't even exist in the dropdown. All of it went straight to the database - bypassing the "beautiful" frontend form entirely. 😳
+An appointment for January 1, 1970 (dramatized, real facts)
 
-Your Lovable form validates everything perfectly in the browser. The problem: the browser isn't the gatekeeper. The server is. 🧠
+WOUTER: (after a local press mention brings a spike of visitors) Why is there a booking for "SQL Injection Test"? And an appointment on January 1, 1970? And a treatment called "free_session_unlimited"? That's not in my dropdown.
 
-❌ Anyone can open DevTools, edit the request, and resend whatever data they want
-❌ Anyone can skip the form completely and call your Supabase API directly with the public endpoint
-❌ Supabase's default type checks stop a string in an integer field - not a negative quantity or a past date
-❌ Lovable generates the visible UI layer, not the invisible validated backend layer
+(He brings BeweegBoek to LaunchStudio.)
 
-✅ Server-side checks on every API endpoint - type, range, format, sanitization
-✅ RLS policies so users can only touch their own records, not anyone else's
-✅ HTML/script sanitization that kills XSS before it ever renders
-✅ A typical app with 5–10 endpoints needs 15–30 validation rules - and it costs almost nothing to add
+ENGINEER: None of these came through your form. They were sent straight to the Supabase API, using the public endpoint URL and the anon key visible in the browser's source code.
+WOUTER: But my form only shows available times. Treatment is a dropdown. Notes are capped at 500 characters. Everything looked locked down.
+ENGINEER: In the browser. The server enforces none of it.
+WOUTER: So what changes?
+ENGINEER: Server-side validation on every endpoint. Patient names sanitised to strip HTML and script content. Appointment dates within the next 90 days, and only valid available slots. Treatment types checked server-side against your actual service list. Notes sanitised with enforced length.
+WOUTER: And other patients' data?
+ENGINEER: RLS policies so unauthenticated users can only create bookings for themselves, never view or modify other patients' appointments.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, the form stays exactly as designed - the server just stops trusting it blindly. 🔍
+Wouter Prins, a physiotherapy practice owner in Delft, built BeweegBoek with Lovable: a booking app where patients schedule appointments, choose treatments and leave intake notes. Launch Ready Package, server-side validation and RLS policies: live in 4 business days, €1,100. The invalid entries were cleaned out, every request is now validated on the server, and the form looks exactly the same to legitimate users.
 
-A Delft physiotherapy founder found "SQL Injection Test" and a 1970 appointment in her database - LaunchStudio locked down every endpoint for €1,100, live in 4 business days. 🚀
+"Someone booked an appointment for 1970. That's when I learned that the form saying 'please select a future date' doesn't mean the server enforces it." - Wouter Prins
 
-👉 Find out which of your inputs aren't validated on the server: https://launchstudio.eu/en/blog/lovable-app-needs-server-side-validation
+Which of your form's rules does your server actually enforce?
+
+https://launchstudio.eu/en/blog/lovable-app-needs-server-side-validation
 
 #LaunchStudio #Manifera #ServerSideValidation #VibeCoding #SupabaseSecurity #MVPSecurity #LovableApp

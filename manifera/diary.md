@@ -6,6 +6,16 @@
 
 #### Ngày 09
 
+- **Viết đủ 60 bài chuyên sâu chuẩn SEO/GEO cho tháng 03/2027** trong [`manifera/2027/mar-2027/`](./2027/mar-2027/) (folder có sẵn 29 bài, viết thêm 31 bài `30` - `60`):
+  - **Chủ đề mới (30-60)**: change data capture (Debezium), dbt analytics engineering, SLO và error budget, event sourcing và CQRS, domain-driven design cho modernisation, gRPC vs REST, WebAssembly, HTMX vs SPA, PostgreSQL row-level security, ClickHouse, Blazor, Django, Microsoft Teams app, Apache Airflow, Power Automate vs custom software, Bluetooth Low Energy app, barcode và RFID app, WebRTC video consultation, enterprise SSO (SAML/OIDC/SCIM), audit logging, SIEM cho SME, data catalog, semantic layer, DuckDB, Supabase vs Firebase, Office add-in thay VBA, kiosk tự phục vụ, document AI xử lý hóa đơn (Peppol), data mesh, PostGIS (PDOK/BAG), Electron vs Tauri. Đã kiểm tra không trùng slug/title với toàn bộ bài Manifera; title chứa từ khóa chính.
+  - **Sửa bài cũ**: bài `29` (HL7 FHIR) từ 1.949 lên 2.584 từ (thêm phần bulk data, versioning, lập kế hoạch dự án + 1 nguồn HL7 Bulk Data); bài `09`, `10`, `14` bổ sung 1 ý Common Mistakes để vượt 2.500 từ.
+  - **Độ dài**: cả 60 bài 2.500 - 2.804 từ phần thân (không tính FAQ và JSON-LD), trung bình 2.524, kiểm tra bằng script.
+  - **Cấu trúc**: giữ đúng format tháng 01-02/2027 (frontmatter, Article JSON-LD, Key Takeaways, bảng, worked example, Common Mistakes, phần Manifera Herengracht 420, 5 FAQ `### (Scenario: ...)` + FAQPage JSON-LD). Không có Real example, không có mục Sources hiển thị.
+  - **Nguồn**: 31 bài mới có 9 - 13 citation/bài, tất cả URL đã kiểm tra bằng curl (200, EUR-Lex 202).
+  - **Ngày đăng**: chia lại datePublished cho cả 60 bài đều trong 2027-03-01 đến 2027-03-31 (khoảng 2 bài/ngày), vì trước đó bài `29` đã ở 2027-03-23.
+  - **Kiểm tra**: 0 em dash/en dash, JSON-LD hợp lệ, title = H1 = headline, slug khớp `mainEntityOfPage`, đủ 5 FAQ, không trùng H2.
+  - **Inventory**: thêm bảng `## Tháng: March 2027` (60 dòng) vào `manifera/content_inventory.md`.
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 12 ảnh đại diện siêu thực chuẩn 16:9 (`1365x768` JPEG) - Cụm `december-2026` (Bài `1` - `12`)**:
   - Áp dụng nghiêm ngặt quy tắc tương phản góc máy và bối cảnh giữa các ảnh liên tiếp (luân phiên đủ 6 archetype: kiến trúc studio rộng, cận cảnh tay & chất liệu tự nhiên, dạo bước sân gạch ngoài trời, góc cao từ gác lửng, qua vai cộng tác bên cửa kính, góc thấp hất lên trần gỗ, hành lang kính góc nhìn thứ nhất POV, phòng lounge gỗ sồi nhìn ra kênh, và đường dạo bờ kênh Leiden), tuyệt đối không phần cứng/USB/server rack, không công thức laptop trên bàn, và không chữ trên hình.
   - 12 file ảnh đã lưu và nhúng đầy đủ EXIF GPS + Title + Description + Keywords trong `manifera/2026/december-2026/`:

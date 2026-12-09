@@ -1,20 +1,26 @@
-🏨 By the time GastVrij's Bolt-built MVP had eight bed-and-breakfast hosts actively using it, founder Yara Smeets realized her booking app was about to handle something the weekend prototype and even the MVP were never designed for: real payments and real guest data, for multiple properties at once. 😳
+CASE FILE: The first version built for real money
 
-"It works" and "it's ready for real money" are not the same claim. 🧠
+SUBJECT: GastVrij, a Bolt-built MVP with eight hosts actively using it, run by Yara Smeets, a founder in Dordrecht.
 
-❌ The booking database had no row-level security - any host could query another host's guest list and payment history by changing an ID
-❌ The payment flow had no handling for a card declined mid-booking, which could leave a room unavailable with no payment collected
-❌ From the outside, a hardened app and an unhardened one look identical - right up until something breaks
-❌ None of this showed up in normal use, because normal use never tests what happens when something goes wrong
+TRIGGER: Yara realised the app was now handling something neither the weekend prototype nor the MVP was designed for: real payments and real guest data at the same time, across multiple properties. Before opening bookings to the public, she brought in LaunchStudio.
 
-✅ Implement row-level security policies scoped to each host's account
-✅ Add proper webhook handling for failed and delayed payments
-✅ Set up structured error logging so problems surface before guests report them
+EVIDENCE:
+- No row-level security on the booking database.
+- Any authenticated host could query another host's guest list and payment history by changing an ID in a request.
+- No handling for a card declined mid-booking, which would leave a room marked unavailable with no payment collected.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers and 160+ delivered projects, we take AI-generated MVPs through exactly this kind of production hardening - without touching the frontend founders have already validated. 🛡️
+REMEDY (LaunchStudio, security audit, row-level security implementation and payment webhook hardening, 9 business days, €2,100):
+- Row-level security policies scoped to each host's account.
+- Proper webhook handling for failed and delayed payments.
+- Structured error logging, so Yara sees problems before guests report them.
+- The frontend Yara and her hosts were attached to left untouched.
 
-Her result: GastVrij opened public bookings across all eight properties with verified payment handling and zero data-exposure incidents in its first three months live. 🚀
+VERDICT: Public bookings opened across all eight properties, with zero data-exposure incidents in the first three months live.
 
-👉 Handling real payments on an AI-built app soon? Send us your prototype link for free advice: https://launchstudio.eu/en/blog/prototype-vs-product-three-examples
+STATEMENT: "The weekend version worked. The Bolt version worked for real people. But this was the first version that would still work if something went wrong - and something always eventually goes wrong." - Yara Smeets
+
+Would your app still work if a payment failed halfway through?
+
+https://launchstudio.eu/en/blog/prototype-vs-product-three-examples
 
 #AINativeFounder #LaunchStudio #Manifera #ProductionReady #AIPrototype

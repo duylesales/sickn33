@@ -1,21 +1,23 @@
-🚨 Clients spent €20,000 on Merkvast's branding, then €60,000+ with a slow dev shop that took 6 months and shipped back generic form components that diluted the whole brand experience. 😳
+Myths about what a brand agency can deliver.
 
-An 11-person Amsterdam brand agency decided to stop handing clients off at the finish line - and start delivering the finished software themselves. 🧠
+Merkvast is an 11-person creative brand agency on the Keizersgracht in Amsterdam, led by Managing Partner Sander van Loon. Clients spent €20,000 with Merkvast on branding and UX, then €60,000+ with slow dev shops that took 6 months to build basic MVPs, often diluting the brand experience along the way.
 
-❌ Agency revenue was capped by billable design hours, not by the value it actually created
-❌ Referring clients to outside dev shops meant zero visibility into quality on work still carrying the agency's name
-❌ Beautiful Figma prototypes routinely came back reinterpreted - and diluted - by a second agency mid-build
-❌ No way to bundle ongoing technical maintenance without hiring developers or DevOps in-house
+MYTH: A brand agency has to hand clients over once the Figma deck is done.
+FACT: Sander created a "Venture Launchpad" service. Merkvast designs the brand, UX and AI frontend prototype in Lovable, Figma and React. LaunchStudio builds the entire backend invisibly, fully white-labelled under Merkvast's name.
 
-✅ Merkvast designs the brand, UX, and AI frontend in Lovable/Figma/React; LaunchStudio builds the entire backend invisibly, 100% white-label
-✅ Three enterprise MVPs delivered in one quarter: ZorgMatch (3 weeks), LeaseVergelijk (2.5 weeks), BouwHub (3 weeks)
-✅ LaunchStudio scopes the backend within 48 hours of seeing a prototype - visual design ships to production essentially unchanged
-✅ €49/month Launch & Grow plan handles hosting, backups, and patching, packaged into client retainers with zero in-house hires
+MYTH: Without developers, you can't take on regulated, complex products.
+FACT: In Q2 2026, Merkvast delivered three: ZorgMatch, a healthcare staffing platform with multi-role auth, GDPR-compliant credential checks, Twilio SMS and billing on logged hours, in 3 weeks; LeaseVergelijk, an EV fleet TCO tool with a server-side calculation engine, PDF reports and Mollie multi-seat billing, in 2.5 weeks; and BouwHub, a subcontractor bidding marketplace with Stripe Connect split payments, escrow milestones and RLS hiding competing bids, in 3 weeks.
 
-At **LaunchStudio**, backed by 11+ years of delivery through Manifera. 🔍
+MYTH: Outsourcing the backend kills the margin.
+FACT: €92,000 in client billing against €19,400 in LaunchStudio costs: €72,600 in gross profit for the quarter.
 
-Merkvast billed €92,000 across the three launches against €19,400 in LaunchStudio costs - €72,600 gross profit, plus €4,500/month in new recurring retainers, all in 90 days. 🚀
+MYTH: The relationship ends at launch.
+FACT: All three clients kept Merkvast on for marketing, growth design and managed product support, adding €4,500/month in recurring retainers, while Launch & Grow handled hosting, backups and patching.
 
-👉 Explore an agency partnership with LaunchStudio today: https://launchstudio.eu/en/blog/brand-agency-ships-three-client-mvps-one-quarter-case-study
+"Partnering with LaunchStudio completely transformed our agency economics. We went from handing our clients over to outside developers to delivering full-scale, revenue-ready software under our own brand in weeks. It gives us the backend power of a 120-person engineering team with zero payroll overhead." - Sander van Loon
+
+What would your agency deliver if the backend weren't the limit?
+
+https://launchstudio.eu/en/blog/brand-agency-ships-three-client-mvps-one-quarter-case-study
 
 #LaunchStudio #Manifera #AgencyPartner #WhiteLabel #BrandAgency #MVPLaunch #ProductStudio

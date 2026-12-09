@@ -15,7 +15,7 @@ target_persona: "IT Manager / CISO at a mid-sized company"
   "description": "A practical guide to zero trust for small and mid-sized organisations: what zero trust means according to NIST SP 800-207 and other guidance, why perimeter security fails, core principles, identity as the foundation, device health, application access without VPN, least privilege and just-in-time access, segmentation, securing custom applications and APIs, monitoring, a phased roadmap, a worked example, costs and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-14",
+  "datePublished": "2027-03-09",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/zero-trust-architecture-sme"},
   "about": [{"@type": "Thing", "name": "Zero trust architecture"}, {"@type": "Thing", "name": "Cybersecurity"}],

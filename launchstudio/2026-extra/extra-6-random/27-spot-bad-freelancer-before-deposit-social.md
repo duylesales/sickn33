@@ -1,20 +1,22 @@
-🚩 Femke Bruggeman, founder of WebshopFix in Alphen aan den Rijn, paid a deposit to a marketplace freelancer with solid reviews and a fair price. On a follow-up call, she asked a simple question about an edge case relevant to her shop - and the freelancer couldn't answer it, then couldn't explain basic aspects of their own AI-assisted code at all. 😬
+An open letter to every founder about to pay a freelancer's deposit
 
-The moment a freelancer can't explain their own code back to you, that's the red flag - not the deposit itself. 🧠
+Dear founder,
 
-❌ Femke mistook the freelancer's confusion for a communication gap, not a competence gap
-❌ The work that followed was late and needed multiple rounds of fixes
-❌ It technically worked for the one scenario Femke had tested, then broke under common conditions
-❌ The whole thing ultimately needed to be redone from scratch
+You checked the profile, the price and the timeline. Did you ask them to explain their own code?
 
-✅ Ask for a specific example of similar work, not just a portfolio link
-✅ On the call, describe an edge case and ask them to walk through what their code would actually do
-✅ Ask directly: "if this breaks two weeks after you're done, what happens?"
+Femke Bruggeman, a founder in Alphen aan den Rijn, built the first version of her e-commerce tool WebshopFix with Bolt. For a feature she couldn't build herself, she hired a freelancer from a marketplace listing. The profile looked solid, the price was fair, and after a short chat mostly about timeline and cost, she paid a deposit.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers and 160+ delivered projects, there's no single point of failure - unlike betting on one freelancer's judgment on a given day. 🛡️
+On a follow-up call, she asked a simple question about how the feature would behave in an edge case relevant to her shop. The freelancer couldn't answer. Pressed further, they couldn't explain basic parts of how their own AI-assisted code worked. Femke took it for a communication gap, not a competence one. The work came late, needed several rounds of fixes, and ultimately had to be redone.
 
-Her result: WebshopFix's feature was rebuilt correctly and stress-tested across the edge cases the original freelancer had missed, shipping without further incident. 🚀
+She brought WebshopFix to LaunchStudio to review and stabilise what had been delivered. The feature technically worked for the one scenario Femke had originally tested, but broke under several common conditions the freelancer hadn't considered or understood well enough to test. LaunchStudio rebuilt it correctly and stress-tested it across those edge cases. Code review and feature rebuild: 5 business days, €780. It shipped without further incident.
 
-👉 Currently vetting freelancers for production work? Book a free 15-minute intro call for a second opinion: https://launchstudio.eu/en/blog/spot-bad-freelancer-before-deposit
+"The moment he couldn't explain his own code back to me, I should have stopped right there. Instead I paid twice - once for the work, once to fix it." - Femke Bruggeman
+
+Ask them to explain it back,
+The LaunchStudio team
+
+P.S. Which edge case in your product would you ask a freelancer about before paying?
+
+https://launchstudio.eu/en/blog/spot-bad-freelancer-before-deposit
 
 #AINativeFounder #LaunchStudio #Manifera #HiringFreelancers #BuildWithAI

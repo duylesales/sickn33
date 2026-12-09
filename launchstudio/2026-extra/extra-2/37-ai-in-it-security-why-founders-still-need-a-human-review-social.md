@@ -1,20 +1,27 @@
-🚨 An early user mentioned, half-joking, that she'd used "cleaning123" as her password purely because the signup form accepted it without complaint. She asked if that was actually safe. There was no confident answer to give her. 🔓
+An open letter to every founder whose signup form accepts any password
 
-Discussions of AI in IT security focus on impressive automated threat detection. The trouble tends to show up somewhere much more basic: a signup form that happily accepts "12345." 🧠
+Dear founder,
 
-❌ An AI tool implements exactly what was described - if password strength wasn't part of that description, nothing gets added anyway
-❌ Individual password choice is the user's decision, but a platform accepting trivially weak passwords bears real responsibility too
-❌ Credential stuffing attacks run indiscriminately against any reachable login form, regardless of platform size or fame
-❌ A minimum length requirement alone doesn't prevent weak-but-long choices, nor address a strong-but-previously-breached password being reused
+What would you say if a user asked whether "cleaning123" is a safe password for your app?
 
-✅ Implement a sensible minimum strength requirement and check against known-breached password databases
-✅ Clear, specific requirements communicated upfront during signup, not vague rejection messages after the fact
-✅ Encourage or require two-factor authentication for higher-risk actions specifically
+Yara Smit, a former cleaning service coordinator in Zeist, got that exact question. She built SchoonBij with Lovable: an AI-assisted home cleaning booking app connecting households with vetted independent cleaners, storing home addresses and scheduling details. An early user mentioned in passing that she'd used "cleaning123" because the signup form accepted it without complaint, and asked, half-joking, if that was safe.
 
-At **LaunchStudio**, we implement exactly this kind of balanced password policy as part of our authentication hardening work. Backed by Manifera's 11+ years building secure, user-friendly signup flows. 🛡️
+Yara didn't have a confident answer. LaunchStudio's review gave one: the signup form had no password strength requirement whatsoever, and several existing accounts used similarly trivial, easily guessable passwords.
 
-Her result: a clear minimum requirement, a breach-list check, and existing weak-password users prompted to update - signup experience unchanged. 🚀
+The fix:
+- a clear minimum password strength requirement, communicated upfront at signup,
+- a check against known-breached password lists,
+- a prompt for existing users with weak passwords to update them.
 
-👉 Describe your product to us - we respond within one business day: https://launchstudio.eu/en/blog/ai-in-it-security-why-founders-still-need-a-human-review
+SchoonBij's signup stayed straightforward. Password policy implementation and breach-list checking: 5 business days, €1,500.
+
+"She asked me almost jokingly if that was safe, and I genuinely didn't have a confident answer. It made me realize I'd never actually thought about what our signup form would and wouldn't allow." - Yara Smit
+
+Know what your forms allow,
+The LaunchStudio team
+
+P.S. What's the weakest password your signup form would accept right now?
+
+https://launchstudio.eu/en/blog/ai-in-it-security-why-founders-still-need-a-human-review
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #Authentication

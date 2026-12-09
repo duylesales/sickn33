@@ -1,21 +1,29 @@
-🚨 Petra waited four months to show anyone her code - three versions of the same profile page, a folder literally named "backup_dont_delete." The reviewer asked which folder was live and moved straight to the real problems. 😳
+CASE FILE: The code review she avoided for four months
 
-Founders assume messy code and risky code are the same thing. They're almost independent variables, and that mix-up is costing real launches: 🧠
+SUBJECT: Petra Lindqvist, founder of a Rotterdam marketplace connecting freelance interior designers with homeowners, built with Bolt by prompting new features whenever a beta user asked.
 
-❌ "I didn't want anyone to see how disorganized it was underneath" delayed a review for four months over cosmetics nobody was going to check
-❌ Meanwhile a payment API key sat exposed in client-side code the entire time
-❌ A messaging table was readable by any logged-in user, whether or not they were part of the conversation
-❌ Some of the cleanest-looking prototypes reviewers see have the worst security gaps - tidy naming isn't a safety signal
+STATE OF THE CODEBASE:
+- Three different versions of the designer profile page.
+- A folder literally named backup_dont_delete.
+- Inconsistent styling from switching AI tools partway through.
 
-✅ Send the repo exactly as it is - engineers scan for server-side permission checks and exposed keys, not naming conventions
-✅ Skip the pre-cleanup entirely unless deleting an abandoned file takes two minutes
-✅ Say plainly what you don't understand about your own AI-generated code - it speeds up the review, not slows it
-✅ Treat duplicate files as a two-second question ("which one's live?"), not a confession
+DELAY: Four months, because she "didn't want anyone to see how disorganized it was underneath."
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we review the code you actually have, not the code you wish you'd written. 🔍
+THE REVIEW: Took one day. Produced a short, specific list:
+- One exposed payment API key in client-side code.
+- A messaging table anyone logged in could read, whether or not they were part of the conversation.
+- Three duplicate profile page files, two of which could simply be deleted.
 
-Her result: the real fixes - key rotation and access control - closed in 8 business days at the lower end of the Launch Ready range, and Petra's marketplace launched to her 40-designer waitlist the following week. 🚀
+WHAT WASN'T MENTIONED: The messiness she'd dreaded. The reviewer brought up the duplicate folders only to ask which one was live.
 
-👉 Send your repo exactly as it is: https://launchstudio.eu/en/blog/im-embarrassed-to-show-anyone-my-code
+REMEDY (Launch Ready package, access control and key rotation, live in 8 business days, at the lower end of the range): The fixes closed.
+
+VERDICT: The marketplace launched to her existing waitlist of 40 designers the following week. Four months later than it could have, because of a review she'd avoided for reasons that turned out not to matter.
+
+STATEMENT: "I spent four months assuming someone would look at my file names and think less of me. He asked me to delete two folders and moved on to the actual problem. I wasted four months on an audience that didn't exist." - Petra Lindqvist
+
+What review have you been putting off because of how the code looks?
+
+https://launchstudio.eu/en/blog/im-embarrassed-to-show-anyone-my-code
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

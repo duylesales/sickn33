@@ -1,20 +1,22 @@
-🚨 Daan Willems built "StockSentry," an inventory tracker for independent retailers, in Cursor - reviewing every significant change line by line himself. It ran perfectly on his machine and in every local test. Then he tried to actually deploy it: four failed attempts, hardcoded environment variables that broke in staging, an entire evening lost to manual fixes each time. 😳
+Same code, same tool. Here's what changed for StockSentry.
 
-Reading every line of your own code doesn't mean you've seen everything wrong with it. 🧠
+Daan Willems, a founder in Eindhoven, built StockSentry with Cursor: inventory tracking for small independent retailers. A developer himself, he reviewed every significant change line by line. The app ran perfectly on his machine and in every local test. Then he tried to deploy it.
 
-❌ No CI/CD pipeline at all, so every deployment was a manual, error-prone event
-❌ Environment variables hardcoded in ways that worked locally but broke the moment they hit staging
-❌ Two weeks of evenings lost to what should have been a routine step
-❌ He started second-guessing Cursor itself, when the tool was never the actual problem
+BEFORE ➜ AFTER
 
-✅ Set up a proper CI/CD pipeline with automated testing
-✅ Correctly separated environment configuration across development, staging, and production
-✅ Got the app onto stable, monitored hosting with a repeatable deployment process
+No CI/CD pipeline ➜ A proper CI/CD pipeline with automated testing
+Environment variables hardcoded in ways that worked locally but broke in staging ➜ Environment configuration separated across development, staging and production
+Every deployment needing manual fixes that ate an entire evening ➜ A repeatable deployment process
+No guarantee the next attempt would go smoother ➜ Stable, monitored hosting
+Four failed deployment attempts and roughly two weeks of evenings lost ➜ Done by LaunchStudio in 9 business days, for €1,800
+Second-guessing Cursor and thinking about starting over in another tool ➜ The same code and the same tool, now with everything around it in place
 
-At **LaunchStudio**, we don't compete with the tool you picked - we pick up exactly where its responsibility ends, drawing on Manifera's 11+ years of production engineering out of Amsterdam. 🛡️
+That last line matters. Scrapping a project and switching tools is the instinct that traps a lot of founders at exactly this point. Daan's code wasn't the problem.
 
-Daan's result: StockSentry now deploys reliably, with the code quality he'd already gotten right finally matched by infrastructure that works. 🚀
+"I could read every line of my own code and still not see the problem, because the problem wasn't in the code - it was in everything around it that Cursor never touched." - Daan Willems
 
-👉 Stuck on deployment even though your code "works fine locally": https://launchstudio.eu/en/blog/choosing-the-right-ai-code-tool-when-your
+Is your deployment problem really a tool problem?
+
+https://launchstudio.eu/en/blog/choosing-the-right-ai-code-tool-when-your
 
 #AINativeFounder #LaunchStudio #Manifera #CICD #DevOps

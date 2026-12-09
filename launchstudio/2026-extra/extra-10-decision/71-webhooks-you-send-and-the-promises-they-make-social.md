@@ -1,21 +1,32 @@
-🚨 Sofie Maes added one webhook call directly inside her order-creation handler in about ten minutes. Five months later, a customer's slow endpoint was taking her whole product down with it. 😳
+The slow endpoint that took down order creation (dramatized, real facts)
 
-Bolting a webhook straight onto your core flow feels harmless - until someone else's server decides otherwise: 🧠
+CUSTOMER: Can we get a webhook when an order is placed?
+SOFIE: Sure. (Adds a call straight into the order-creation handler.) Done.
+(Five months pass. The customer migrates their receiving system. It starts responding in 25 to 40 seconds, then timing out.)
+CUSTOMER: Every order we place hangs for thirty seconds, then fails. On our busiest day.
+SOFIE: The handler treats the failed delivery as an error... and rolls back the whole order.
 
-❌ A migrated receiving system started responding in 25–40 seconds, and every order from that customer timed out and rolled back
-❌ Five months of silent, unretried failures meant 61 orders had simply vanished from the customer's system
-❌ Deliveries were unsigned, so the receiving system had no way to verify they came from Sofie's product at all
-❌ A second customer had registered a webhook URL pointing at an internal address, and the product had been dutifully trying to reach it
+Sofie Maes runs Bestelbon, an order-management tool for wholesale food suppliers, built in Cursor.
 
-✅ Never call a customer's endpoint from the request that caused the event - queue it and let a background worker handle delivery
-✅ Retry with exponential backoff over roughly 24 hours, and accept that delivery is at-least-once, not exactly-once
-✅ Sign every payload with a per-endpoint, rotatable secret so receivers can trust the source
-✅ Validate destination URLs to reject private ranges and localhost before your server ever connects
+ENGINEER: Three more things. Your deliveries are unsigned, so the receiver can't verify they came from you.
+SOFIE: And?
+ENGINEER: No retries. Every transient failure in five months silently dropped an event. Reconciliation shows 61 orders missing from their system.
+SOFIE: And the third?
+ENGINEER: Another customer registered a webhook URL pointing at an internal address. Your product has been dutifully trying to reach it.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build outgoing webhooks that isolate your product from every endpoint you deliver to. 🔗
+The rebuild:
+- delivery moved to a background queue with exponential backoff over 24 hours,
+- HMAC signatures with per-endpoint, rotatable secrets,
+- unique event IDs and timestamps on every delivery,
+- a customer-facing delivery log with manual replay,
+- automatic disabling after sustained failure, and destination URL validation.
 
-Her result: order creation returned to well under a second regardless of endpoint health, with a customer-facing delivery log, manual replay, and automatic disabling after sustained failure. 🚀
+Order creation returned to well under a second, whatever the endpoint's health. Webhook delivery system rebuilt in 4 business days.
 
-👉 See what your integrations are actually promising: https://launchstudio.eu/en/blog/webhooks-you-send-and-the-promises-they-make
+"One customer's slow server was making my product fail for that customer, and I had built it that way myself in about ten minutes." - Sofie Maes
+
+Is your webhook call inside the request that creates the record?
+
+https://launchstudio.eu/en/blog/webhooks-you-send-and-the-promises-they-make
 
 #WebDev #API #SaaS #IndieHacker #LaunchStudio #Manifera

@@ -1,21 +1,30 @@
-🤔 He spent 3 months interviewing technical co-founder candidates to solve what turned out to be a 14-day problem. By the time he realized it, his fourth customer's deadline was almost gone.
+A two-week problem vs a permanent hire. RouteWyzer, phase by phase.
 
-"Do I need a technical co-founder, or can I keep doing this myself?" Almost every solo founder asks this the wrong way. Here's the trap:
+PHASE 1: Traction
+Daniel Verbeek, a former logistics planner turned founder in Deventer, built RouteWyzer with Bolt: a tool that lets small delivery fleets optimise daily routes with an AI planning layer. Three paying pilot customers, and a fourth in active procurement talks.
 
-❌ Treating every technical gap as a "find a co-founder" problem
-❌ Giving up permanent equity to solve a two-week hardening job
-❌ Running a 3-6 month search while the real blocker sits untouched
-❌ Hiring junior in-house help that learns security on your clock, at your risk
+PHASE 2: The assumption
+The fourth customer's IT team needed to approve RouteWyzer first. Daniel assumed a technical co-founder was the only way to get the production hardening required, and started interviewing candidates.
 
-✅ Diagnose the category first: bounded gap, ongoing roadmap, or advisory need
-✅ A definable end state ("auth, payments, monitoring are done") = fixed scope, not a hire
-✅ Fixed-scope engineering closes the gap in weeks, no equity given away
-✅ You can always hire later, on your own timeline, once the pressure is off
+PHASE 3: Three months, nobody signed
+No candidate signed, and the fourth customer's procurement deadline was getting close.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, we close exactly this kind of bounded gap - no equity, no lengthy search. 🛠️
+PHASE 4: Naming the real blocker
+Daniel realised the actual blocker was specific: missing API-layer authorisation, and no structured handling for a mapping API that occasionally timed out. A two-to-three-week problem, not a permanent-hire problem.
 
-His result: the real gap closed in 14 business days, he passed his customer's technical review on schedule, and resumed his co-founder search stress-free afterward. 🚀
+PHASE 5: A fixed-scope engagement
+He paused the co-founder search and brought RouteWyzer to LaunchStudio. Launch & Grow Package, API authorisation and error handling: live in 14 business days, €2,600.
 
-👉 Figure out which category your gap actually is: https://launchstudio.eu/en/blog/solo-founder-or-team-engineering-help
+PHASE 6: The review
+RouteWyzer passed the fourth customer's technical review on schedule.
+
+PHASE 7: The search, on his terms
+Daniel resumed the co-founder search on his own timeline, now evaluating candidates for genuine long-term product ownership, not under pressure to close an unrelated near-term gap.
+
+"I was trying to solve a two-week problem by giving away a piece of my company forever. Once someone pointed that out, the actual decision became obvious." - Daniel Verbeek
+
+Is the gap you're hiring for permanent, or a few weeks of focused work?
+
+https://launchstudio.eu/en/blog/solo-founder-or-team-engineering-help
 
 #SoloFounder #TechnicalCofounder #AINativeFounder #LaunchStudio #Manifera #StartupEngineering

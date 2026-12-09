@@ -1,20 +1,23 @@
-🚨 A prospective enterprise customer asked Esmee to explain exactly how KlantAssist "learns your brand voice automatically" - a line straight from her own marketing copy. Mid-conversation, she realized she couldn't describe a mechanism that didn't actually exist. 😳
+Esmee Kramer was in a sales conversation when a prospect asked her a simple question about her own marketing copy.
 
-"AI-powered" gets compressed into whatever phrase sounds most impressive - and nobody checks if the compressed version is still true. 🧠
+"How does the learning mechanism work?"
 
-❌ A basic rule-based system gets called "AI-powered" because it touches an AI API somewhere, overstating how much value actually comes from it
-❌ "Learns from your data" and "gets smarter over time" are checkable claims - many products run a static, unchanging model behind that language
-❌ Marketing copy implying full automation, when a human review step is still actually required, sets an expectation the product doesn't deliver
-❌ Regulatory attention on AI marketing claims is rising - several jurisdictions now treat overstatement as a consumer-protection issue, not just aggressive copy
+Esmee, a former customer service manager in Apeldoorn, built KlantAssist with Lovable: an AI tool that drafts suggested responses to customer support tickets for small e-commerce businesses. Her marketing copy said it was "learning your brand voice automatically the more you use it." She'd written that line because it sounded like what a good AI product should do.
 
-✅ For every AI claim in your copy, ask if you could concretely explain the mechanism that makes it true
-✅ Describe the outcome for the user rather than the underlying mechanism - easier to keep accurate as the product evolves
-✅ Correct the copy to match current capability, then separately decide whether to build toward what was implied
+In reality, KlantAssist used a single, static prompt template, applied the same way regardless of usage history. Genuinely useful. But not the adaptive learning the copy implied.
 
-At **LaunchStudio**, we review marketing claims against actual product capability as part of launch-readiness, flagging language that outpaces the system underneath. 🛡️
+Mid-conversation, with a serious prospect evaluating a larger contract, she realised she couldn't describe a mechanism that matched her own words. Because it didn't exist yet.
 
-Esmee's result: copy rewritten to accurately describe her well-tuned prompt template, with real adaptive learning scoped separately as a future build. 🚀
+LaunchStudio helped her:
+- revise the marketing language to describe what the product actually did: a well-tuned, consistent prompt template producing reliable suggestions,
+- and separately scope what genuine usage-based adaptation would take to build, so she could either implement the real capability or stop claiming it.
 
-👉 Get your AI claims checked against what your product actually does: https://launchstudio.eu/en/blog/actual-ai-vs-marketing-language-product-copy
+Marketing copy audit and revision: 2 business days, €550.
+
+"I'd written that line because it sounded like what a good AI product should do, honestly without checking whether it was literally true. The moment a serious prospective customer asked me to explain the mechanism, I realized I couldn't, because it didn't actually exist yet." - Esmee Kramer
+
+Could you explain the mechanism behind every claim in your product copy?
+
+https://launchstudio.eu/en/blog/actual-ai-vs-marketing-language-product-copy
 
 #AINativeFounder #LaunchStudio #Manifera #ProductCopy #TrustAndSafety

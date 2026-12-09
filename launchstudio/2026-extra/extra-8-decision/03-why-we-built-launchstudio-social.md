@@ -1,21 +1,27 @@
-🚨 An indie hacker who can actually code still couldn't close his own security gap. Not from lack of skill - from lack of having solved this exact problem before. 😳
+CASE FILE: A founder who could code, and the gap outside his specialty
 
-11+ years hardening enterprise software, then this new pattern started repeating in every AI-generated codebase we opened. Here's why we built something specific to it: 🧠
+SUBJECT: PulseGuard, an API uptime and latency monitoring tool for small dev teams, built with Cursor by Bram Hendriks, a backend-leaning indie hacker in Utrecht.
 
-❌ AI builder tools solve creation speed - nobody was solving trust
-❌ A traditional agency means rebuilding from scratch at agency prices
-❌ A freelancer means no repeatable process and no accountability after the gig
-❌ "I can code this myself" isn't the same question as "I've solved this before"
+CONTEXT: Bram could write code. He wasn't leaning entirely on an AI tool. But security hardening, payment infrastructure and production observability sat outside his actual specialty.
 
-✅ Frontend speed and backend trust are separable engineering problems
-✅ A repeatable process across secrets, auth, payments, hosting, observability
-✅ Fixed-price packages, scoped in one call - not open-ended hourly guessing
-✅ Dutch management + Vietnamese engineering mastery, built for this exact pace
+EVIDENCE:
+- He spent nearly three weeks trying to close those gaps himself, between paying customer support tickets and building new features.
+- Incremental progress, but never quite finishing any single piece properly.
+- He contacted LaunchStudio expecting to hear he needed a full team hire, which his early-stage budget couldn't support.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we built the bridge between vibe coding and production - on purpose. 🌉
+FINDING: The scoping call identified a narrower, more specific problem. PulseGuard's Stripe integration accepted webhook events without verifying their signatures. A sufficiently informed attacker could fabricate a "payment succeeded" event and unlock paid features without paying. Bram's own testing, focused on the happy path of a real card, had never surfaced it.
 
-His result: a fabricated "payment succeeded" exploit closed in 7 business days - without touching a single line of his roadmap features. 🚀
+REMEDY (Launch Ready Package, payment security hardening, live in 7 business days, €1,350):
+- Proper webhook signature verification.
+- Rate limiting on PulseGuard's billing endpoints.
+- One focused engagement.
 
-👉 Tell us what you built and where it's stuck: https://launchstudio.eu/en/blog/why-we-built-launchstudio
+VERDICT: Bram returned his time to the roadmap items only he could build, instead of splitting focus across a security domain outside his expertise.
+
+STATEMENT: "I could have kept muddling through it myself, eventually. What I actually needed wasn't more time - it was someone who'd already solved this exact problem dozens of times before." - Bram Hendriks
+
+Could someone fake a "payment succeeded" event in your app?
+
+https://launchstudio.eu/en/blog/why-we-built-launchstudio
 
 #IndieHacker #BuildInPublic #LaunchStudio #Manifera #VibeCoding #ProductionReady

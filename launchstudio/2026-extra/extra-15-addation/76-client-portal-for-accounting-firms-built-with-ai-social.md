@@ -1,33 +1,30 @@
-✍️ APPROVAL FORM: joint tax return, 2027
+Would your client portal survive another firm's review? Tick every line that's true:
 
-Approved by: ☐ Partner A ☐ Partner B
-Version approved: ☐ unknown
-Authenticated with MFA: ☐ no
+☐ Households share one login.
+☐ An approval record doesn't show which version of a document was approved.
+☐ Files have predictable paths, and storage policies let any logged-in user read them.
+☐ Identity documents with unmasked BSNs are kept indefinitely next to ordinary documents.
+☐ Notification emails mention document names in the subject line.
+☐ Staff log in without MFA.
 
-That's what an approval looked like in Aangifteportaal before the fix. A household shared one login, so one partner could approve a joint return without the other knowing, and the record didn't show which version was approved.
+How many did you tick? Marloes de Haan's portal ticked every box.
 
-Marloes de Haan, a former tax assistant, built Aangifteportaal with Lovable and Supabase for a mid-sized accounting firm in Amersfoort with around 1,500 private and 300 business clients. Clients upload documents per tax year, staff track progress, and clients approve their returns online. After one tax season, three more firms wanted it. Their reviews also found:
-• Documents with predictable paths, readable by any logged-in user who knew the path
-• Identity documents with unmasked BSNs, kept indefinitely alongside ordinary documents
-• Email subjects naming documents, such as "Payslip December 2027"
-• No MFA for staff
+A former tax assistant, Marloes built Aangifteportaal with Lovable and Supabase for a mid-sized accounting firm in Amersfoort with around 1,500 private clients and 300 business clients. Clients uploaded documents per tax year, staff tracked progress, clients approved returns online. After one tax season, three other firms wanted it. Their reviews found the gaps above, including one that stung: one partner could approve a joint return without the other knowing.
 
-The new form (LaunchStudio, 18 business days, €7,300):
-Approved by: ☑ every required approver, each with their own login
-Authenticated with MFA: ☑ yes
-Version approved: ☑ a specific document version, recorded in an audit log
+What LaunchStudio built in 18 business days, for €7,300:
+✔ Individual logins for each household member, with shared and personal document areas
+✔ Approvals requiring each approver to authenticate with MFA and confirm a specific document version, recorded in an audit log
+✔ Storage access by client relationship and staff assignment, with signed links
+✔ Structured requests from templates, with statuses and automatic reminders
+✔ A separate Wwft onboarding flow with its own retention period, guiding clients to mask their BSN and photo where not required
+✔ Neutral notifications that link to the portal
+✔ Mandatory MFA for staff, strongly encouraged for clients
 
-And behind it:
-✓ Personal and shared document areas per household member
-✓ Storage access based on client relationship and staff assignment, with signed links
-✓ Requests as templates with items, statuses and automatic reminders
-✓ Wwft onboarding as a separate flow with its own retention, and guidance to mask BSN and photo where not needed
-✓ Neutral notification emails linking to the portal
-✓ Mandatory MFA for staff, strongly encouraged for clients
-
-The three firms onboarded before the next season. Across four firms, around 4,800 returns were approved, each linked to an authenticated approver and a document version. Staff made far fewer chasing calls.
+The result: all three firms onboarded before the next tax season. Across the four firms, around 4,800 returns were approved through the portal, each linked to the authenticated approver and document version. Staff reported far fewer chasing calls.
 
 "The portal saved the office hours every week. Making every approval traceable to the right person and the right version is what made other firms trust it." - Marloes de Haan
+
+If a client disputed an approval tomorrow, could you prove who approved which version?
 
 https://launchstudio.eu/en/blog/client-portal-for-accounting-firms-built-with-ai
 

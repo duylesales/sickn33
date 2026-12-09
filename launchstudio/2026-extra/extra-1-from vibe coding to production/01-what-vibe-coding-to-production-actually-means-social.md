@@ -1,21 +1,24 @@
-🚨 Her demo worked flawlessly for 12 patients. Then a practice manager asked ONE question about data security - and she realized she genuinely didn't know the answer. 😳
+HerstelPlan: from "it works when I click through it" to winning the account.
 
-"It's basically done, I just need to launch it." Nearly every founder who vibe-codes with Lovable, Bolt, or Cursor says this. Here's the trap: 🧠
+STAGE ONE: The build
+Sanne Bakker, a physiotherapist turned wellness entrepreneur in Zutphen, built HerstelPlan with Lovable: an AI tool that generates personalised recovery exercise schedules from a patient's injury type and progress notes.
 
-❌ Your own testing only exercises the path YOU control - the interface
-❌ Authentication that "works" in the demo may only exist in the frontend
-❌ A curious user can bypass your login screen entirely via the API
-❌ None of this shows up until real users - with real intentions - arrive
+STAGE TWO: The demo
+Twelve patients tried it with her. Each logged in, saw their own schedule and nothing else, exactly as designed. She considered it essentially finished.
 
-✅ Production readiness = re-drawing the trust boundary correctly
-✅ Secrets, auth, error handling, testing, observability - in that order
-✅ None of this means rebuilding what you've already built
-✅ It means hardening it against failure modes a demo never triggers
+STAGE THREE: The question
+A local physiotherapy practice wanted to adopt it. Its office manager asked a routine procurement question: "How is patient data secured, and who can access it?" Sanne didn't know. Her testing had never required her to look past the interface.
 
-At **LaunchStudio**, backed by Manifera's 11+ years hardening software for real-world conditions, we close exactly this gap - without touching your frontend. 🛡️
+STAGE FOUR: The audit
+She brought HerstelPlan to LaunchStudio. Authentication existed only in the frontend. A moderately technical person could call the API directly with a different patient ID and read patient records, bypassing the login screen entirely.
 
-Her result: proper server-side auth implemented before the follow-up call - she answered the security question with specifics and won the account. 🚀
+STAGE FIVE: The answer
+In 9 business days, for €2,100, LaunchStudio implemented server-side authentication and role-based access control, verified against the API, not the interface. On her follow-up call, Sanne answered the security question with specifics, and won the account.
 
-👉 Find out exactly what's between your prototype and production: https://launchstudio.eu/en/blog/what-vibe-coding-to-production-actually-means
+"I thought 'done' meant it worked when I clicked through it. I didn't know 'done' and 'production-ready' were different questions until someone asked me a question I couldn't answer." - Sanne Bakker
+
+Could you answer "who can access patient data?" with specifics today?
+
+https://launchstudio.eu/en/blog/what-vibe-coding-to-production-actually-means
 
 #VibeCoding #AINativeFounder #LaunchStudio #Manifera #ProductionReady #SaaS

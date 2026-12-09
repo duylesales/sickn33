@@ -1,21 +1,23 @@
-🚨 An offshore team took €4,500 in milestone payments, then went silent for weeks with the payment integration and database permissions completely broken - while his client threatened to cancel a €25,000 contract. 😳
+An offshore team that went silent vs a delivered build. A €25,000 client launch, before and after.
 
-€1,500 in 10 days sounds unbeatable. The messages slow down the moment the sprint hits a real architectural challenge. 🧠
+Kasper Oomen runs Oomen Digital, a boutique digital agency in Arnhem. He contracted an offshore team to build a custom logistics booking portal for an industrial equipment supplier.
 
-❌ To survive on €15-20/hour, a developer juggles 8-12 active projects at once - your obscure bug isn't the priority when 11 other clients are waiting too
-❌ Missing cultural/legal context builds wrong assumptions straight into the code - like a webhook expecting US card flows instead of iDEAL's redirect confirmation
-❌ Zero legal recourse if an anonymous offshore contractor leaks your source code or disappears with the deposit
-❌ Vague milestones ("backend complete") go unverified until 60-70% of the budget is already spent on an untested local build with hardcoded keys
+BEFORE ➜ AFTER
 
-✅ Dutch leadership under Netherlands jurisdiction - every contract, SLA, and IP assignment enforceable under EU law
-✅ Manifera's dedicated 11-year engineering center in Ho Chi Minh City, 120+ senior developers, 160+ enterprise systems shipped
-✅ Fixed-price, guaranteed delivery - if an edge case takes longer, LaunchStudio absorbs the cost, not you
-✅ Salaried teams with dedicated project allocations, not gig freelancers stretched across a dozen contracts
+6 weeks and €4,500 in milestone payments ➜ Emergency code triage within 24 hours, under a Dutch NDA
+An offshore team that stopped answering emails ➜ Transparent communication with LaunchStudio engineers
+Broken payment integration ➜ Verified Mollie and Stripe Connect webhooks replacing the broken logic
+Broken database permissions ➜ Production PostgreSQL RLS policies
+No deployment ➜ Deployed to European cloud infrastructure
+A client threatening to cancel a €25,000 contract ➜ A hardened, fully tested production build delivered to the client
+An agency reputation at risk ➜ The client relationship protected
 
-At **LaunchStudio**, combining European accountability with the engineering power backed by 11+ years of delivery through Manifera. 🔍
+Kasper contacted LaunchStudio with the contract on the line. Launch Ready Package, codebase salvage, payment completion and deployment: completed in 9 business days, €3,200.
 
-Kasper's rescue delivered a hardened, fully tested production build in 9 business days for €3,200 - saving the €25,000 client relationship. 🚀
+"I learned the hard way that saving €1,000 on an offshore freelancer almost cost me a €25,000 client relationship. LaunchStudio gave me Dutch legal accountability, transparent communication, and senior engineers who actually delivered on their word." - Kasper Oomen
 
-👉 Get a dependable, fixed-price launch plan backed by Dutch leadership: https://launchstudio.eu/en/blog/launchstudio-vs-offshore-teams-disappear
+If your subcontractor went silent mid-sprint, who would you call?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-offshore-teams-disappear
 
 #LaunchStudio #Manifera #OffshoreDevelopment #SoftwareOutsourcing #DutchTech #FixedPrice #AgencyPartner

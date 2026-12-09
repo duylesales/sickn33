@@ -1,20 +1,23 @@
-🚨 One user, a dozen Gmail alias accounts, months of free access to Jesse Broersen's full paid feature set - and his dashboard never once flagged it. It took a spreadsheet cross-referencing signups against paid conversions for him to notice the numbers didn't add up. 📉
+One user, a dozen email aliases, and a free trial that never ended.
 
-🧠 "One trial per email" isn't a security control - it's the cheapest identity signal that exists, and AI coding tools tie your trial to exactly that, by default.
+Jesse Broersen, a founder in Barneveld, built OfferteMaker with Lovable: quote-generation SaaS for small businesses. The trial was tied entirely to an email address. Sign up, get 14 days of full access. No other signal checked. For the vast majority of users, it worked exactly as designed.
 
-❌ Gmail plus-addressing (name+1@, name+2@) lets one person generate unlimited "unique" trial signups pointing at a single inbox
-❌ AI-generated signup flows don't normalize or reject that pattern because nobody asked the AI to think about it
-❌ Trial-abuse prevention isn't one check, it's a system - device fingerprint, IP pattern, payment fingerprint - and AI tools only build the countdown logic, not the detection layer around it
-❌ The damage is invisible: it looks like slowly eroding trial-to-paid conversion, not a single incident
+It also worked exactly as designed for one user who didn't want to pay.
 
-✅ Normalize email addresses to catch alias and dot-variation tricks
-✅ Layer in device fingerprinting at signup
-✅ Route flagged signups to a shortened trial instead of an outright block, so real customers never get turned away
+Using alias emails on a single Gmail inbox, that user created a dozen throwaway accounts over several months, each getting a fresh 14-day trial of the full paid feature set. Nothing linked the accounts: different email strings, no device or payment fingerprinting. On the dashboard, the pattern was invisible. Jesse only noticed when he reviewed signup volume against paid conversions and the numbers didn't reconcile.
 
-At **LaunchStudio**, hardening exactly this seam - fraud risk versus signup friction - is recurring work backed by Manifera's 120+ engineers. 🛡️
+LaunchStudio:
+- added email normalisation to catch Gmail's plus-addressing and dot-variation tricks,
+- added device fingerprinting at signup,
+- built a flagging system for accounts that share signals with a previous trial, without automatically blocking them, since a shared office network or family device isn't fraud,
+- gave flagged signups a shortened 3-day trial instead of the full 14.
 
-His result: OfferteMaker's repeat-trial pattern dropped to near zero within a month, and Jesse can now see exactly which signups get flagged and why. 🚀
+Genuine new customers feel no extra friction. Email normalisation, device fingerprinting and flagged-signup review flow: 7 business days, €1,150. The repeat-trial pattern dropped to near zero in the first month.
 
-👉 Not sure how exposed your trial flow is? Get a fast scope: https://launchstudio.eu/en/blog/free-trial-abuse-prevention-ai-saas
+"I built the trial to convert people, not to become a free tier for anyone patient enough to make a new email address. It took one spreadsheet to realize how long that had been going on." - Jesse Broersen
+
+How many of your trial signups are the same person?
+
+https://launchstudio.eu/en/blog/free-trial-abuse-prevention-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSFounder #TrialAbuse

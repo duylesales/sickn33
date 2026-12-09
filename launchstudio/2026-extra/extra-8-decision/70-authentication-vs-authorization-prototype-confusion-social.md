@@ -1,21 +1,23 @@
-🚨 A beta tester changed one number in the URL - the `survey_id` - and suddenly saw a different company's entire employee engagement results. Login worked perfectly. Nothing else did. 😳
+Myths about "login works, so we're secure".
 
-Authentication answers "who are you?" Authorization answers "what are you allowed to see?" AI tools nail the first and routinely skip the second. 🧠
+Niels Achterberg, a former HR consultant in Nijmegen, built TeamPulse with Lovable: an employee engagement survey tool for small Dutch companies.
 
-❌ Lovable and Bolt build working login flows because they're a well-defined, prompt-able UI feature
-❌ Authorization is a cross-cutting concern touching every query - not a single feature, so it's easy for an AI tool to miss entirely
-❌ The typical AI-generated pattern: check if the user is logged in, then return whatever the endpoint returns - no ownership check at all
-❌ This is IDOR (Insecure Direct Object Reference) - a permanent OWASP Top 10 entry, and it showed up in the majority of AI-generated apps LaunchStudio has audited
+MYTH: Solid authentication means users only see their own data.
+FACT: TeamPulse had solid authentication: company-specific credentials, JWT tokens, a personalised dashboard. Then a beta tester from one company changed the survey_id parameter in the URL and saw another company's survey results. Authentication worked. Authorisation didn't.
 
-✅ Row-Level Security policies on every table - the database itself won't return data the user isn't authorized to see, even if the app code forgets to check
-✅ API middleware verifying company/user association before any data request is processed
-✅ Company-scoped API keys making cross-account access structurally impossible, not just filtered
-✅ Fixed in 4 business days, touching zero frontend code - the Lovable-built UI stayed exactly as it was
+MYTH: If the frontend only shows your company's data, the data is safe.
+FACT: The frontend did show only the user's own company. But the API returned every survey, every response and every aggregated result across all companies when asked directly. One call with a different survey ID returned complete, identifiable employee engagement data for a company the requester had no relationship with.
 
-At **LaunchStudio**, backed by Manifera engineers who audit for IDOR in every engagement, authentication answers "who" and authorization finally answers "what." 🔍
+MYTH: Testing login thoroughly covers it.
+FACT: Niels tested login thoroughly. He never tested whether User A could see User B's data by changing a URL parameter.
 
-His result: passed his first enterprise prospect's security review with zero authorization findings. 🚀
+MYTH: Fixing it means reworking the app.
+FACT: LaunchStudio implemented three layers: Supabase RLS policies on surveys, responses and results, filtered by company membership; API middleware verifying the requester's company before any data request; and a company-scoped API key system making cross-company access structurally impossible, not merely filtered. Launch Ready Package: live in 4 business days, €1,400, zero frontend code touched. TeamPulse then passed its first enterprise prospect's security review with zero authorisation findings.
 
-👉 Send your prototype and ask us to check the authorization layer: https://launchstudio.eu/en/blog/authentication-vs-authorization-prototype-confusion
+"I tested login thoroughly. I never tested whether User A could see User B's data by changing a URL parameter. That one test would have found the gap - but I didn't know to run it." - Niels Achterberg
+
+Have you tried changing an ID in your own app's URL?
+
+https://launchstudio.eu/en/blog/authentication-vs-authorization-prototype-confusion
 
 #LaunchStudio #Manifera #IDOR #RLS #VibeCoding #MVPSecurity #SupabaseSecurity

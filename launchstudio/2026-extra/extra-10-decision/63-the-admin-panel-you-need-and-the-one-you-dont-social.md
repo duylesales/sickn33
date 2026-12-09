@@ -1,21 +1,30 @@
-🚨 Joost fixed a customer's plan with a quick database update. The condition limiting it to one account never made it into the query. Every account got the same plan, and recovery took eleven hours. 😳
+Four seconds to run, eleven hours to undo (dramatized, real facts)
 
-Founders either skip internal tools entirely or build a full admin system nobody needed yet. Here's the middle ground: 🧠
+CUSTOMER: My upgrade didn't apply. Can you fix my plan?
+JOOST: Sure. I'll do it in the database console.
+(He writes an update. Runs it. It completes.)
+JOOST: ...Where's the condition limiting it to one account?
+JOOST: (quietly) Every account in the system now has the same plan.
 
-❌ Running support through the database console leaves no record of who changed what, or why, when a customer disputes it three weeks later
-❌ One omitted WHERE clause updated every account in the system instead of one
-❌ A route hidden from the navigation is not access control - if the endpoint doesn't check the role, anyone who finds the URL can reach it
-❌ Two customers got billed incorrectly during the eleven-hour recovery and had to be refunded and apologised to
+Joost Nieuwenhuis runs Wachtlijst, a waiting-list tool for veterinary practices, built in Cursor and launched without internal tooling. Eight weeks in, support was still done straight in the database.
 
-✅ Build the six operations support actually needs: find a customer, extend a trial, reset access, change a plan, resend an email, view account state
-✅ Route every admin action through the product's own logic, not a raw table write
-✅ Log every action - who, what account, when, and why
-✅ Restrict direct database access to genuine emergencies, requiring a fresh backup first
+JOOST: There's a backup from six hours ago.
+JOOST: Restoring it wipes a morning of customer work. No.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build internal tooling with server-enforced roles and full audit logging before it becomes the incident. 🛠️
+(Eleven hours later: each account's correct plan rebuilt from payment provider records, checked against invoices, corrected one at a time. Two customers billed wrongly in the meantime, refunded, apologised to.)
 
-His result: a minimal admin panel covering the six standard operations, with database access restricted to a written emergency procedure - no repeat incidents since. 🚀
+The fix afterwards:
+- a minimal admin panel for the six standard operations, every action routed through the product's own logic,
+- full audit logging,
+- a support role limited to read access plus password resets,
+- direct database access only for genuine emergencies, under a written procedure that requires a fresh backup first.
 
-👉 Find out which six operations you actually need first: https://launchstudio.eu/en/blog/the-admin-panel-you-need-and-the-one-you-dont
+Admin panel and access controls: 4 business days.
+
+"It took four seconds to run and eleven hours to undo. I had been telling myself for two months that building the admin panel could wait." - Joost Nieuwenhuis
+
+Are you still doing customer support straight in the database console?
+
+https://launchstudio.eu/en/blog/the-admin-panel-you-need-and-the-one-you-dont
 
 #SaaS #AdminTools #IndieHacker #FounderLife #LaunchStudio #Manifera

@@ -1,20 +1,25 @@
-⚠️ Marije Terpstra built "ZorgAgenda," a healthcare scheduling app, using Lovable. The interface was so clean and intuitive that a pilot clinic assumed the whole product matched. Then someone ran a testing tool against the API just to check its behavior under load - and the API went offline for an entire afternoon, taking scheduling down during clinic hours.
+The afternoon the API went dark (dramatized, real facts)
 
-A beautiful interface tells you nothing about what's protecting the backend behind it. 🧠
+PILOT CLINIC, FIRST MEETING: The design is lovely. Very clean, very intuitive.
+MARIJE: Thank you.
 
-❌ No rate limiting meant no ceiling on how many requests one source could send
-❌ No request validation meant malformed payloads reached the application logic unchecked
-❌ Nobody asked pointed questions about the backend - the frontend had already answered that, incorrectly
-❌ The frontend kept rendering fine right up until the backend actually went down
+(Nobody asks about the backend. The frontend has already answered the question for them, incorrectly.)
 
-✅ Implement rate limiting on every API endpoint
-✅ Add request validation to reject malformed or oversized payloads before they reach app logic
-✅ Load-test against realistic worst-case scenarios before real users find the ceiling
+PILOT CLINIC, LATER, DURING EVALUATION: Let's run our testing tool against the API, just to see how it behaves under load.
 
-At **LaunchStudio**, Manifera's Ho Chi Minh City-based engineers bring the same production-hardening discipline to AI-generated backends applied across 160+ delivered projects for clients like Vodafone and TNO. 🛡️
+(The tool's default settings send far more requests than the backend can handle. Nothing throttles or rejects them. The API goes offline for an entire afternoon, taking scheduling down during clinic hours.)
 
-Her result: ZorgAgenda's backend now handles simulated load spikes several times larger than the original incident, without interrupting the scheduling interface clinics rely on. 🚀
+MARIJE, TO LAUNCHSTUDIO: They weren't attacking us. They were just testing.
+ENGINEER: Which is the problem. The backend has no rate limiting and no meaningful request validation. Anyone, curious or not, can do the same.
+MARIJE: What do we do?
+ENGINEER: Rate limiting on every API endpoint. Request validation that rejects malformed or oversized payloads before they reach application logic. Then we load-test against a simulated version of the exact scenario that took you down.
 
-👉 Curious what's actually protecting your backend? See what a readiness review covers: https://launchstudio.eu/en/blog/polished-ai-frontend-unprotected-backend
+Marije Terpstra, a founder in Medemblik, built ZorgAgenda with Lovable: a healthcare scheduling app evaluated by a pilot clinic for a small rollout. Rate limiting, request validation and load testing: 4 business days, €1,050. ZorgAgenda's backend now handles simulated load spikes several times larger than the original incident, without interrupting the scheduling interface clinics rely on.
+
+"The clinic complimented the design in our first meeting and I took that as a sign everything was solid. I didn't realize how separate those two things actually were." - Marije Terpstra
+
+How would your backend hold up if a prospect load-tested it tomorrow?
+
+https://launchstudio.eu/en/blog/polished-ai-frontend-unprotected-backend
 
 #AINativeFounder #LaunchStudio #Manifera #BackendSecurity #RateLimiting

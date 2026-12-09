@@ -1,20 +1,25 @@
-🚨 Hannelore De Smet built BookaBarber, a booking platform for independent barbers, using Bolt. It worked flawlessly through weeks of solo testing and a soft launch with a handful of friendly barbers. Then she sent a launch email to her waitlist - and two customers booked the exact same 10 AM Saturday slot with the same barber within seconds of each other. Both got confirmation emails. 😅
+CASE FILE: Two confirmations, one chair
 
-A solo demo never creates the one condition that breaks a no-code app: two people doing the same thing at once. 🧠
+SUBJECT: BookaBarber, built by Hannelore De Smet, a founder in Hasselt, with Bolt. A booking platform where independent barbers manage their own appointment calendars. Flawless through weeks of solo testing and a soft launch with a handful of friendly barbers, trying it one at a time.
 
-❌ There was no logic anywhere in the app to lock a time slot while a booking was being processed
-❌ It wasn't a rare fluke - it was a structural gap any burst of simultaneous traffic would trigger again
-❌ The issue was invisible through every round of testing, because testing alone never creates a real race condition
-❌ It surfaced at the worst possible moment: the exact traffic spike a launch email is supposed to create
+INCIDENT: Hannelore sent a launch email to her waitlist and traffic arrived all at once. Two customers booked the same 10 AM Saturday slot with the same barber, seconds apart. Both received confirmation emails.
 
-✅ Add proper slot-locking logic at the database level, reserved the instant a booking begins
-✅ Release the lock automatically if the booking isn't completed
-✅ Add a waitlist fallback for slots that fill during that brief locking window
+EVIDENCE:
+- No logic anywhere in the app to lock a time slot while a booking was being processed.
+- Not a rare fluke: a structural gap that any burst of simultaneous traffic would trigger again.
+- Never visible in testing, because one person testing alone never clicks at the same second as someone else.
 
-At **LaunchStudio**, we test AI-built no-code apps for exactly this edge - concurrency, failed external calls, unexpected input - the boundary a demo was never asked to include, backed by Manifera's 11+ years in production engineering. 🛡️
+ACTION: Hannelore brought BookaBarber to LaunchStudio before her next promotional push.
 
-Hannelore's result: proper slot-locking and a waitlist fallback live before her next promotional push, with the booking calendar's interface untouched. 🚀
+REMEDY (6 business days, €1,600):
+- Slot-locking at the database level: a slot is reserved the instant a booking begins, and released only if the booking isn't completed.
+- A waitlist fallback for slots that fill during the brief locking window.
+- The booking calendar's interface left exactly as it was.
 
-👉 Planning a launch email or press push for your no-code AI app? Test for this first: https://launchstudio.eu/en/blog/what-a-no-code-ai-tool-cant-do
+STATEMENT: "It worked every single time I tested it myself. I never once thought to test what happens when two people click at the same second, because why would I, testing alone?" - Hannelore De Smet
+
+What happens in your app when two people click at the same second?
+
+https://launchstudio.eu/en/blog/what-a-no-code-ai-tool-cant-do
 
 #AINativeFounder #LaunchStudio #Manifera #NoCodeAI #ConcurrencyBugs

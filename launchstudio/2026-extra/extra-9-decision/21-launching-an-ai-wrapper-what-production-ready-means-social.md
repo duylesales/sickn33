@@ -1,21 +1,28 @@
-🚨 One power user, one Sunday, €1,840 in model bills - on a €29/month plan with no ceiling. No hack, no bug. Just a customer pasting a folder of PDFs, repeatedly. 😳
+An AI wrapper losing money on its best customers, stage by stage.
 
-An AI wrapper's unit economics aren't a spreadsheet row, they're a product feature - most founders learn that expensively: 🧠
+STAGE 1: The product
+Sander Vermeulen, a founder in Utrecht, built ClauseCheck with Cursor over a long autumn: a contract-review tool for Dutch SME law firms. Firms upload agreements, ClauseCheck flags unusual terms. At €89 per seat per month, early feedback was excellent.
 
-❌ Plan tiers designed around a feeling, not a token count per action
-❌ The API key sits inside the client bundle, readable in any browser
-❌ Whole documents stuffed into every prompt instead of chunked or routed
-❌ No spend ceiling, so your worst Sunday costs whatever a customer decides
+STAGE 2: The bookkeeping
+Three months in, gross margin was negative on the four largest accounts. Sander couldn't say why: every model call went through one function, with no attribution and no ceiling.
 
-✅ Count tokens per action, multiply by what a heavy user does monthly
-✅ Move every model call behind a server-side proxy that holds the key
-✅ Route the cheap 80% of requests to a smaller model, save the rest
-✅ Set a hard daily spend cap with an alert at 60% - two hours, done
+STAGE 3: The audit
+Four findings in two days:
+- the API key was reachable in the client bundle,
+- every contract was sent whole, so a 60-page agreement cost forty times a 2-page one for a marginally better answer,
+- no per-firm quotas, so one paralegal batch-processing an archive could saturate the rate limit for every other customer,
+- uploaded documents flowed unfiltered into a prompt allowed to call an internal search tool, a clean prompt-injection path into other firms' data.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we add the metering layer - quotas, spend caps, cost attribution - that turns a wrapper into a margin business. 💰
+STAGE 4: The fix
+A server-side proxy with per-firm quotas, chunked retrieval instead of whole-document prompts, a tool-permission check against the requesting user, and cost attribution written to every request row. Fixed price €4,400, live in nine business days.
 
-His result: cost per contract review fell about 70%, and four unprofitable accounts became the four most profitable. 🚀
+STAGE 5: The new shape of the business
+Cost per contract review fell by about 70% through chunking and model routing. The four unprofitable accounts became the four most profitable, and a usage meter turned overage into a second revenue line instead of a silent loss.
 
-👉 Run your token math with the price calculator: https://launchstudio.eu/en/blog/launching-an-ai-wrapper-what-production-ready-means
+"I thought I was running a software company with a good margin. I was actually running a reselling operation with no meter on the pump. The fix took nine days and changed the shape of the business." - Sander Vermeulen
+
+Do you know what each customer costs you in model calls?
+
+https://launchstudio.eu/en/blog/launching-an-ai-wrapper-what-production-ready-means
 
 #SaaS #AIWrapper #LaunchStudio #Manifera #ProductionReady #StartupGrowth

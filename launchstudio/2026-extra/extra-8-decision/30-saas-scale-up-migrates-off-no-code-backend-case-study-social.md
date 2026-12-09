@@ -1,21 +1,23 @@
-🚨 The no-code backend that was perfect at 10 customers became a real liability at 200 - and a prospective retail chain's technical evaluator noticed before he did. 😳
+Myths about migrating off a no-code backend.
 
-He'd delayed this for months, convinced fixing it meant rebuilding everything and freezing growth. Here's what actually happened: 🧠
+Lars Wieringa, a founder in Hoorn, built StockSync, an inventory management SaaS for small e-commerce retailers, on a no-code backend platform. Over eighteen months he grew it from ten pilot customers to just over two hundred paying accounts. The backend that made launch fast became recurring pain: dashboard load times crept up as data grew, and a prospective larger retail chain's technical evaluator flagged concerns about how StockSync isolated data between customer accounts on the platform.
 
-❌ Platform defaults tuned for low volume start throttling real usage at scale
-❌ Data isolation that was fine for early trusted users looks thin to bigger buyers
-❌ Waiting for a forcing event means migrating under crisis pressure instead
-❌ Every new customer onboarded makes the eventual migration bigger and riskier
+MYTH: Migrating the backend means rebuilding the product from the ground up.
+FACT: LaunchStudio confirmed StockSync's frontend and core inventory logic didn't need to change at all. The migration could target only the data layer.
 
-✅ A scoped migration targets the data layer, not the whole product
-✅ Frontend and core logic customers already use stays untouched
-✅ Parallel environment tested against real data before any cutover
-✅ Most customers never notice it happened at all
+MYTH: You have to pause growth to migrate.
+FACT: Lars had delayed for months for exactly that reason. The migration ran through a parallel environment, tested against real data before any customer traffic moved, while he kept closing accounts.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering across clients like Vodafone and TNO, we migrate growing SaaS products off constrained backends without pausing growth. 🛡️
+MYTH: A migration means long downtime.
+FACT: It completed with a single planned cutover window under two hours.
 
-His result: single planned cutover under two hours, faster dashboards immediately, data isolation approved on the next review. 🚀
+MYTH: The payoff is only theoretical.
+FACT: The data layer moved to infrastructure with proper multi-tenant isolation and query performance built for StockSync's current scale. Dashboard load times improved immediately, and the retail chain's evaluator approved StockSync's data isolation on the next review cycle. Relaunch & Scale Package, data layer migration and multi-tenant isolation: completed in 10 business days, €4,200.
 
-👉 Tell us where your current backend is starting to strain: https://launchstudio.eu/en/blog/saas-scale-up-migrates-off-no-code-backend-case-study
+"I put this off for months because I thought it meant rebuilding everything and freezing growth to do it. It turned out to be two weeks of work I never should have delayed as long as I did." - Lars Wieringa
+
+What's the migration you keep delaying because you assume it means a rebuild?
+
+https://launchstudio.eu/en/blog/saas-scale-up-migrates-off-no-code-backend-case-study
 
 #SaaSScaleUp #TechnicalDebt #LaunchStudio #Manifera #BackendMigration #SaaS

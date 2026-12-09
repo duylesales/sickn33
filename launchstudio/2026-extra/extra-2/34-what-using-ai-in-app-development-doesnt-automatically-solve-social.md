@@ -1,20 +1,25 @@
-🚨 A member logged in through what looked like a legitimate club login link from a teammate. After logging in successfully, she landed on an unfamiliar page asking her to "re-verify" her payment details. The login itself was completely real the entire time - that's exactly what made it convincing. 🎣
+CASE FILE: A real login, used as a launchpad for phishing
 
-Using AI in app development built a genuinely convenient "redirect back to where you were" feature. Nobody specifically considered what happens if that destination isn't trustworthy. 🧠
+SUBJECT: ClubHub, an AI-assisted sports club management tool built by Amber Willems, a former club secretary in Amstelveen, with Bolt. Used by several local amateur clubs to manage memberships, schedules and payments.
 
-❌ If the redirect destination comes straight from a URL parameter without restriction, a malicious link can be crafted around your real login page
-❌ After genuine login, it redirects the unsuspecting user to a completely different, attacker-controlled site - benefiting from the credibility of your real flow
-❌ Testing your own login-and-redirect flow means following links you created, which always point to legitimate destinations
-❌ The damage isn't primarily technical - it's weaponizing the trust your users already have in your login page and brand
+INCIDENT: A member received what looked like a legitimate ClubHub login link from a teammate. After logging in successfully, she landed on an unfamiliar page asking her to "re-verify" her payment details.
 
-✅ Restrict redirect destinations to a specific, known allow-list of internal pages
-✅ Reject or ignore any redirect parameter pointing outside your own domain, regardless of how the request was crafted
-✅ This applies beyond post-login redirects too - logout flows, external link handlers, any "continue to" feature taking a URL parameter
+EVIDENCE:
+- The login itself was completely real. Nothing in ClubHub's login flow had been compromised.
+- The post-login redirect accepted any destination URL passed as a parameter.
+- No restriction to ClubHub's own domain.
+- The genuine login added credibility to an otherwise suspicious request.
 
-At **LaunchStudio**, we check for exactly this kind of open redirect vulnerability as part of our authentication security review. Backed by Manifera's 11+ years securing login and session-handling flows. 🛡️
+REMEDY (LaunchStudio, open redirect remediation and allow-list implementation, 4 business days, €1,300):
+- Redirect destinations restricted to a verified allow-list of ClubHub's own internal pages.
+- Support for Amber in notifying affected clubs about the specific phishing attempt.
 
-Her result: redirect destinations restricted to a verified allow-list, closing the open redirect entirely and notifying affected members. 🚀
+VERDICT: Open redirect closed entirely.
 
-👉 Send your prototype link - free advice, no obligation: https://launchstudio.eu/en/blog/what-using-ai-in-app-development-doesnt-automatically-solve
+STATEMENT: "The login itself was completely real and legitimate the whole time, which is exactly what made the attempt afterward so convincing. Nothing about our actual login flow had been compromised - it was just being used as a launchpad." - Amber Willems
+
+Where can your login page send users after they sign in?
+
+https://launchstudio.eu/en/blog/what-using-ai-in-app-development-doesnt-automatically-solve
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #Phishing

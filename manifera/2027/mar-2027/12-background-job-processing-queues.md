@@ -15,7 +15,7 @@ target_persona: "Software Architect / Lead Developer"
   "description": "A practical guide to background job processing in business applications: what belongs in the background, queue-based load levelling and competing consumers, choosing job frameworks and brokers, job design and idempotency, retries with backoff and dead-letter queues, scheduling recurring jobs, priorities and fairness in multi-tenant systems, long-running and batch jobs, transactional consistency with the outbox pattern, observability, scaling, operations, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-10",
+  "datePublished": "2027-03-06",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/background-job-processing-queues"},
   "about": [{"@type": "Thing", "name": "Background jobs"}, {"@type": "Thing", "name": "Message queues"}],

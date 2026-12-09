@@ -1,21 +1,22 @@
-📋 "It's on the list." Eleven weeks. Same answer every check-in. Meanwhile his warehouse team was still running the manual spreadsheet the new tool was supposed to replace. 😤
+Waiting on an overloaded IT queue vs a parallel, fixed-scope track. ShiftDesk, before and after.
 
-"Just hand it to IT" sounds responsible. Here's what actually happens: 🧠
+Reinier Oldenkamp, an operations lead turned internal product owner at a mid-sized logistics company in Eindhoven, built ShiftDesk with Bolt as a side project: an AI-assisted warehouse shift-coverage scheduler, meant to replace a spreadsheet process costing the operations team hours every week. The internal pilot went well, and leadership approved a wider rollout, pending IT's sign-off on data handling and access control.
 
-❌ Your prototype queues behind an ERP migration and three security patches
-❌ "Matters" and "matters more than everything already committed" are different bars
-❌ Internal teams aren't under-skilled - they're under-capacity
-❌ Momentum decays while stakeholders keep asking why nothing's live yet
+BEFORE ➜ AFTER
 
-✅ A fixed-scope outside engagement doesn't compete for the same capacity
-✅ It runs in parallel, with IT informed and scope agreed upfront
-✅ A documented, monitored handoff - not shadow IT, the opposite of it
-✅ Internal priorities stay exactly as prioritized; nothing gets bumped
+IT mid-migration on an unrelated ERP project, short-staffed after a departure ➜ A parallel engagement, with IT informed and given the defined scope in advance
+"As soon as capacity allows" ➜ Authentication and shift-data access control hardened in just over two weeks
+Eleven weeks with no review scheduled ➜ A documented, monitored system handed to IT to inherit
+The operations team still running the manual spreadsheet ➜ ShiftDesk rolled out company-wide, with IT's sign-off intact
+Warehouse leads' enthusiasm visibly cooling ➜ Their confidence restored
+An open request competing with a full quarter ➜ No internal engineering hours pulled from the ERP migration
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we run alongside internal IT - not instead of it. 🤝
+Nothing happened outside IT's visibility. Launch & Grow Package, authentication and shift-data access control: live in 14 business days, €3,400.
 
-His result: company-wide rollout live in 2 weeks, zero internal engineering hours pulled from the migration already on fire. 🚀
+"IT wasn't wrong to deprioritize us - they had a migration on fire. But 'correctly deprioritized' still meant my team kept doing the manual process for three months. Running a parallel track was the only thing that actually moved it." - Reinier Oldenkamp
 
-👉 Get a scope your IT team can review before anything starts: https://launchstudio.eu/en/blog/launchstudio-vs-overloaded-internal-it-department
+Is your internal tool stuck behind a queue that's right to deprioritise it?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-overloaded-internal-it-department
 
 #SaaSFounder #InternalIT #EngineeringBacklog #LaunchStudio #Manifera #ScaleUp

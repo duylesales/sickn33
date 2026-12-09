@@ -1,20 +1,25 @@
-🚨 A month after launch, a developer friend did a quick scan out of habit and found a cloud storage service account key sitting in an early commit - fully exposed, in a public repo, the entire time. 🔑
+Week two of a weekend-built app (dramatized, real facts)
 
-Week one is the fun part. Week two is quieter, less visible, and where most of the actual risk in a weekend build tends to live. 🧠
+NOA: I built TrouwPlan with Bolt in one weekend. It's an AI-assisted wedding planning tool. Small local launch coming up.
+FRIEND: Nice. Is the code on GitHub?
+NOA: Yes, I published it a month ago. Public, I think. I didn't think much about it.
+FRIEND: Mind if I take a quick look? Habit.
+NOA: Go ahead.
+FRIEND: There's a cloud storage service account key in one of your early commits.
+NOA: Visible to anyone?
+FRIEND: The whole month.
 
-❌ Fast iteration means copying code between files, committing frequently without scrutiny, pasting a key "temporarily" to get something working
-❌ A surprising number of founder-built projects sit in a public repo by default - either nobody thought to change it, or didn't know the setting existed
-❌ If a key was ever committed to a public repo, even briefly, assume it was already seen - automated scanners work in minutes, not weeks
-❌ The same convenient shortcut that caused the first exposure is just as available during every future feature you add
+LaunchStudio's review confirmed it: the key had broad storage access and had never been rotated since the initial commit. The fix:
+- the exposed key rotated immediately,
+- all remaining secrets moved to proper environment configuration,
+- the repository set to private.
 
-✅ Search your repository history for anything resembling an API key - five minutes, outsized value
-✅ Confirm your repository's visibility setting
-✅ Rotate anything ever exposed, then move remaining secrets into proper environment configuration - a permanent habit, not a one-time fix
+No changes to TrouwPlan's actual features. Noa Bergsma, a former wedding coordinator in Middelburg, got the secrets audit, key rotation and repository hardening in 4 business days, for €1,200.
 
-At **LaunchStudio**, this secrets and repository audit is a standard first step in our Launch Ready package. Backed by Manifera's 11+ years of production engineering experience. 🛡️
+"A month of that key just sitting there in a public repo, and I found out purely because a friend happened to look. That's not a system I want to rely on going forward." - Noa Bergsma
 
-Her result: exposed key rotated immediately, secrets migrated, repository set to private - zero changes to actual features. 🚀
+When did you last check your repository's history for secrets?
 
-👉 Let's get moving - prototype to production in weeks, not months: https://launchstudio.eu/en/blog/you-can-build-an-app-with-ai-in-a-weekend-heres-week-two
+https://launchstudio.eu/en/blog/you-can-build-an-app-with-ai-in-a-weekend-heres-week-two
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #VibeCoding

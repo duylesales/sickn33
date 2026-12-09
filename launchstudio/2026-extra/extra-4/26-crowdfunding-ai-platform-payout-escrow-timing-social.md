@@ -1,20 +1,32 @@
-🚨 A campaign creator on Tobias Kramer's platform cancelled a project just three days after hitting its funding goal - well within the platform's own 7-day refund window. Tobias went to process refunds and found the payout had already gone out automatically the moment the goal was hit. Nothing left to return. He covered the refunds out of pocket. 😳
+SteunProject's payout gap, in numbers.
 
-A payment processor moves money when told to. The decision of *when* to tell it is entirely your own logic - and that's exactly where this gap lives. 🧠
+Several successful campaigns
+Tobias Kramer built SteunProject with Lovable: a local crowdfunding platform for community initiatives in and around Zaandam. Money in, goal reached, payout to the creator, happy backers.
 
-❌ AI-generated code collapsed the payout flow into "campaign reaches goal, release funds" - satisfying the happy path, missing the cancellation case entirely
-❌ No explicit state machine tracking held funds, open refund window, closed refund window, and payout eligibility
-❌ A generic security scan for SQL injection or exposed keys would pass this platform while it's still financially broken
-❌ Nothing was hacked, no credentials leaked - it's a business-logic gap in the ordering of financial state transitions
+A 7-day refund window
+Published by the platform itself.
 
-✅ Gate payout release on the refund window being fully closed, not on the funding goal being met
-✅ Add an explicit "eligible for payout" state, driven by automated jobs, with a hard block on early manual release
-✅ Make the refund path check that funds are still held in escrow before it can execute, guaranteeing a pool to refund from
+Three days
+After reaching its funding goal, one campaign creator cancelled the project. Well within the window.
 
-At **LaunchStudio**, we treat payment state machines as a first-class audit item on any platform that moves money - not a checklist afterthought. Backed by Manifera's fintech and marketplace engineering out of our Singapore hub. 🛡️
+Zero left to refund
+The payout had already gone to the creator automatically the moment the goal was hit. Nothing remained in the platform account to return to backers.
 
-Tobias's result: SteunProject's payout flow now guarantees funds stay available through the entire refund window, and he no longer carries personal financial exposure if a campaign cancels post-funding. 🚀
+Out of pocket
+Tobias covered the refunds personally while trying to recover the funds from a creator who wasn't responding.
 
-👉 Indie hacker running money through your own platform? Get a free escrow-logic review: https://launchstudio.eu/en/blog/crowdfunding-ai-platform-payout-escrow-timing
+One state machine
+LaunchStudio rebuilt the payout logic: funds stay "held" through the full refund window, whether or not the goal is reached. An automated job moves eligible campaigns to "payout released" only once the window has closed with no active refund requests. Manual override of that transition removed entirely.
+
+8 business days, €1,600
+Escrow state machine redesign, automated payout gating and refund-path testing.
+
+Funds now stay available for the entire refund window on every campaign, and Tobias no longer carries personal financial exposure if a funded campaign is cancelled.
+
+"I built a platform to move money and never stopped to ask what state that money was actually in at every moment. LaunchStudio treated it like the financial system it actually is, not just another feature to ship." - Tobias Kramer
+
+At every moment, do you know what state the money in your platform is in?
+
+https://launchstudio.eu/en/blog/crowdfunding-ai-platform-payout-escrow-timing
 
 #AINativeFounder #LaunchStudio #Manifera #Fintech #IndieHacker

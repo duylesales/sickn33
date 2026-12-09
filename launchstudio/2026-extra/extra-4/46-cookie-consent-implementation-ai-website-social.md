@@ -1,19 +1,22 @@
-🚨 A visitor to Vera's site - who happened to know privacy tooling - checked the network tab and found Google Analytics firing before any cookie choice had even been made. Clicking "reject" changed the banner's look. It changed nothing else. 🍪
+A visitor who knew privacy tooling opened the network tab on a design studio's website. Analytics was already running.
 
-🧠 A cookie banner that looks compliant and a site that actually is compliant are two completely different claims - and only one of them shows up in a network tab.
+No consent choice had been made yet. Google Analytics fired on every page load anyway.
 
-❌ v0 built exactly what was asked: an Accept button, a Reject button, a banner that disappears on click - nothing connecting it to the tracking scripts already running on the page
-❌ Analytics loaded unconditionally on every page load, before any consent choice was made
-❌ Clicking "reject" updated the banner's visual state but had zero effect on the actual script tags already injected into the page
+The site belonged to StudioLicht, a design studio. Vera Willemse, a founder in Terneuzen, built the marketing website with v0. It had a cookie consent banner that met every visual expectation: clear language, an accept button, a reject button, a link to the privacy policy. By any normal eyeball check, it looked compliant.
 
-✅ Hold back non-essential scripts entirely until explicit consent is granted - gate the script tags themselves, not just the banner
-✅ Wire the reject action to actually prevent scripts from ever loading, not just hide the UI
-✅ Persist consent state correctly across visits so returning visitors aren't re-tracked
+The visitor kept testing. Clicking "reject" changed the banner's appearance and nothing else. Analytics kept tracking every visitor who explicitly opted out, exactly like those who opted in. The reject button was purely cosmetic.
 
-At **LaunchStudio**, we check cookie consent at the network level, not just the visual level - the same rigor we apply for enterprise clients like TNO and CFLW. 🛡️
+LaunchStudio restructured how the site loads scripts:
+- analytics and any other non-essential scripts are held back completely until explicit consent is given,
+- the reject action actually stops those scripts from loading, instead of just hiding the banner,
+- consent state persists correctly across page visits, so returning visitors who rejected once aren't tracked again.
 
-Her result: StudioLicht's site now matches, at the network level, exactly what its banner promises. 🚀
+Script-gating implementation, consent state persistence and network-level verification: 3 business days, €500. StudioLicht's site now does, at the network level, exactly what its banner promises.
 
-👉 Checked your own site's network requests against what your banner claims lately? See how we review it: https://launchstudio.eu/en/blog/cookie-consent-implementation-ai-website
+"I genuinely thought a cookie banner was a cookie banner - I had no idea 'reject' could be purely cosmetic. It's such a quiet way to be non-compliant without knowing it." - Vera Willemse
+
+Have you checked what your site does when a visitor clicks "reject"?
+
+https://launchstudio.eu/en/blog/cookie-consent-implementation-ai-website
 
 #AINativeFounder #LaunchStudio #Manifera #GDPR #CookieConsent

@@ -1,20 +1,20 @@
-🚨 Two vans pulled up to the same address within twenty minutes of each other - both technicians convinced they'd been assigned the job. Jorrit Hagen's MonteurPlanner, built with Cursor, had let an office admin reschedule a job over the phone without ever writing that change back to the technician's availability calendar. The slot still showed open. 😳
+Picture an HVAC technician arriving at a customer's door, only to see a second company van pull up twenty minutes later.
 
-Every field service scheduling tool eventually gets tested by this exact scenario - and most fail it, because the calendar was built as a display, not a single source of truth. 🧠
+Neither technician knew the other was coming. That happened with MonteurPlanner, a scheduling tool for HVAC technicians built with Cursor by Jorrit Hagen, a founder in Enschede. The core booking flow worked well: customers requested service windows, the system assigned available technicians, and everyone got calendar confirmations automatically.
 
-❌ Cursor generated conflict detection for the obvious case - two jobs booked through the same flow - but not for a manual reschedule made outside it
-❌ Most AI-generated scheduling apps write assignments to the jobs table and availability to a separate, loosely connected process
-❌ A reschedule via a side channel - an admin edit, a phone override - often updates the job but never fires the availability write-back
-❌ The next automated dispatch fills that same "open" slot with a second technician, and nobody knows until both vans show up
+Here's what happened behind the scenes. An office admin had rescheduled a job by phone, moving it to a different slot for an urgent customer. The job record updated correctly. But the change never wrote back to the technician availability calendar the AI tool had generated. The old slot still showed as open, so the system automatically dispatched a second technician to the same address for what it thought was an unrelated job.
 
-✅ Route every path that touches a technician's schedule - automated booking, admin drag-and-drop, phone overrides - through one single availability function
-✅ Add a locking check that blocks any second assignment to an already-committed slot, regardless of which interface triggered it
-✅ Fire an immediate admin-facing conflict alert instead of silently allowing the double-booking
+LaunchStudio restructured the scheduling logic:
+- every path that touches a technician's calendar (automated booking, admin drag-and-drop, manual phone overrides) now writes through one availability function instead of three loosely connected ones,
+- a locking check blocks any second assignment to an already-committed slot, whichever interface triggers it,
+- an admin-facing conflict alert fires immediately instead of silently allowing a double-booking.
 
-At **LaunchStudio**, this is a textbook example of what our CEO Herre Roelevink calls the real challenge today - not the idea, but the concurrency architecture underneath it. Backed by Manifera's 120+ engineers. 🛡️
+There hasn't been a single double-dispatch since, across a technician team that has grown from four to nine. Scheduling architecture rebuild, unified availability logic and conflict locking: 9 business days, €1,650.
 
-His result: MonteurPlanner has run without a single double-dispatch incident since, across a technician team that's grown from four to nine. 🚀
+"I assumed the calendar was the source of truth. It turned out to be more like three different opinions about the truth that happened to agree most of the time." - Jorrit Hagen
 
-👉 Got a manual-override path in your scheduling tool? Get a scoped review before it finds your busiest technician: https://launchstudio.eu/en/blog/field-service-ai-scheduling-app-double-dispatch
+How many different paths in your app can change the same calendar?
+
+https://launchstudio.eu/en/blog/field-service-ai-scheduling-app-double-dispatch
 
 #AINativeFounder #LaunchStudio #Manifera #FieldService #AIScheduling

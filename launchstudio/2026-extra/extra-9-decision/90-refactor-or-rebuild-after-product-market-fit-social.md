@@ -1,21 +1,23 @@
-🚨 Casper was one signature away from committing six months of runway to rebuilding Voorraadwijs from scratch, after eighteen months of AI-assisted features left the codebase uncomfortable to work in. 😳
+Myths about rewriting your product after product-market fit.
 
-Every engineer who's ever inherited a codebase has had the same wrong instinct: 🧠
+Casper Meijer had convinced himself that Voorraadwijs, his inventory-management SaaS for small retailers in Haarlem, needed a ground-up rewrite. Eighteen months of AI-assisted feature additions had left the codebase genuinely uncomfortable to work in. He'd already begun scoping a six-month rebuild with a new development team.
 
-❌ "Cleaner if we just started over" is confidently, consistently wrong
-❌ The messy parts rarely represent most of the effort - the boring edge cases do
-❌ "Doing it right this time" means re-discovering every requirement nobody wrote down
-❌ Netscape's three-year rewrite lost the browser market it never got back
+MYTH: If the codebase feels uncomfortable, the whole thing needs replacing.
+FACT: A second-opinion architecture review, requested almost reluctantly at a co-founder's insistence, found the discomfort concentrated almost entirely in two modules: the inventory reconciliation logic, and a reporting engine bolted on hastily for one large customer.
 
-✅ Ask if the problem is isolated to one module, or genuinely pervasive
-✅ Check if the system can improve incrementally, in production, without a feature freeze
-✅ Distinguish a real present business constraint from code that just feels dated
-✅ The strangler-fig pattern replaces one bounded piece at a time, never leaving the product unsupported
+MYTH: Everything AI-assisted is equally fragile.
+FACT: Authentication, billing and the core product logic were fundamentally sound, and didn't warrant touching at all.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, our whole approach resists the unnecessary rewrite - fix what's actually broken, keep what works. 🔧
+MYTH: Fixing it means freezing the roadmap.
+FACT: Casper scrapped the six-month plan for a strangler-fig refactor of just the two problem modules. It was completed in seven weeks, with zero feature freeze on the rest of the product.
 
-His result: Casper scrapped the six-month rewrite for a seven-week refactor of two problem modules, zero feature freeze, redirecting the saved budget into sales and support hiring instead. 🚀
+MYTH: A rebuild is the safe, thorough choice.
+FACT: It would have cost an estimated four to five months of paused roadmap. Casper redirected the rebuild budget into sales and support hiring instead.
 
-👉 Book a 15-minute call for a second opinion on refactor vs. rebuild: https://launchstudio.eu/en/blog/refactor-or-rebuild-after-product-market-fit
+"I was one signature away from committing six months of runway to rebuilding things that were actually fine. The real problem was two modules, not the whole product." - Casper Meijer
+
+Is your whole codebase the problem, or two modules?
+
+https://launchstudio.eu/en/blog/refactor-or-rebuild-after-product-market-fit
 
 #SaaS #TechDebt #ScaleUp #ProductionReady #LaunchStudio #Manifera

@@ -1,21 +1,25 @@
-🚨 Nadia el Amrani nearly emailed a 20% discount to every customer who'd ever cancelled. Instead she wrote to seven people by name - and got four back. 😳
+Myths about winning back customers who left.
 
-Losing customers tempts founders to blast the whole churned list. Here's the better read: 🧠
+Nadia el Amrani runs Voorschot, an invoice-financing calculator for small construction firms, built in Lovable and hardened before launch. In her first eight months, 23 customers cancelled. Her exit survey recorded a reason for 19 of them.
 
-❌ 23 customers cancelled in eight months; a scheduled, one-size-fits-all win-back would have reached all of them regardless of why they left
-❌ Seven had given the exact same reason: her tool couldn't handle partial payments against an invoice, routine in construction
-❌ A discount on a plan someone already rejected mostly teaches them the price is negotiable
-❌ A fixed 30/60/90-day send schedule sends the same message to everyone whether or not anything has actually changed
+MYTH: Win-backs need a discount campaign to everyone who left.
+FACT: Nadia nearly sent 20% off to every former customer. Instead, she looked at the reasons. Seven gave the same one: the tool couldn't handle partial payments against an invoice, routine in construction.
 
-✅ Sort churned customers by their stated reason for leaving, not by how long ago they cancelled
-✅ Send event-driven win-backs - the day you ship the thing they asked for, not on a timer
-✅ Name the specific fix and reference what they said when they left; skip the generic apology
-✅ Keep cancelled accounts read-only so "your workspace is exactly as you left it" is literally true
+MYTH: Once you build the feature, announce it widely.
+FACT: When she built it, she ran no campaign. She emailed those seven individually, naming the feature, referencing what each had said, and noting their previous project data was still in their account.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the cancellation and reactivation infrastructure that makes win-back messages true. 📩
+MYTH: Everyone who left is worth contacting.
+FACT: She sent nothing to the price-sensitive group, since her price hadn't changed, and nothing to the four whose businesses had stopped using external financing entirely.
 
-Her result: the partial-payment feature and reactivation path shipped in 4 business days - eleven hand-written emails recovered roughly €5,800 in annualised recurring revenue. 🚀
+MYTH: Returning customers have to start over.
+FACT: Read-only preservation of cancelled accounts, built into the original cancellation flow, meant all four who returned picked up their existing data.
 
-👉 Find out which of your churned customers are worth calling back: https://launchstudio.eu/en/blog/winning-back-a-customer-who-left-and-when-not-to-try
+Four of the seven returned within two weeks, two of them on the highest tier. Roughly €5,800 in annualised recurring revenue came back from eleven hand-written emails. Partial-payment feature and reactivation path: 4 business days.
+
+"I nearly sent a 20% discount to everyone who had ever cancelled. What actually worked was building one thing seven people had asked for and telling exactly those seven." - Nadia el Amrani
+
+What reason did the most customers give for leaving you?
+
+https://launchstudio.eu/en/blog/winning-back-a-customer-who-left-and-when-not-to-try
 
 #SaaS #CustomerWinBack #RetentionMarketing #FounderLife #LaunchStudio #Manifera

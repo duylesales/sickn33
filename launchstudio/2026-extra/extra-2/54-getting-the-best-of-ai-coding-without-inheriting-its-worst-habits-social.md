@@ -1,20 +1,26 @@
-🚨 "Everything about the login and booking flow worked flawlessly in every test we ran ourselves." A dedicated security pass found the session cookies lacked several standard protective flags - meaning an unrelated, otherwise-minor scripting issue elsewhere would have had a much easier path to stealing an active session. 🍪
+CASE FILE: The cookie flags a handoff almost missed
 
-Getting the best of AI coding when inheriting a client's project means keeping what's genuinely solid - usually most of it - and fixing specific, narrow habits before launch. 🧠
+SUBJECT: RitDirect, a local taxi and ride dispatch app a client built largely with v0, with a working pilot among a handful of local drivers. The client asked Saskia Bergman's small digital agency in Weert to prepare it for a wider public launch.
 
-❌ Session cookies support flags controlling whether they're readable by JavaScript, sent only over encryption, or sent with cross-site requests
-❌ AI-generated auth code frequently sets up a working session cookie without configuring all these flags - it functions correctly for login either way
-❌ A cookie missing the JavaScript-access flag becomes directly readable by any script - removing a layer that would've limited damage from an unrelated XSS bug
-❌ An agency reviewing functional completeness naturally checks "does login work" - cookie-flag configuration doesn't affect that in any way a functional review would catch
+INITIAL REVIEW: The agency confirmed the booking and dispatch flow worked correctly end to end. It did.
 
-✅ Verify cookie security configuration as a standard part of every client handoff, not a one-off inspection
-✅ This is a general web development detail, not specific to any one AI tool's output
-✅ Missing it doesn't just risk the client's product - it risks the agency's own credibility if discovered by someone else
+STANDARD PRACTICE: A dedicated security pass through LaunchStudio before any client project launches under the agency's branding.
 
-At **LaunchStudio**, we verify cookie security configuration as a standard part of our white-label technical review for agencies. Backed by Manifera's 11+ years with secure session management across production systems. 🛡️
+EVIDENCE:
+- RitDirect's session cookies lacked several standard protective flags.
+- On its own, invisible in functional testing.
+- Combined with any otherwise-minor scripting issue elsewhere in the app, it would have given a much easier path to stealing an active driver or rider session.
+- Not originally flagged by the agency's team.
 
-Her result: session cookie configuration corrected to include all standard protective flags - a gap that never showed up in functional testing. 🚀
+REMEDY (LaunchStudio, white-label session cookie security audit, 5 business days, €1,600):
+- Session cookie configuration corrected to include all standard protective flags.
 
-👉 Freelancer or small studio? We'll be the engineering team behind your brand: https://launchstudio.eu/en/blog/getting-the-best-of-ai-coding-without-inheriting-its-worst-habits
+VERDICT: The client's launch and the agency's reputation for a genuinely thorough handoff both protected.
+
+STATEMENT: "Everything about the login and booking flow worked flawlessly in every test we ran ourselves. This is exactly the kind of detail we only catch because we specifically run this check every single time, not because it was ever going to show up in normal testing." - Saskia Bergman
+
+Agencies: which checks do you run on every handoff, even when everything works?
+
+https://launchstudio.eu/en/blog/getting-the-best-of-ai-coding-without-inheriting-its-worst-habits
 
 #Agency #Freelancer #LaunchStudio #Manifera #WhiteLabel

@@ -1,34 +1,30 @@
-🗯️ STOFSTROOM: A COMIC IN SIX PANELS
+CASE FILE: Six hours offline, found out by phone
 
-PANEL 1
-Almelo. Bram Nijhuis, a former process engineer at a textile manufacturer, at his laptop. He's built StofStroom, supply chain visibility for fabric shipments between regional manufacturers and buyers. A v0 frontend, plus a Node backend he extended himself.
-CAPTION: He can write code. He's never built a deployment pipeline.
+SUBJECT: StofStroom, built by Bram Nijhuis, a former process engineer at a textile manufacturer in Almelo. A supply chain visibility tool tracking fabric shipments between regional manufacturers and buyers. Frontend in v0, a Node backend Bram extended himself. Comfortable writing code, but he had never built a deployment pipeline.
 
-PANEL 2
-One Render instance. Environment variables managed by hand.
-CAPTION: Everything runs on this.
+SETUP: Everything on a single Render instance, with manually managed environment variables.
 
-PANEL 3
-A bad deploy. The whole app goes offline for six hours.
-CAPTION: No alert fires.
+INCIDENT: Two weeks before LaunchStudio's review, a bad deploy took the whole app offline for six hours. No alerting. Bram found out from a client's phone call.
 
-PANEL 4
-A phone rings. It's a client.
-CAPTION: That's how Bram finds out.
+EVIDENCE:
+- No automated tests before deploy.
+- Staging and production not separated.
+- No error monitoring or alerts.
+- No connection pooling for concurrent shipment updates from multiple manufacturers.
 
-PANEL 5
-LaunchStudio's engineers build around his code, not into it (8 business days, €1,650):
-• A CI/CD pipeline with automated testing gates
-• Staging separated from production
-• Sentry error monitoring with instant alerts
-• Database connection pooling for concurrent shipment updates
+REMEDY (LaunchStudio, 8 business days, €1,650):
+- A CI/CD pipeline with automated testing gates before deploy.
+- Separate staging and production environments.
+- Sentry-based error monitoring with instant alerts.
+- Database connection pooling.
+- Not a single line of Bram's application logic changed.
 
-PANEL 6
-StofStroom ships new features several times a week, with automatic rollback on failed health checks.
-CAPTION: No unplanned outage since.
+VERDICT: StofStroom now deploys new features several times a week, with automatic rollback on failed health checks, and hasn't had an unplanned outage since.
 
-"I could write the code, but I'd never actually built infrastructure before. LaunchStudio didn't touch a single line of my application logic - they built everything around it that I didn't know I was missing." - Bram Nijhuis
+STATEMENT: "I could write the code, but I'd never actually built infrastructure before. LaunchStudio didn't touch a single line of my application logic - they built everything around it that I didn't know I was missing." - Bram Nijhuis
 
-Who tells you when your app goes down? https://launchstudio.eu/en/blog/ai-deployment-almelo
+Who tells you when your app goes down: an alert, or a client?
+
+https://launchstudio.eu/en/blog/ai-deployment-almelo
 
 #AINativeFounder #LaunchStudio #Manifera #Almelo #AIDeployment

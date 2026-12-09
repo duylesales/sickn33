@@ -15,7 +15,7 @@ target_persona: "Software Architect / Lead Developer"
   "description": "A practical guide to semantic search in PostgreSQL with pgvector: what embeddings and vector search are, when pgvector is a good fit versus a dedicated vector database, choosing embedding models, schema design, distance metrics, HNSW and IVFFlat indexes and their tuning, filtering and multi-tenancy, hybrid search with PostgreSQL full-text search, chunking documents, keeping embeddings up to date, evaluation of relevance, performance and scaling, security, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-21",
+  "datePublished": "2027-03-14",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/pgvector-semantic-search-postgresql"},
   "about": [{"@type": "SoftwareApplication", "name": "pgvector"}, {"@type": "SoftwareApplication", "name": "PostgreSQL"}],

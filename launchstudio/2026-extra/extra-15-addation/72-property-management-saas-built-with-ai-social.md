@@ -1,27 +1,26 @@
-📦 STOCK LIST: what was stored in one tenant portal
+An open letter to every property manager who built their own tenant portal
 
-☐ Payslips from applicants
-☐ Employer statements
-☐ Full passport copies
-☐ Stored in: a public bucket, with predictable file names
-☐ Readable by: thanks to one policy, any logged-in user could read all applications, so applicants could see each other's income
-☐ Contractors' view: full tenant profiles with phone numbers and payment status
-☐ Rejected applications: never deleted
-☐ Rent: tracked in a spreadsheet, exported to the portal by hand
+Dear property manager,
 
-Rachid Amrani manages around 600 rental homes for private owners in Den Haag. He built Huurdersloket with Bolt and Supabase so applicants can apply for homes, tenants can report maintenance issues and owners get monthly reports. It saved his team hours every week, and two other management companies wanted to use it. The review before onboarding them produced the list above.
+Rachid Amrani is one of you. In Den Haag he manages around 600 rental homes for private owners, and he built Huurdersloket with Bolt and Supabase: applicants apply for available homes, tenants report maintenance issues, owners see monthly reports. It saved his team hours every week, and two other management companies asked to use it.
 
-The clean-up (LaunchStudio, 18 business days, €7,200):
-✓ Income details collected only from shortlisted applicants, identity verified without storing full passport copies, and rejected applicants' documents deleted after four weeks
-✓ Private storage with signed links
-✓ Row Level Security separating management companies, owners, tenancies, applications and work orders, with contractors seeing only work order details and access instructions
-✓ Rent by SEPA direct debit through Mollie Connect, each owner's account connected, reminders on failed collections
-✓ Service cost statements generated from recorded costs, with an audit trail
-✓ Location metadata stripped from photos, and MFA for staff and owners
+Before onboarding them, a review found this:
+- Applicants' payslips, employer statements and full passport copies sat in a public bucket with predictable file names.
+- A policy let any authenticated user read all applications, so applicants could see each other's income.
+- Contractors received full tenant profiles, with phone numbers and payment status.
+- Rejected applications were never deleted.
+- Rent was tracked in a spreadsheet and exported to the portal by hand.
 
-The result: both management companies onboarded after a privacy review, taking the platform to around 1,900 homes. Arrears dropped noticeably. And the deletion policy for applications became a selling point with owners.
+Over 18 business days, for €7,200, LaunchStudio redesigned it. Income information is now collected only for shortlisted applicants. Identity is verified without storing full passport copies, and documents of rejected applicants are deleted after four weeks. Documents live in private storage with signed links. Row Level Security separates management companies, owners, tenancies, applications and work orders, and contractors see only work order details and access instructions. Rent is collected by SEPA direct debit through Mollie Connect, with reminders for failed collections. Service cost statements come from recorded costs with an audit trail, photo location metadata is stripped, and staff and owners use MFA.
 
-"I built the portal to save my team time. I hadn't realised I'd also built a warehouse of other people's payslips that anyone could walk into." - Rachid Amrani
+The outcome: both management companies onboarded after a privacy review, bringing the platform to around 1,900 homes. Arrears dropped noticeably. And the deletion policy became a selling point in privacy conversations with owners.
+
+In Rachid's words: "I built the portal to save my team time. I hadn't realised I'd also built a warehouse of other people's payslips that anyone could walk into." - Rachid Amrani
+
+With care for your applicants' data,
+The LaunchStudio team
+
+P.S. Who can read your applications table right now?
 
 https://launchstudio.eu/en/blog/property-management-saas-built-with-ai
 

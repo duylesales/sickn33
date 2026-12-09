@@ -1,22 +1,27 @@
-🚨 He knew "something" needed fixing but had no real framework for why. Seeing his backend as 7 stacked layers finally made the prioritization click. 🏗️
+An open letter to the founder who knows "something" needs hardening, but not what
 
-The individual gaps - secrets, auth, testing, observability - are easier to understand alone than as one system. Here's how they stack: 🧠
+Dear founder,
 
-❌ A gap at a lower layer undermines everything built on top of it, no matter how solid
-❌ Great testing and observability (top layers) don't save you if secrets management (bottom) is compromised
-❌ Layer 4 (business logic) is usually strong - it's what AI tools optimize for directly
-❌ Layers 5-7 (external services, testing, observability) are often entirely ABSENT, not just weak
+You probably have a gut feeling. Arjen Dekker had one too.
 
-✅ L1: Secrets - externalized, never hardcoded, never committed
-✅ L2: Identity & access - server-side verified, never trusted from the client
-✅ L3: Data - durable storage, tested backups, clean deletion pathways
-✅ L4-5: Business logic + integrations - validated inputs, hardened external calls
-✅ L6-7: Testing (CI-gated) + observability - the loop that tells you what's actually happening
+Arjen, a former mechanical engineer in Enkhuizen, built OnderhoudsPlanner with Cursor: an AI tool that generates predictive maintenance schedules for small industrial equipment operators from usage logs. He sensed something needed hardening before launch, but had no clear framework for what, or why.
 
-At **LaunchStudio**, we map your specific backend against this full architecture and build out what's missing. Backed by Manifera's discipline across 160+ delivered projects. 🛡️
+LaunchStudio walked him through a layered model of a production-ready backend, applied to his own codebase. For the first time he had a concrete map of his product:
+- Layer 4, his core predictive logic, was genuinely well built and needed minimal changes.
+- Layers 1 to 3 had the typical gaps: hardcoded database credentials and frontend-only auth.
+- Layers 6 and 7 didn't exist at all.
 
-His result: a concrete mental map of his own product - confident prioritization instead of blind trust. 🚀
+That map changed how he decided. He prioritised layers 1 to 3 immediately, because of their foundational risk, and deliberately deferred some of layer 6's deeper testing coverage to a follow-up phase. He made that call with confidence because he understood why the layers were sequenced that way, instead of taking a recommendation on faith.
 
-👉 Get your backend mapped against this full architecture: https://launchstudio.eu/en/blog/anatomy-production-ready-ai-saas-backend
+Layers 1-3 priority scope, Launch Ready Package: live in 9 business days, €2,100.
+
+"I knew something needed fixing but had no real framework for why some things mattered more than others. Seeing it as layers, where the bottom ones support everything above, made the prioritization make sense to me instead of just being something I had to take on faith." - Arjen Dekker
+
+Understand it, then decide,
+The LaunchStudio team
+
+P.S. Which layer of your own app are you least sure about?
+
+https://launchstudio.eu/en/blog/anatomy-production-ready-ai-saas-backend
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

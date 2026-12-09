@@ -1,21 +1,30 @@
-🚨 Wouter ran his first engagement the way he ran his retail shop - daily status checks, two hosting-provider debates, priorities swapped mid-week. A 9-day build took 16. 😬
+One founder, two engagements (dramatized, real facts)
 
-Founders confuse staying involved with staying in control of the wrong things. Here's the actual split: 🧠
+ENGAGEMENT ONE. Deelgereedschap, a peer-to-peer equipment rental prototype. Nine days estimated.
 
-❌ Asking "is the migration done yet?" three times before lunch interrupts the work, it doesn't speed it up
-❌ Questioning PostgreSQL vs. MongoDB adds noise with no decision actually attached
-❌ Reprioritising mid-task instead of between tasks is one of the most expensive things a founder can do
-❌ Requesting hour-by-hour time logs on a fixed-price engagement signals distrust, not oversight
+WOUTER: Daily updates, please.
+WOUTER: (day three) Why this hosting provider?
+WOUTER: (day five) Why this hosting provider, again?
+WOUTER: (midweek) New idea. Swap the order of these two tasks.
 
-✅ Define "done" in customer terms, not technical ones, before work starts
-✅ Set acceptance criteria upfront - confirmation within one minute, no double-bookings for the same slot
-✅ Escalate business risk loudly; trust the technical approach after asking about it once
-✅ Test the finished outcome the way a real customer would, not the process behind it
+(It finishes in 16 days. Wouter is exhausted, not confident.)
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we structure every engagement around a clear founder role - deciding outcomes, not managing tickets. 🎯
+Wouter Aalders ran it the way he ran his own retail business: hands-on, checking in constantly, reviewing every decision.
 
-His result: the second, more complex deposit-and-claims feature shipped in 8 business days against the same engineer's original 9-day estimate, with far less founder attention than the simpler first build had taken. 🚀
+ENGAGEMENT TWO. Six months later: a deposit-and-damage-claim feature.
 
-👉 Find out which role you're actually playing in your own build: https://launchstudio.eu/en/blog/be-the-product-owner-not-the-project-manager
+WOUTER: Here's what "working" means, in one paragraph: "a renter's card is authorised for the deposit amount at pickup and only charged if the owner reports damage within 48 hours of return."
+ENGINEER: Check-ins?
+WOUTER: Two this week. The implementation is yours.
+ENGINEER: (later) Supporting partial damage claims, not just full deposit loss, adds two days.
+WOUTER: (under a minute) Do it.
+
+That was a business trade-off he was equipped to weigh. The second, more complex feature shipped in 8 days against the same engineer's original 9-day estimate, faster and needing far less founder attention than the simpler first engagement. Launch Ready Package, deposit-and-claims feature: €1,450.
+
+"The first time, I thought being involved meant watching everything. The second time, I just decided what 'working' meant and let go of the rest. It was less tiring and it finished faster." - Wouter Aalders
+
+Have you written down what "working" means for your next feature?
+
+https://launchstudio.eu/en/blog/be-the-product-owner-not-the-project-manager
 
 #FounderLife #ProductOwner #SaaS #StartupTips #LaunchStudio #Manifera

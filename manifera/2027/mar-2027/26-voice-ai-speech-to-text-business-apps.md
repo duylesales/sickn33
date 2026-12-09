@@ -15,7 +15,7 @@ target_persona: "CTO / Product Manager"
   "description": "A practical guide to adding speech-to-text and voice AI to business software: use cases, how speech recognition works, cloud services versus open source models such as Whisper, batch versus streaming transcription, speaker diarisation, domain vocabulary and Dutch language support, accuracy measurement with word error rate, post-processing with language models, voice interfaces, architecture, latency and cost, privacy and the GDPR, the EU AI Act, accessibility, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-21",
+  "datePublished": "2027-03-13",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/voice-ai-speech-to-text-business-apps"},
   "about": [{"@type": "Thing", "name": "Speech recognition"}, {"@type": "Thing", "name": "Voice user interface"}],

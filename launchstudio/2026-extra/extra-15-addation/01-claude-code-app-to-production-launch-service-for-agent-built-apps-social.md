@@ -1,29 +1,32 @@
-💬 A founder, an agent and a bug (dramatized, but the facts are real)
+🕒 Vrachtbod, from pilot to relaunch: a timeline
 
-JOOST: A carrier says he can see competing bids by changing a number in the URL. Fix it.
-AGENT: Done. I've added a check to the bid detail page.
-JOOST: Great.
+BEFORE: Joost Vermeulen spends fifteen years in freight forwarding in Venlo. He has never written production code, but he is comfortable in a terminal.
 
-What nobody checked: the API endpoint behind that page, and two others, still returned any bid to any logged-in user.
+MONTHS 1-2: Over evenings, Claude Code builds Vrachtbod: a Next.js app with Postgres, a quoting flow, email notifications and a Mollie payment step. Shippers post loads, small transport companies submit price quotes.
 
-Joost Vermeulen spent fifteen years in freight forwarding in Venlo. He'd never written production code, but he was comfortable in a terminal, and over two months of evenings Claude Code built him Vrachtbod: a Next.js platform where shippers post loads and small transport companies submit price quotes. Six shippers and twenty carriers joined the pilot.
+PILOT: Six shippers and twenty carriers sign up. It goes well.
 
-When LaunchStudio reviewed the project, the list grew:
-• Bids exposed through three endpoints, not one
-• A Mollie API key in a committed seed script
-• Tests that mocked the database entirely
-• Production deploys run by hand from Joost's laptop
+THE TIP: One carrier mentions, helpfully, that he can see competing bids by changing a number in the URL.
 
-The real fix (9 business days, €3,200):
-✅ Ownership checks on all eleven endpoints that return business data, plus Postgres Row Level Security as a second layer
-✅ The leaked key rotated and the git history cleaned
-✅ Negative authorisation tests for every role
-✅ An automated pipeline with staging, and a CLAUDE.md with security conventions for future agent sessions
+THE QUICK FIX: Joost asks Claude Code to fix it. The agent adds a check to the bid detail page. The API endpoint behind it, and two others, still return any bid to any logged-in user.
 
-Next quarter: around 2,300 quotes, no access incidents. Twice, the new tests blocked a deploy that would have reopened bid visibility. Joost still ships features with Claude Code.
+THE REVIEW: LaunchStudio also finds a Mollie API key in a committed seed script, tests that mock the database entirely and production deploys run from Joost's laptop.
+
+DAYS 1-9:
+• Ownership checks on all eleven endpoints that return business data
+• Postgres Row Level Security as a second layer
+• Leaked key rotated, git history cleaned
+• Negative authorisation tests for every role
+• Automated pipeline with staging, plus a CLAUDE.md with security conventions
+
+DAY 9: Vrachtbod relaunches to the pilot group. €3,200, Launch Ready.
+
+NEXT QUARTER: Around 2,300 quotes, no access incidents. Twice, the new tests block a deploy that would have reopened bid visibility.
 
 "Claude Code built more than I could have imagined. What I needed was someone to tell me which of its decisions I could trust." - Joost Vermeulen
 
-Built your app with Claude Code? https://launchstudio.eu/en/blog/claude-code-app-to-production-launch-service-for-agent-built-apps
+Shipping a Claude Code app to real users? Start here:
+
+https://launchstudio.eu/en/blog/claude-code-app-to-production-launch-service-for-agent-built-apps
 
 #ClaudeCode #AIAgents #Logistics #AIFounder #LaunchStudio #Manifera

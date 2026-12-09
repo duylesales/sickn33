@@ -1,20 +1,20 @@
-🚨 Nienke's investor demo for FactuurAI went genuinely well - enthusiastic feedback, clear value prop. Weeks later, the same investor's technical reviewer asked about authentication and data handling, and the gaps her demo-focused prep had never touched suddenly mattered a lot. 😅
+A great investor demo, then a harder conversation. FactuurAI, before and after.
 
-🧠 A demo tests vision, market command, and whether the core interaction feels compelling. It doesn't test technical soundness - most investors aren't auditing your codebase live, and their real technical diligence happens separately, later.
+Nienke Hendriks, a founder in Amsterdam, runs FactuurAI, an AI invoice processing tool for small accounting firms. Her investor demo was genuinely compelling. The feedback praised FactuurAI's clear value proposition and her command of the accounting-firm market.
 
-❌ Assuming demo success means the technical foundation must be solid is a conclusion the demo's actual evaluation criteria never supported
-❌ Demo prep time well spent on narrative and market command doesn't substitute for the separate technical hardening work diligence will actually probe
-❌ Technical due diligence typically happens later, in a different conversation, with different questions entirely
-❌ Founders who invest only in demo polish arrive underprepared for what a technical reviewer specifically asks
+BEFORE ➜ AFTER
 
-✅ Prepare for the demo and the later technical diligence as two genuinely different tasks, not one
-✅ Address real customer-safety technical hardening regardless of fundraising timing - it doesn't need to wait for a successful demo
-✅ Ask investors directly whether and when their process includes technical diligence, so you can sequence prep appropriately
+"The demo went well, so diligence will be smooth" ➜ A technical diligence conversation weeks later, testing something entirely different
+Demo-focused preparation ➜ Pointed reviewer questions about authentication and data handling
+Gaps the demo never touched ➜ Those exact gaps closed by LaunchStudio between the demo and the technical diligence
+A process at risk of stalling where vision and technical soundness finally met ➜ Fundraising able to continue
 
-At **LaunchStudio**, we help founders sequence investor preparation correctly - narrative and demo readiness alongside, not instead of, the technical hardening a later diligence process will actually examine. Backed by Manifera's experience supporting founders through both the pitch and the technical scrutiny stages of a raise. 🛡️
+Launch Ready Package, priority scope ahead of technical diligence: 8 business days, €2,300.
 
-Her result: the specific authentication and data-handling gaps closed between the demo and the technical conversation, letting the fundraising process continue instead of stalling. 🚀
+"The demo went genuinely well and I assumed that meant I was basically through the hardest part. It took a completely different, much more technical conversation weeks later to realize the demo had never actually tested any of what that second conversation was specifically probing." - Nienke Hendriks
 
-👉 Preparing for investor conversations? Get the technical side covered too: https://launchstudio.eu/en/blog/ai-product-demos-investors-what-actually-testing
+Your demo impressed them. Is your codebase ready for the technical questions that come next?
+
+https://launchstudio.eu/en/blog/ai-product-demos-investors-what-actually-testing
 
 #AINativeFounder #LaunchStudio #Manifera #DueDiligence #Fundraising

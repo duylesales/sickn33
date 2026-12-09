@@ -1,21 +1,29 @@
-⚙️ A beta user found a bug: support tickets visible across accounts if you knew the right ID. Fixing it meant one founder dropping the payment integration for 2 weeks - right before their first paying cohort. 😬
+A letter to two-founder teams with a tight roadmap
 
-Two-person bootstrapped teams have exactly two kinds of hours: building, and everything else. Here's the trap: 🧠
+Dear co-founders,
 
-❌ No third category of hours to absorb a surprise security detour
-❌ Splitting the work in-house means learning it for the first time, under pressure
-❌ Self-taught fixes carry higher risk of missing the edge case that matters
-❌ Every hour on unfamiliar security work is an hour not on your differentiation
+You planned the roadmap carefully. Then a security gap appears, and one of you has to drop everything to learn something new. There's another option.
 
-✅ Borrow ONE outside engineer for a fixed, scoped sprint
-✅ Runs in parallel - neither founder touches their calendar beyond a scoping call
-✅ Fixed cost, fixed timeline, no six-week creep from a two-week estimate
-✅ Often faster too - pattern recognition beats learning from scratch
+Joeri Vossen and Saar Wingerden, former logistics colleagues turned co-founders in Nijmegen, built TicketFlow with Lovable and Cursor across the stack: a lightweight support-ticket tool for small e-commerce brands. No outside funding, both full-time, a deliberately tight roadmap. Two features stood between TicketFlow and its first paying cohort: a payment integration and a customer-facing status page.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we run the fixed sprint while you keep building. 🛠️
+Then a beta user flagged that support tickets were visible across accounts if you knew the right ticket ID.
 
-Their result: access control gap closed in 9 days, first paying cohort onboarded on the original date - plus the fix they didn't see coming. 🚀
+Fixing it properly meant one of them dropping the payment integration for at least two weeks to learn access control patterns neither had implemented before, right as the first paying cohort was due to onboard.
 
-👉 Keep your roadmap while we handle the hardening: https://launchstudio.eu/en/blog/bootstrapped-two-person-team-ships-faster-case-study
+They brought TicketFlow to LaunchStudio to avoid that tradeoff:
+- a fixed sprint scoped around the access control issue and a secrets audit,
+- running in parallel while Joeri finished the payment integration,
+- and Saar built the status page exactly as planned.
+
+Launch Ready Package, access control fix and secrets audit: live in 9 business days, €1,750. The first paying cohort onboarded on the original schedule, with a product that was actually secure.
+
+"We almost lost two roadmap weeks learning something a specialist already knew cold. Running it in parallel meant we shipped everything we'd planned, on the date we'd already told our first customers, plus the fix we didn't see coming." - Joeri Vossen & Saar Wingerden
+
+Keep your roadmap, run the fix alongside it,
+The LaunchStudio team
+
+P.S. Which planned feature would you have to drop if a security gap appeared tomorrow?
+
+https://launchstudio.eu/en/blog/bootstrapped-two-person-team-ships-faster-case-study
 
 #Bootstrapped #IndieHacker #StartupTeam #LaunchStudio #Manifera #MVP

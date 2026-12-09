@@ -1,21 +1,39 @@
-🚨 Twelve customers' cards were declined at renewal. No retry, no grace period - they were locked out instantly. Eight of them just disappeared. 😳
+FitFlux: a checkout button is not a payment system, in numbers.
 
-Lovable added his "Subscribe" button in eleven seconds. That's also about how long it took him to believe payments were done. Here's what was still missing: 🧠
+1 Stripe Checkout button
+Sander Mulder, a former gym owner in Eindhoven, built FitFlux with Bolt: an AI-personalised home workout subscription app. The button processed test payments perfectly. He launched to his gym's former members.
 
-❌ A Checkout button confirms a redirect, not a payment - there's no server-side proof money actually moved
-❌ No webhook signature verification means anyone with a cURL command can simulate a "successful" charge
-❌ AI integrations check only for "active" - a card stuck in Stripe's retry window gets treated as "not subscribed" and locked out
-❌ No proration logic: one customer was overcharged €6.50 upgrading mid-cycle, requiring a manual refund
+3 problems
+All in the first billing cycle.
 
-✅ Manifera implemented webhook signature verification with idempotent event processing
-✅ Full subscription lifecycle handling for past_due and unpaid states, plus a 3-attempt dunning sequence before cancellation
-✅ Proration logic for plan changes and SCA-compliant flows for European card payments
-✅ €2,800 (Launch & Grow Package, full payment lifecycle + dunning) - live in 9 business days
+12 customers
+Had cards declined at monthly renewal and were immediately locked out of their workout plans. No grace period, no retry, no notification.
 
-**LaunchStudio** implements the full payment lifecycle - backed by Manifera engineers who've built payment systems for enterprise clients at real transaction volume. 🔍
+4 emailed, 8 disappeared
+Four asked what happened. The other eight simply left.
 
-His result: FitFlux recovered €840 in the first month alone from subscribers who would have silently churned to unhandled failed charges. 🚀
+€6.50
+Overcharged to a customer who upgraded from monthly to annual mid-cycle, charged the full annual price with no proration. A manual refund and an apologetic email followed.
 
-👉 Send your prototype and find out what your Checkout button is actually missing: https://launchstudio.eu/en/blog/stripe-integration-your-ai-tool-didnt-build
+0 signature checks
+His webhook endpoint didn't verify Stripe signatures, so the event logging he relied on for revenue tracking could have been spoofed by anyone who knew the URL.
+
+4 fixes from LaunchStudio
+1. Webhook signature verification.
+2. Subscription lifecycle handling with proper past_due and unpaid states, including customer notification emails via SendGrid.
+3. Proration logic for plan changes.
+4. A dunning sequence with three retry attempts before cancellation.
+
+9 business days, €2,800
+Launch & Grow Package, full payment lifecycle and dunning.
+
+€840 recovered
+In the first month, from subscribers who would have churned over unhandled failed charges. Sander's revenue dashboard now reflects confirmed payments, not optimistic redirect counts.
+
+"I thought adding a payment button meant I had payments. I had a button. LaunchStudio gave me the system that makes the button actually work." - Sander Mulder
+
+What happens in your app when a renewal card is declined?
+
+https://launchstudio.eu/en/blog/stripe-integration-your-ai-tool-didnt-build
 
 #LaunchStudio #Manifera #StripeIntegration #PaymentSecurity #VibeCoding #SaaSBilling #FixedPrice

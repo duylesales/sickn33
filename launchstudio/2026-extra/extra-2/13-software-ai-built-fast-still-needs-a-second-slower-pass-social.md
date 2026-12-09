@@ -1,20 +1,24 @@
-🚨 A partner's security team, evaluating the platform before a formal integration, flagged that its API accepted cross-origin requests from literally any domain - no allow-list at all. Nothing about their own internal usage had ever looked wrong, because of course it wouldn't. 🌐
+CASE FILE: An API that accepted requests from anywhere
 
-Software AI tools optimize hard for one thing: something working in front of you fast. That becomes a liability the moment real customer data flows through an API configured to accept requests from anywhere. 🧠
+SUBJECT: ClaimClear, an AI-assisted insurance claims tracking SaaS built by Ruben de Groot, a former insurance claims adjuster in Amersfoort, with Bolt. It grew from an internal pilot with one partner insurer to several external partner integrations.
 
-❌ An open CORS policy isn't laziness - it's the path of least resistance during rapid iteration across changing dev URLs and staging environments
-❌ Any website can make requests to your API from a visitor's browser - if they're logged in elsewhere, those requests can carry their session
-❌ Testing your own frontend against your own API never exercises the open-to-everyone part of the policy at all
-❌ Everything behaves identically whether the policy is wide open or properly restricted - from your own legitimate frontend's perspective
+TRIGGER: A partner's own security team evaluated ClaimClear before a formal integration.
 
-✅ Explicitly allow only the specific, known origins that legitimately need access - reject everything else by default
-✅ Nothing wrong with an open policy during active early development - the mistake is treating it as a permanent, unreviewed default
-✅ A planned second pass before real user data is involved is the reasonable trade
+EVIDENCE:
+- The API accepted cross-origin requests from literally any domain.
+- No allow-list in place at all.
+- It never caused a visible problem internally: ClaimClear's own frontend always called the API from an already-allowed context.
 
-At **LaunchStudio**, this hardening pass is standard practice before a product goes live. Backed by Manifera's 11+ years configuring production API security for clients including Vodafone. 🛡️
+REMEDY (LaunchStudio, API access control and CORS hardening, 8 business days, €2,300):
+- A proper origin allow-list restricting API access to ClaimClear's known frontend and verified partner domains.
+- Zero disruption to ClaimClear's own internal usage.
 
-His result: proper origin allow-list implemented, exposure closed before the partner integration proceeded - zero disruption internally. 🚀
+VERDICT: Exposure closed before the partner integration proceeded.
 
-👉 Get your payment flow tested against real-world failure conditions, not just the happy path: https://launchstudio.eu/en/blog/software-ai-built-fast-still-needs-a-second-slower-pass
+STATEMENT: "Nothing about our own usage of the API ever looked wrong, because of course it wouldn't - we were always calling it from the one place that was always going to be allowed either way." - Ruben de Groot
+
+Which domains is your API willing to answer?
+
+https://launchstudio.eu/en/blog/software-ai-built-fast-still-needs-a-second-slower-pass
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #API

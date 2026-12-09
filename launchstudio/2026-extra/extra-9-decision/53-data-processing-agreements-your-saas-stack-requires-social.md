@@ -1,21 +1,26 @@
-🚨 A prospective customer's legal team emails: "please send your DPA and sub-processor list." Rutger has never heard the term. Neither has his co-founder. 😳
+The procurement email that stalled a deal (dramatized, real facts)
 
-Most of your vendors already have one ready to accept - you also need your own, since from a customer's view, you're the processor now: 🧠
+LEGAL TEAM (by email): Before we sign, please send your DPA and sub-processor list.
+RUTGER: (to himself) My what?
 
-❌ DPAs from Supabase, Resend, and Stripe sitting unread in each dashboard
-❌ No DPA of your own to offer customers, even though you're their processor now
-❌ An AI integration sending invoice data nobody had actually checked the contents of
-❌ A deal stalled eleven days while one founder scrambled to assemble documents from memory
+Rutger Hofstra's invoicing SaaS, Boekly, had grown to twelve paying customers on Bolt-generated code. He had never produced either document.
 
-✅ Accept the DPA every major vendor already publishes - usually one click away
-✅ Draft your own DPA from a reputable template, then get a lawyer's scoped review
-✅ Build a sub-processor list once: vendor, purpose, data touched, region, mechanism
-✅ Treat "first paying B2B customer" as the deadline to have both documents ready
+RUTGER: Supabase, Resend, Stripe, OpenAI for invoice categorisation... every one of them has a DPA. Available. Unaccepted. Sitting in the legal settings.
+RUTGER: Fine. I'll find a template online.
+RUTGER: (day nine) Does this template even match what the OpenAI feature does with invoice line items?
 
-At **LaunchStudio**, backed by Manifera's 11+ years closing deals that hinge on this exact paperwork, we help assemble the inventory before the first procurement email lands. 📋
+Eleven days in, LaunchStudio reviews the data flow.
 
-His result: the stalled deal closed, and the same list closed two more customers in under a week each. 🚀
+REVIEWER: The AI integration sends line-item descriptions. Not customer names. Not account numbers.
+RUTGER: That changes the DPA language?
+REVIEWER: It simplifies it meaningfully. And let's build you a proper sub-processor list you can reuse.
 
-👉 Talk to an engineer who can flag which DPAs you're missing: https://launchstudio.eu/en/blog/data-processing-agreements-your-saas-stack-requires
+Boekly closed the accounting firm deal. Three months later, Rutger reused the same sub-processor list and DPA template to close two more enterprise customers, each in under a week rather than eleven days.
+
+"The actual paperwork took an afternoon once someone told me what I was even looking for. What cost me eleven days was not knowing the words 'sub-processor list' were a real, findable thing." - Rutger Hofstra
+
+Could you send a sub-processor list today if a prospect asked?
+
+https://launchstudio.eu/en/blog/data-processing-agreements-your-saas-stack-requires
 
 #SaaS #DataProcessing #LaunchStudio #Manifera #EUStartups #ScaleUp

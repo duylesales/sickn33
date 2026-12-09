@@ -1,27 +1,27 @@
-Dear Utrecht student founder who just hit "Download" on your AI-built app,
+StudyLoop: from "it loads" to "it's safe", step by step.
 
-Congratulations. Really. You built something that works, and the code is yours.
+STEP ONE: Build and download
+Merel Kramer, a Utrecht University graduate, built StudyLoop with Lovable: a note-sharing platform for study groups. She downloaded the code and deployed it to a free hosting tier.
 
-Before you share the link with your study group, try one small test: log in, open one of your own records, and change the number at the end of the URL.
+STEP TWO: Share
+She shared it with three study groups.
 
-Merel Kramer didn't know to try that. She built StudyLoop, a note-sharing platform for study groups, with Lovable. She downloaded the code, put it on a free hosting tier and shared it with three groups. Within a week, a fellow student changed a number in the URL and read someone else's private notes.
+STEP THREE: The accidental discovery
+Within a week, a student noticed she could see another user's private notes just by changing a number in the URL. With no row-level security on the database, every note was public to anyone who knew where to look.
 
-Nobody hacked anything. The database had no row-level security. The AI had written queries that fetched notes by ID without checking who owned them. Every note was technically public to anyone who knew where to look.
+STEP FOUR: The diagnosis
+Merel sent LaunchStudio the exported Lovable codebase and a description of the issue. Engineers traced it to a missing authorisation check at the database layer. The AI tool had built the queries to fetch notes by ID without verifying the requester owned them, a common gap in AI-generated backends.
 
-Here's what fixed it, in 5 business days for €900:
-- Row-level security policies tied to account ownership
-- Session-based authorization checks at the database layer
-- A staging environment, so changes get tested before real users see them
+STEP FIVE: The fix
+In 5 business days, for €900: proper row-level security policies, session-based authorisation checks, and a staging environment so future changes are tested before going live.
 
-StudyLoop now serves 200+ active students across three Utrecht study programs, with no unauthorized access since the fix.
+STEP SIX: Today
+StudyLoop runs securely for over 200 active student users across three Utrecht study programmes, with no unauthorised data access since the fix.
 
-Merel put it best: "I thought downloading the code meant I was done."
+"I thought downloading the code meant I was done. I didn't know 'it works' and 'it's safe' were two completely different questions until a classmate found the hole by accident." - Merel Kramer
 
-You're not done yet. But you're closer than you think.
+Is your app safe, or does it just load?
 
-Warmly,
-The LaunchStudio team, backed by Manifera's 11+ years of production engineering
-
-P.S. The full download-to-launch checklist is here: https://launchstudio.eu/en/blog/ai-download-utrecht
+https://launchstudio.eu/en/blog/ai-download-utrecht
 
 #AINativeFounder #LaunchStudio #Manifera #AIDownload #Utrecht

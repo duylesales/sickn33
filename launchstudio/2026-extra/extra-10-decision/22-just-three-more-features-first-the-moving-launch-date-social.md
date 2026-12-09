@@ -1,21 +1,27 @@
-🚨 Iris pushed her tutoring platform's launch date three times in four months - a better dashboard, then calendar sync, then a referral program, each one feeling essential. Attempt four asked one question and cut the list from eleven items to one. 😳
+Iris Dekker pushed her launch date three times. Every reason sounded reasonable.
 
-"Just three more features first" rarely stays at three, because a launch list with no edge can always grow. Here's what actually separates a real gap from stalling: 🧠
+Iris built a tutoring subscription tool in Groningen. Over four months, the launch moved three times.
 
-❌ Each "final" list felt necessary in the moment and was, in hindsight, the same avoidance wearing a different feature's clothes
-❌ Dark mode, a referral program, and calendar sync all made the list - none of them changed whether a tutor could actually pay
-❌ The real blocker was hiding in plain sight: a failed card retry silently cancelled the subscription instead of retrying it
-❌ Every feature added "before launch" also becomes a feature that needs security review before launch, quietly growing the job
+First, it needed a better dashboard.
 
-✅ Test every item with one question: would a paying customer refuse to use the product without this, today?
-✅ Write a five-condition definition of "ready" before you're tempted to expand it, not a growing feature list
-✅ Move everything else to an explicitly dated version-two list instead of a vague "later"
-✅ Let a bug found in testing move the date - that's a real gap, not displacement work
+Then it needed calendar sync, "because tutors will ask".
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders separate a genuine launch blocker from comfortable busywork. 🎯
+Then it needed a referral system, "to make the launch worth doing".
 
-Her result: with the list cut to the one real issue, Iris's platform launched 11 business days later, six tutors onboarded in week one, and every deferred feature shipped afterward - funded by subscriptions instead of delaying them. 🚀
+Each list felt necessary in the moment. In hindsight, it was the same avoidance wearing a different feature's clothes.
 
-👉 Get your own launch list reality-checked: https://launchstudio.eu/en/blog/just-three-more-features-first-the-moving-launch-date
+On the fourth attempt, a scoping conversation asked one question, over and over. Would a tutor refuse to use this without that feature, today?
+
+Of the eleven items on her list, one survived. The Stripe subscription flow itself, which had a bug: a failed card retry silently cancelled the subscription instead of retrying it.
+
+Everything else moved to an explicitly dated version-two list. The dashboard in week three. Calendar sync in month two. The referral programme when there were enough tutors for it to matter.
+
+Launch happened eleven days later, with the one item fixed. Six tutors onboarded in the first week. Every deferred feature shipped afterwards, funded by their subscriptions instead of delaying them. Launch Ready package, payment-flow fix and launch review: live in 11 business days.
+
+"I kept thinking I needed the list to be finished. What I actually needed was someone to tell me the list wasn't the thing standing between me and launch - it was standing in front of it." - Iris Dekker
+
+Would a customer refuse your product without that feature, today?
+
+https://launchstudio.eu/en/blog/just-three-more-features-first-the-moving-launch-date
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

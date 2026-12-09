@@ -1,20 +1,20 @@
-🚨 During their busiest week, two members separately booked the same meeting room for the same slot. Both got valid confirmation emails. Both showed up simultaneously to a very awkward double-booked meeting. 📅
+Two members, one meeting room, two confirmations. WerkPlek, before and after.
 
-Everyone says AI can build an app fast now. Nobody mentions that "fast" and "correct under concurrent load" are testing two completely different things. 🧠
+Mees Vandenberghe, a former facilities manager in Bruges, built WerkPlek with Cursor: an AI-assisted coworking booking tool where members reserve specific desks and meeting rooms for specific time slots. In a busy week, with popular rooms fully booked most days, two members separately booked the same room for the same slot. Both got a valid confirmation email. Both showed up. Very awkward.
 
-❌ Solo testing is sequential by definition - there's no way for two simultaneous requests to occur naturally with only one person testing
-❌ A typical booking flow checks availability, then marks it booked, as two separate steps - both can pass the check before either completes the booking
-❌ At low volume, the odds of two requests landing close enough together to trigger this are low enough to go unnoticed for weeks
-❌ The moment popular time slots attract real concurrent demand - exactly what a business wants to succeed at - this becomes essentially guaranteed to occur
+BEFORE ➜ AFTER
 
-✅ Use database-level locking or an atomic transaction so "check availability, then book" happens as one uninterruptible unit
-✅ A second concurrent request genuinely sees the resource as unavailable rather than racing past the same stale check
-✅ This shows up anywhere a limited resource gets checked and claimed as two steps - inventory, ticket sales, username registration
+Availability check and booking confirmation as two separate, non-atomic steps ➜ Atomic, database-level locking around the booking sequence
+A race condition waiting for concurrent demand ➜ A room or desk can never be confirmed to two overlapping requests, however close together they arrive
+Risk that grew with success ➜ Booking that holds up in the busiest weeks
+The same booking interface ➜ Still the same booking interface
 
-At **LaunchStudio**, we implement exactly this kind of concurrency-safe booking logic as part of our production-readiness work. Backed by Manifera's 11+ years building booking and inventory systems for production clients. 🛡️
+Concurrency-safe booking logic implementation: 7 business days, €2,000.
 
-His result: atomic, database-level locking ensures a room can never be confirmed to two overlapping requests - booking interface unchanged. 🚀
+"It happened during our busiest week, which in hindsight makes complete sense - that's exactly when two people are most likely to want the same room at the same time. I just never would have guessed the risk scaled with our own success." - Mees Vandenberghe
 
-👉 Get your payment flow tested against real-world failure conditions: https://launchstudio.eu/en/blog/everyone-says-ai-build-app-fast-nobody-mentions-whats-missing
+What happens in your app when two people book the last slot at the same moment?
+
+https://launchstudio.eu/en/blog/everyone-says-ai-build-app-fast-nobody-mentions-whats-missing
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #SoftwareEngineering

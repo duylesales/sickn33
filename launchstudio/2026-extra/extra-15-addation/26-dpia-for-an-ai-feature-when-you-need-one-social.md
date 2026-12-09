@@ -1,37 +1,37 @@
-⚠️ RISK REGISTER: an AI assistant for debt counsellors
+💼 Schuldwijzer's AI assistant, in numbers
 
-Fatima Ouali, a former debt counsellor in Zaandam, built Schuldwijzer with Cursor and Supabase: case management for debt counselling organisations, covering clients' debts, creditors, payment plans and documents. Its AI assistant answers counsellors' questions about a client and drafts letters to creditors. A municipal debt counselling service wanted it, and its privacy officer required a DPIA.
+1 case management tool for debt counselling organisations, built with Cursor and Supabase by Fatima Ouali, a former debt counsellor in Zaandam. Counsellors track clients' debts, creditors, payment plans and documents.
 
-The context: vulnerable clients, data on income, health affecting payment capacity and family circumstances, and new technology. Several high-risk criteria at once.
+1 AI assistant that answered questions about a client's situation and drafted letters to creditors.
 
-RISK 1: The assistant sees too much
-Found: retrieval across the whole organisation, not just the counsellor's caseload
-Measure: retrieval limited to documents the counsellor may see, enforced by Row Level Security on the underlying queries
+1 municipal debt counselling service that wanted to use it. Its privacy officer required a DPIA.
 
-RISK 2: Data leaves the EU
-Found: prompts sent to a US endpoint without a processing agreement
-Measure: an EU endpoint under a processing agreement, no training use
+Several high-risk criteria met at once: vulnerable clients, data on income, health affecting payment capacity and family circumstances, and new technology.
 
-RISK 3: More data than needed
-Found: full identifiers in prompts
-Measure: identifiers the task doesn't need are stripped
+What the DPIA work found:
+0 limits on retrieval. The assistant pulled documents from the whole organisation, not just the counsellor's caseload.
+0 processing agreements for the US endpoint receiving prompts.
+∞ log retention for full prompts and answers.
+0 review required before an AI-drafted letter went out.
 
-RISK 4: Logs kept forever
-Found: full prompts and answers stored indefinitely
-Measure: metadata only, 30-day retention
+What LaunchStudio changed (12 business days, €4,400):
+→ Retrieval limited to documents the counsellor may see, enforced by Row Level Security on the underlying queries
+→ An EU endpoint under a processing agreement, no training use
+→ Unneeded identifiers stripped from prompts
+→ Logs reduced to metadata, 30-day retention
+→ Every drafted letter reviewed and edited by a counsellor before sending, with clear AI labelling
+→ Instructions inside uploaded documents treated as data, not commands
+→ A DPIA input pack on data flows, measures and limitations
 
-RISK 5: Letters sent unchecked
-Found: AI drafts could go out without review
-Measure: counsellor review and edit required, with clear AI labelling
-
-RISK 6: Instructions hidden in documents
-Measure: text inside uploaded documents treated as data, never as commands
-
-LaunchStudio also wrote a DPIA input pack on data flows, measures and limitations for the privacy officer (12 business days, €4,400).
-
-The outcome: residual risks judged acceptable, and a rollout to 25 counsellors, who save around an hour a day on letters. No letter has gone out unreviewed.
+The result:
+✅ The municipality's DPIA found residual risks acceptable
+👥 25 counsellors using Schuldwijzer
+⏱️ Around 1 hour a day saved on letters
+✉️ 0 letters sent without review
 
 "My clients are often in the most stressful period of their lives. The AI had to be helpful without ever being careless with their information." - Fatima Ouali
+
+Adding AI to an app with sensitive data?
 
 https://launchstudio.eu/en/blog/dpia-for-an-ai-feature-when-you-need-one
 

@@ -1,25 +1,27 @@
-🎮 FarmYield: an AI SaaS in four levels
+FarmYield, in numbers.
 
-LEVEL 1: 3 pilot customers
-Marije van Es, based in Ede and working with Food Valley producers, builds FarmYield in Lovable. It tracks crop yield data and generates retailer compliance reports for small and mid-sized food producers. Everything runs fine. Multi-tenancy doesn't matter yet.
+Three
+Pilot customers when Marije van Es launched FarmYield in Ede. Built with Lovable and shaped by her work with producers in the Food Valley ecosystem, it helps small and mid-sized food producers track crop yield data and generate retailer compliance reports.
 
-LEVEL 2: 12 customers ⚠️ BOSS FIGHT
-A support ticket: under specific conditions, two producers working at the same time can see each other's cached compliance reports. The cache was keyed by report type, not by tenant ID.
-Side quest: Stripe proration on mid-cycle upgrades is wrong. Some customers are undercharged, others overcharged.
+Nineteen
+Paying subscribers within four months, a pace that outstripped the AI-generated backend's original assumptions.
 
-LEVEL 3: 19 paying subscribers in four months
-Growth has outrun what the AI-generated backend was built to assume.
+Twelve
+The customer count when a support ticket revealed the problem. Two producers using the platform at the same time could, under specific conditions, see cached compliance report data from the other's account. The caching layer keyed data by report type, not tenant ID.
 
-POWER-UPS (LaunchStudio, 8 business days, €1,600)
-🔑 Caching rebuilt with tenant-scoped keys
-💶 Proration handled by Stripe's own billing APIs instead of custom calculations
-📡 Monitoring that catches cross-tenant data issues before customers do
+One more bug
+Stripe proration for mid-cycle plan upgrades was miscalculated by custom logic, undercharging some customers and overcharging others.
 
-LEVEL 4: 30+ paying customers within two months of the fix
-Zero data isolation incidents. Accurate billing on every plan change.
+8 business days, €1,600
+LaunchStudio rebuilt the caching layer with tenant-scoped keys, replaced the custom proration with Stripe's own billing APIs, and added monitoring to catch cross-tenant data issues before customers do.
+
+30+
+Paying customers within two months of the fix. Zero data isolation incidents, and accurate billing on every plan change.
 
 "At three customers, nothing about multi-tenancy mattered. At twelve, it almost cost me a client relationship I'd spent months building in a small, trust-based industry." - Marije van Es
 
-Which level is your AI SaaS on? https://launchstudio.eu/en/blog/ai-saas-ede
+At what customer count does your architecture stop being enough?
+
+https://launchstudio.eu/en/blog/ai-saas-ede
 
 #AINativeFounder #LaunchStudio #Manifera #AISaaS #FoodValley

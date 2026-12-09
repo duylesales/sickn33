@@ -1,32 +1,32 @@
-🏥 From first day to last day: what a hospital means by "SSO"
+🎬 "One Condition" (dramatized, real facts)
 
-Tessa Groen built Inwerkplan with Lovable and Supabase: new employees follow personalised checklists, complete training modules and meet their buddies. After pilots with smaller companies, a hospital group in Zuid-Holland wanted it for all new staff, around 3,000 employees across several locations. One condition: login through Microsoft Entra ID, and automatic removal of leavers.
+SCENE 1. A hospital group in Zuid-Holland. Around 3,000 employees across several locations.
 
-Inwerkplan only had magic links. Tessa's first try, a "Sign in with Microsoft" button, missed the point. It let in any Microsoft account, didn't link users to the hospital, ignored the hospital's groups and did nothing when people left. Some hospital staff also already had magic-link accounts from the pilot.
+HOSPITAL IT: We'd like Inwerkplan for all new staff. One condition: login through Microsoft Entra ID, and leavers removed automatically.
+TESSA: (thinking) It only supports magic links.
 
-Here's the employee lifecycle LaunchStudio built (16 business days, €6,500):
+SCENE 2. Tessa Groen's first attempt. Inwerkplan, her Lovable and Supabase onboarding tool, gets a "Sign in with Microsoft" button.
 
-BEFORE DAY ONE
-The hospital's two email domains verified through DNS records. SAML SSO configured through Supabase Auth with the hospital's Entra ID.
+HOSPITAL IT: This accepts any Microsoft account. It doesn't map users to our organisation, ignores our groups and does nothing when someone leaves.
+TESSA: And some of your staff already made magic link accounts in the pilot.
 
-DAY ONE
-First login provisions the employee into the hospital's organisation. Their role, HR, manager or new employee, comes from their Entra ID group.
+CUT TO: LaunchStudio, 16 business days, €6,500.
+• The hospital's two email domains verified through DNS records
+• SAML SSO through Supabase Auth with the hospital's Entra ID
+• First logins provisioned into the hospital's organisation, roles mapped from Entra ID groups for HR, managers and new employees
+• Pilot accounts linked by verified email, progress preserved
+• Magic links and passwords blocked for the hospital's domains, sessions limited to working-day durations
+• SCIM provisioning through a dedicated service, deactivating users when they're disabled in Entra ID
+• SSO events and provisioning in an audit log, plus a setup guide with screenshots for IT
 
-PILOT USERS
-Existing accounts linked by verified email, with progress kept.
+SCENE 3. One test session later.
+HOSPITAL IT: Approved.
 
-EVERY DAY
-Magic links and passwords blocked for the hospital's domains. Sessions limited to working-day durations. SSO and provisioning events written to an audit log.
+EPILOGUE. Rolled out across all locations. Around 1,100 new employees onboarded in the first year. Leavers lose access within minutes. Two other healthcare organisations signed after hearing about the Entra ID integration.
 
-LAST DAY
-SCIM provisioning through a dedicated service deactivates the user automatically when they're disabled in Entra ID.
+TESSA: "I thought SSO meant a 'Sign in with Microsoft' button. For the hospital, it meant their IT department staying in control of every account, from the first day to the last."
 
-FOR THE IT TEAM
-A setup guide with screenshots.
-
-The hospital's IT approved after one test session. In the first year, around 1,100 new employees onboarded through Inwerkplan, and leavers lost access within minutes of being disabled. Two more healthcare organisations signed after hearing about the integration.
-
-"I thought SSO meant a 'Sign in with Microsoft' button. For the hospital, it meant their IT department staying in control of every account, from the first day to the last." - Tessa Groen
+Selling to enterprises that ask for SSO?
 
 https://launchstudio.eu/en/blog/saml-sso-implementation-for-b2b-saas
 

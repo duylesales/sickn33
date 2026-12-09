@@ -1,20 +1,26 @@
-🚨 A TikTok creator he'd never heard of mentioned the box in passing. Signups jumped from a handful a day to dozens per hour - and checkout kept accepting and charging new subscribers well past the point where there were any physical boxes left to ship. By the time he noticed, he was staring at an oversell of several dozen boxes with no plan to fulfill them. 😳
+Selling limited stock by subscription? Tick what's true:
 
-Overselling a SaaS seat is a non-event. Overselling a physical product is a logistics and trust crisis packed into one weekend. 🧠
+☐ Signups, payment and recurring billing have worked reliably during slow, steady growth
+☐ Your checkout takes payment without checking remaining inventory
+☐ Your app has no concept of "sold out"
+☐ You've never tested hundreds of people buying the same limited stock at once
+☐ One viral mention could multiply your signups overnight
 
-❌ Cursor wired up exactly what a subscription checkout usually needs - collect payment, charge the card, confirm - treating the charge as the finish line
-❌ Nothing in the signup flow ever checked inventory, so the app had no concept of "sold out" at all
-❌ That flow works fine for digital products with unlimited supply, and breaks silently the moment supply is physical and finite
-❌ A "check then charge" pattern doesn't prevent two near-simultaneous signups from both passing an inventory check that was only accurate milliseconds earlier
+How many did you tick? Thijmen Visser ticked all five, until a TikTok mention.
 
-✅ Check available inventory as part of the checkout transaction itself, before payment is captured - not after
-✅ Close a sold-out tier gracefully (or route to a waitlist) instead of continuing to charge against stock that doesn't exist
-✅ Handle it atomically enough to survive a concurrent traffic spike, not just a single test signup
+Thijmen, a founder in Alkmaar, built BoxAbonnement with Cursor: a curated monthly subscription box platform. Then an unrelated TikTok creator mentioned the box in passing. Signups jumped from a handful a day to dozens per hour. The checkout kept accepting and charging new subscribers well past the point where Thijmen had units of that month's box left to ship. By the time he noticed, he was oversold by several dozen boxes, with no plan to fulfil them.
 
-At **LaunchStudio**, this kind of transactional-integrity problem - checking a constrained resource atomically under concurrent load - isn't a new pattern for us. Backed by Manifera's atomic-transaction patterns used across 160+ enterprise projects. 🛡️
+What LaunchStudio built, in 5 business days for €1,200:
+✔ An atomic inventory check inside the checkout transaction, so payment capture and stock decrement happen together
+✔ Concurrency-safe stock decrement under load
+✔ Automatic waitlist routing when a tier sells out mid-spike, with an option to pre-order next month's box
 
-Thijmen's result: checkout now enforces real-time inventory limits under concurrent load, and a future viral spike converts into waitlist signups instead of an oversell crisis. 🚀
+A future viral spike now turns into waitlist signups instead of an oversell crisis.
 
-👉 Growing faster than your prototype was ever tested for? Get a fixed-scope estimate before your next viral moment: https://launchstudio.eu/en/blog/subscription-box-ai-app-inventory-oversell
+"The TikTok mention was the best thing that happened to my business that month, and it also nearly broke it. I never thought to test what my checkout does when three hundred people try to buy the same limited stock at once." - Thijmen Visser
+
+What would your checkout do if three hundred people bought your last units at once?
+
+https://launchstudio.eu/en/blog/subscription-box-ai-app-inventory-oversell
 
 #AINativeFounder #LaunchStudio #Manifera #Ecommerce #SubscriptionBox

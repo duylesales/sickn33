@@ -1,21 +1,32 @@
-💸 She budgeted based on a competitor's blog post about a "similar" project. Then she actually read the real pricing breakdown herself - and realized she was in a completely different tier.
+RecipeRoute: mapping the tier before the call, in numbers.
 
-"Just tell me a number" is what every founder wants. Here's why "it depends" is actually true (and how to stop guessing):
+2 tiers in the app
+Annika Visser, a founder in Leeuwarden, built RecipeRoute with v0: a meal-planning app with a free tier and a paid premium tier.
 
-❌ Assuming all AI-built apps cost the same to harden
-❌ Anchoring your budget on someone else's unrelated project
-❌ Hourly pricing that puts all the scope-discovery risk on YOU
-❌ Vague "it depends" with no actual ranges attached
+1 unrelated blog post
+A competitor's post about a similar-sounding project led her to budget for a Launch Ready engagement.
 
-✅ 4 real tiers, real ranges: €800-1,500 up to €5,000-7,500
-✅ Map your own situation: payments? multi-tenant? enterprise review?
-✅ Fixed pricing = the vendor eats the risk of a tangled codebase, not you
-✅ Know roughly where you land BEFORE the sales call even happens
+1 read of the tier breakdown
+Once she actually read through LaunchStudio's tier breakdown herself, she realised RecipeRoute's payment processing and multi-tenant recipe-sharing put her closer to Launch & Grow, or possibly Relaunch & Scale.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, every quote is priced against your actual codebase. 💰
+0 anchoring on someone else's number
+She came into the discovery call already understanding roughly which tier applied and why. The conversation about scope was faster and more grounded.
 
-Her result: no scope surprises - the quote landed exactly where she'd already mapped herself beforehand. ✅
+0 surprises on the quote
+It landed in the range she had already mapped herself to.
 
-👉 See the full pricing breakdown and find your tier: https://launchstudio.eu/en/blog/what-production-ready-really-costs-pricing-breakdown
+3 items in scope
+1. Stripe webhook handling.
+2. Row Level Security for shared recipe collections.
+3. Error handling for the AI meal-suggestion service.
+
+15 business days, €2,900
+Launch & Grow Package, payments, data isolation and error handling, delivered within the timeline typical for that tier, with no scope surprises relative to what Annika had anticipated.
+
+"Reading the actual price breakdown before the call meant I wasn't guessing anymore - I walked in already knowing roughly where I'd land, and I did." - Annika Visser
+
+Do you know which tier your project's features actually put you in?
+
+https://launchstudio.eu/en/blog/what-production-ready-really-costs-pricing-breakdown
 
 #SaaSFounder #TransparentPricing #StartupCosts #LaunchStudio #Manifera #ProductionReady

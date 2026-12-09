@@ -1,29 +1,19 @@
-🍳 RECIPE: How to leak one family's calendar to another (without meaning to)
+Picture a family in Veenendaal opening their shared planner.
 
-Serves: about 40 families. Prep time: two months of everything working fine.
+The recurring chore they set up last week has quietly reverted. Again. And another family, somewhere else in town, opens the same app and finds a calendar entry that isn't theirs.
 
-INGREDIENTS
-• 1 family scheduling app, built with v0
-• 1 Supabase backend, auto-configured by the tool and never checked
-• 0 row-level security policies on calendar entries
-• 0 database constraints on recurring events
-• A pinch of "it's set up, so it must be right"
+Both reports reached Willem Hofstra. He had built GezinsPlanner, a family and household scheduling app for busy families in and around Veenendaal, with v0 for the frontend and a Supabase backend the tool configured automatically. For two months, roughly 40 families used it without a hitch. Then these two complaints arrived.
 
-METHOD
-1. Launch GezinsPlanner in Veenendaal. Watch Willem Hofstra's app run flawlessly for two months.
-2. Let two edits hit the same recurring chore at once. With no constraint, one silently overwrites the other. No warning.
-3. Allow certain request patterns to query calendar entries across accounts.
-4. Serve when a family reports a calendar entry that isn't theirs.
+LaunchStudio's review found two separate issues. A missing row-level security policy meant calendar entries could be queried across accounts under certain request patterns. And a missing database constraint meant concurrent edits to recurring events could silently overwrite each other, with no conflict warning.
 
-THE ANTIDOTE (LaunchStudio, 6 business days, €950)
-✓ Row-level security rebuilt around household ID instead of user ID, because a family tool is shared by design
-✓ Optimistic locking for concurrent edits
-✓ Automated daily backups
+The fix took 6 business days and cost €950. Row-level security was rebuilt around household ID instead of user ID, because GezinsPlanner is a shared-family tool. Optimistic locking now protects concurrent edits. Automated daily backups were set up.
 
-The result: five months and 150+ active families since the fix, without a single data integrity report.
+Back to that family: their chores stay put, and their calendar shows only their own entries. GezinsPlanner has run without a single data integrity report for five months since, across 150+ active families.
 
 "I assumed Supabase being 'set up' meant it was done right. It took a customer complaint to find out the database was leaking data between families that had never interacted." - Willem Hofstra
 
-Don't cook this one at home. Check your AI database instead: https://launchstudio.eu/en/blog/ai-database-veenendaal
+Did your AI tool set up your database, or set it up right?
+
+https://launchstudio.eu/en/blog/ai-database-veenendaal
 
 #AINativeFounder #LaunchStudio #Manifera #AIDatabase #Veenendaal

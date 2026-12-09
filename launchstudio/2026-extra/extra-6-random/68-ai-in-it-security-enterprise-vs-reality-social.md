@@ -1,20 +1,24 @@
-🏢 Roos Achterhof built "VeiligheidsFeed," a compliance-monitoring SaaS, with Bolt - and pitched a promising enterprise prospect using the phrase "AI in IT security" to describe a genuinely useful anomaly-detection feature. Their security team heard something much more formal. 😳
+"AI in IT security": what Roos meant vs what the enterprise heard, phase by phase.
 
-"AI in IT security" sounds like a feature to a founder and a checklist item to an enterprise buyer - and those are two very different bars. 🧠
+PHASE 1: The pitch
+Roos Achterhof, a founder in IJsselstein, built VeiligheidsFeed with Bolt: a compliance-monitoring SaaS for small manufacturers. Pitching a promising enterprise prospect, she mentioned "AI in IT security", an accurate description of a genuinely useful anomaly-detection feature in the platform.
 
-❌ The security team asked specifically about SOC-2-style controls and structured audit logging
-❌ VeiligheidsFeed only had a basic activity log - useful for debugging, not for auditors
-❌ The gap between what the pitch implied and what the app had became the sticking point of the whole review
-❌ Nothing about it was a lie - just a mismatch nobody had closed yet
+PHASE 2: The formal reading
+The prospect's IT security team took the phrase at its more formal meaning. They asked specifically about SOC-2-style controls and structured audit logging: who accessed which compliance record, when, exportable in a format their own auditors could review.
 
-✅ Build structured, exportable audit logging covering every access and modification
-✅ Draft a documented incident response process, even a lean one
-✅ Get specific about what the buyer's security team actually needs to see, before the conversation happens
+PHASE 3: The gap
+VeiligheidsFeed had a basic activity log of major events, useful for Roos's own debugging, but nowhere near the structured, exportable format requested. The distance between what the pitch implied and what the app had became the sticking point of the whole review.
 
-At **LaunchStudio**, Manifera's engineers - trusted by clients including Vodafone and TNO on projects with exactly these compliance requirements - help SaaS founders close this gap before a deal depends on it. 🛡️
+PHASE 4: The build
+Roos brought VeiligheidsFeed to LaunchStudio before the deal was lost. Engineers built structured, exportable audit logging covering every access and modification to compliance records, and helped Roos draft a documented incident response process to present alongside it. Something concrete for the security team's specific questions, instead of general reassurance. Structured audit logging and incident response documentation: 8 business days, €2,100.
 
-Her result: VeiligheidsFeed now has exportable audit logs meeting the enterprise prospect's stated requirements, along with a documented incident response process ready for future reviews. 🚀
+PHASE 5: The result
+VeiligheidsFeed now has exportable audit logs meeting the prospect's stated requirements, plus an incident response process ready for future procurement reviews.
 
-👉 Heading into an enterprise security review? Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-in-it-security-enterprise-vs-reality
+"I said 'AI in IT security' meaning one feature. Their security team heard a checklist item I hadn't built yet." - Roos Achterhof
+
+Does your pitch promise something an enterprise security team would read as a checklist item?
+
+https://launchstudio.eu/en/blog/ai-in-it-security-enterprise-vs-reality
 
 #AINativeFounder #LaunchStudio #Manifera #EnterpriseSales #AuditLogging

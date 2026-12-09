@@ -1,28 +1,25 @@
-🎫 BOARDING PASS
-Harlingen ➜ Wadden Islands
-Ticket no. 10001
+Ticketing myths, from a ferry booking platform in Harlingen.
 
-Ticket no. 10002
-Ticket no. 10003
-Ticket no. 10004...
+Wouter Zijlstra built EilandGo with Bolt, launching ahead of the summer tourist season: ferry ticket booking and island travel planning for tourists heading from Harlingen to the Wadden Islands. Every confirmation included a QR code tied to a ticket number.
 
-See the problem?
+MYTH: A ticket number is just a label.
+FACT: EilandGo's ticket numbers were generated sequentially. During a pre-launch risk assessment, LaunchStudio found that anyone could predict a valid, unused ticket number by counting up from a real one.
 
-Wouter Zijlstra built EilandGo in Bolt, ahead of the summer tourist season: ferry ticket booking and island travel planning for tourists heading from Harlingen to the Wadden Islands. Every confirmation included a QR code tied to a simple, sequentially generated ticket number.
+MYTH: A QR code makes a ticket hard to fake.
+FACT: The QR code was tied to that predictable number. A fraudulent boarding pass could plausibly be generated without ever paying.
 
-During a pre-launch risk assessment, LaunchStudio's engineers spotted it. Take one real ticket number, count up, and you land on a valid, unused ticket. Someone could plausibly generate a fraudulent boarding pass without ever paying. That hurts EilandGo's revenue and undermines the ferry operator's boarding controls at the same time.
+MYTH: It's only a risk to your own revenue.
+FACT: It also undermined the ferry operator's boarding controls.
 
-(The ticket numbers above are illustrative. The pattern was real.)
+MYTH: Fixing it means rebuilding ticketing.
+FACT: In 4 business days, for €830, LaunchStudio replaced the sequential system with cryptographically random, unpredictable identifiers, and added server-side verification against the actual payment record at boarding. The gap was closed before EilandGo's first full season of ferry traffic.
 
-What changed before the first full season (4 business days, €830):
-⚓ Sequential numbers replaced with cryptographically random, unpredictable identifiers
-⚓ Server-side verification against the actual payment record at boarding
-⚓ Boarding validation that checks the payment, not just the QR code
-
-The result: EilandGo now issues tickets that can't be predicted or forged, verified against real payment records at the point of boarding.
+The result: tickets that can't be predicted or forged, checked against real payment records at the point of boarding.
 
 "I never thought about ticket numbers as a security risk. LaunchStudio explained exactly how someone could have exploited it, and fixed it before our busiest season started." - Wouter Zijlstra
 
-Are your IDs guessable? https://launchstudio.eu/en/blog/ai-security-risk-harlingen
+Could someone guess the next valid ID in your app?
+
+https://launchstudio.eu/en/blog/ai-security-risk-harlingen
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurityRisk #Harlingen

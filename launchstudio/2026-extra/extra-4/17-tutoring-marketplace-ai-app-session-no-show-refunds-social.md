@@ -1,20 +1,27 @@
-🚨 A tutor simply didn't join a scheduled video session. The student had already been charged at booking. The app marked the session "completed" once the scheduled time passed and released payment to the tutor as normal - because a refund path for this exact scenario didn't exist. Not a missing button. A missing code path. 😳
+An open letter to every marketplace founder who wrote a no-show policy for only one side
 
-Everyone tests what happens when the paying customer doesn't show up. Almost nobody tests the opposite - what happens when the person getting paid is the no-show. 🧠
+Dear founder,
 
-❌ Lovable built the student no-show policy exactly as described - charge the student, no refund inside the cancellation window - and nothing else
-❌ The tutor no-show path routed through the same logic as a normal completed session, releasing payment as if the lesson happened
-❌ A complete no-show policy needs four distinct outcomes; most AI-generated builds cleanly handle exactly one
-❌ In a tutoring marketplace, trust is the entire product - parents booking for kids, students on exam deadlines - and a full charge with no recourse is the fastest way to turn a customer into a public complaint
+You probably protected your business from customers who don't show up. What about providers who don't?
 
-✅ Treat no-show handling as a state machine with a defined outcome for each of the four scenarios, not one flag applied uniformly
-✅ Give the tutor no-show path its own trigger - a student or admin-confirmable report - that routes to an automatic refund hold
-✅ Adjust payment-release timing so funds aren't released until session completion is actually confirmed or a timeout passes
+Sanne Kok, a founder in Delft, built BijlesMatch with Lovable: an online tutoring marketplace connecting students with tutors for subject-specific lessons. Booking and payment worked well. The student no-show policy (charge the student, no refund, if they cancel too close to the session) was implemented exactly as specified.
 
-At **LaunchStudio**, we build this as an explicit rules layer on top of your existing Stripe integration, so payment logic reflects what actually happened in the session - not a default assumption it went fine. 🛡️
+Then a tutor simply didn't join a scheduled video session. The student had already been charged at booking, as designed. But the no-show logic only had a path for student no-shows. Once the scheduled time passed, the session was marked "completed" by default, and payment went to the tutor as normal. The student asked Sanne why they'd paid in full for a lesson that never happened. There was no refund mechanism for this case at all. Not a missing button: a missing code path.
 
-Sanne's result: tutor no-shows now trigger an automatic refund path instead of silently completing as a paid session, closing the exact gap that had gone untested. 🚀
+LaunchStudio:
+- rebuilt the no-show logic into four explicit outcomes, covering both student and tutor no-shows,
+- added a student-side "tutor didn't show" report that triggers an automatic refund hold pending confirmation,
+- changed payment-release timing so tutors are paid only once completion is confirmed by both sides or a defined timeout passes.
 
-👉 Running a two-sided booking marketplace? Describe your project and we'll respond within one business day: https://launchstudio.eu/en/blog/tutoring-marketplace-ai-app-session-no-show-refunds
+Four-state no-show logic rebuild, tutor no-show refund path and payment-release timing fix: 3 business days, €700.
+
+"I built the no-show policy from the student's side because that's the risk I was worried about protecting the business from. I never once thought to ask: what if it's the tutor who flakes?" - Sanne Kok
+
+Protect both sides,
+The LaunchStudio team
+
+P.S. What happens to the money in your marketplace when the provider doesn't show up?
+
+https://launchstudio.eu/en/blog/tutoring-marketplace-ai-app-session-no-show-refunds
 
 #AINativeFounder #LaunchStudio #Manifera #EdTech #Marketplace

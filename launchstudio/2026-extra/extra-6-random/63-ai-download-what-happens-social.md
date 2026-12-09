@@ -1,20 +1,26 @@
-📦 Twan Steenbergen built "ExportGrip," a logistics quoting tool, with Bolt - and when he downloaded the codebase to move it to his own hosting, he expected a complete, self-contained copy of everything he'd built and tested. 😳
+"It worked in the preview." (dramatized, real facts)
 
-The speed of an "export" button implies completeness. It rarely delivers it. 🧠
+TWAN: Launch day. I've downloaded the code from Bolt, so I have the complete app. Moving it to my own hosting now.
 
-❌ Several environment configuration files Bolt had been supplying silently in its own preview were excluded from the export entirely
-❌ The download process gave no warning that anything was missing
-❌ A quote-generation step that worked flawlessly in preview broke completely on his own servers
-❌ He only found out once the app was already live and failing
+(Later.)
 
-✅ Audit every reference in the code against what actually got exported
-✅ Identify each missing configuration piece one by one
-✅ Rebuild the configuration layer so the app runs identically on self-hosted infrastructure
+TWAN: Why is the quote generation broken? It worked flawlessly inside Bolt's preview.
+TWAN, AN HOUR ON: Now something else is broken. And something else.
 
-At **LaunchStudio**, our Ho Chi Minh City engineering center handles a steady stream of exactly this kind of migration work - backed by Manifera's 11+ years across 160+ delivered projects. 🛡️
+(Twan brings the exported codebase to LaunchStudio.)
 
-His result: ExportGrip now runs on his own hosting with a documented, complete configuration set, and a checklist for verifying future exports before they're trusted. 🚀
+ENGINEER: These aren't isolated bugs. They're a pattern. Several environment configuration files that Bolt supplied silently inside its own preview environment weren't included in the export.
+TWAN: The download didn't warn me about that.
+ENGINEER: It gave no warning. Your quote-generation step depends on one of those missing configuration values, so it broke the moment ExportGrip ran on your servers.
+TWAN: So what now?
+ENGINEER: We audit every reference in the code against what was actually exported, identify each missing piece, and rebuild the configuration layer so the app runs identically on your own infrastructure.
 
-👉 Planning to move your AI-built app off its platform? Send us your prototype link for free advice: https://launchstudio.eu/en/blog/ai-download-what-happens
+Twan Steenbergen, a founder in Rhenen, built ExportGrip with Bolt: a small logistics quoting tool. He expected the export to be a complete, self-contained copy of everything he'd built and tested. Export audit and configuration rebuild: 4 business days, €890. ExportGrip now runs on Twan's own hosting with a documented, complete configuration set, and a checklist for verifying future exports before they're trusted.
+
+"It worked perfectly right up until the moment I actually needed it to work on my own. That gap cost me a week I didn't plan for." - Twan Steenbergen
+
+Have you tested your exported code outside the tool that built it?
+
+https://launchstudio.eu/en/blog/ai-download-what-happens
 
 #AINativeFounder #LaunchStudio #Manifera #AIDownload #SelfHosting

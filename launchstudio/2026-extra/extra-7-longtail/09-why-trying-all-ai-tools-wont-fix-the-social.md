@@ -1,20 +1,30 @@
-🚨 Femke van Dijk, building "StudyBuddy" in Nijmegen, kept hitting the same bug: students could see tutoring session details from someone else's booking. She rebuilt the entire app from Bolt into Lovable, hoping a cleaner start would fix it. The bug reappeared within days, in a slightly different form, in the brand-new codebase. 😳
+StudyBuddy, in numbers.
 
-The tool changes. A structural gap follows you to the next one. 🧠
+One bug
+Students could occasionally see tutoring session details belonging to someone else's booking. Femke van Dijk, a founder in Nijmegen, was building StudyBuddy to match university students with peer tutors.
 
-❌ Assumed the issue was tool-specific and rebuilt the whole app from scratch to escape it
-❌ The real problem was invisible without the vocabulary to name it - she had no word for "authorization" to ask for
-❌ Two weeks lost to a full rebuild that re-solved the part that was never actually broken
-❌ Was about to attempt a third rebuild in v0 before pausing to question the pattern
+Two tools
+She built it first in Bolt. Assuming the bug was tool-specific, she rebuilt the whole thing in Lovable from scratch. Within days of finishing, the bug was back in a slightly different form.
 
-✅ Named the exact behavior precisely: users could access bookings that weren't their own
-✅ Added proper server-side authorization checks across every booking endpoint
-✅ Left her existing Lovable frontend completely untouched - no rebuild required
+A third rebuild
+Considered, in v0. Then she paused to ask whether starting over a third time made any sense, when the same problem had followed her across two completely different tools.
 
-At **LaunchStudio**, we fix the missing production layer directly on top of whichever tool you already used, applying Manifera's enterprise engineering discipline regardless of which builder generated your code. 🛡️
+Two weeks
+Spent, in her own words, "solving the wrong thing twice".
 
-Femke's result: StudyBuddy's booking system now enforces proper access control, fixed in 7 business days instead of a third rebuild. 🚀
+Zero
+Times the bug had anything to do with the tools. The booking system had no server-side check confirming a session request belonged to the logged-in user's own bookings, a gap any AI-generated backend would reproduce unless explicitly told otherwise.
 
-👉 Rebuilt your app in a different AI tool and hit the same bug again: read this first: https://launchstudio.eu/en/blog/why-trying-all-ai-tools-wont-fix-the
+Every booking endpoint
+Now protected by proper authorisation checks, added by LaunchStudio engineers. Her Lovable-built frontend was left completely untouched.
+
+7 business days, €1,950
+No rebuild required.
+
+"I rebuilt my entire app from scratch because I thought the tool was the problem. It took someone actually naming the real issue for me to realize I'd wasted two weeks solving the wrong thing twice." - Femke van Dijk
+
+Before your next rebuild: has anyone named the real issue?
+
+https://launchstudio.eu/en/blog/why-trying-all-ai-tools-wont-fix-the
 
 #AINativeFounder #LaunchStudio #Manifera #AIAppDev #DataSecurity

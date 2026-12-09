@@ -1,21 +1,25 @@
-🚨 Your engineer tests whether the code does what they built. You test whether the product does what a real person needs. Only you can run that second test. 😳
+Nadia el Amrani nearly skipped her own test. The security work had already been signed off.
 
-Ninety minutes, no technical knowledge required, and it finds bugs no engineer's test suite catches: 🧠
+Nadia, a former lettings agent in Rotterdam, built Huurhelder with Lovable: a rent tracking and maintenance-request tool for small private landlords. Before launch, she ran a founder test pass on staging with two accounts. She expected it to be a formality.
 
-❌ A landlord in one account could download another landlord's monthly statement PDF
-❌ Password rules enforced only in the interface - a two-character password sailed through
-❌ A cancellation that updates the app but never touches Stripe keeps charging someone who quit
-❌ A password-reset link that never expires, sitting in an inbox as a permanent key
+Tests one to four passed.
 
-✅ Run the wrong-user check: paste Account A's URL as Account B, expect "not authorised"
-✅ Check print, export, and PDF views separately - they run their own code path
-✅ Pay with the always-declined test card and confirm the account is never half-upgraded
-✅ Sort every finding into must-fix, fix-in-support-window, or after-launch - yourself
+Test five passed too, on every normal screen. Logged in as landlord B, pasting landlord A's tenant URL returned a clean "not authorised" page.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we hand every founder this exact ninety-minute script before they go live. 🔍
+Then she tried the monthly statement PDF. A feature she used constantly, generating a downloadable file at its own address.
 
-Her result: the leaking PDF endpoint was found and fixed in half a day, two more export endpoints closed before launch. 🚀
+Landlord B downloaded landlord A's statement. Tenant names, addresses and payment histories, all intact.
 
-👉 Run the script, then send us your list - we'll tell you what's genuinely launch-blocking, free: https://launchstudio.eu/en/blog/testing-your-own-product-before-launch-a-founders-script
+The PDF generator ran server-side through an endpoint the new access rules had never covered. It predated them, and lived in a different part of the codebase.
+
+It was fixed in half a day. The same review found two export endpoints with the same weakness. All three were closed, and Huurhelder launched four days later. Launch Ready package, access control, Mollie payments and export endpoint hardening: live in 11 business days, €2,650.
+
+A professional had checked the app. Nobody had checked the PDF, because nobody but Nadia downloads one every month.
+
+"I nearly skipped the test because a professional had already signed the work off. He'd checked the app. Nobody had checked the PDF, because nobody except me actually downloads those every month." - Nadia el Amrani
+
+Which file downloads in your app have never been tested with a second account?
+
+https://launchstudio.eu/en/blog/testing-your-own-product-before-launch-a-founders-script
 
 #AINativeFounder #QATesting #LaunchStudio #Manifera #GDPR #FounderLife

@@ -1,20 +1,24 @@
-🚨 Niklas Vogt built ShiftSwap, an employee scheduling app, in Vienna with Cursor. It never once failed a demo - until a construction client rolled it out to 100 crew leads who all checked their shifts at the same time every weekday morning. Then it started crashing every day at 6:45 AM. 😳
+ShiftSwap and the weekday morning crash (dramatized, real facts)
 
-"It worked when I tested it" and "it works" are two very different claims. 🧠
+CLIENT: Niklas, your app slows to a crawl at 6:50 every weekday morning and often crashes by 7:00. Then it's fine for the rest of the day.
+NIKLAS: It never failed in a demo. Or in the pilot with three crew leads. Or in my own daily use.
+CLIENT: We rolled it out to our full construction team in Vienna. Roughly a hundred workers, all checking their shifts in the same fifteen-minute window.
+NIKLAS: So most of the time it looks like nothing's wrong.
+CLIENT: Most of the time. That's what's confusing.
 
-❌ No connection pooling meant every simultaneous login opened its own database connection until the cap was hit
-❌ The schedule page fired fifteen separate database calls per load, multiplied by every crew leader viewing it at once
-❌ No caching meant the exact same expensive query got recalculated from scratch for every single user
-❌ The app recovered fine once the morning rush passed, which made the pattern easy to miss
+Niklas Vogt brought ShiftSwap to LaunchStudio once the client started asking hard questions.
 
-✅ Add connection pooling so the database serves many requests through reusable connections
-✅ Rewrite the data-fetching to two efficient queries instead of fifteen
-✅ Introduce basic caching for the parts of the schedule that don't change minute to minute
+NIKLAS: Is it a bug?
+ENGINEER: It's a scaling problem. It only shows up when real people use it at the same time. Your schedule page fires fifteen queries for every load, with no connection pooling.
+NIKLAS: Can you fix it without changing the app? My crew leads already know how to use it.
+ENGINEER: Yes. Connection pooling, the schedule page rewritten to use two efficient queries instead of fifteen, and basic caching for the parts of the schedule that don't change minute to minute. Not one screen changes.
+NIKLAS: How long?
+ENGINEER: 10 business days. €2,800.
 
-At **LaunchStudio**, our engineers draw on Manifera's enterprise engineering background from projects for clients like Vodafone and TNO to find exactly this kind of scaling gap - without touching a single screen users already know. 🛡️
+"I thought I had a bug. I actually had a scaling problem that only showed up once real people used it at the same time. LaunchStudio found it in a day and fixed it without touching the app I'd already gotten my client used to." - Niklas Vogt
 
-Niklas's result: ShiftSwap now handles the full morning rush without slowing down, fixed in a day without altering the app his crew leads had already learned. 🚀
+What happens when all your users show up in the same fifteen minutes?
 
-👉 Wondering if your AI app would survive 100 concurrent users?: https://launchstudio.eu/en/blog/how-to-develop-an-ai-app-that-doesnt
+https://launchstudio.eu/en/blog/how-to-develop-an-ai-app-that-doesnt
 
 #AINativeFounder #LaunchStudio #Manifera #ScalingIssues #AIAppDev

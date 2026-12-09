@@ -1,20 +1,27 @@
-🚨 Cursor suggested a routing optimization function, Vince Aarts accepted it because it worked, and moved on. What he didn't know: it closely mirrored code under a copyleft license - and it only became a problem the moment he started informal acquisition conversations. ⚖️
+An open letter to every founder who accepted a clever AI code suggestion and moved on
 
-🧠 AI coding tools suggest code without attaching a license to it. Most of the time that's harmless. Sometimes it's a due diligence landmine sitting quietly in a "proprietary" codebase.
+Dear founder,
 
-❌ Nothing in Cursor's interface indicated the suggestion's provenance, let alone what license governed it
-❌ The product worked fine, users noticed nothing - the problem only surfaces when an acquirer's legal team runs a license scan
-❌ A flagged copyleft dependency at that stage isn't a quick fix - it can stall or kill a deal while code gets rewritten under time pressure, lawyers watching
-❌ `npm audit` catches declared dependencies but misses copied or closely-mirrored code that never went through a package manager at all
+It worked, and it saved you real effort. Did it come with legal strings attached?
 
-✅ Scan the actual codebase for patterns matching known open-source projects, not just package.json
-✅ Check every dependency's license, including transitive ones several layers deep
-✅ For genuine copyleft conflicts, write a clean-room replacement built from the underlying logic, not the flagged code
+Vince Aarts, a founder in Hardenberg, built RouteBoard with Cursor: a logistics route-planning SaaS. Early in development, Cursor suggested an implementation for a fairly involved routing optimisation function. It worked correctly and saved him a genuinely difficult piece of algorithm design, so he accepted it.
 
-At **LaunchStudio**, license compliance reviews are a standard part of preparing a codebase for funding or acquisition, backed by Manifera's 160+ delivered projects for clients like Vodafone and TNO. 🛡️
+Nothing in Cursor's interface said so, but the suggestion closely mirrored a component released under a copyleft license, incompatible with keeping RouteBoard's codebase proprietary. It became a real problem only once Vince started informal acquisition conversations and needed to represent his codebase as cleanly proprietary.
 
-His result: RouteBoard's codebase passed a subsequent informal license review with no flags - clean footing for any future acquisition conversation. 🚀
+LaunchStudio:
+- ran a license audit across the whole codebase,
+- found the flagged routing function, plus a handful of lower-risk permissive-license dependencies that just needed attribution notices,
+- wrote a clean-room replacement for the routing function, built independently from the algorithm's underlying logic rather than the flagged code.
 
-👉 Planning to raise or sell? Check your codebase's license posture first: https://launchstudio.eu/en/blog/open-source-license-compliance-ai-generated-code
+The functionality Vince relied on stayed intact, and the licensing conflict was gone. Full codebase license audit and clean-room rewrite of the flagged routing function: 8 business days, €1,400. RouteBoard later passed an informal license review with no flags.
+
+"I had no idea a suggested code snippet could come with legal strings attached. I just saw that it worked and moved on - which is exactly the problem." - Vince Aarts
+
+Know where your code comes from,
+The LaunchStudio team
+
+P.S. Would your codebase pass a license review if an acquirer asked tomorrow?
+
+https://launchstudio.eu/en/blog/open-source-license-compliance-ai-generated-code
 
 #AINativeFounder #LaunchStudio #Manifera #IndieHacker #DueDiligence

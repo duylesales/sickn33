@@ -1,21 +1,32 @@
-🚨 Tomas had been burned twice by verbal quotes with nothing to check them against. On attempt three he asked for the scope document first - and it's exactly what caught his own forgotten request before it became a dispute. 😳
+"Can I see the scope document first?" (dramatized, real facts)
 
-"What if I don't like the result" usually isn't one fear - it's not knowing whether you got what was promised. Here's what actually removes that uncertainty: 🧠
+FREELANCER ONE (on a call): I'll sort the backend. Payment upfront.
+TOMAS: And afterwards, how do I check I got what you said?
+(Tomas walks away. Freelancer two, same story. He walks away again.)
 
-❌ Two previous freelancers described the work verbally on a call and asked for payment upfront - nothing written to check delivery against
-❌ A vague proposal like "we'll harden your app's security" isn't checkable - no exclusions list, no checkpoint, no stated remedy
-❌ Tomas realized mid-project he actually wanted subscription pausing, not just cancellation - a feature never discussed on the original call
-❌ A mismatch delivered at the very end with no checkpoints is the worst time to find it - money's spent, redoing beats adjusting
+Tomas Novak, founder of a subscription box platform in Antwerp, had nothing written down to check against. Before his third attempt, on advice from another founder, he asked for a scope document before agreeing to anything.
 
-✅ Get specific, checkable outcomes in writing - "idempotent Stripe webhook handling," not "make payments work"
-✅ Insist on an explicit exclusions list, not just what's included
-✅ Ask for at least one checkpoint before final delivery - Tomas's staging deployment landed on day 6
-✅ Treat a new mid-project request as a priced addition, not evidence the original delivery was wrong
+The document arrived:
+- server-side validation on the subscription-management API,
+- Stripe webhook handling with idempotency, so a retried event can't double-charge,
+- a staging deployment he could test himself before go-live,
+- and an explicit note: email template design not included, quoted separately if wanted.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every engagement starts with a written scope you can check delivery against. 📋
+Day 6. Staging checkpoint.
 
-His result: the pause-subscription request surfaced at the day-6 staging checkpoint became a small, separately priced addition instead of a dispute, and Tomas's platform launched live in 13 business days. 🚀
+TOMAS: Wait. Customers can only cancel?
+ENGINEER: That's what's in scope.
+TOMAS: I wanted them to be able to pause.
+ENGINEER: That was never discussed. Let's check the document.
+TOMAS: (reading) ...No. It's not there. I forgot to mention it.
+ENGINEER: Then it's a small, separately priced addition.
 
-👉 Ask for a written scope document on your first call: https://launchstudio.eu/en/blog/what-if-i-dont-like-the-result
+No dispute about whether the delivery was wrong. Launch Ready package plus a small scoped addition for pause functionality: live in 13 business days.
+
+"The document is what let me tell the difference between 'they missed something' and 'I forgot to mention something.' Without it, both of those feel exactly the same - like something went wrong." - Tomas Novak
+
+Do you have something written down to check your next delivery against?
+
+https://launchstudio.eu/en/blog/what-if-i-dont-like-the-result
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

@@ -1,20 +1,27 @@
-🔓 Julia Mertens built KliniekAfspraak, an appointment app for a small clinic network, using Lovable. The interface told her, plainly, that her data was encrypted. It was true - it just meant encrypted in transit, not encrypted at rest. Once patient data reached the database, it sat there unprotected. 😳
+"Your data is encrypted." (dramatized, real facts)
 
-"It's secure" is doing an enormous amount of unearned work in two words. 🧠
+JULIA: Lovable told me the data is encrypted. So we're good to onboard the clinics?
+ENGINEER: Encrypted where?
+JULIA: ...Is there more than one where?
+ENGINEER: Two. In transit, while it travels between the browser and your server. And at rest, once it sits in the database.
+JULIA: And KliniekAfspraak has...
+ENGINEER: In transit only. Once patient appointment details reach the database, they sit there unencrypted. Readable by anyone with direct database access: a misconfigured integration, a compromised credential, an overlooked permission setting.
+JULIA: For healthcare appointment data.
+ENGINEER: Which is why it's not a minor technical footnote.
 
-❌ Encryption in transit ≠ encryption at rest, and the interface never said which one it meant
-❌ Patient appointment data sat readable in the database by anyone with direct access
-❌ A misconfigured integration, a compromised credential, or one overlooked permission was all it would take
-❌ Nothing about "your data is encrypted" signaled it was only half the picture
+Julia Mertens, a founder in Renkum, built KliniekAfspraak so a small network of clinics could manage patient appointments without juggling phone calls and paper calendars. She took the encryption sentence, reasonably, as a green light to onboard real clinics and real patient records. LaunchStudio reviewed the project ahead of that onboarding.
 
-✅ Ask specific questions: encrypted at rest? Passwords hashed? Access properly scoped?
-✅ Implement encryption at rest across the database, not just in transit
-✅ Review access permissions clinic by clinic
+The fix:
+- encryption at rest implemented across the database,
+- access permissions reviewed clinic by clinic,
+- a plain-language summary of exactly what was now protected and how.
 
-At **LaunchStudio**, our engineers spend real time turning "it says it's secure" into a specific, checked list of what's actually true - the same standard behind Manifera's 160+ delivered projects. 🛡️
+Encryption-at-rest implementation and access review: 8 business days, €1,100. KliniekAfspraak now protects patient data at both stages, and Julia has a written explanation she can hand to any clinic's IT contact who asks.
 
-Her result: KliniekAfspraak now handles patient data with encryption at both stages, and Julia has a written explanation she can hand to any clinic's IT contact. 🚀
+"I didn't know there was a difference until someone explained it to me. Now it's the first thing I ask about anything I build." - Julia Mertens
 
-👉 Curious what "secure" actually covers in your build: https://launchstudio.eu/en/blog/being-told-secure-vs-knowing-secure
+When a tool says "it's secure", do you know exactly which part it means?
+
+https://launchstudio.eu/en/blog/being-told-secure-vs-knowing-secure
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #AISecure

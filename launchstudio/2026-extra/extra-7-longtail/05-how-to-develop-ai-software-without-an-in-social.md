@@ -1,20 +1,19 @@
-🚨 Elise Dubois runs a three-person branding agency in Antwerp. A client showed up with "FleetTrack," a logistics dashboard they'd built themselves in Lovable, and asked for it production-ready within a month for a pilot with a regional delivery company - real-time data sync, role-based permissions, secure hardware API connections. Elise had already verbally committed before realizing her team had no in-house backend engineer for any of it. 😳
+Elise Dubois had already said yes.
 
-Saying yes to the client doesn't mean saying yes to building it all in-house. 🧠
+She runs Dubois Digital, a small branding and web agency in Antwerp. A client walked in with FleetTrack, a logistics dashboard prototype they had built themselves in Lovable, and asked her agency to take it to production within a month, for a pilot with a regional delivery company. Elise agreed to the timeline on the spot.
 
-❌ Strong design and frontend skills, but nothing to build real-time syncing or role-based dispatcher/driver permissions
-❌ No experience wiring secure API connections to the client's existing fleet-tracking hardware
-❌ A deadline already promised, with the alternative being either overcommitting the team or turning the client away
-❌ No existing relationship with a production engineering partner to call on under pressure
+Then she looked at what production actually meant: real-time data syncing, role-based permissions for drivers versus dispatchers, and secure API connections to the client's existing fleet-tracking hardware. Her three-person team had strong design and frontend skills. No in-house backend engineer.
 
-✅ Brought in LaunchStudio as a white-label engineering partner under NDA
-✅ Got the backend, role-based authorization, and hardware API integration built to spec, delivered as documented, client-owned code
-✅ Presented the finished work as her own agency's delivery, with a handoff document her team could speak to confidently
+For the next few days she quietly panicked. Tell the client the timeline wasn't realistic? Piece the backend together herself from tutorials? With a regional delivery company's pilot on the line, neither felt like a real option.
 
-At **LaunchStudio**, agencies get Manifera's engineering capacity behind their own brand and client relationship - 160+ projects shipped, coordinated in part through our Singapore hub. 🛡️
+So she chose a third one. She brought FleetTrack to LaunchStudio as a white-label engineering partner. Under NDA, the team built the backend, the role-based authorisation and the hardware API integration, and delivered documented, client-owned code that Elise's agency presented as its own work. That included a technical handoff document her team could speak to confidently in client meetings, without having written the code themselves.
 
-Elise's result: her agency hit the deadline, and the client never knew a second team was involved. 🚀
+It took 3 weeks and cost €4,500 (Launch & Grow, white-label).
 
-👉 Client showed up with an AI prototype and a deadline your team can't cover alone: https://launchstudio.eu/en/blog/how-to-develop-ai-software-without-an-in
+The ending, in Elise's words: "My client never knew there was a second team involved. All they saw was my agency hitting a deadline I genuinely wasn't sure we could hit on our own." - Elise Dubois
+
+Agencies: what do you do when a client's prototype needs a backend you don't have?
+
+https://launchstudio.eu/en/blog/how-to-develop-ai-software-without-an-in
 
 #AINativeFounder #LaunchStudio #Manifera #WhiteLabel #AgencyLife

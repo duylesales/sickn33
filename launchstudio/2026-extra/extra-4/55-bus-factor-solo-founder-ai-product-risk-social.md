@@ -1,20 +1,36 @@
-🚨 An unplanned two-week hospital stay nearly took Marit Voskuijlen's entire company offline - a domain renewal failed silently, her database crept toward a storage limit, and not one other person on earth could log in to fix either. 🏥
+RittenLog's bus factor, in numbers.
 
-🧠 "Bus factor" isn't about dying, it's about a bad month - and for most solo AI-native founders, the honest answer to "how many people keep this running" is one.
+One founder
+Marit Voskuijlen, a founder in Drachten, built RittenLog with Lovable: mileage tracking SaaS for small vehicle fleets.
 
-❌ Database, domain registrar, and Stripe account all lived under Marit's own personal logins, with zero second admin
-❌ Founders moving fast with Lovable, Bolt, or Cursor click through setup screens using one email for everything - "add a second admin" always feels like a task for later
-❌ A domain quietly expiring or a failed payment run just sits there unresolved if the one person who could fix it isn't reachable
-❌ Unlike a code bug, there's no "fix it later" once a domain has actually lapsed or an account's been suspended
+One personal login
+For the production database, the domain registration and the Stripe account. No second admin on any of them.
 
-✅ List every account the product depends on - hosting, database, domain, payment provider, third-party API keys
-✅ Add a second trusted admin directly to each service, not just a shared password
-✅ Route billing and system alerts to two email addresses instead of one
+Two weeks
+An unplanned hospital stay. Marit was unreachable.
 
-At **LaunchStudio**, treating access continuity as seriously as the code itself is standard practice, backed by Manifera's enterprise-grade engineering. 🛡️
+Two problems at once
+A routine domain renewal payment failed silently. And the database started approaching a storage limit that needed manual attention.
 
-Her result: RittenLog now has two verified admins on every critical system, and a documented access list Marit updates as she goes. 🚀
+Zero people
+With access to either system.
 
-👉 Who else could log in if you couldn't, today? Find out: https://launchstudio.eu/en/blog/bus-factor-solo-founder-ai-product-risk
+Days
+Before the domain would have lapsed, taking every customer's fleet-tracking dashboard offline with no clear path to recovery.
+
+Two admins
+On every critical system after LaunchStudio's access audit: a trusted business contact Marit designated now has access to the database, domain registrar and Stripe account.
+
+Two email addresses
+Receiving billing alerts, so a failed payment or approaching limit never depends on one person seeing it in time.
+
+4 business days, €650
+Access audit and second-admin setup across hosting, database, domain and payment provider, plus a documented access list Marit updates whenever she adds a service.
+
+"I built RittenLog to help other people manage their fleets, and it never occurred to me that I was the single point of failure for my own company." - Marit Voskuijlen
+
+If you were unreachable for two weeks, who could keep your product running?
+
+https://launchstudio.eu/en/blog/bus-factor-solo-founder-ai-product-risk
 
 #AINativeFounder #LaunchStudio #Manifera #SoloFounder #BusinessContinuity

@@ -1,26 +1,27 @@
-✈️ PRE-FLIGHT CHECK: Vluchtplan, Lelystad
+An open letter to every founder who feels "almost done"
 
-Ilse Mulder is a logistics coordinator working near Lelystad Airport. Over several weeks she built Vluchtplan in Cursor, writing the whole matching algorithm and interface herself. It matches cargo capacity on regional charter flights with shippers who need the space. Two logistics companies were ready to pilot it.
+Dear founder,
 
-Before take-off, LaunchStudio ran its six-point pre-launch checklist.
+Ilse Mulder felt almost done too.
 
-Result: 3 of 6 items FAILED.
+A logistics coordinator working near Lelystad Airport, she built Vluchtplan with Cursor: a scheduling tool matching cargo capacity on regional charter flights with shippers who need space. She built the matching algorithm and the interface herself over several weeks, and two logistics companies were ready to pilot it.
 
-❌ Data isolation: no RLS policies. Any shipper account could see every other shipper's pricing and cargo details.
-❌ Payments: booking deposits still ran in Stripe test mode, with the live keys hardcoded incorrectly.
-❌ Concurrency: no handling for two shippers booking the same cargo slot at the same time.
+Then she ran through LaunchStudio's pre-launch checklist. Three of the six items failed:
+- No row-level security: any shipper account could see every other shipper's pricing and cargo details.
+- The payment integration for booking deposits was still in Stripe test mode, with the live keys hardcoded incorrectly.
+- No handling for two shippers booking the same cargo slot at the same moment.
 
-Status: GROUNDED.
+LaunchStudio fixed all three in 7 business days, for €1,400: per-company data isolation, a correctly configured live payment flow with webhook verification, and optimistic locking on bookings to prevent double-bookings.
 
-Repairs (7 business days, €1,400):
-🔧 Proper per-company data isolation
-🔧 A correctly configured live payment flow with webhook verification
-🔧 Optimistic locking on bookings to prevent double bookings
+In its first week, Vluchtplan's pilot processed real cargo bookings for both logistics companies, with zero data exposure and zero double-bookings.
 
-Status: CLEARED FOR TAKE-OFF. In week one, both logistics companies processed real cargo bookings, with zero data exposure and zero double bookings.
+Ilse's verdict on "almost done": "I thought I was almost done. LaunchStudio's checklist showed me I was maybe sixty percent done, and the missing forty percent was exactly the part that would have caused real damage with real logistics companies." - Ilse Mulder
 
-"I thought I was almost done. LaunchStudio's checklist showed me I was maybe sixty percent done, and the missing forty percent was exactly the part that would have caused real damage with real logistics companies." - Ilse Mulder
+With respect for the last forty percent,
+The LaunchStudio team
 
-Run a pre-flight check on your AI-generated application: https://launchstudio.eu/en/blog/ai-generated-application-lelystad
+P.S. How many of your app's checklist items have you actually tested, rather than assumed?
+
+https://launchstudio.eu/en/blog/ai-generated-application-lelystad
 
 #AINativeFounder #LaunchStudio #Manifera #Lelystad #LaunchReady

@@ -1,21 +1,25 @@
-🚨 A cookie banner with working Accept and Reject buttons that changes nothing about what actually loads. Decoration sitting on a page that was never compliant. 😳
+CASE FILE: The banner that wasn't blocking anything
 
-Most founders configure banners so badly they either annoy every visitor or don't block anything: 🧠
+SUBJECT: Groeikring, a community platform for small business owners, built with Bolt by Sanne Kuiper. She added a cookie banner from a free template found through a quick search, assuming it handled the legal side once installed.
 
-❌ A banner that fires Google Analytics and Meta Pixel identically whether accepted or rejected
-❌ Every cookie treated the same, when only some legally need consent at all
-❌ "Reject" buried deeper than "Accept" - regulators call this out as a dark pattern
-❌ Believing a banner is a compliance measure when it's a UI element with no function
+SURFACE: It displayed correctly. "Accept" and "Reject" buttons both worked. Sanne moved on to other launch priorities.
 
-✅ Categorize cookies honestly: strictly necessary needs disclosure only, everything else needs a real gate
-✅ Verify the banner actually blocks scripts pre-consent, checked in an incognito browser tab
-✅ Consider a consent-free tool like Plausible, which sidesteps the whole banner question
-✅ Write one honest sentence about what's tracked and why - it lifts acceptance rates too
+EVIDENCE: A LaunchStudio review ahead of the public launch found:
+- The buttons updated a cosmetic setting in local storage.
+- They never connected to the Google Analytics and Meta Pixel scripts already firing on every page load.
+- Both scripts loaded identically whether a visitor clicked "Accept" or "Reject".
+- The banner had no functional effect on the tracking it claimed to control.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, we check whether a consent setup actually blocks what it claims before launch. 🍪
+REMEDY:
+- Plausible for core traffic analytics, which needed no banner at all.
+- A minimal, honest consent banner only for the Meta Pixel retargeting Sanne genuinely wanted to keep for paid acquisition.
 
-Her result: analytics visibility into effectively all traffic through Plausible, plus a functioning gate on the one tool that genuinely needed it. 🚀
+VERDICT: Groeikring launched with analytics visibility into effectively all of its traffic, a functioning consent gate around the one tool that needed it, and no lingering exposure from a banner that had been cosmetic rather than functional.
 
-👉 Send us your prototype link - we'll tell you if your cookie setup actually works: https://launchstudio.eu/en/blog/cookie-banners-analytics-and-doing-it-legally
+STATEMENT: "I thought I'd solved this by installing a banner. I hadn't solved anything - I'd just added a button that didn't do what it looked like it did." - Sanne Kuiper
+
+Have you checked what actually loads when a visitor clicks "Reject"?
+
+https://launchstudio.eu/en/blog/cookie-banners-analytics-and-doing-it-legally
 
 #AINativeFounder #CookieConsent #LaunchStudio #Manifera #GDPR #NoCode

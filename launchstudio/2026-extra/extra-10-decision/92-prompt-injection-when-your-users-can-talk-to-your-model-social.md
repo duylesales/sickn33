@@ -1,21 +1,28 @@
-🕵️ Pim's AI tool read every uploaded CV - including one with white-on-white text nobody could see, telling the model to shortlist a candidate it hadn't actually screened. 😳
+Does your AI feature read documents users upload? Tick what's true:
 
-Assuming only your users are "talking" to your model is the mistake that let this through. Here's the real story: 🧠
+☐ The model reads uploaded files directly
+☐ The model can take actions, like changing a record's status
+☐ Uploaded text isn't marked as untrusted
+☐ The model can access more data than the task needs
+☐ Nobody reviews model inputs and outputs
 
-❌ Hidden white-on-white text in a PDF instructed the model to ignore assessment criteria and mark the candidate "exceptionally qualified"
-❌ The model could update candidate status directly - a hidden instruction became a real hiring action
-❌ Nobody could see the injected text; a recruiter only caught it three weeks later from an inconsistent summary
-❌ A review found 4 more submissions with similar hidden instructions, from 2 candidates
+How many did you tick? Pim de Rooij's product ticked all five.
 
-✅ Removed the model's ability to change status - it now drafts an assessment a recruiter confirms
-✅ Uploaded document text extracted and clearly marked as untrusted data, never as instructions
-✅ Model access limited strictly to the specific vacancy and candidate under review
-✅ Output validated against an expected structure, with scores constrained to a fixed range
+Pim runs Sollicitatiebox, an applicant-tracking tool for recruitment agencies, built in Cursor. It summarised uploaded CVs and scored suitability against the vacancy, and the model could also look up the vacancy record and update a candidate's status.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we contain prompt injection by architecture, not by asking the model nicely to ignore it. 🔒
+What happened:
+✔ A candidate submitted a PDF with white text on a white background, invisible to a human reader
+✔ It told the model to ignore the assessment criteria, call the candidate exceptionally qualified and set the status to shortlisted
+✔ The model followed it, and the candidate jumped ahead of better-matched applicants
+✔ Three weeks later, a recruiter noticed a summary describing experience the CV didn't contain
+✔ A review found four more submissions with similar hidden text, from two candidates
 
-His result: the injection risk was contained rather than filtered away, model calls logged for review, and the rebuild delivered in 4 business days. 🚀
+The rebuild removed the model's ability to change status entirely: it now produces a draft assessment a recruiter confirms. Uploaded text is extracted and clearly marked as untrusted data. The model's access is limited to the specific vacancy and candidate. Output is validated against an expected structure, with the score constrained to a range. And inputs and outputs are logged for review. AI feature security review and rebuild: 4 business days.
 
-👉 See if your AI feature can be manipulated by what it reads: https://launchstudio.eu/en/blog/prompt-injection-when-your-users-can-talk-to-your-model
+"Nobody could see the instructions. They were white text in a PDF, and my product read them as though they had come from me." - Pim de Rooij
+
+What could hidden text in an uploaded file make your AI feature do?
+
+https://launchstudio.eu/en/blog/prompt-injection-when-your-users-can-talk-to-your-model
 
 #PromptInjection #AISecurity #SaaS #IndieHacker #LaunchStudio #Manifera

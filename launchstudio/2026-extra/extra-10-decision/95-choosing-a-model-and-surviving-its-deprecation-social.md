@@ -1,21 +1,42 @@
-📬 A provider quietly updated Mert's model alias, applications started routing to the wrong reviewers, and his deprecation notice sat unread in an inbox he no longer checked. 😅
+Aanvraagfilter and the model that changed under it, in numbers.
 
-Trusting a model alias instead of pinning a version is how this happens invisibly. Here's the timeline: 🧠
+6 categories
+Mert Yıldız's Aanvraagfilter, built in Cursor, triages incoming grant applications for regional funds into six categories.
 
-❌ The classifier referenced a model by alias, so the provider's update changed behaviour with zero deployment on his side
-❌ Applications previously in one category began splitting across two others, breaking a fund's whole triage workflow
-❌ It took 11 days to notice, because model versions weren't recorded with outputs - he had to correlate patterns against release notes
-❌ The retirement notice for the old version had arrived 3 weeks earlier, to an unmonitored inbox
+1 alias
+The model was referenced by an alias, not a pinned version.
 
-✅ Pin every model to an explicit, dated version - never an alias that moves on its own
-✅ Build one call layer with per-task model selection, logging, and cost accounting
-✅ Record model and prompt version with every output so a shift can be diagnosed in minutes, not days
-✅ Put model retirement dates on the same review list as certificate and domain expiries
+1 silent update
+The provider moved the alias to a newer version. Nothing changed on Mert's side, so he didn't know.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make model migration a planned change, not a Tuesday-afternoon surprise. 🔁
+2 categories
+Applications once assigned to a general category started splitting across two others. One fund's triage workflow, built around the old distribution, began routing applications to the wrong reviewers.
 
-His result: a 50-application comparison set for future migrations, deprecation dates on a monitored review list, and the abstraction work delivered in 3 business days. 🚀
+11 days
+Before a reviewer noticed applications outside their remit.
 
-👉 Check whether your AI feature is running on a version you actually control: https://launchstudio.eu/en/blog/choosing-a-model-and-surviving-its-deprecation
+0 model versions recorded
+With outputs, so pinning down when behaviour changed meant correlating classification patterns against the provider's release notes.
+
+3 weeks earlier
+The deprecation notice for the original version had arrived, at an email address he no longer monitored.
+
+1 pinned version
+Plus a single call layer with per-task model selection, and model and prompt version stored with every classification.
+
+50 historical applications
+A comparison set for testing future migrations.
+
+4 days
+The deliberate migration to the newer version, with instruction adjustments.
+
+3 business days
+Model abstraction, version pinning and migration process. Deprecation dates now sit on the quarterly review list, and provider notices go to a monitored address.
+
+"The provider improved the model and my product started sending applications to the wrong people. I had not changed anything, which is exactly why it took eleven days to work out." - Mert Yıldız
+
+Is your model pinned to a version, or to an alias that can change overnight?
+
+https://launchstudio.eu/en/blog/choosing-a-model-and-surviving-its-deprecation
 
 #LLMOps #ModelDeprecation #SaaS #IndieHacker #LaunchStudio #Manifera

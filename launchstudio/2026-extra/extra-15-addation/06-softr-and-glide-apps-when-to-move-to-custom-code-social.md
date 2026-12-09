@@ -1,32 +1,39 @@
-5 signs your no-code app has outgrown its platform. Tolkplanner hit all five at once. 📈
+🎬 "The Portal That Hit Every Limit" (dramatized, but every fact is real)
 
-Mehmet Yilmaz runs an interpreting agency in Rotterdam that serves hospitals, municipalities and law firms. He built Tolkplanner in Softr on an Airtable base: clients request interpreters, interpreters accept assignments, the office tracks invoicing. It worked well for three years.
+SCENE 1. An interpreting agency in Rotterdam. Morning.
 
-1. Speed drops
-The base passed 60,000 assignment records. Pages took six to eight seconds. The office archived old data just to stay within plan limits.
+OFFICE: The assignment page is loading.
+MEHMET: Still?
+OFFICE: Six seconds. Sometimes eight.
+MEHMET: How many records now?
+OFFICE: Past 60,000. We're archiving old ones to stay inside the plan.
 
-2. Permissions get complicated
-A hospital group wanted separate access per department, with managers seeing all their departments. The existing filters couldn't express that cleanly.
+SCENE 2. A call with a hospital group.
 
-3. Costs scale per person
-Every new interpreter pushed per-user costs higher.
+HOSPITAL: Each department needs separate access. Managers see all their departments' bookings.
+MEHMET: (looking at his Softr filters) Let me get back to you.
 
-4. Automations fail quietly
-Twenty-two automations handled reminders and invoicing. Two had been failing silently for weeks.
+SCENE 3. The automation log.
 
-5. Tenders ask harder questions
-A municipal tender asked for EU data location and a processing agreement covering every platform involved.
+OFFICE: Twenty-two automations for reminders and invoicing. Two have been failing silently for weeks.
 
-The move (LaunchStudio, 15 business days, €6,900):
-→ Every table, view and automation documented
-→ A Postgres schema on Supabase in Frankfurt, with Row Level Security for organisations, departments, managers and interpreters
-→ The interface rebuilt with Lovable to closely match the old portal, plus an admin screen with validation and change history
-→ Automations turned into scheduled functions with logging and alerts
-→ All 60,000 historical records migrated, archived ones included
+SCENE 4. A municipal tender lands.
 
-Now: pages load in under a second, platform costs are down roughly 60%, the tender went in with one clear data processing description, and the hospital's department structure went live the same month.
+TENDER: EU data location. A full processing agreement covering every platform involved.
 
-"Softr carried my business for three years. When it stopped fitting, I needed someone who understood both what it did well and what we had to rebuild." - Mehmet Yilmaz
+CUT TO: LaunchStudio, 15 business days, €6,900.
+• Every table, view and automation documented
+• A Postgres schema on Supabase in Frankfurt, with Row Level Security for organisations, departments, managers and interpreters
+• The interface rebuilt with Lovable, closely matching the old portal
+• An admin screen with validation and change history to replace the Airtable grid
+• Automations as scheduled functions with logging and alerts
+• All 60,000 records migrated, archived ones included
+
+FINAL SCENE. Pages load in under a second. Platform costs down roughly 60%. The tender goes in with one clear data processing description, and the hospital's department structure goes live the same month.
+
+MEHMET: "Softr carried my business for three years. When it stopped fitting, I needed someone who understood both what it did well and what we had to rebuild."
+
+Running on Softr or Glide and recognising a scene?
 
 https://launchstudio.eu/en/blog/softr-and-glide-apps-when-to-move-to-custom-code
 

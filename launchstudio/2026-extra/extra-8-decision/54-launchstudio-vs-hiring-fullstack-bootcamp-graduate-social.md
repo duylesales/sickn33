@@ -1,21 +1,25 @@
-🚨 Three weeks and €3,600 into a bootcamp grad's €30/hour work, she was stuck on two things: Mollie webhook verification and Supabase RLS policies the bootcamp never covered. 😳
+CASE FILE: The bootcamp hire who said "I'm stuck"
 
-The developer was talented - and transparent about being stuck. That's the actual gap a twelve-week curriculum can't close in time for a launch deadline: 🧠
+SUBJECT: FeestFlow, an AI-powered party planning tool matching venues, caterers and entertainment to budget and guest count, built with Lovable by Annelies de Graaf, a former event planner in Den Haag.
 
-❌ 31 bootcamp grads offering €25–35/hour look cheaper than a €2,500 LaunchStudio quote - until you count the hours
-❌ Curricula stop short of RLS design, webhook signature verification, and PSD2/SCA compliance
-❌ A non-technical founder can't code-review a junior dev - leading to API keys in the frontend, skipped webhook checks, client-side-only auth
-❌ Realistic bootcamp-path total once rework and management time are counted: €4,000–€12,000 over 6–12 weeks
+HIRE: Ready to launch, Annelies hired a graduate from a well-regarded Amsterdam bootcamp at €30/hour.
 
-✅ LaunchStudio: €800–€3,500 fixed price, scoped after a code audit, delivered in 1–3 weeks, zero founder management time
-✅ Solves exactly the blockers curricula skip - Mollie/Stripe webhooks, RLS policies, production deployment
-✅ Complements an existing junior hire instead of replacing them - scoped work alongside their ongoing features
-✅ Delivered by Manifera engineers who've shipped 160+ production projects
+EVIDENCE:
+- After three weeks and roughly €3,600, the developer had made progress on several fronts.
+- Two specific blockers stalled the work: Mollie payment integration with proper webhook verification (the bootcamp covered Stripe tutorials, not Mollie's API), and Supabase Row-Level Security policies to stop one event organiser viewing another's vendor quotes.
+- The developer was transparent about being stuck and suggested bringing in a more senior resource for those pieces.
 
-**LaunchStudio** brings Manifera's enterprise-grade engineering to founders who need production, not payroll - 11+ years behind every fixed-price engagement. 🔍
+REMEDY (LaunchStudio, Launch Ready Package, payment integration and RLS, live in 6 business days, €1,600):
+- Audit of the existing code, including the graduate's additions.
+- Mollie payment integration and RLS policies delivered as a fixed-price engagement.
+- The graduate's other work left intact.
 
-Her result: FeestFlow launched with production-grade payments and data isolation for €1,600 in 6 business days - and her bootcamp hire kept building features on a foundation she could finally trust. 🚀
+VERDICT: FeestFlow launched with production-grade payments and data isolation. The graduate stayed on as Annelies's ongoing developer for feature work, now inside a properly secured architecture to learn from instead of having to invent one.
 
-👉 Get a fixed-price quote for the blockers your junior hire is stuck on: https://launchstudio.eu/en/blog/launchstudio-vs-hiring-fullstack-bootcamp-graduate
+STATEMENT: "I don't regret hiring her - she's great and she's still building features. I just needed someone who'd done Mollie webhooks before to do the Mollie webhooks. That's not a learning exercise, that's a launch blocker." - Annelies de Graaf
+
+Which of your launch blockers is being treated as a learning exercise?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-hiring-fullstack-bootcamp-graduate
 
 #LaunchStudio #Manifera #HiringDevelopers #FixedPrice #VibeCoding #StartupHiring #ProductionReady

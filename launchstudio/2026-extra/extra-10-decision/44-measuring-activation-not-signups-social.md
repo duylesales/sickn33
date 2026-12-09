@@ -1,21 +1,30 @@
-🚨 Femke van Dijk had been proudly reporting 61% activation at Roosterly for months - logged in twice, counted as "activated." The real number was 24%. 😳
+CASE FILE: The activation metric nobody pressure-tested
 
-A generous activation definition feels reassuring right up until it hides the actual problem. Here's the trap: 🧠
+SUBJECT: Roosterly, a shift-scheduling SaaS for retail teams, founder Femke van Dijk.
 
-❌ "Logged in more than once" predicts almost nothing - it's functionally the same vanity metric as signups
-❌ The 37-point gap between the lazy and real definitions was almost entirely managers who never got a schedule in front of their team
-❌ A whole quarter got spent optimising onboarding copy for a number that was never the bottleneck
-❌ Activation borrowed from someone else's SaaS category, never validated against your own retention data, is a guess wearing a percentage sign
+OLD DEFINITION: "Activated" meant anyone who'd logged in more than once.
+OLD NUMBER: A comfortable 61%.
+OLD WORK: A quarter spent optimising onboarding copy to push it higher.
 
-✅ Name the value your product delivers in one sentence, from the user's side, not yours
-✅ Find the smallest action that proves that value was actually delivered, not just accessed
-✅ Validate the candidate against 6-8 weeks of retention data before trusting it
-✅ If activation sits above 70% or below 10%, it's measuring the wrong thing
+NEW DEFINITION: Published a shift schedule that at least one team member confirmed seeing. The moment that matched what Roosterly is actually for.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the activation instrumentation that tells founders what's really happening beneath a comfortable-looking dashboard. 🎯
+NEW NUMBER: 24%.
 
-Her result: real activation rose from 24% to 43% in six weeks, and 90-day retention improved by roughly a third - delivered in 6 business days alongside an ongoing plan. 🚀
+EVIDENCE: The 37-point gap was almost entirely managers who created an account, poked around, and never got a single shift schedule in front of their team.
 
-👉 Check whether your "activation" number is measuring anything: https://launchstudio.eu/en/blog/measuring-activation-not-signups
+REMEDY:
+- The next sprint stopped touching onboarding copy entirely.
+- The team built a guided first-schedule flow, walking a new manager through publishing one real schedule before they could close the setup wizard.
+- Activation instrumentation and cohort analysis delivered in 6 business days, alongside an ongoing managed plan.
+
+VERDICT:
+- Real activation rose from 24% to 43% over six weeks.
+- 90-day retention for that cohort improved by roughly a third compared with the cohort before.
+
+STATEMENT: "We'd been polishing a metric that measured whether people clicked around, not whether the product did its job. The moment we fixed the definition, we stopped guessing what to build next." - Femke van Dijk
+
+Does your activation metric measure clicks, or the moment your product does its job?
+
+https://launchstudio.eu/en/blog/measuring-activation-not-signups
 
 #ActivationMetric #SaaSGrowth #ProductAnalytics #FounderLife #LaunchStudio #Manifera

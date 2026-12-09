@@ -1,20 +1,26 @@
-🚨 Nora Ibrahimi, a founder in Rotterdam, built HealthTrackr - a wellness app tracking symptoms, mood, and sleep for people managing chronic conditions - using Cursor. She'd added a cookie banner and a template-generated privacy policy, which felt like reasonable due diligence for a solo founder juggling everything herself. It wasn't close to enough. 😬
+An open letter to every founder whose app handles health data
 
-A privacy policy describes what your app should do with data. GDPR cares about what it actually does. 🧠
+Dear founder,
 
-❌ Symptom logs and medication notes fall under GDPR's special category data rules, requiring far more specific consent than her generic template provided
-❌ There was no functioning way for a user to fully export or delete their own data on request
-❌ Hosting sat on a tier she'd never actually checked the data region for
-❌ None of this was visible in the app itself - it only shows up when someone asks the right architectural questions
+A cookie banner and a privacy policy template feel like reasonable due diligence, especially when you're a solo technical founder juggling everything. Nora Ibrahimi thought so too.
 
-✅ Add a proper consent flow specific to health data, not a generic cookie banner
-✅ Build working data export and deletion functions tied to each user account
-✅ Migrate hosting to a confirmed EU region and enable logging for future breach detection
+She built HealthTrackr with Cursor in Rotterdam: a personal wellness app tracking symptoms, mood and sleep for people managing chronic conditions. Before a planned public launch, she brought it to LaunchStudio. Here's what the template didn't cover:
+- Symptom logs and medication notes fall squarely under GDPR's special category data rules, which require explicit consent language far more specific than a generic policy.
+- There was no functioning way for a user to fully export or delete their data on request.
+- Everything was stored on a hosting tier whose data region she hadn't checked.
 
-At **LaunchStudio**, we treat GDPR readiness as standard production hardening, not a separate legal specialty - backed by Manifera's 11+ years delivering compliant enterprise software for clients like Vodafone and TNO. 🛡️
+In 7 business days, for €2,400, LaunchStudio engineers:
+- added a proper consent flow specific to health data,
+- built working data export and deletion functions tied to each user account,
+- and migrated hosting to a confirmed EU region, with logging enabled for future breach detection.
 
-Nora's result: a compliant consent flow, working data rights functions, and confirmed EU hosting - completed in 7 business days ahead of her public launch. 🚀
+Nora put it plainly: "I thought a privacy policy template covered me. It didn't even come close to what health data specifically requires." - Nora Ibrahimi
 
-👉 Building an AI app that touches health, financial, or other sensitive data? Check this list before you launch: https://launchstudio.eu/en/blog/the-privacy-issues-with-ai-apps-that-gdpr
+With care for your users' most sensitive data,
+The LaunchStudio team
+
+P.S. If a user asked you today to delete everything you hold about them, could your app actually do it?
+
+https://launchstudio.eu/en/blog/the-privacy-issues-with-ai-apps-that-gdpr
 
 #AINativeFounder #LaunchStudio #Manifera #GDPR #DataPrivacy

@@ -1,21 +1,23 @@
-🤫 His client's testimonial praised the agency's "thorough, full-stack security process." The client never learned a specialist partner handled the payment and data isolation work. That's the whole point. 🎭
+Myths about white-label backend partners.
 
-Agencies selling AI-built MVPs have a requirement most vendors can't meet: total invisibility. Here's what that actually takes: 🧠
+Merijn Talsma runs Talsma Digital, a small product design agency in Amsterdam that builds AI-generated MVPs with Lovable, sold as one all-inclusive "idea to launch-ready product" engagement. For a fitness-industry client, his team delivered FitPlan Pro, an AI coaching app matching clients with personalised workout plans based on equipment and goals, as a polished prototype well within the timeline.
 
-❌ A stray reference in a support email can break the trust in a single moment
-❌ Communication with the end client instead of the agency = exposure risk
-❌ Handoff docs that don't match the agency's own branding = questions nobody wants
-❌ Attempting deep security work outside your core expertise = the real reputation risk
+MYTH: If your agency delivered the prototype, it can verify everything before launch.
+FACT: From two earlier projects, Merijn knew his in-house team wasn't equipped to properly verify FitPlan Pro's payment integration and user data isolation before the planned public launch.
 
-✅ All communication routes through the agency, never the client
-✅ Documentation formatted for the agency's own branding, every time
-✅ Commit history clean of anything that reads as unusual to the client's own team
-✅ Invisibility as the default operating mode - not a special request per project
+MYTH: Bringing in a partner means the client will notice.
+FACT: Under a standing white-label arrangement, all communication went through Merijn, handoff documentation used Talsma Digital's branding, and the commit history held nothing that would look unusual to the client's team.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we work as your silent, white-label partner. 🤝
+MYTH: Behind-the-scenes work means less control for the agency.
+FACT: LaunchStudio closed the payment webhook verification and multi-tenant data isolation gaps within the agreed window, reporting progress to Merijn alone. Relaunch & Scale Package: live in 13 business days, €3,200.
 
-His result: client delivered a production-ready product on schedule, credited it entirely to the agency's own process. 🚀
+MYTH: The client gets less than they paid for.
+FACT: FitPlan Pro was delivered on schedule and fully production-ready. The client's testimonial praised the agency's "thorough, full-stack process", specifically the security work.
 
-👉 Discuss a white-label arrangement for your client roster: https://launchstudio.eu/en/blog/agency-white-label-client-never-knows-case-study
+"My client thinks Talsma Digital just does this well end to end, and in the way that actually matters to them - a safe, working product delivered by the team they hired - that's true. What happens behind that is my process to manage, and it's never once come up, and it never needs to." - Merijn Talsma
+
+What part of "launch-ready" can your agency not verify in-house?
+
+https://launchstudio.eu/en/blog/agency-white-label-client-never-knows-case-study
 
 #AgencyLife #WhiteLabel #FreelanceAgency #LaunchStudio #Manifera #AICoding

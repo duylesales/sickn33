@@ -1,28 +1,32 @@
-Lotte Brink thought the insurance form was paperwork. It turned out to be the first honest security review her product ever had. 📄
+🛡️ Myths about cyber insurance for a small SaaS
 
-She built Huurdersportaal with Lovable and Supabase: a portal for small property managers where tenants report maintenance issues, upload documents and receive announcements. A housing association in Gelderland with around 3,000 homes wanted to use it. The contract required cyber insurance with a minimum insured amount, next to professional liability cover.
+MYTH: "The insurance form is just paperwork."
+FACT: Lotte Brink built Huurdersportaal with Lovable and Supabase, a portal where tenants report maintenance issues, upload documents and receive announcements. A housing association in Gelderland with around 3,000 homes required cyber insurance in the contract. Her honest answers on the insurer's application brought back a conditional offer, a high premium and a list of issues to fix within 60 days.
 
-Her broker sent the insurer's application, and Lotte answered honestly. The answers came back as a conditional offer: a high premium, and several issues to fix within 60 days.
+MYTH: "Passwords are enough for admin dashboards."
+FACT: Hosting, domain registrar and database dashboards had no MFA.
 
-What the honest answers had revealed:
-• No MFA on her hosting, domain registrar and database dashboards
-• A former freelancer who still had access to the repository and the Supabase project
-• Backups that had never been restored
-• Dependencies untouched since the app was generated
-• Email sent without DMARC
+MYTH: "Old collaborators don't matter."
+FACT: A former freelancer still had access to the repository and the Supabase project.
 
-And a quick review found something the form hadn't even asked about: tenant documents, identity documents included, in a storage bucket any logged-in user could read.
+MYTH: "Generated apps stay up to date."
+FACT: Dependencies hadn't been updated since the app was generated. Backups had never been restored. Email went out without DMARC.
 
-So LaunchStudio got to work (8 business days, €2,900):
-→ MFA on every critical service, named accounts instead of shared logins, the freelancer's access removed
-→ Tenant documents in private storage, with per-tenant Row Level Security and signed links
-→ Secrets scanned and rotated, dependencies updated, automated vulnerability alerts
-→ SPF, DKIM and DMARC configured
-→ A documented restore test, monitoring and alerts, and a one-page incident procedure
+MYTH: "Logged-in means authorised."
+FACT: Tenant documents, including identity documents, sat in a bucket readable by any logged-in user.
 
-Lotte updated her application with evidence for every answer. The insurer removed the conditions and offered cover at a substantially lower premium. The housing association signed, and the same evidence pack now answers customer security questionnaires.
+What LaunchStudio fixed in 8 business days (€2,900):
+• MFA on every critical service, named accounts instead of shared logins, the freelancer's access removed
+• Tenant documents in private storage with per-tenant Row Level Security and signed links
+• Secrets scanned and rotated, dependencies updated with vulnerability alerts
+• SPF, DKIM and DMARC configured
+• A documented restore test, monitoring and alerts, and a one-page incident procedure
+
+Lotte updated her application with evidence for each answer. The insurer removed the conditions and offered a substantially lower premium. The housing association signed.
 
 "The insurance form was the first honest security review my product ever had. Fixing what it found made the product safer and the policy cheaper." - Lotte Brink
+
+Applying for cyber insurance?
 
 https://launchstudio.eu/en/blog/cyber-insurance-for-small-saas-in-the-netherlands
 

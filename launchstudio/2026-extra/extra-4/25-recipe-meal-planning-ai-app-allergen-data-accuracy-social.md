@@ -1,20 +1,20 @@
-🚨 A user with a flagged nut allergy tapped MaaltijdPlan's "swap this recipe" button one evening. The app suggested a dish containing almonds - the exact allergen on her profile. She caught it before cooking. She never trusted the app again, and told Iris Bosch exactly why she was cancelling. 😳
+A recipe swap that ignored the allergy list. MaaltijdPlan, before and after.
 
-An allergen filter that works on the main screen and nothing else isn't a safety feature - it's a false sense of one. 🧠
+Iris Bosch built MaaltijdPlan with Bolt: a meal planning and grocery list app for busy households around her home city of Gouda. Users set dietary restrictions and allergens once during onboarding, and the weekly planner respected them correctly. Iris was proud of a newer feature: an AI-assisted "swap this recipe" button. Then a user with a flagged nut allergy pressed it, and got a recipe containing almonds. She caught it before cooking. She didn't trust the app again, and told Iris exactly why she was cancelling.
 
-❌ The main weekly meal plan correctly filtered allergens - but the "swap" feature queried the recipe database directly, with the allergen filter never wired in
-❌ Each AI-assisted extra (swap, regenerate, grocery export) was built as its own feature request, without the original filtering logic carried over
-❌ Everything "worked" in testing because Iris tested the feature she'd just built, not its interaction with every other constraint already on file
-❌ Industry research puts the share of AI-generated code with security or correctness gaps at around 45% - constraint-handling gaps like this are a real chunk of that number
+BEFORE ➜ AFTER
 
-✅ Centralize allergen filtering into a single shared function every recipe-serving feature must call before returning results
-✅ Deliberately test every AI-suggestion, regenerate, and export flow against a fake allergen - not just the main screen
-✅ Add an automated test that fails the build if any new recipe-serving path skips the allergen check
+The swap query matched cuisine and prep time, but the planner's allergen filter was never wired in ➜ Allergen filtering centralised into one shared function
+Each feature filtered (or didn't) on its own ➜ Planner, swap, regenerate and grocery list all call the same check before returning results
+A new feature could silently bypass the allergy list ➜ Future features can't accidentally skip it
+No safety net in the build ➜ An automated test that fails the build if any recipe-serving code path skips the allergen check
 
-At **LaunchStudio**, our audits for consumer food and health apps specifically test cross-feature constraint enforcement, not just the feature it was originally built for. Backed by Manifera's 11+ years of production engineering. 🛡️
+Cross-feature allergen audit and centralised filtering fix: 5 business days, €950.
 
-Iris's result: MaaltijdPlan now enforces allergen rules at one shared layer instead of per-feature, closing the gap for good. 🚀
+"I genuinely thought I'd built a safe app because the main planner worked. I had no idea a feature I was proud of was the one putting users at risk. LaunchStudio didn't just fix the bug, they showed me the exact pattern to avoid every time I add something new." - Iris Bosch
 
-👉 Building a food, health, or safety-critical app with AI? Get a free cross-feature check: https://launchstudio.eu/en/blog/recipe-meal-planning-ai-app-allergen-data-accuracy
+Does every feature in your app apply your safety rules, or only the first one you built?
+
+https://launchstudio.eu/en/blog/recipe-meal-planning-ai-app-allergen-data-accuracy
 
 #AINativeFounder #LaunchStudio #Manifera #FoodTech #AISecure

@@ -1,20 +1,26 @@
-⚠️ Femke Bakker built MillOps - a quality-control tracking tool for regional food producers - using v0 over several weeks of evenings, and had three local producers piloting it within a month. Then a bad migration silently dropped a production table.
+CASE FILE: The table that disappeared in Zaanstad
 
-Nobody had configured backups, because v0 had no reason to - it wasn't in Femke's prompts. 🧠
+SUBJECT: MillOps, built by Femke Bakker, a food-safety consultant turned founder in Zaanstad. A quality-control tool where small regional food producers log batch testing and hygiene checks, a niche shaped by the area's food manufacturing heritage. Built with v0 over several weeks of evenings. Three local producers piloting within a month.
 
-❌ The database had zero backup configuration from day one
-❌ A routine feature update accidentally dropped a production table
-❌ Three weeks of one producer's batch testing records were gone, with no way back
-❌ Femke assumed "the app works" automatically meant "the data is safe"
+INCIDENT: A bad migration during a feature update accidentally dropped a production table. Three weeks of one producer's batch records were gone.
 
-✅ Add automated daily backups with point-in-time recovery
-✅ Build a staging environment so migrations get tested before they touch live data
-✅ Treat backup infrastructure as a one-time setup, not an afterthought
+EVIDENCE:
+- No backup configuration at all.
+- v0 had no reason to set one up by default: it wasn't in Femke's prompts.
+- No staging environment, so migrations ran straight against live data.
+- No way to recover the lost records.
 
-At **LaunchStudio**, Manifera's 120+ engineers and 11+ years of production experience mean this is exactly the kind of gap we check for by default. 🛡️
+REMEDY (LaunchStudio, 5 business days, €1,100):
+- The database rebuilt with automated daily backups.
+- Point-in-time recovery.
+- A staging environment, so future migrations are tested before touching live data.
 
-MillOps now runs with a 30-day recovery window and has processed two further schema changes with zero data loss. 🚀
+VERDICT: MillOps now runs with a 30-day recovery window, and has since processed two further schema changes with zero data loss.
 
-👉 Using AI to code your MVP? Get a fixed-scope production check before you scale: https://launchstudio.eu/en/blog/ai-to-code-zaanstad
+STATEMENT: "I didn't even know 'backups' was something I needed to think about separately. I thought if the app worked, the data was just... safe." - Femke Bakker
+
+If a migration dropped a table tonight, how far back could you recover?
+
+https://launchstudio.eu/en/blog/ai-to-code-zaanstad
 
 #AINativeFounder #LaunchStudio #Manifera #AItoCode #Zaanstad

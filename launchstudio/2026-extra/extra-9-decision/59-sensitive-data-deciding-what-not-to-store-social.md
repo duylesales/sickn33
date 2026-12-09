@@ -1,21 +1,23 @@
-🚨 A free-text "session_notes" column, added as a placeholder for a feature that never shipped. A few early users started typing real clinical notes into it anyway. 😳
+Joris Dekker never decided to store clinical notes in plaintext. He never decided anything about that field at all.
 
-Data you never stored can't leak, can't be subpoenaed, and doesn't need a deletion process built for it: 🧠
+Joris built Spreekuur, a scheduling tool for independent therapists to manage client appointments, using Cursor over several intense weekends. He moved fast, and the schema grew organically as features were added.
 
-❌ A special-category health field with no encryption, visible to every debug query
-❌ Password reset requests logging the full request body into a third-party tracker
-❌ A phone number field nobody's used since a "maybe we'll add SMS" idea
-❌ Raw card numbers or ID documents stored directly instead of tokenized at the processor
+Early on, a free-text "session_notes" column appeared. A placeholder for a "maybe someday" feature that never shipped. Cursor had generated it, and nobody revisited whether it should exist.
 
-✅ Ask "does a real feature break without this field" for every schema column
-✅ Tokenize payment data at the processor - never let raw card numbers touch your database
-✅ Configure field-level redaction in your logging tool before sensitive data reaches it
-✅ Strip personal identifiers before an AI API call, reinsert them after the response
+But a handful of early users found it. And they started typing genuine clinical notes into it.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production security work, we audit exactly this kind of unnecessary exposure before it becomes a liability. 🔒
+No encryption. No access restriction beyond standard row-level security. Fully visible to Joris's own debugging queries.
 
-His result: the field either removed or properly encrypted, and a schema he could describe field by field in review. 🚀
+Ahead of a partnership with a therapy practice network, LaunchStudio ran a review. The field was flagged immediately: effectively unmanaged special category health data, in a plaintext column, never part of any deliberate product decision.
 
-👉 Send us your prototype link for free feedback on what your schema is storing: https://launchstudio.eu/en/blog/sensitive-data-deciding-what-not-to-store
+The fix had two paths. For users not actively using the field, remove it entirely. For active users, migrate their notes to an application-layer-encrypted column, with access logged and restricted to the individual therapist's own session.
+
+Spreekuur launched the practice-network partnership with a schema Joris could describe field by field. The resolved field became the centrepiece of an honest, specific answer in the network's own security review, instead of a liability he'd have had to disclose reactively.
+
+"I didn't consciously decide to store clinical notes insecurely. I just never consciously decided anything about that field at all - it was just there, from a feature I forgot I'd half-built." - Joris Dekker
+
+Which columns in your database did nobody consciously decide to keep?
+
+https://launchstudio.eu/en/blog/sensitive-data-deciding-what-not-to-store
 
 #IndieHacker #DataMinimisation #LaunchStudio #Manifera #GDPR #AICoding

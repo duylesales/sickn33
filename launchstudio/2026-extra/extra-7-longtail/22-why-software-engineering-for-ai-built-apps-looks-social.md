@@ -1,20 +1,23 @@
-🚨 Kasper Vermeulen, a developer himself, built FactuFlow - an invoicing tool for freelance consultants - using Cursor. He figured connecting a payment provider and deploying to production was a weekend job. Six weeks later he was still debugging a deployment pipeline that worked locally and failed intermittently in production, with no pattern he could isolate. 😬
+Kasper Vermeulen thought it would take a weekend.
 
-Knowing how to code and knowing how to audit code you didn't write are different skills. 🧠
+He's a developer. He built FactuFlow, an invoicing tool for freelance consultants, with Cursor, in Ghent. What was left seemed simple: connect a payment provider, deploy to production, done. Saturday and Sunday, maybe.
 
-❌ A race condition in how database migrations ran against the live environment kept breaking deploys in ways that looked random
-❌ The Stripe webhook handler was silently dropping a small percentage of payment confirmations
-❌ No proper CI/CD existed, so every deploy carried the same risk of repeating the same failure
-❌ The "weekend estimate" for finishing an AI-built prototype turned into six weekends of unstructured debugging
+The first weekend, the deployment pipeline worked locally and failed in production. The next weekend, it worked once, then failed again. Intermittently. No pattern he could isolate in the free time he had between client work.
 
-✅ Diagnose the actual race condition in the migration process, not just the symptom
-✅ Harden the Stripe webhook so payment confirmations stop silently dropping
-✅ Set up real CI/CD so future deploys don't repeat the same failure mode
+Six weeks later, he was still debugging.
 
-At **LaunchStudio**, we treat this as the 80% the tutorials never show - architecture, deployment, and data integrity work that Manifera's 120+ engineers handle daily across AI-generated codebases. 🛡️
+At that point Kasper did something practical: he asked LaunchStudio for an honest cost comparison against continuing to fight it himself.
 
-Kasper's result: a working deployment pipeline, a fixed webhook handler, and real CI/CD in place - delivered in 9 business days instead of another six weekends of guessing. 🚀
+The diagnosis came back with things he hadn't been looking for. The deployment failures were a race condition in how database migrations ran against the production environment. And the Stripe webhook handling had been silently dropping a small percentage of payment confirmations, a problem nobody had noticed.
 
-👉 Think your AI-built app just needs "a weekend" of production hardening? Get an honest scope first: https://launchstudio.eu/en/blog/why-software-engineering-for-ai-built-apps-looks
+In 9 business days, for €3,200, LaunchStudio fixed the deployment pipeline, hardened the Stripe webhook handling and set up proper CI/CD, so future deploys wouldn't repeat the same failure.
+
+Kasper's weekends are his own again. And his conclusion is one every technical founder working with AI-generated code should hear:
+
+"I'm a developer. I genuinely thought I'd save money doing it myself. I lost six weekends finding out that reading AI-generated code for the failure modes you didn't ask for is a different skill than writing new code." - Kasper Vermeulen
+
+How many weekends has your "quick" last step taken so far?
+
+https://launchstudio.eu/en/blog/why-software-engineering-for-ai-built-apps-looks
 
 #AINativeFounder #LaunchStudio #Manifera #SoftwareEngineering #AICodingTools

@@ -1,20 +1,21 @@
-🚨 A photographer friend with a cybersecurity day job noticed the password hashing implementation used an algorithm long considered inadequate for password storage - still commonly seen in general-purpose coding examples. Every login worked perfectly the entire time. Nothing suggested anything was wrong. 🔐
+FotoBoeking's outdated password hashing, phase by phase.
 
-AI in software engineering has gotten remarkably good at producing code that follows recognizable patterns quickly - including patterns once standard but superseded by better alternatives years ago. 🧠
+PHASE ONE: The build
+Twan Meijer, a former wedding photographer in Barneveld, built FotoBoeking with Cursor: an AI-assisted photography studio booking platform, with client accounts and booking history behind a standard email-and-password login. Every login worked perfectly.
 
-❌ Not all hashing algorithms offer equal protection - some designed for general-purpose speed compute extremely fast on modern hardware, making stolen hashes easier to reverse
-❌ Training data reflects code written across many years, including older algorithms that were reasonable choices when written
-❌ A password hashed with an outdated algorithm still hashes correctly and passes every functional test - the weakness only matters in a database breach
-❌ "It's hashed, so it's fine" is an easy, understandable gap - hashing is a spectrum of protection, not a single uniform level
+PHASE TWO: The chance discovery
+A photographer friend with a cybersecurity day job was helping Twan with an unrelated feature. Looking at the code out of professional curiosity, he noticed the password hashing used an algorithm long considered inadequate for password storage, though it still shows up often in general-purpose coding examples.
 
-✅ Replace an outdated hashing algorithm with a modern, purpose-built one
-✅ Carefully migrate existing stored hashes so users aren't disruptively forced to reset passwords
-✅ Established providers like Auth0 or Supabase Auth typically default to modern algorithms - custom-built auth carries higher risk
+PHASE THREE: The confirmation
+LaunchStudio's follow-up review confirmed the algorithm worked correctly, but offered meaningfully weaker protection than current best practice if the database were ever breached.
 
-At **LaunchStudio**, we check for exactly this pattern as part of our authentication security review. Backed by Manifera's 11+ years with modern cryptographic best practices in production systems. 🛡️
+PHASE FOUR: The fix
+Password hashing upgraded to a modern, purpose-built algorithm, with a safe migration path for existing accounts. No disruptive forced password resets for current users. Password hashing upgrade and safe account migration: 7 business days, €2,100.
 
-His result: password hashing upgraded to a modern algorithm, existing accounts safely migrated - zero disruptive resets. 🚀
+"Every login worked perfectly the entire time, so there was genuinely nothing to suggest anything was wrong. It took a friend who happened to know exactly what to look for, purely by chance, to notice at all." - Twan Meijer
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/where-ai-in-software-engineering-still-needs-a-human-second-look
+Which hashing algorithm protects your users' passwords?
+
+https://launchstudio.eu/en/blog/where-ai-in-software-engineering-still-needs-a-human-second-look
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #Authentication

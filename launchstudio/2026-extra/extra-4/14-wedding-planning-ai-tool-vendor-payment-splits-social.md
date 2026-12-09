@@ -1,20 +1,22 @@
-🚨 Two weeks before a real wedding, a planner needed to confirm which vendors had actually been paid out of a client's deposit. The app showed a total and a text note describing the intended split - nothing more. She ended up manually calling every vendor to confirm payment status, which was exactly the work the app was supposed to eliminate. 😳
+Two weeks before a wedding, a planner needed to know which vendors had actually been paid. The app couldn't tell her.
 
-Most payment demos show one client paying one vendor. Real weddings split one deposit across four. That's where the data model quietly breaks. 🧠
+The app was BruidsBudget, a wedding vendor payment coordination tool built with Lovable by Amber Timmermans, a founder in Den Bosch. Couples paid a single deposit toward their wedding budget, and planners allocated it across vendors inside the interface. Clients had asked for that split feature, and it worked.
 
-❌ Lovable's payment system stored "payment from client X to vendor Y" as one flat record - no way to represent one deposit funding four vendors at different percentages
-❌ The split existed only as a note field in the interface, not as structured, trackable payment records tied to each vendor
-❌ Nobody could answer "has the florist actually been paid, or is that money still sitting unallocated" with any confidence
-❌ The failure surfaces at the worst possible moment - final reconciliation, days before a date nobody can move
+But the allocation was never stored as structured, trackable data. The split lived in a note field. Not as individual payment records tied to each vendor.
 
-✅ A payment allocation table that separates the client-facing transaction from the per-vendor payout records it funds
-✅ Status tracking per allocation (pending, partially paid, fully paid) instead of one status for the whole transaction
-✅ A reconciliation view showing exactly which vendors have outstanding balances against a specific deposit
+So the planner looked, and saw the total deposit and a text note describing the intended split. No reliable record of what had been transferred and what was still pending. She had to contact each vendor manually to confirm payment status: exactly the reconciliation work the app was supposed to eliminate.
 
-At **LaunchStudio**, restructuring payment data models - without touching the interface your clients already know - is exactly the kind of architecture work we bring from Manifera's enterprise financial systems experience. 🛡️
+LaunchStudio restructured the payment data model:
+- one client deposit funding multiple tracked vendor allocations,
+- each allocation with its own status and payout record,
+- a reconciliation dashboard showing paid, pending and outstanding amounts per vendor, per wedding.
 
-Amber's result: BruidsBudget's planners can now confirm full vendor payment status for any wedding in under a minute, and the tool has since coordinated wedding vendor payments without a single manual reconciliation call. 🚀
+Planners can now confirm full vendor payment status for any wedding in under a minute, without a single manual reconciliation call. Payment allocation data model, per-vendor status tracking and reconciliation dashboard: 5 business days, €950.
 
-👉 Handling real money across multiple parties in your app? See how LaunchStudio scopes backend restructuring like this: https://launchstudio.eu/en/blog/wedding-planning-ai-tool-vendor-payment-splits
+"I built the split feature because clients asked for it, but I never thought about what happens when someone needs proof of what was actually paid. Two weeks before a wedding is the worst possible time to find that gap." - Amber Timmermans
+
+If someone asked for proof of what was actually paid, could your app show it?
+
+https://launchstudio.eu/en/blog/wedding-planning-ai-tool-vendor-payment-splits
 
 #AINativeFounder #LaunchStudio #Manifera #WeddingTech #Fintech

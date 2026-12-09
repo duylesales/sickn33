@@ -1,20 +1,28 @@
-🚨 Bram Groenewold built "HerstelBot," a maintenance-request app for property managers, with Cursor. A null-reference error kept crashing one request type, so he pasted the stack trace in and asked Cursor to fix it. It did - by wrapping the function in a broad try/catch. 😬
+"Fix the crash." (dramatized, real facts)
 
-An AI that fixes code has one goal: make the error you showed it stop happening. That's not the same as fixing what caused it. 🧠
+BRAM: Here's the stack trace. A null-reference error crashes the app on one request type. Fix it.
+CURSOR: Done. I've wrapped the failing function in a try/catch block.
+BRAM: (tests) No error. Shipping it.
 
-❌ The crash disappeared, but the underlying null value was still null
-❌ The function now failed silently instead of loudly - no error, no log, no signal
-❌ For one request category, the feature quietly did nothing at all
-❌ It took weeks before a property manager noticed requests weren't going through
+Weeks later.
 
-✅ Read the diff and ask: did this fix address the cause, or just catch the symptom?
-✅ Treat any try/catch, silent default, or logless early return as a flag, not a resolution
-✅ Ask the AI directly why the value was null in the first place - a real fix can answer that
+PROPERTY MANAGER: Requests in one category just aren't going through. No error. Nothing.
+BRAM: But the crash is fixed...
 
-At **LaunchStudio**, our engineers - including the Singapore-based team - spend a meaningful share of every codebase review hunting for exactly this pattern, backed by Manifera's enterprise-grade engineering. 🛡️
+(Bram brings HerstelBot to LaunchStudio.)
 
-His result: HerstelBot's maintenance flow now processes every request category correctly, with logging that would have caught the original bug in minutes instead of weeks. 🚀
+ENGINEER: The crash is hidden, not fixed. The underlying value is still null. The try/catch means the function now fails quietly instead of loudly. For a subset of maintenance requests, it silently does nothing and returns what looks like a normal empty state.
+BRAM: No crash, no log, no signal.
+ENGINEER: Exactly. So we remove the broad exception handler and follow the null back to where it starts. Here: a missing field in an upstream data transformation. We fix that source, not its effect.
+BRAM: And next time?
+ENGINEER: Structured logging around that data path, so any future null value surfaces immediately instead of vanishing.
 
-👉 Want a second pair of eyes on a fix an AI tool handed you? Describe your project through our process: https://launchstudio.eu/en/blog/ai-that-fixes-code-hide-not-fix
+Bram Groenewold, a founder in Woerden, built HerstelBot with Cursor: a small maintenance-request app for property managers. Root-cause trace and logging fix: 3 business days, €650. HerstelBot now processes every request category correctly, with logging that would have caught the original bug within minutes instead of weeks.
+
+"The scariest bugs aren't the ones that crash loudly. They're the ones the AI quietly taught to stop crashing." - Bram Groenewold
+
+When your AI tool "fixes" a crash, do you check whether it fixed the cause?
+
+https://launchstudio.eu/en/blog/ai-that-fixes-code-hide-not-fix
 
 #AINativeFounder #LaunchStudio #Manifera #AICodeReview #BugFixing

@@ -1,20 +1,23 @@
-🚨 Wietske had read this entire content series before her first call with LaunchStudio - and she showed up ready to apply the same scrutiny it teaches to the company that wrote it. Instead of accepting a general description of "we harden your codebase," she asked exactly what would be tested, how findings get verified, what a remediation summary would actually look like. 🔍
+Myths about trusting an "AI-ready" provider, including us.
 
-The one question that matters, applied without exception: can you make your claim specific enough that I could verify it myself? 🧠
+Wietske Bergsma, a founder in Zwolle, runs ZorgVolg, an AI tool coordinating home-care visit schedules for small care organisations. She read LaunchStudio's content series extensively before reaching out, and came to her first scoping call ready to apply its diagnostic questions to any provider. Including the one she was talking to.
 
-❌ "It's secure" is not a checkable claim - confident language and verifiable language are not the same thing
-❌ Years in business and an impressive client list are context, not a substitute for specific findings about your own engagement
-❌ A provider reluctant to give specifics when asked is informative in itself, regardless of who they are
-❌ Confidence in delivery isn't the same signal as specificity of detail - either can exist without the other
+MYTH: A well-known provider is trustworthy by default.
+FACT: Wietske didn't simply accept LaunchStudio's description of its process. She treated the call as a genuine evaluation, not a formality.
 
-✅ Ask exactly what gets tested, which findings were made, and how they were verified - for any provider, including us
-✅ Ask for the actual artifacts: a defined scope, specific findings, described verification methods, a clear remediation summary
-✅ Apply the same standard universally - to competitors and to whoever you're currently talking to, without exception
+MYTH: Asking for specifics is awkward with the company that taught you to ask.
+FACT: It felt slightly strange, she said. It was also exactly the right instinct.
 
-At **LaunchStudio**, we welcome exactly this level of scrutiny applied to our own work. Backed by Manifera's 11+ years of engineering experience across clients including Vodafone, TNO, and CFLW - context meant to make our specific claims easier to verify, never a reason to skip verifying them. 🛡️
+MYTH: A provider's general description is enough.
+FACT: She asked for the exact artifacts: what gets tested, how findings get verified, and what a remediation summary would look like for her product. LaunchStudio's team answered each with the specific detail she'd learned to look for.
 
-Her result: every question answered with the specific detail she'd learned to look for - genuine, checkable confidence in the engagement before it even began. 🚀
+MYTH: Reputation gives you all the confidence you need.
+FACT: The specific answers gave her genuine, checkable confidence before the engagement began. Launch Ready Package: live in 9 business days, €2,100.
 
-👉 Ask us the same specific questions this series taught you to ask anyone: https://launchstudio.eu/en/blog/one-question-trust-ai-ready-claim-including-ours
+"I'd read enough of this series to know I should be asking specific questions of anyone, and it felt slightly strange applying that same scrutiny to the company that had written the content teaching me to do it. It turned out to be exactly the right instinct - the specific answers I got were considerably more useful than trusting the reputation alone would have been." - Wietske Bergsma
+
+What specific questions will you ask your next provider, including us?
+
+https://launchstudio.eu/en/blog/one-question-trust-ai-ready-claim-including-ours
 
 #AINativeFounder #LaunchStudio #Manifera #DueDiligence #Transparency

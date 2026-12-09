@@ -1,21 +1,38 @@
-🚨 Sixteen polished pages, €14,500, genuinely impressive. He searched for "clinic." Nothing. Searched for "Lovable," his app's name. Nothing. Just a generic template, quoted in 168 hours with no verifiable outcome. 😳
+PetChart: reading a proposal for what it doesn't say, in numbers.
 
-Conventional wisdom blames price. It's mostly false - the real signs are structural, and every one is visible without reading code: 🧠
+1 app
+Bram Sterkenburg, a former veterinary practice manager in Zwolle, built PetChart with Lovable: a way for small animal clinics to share treatment histories with owners.
 
-❌ The proposal never names your product or anything specific to your codebase
-❌ A rebuild gets recommended before anyone opens the repository
-❌ Deliverables are stated as hours, not outcomes you could verify
-❌ Nothing is explicitly excluded, so every gap becomes a future argument
+16 pages, €14,500
+A well-designed proposal he found genuinely impressive.
 
-✅ Search for a word only your app would contain - missing it means a template
-✅ Ask what specifically can't be adapted before accepting a rebuild recommendation
-✅ Ask for deliverables restated as things you'd be able to do
-✅ Ask whose accounts hold the code and hosting on day one
+0 mentions
+Of "clinic". Also zero mentions of "Lovable", "Supabase" or PetChart's name. It described a generic web build, recommended starting fresh in a different framework, and quoted 168 hours with no verifiable outcomes.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our quotes carry named exclusions and every account stays in your name from day one. 🚩
+5 questions
+Bram emailed every vendor the same five.
 
-His result: the second vendor named two engineers, listed six exclusions, and spotted a missing server-side clinic filter by reading code - live in twelve days for €2,950 fixed. 🚀
+€190 a month
+The agency's answer to question 4: hosting on its own managed platform.
 
-👉 Ask us for a fixed-price alternative on this scope: https://launchstudio.eu/en/blog/seven-red-flags-in-a-development-proposal
+4 hours
+For another vendor to reply, naming the two engineers and listing six exclusions.
+
+1 detail that proved they'd read the code
+His treatment-notes table had no clinic filter on the server.
+
+3 things delivered
+1. Server-side clinic isolation.
+2. Verified Mollie payments.
+3. Every account registered to Bram's own company.
+
+12 working days, €2,950 fixed
+PetChart went live.
+
+"Sixteen pages and not one of them mentioned veterinary clinics. Once I noticed that, the rest of the document stopped being impressive and started being wallpaper." - Bram Sterkenburg
+
+Does your proposal mention your product, or could it be for anyone?
+
+https://launchstudio.eu/en/blog/seven-red-flags-in-a-development-proposal
 
 #AIFounder #NoCode #LaunchStudio #Manifera #HiringADeveloper #StartupTips

@@ -1,20 +1,33 @@
-🚨 Fourteen seconds. That's how long KlantOverzicht's dashboard took to load once a real customer had 4,000 records in their account - the exact same page that loaded instantly in every demo Yara Simons ran. Nothing about the code changed. Only the row count did. 🐌
+KlantOverzicht's slow dashboard, in numbers.
 
-The N+1 query problem is one of the oldest bugs in software, and AI code generators produce it constantly - because it's also the most natural way to write ORM code that reads clearly. 🧠
+A handful
+Of sample records in every test account. Yara Simons, a founder in Vlaardingen, built KlantOverzicht with Cursor: customer dashboard SaaS that lists customers and, for each one, shows related activity records inline. In every demo for early prospects, it loaded near-instantly.
 
-❌ A typical AI-generated dashboard fetches a customer list, then loops through each one firing a separate query for their orders - one query becomes thousands
-❌ With ten test customers, that's eleven queries in milliseconds, completely invisible in a demo
-❌ With 4,000 real records, that's 4,001 queries, and connection overhead alone turns an instant load into a multi-second stall
-❌ "It's fast when I use it" tells you almost nothing, since founders almost never test with enough data to trigger the slowdown
+Roughly 4,000
+Records already in a real customer's account when they onboarded from a prior system.
 
-✅ Replace N individual queries with one batched query using a join or eager-load directive - most modern ORMs support this natively
-✅ Watch database query counts per page load, not just response time, to catch the pattern before a customer does
-✅ Load-test with data volumes at least an order of magnitude larger than what you see in development
+14 seconds
+The dashboard's new load time. Yara first suspected a hosting or network issue.
 
-At **LaunchStudio**, performance profiling against realistic data volume is a standard part of our pre-launch technical review, not an afterthought after a complaint. Backed by Manifera's work for clients including Vodafone and TNO. 🛡️
+Hundreds
+Of individual database queries per page load, one per record, instead of a single batched query. A textbook N+1 pattern that test data had been small enough to hide.
 
-Her result: the same dashboard that took 14 seconds against 4,000 records now loads in under 400 milliseconds. 🚀
+One joined query
+Per page load after LaunchStudio rewrote the core dashboard queries with eager loading.
 
-👉 Use our calculator to scope a performance and database review for your app: https://launchstudio.eu/en/blog/n-plus-one-query-ai-generated-orm
+Under 400 milliseconds
+The new load time for the same 4,000 records.
+
+One regression guard
+A lightweight query-count check in the test suite, so future N+1 patterns get caught in development instead of in front of a customer.
+
+5 business days, €750
+Query optimisation across core dashboard views plus automated query-count regression testing.
+
+"I kept assuming it was a server problem. It never occurred to me that the code itself was quietly asking the database for the same thing thousands of times." - Yara Simons
+
+Have you tested your app with a real customer's volume of data?
+
+https://launchstudio.eu/en/blog/n-plus-one-query-ai-generated-orm
 
 #AINativeFounder #LaunchStudio #Manifera #DatabasePerformance #ORMOptimization

@@ -1,20 +1,22 @@
-🚨 Wouter built MenuVertaler entirely in Dutch with Bolt - his target market was exclusively Dutch-speaking restaurants, so why plan for anything else? A year and several thousand generated menu descriptions later, a real opportunity to expand into English came up. His database had no way to even associate a second language with the original content. 🗄️
+A second language, a year too late (dramatized, real facts)
 
-Adding a second language touches your architecture - not just your interface strings. 🧠
+WOUTER: MenuVertaler has a real opportunity in English-language markets. I want to expand.
+ENGINEER: Tell me about the database.
+WOUTER: Built entirely in Dutch with Bolt. My original market was exclusively Dutch-speaking restaurants. No thought for other languages.
+ENGINEER: How much content is in it?
+WOUTER: Roughly a year's worth. Several thousand generated menu descriptions.
+ENGINEER: Is there a language field? Any multi-language structure?
+WOUTER: None.
+ENGINEER: Then there's no way to link an English version of a description to its Dutch original. That's a migration, not a setting.
+WOUTER: And if I'd planned for it at the start?
+ENGINEER: A relatively small design decision. Now it's a project: a proper multi-language content structure, plus per-language AI prompts instead of simple post-generation translation.
 
-❌ Database schema stored AI-generated content with no language field or multi-language structure at all
-❌ AI prompts were built for single-language generation, not genuine per-language logic
-❌ No user preference or locale-detection logic existed anywhere in the product
-❌ Search and matching logic had never been verified to behave correctly across more than one language
+Wouter de Jong, a founder in Rotterdam, runs MenuVertaler, an AI tool that generates restaurant menu descriptions for small hospitality businesses. LaunchStudio's multi-language database migration and prompt architecture took 11 business days and cost €2,800, enabling the English expansion.
 
-✅ Decide on multi-language data structure before real, single-language content accumulates at scale - a small design decision early, a genuine migration later
-✅ Build genuine per-language AI prompt architecture, not simple post-generation translation
-✅ If a second-language market is a real near-term goal, invest in the architecture now rather than after usage has piled up
+"If I'd known I might eventually want a second language, building that structure in from the start would have been a relatively small decision. A year and thousands of Dutch-only records later, it became a genuine migration project instead of a design choice I could have made for free at the beginning." - Wouter de Jong
 
-At **LaunchStudio**, we architect genuine multi-language support at the database and AI-prompt level, not just interface translation. Backed by Manifera's experience building for genuinely multilingual European markets from Amsterdam. 🛡️
+Is there any chance you'll need a second language? Your database should know now.
 
-His result: a full database migration to proper multi-language content structure, plus real per-language prompt architecture, enabling Wouter's English expansion - a project meaningfully bigger than the early decision would ever have been. 🚀
-
-👉 Planning to add a language later? Get your architecture ready before content piles up around just one: https://launchstudio.eu/en/blog/what-changes-architecture-adding-second-language
+https://launchstudio.eu/en/blog/what-changes-architecture-adding-second-language
 
 #AINativeFounder #LaunchStudio #Manifera #AIArchitecture #Internationalization

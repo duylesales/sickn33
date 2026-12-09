@@ -1,21 +1,29 @@
-🚨 Tab to your own signup button right now. No outline, no highlight, just a cursor jumping somewhere invisible? That detail alone can make a product unusable by keyboard. 😳
+A letter to the founder proud of a clean, minimal design
 
-Modern, minimal design and accessible design often pull in different directions, and most fixes are cheaper than founders assume: 🧠
+Dear founder,
 
-❌ Soft gray text on white that fails contrast requirements on nearly every page
-❌ A custom dropdown that only opens with a mouse click, never a keyboard
-❌ Focus states stripped out by a CSS reset applied purely for aesthetic reasons
-❌ Months of user testing that missed it all, because every tester used a mouse
+Try tabbing through your own signup flow, without the mouse.
 
-✅ Tab through your product yourself and note every place focus becomes invisible
-✅ Run a free checker like WAVE or axe DevTools, then fix what it flags
-✅ Add real labels to form fields and real alt text to every meaningful image
-✅ Write descriptive link text - "click here" tells a screen reader user nothing
+Esmee van Dijk built Taallink, a language-exchange matching platform for adult learners, with v0 for the interface and Supabase for the backend. She was proud of how clean it looked: soft gray text, minimal borders, custom-styled dropdowns for language and level.
 
-At **LaunchStudio**, backed by Manifera's 11+ years building accessible systems for public-sector clients, we fold this audit into every hardening pass. ♿
+Then a university partner, considering Taallink for its international student services, asked whether the platform met EN 301 549. Public-sector-adjacent partnerships in several EU member states carry accessibility obligations that flow down to vendors.
 
-Her result: contrast fixed, keyboard support rebuilt, focus states restored in under a week - the review passed next try. 🚀
+The LaunchStudio accessibility review found:
+- the soft gray text failed contrast requirements across nearly every page,
+- the custom language dropdown couldn't be operated by keyboard at all; a mouse click was the only way to open or select from it,
+- none of the focus states had survived the CSS reset applied during initial styling.
 
-👉 Use the price calculator to see what an accessibility pass costs at launch: https://launchstudio.eu/en/blog/accessibility-what-eu-founders-need-at-launch
+None of this showed up in a normal sighted, mouse-driven demo. That's exactly why it went unnoticed through months of development and user testing.
+
+The engineers fixed contrast ratios, rebuilt the dropdown with native keyboard support and proper ARIA attributes, and restored visible focus states across the app in under a week. Esmee passed the university partner's accessibility review on the next submission.
+
+"I'd tested Taallink with real users for months and nobody caught this, because everyone who tested it used a mouse. The first time I tabbed through my own signup flow, I couldn't even find where I was." - Esmee van Dijk
+
+Put the mouse away for five minutes,
+The LaunchStudio team
+
+P.S. Can every dropdown in your app be opened with the keyboard alone?
+
+https://launchstudio.eu/en/blog/accessibility-what-eu-founders-need-at-launch
 
 #AINativeFounder #Accessibility #LaunchStudio #Manifera #WCAG #EUStartups

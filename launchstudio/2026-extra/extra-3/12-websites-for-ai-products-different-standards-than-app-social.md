@@ -1,20 +1,20 @@
-🚨 A regional publication ran a feature on Iris's app the same week she launched a paid ad campaign - exactly the kind of moment every founder dreams of. Her marketing site, never load-tested, started failing to load for the very people arriving to check her out. 😬
+Marketing site myths, from a launch week that went wrong in the wrong place.
 
-Founders pour every ounce of production-readiness attention into the app. The marketing site - the first thing anyone actually sees - usually gets none of it. 🧠
+Iris Voskamp, a former marketing consultant in Zwolle, built PlanningPilot with v0: an AI scheduling assistant for small consultancy firms. She also built a quick companion marketing site with the same tool. Both launched together, with no distinction in how much review each got.
 
-❌ A marketing site handling less sensitive data gets mentally filed as "lower stakes" instead of "differently important"
-❌ Contact and lead forms frequently ship with minimal validation or spam protection - an underappreciated attack surface
-❌ No load testing is applied to the marketing site even when the app itself gets exactly that scrutiny
-❌ Third-party scripts - analytics, chat widgets, pixels - run with real page access, without the dependency scrutiny given to backend packages
+MYTH: The app is what needs hardening. The marketing site is just a brochure.
+FACT: A regional business publication ran a feature on PlanningPilot in the same week Iris launched a modest paid ad campaign. Traffic spiked on the marketing site specifically.
 
-✅ Load-test the marketing site against a realistic traffic-spike scenario before press or a campaign ever hits
-✅ Review hosting and load resilience for the marketing site separately from the app's own infrastructure
-✅ Treat form security and structured data accuracy as their own risk category, not an afterthought bundled with the app
+MYTH: A quickly built site will cope with a traffic spike.
+FACT: Built fast with minimal load testing, it loaded slowly at times and occasionally failed, exactly when the most new potential customers were arriving for the first time.
 
-At **LaunchStudio**, we review marketing sites with this exact risk profile in mind - a complement to app hardening, not a lesser version of it. 🛡️
+MYTH: Fixing the site means touching the app.
+FACT: LaunchStudio reviewed and hardened the marketing site's hosting configuration separately from the app's own infrastructure, giving it the same kind of load resilience the app already had. Marketing site hosting and load resilience review: 3 business days, €650.
 
-Iris's result: the marketing site now carries the same load resilience the app always had, gap closed before it can cost another first impression. 🚀
+"I'd put so much care into making sure the actual app could handle real usage. It never occurred to me the marketing site needed the same attention - and the one week it actually mattered most, with a press mention and an ad campaign both driving traffic at once, was exactly when it struggled." - Iris Voskamp
 
-👉 Get your marketing site reviewed with the same seriousness as your app: https://launchstudio.eu/en/blog/websites-for-ai-products-different-standards-than-app
+Could your marketing site handle a press mention and an ad campaign in the same week?
+
+https://launchstudio.eu/en/blog/websites-for-ai-products-different-standards-than-app
 
 #AINativeFounder #LaunchStudio #Manifera #WebsitePerformance #LaunchReadiness

@@ -1,20 +1,26 @@
-🚨 A contractor called Bas Wolters insisting a bid was €4,200 lower than the invoice. He opened OffertePlan to check - and found exactly one version of the bid on record. No trace of what it looked like the day the contractor signed off. Nothing to prove either side's story. 😳
+OffertePlan and the bid nobody could prove, phase by phase.
 
-"Save" and "keep a record" sound like the same thing. In a bid tool, they're not even close. 🧠
+PHASE ONE: The build
+Bas Wolters, a founder in Apeldoorn, built OffertePlan with Cursor: a construction bid management tool for small and mid-sized contractors. Draft a bid, send it, revise it if the client pushes back on price. A clean, simple interface that looked polished in every early demo.
 
-❌ Bid edits ran as direct row updates - the new price silently overwrote the old one, no history table, no trace left behind
-❌ There was no way to answer "what did this bid say on March 14th" once March 15th's revision had landed
-❌ It's the easiest pattern for an AI tool to generate, and it works perfectly in every demo - because nobody demos a bid dispute
-❌ A construction bid isn't a database field, it's the working draft of a contract, and contracts get disputed
+PHASE TWO: The dispute
+Months after launch, a contractor customer's client insisted a specific lower price had been agreed verbally and then confirmed in the tool. The contractor's current bid record showed a higher number.
 
-✅ Introduce a proper versioned bid model - every revision writes a new immutable record with timestamp and editor
-✅ Keep a clear "current" flag separate from the full historical record
-✅ Make revision history exportable as a PDF, so a contractor never has to rely on memory or trust
+PHASE THREE: No evidence
+The revision had silently overwritten the original. Nothing in OffertePlan's database preserved what the bid looked like before the edit. Bas had no evidence either way, and the dispute escalated into a strained conversation the software was supposed to prevent.
 
-At **LaunchStudio**, we build exactly this kind of auditable, versioned record-keeping into AI-generated tools as standard. Backed by Manifera's 11+ years of production engineering across construction, logistics, and services platforms. 🛡️
+PHASE FOUR: The root cause
+LaunchStudio's review found it quickly: bid edits ran as direct row updates, with no history table.
 
-Bas's result: OffertePlan customers can now settle pricing disagreements by pointing to a specific, timestamped version of the bid - no more relying on memory or trust. 🚀
+PHASE FIVE: The fix
+A proper versioned bid model. Every revision writes a new immutable record with a timestamp and editor. The current version stays clearly marked. Contractors can pull up the full revision history in one click and export it as a PDF for exactly this kind of dispute. Bid versioning and audit trail implementation: 7 business days, €1,450.
 
-👉 Built a bid, quoting, or contract tool with AI? Send us the link - free advice: https://launchstudio.eu/en/blog/construction-bid-ai-tool-version-control-disputes
+Customers can now settle pricing disagreements by pointing to a specific, timestamped version of the bid.
+
+"I didn't think about version history until a customer's dispute made it obvious we had no way to prove either side's story. Now every bid edit leaves a trail - it's the feature nobody asks for until they desperately need it." - Bas Wolters
+
+If a customer disputed an old price, could your app show what it said before the edit?
+
+https://launchstudio.eu/en/blog/construction-bid-ai-tool-version-control-disputes
 
 #AINativeFounder #LaunchStudio #Manifera #ConstructionTech #AIDatabase

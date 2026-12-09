@@ -1,21 +1,22 @@
-📞 A freelancer once quoted her from a 2-paragraph email. Three weeks in, the price had DOUBLED once he actually opened the codebase and found the real mess.
+A quote from two paragraphs vs a quote from a real discovery call. PitchPrep, before and after.
 
-"I expected a sales pitch. What I got felt like a technical interview about my own product." Here's why that's actually the safer version:
+Marieke Hendriks, a founder in Groningen, built PitchPrep with Bolt: a tool that helps startup founders rehearse investor pitches with AI-generated feedback.
 
-❌ Pricing quoted from a one-line description, before anyone opens the code
-❌ "Scope surprises" mid-project that quietly double the original price
-❌ Founders afraid to say "I don't know" on a sales call
-❌ Quotes built on guesses instead of what's actually in the repo
+BEFORE ➜ AFTER
 
-✅ A structured discovery call maps the real technical picture first
-✅ "I don't know" is the MOST useful answer - it tells us where to verify
-✅ An engineer reviews the actual codebase before any number is quoted
-✅ The result: a fixed price that holds all the way through delivery
+A freelance quote based on a two-paragraph email description ➜ A LaunchStudio discovery call with specific technical questions
+Three weeks into the work, the quote had already doubled ➜ A fixed quote that held exactly through delivery
+Authentication more tangled than the description suggested ➜ Both unknowns verified directly against the codebase within two days of the call
+Treating "I don't know" as something to hide ➜ Saying "I don't know" openly: was Supabase Row Level Security configured? Had PitchPrep's API ever been called directly, outside the app?
+Hidden gaps found mid-project ➜ RLS found partially configured, with one critical gap on the pitch-recordings table, before quoting
+Scope surprises ➜ None
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, quotes are grounded in your real codebase, not a category guess. 🔍
+Marieke came to the call wary of repeating the first experience, and prepared to admit what she didn't know. That honesty is what made the quote accurate. Launch Ready Package, Row Level Security remediation: live in 9 business days, €1,900.
 
-Her result: a fixed quote that held exactly through delivery, zero scope surprises. ✅
+"Last time, 'I don't know' felt like something to hide on a sales call. This time it was apparently the most useful thing I could say." - Marieke Hendriks
 
-👉 See exactly what gets asked before you're quoted: https://launchstudio.eu/en/blog/the-discovery-call-what-launchstudio-asks
+What would you have to say "I don't know" to about your own app?
+
+https://launchstudio.eu/en/blog/the-discovery-call-what-launchstudio-asks
 
 #AINativeFounder #StartupEngineering #FixedPriceQuote #LaunchStudio #Manifera #VibeCoding

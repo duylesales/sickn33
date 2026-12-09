@@ -1,20 +1,22 @@
-🐛 Nina Bosch built ArchiefKoppel, a document management SaaS for legal and admin firms, using Cursor. She fixed a permissions bug, shipped it, moved on - then weeks later a customer reported the exact same bug in a different part of the product. 😳
+Nina Bosch fixed a permissions bug, tested it and shipped it. Weeks later, a customer reported the exact same bug.
 
-AI-generated technical debt has no decision trail - nobody chose it, so nobody's watching for it. 🧠
+Nina, a founder in Groningen, built ArchiefKoppel with Cursor: a document management SaaS for small legal and administrative firms, with document tagging, version control and access permissions. The codebase looked clean by most measures: well-organised files, sensible naming, readable functions.
 
-❌ Cursor had implemented near-identical permission-checking logic across eight different files instead of one shared function
-❌ Each file looked locally clean, well-named, and reasonable on its own
-❌ Nina fixed the bug once, confirmed it, shipped it - and it was still broken everywhere else
-❌ Nobody had a reason to check for duplication, because nobody consciously chose to duplicate the logic
+So when a customer reported the same permission bug in a different part of the product, it made no sense. She'd already fixed it.
 
-✅ Search systematically for near-identical functions across the whole codebase, not file by file
-✅ Consolidate duplicated logic into a single shared, authoritative function
-✅ Add a pattern to catch similar duplication in future AI-generated code
+Except she'd fixed one copy. Cursor had implemented near-identical permission-checking logic in eight different files, instead of building it once as a shared function the whole app called. Nobody cut a corner on purpose. The AI simply had no instinct to notice it had already solved the problem elsewhere, and Nina hadn't thought to look for that pattern.
 
-At **LaunchStudio**, backed by Manifera's engineers based in Amsterdam and beyond, we review AI-generated codebases specifically for this structural pattern before recommending production work. 🛡️
+She brought ArchiefKoppel to LaunchStudio for a structural review. Engineers:
+- searched the codebase systematically for duplicated logic,
+- consolidated the eight permission-checking implementations into one shared function,
+- added a check to catch similar duplication in future AI-generated additions.
 
-ArchiefKoppel now has one authoritative source for permission logic instead of eight, and Nina has a repeatable process for catching this pattern going forward. 🚀
+ArchiefKoppel now has one authoritative source for permission logic instead of eight. Codebase-wide duplication audit and consolidation: 5 business days, €1,150.
 
-👉 Suspect your AI-built product has hidden duplication? Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/technical-debt-means-different-ai-wrote-it
+"I kept fixing the same bug in different clothes. It took someone else pointing out it was never one bug - it was eight copies of the same mistake." - Nina Bosch
+
+How many copies of your most important logic exist in your codebase?
+
+https://launchstudio.eu/en/blog/technical-debt-means-different-ai-wrote-it
 
 #AINativeFounder #LaunchStudio #Manifera #TechnicalDebt #CodeQuality

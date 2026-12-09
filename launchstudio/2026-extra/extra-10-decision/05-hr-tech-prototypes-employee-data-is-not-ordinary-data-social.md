@@ -1,21 +1,23 @@
-🚨 Sanne's HR director loved Feedbackloop and signed the contract. Three weeks before rollout, the works council formally objected to a feature nobody had cleared with them. 😳
+Sanne Willemsen's contract was signed. Three weeks before rollout, the works council objected.
 
-Selling to HR isn't the same as being approved by everyone with a legal say - here's the misconception that nearly cost the deal: 🧠
+Sanne built Feedbackloop with Lovable, an AI-assisted performance review and 360-feedback platform. She sold it to the HR department of a 200-person logistics company. The HR director loved it.
 
-❌ "We'll just get employees to consent" - consent isn't freely given when refusing risks your job
-❌ The engagement-scoring feature pulled calendar and messaging metadata with no granular opt-out
-❌ No plain-language explanation showed employees what actually fed into their score
-❌ The buyer with the budget didn't have unilateral authority - works councils in Germany, France and the Netherlands have a legal consultation right over monitoring tech
+But the activity dashboard had a feature that scored employee "engagement", partly from calendar and messaging metadata. That's a monitoring capability. The works council had a legal right to be consulted before deployment. Nobody had consulted them.
 
-✅ Ground lawful basis in contract performance or legal obligation, not a meaningless consent checkbox
-✅ Make monitoring features separable and disableable at the account level, not all-or-nothing
-✅ Add a plain-language explainability screen so a scored employee can see the reasoning
-✅ Build an audit log so the employer can show a works council exactly what data a feature uses
+The review found more. The engagement scoring pulled data with no granular opt-out. Employees couldn't see how the score was calculated. And there was no way for the company to switch off just that sub-feature while keeping the rest of the platform.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the granular controls that make an employer's compliance actually possible. 👥
+So the module was made fully separable, and disableable at account level. A plain-language screen showed employees exactly what fed into their score. And an audit log let the company demonstrate to its works council what data the feature used, and how.
 
-Her result: the works council approved a scaled-back rollout within two weeks, and the disabled module was switched on eight months later after a proper consultation process. 🚀
+Within two weeks, the works council approved a scaled-back rollout, without engagement scoring.
 
-👉 See what your HR product needs before the works council asks: https://launchstudio.eu/en/blog/hr-tech-prototypes-employee-data-is-not-ordinary-data
+Eight months later, after a separate, properly run consultation, the company switched that module on.
+
+Launch & Grow Package, modular feature separation, explainability layer and audit logging: live in 18 business days, €5,400 plus €49/month managed monitoring.
+
+"I'd built the feature I thought HR directors would love most, and it was the exact feature that could have killed the whole deal. Making it optional and explainable saved the contract." - Sanne Willemsen
+
+Could your customer switch off your most sensitive feature without losing the rest?
+
+https://launchstudio.eu/en/blog/hr-tech-prototypes-employee-data-is-not-ordinary-data
 
 #HRTech #GDPR #StartupFounders #Compliance #LaunchStudio #Manifera

@@ -1,19 +1,21 @@
-🚨 A user meant to delete an old archived project. He clicked delete on an active one instead - still full of open tasks. Within seconds, the project and every related task were gone from the database. Permanently. No undo. 🗑️
+One wrong click, one project gone forever. ProjectVolg, before and after.
 
-🧠 "Delete" and "gone forever" feel like the same button when an AI tool builds it - until someone deletes the wrong thing.
+Daniël Wesseling, a founder in Emmeloord, built ProjectVolg with Lovable: project management SaaS. Delete worked reliably in every test, because in every test Daniël was deleting a test project he didn't need. Then a user meaning to delete an old archived project clicked delete on an active one, full of open tasks. The confirmation dialog didn't give enough pause. Within seconds, the project and every associated task were permanently gone.
 
-❌ Lovable's delete function ran a genuine hard DELETE statement, cascading through every related table with no soft-delete flag anywhere to catch it
-❌ It passed every test Daniël ran himself - because in every test, he was deleting his own throwaway project
-❌ The confirmation dialog didn't give enough pause, and there was no way to bring the project back through the app itself
+BEFORE ➜ AFTER
 
-✅ Add a `deleted_at` timestamp flag instead of removing rows outright - functionally identical to the user, reversible in seconds
-✅ Update every existing query against that table to filter out flagged rows
-✅ Build a simple "recently deleted" admin view with a 30-day restore window before permanent purge
+A genuine hard delete, cascading through every related table ➜ A soft-delete pattern with a deleted_at timestamp on projects and related tasks
+No soft-delete flag anywhere to catch a mistake ➜ Every existing query updated to filter out flagged records
+No way to bring anything back through the app ➜ A "recently deleted" view where a project can be restored within a 30-day window
+"Delete" meant "gone forever" ➜ Permanent purge only on a schedule, after the window
+An unrecoverable loss ➜ The next accidental deletion, weeks later, restored by the user in under a minute, with no engineering involvement
 
-At **LaunchStudio**, we review delete semantics against the actual blast radius of each table - a data-modeling judgment call Manifera's 11+ years of production engineering treats as standard, not optional. 🛡️
+Soft-delete schema migration, query updates and recovery admin view: 4 business days, €750.
 
-His result: the very next accidental deletion, weeks later, was restored by the user themselves in under a minute - no engineering involvement at all. 🚀
+"Losing that project taught me the hard way that 'delete' and 'gone forever' shouldn't be the same button. Now it's genuinely impossible to lose data by accident." - Daniël Wesseling
 
-👉 Not sure which of your delete functions are hard deletes waiting to happen? Review your data model with our team: https://launchstudio.eu/en/blog/soft-delete-data-recovery-ai-generated-app
+If a user deleted the wrong thing in your app today, could they get it back?
+
+https://launchstudio.eu/en/blog/soft-delete-data-recovery-ai-generated-app
 
 #AINativeFounder #LaunchStudio #Manifera #DataRecovery #IndieHacker

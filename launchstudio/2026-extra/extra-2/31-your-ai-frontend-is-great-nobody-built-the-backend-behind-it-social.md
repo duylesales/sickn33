@@ -1,20 +1,24 @@
-🚨 A curious early user modified a request in his browser's dev tools, mostly out of technical curiosity - and submitted checkout with a manually altered total far below what his selections should have cost. The booking was accepted, charged at the lower amount. ✈️
+RouteDroom: the trip that priced itself, step by step.
 
-An AI frontend genuinely excels at clean, responsive, polished interfaces. What it doesn't do: independently verify on a server that the number it displays is the number that actually gets charged. 🧠
+STEP 1: The build
+Jelle Roos, a former travel agency employee in Emmen, built RouteDroom with v0: an AI-assisted travel itinerary planner. Users customise a base trip with optional excursions and upgrades, and a running total updates live in the interface.
 
-❌ A browser runs entirely on a device the customer controls - any value it sends, including a calculated total, can be modified before it reaches the server
-❌ A backend that accepts whatever total the frontend reports is trusting a number it can't verify came from an unmodified calculation
-❌ Testing the booking flow honestly - real selections, real checkout - produces a correct charge every time, since honest testing never modifies the total
-❌ The gap only becomes visible from the perspective of someone deliberately altering that number
+STEP 2: The curious user
+An early user, mostly out of technical curiosity, modified a request in the browser's developer tools. They submitted a checkout request with a manually altered total, far below what their selections should have cost.
 
-✅ Move the authoritative price calculation to the server, using only the underlying selections sent from the frontend
-✅ Never the final calculated total itself - recalculate independently before any charge is processed
-✅ A provider's hosted checkout with server-side price setting largely avoids this; a custom integration passing a calculated total can still reproduce it
+STEP 3: The charge
+The booking was accepted, and charged at the lower, altered amount.
 
-At **LaunchStudio**, we implement exactly this kind of server-side pricing verification as standard in our payment integration work. Backed by Manifera's 11+ years building trustworthy transactional systems. 🛡️
+STEP 4: The review
+LaunchStudio confirmed the backend trusted whatever final total the frontend request included. No independent recalculation at all.
 
-His result: price calculation authority moved entirely to the server - the smooth, instant-feeling pricing display stayed exactly the same. 🚀
+STEP 5: The fix
+Price calculation authority moved entirely to the server. Every checkout is now recalculated independently from the underlying selections, instead of trusting the frontend's total. The pricing display still feels smooth and instant. Server-side pricing verification implementation: 6 business days, €1,900.
 
-👉 See what your project would cost with our calculator: https://launchstudio.eu/en/blog/your-ai-frontend-is-great-nobody-built-the-backend-behind-it
+"He told me exactly what he'd done and how, almost like he was doing me a favor, which honestly he was. It never occurred to me that the number showing on screen and the number actually being trusted at checkout could be two different things." - Jelle Roos
+
+At checkout, does your server calculate the price or trust the browser's number?
+
+https://launchstudio.eu/en/blog/your-ai-frontend-is-great-nobody-built-the-backend-behind-it
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #Payments

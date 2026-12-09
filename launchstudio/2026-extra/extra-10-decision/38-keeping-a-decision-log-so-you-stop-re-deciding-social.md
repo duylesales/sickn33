@@ -1,21 +1,29 @@
-🚨 Niels and his co-founder had the exact same 45-minute argument about same-day bookings - three times in four months - without realising it was the same argument. 😤
+Working with a co-founder? Tick what sounds familiar:
 
-"Didn't we already decide this?" is one of the most expensive sentences a growing team says out loud. 🧠
+☐ Some disagreements keep coming back
+☐ Each time, the conversation starts from zero
+☐ It usually ends in the same compromise as last time
+☐ Neither of you notices it's a repeat
+☐ Nobody wrote down why you decided what you decided
 
-❌ Re-litigating a settled decision from scratch because the reasoning only ever lived in memory
-❌ A Slack thread nobody can find, three weeks later, "for reasons that made sense at the time"
-❌ Writing revisit conditions as dates ("reassess in three months") instead of numbers or events
-❌ Logging "because it felt right" instead of something measurable or checkable later
+How many did you tick? Niels Andriessen, founder of Planbaas, a scheduling SaaS for freelance tradespeople, had one argument three times in four months: should customers be able to book same-day appointments?
 
-✅ Log a decision only if reversing it costs real time/money, or someone else needs the reasoning without asking you
-✅ Use five columns: date, decision, reasoning, who decided, revisit condition
-✅ Attach logging to a moment that already happens - the end of the call where the decision was made
-✅ Pull up the log instead of re-arguing: confirm the revisit condition hasn't been met and move on
+Each round:
+✔ Started from zero
+✔ Took thirty to forty-five minutes
+✔ Ended in the same compromise: same-day booking allowed, but flagged for manual confirmation
+✔ Neither of them realised it was the third identical conversation
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our engineers flag scope trade-offs in writing as part of every engagement, so a decision survives past the day it was made. 📋
+After round three, Niels started a decision log. He logged that decision, the reasoning (a support-capacity constraint made unconfirmed same-day bookings risky) and a revisit condition (once a second support hire was in place).
 
-His result: a disagreement that had cost roughly two hours across three prior rounds was resolved permanently in one lookup, and the log went on to capture eleven more decisions over the following quarter. 🚀
+The next time it came up, a new advisor suggested removing manual confirmation. Niels pulled up the entry, confirmed the revisit condition hadn't been met, and the conversation was over in under two minutes.
 
-👉 Start your own five-column decision log today: https://launchstudio.eu/en/blog/keeping-a-decision-log-so-you-stop-re-deciding
+Roughly two hours of founder time across three rounds, replaced by one lookup. The log captured eleven more decisions the following quarter, several of which prevented repeat conversations during a later hardening engagement. Launch & Grow Package plus €49/month managed plan: €5,600, live in 14 business days.
+
+"We weren't disagreeing about the decision. We were just forgetting we'd already made it. Writing it down once, with the reason, ended an argument we didn't even know was recurring." - Niels Andriessen
+
+Which decision have you and your co-founder made more than once?
+
+https://launchstudio.eu/en/blog/keeping-a-decision-log-so-you-stop-re-deciding
 
 #SaaS #FounderLife #ProductDevelopment #StartupTips #LaunchStudio #Manifera

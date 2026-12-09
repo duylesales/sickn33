@@ -1,21 +1,29 @@
-😰 "I've never hired an engineer in my life. I don't even know what questions I'm supposed to ask." A marketing founder, on her FIRST technical hiring call. Here's what actually happened next.
+A letter to the founder who has never hired a technical vendor
 
-If you're a non-technical founder dreading this exact conversation, the trap isn't a lack of intelligence - it's vocabulary anxiety:
+Dear founder,
 
-❌ Fear of not knowing the right words leads to avoiding the conversation
-❌ Deferring entirely to whatever a vendor says, without pushing back
-❌ Treating a fixed-price quote as an opaque number you just have to trust
-❌ Assuming you can't verify technical work without reading code
+You don't need to feel technical enough before the call. You need a partner willing to speak your language.
 
-✅ A good vendor explains risk in plain language - that's THEIR job, not yours
-✅ Ask for the quote broken into plain items, each tied to a business risk
-✅ Verification = specific, observable checks you can run yourself
-✅ 4 simple non-technical questions filter confident-but-vague from real
+Josefien Brandsma, a former brand marketing manager turned founder in Zwolle, built StyleQueue with Lovable: an outfit-planning app with an AI styling assistant. She grew it to several hundred active users purely through her own marketing skill. But she had never hired, briefed or evaluated a technical vendor in her career.
 
-At **LaunchStudio**, backed by Manifera's 11+ years translating technical work for non-technical teams, plain language is standard, not a favor. 🗣️
+The question in front of her: was StyleQueue's payment integration for a premium tier actually safe to launch?
 
-Her result: approved her quote with confidence, then personally verified the work herself, without reading a single line of code. ✅
+She came to her first LaunchStudio call and said it plainly: she didn't know the right questions to ask, and wanted to be walked through the process as if she'd never done this before. The engineer did exactly that, translating each technical risk into a plain-language business consequence as they went.
 
-👉 See exactly how she did it, step by step: https://launchstudio.eu/en/blog/marketing-founder-first-technical-hire-case-study
+What she left with:
+- a scope broken into four plain-language items, each tied to a specific business risk,
+- a fixed quote she approved with confidence, not uncertainty,
+- defined test steps, which she later used to personally verify two of the four items herself, without reading a single line of code.
+
+Launch Ready Package, Stripe webhook security and payment verification: live in 10 business days, €2,300.
+
+"I kept waiting to feel technical enough for this conversation. Turns out I never needed to - I just needed someone willing to explain it in my language instead of theirs." - Josefien Brandsma
+
+Ask in your own language,
+The LaunchStudio team
+
+P.S. What would you ask about your app if you didn't have to sound technical?
+
+https://launchstudio.eu/en/blog/marketing-founder-first-technical-hire-case-study
 
 #NonTechnicalFounder #AINativeFounder #FirstHire #LaunchStudio #Manifera #StartupTips

@@ -1,20 +1,23 @@
-🚨 It's 11pm and Femke Bruins is refreshing a dashboard, watching a queue counter that should read zero sit stubbornly at 340. A batch of invoice-processing jobs at FactuurVerwerker had failed, retried three times, and just... stopped. No alert. No one told. 😰
+A customer called Femke Bruins to ask why their invoice hadn't shown up in their bookkeeping software. Days had passed.
 
-Retries alone are not a reliability strategy - they just delay the moment a failure goes silent. 🧠
+Femke had no idea anything was wrong.
 
-❌ AI-generated background jobs typically retry two or three times with a fixed delay, then get marked "failed" and abandoned - no dead-letter queue, no alert
-❌ This looks fine in a demo, because nothing ever fails three times in a row against test data
-❌ In production, real APIs hiccup constantly, and the failure mode is completely invisible from the app's UI
-❌ An entire batch of invoices sat permanently unprocessed until a customer called asking why it hadn't shown up in their bookkeeping software days later
+She'd built FactuurVerwerker with Bolt: invoice-processing SaaS for small businesses in the Ede region. Uploaded invoices go through a parsing job, and the extracted data is pushed into the customer's bookkeeping system. It worked in every test she ran.
 
-✅ Replace fixed-delay retries with exponential backoff, giving transient failures room to resolve themselves
-✅ Route exhausted jobs into a proper dead-letter queue instead of a failed-status row nobody queries
-✅ Wire a threshold-based alert that fires the moment jobs start piling up - turning "we noticed three weeks later" into "we noticed in four minutes"
+Then a batch of invoices hit a parsing edge case that made the job fail consistently. The background job retried exactly three times, seconds apart, then marked itself failed and moved on. There was no dead-letter queue to catch it. No alert. The whole batch sat permanently unprocessed, invisible in the app's interface, until that phone call.
 
-At **LaunchStudio**, we treat retry logic, dead-letter queues, and alerting as one connected system, not three separate asks. Backed by Manifera's 120+ engineers reviewing AI-generated backends daily. 🛡️
+LaunchStudio rebuilt the job processing layer:
+- exponential backoff instead of rapid-fire retries,
+- a proper dead-letter queue table,
+- a threshold-based alert that pings Femke the moment more than a handful of jobs land in that queue within an hour,
+- failed invoices flagged for one-click reprocessing instead of disappearing.
 
-Her result: Femke now finds out about a stuck batch in minutes instead of finding out from a customer days later. 🚀
+Retry logic overhaul, dead-letter queue and alerting across all background jobs: 5 business days, €850. Femke now hears about a stuck batch in minutes, not days later from a customer.
 
-👉 Curious what your job queue is quietly dropping? Send us your prototype link for free advice: https://launchstudio.eu/en/blog/background-job-queue-reliability-ai-apps
+"The scariest part wasn't that jobs failed - it's that I had genuinely no idea they were failing. Now I get a message before a customer even notices." - Femke Bruins
+
+If a background job failed tonight, who would find out first: you or your customer?
+
+https://launchstudio.eu/en/blog/background-job-queue-reliability-ai-apps
 
 #AINativeFounder #LaunchStudio #Manifera #BackgroundJobs #ReliabilityEngineering

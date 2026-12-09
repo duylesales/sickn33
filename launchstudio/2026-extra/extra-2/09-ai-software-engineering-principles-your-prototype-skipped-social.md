@@ -1,20 +1,27 @@
-🚨 A client tested edge cases out of curiosity, submitted a negative quantity on a custom order - and got a calculated total that credited HIS account instead of charging it. Found by accident, mentioned almost as a joke. 🔢
+MakerLink and the negative quantity, by the numbers.
 
-Traditional engineering rests on unglamorous principles: never trust client input, validate at every boundary. None of that is visible in a working demo. 🧠
+One marketplace
+Niels Kramer, a former print-shop manager in Nijmegen, built MakerLink with v0: an AI-assisted freelance marketplace connecting small manufacturers with custom-order clients. Order totals come from a quantity field and a per-unit price.
 
-❌ AI-generated forms enforce rules beautifully in the UI while never re-checking them once data reaches the server
-❌ A negative quantity can be processed as a valid transaction by logic only ever tested with positive, reasonable values
-❌ A validation rule enforced on the main form but forgotten on a secondary API endpoint offers zero real protection
-❌ "The frontend already checks it" is common and understandable - but only the backend check is actually enforceable against a determined user
+One curious client
+Testing edge cases, they submitted a negative quantity on a custom order.
 
-✅ Server-side validation across every entry point - web form, public API, bulk import - not just the one you tested most
-✅ Reject negative, zero, or unreasonable values regardless of which entry point submitted them
-✅ This generalizes to any product with numeric inputs feeding a calculation - quantities, prices, durations, discounts
+One wrong total
+The calculated total credited the account instead of charging it.
 
-At **LaunchStudio**, this validation audit is standard practice. Backed by Manifera's 11+ years of enterprise software engineering discipline applied to founder-scale products. 🛡️
+Zero positivity checks
+LaunchStudio's review confirmed the order endpoint treated quantity as a required field, but never checked that it was a positive number. Not on the form. Not on the server.
 
-His result: consistent server-side validation across every order-related endpoint, closing what could've stayed unnoticed far longer. 🚀
+Every order endpoint
+Now has consistent server-side validation, rejecting negative, zero or unreasonable quantity and price values, whichever entry point submits them.
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-software-engineering-principles-your-prototype-skipped
+7 business days, €2,000
+Input validation audit across order and pricing endpoints.
+
+"A client found this by accident while testing something unrelated and mentioned it almost as a joke. It genuinely could have gone unnoticed a lot longer than it did." - Niels Kramer
+
+What does your checkout do with a negative number?
+
+https://launchstudio.eu/en/blog/ai-software-engineering-principles-your-prototype-skipped
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #SoftwareEngineering

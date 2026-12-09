@@ -1,21 +1,23 @@
-📧 The email lands at 4:47 PM. Bram expected €2,500. The quote said €6,200. His first instinct was to shelve the launch, not negotiate. 😳
+Myths about a quote that's over your budget.
 
-A quote over budget isn't proof of overcharging - just the gap between a guess and a fact, and quotes bundle different stakes: 🧠
+Bram Hendriks, a first-time founder with no technical background, built Petitplan, an event-planning tool for small venues, in Lovable. A freelance developer quoted €6,200 for the full production build: payments, a custom admin dashboard with detailed analytics, branded email templates and a CRM integration. Bram's savings from a previous job came to about €3,000.
 
-❌ Founders treat a quote as one number instead of asking what breaks if it's cut
-❌ Payment security and data isolation aren't negotiable - cutting them moves the risk later
-❌ A discount request is awkward: was it padded, or will corners get cut?
-❌ A cheaper second quote sometimes trims the essential, not the deferrable
+MYTH: If the quote is over budget, shelve the launch.
+FACT: That was Bram's first instinct, quietly, without negotiating. A friend suggested he get a second opinion from LaunchStudio before giving up.
 
-✅ Ask for the breakdown: what's must-fix for a safe launch, what's polish that waits
-✅ Branded emails, rich analytics, and non-critical integrations are almost always safe to defer
-✅ Negotiate scope, not price: "what does the essential piece cost, phase two later?"
-✅ Set a trigger for phase two so "someday" doesn't become never
+MYTH: A full quote is the only option.
+FACT: The scoping call split the bundled quote into essential and deferrable pieces. Essential: payment security, basic user data isolation and a tested deployment. Deferrable to a second phase: the detailed analytics dashboard, fully branded emails and the CRM integration.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our Launch Ready package prices the must-fix core separately from the build. ✂️
+MYTH: Smaller scope means riskier launch.
+FACT: The essentials covered the risk. Petitplan launched on the essential scope for €2,850, within Bram's actual budget, live in 9 business days on the Launch Ready Package.
 
-His result: launched on the essential scope for €2,850, within budget, and funded the deferred polish three months later. 🚀
+MYTH: The features you cut are the ones customers care about most.
+FACT: Bram funded the CRM integration and branded email templates himself three months later from early subscription revenue. That work mattered far less to his first venue customers than he had assumed.
 
-👉 Send us your quote from elsewhere and we'll show you, free, what's optional in it: https://launchstudio.eu/en/blog/the-quote-exceeds-your-budget-what-to-cut
+"I almost gave up on launching at all because I thought the full quote was the only option. Nobody had told me you could ask for the smaller, safe version first and add the rest once the business could actually pay for it." - Bram Hendriks
+
+Which line items in your quote could wait for paying customers?
+
+https://launchstudio.eu/en/blog/the-quote-exceeds-your-budget-what-to-cut
 
 #AINativeFounder #StartupBudget #LaunchStudio #Manifera #FounderLife #NoCode

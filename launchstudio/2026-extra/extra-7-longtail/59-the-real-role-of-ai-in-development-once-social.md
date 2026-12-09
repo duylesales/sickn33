@@ -1,20 +1,21 @@
-🚨 Iris Peeters built BudgetPilot, a personal budgeting app, with Lovable. Inside the sandbox, everything worked beautifully - manual transactions, live category totals, instant visual feedback. A dozen friends loved it and asked when they could connect their real bank accounts instead of typing entries by hand. That's exactly where the sandbox stopped being enough. 😳
+A dozen friends loved Iris Peeters's budgeting app. Then they asked one question.
 
-Ai in development is extraordinary inside a sandbox and genuinely limited the moment your product talks to the real world. 🧠
+Iris, a founder in Tilburg, built BudgetPilot with Lovable: a personal budgeting app that tracks spending against category limits. Inside the sandbox, it was beautiful. Add a transaction by hand, watch the category totals update, set a monthly limit and get instant visual feedback.
 
-❌ Connecting to a real bank meant handling OAuth-style authentication flows the manual-entry version never needed
-❌ Tokens expire and need refreshing - nothing in the sandboxed build had ever exercised that
-❌ Transaction data arrives in inconsistent formats across different banks, unlike her own clean manual entries
-❌ Nothing handled a partial sync failure, which meant it could have silently shown an incorrect balance
+Her friends loved it. And they all asked the same thing: when can we connect our own bank accounts, instead of typing in transactions?
 
-✅ Build the open banking integration with proper token handling and retry logic for failed syncs
-✅ Add explicit error states so a partial sync flags clearly instead of silently displaying a wrong number
-✅ Keep the existing AI-generated frontend exactly as it is - only the integration layer underneath changes
+That was where the sandbox stopped being enough.
 
-At **LaunchStudio**, we handle exactly this transition - real integrations, real data, real consequences - while Manifera's decade-plus of production engineering keeps the frontend founders already built fully intact. 🛡️
+Connecting to a real bank meant an open banking API. OAuth-style authentication flows. Tokens that expire and need refreshing. Transaction data arriving in inconsistent formats from different banks. Partial sync failures that must never silently show a wrong balance. None of it had ever been exercised by the manual-entry version, because manual entry never needed it.
 
-Iris's result: a working open banking integration with proper error handling - completed in 8 business days. 🚀
+Iris realised this needed real engineering, not another prompt iteration, and brought BudgetPilot to LaunchStudio. In 8 business days, for €1,950, engineers built the open banking integration with proper token handling and retry logic for failed syncs, and added explicit error states, so a partial sync is clearly flagged to the user instead of quietly displaying the wrong balance.
 
-👉 Not sure if your next feature is still inside the sandbox or already past it? Find out: https://launchstudio.eu/en/blog/the-real-role-of-ai-in-development-once
+Now, when her friends connect their bank, the number they see is either right, or clearly marked as not yet complete.
+
+"Inside Lovable, my app could do anything I described. The bank connection was the first thing I needed that I couldn't just describe my way into." - Iris Peeters
+
+What's the first feature your users want that you can't just describe into existence?
+
+https://launchstudio.eu/en/blog/the-real-role-of-ai-in-development-once
 
 #AINativeFounder #LaunchStudio #Manifera #AIinDevelopment #OpenBanking

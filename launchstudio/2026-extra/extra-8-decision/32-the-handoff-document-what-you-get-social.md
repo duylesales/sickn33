@@ -1,21 +1,24 @@
-📄 The question technical founders ask right before signing isn't "will you fix it." It's "what happens to MY ability to maintain this once you leave?" 🤔
+Casimir Vonk had heard the stories: agencies that leave founders unable to explain their own codebases. So he set one condition.
 
-Solo founders who can code themselves have the most reason to be wary of outside help. Here's what most engineering handoffs get wrong: 🧠
+Casimir, a former backend developer turned solo founder in Delft, built ShiftLedger with Cursor: a time-tracking and invoicing tool for freelance contractors. He was comfortable writing code himself. What he'd never done was build a payment integration under real production traffic.
 
-❌ A diff with no explanation of intent - just archaeology waiting to happen
-❌ Commit messages like "fix auth stuff" and nothing else
-❌ Generic architecture diagrams nobody ever reopens
-❌ No clarity on what wasn't touched, leaving you guessing at the boundary
+That's why he was wary of outside help. And that's why, on the LaunchStudio scoping call for Stripe webhook hardening and rate limiting on the invoicing API, he said it plainly: he needed to understand every change well enough to extend it himself, not just trust that it worked.
 
-✅ A plain-language map of every change, organized by risk closed - not by file
-✅ Full credential and environment documentation, no scattered secrets
-✅ An explicit list of what was left untouched, and why
-✅ Monitoring guidance that tells you what to actually DO when an alert fires
+So the engagement was scoped around that requirement from the start. Each fix was documented against the specific risk it closed, as the work happened, not compiled from notes at the end.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of engineering practice, the handoff document is a core deliverable - not an afterthought. 📘
+What he received:
+- a working, hardened webhook system,
+- rate limiting on the invoicing API,
+- a handoff document explaining not only what changed, but why.
 
-His result: added a new feature to the same payment code three weeks later, without asking a single clarifying question. 🚀
+Launch & Grow Package, payment webhook hardening and rate limiting: live in 11 business days, €1,900.
 
-👉 See what a real handoff process looks like: https://launchstudio.eu/en/blog/the-handoff-document-what-you-get
+The real test came three weeks later. Casimir added a new invoice-reminder feature touching the same payment code, without needing to ask a single clarifying question.
+
+"I've read plenty of technical documentation that told me what changed. This was the first one that told me why, in a way that let me keep building on it myself without calling anyone back." - Casimir Vonk
+
+Could you extend the last fix someone made to your code without calling them?
+
+https://launchstudio.eu/en/blog/the-handoff-document-what-you-get
 
 #IndieHacker #SoloFounder #TechnicalDocumentation #LaunchStudio #Manifera #MVP

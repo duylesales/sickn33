@@ -1,20 +1,25 @@
-🚨 Sofie Van Damme built InventoryIQ, a multi-tenant inventory SaaS for e-commerce sellers, with Cursor. It worked flawlessly through her first four customers - each with what looked like a fully isolated dashboard. Then she tested a newer bulk stock-adjustment feature against her own account and saw unfamiliar product names in the results. 😳
+Multi-tenant myths, from an inventory SaaS where every warehouse secretly shared a table.
 
-Ai in database design rarely fails on the tables you built first - it fails on the feature added later, in a different session. 🧠
+Sofie Van Damme, a founder in Antwerp, built InventoryIQ with Cursor: multi-tenant inventory management for small e-commerce sellers. Through her first four customers, each had what looked like a fully isolated dashboard for their own catalogue and stock levels.
 
-❌ Every customer's inventory data lived in the same shared tables with no consistently enforced tenant ID
-❌ Application code mostly remembered to filter by account - until one newer feature didn't
-❌ The bulk stock-adjustment tool queried the inventory table directly, with no tenant filter applied at all
-❌ It could return and modify stock records belonging to any customer, and the gap sat unnoticed simply because no customer had triggered it yet
+MYTH: Separate dashboards mean separate data.
+FACT: Every customer's inventory lived in the same shared tables, without a consistently enforced tenant ID.
 
-✅ Enforce a consistent tenant ID across every relevant table, not just the ones built first
-✅ Implement row-level security so tenant scoping is enforced at the database level, not by application code remembering to filter
-✅ Audit every existing feature - including admin tooling - against the same standard
+MYTH: If the code filters by account, you're isolated.
+FACT: The code mostly remembered to filter. A bulk stock-adjustment tool, added in a later development session, queried the inventory table without that filter, so it could return and modify any customer's stock records.
 
-At **LaunchStudio**, database-layer tenant isolation is one of the most common fixes across our Launch Ready and Launch & Grow engagements, precisely because it's invisible until it isn't - the same rigor Manifera brings to 160+ delivered enterprise projects. 🛡️
+MYTH: If no customer has complained, there's no problem.
+FACT: Nobody had triggered it yet. Sofie found it herself, testing the bulk tool against her own test account and spotting unfamiliar product names in the results.
 
-Sofie's result: tenant ID enforcement and row-level security implemented across every table - completed in 9 business days. 🚀
+MYTH: Fix the one feature and move on.
+FACT: LaunchStudio added a consistently enforced tenant ID across every relevant table, implemented row-level security so scoping is enforced by the database instead of relying on code to remember it, and audited every existing feature, admin tooling included, against the same standard.
 
-👉 Multi-tenant app running fine so far? Run the one-table test before your next feature ships: https://launchstudio.eu/en/blog/what-ai-in-database-design-gets-wrong-for
+9 business days. €2,600.
+
+"One feature, added later, quietly bypassed the isolation everything else had. I only found it because I happened to test it against my own data first." - Sofie Van Damme
+
+Does your database enforce tenant isolation, or does your code just remember to?
+
+https://launchstudio.eu/en/blog/what-ai-in-database-design-gets-wrong-for
 
 #AINativeFounder #LaunchStudio #Manifera #AIinDatabase #MultiTenant

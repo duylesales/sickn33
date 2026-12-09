@@ -1,20 +1,21 @@
-🚨 A brigade coordinator noticed an unusually large, complete export of volunteer contact information circulating that seemed to match their app's data structure closely. The directory search feature had NO rate limiting at all - a systematic automated series of requests could collect the entire directory without ever breaching any authentication. 📋
+The volunteer directory someone quietly copied (dramatized, real facts)
 
-You built an app with AI, it works, and now you want it genuinely live. One easy-to-skip step: checking whether any public search or directory feature can be systematically scraped. 🧠
+COORDINATOR: Duco, I saw something strange in another online tool. A huge, complete export of volunteer contact information. It looks a lot like BrandweerRoster's data structure.
+DUCO: That's our directory. Coordinators use it to search volunteers' contact details and availability.
+ENGINEER: We looked at the directory search. It has no rate limiting at all.
+DUCO: Meaning?
+ENGINEER: A systematic, automated series of requests could have collected the whole directory's contents without ever breaching any authentication.
+DUCO: Is that definitely how the export happened?
+ENGINEER: Not with total certainty. But it absolutely could have happened this way.
+DUCO: Then it's urgent. Can coordinators keep using it normally?
+ENGINEER: Yes. A calibrated rate limit: normal use stays exactly as it is, while the rapid, repeated requests behind bulk collection are meaningfully restricted.
 
-❌ Any feature returning a searchable or browsable list is a candidate, regardless of how innocuous the data initially seems
-❌ A single record viewed through the intended interface is one thing - the same data systematically collected across an entire directory becomes a complete, exportable dataset
-❌ Scraping requires no breach of authentication or complex exploit - just repeated requests, systematically, until the whole dataset is collected
-❌ Testing your own directory by browsing it normally never reveals whether repeated, rapid requests are actually limited
+Duco Hendriks, a volunteer firefighter in Alphen aan den Rijn, built BrandweerRoster with Bolt: an AI-assisted scheduling tool for volunteer fire brigades. Directory search rate limiting implementation by LaunchStudio: 6 business days, €1,900.
 
-✅ Apply a properly calibrated rate limit allowing normal browsing to continue uninterrupted
-✅ Meaningfully slow or block the kind of rapid, repeated requests systematic scraping requires
-✅ Consider whether the full dataset genuinely needs to be publicly searchable at all, or should require authentication first
+"We never figured out with total certainty exactly how that export happened, but the review made clear it absolutely could have happened this way, and that alone was enough to make fixing it urgent." - Duco Hendriks
 
-At **LaunchStudio**, we implement exactly this kind of calibrated rate limiting on public-facing directory and search features. Backed by Manifera's 11+ years protecting production systems from automated data harvesting. 🛡️
+Could someone copy your whole directory just by searching it fast enough?
 
-His result: a calibrated rate limit implemented, normal coordinator use unaffected while bulk collection became impractical. 🚀
-
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/you-built-an-app-with-ai-heres-what-launching-it-actually-takes
+https://launchstudio.eu/en/blog/you-built-an-app-with-ai-heres-what-launching-it-actually-takes
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #AIPrivacy

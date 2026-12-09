@@ -1,21 +1,28 @@
-🚨 Same prototype, same week, two developers. One quote read €3,200. The other read €13,800. Neither one listed a single specific finding. 😳
+A letter to the founder holding two quotes €10,000 apart
 
-"Harden this for production" sounds like one job. It's actually a Rorschach test - and the gap between two numbers is rarely about honesty. Here's what's really being priced: 🧠
+Dear founder,
 
-❌ To one engineer, "harden this" means a bounded, surgical audit-and-fix. To another, it means rebuilding the schema and state management "while I'm in here"
-❌ A low quote often prices only the obvious, visible issues a quick skim surfaces - skipping the deeper check of whether authorization is enforced on every endpoint
-❌ A high quote is sometimes a full rebuild dressed up as hardening, because rebuilding in a familiar stack is easier than working within someone else's architecture
-❌ A quote built from a verbal description - "it's a Lovable app, has auth, has Stripe" - is a guess dressed up as a number, not a read of the actual code
+When two quotes for the same prototype differ by €10,000 and neither lists specific findings, you can't tell whether you're looking at two different scopes or one honest number and one inflated one. Marlouke Bijvoet was in exactly that spot.
 
-✅ The one question that cuts through it: what specifically did you find, and how does the price map to fixing each thing?
-✅ Manifera's audit found the real, narrow gap: borrower verification ran only in the frontend, and lending agreements weren't logged with tamper-evident timestamps
-✅ Fixed-price-after-audit means both sides price the same itemized list instead of two different mental models of the same three words
-✅ €2,400 (Launch Ready Package, borrower verification and audit logging) - live in 8 business days, nowhere near either outside quote
+Marlouke, a former community centre manager in Haarlem, built BuurtKluis with Lovable: an AI-matched neighbourhood tool-lending app connecting residents who own ladders and pressure washers with neighbours who need to borrow them. Ready to launch beyond her own street, she asked two independent developers, referred by other founders, for quotes:
+- €3,200 for "backend hardening",
+- €13,800 for a "rebuild of the core data layer for scale".
 
-**LaunchStudio** prices every engagement after an actual look at the actual repository - backed by Manifera's 11+ years turning "what does this need" into a number you can evaluate. 🔍
+Both described the work in general terms. She had no independent way to judge the gap.
 
-Her result: a real, itemized fix at a fraction of the €13,800 quote - and a €10,000 mystery that turned out not to be real at all. 🚀
+So she brought BuurtKluis to LaunchStudio for a third read before committing. The audit found the actual issue was narrow and specific:
+- borrower verification ran only in the frontend, so a declined borrower could still reserve tools by calling the API directly,
+- lending agreements weren't logged with tamper-evident timestamps.
 
-👉 Send your repository and get a quote grounded in what's actually there: https://launchstudio.eu/en/blog/why-two-quotes-same-prototype-differ-by-10000
+Real gaps, but nowhere near the scale either outside quote implied. Server-side borrower verification and tamper-evident agreement logging: Launch Ready Package, live in 8 business days, €2,400. And an itemised list she could have used to challenge either original number.
+
+"Neither quote told me what they actually found. Once I had a list of specific problems with a price attached to each one, the €10,000 gap stopped being a mystery - it just wasn't real." - Marlouke Bijvoet
+
+Ask what they found,
+The LaunchStudio team
+
+P.S. Do the quotes on your desk list a single specific finding?
+
+https://launchstudio.eu/en/blog/why-two-quotes-same-prototype-differ-by-10000
 
 #LaunchStudio #Manifera #SoftwareQuotes #FixedPrice #VibeCoding #StartupTech #MVPAudit

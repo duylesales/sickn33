@@ -1,21 +1,23 @@
-🚨 4 months stalled, not because his idea was wrong - he still believed in it, had real validation. He'd just internalized "80% never make it" as a vague cloud of doom instead of asking which specific cause applied to him. ☁️
+"80% of AI prototypes never reach production." Myths that kept one founder stalled for four months.
 
-"80% of AI prototypes never reach production" gets repeated constantly. It's rarely unpacked. Here's what's actually inside it: 🧠
+Twan Gerritsen, a former hospitality operations manager in Venlo, built PersoneelsRooster with Lovable: an AI tool that generates optimised staff schedules for small hospitality businesses, balancing availability, labour law constraints and demand forecasts. He'd validated it with several interested hospitality contacts and was still enthusiastic. Then he stalled.
 
-❌ Cause 1: founders who abandon the idea - normal, healthy, unrelated to production-readiness
-❌ Cause 2: founders who never attempt launch because the gap FEELS insurmountable (often isn't)
-❌ Cause 3: founders who hit a real technical blocker, discovered late, with no clear path
-❌ Cause 4: founders who launch but fail for business reasons - market, distribution, monetization
+MYTH: The statistic says most prototypes simply don't make it, so mine probably won't either.
+FACT: Twan had absorbed it as general discouragement without asking which cause applied to him. A scoping call with LaunchStudio showed his stall had a specific cause: a promising, validated idea held up by uncertainty about how large and costly the production gap really was.
 
-✅ Only causes 2 and 3 are what production-readiness work actually addresses
-✅ If conviction is intact and the stall is technical, you're in the addressable subset
-✅ The real reframe: "founders who get the gap addressed have a meaningfully different outcome"
-✅ The right response to the statistic is honest self-assessment, not generalized anxiety
+MYTH: Stalling means doubting the idea.
+FACT: Twan never doubted the idea itself. He was unsure about the gap.
 
-At **LaunchStudio**, we specifically address the production-readiness-gap subset of this statistic. Backed by Manifera's track record across 160+ delivered projects that reached production. 🛡️
+MYTH: The production gap is open-ended.
+FACT: The scoping audit found a moderate, entirely addressable set of gaps: server-side authentication, error handling for edge cases in the labour law rule engine, and basic testing coverage.
 
-His result: a bounded, fixable set of gaps closed in 9 days - not evidence he was doomed to the 80%. 🚀
+MYTH: Closing it would take forever.
+FACT: Launch Ready Package: live in 9 business days, €2,400.
 
-👉 Find out if your specific stall is addressable: https://launchstudio.eu/en/blog/what-80-percent-ai-prototypes-never-reach-production-means
+"I'd read that statistic enough times that it became this vague cloud of 'most of these things don't make it,' which made me delay for months without really examining why. Once someone actually looked at what I'd built, it turned out my specific problem was a bounded, fixable thing, not evidence I was destined to be part of some inevitable 80%." - Twan Gerritsen
+
+Do you know which specific thing is holding your prototype back?
+
+https://launchstudio.eu/en/blog/what-80-percent-ai-prototypes-never-reach-production-means
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #StartupReality

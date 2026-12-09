@@ -1,21 +1,28 @@
-🚨 A newsletter feature sent 4,000 people to his shop in two days. He sold nine of a limited run of six, and charged €4.95 shipping to Austria that cost him €18. 😳
+Selling physical products from an AI-built storefront? Tick what's true:
 
-Selling digital access needs authentication and billing. Selling physical goods needs an actual shop: 🧠
+☐ Stock is only checked when the order is placed, not reserved at checkout
+☐ Order prices aren't frozen once an order exists
+☐ VAT is the same rate for every country
+☐ EU business customers can't get a reverse-charge invoice
+☐ Shipping is one flat fee, wherever the parcel goes
 
-❌ Stock decrements after payment, so two simultaneous buyers can take the last unit
-❌ VAT gets treated as one flat rate, not destination rates and OSS thresholds
-❌ Shipping is a flat guess, not a weight-and-zone rate tied to real cost
-❌ Orders reference today's product data instead of freezing what was bought
+How many did you tick? Bram Tielen ticked all five, the weekend a Dutch interiors newsletter sent 4,000 people to his shop.
 
-✅ Reserve stock at checkout with a database constraint that makes overselling impossible
-✅ Validate VAT numbers, generate invoices with the correct treatment per country
-✅ Connect a carrier integration pricing shipping and emailing real tracking codes
-✅ Store every order as an immutable record with its own state machine
+Bram makes oak serving boards in a workshop outside Tilburg. He built Houtzicht's storefront with Bolt after a marketplace took too large a cut. In two days he sold nine of a limited run of six, took three German orders (one from a company wanting a proper invoice), and charged €4.95 shipping on an order to Austria that cost him €18.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the stock, tax and shipping logic turning a good-looking storefront into a real shop. 📦
+The fix was mostly plumbing:
+✔ Stock reserved at checkout, with a database constraint that makes overselling impossible and a release timer for abandoned checkouts
+✔ Orders as immutable records with frozen prices and a full state machine, including partial shipment
+✔ VAT rebuilt around country rates, the €10,000 OSS threshold and VIES-validated reverse charge, with an invoice per order
+✔ Shipping from a weight-and-zone table, with a carrier integration that prints labels and emails tracking codes
+✔ A returns flow with partial refunds and a manual restock check
 
-His result: no overselling since, compliant invoices for every German customer, and shipping moving from an unmeasured loss to roughly four euros of margin per parcel. 🚀
+Fixed price €2,900, live in 11 business days. Houtzicht hasn't oversold since, the German customers got compliant invoices, and by raising his free-delivery threshold Bram gained roughly four euros of margin on every parcel leaving the country.
 
-👉 Send your store URL and we'll tell you what's missing, free: https://launchstudio.eu/en/blog/selling-physical-products-from-an-ai-built-storefront
+"I could build the shop. I couldn't build the shop's paperwork, and it turns out the paperwork is most of what a shop is. My accountant is now the calmest person I know." - Bram Tielen
+
+How many of the five could your shop survive on its busiest weekend?
+
+https://launchstudio.eu/en/blog/selling-physical-products-from-an-ai-built-storefront
 
 #Ecommerce #AIFounder #LaunchStudio #Manifera #NoCode #GDPR

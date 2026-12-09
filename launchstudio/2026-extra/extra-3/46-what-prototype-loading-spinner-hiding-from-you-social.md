@@ -1,20 +1,21 @@
-🚨 A few of Youri's customers vaguely mentioned WoningBeschrijving "sometimes seems to hang." His own testing never once produced anything close to a hang, so he had nothing to go on - until LaunchStudio actually measured response times and found roughly 1 in 20 requests genuinely took far longer than typical. 📊
+"Sometimes it just seems to hang." Youri Bosman couldn't reproduce it.
 
-🧠 A generic spinner looks the same whether a request takes one second or thirty. Founders test a handful of cases and average the feel - real production traffic produces a distribution, and the damage lives in the tail, not the average.
+Youri, a former real estate assistant in Breda, built WoningBeschrijving with Cursor: an AI tool generating property listing descriptions for small real estate agencies. While descriptions generated, a standard, generic loading spinner appeared. Nobody measured how long generation actually took in real use.
 
-❌ A spinner gives zero indication of expected wait time, so an outlier-length wait feels far more frustrating and confusing than it needs to
-❌ A spinner running indefinitely gives no signal distinguishing "just slow" from "actually broken"
-❌ Without measuring the real response-time distribution, a founder has no basis for knowing whether the slow tail is rare or a common, damaging pattern
-❌ Manual testing samples a handful of data points - it structurally can't surface the outliers real, varied usage eventually produces
+A handful of early customers mentioned the hanging. Vague. Hard to diagnose. Youri's own testing had never produced a wait long enough to feel like a hang.
 
-✅ Implement genuine response-time distribution monitoring, not just an average impression
-✅ Build a loading state that communicates expected wait time based on input complexity
-✅ Add a real timeout with a clear fallback message for genuine outlier cases
+So LaunchStudio stopped relying on impressions and implemented response-time distribution monitoring. The data showed a genuine pattern: roughly one in twenty generation requests, specifically those with unusually detailed property descriptions, took considerably longer than the typical case. Long enough that the uninformative spinner really did feel like a hang to the customers affected.
 
-At **LaunchStudio**, we implement response-time distribution monitoring and informative loading states as standard observability hardening. Backed by Manifera's engineering discipline treating performance as a measured metric, never an assumption. 🛡️
+The fix:
+- a more informative loading state that communicates the expected wait based on input complexity,
+- a genuine timeout with a clear fallback message for the true outlier cases.
 
-His result: a loading state that actually communicates expected wait time, plus a proper timeout for outliers - closing a gap that had been invisibly frustrating roughly one in twenty real users. 🚀
+A meaningful minority of real usage had been affected invisibly, until it was measured. Response-time monitoring and informative loading state: 4 business days, €1,050.
 
-👉 Find out what your actual response-time distribution looks like: https://launchstudio.eu/en/blog/what-prototype-loading-spinner-hiding-from-you
+"A few customers mentioned it 'sometimes hangs,' vaguely enough that I had no idea what was actually happening, since my own testing never once produced anything close to a hang. It took actually measuring real response times, not just trusting my own impression, to find out roughly one in twenty requests genuinely did feel that way to real customers." - Youri Bosman
+
+Do you measure how long your AI features really take, or just trust your own impression?
+
+https://launchstudio.eu/en/blog/what-prototype-loading-spinner-hiding-from-you
 
 #AINativeFounder #LaunchStudio #Manifera #Observability #ProductPerformance

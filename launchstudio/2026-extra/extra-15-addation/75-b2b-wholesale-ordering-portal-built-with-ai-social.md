@@ -1,26 +1,32 @@
-A restaurant owner mentioned it casually: he'd noticed a competitor got a better price on cod. 🐟
+Visbestel, in numbers.
 
-In fish wholesale, that's not small talk. That's the business.
+300
+Restaurants and fishmongers supplied by a family fish wholesale business in IJmuiden. Thijs Visser, who runs sales, built Visbestel with Lovable and Supabase so customers could order online instead of calling the order desk before dawn.
 
-Thijs Visser runs sales for a family fish wholesaler in IJmuiden that supplies around 300 restaurants and fishmongers. He built Visbestel with Lovable and Supabase so customers could order online instead of calling the order desk before dawn. Within two months, a third of orders came through the portal.
+A third
+Of orders came through the portal within two months.
 
-Three lessons from what happened next.
+One casual remark
+A restaurant owner mentioned that a competitor got a better price on cod. Prices sat in one table with customer IDs, readable by any logged-in customer through the API. Only the interface filtered them.
 
-LESSON 1: Hiding data in the interface doesn't hide it.
-Prices sat in one table with customer IDs, readable by any logged-in customer through the API. Only the interface filtered them.
-➜ Prices now come from a server-side function that calculates each customer's effective prices from price lists, agreements and daily market prices. Row Level Security blocks direct access to the tables. This was closed the same day.
+04:00
+The warehouse picking run that some orders missed, because a nightly ERP export lost late corrections. Credit limits weren't checked, cut-off times were shown but not enforced, and chain restaurants shared one login, so the order desk still re-entered orders by hand.
 
-LESSON 2: A nightly export is too slow for a 04:00 picking run.
-Late corrections got lost, and some orders reached the warehouse too late.
-➜ Orders now go to the ERP immediately, through a queue with retries and idempotent submission, with alerts if the ERP doesn't acknowledge.
+Same day
+Price exposure closed: a server-side function now returns each customer's effective prices from price lists, agreements and daily market prices, and Row Level Security blocks direct access to price tables.
 
-LESSON 3: Rules on screen aren't rules.
-Cut-off times were displayed but not enforced. Credit limits weren't checked. Chain restaurants shared one login, so the desk still retyped orders.
-➜ Cut-off times and delivery days per route enforced, credit limits checked against balances synced from the ERP, users per location for chains with approval above a threshold, plus reorder lists from the last eight weeks and quick ordering by article number.
+Three weeks
+The full rebuild: orders sent to the ERP immediately through a queue with retries and idempotent submission, alerts on unacknowledged orders, enforced cut-offs and delivery days per route, credit limits checked against synced balances, users per location for chains with approval above a threshold, and reorder lists based on the last eight weeks plus quick ordering by article number.
 
-The full rebuild: 19 business days, €7,400. Next quarter, portal orders rose to around 70% of volume, retyping almost vanished, and late orders missing the picking run dropped to nearly zero.
+19 business days, €7,400
+The Launch & Grow package.
+
+Around 70%
+Portal share of total order volume within the following quarter. Order desk re-entry almost disappeared, and late orders missing the picking run dropped to nearly zero.
 
 "In fish wholesale, your price agreements are your business. Customers seeing each other's prices could have cost us more than any software ever saves." - Thijs Visser
+
+Can your customers query a table your interface hides from them?
 
 https://launchstudio.eu/en/blog/b2b-wholesale-ordering-portal-built-with-ai
 

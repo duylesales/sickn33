@@ -1,21 +1,22 @@
-🚨 Ravi Kumar added team invites over a weekend. Four days later a review found any logged-in colleague could see every client record in the system - including other firms'. 😳
+One user per account vs a second person logging in. Cliëntlijn, before and after.
 
-The moment a second person logs in, a hidden assumption in most AI-built products gets tested: 🧠
+Ravi Kumar built Cliëntlijn, a small-practice CRM for independent accountants, in Lovable, and launched it to individual users. Six weeks in, three customers asked to add colleagues, so he built an invitation flow himself over a weekend. The invitation worked. The access rules didn't.
 
-❌ The database policy granted access simply if "the requesting user is authenticated" - a placeholder from an early prompt nobody had tightened
-❌ It stayed invisible for six weeks because every account had exactly one user, seeing only their own data through interface filtering
-❌ Data was owned by individual logins, not organisations, so nothing structurally stopped cross-account access
-❌ No customer discovered the exposure - a pre-expansion review caught it four days after launch
+BEFORE ➜ AFTER
 
-✅ Attach data ownership to an organisation, not a person, from day one - even for solo accounts
-✅ Enforce access with real database-level policies, tested with multiple accounts, not interface filtering
-✅ Start with two roles, owner and member, both genuinely enforced on the server
-✅ Bind invitation tokens to the invited email address so forwarded links can't grant access
+A database policy on client records reading "allow if the requesting user is authenticated", a placeholder from an early prompt never tightened ➜ Database-level policies rewritten and tested with multiple accounts
+Invisible while every account had one user who only saw their own data through interface filtering ➜ Organisation-scoped ownership across every table
+A second user able to reach any client record in the system through direct requests, including other accounting practices' ➜ Access limited to the user's own organisation
+Invitation tokens not tied to anyone ➜ Tokens bound to the invited address
+Removed users keeping their sessions ➜ Immediate session revocation on removal
+A bug waiting since the first week ➜ Caught by a pre-expansion review four days after invitations went live, before any customer discovered it
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we restructure single-user prototypes into multi-tenant products with access rules enforced at the database level. 🔐
+Existing accounts were migrated without data loss. Multi-tenant restructure and access-rule rebuild: 5 business days, fixed price.
 
-His result: multi-tenant restructure delivered in 5 business days, fixed price - every account migrated to organisation-scoped ownership with no data loss. 🚀
+"The permission bug had been sitting there since the first week. It could not do any harm while everyone was alone in their own account, and it became a data breach the day I added the feature customers were asking for." - Ravi Kumar
 
-👉 Find the placeholder rule before a customer's colleague does: https://launchstudio.eu/en/blog/invite-and-team-accounts-what-breaks-when-a-second-person-logs-in
+What can a second user in the same account reach through a direct request?
+
+https://launchstudio.eu/en/blog/invite-and-team-accounts-what-breaks-when-a-second-person-logs-in
 
 #SaaS #DataSecurity #MultiTenant #ProductEngineering #LaunchStudio #Manifera

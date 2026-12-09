@@ -1,20 +1,28 @@
-🌻 Nova Heemstede built "TuinRooster," a garden-maintenance booking app, using Lovable - over a single weekend. Bookings worked, gardeners could accept them, it looked genuinely professional. She felt like the hard part was behind her. It wasn't. 😅
+Myths about "the hard part is building it".
 
-The weekend build is 20% of the work. Here's the other 80%.
+Nova Heemstede, a founder in Heemstede, built TuinRooster with Lovable over a single weekend: a garden-maintenance booking app connecting homeowners with local gardening services. Bookings worked, gardeners could accept them, and it looked genuinely professional.
 
-❌ Authentication needed review and tightening well beyond what the weekend build assumed
-❌ Backups existed but had never been tested to confirm they'd actually restore
-❌ No monitoring meant Nova would only hear about a problem from an angry email
-❌ There was no real support process - just her personal inbox for every booking dispute
+MYTH: Once the weekend build works, the hard part is behind you.
+FACT: Over the following ten weeks, Nova discovered how much production-hardening a real booking app with real payments and customer data needs. All of it took roughly four times longer than the original build.
 
-✅ Tighten authentication and set up backups that are actually tested
-✅ Build out monitoring and alerting so problems surface before customers do
-✅ Establish a proper support workflow, without touching the frontend she'd already built
+MYTH: Authentication from the build is good enough.
+FACT: It needed to be reviewed and tightened well beyond what the weekend build had assumed.
 
-At **LaunchStudio**, our engineers in Ho Chi Minh City specialize in exactly this stretch - taking an AI-built weekend prototype to something a paying customer can trust - backed by Manifera's 11+ years of production engineering. 🏗️
+MYTH: Having backups is the same as being safe.
+FACT: Backups needed to exist and, more importantly, be tested to confirm they'd actually restore data.
 
-Nova's result: TuinRooster now runs with production-grade authentication, tested backups, active monitoring, and a real support process, on the exact frontend she built in a weekend. 🚀
+MYTH: Customers will tell you when something breaks, and that's fine.
+FACT: Monitoring was needed so Nova would know about a problem before a gardener or homeowner emailed her.
 
-👉 Just shipped a weekend build? Calculate roughly what your hardening pass would cost: https://launchstudio.eu/en/blog/build-app-with-ai-easy-20-percent
+MYTH: Your personal inbox is a support process.
+FACT: A real marketplace generates booking disputes and edge cases that need an actual support workflow.
+
+Partway through, Nova brought TuinRooster to LaunchStudio, once the scope was clearly more than she could handle alone while running the business side. Engineers took over the remaining hardening, without touching the frontend she was happy with. Authentication hardening, backup and monitoring setup, and support process: 9 business days, €3,200.
+
+"The weekend was the fun part. I had no idea the other ten weeks even existed until I was already in the middle of them." - Nova Heemstede
+
+What's on your list after the weekend build?
+
+https://launchstudio.eu/en/blog/build-app-with-ai-easy-20-percent
 
 #AINativeFounder #LaunchStudio #Manifera #ProductionReady #AIStartup

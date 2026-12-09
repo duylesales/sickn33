@@ -1,21 +1,26 @@
-🚨 A prospective client asked her one completely normal question about GDPR during a routine sales call. She genuinely couldn't answer it - after a year of assuming "compliance" was a big-company problem. 😳
+Small health-data founders: is "compliance is for bigger companies" your view too? Tick what's true:
 
-"Compliance" sounds like lawyers and large companies. It attaches to what data you handle, not your team size. 🧠
+☐ You run a one-person operation
+☐ Your app handles patient or other personal data
+☐ You haven't had a compliance conversation since launch
+☐ You couldn't explain specifically how that data is handled under GDPR
+☐ Nothing has ever gone visibly wrong, so it feels fine
 
-❌ A solo founder handling EU personal data carries the same underlying obligations as a much larger company
-❌ Unlike security, compliance gaps stay invisible until a specific trigger forces the question - easy to postpone indefinitely
-❌ Many AI coding tools default to infrastructure without EU-specific data residency configuration
-❌ Not having the conversation doesn't make your data handling compliant - it just means you don't know yet
+How many did you tick? Suzanne Hendriksen ticked all five, for nearly a year.
 
-✅ A concrete inventory: what personal data you actually collect and why, not a vague sense it's "probably fine"
-✅ Can you actually fulfill a deletion request? Harder to retrofit the longer real data accumulates
-✅ Processing agreements with every vendor touching personal data - hosting, email, your AI model provider
-✅ For most early-stage products, this is architectural and vendor-configuration work, not sprawling legal cost
+Suzanne, a former physiotherapy clinic administrator in Roosendaal, built PatiëntPortaal with Lovable to help small physiotherapy practices manage patient intake forms and treatment progress notes. Then, in an ordinary sales conversation, a prospective practice asked how patient data was handled under GDPR. She couldn't answer with any specificity, and finally had the conversation she'd been avoiding.
 
-At **LaunchStudio**, we have this compliance conversation directly with every founder handling EU personal data. Backed by Manifera's compliance-conscious engineering culture shaped by clients like TNO. 🛡️
+The review found three gaps, none of which had ever produced a visible symptom:
+✔ No clean deletion pathway, now resolved
+✔ EU data residency not explicitly configured, now resolved
+✔ No processing agreement with her email provider, now resolved
 
-Her result: three real, accumulated gaps found and resolved - none of which had ever produced a visible symptom. 🚀
+GDPR architecture review and remediation: 9 business days, €2,300. A straightforward, bounded engagement.
 
-👉 Have this conversation now, while it's still simple: https://launchstudio.eu/en/blog/compliance-conversation-non-technical-founders-avoid
+"I genuinely thought this was a big-company problem, not something a one-person operation needed to worry about yet. It took one prospective client asking a completely normal question I couldn't answer to realize the size of my team had nothing to do with whether the obligation applied to the patient data I was already handling." - Suzanne Hendriksen
+
+If a prospect asked how you handle their data under GDPR, what would you say?
+
+https://launchstudio.eu/en/blog/compliance-conversation-non-technical-founders-avoid
 
 #AINativeFounder #LaunchStudio #Manifera #GDPR #AIPrivacy

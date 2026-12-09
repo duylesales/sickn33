@@ -1,19 +1,25 @@
-🚨 A warehouse worker typed "screwdrver" into VoorraadZoek's search bar, got zero results, and told a customer the item was out of stock. It was sitting three shelves away the entire time. Nobody filed a bug report - they just quietly stopped trusting the search. 🔍
+Search myths, from an inventory tool that looked empty when it wasn't.
 
-🧠 Search that works for the founder testing it and search that works for a rushed employee typing fast are two completely different bars to clear.
+Puck Hendriksen, a founder in Heerenveen, built VoorraadZoek with Bolt: an inventory search tool for small retailers.
 
-❌ Bolt built an exact-substring match - functionally a SQL `LIKE '%searchterm%'` - that only finds results when the term appears character-for-character
-❌ Puck's own tests always passed because she knew exactly how every product was named in the system
-❌ Store staff under time pressure routinely misspelled names or used different wording, got zero results, and assumed items weren't in stock - sometimes turning away real sales
+MYTH: If search works when you test it, it works.
+FACT: Puck knew exactly how each product was named in the system, so her searches always returned what she expected.
 
-✅ Add typo tolerance so "screwdrver" still matches "screwdriver"
-✅ Match across word order and partial terms, not just exact substrings
-✅ Rank results by relevance instead of arbitrary database order
+MYTH: Users will type what's in your database.
+FACT: Store staff searching under time pressure, with a customer waiting at the counter, routinely misspelled product names, used partial terms or worded things differently from what was stored. Every one of those searches returned zero results.
 
-At **LaunchStudio**, search quality is a standard usability check when preparing an AI-built app for real customers - tested against realistic, imperfect input, not founder-run demos. Backed by Manifera's 160+ delivered projects. 🛡️
+MYTH: Zero results means the product isn't there.
+FACT: Staff had no way to know the search was the problem. They assumed the product was out of stock and told customers so, sometimes turning away sales for items sitting on the shelf.
 
-Her result: store staff searching under real, messy, time-pressured conditions now reliably find what's actually in stock. 🚀
+MYTH: Better search is a big project.
+FACT: LaunchStudio replaced the exact-substring search with fuzzy matching that tolerates typos, partial terms and word-order differences, plus relevance ranking so the closest matches come first instead of in arbitrary database order. Fuzzy search implementation, relevance ranking and staff usability testing: 5 business days, €850.
 
-👉 Never typed a deliberate typo into your own app's search bar? See what a proper fix costs: https://launchstudio.eu/en/blog/search-autocomplete-ai-generated-app-relevance
+Staff searching under real, imperfect, time-pressured conditions now reliably find what's actually in stock.
+
+"I had no idea how much revenue we were losing to a search bar that just gave up on typos. Watching it actually work with real, messy staff input was honestly the moment the product felt finished." - Puck Hendriksen
+
+What does your search return when someone makes a typo?
+
+https://launchstudio.eu/en/blog/search-autocomplete-ai-generated-app-relevance
 
 #AINativeFounder #LaunchStudio #Manifera #SearchUX #ProductQuality

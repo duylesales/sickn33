@@ -1,6 +1,5 @@
 ---
 Title: "10-Point AI Secure Prototype Audit Checklist"
-Description: "Run this 10-point AI secure prototype audit checklist before launch: API keys, Supabase RLS, auth flows, input validation, SSL, payments and rate limits."
 Keywords: AI secure, AI security vulnerabilities, AI code tool, AI prototype, LaunchStudio, Manifera, Herre Roelevink
 Buyer Stage: Consideration
 Target Persona: B (Technical Solo Founder)
@@ -83,7 +82,7 @@ Behind LaunchStudio is [Manifera](https://www.manifera.com/), a software develop
 ## Key Takeaways
 
 - AI tools generate code optimized for demos, not for production security.
-- 45% of AI-generated code contains exploitable vulnerabilities - and the three most common ones [exposed API keys, missing RLS, no input validation] appear in almost every prototype.
+- 45% of AI-generated code contains exploitable vulnerabilities - and the three most common ones (exposed API keys, missing RLS, no input validation) appear in almost every prototype.
 - The 10-point checklist in this article gives you a concrete pass/fail audit you can run today.
 - Failing the audit does not mean rebuilding. LaunchStudio fixes only the security gaps, keeping your frontend intact.
 
@@ -105,7 +104,7 @@ Then one of the pilot users discovered they could see feedback submitted by empl
 
 ---
 
-## FAQs
+## Frequently Asked Questions
 
 ### Why do AI code generators produce insecure code by default?
 AI code generators are trained on millions of public repositories, most of which are tutorials and demo projects. These repositories prioritize clarity and speed over production security. The AI replicates those patterns - it builds what looks correct in a demo context, but omits security measures like Row Level Security, environment variable management, and input sanitization that are essential for real users.
@@ -120,7 +119,7 @@ Automated tools like `npm audit` catch known dependency vulnerabilities but cann
 No. The entire philosophy of LaunchStudio is to preserve your AI-generated frontend and fix only the backend security, authentication, and deployment layers. Most prototypes fail 5-7 items on this checklist. A typical security hardening project takes 3-7 business days and costs between €800 and €3,500 - a fraction of rebuilding from scratch.
 
 ### Does passing this security audit guarantee my app is completely safe?
-No single audit guarantees absolute security - that is true for any software, AI-generated or otherwise. However, passing all 10 items eliminates the most common and most exploitable vulnerabilities found in AI-generated prototypes. For higher-risk applications [fintech, healthtech], LaunchStudio can connect you with Manifera's enterprise security team for deeper penetration testing and ongoing security monitoring.
+No single audit guarantees absolute security - that is true for any software, AI-generated or otherwise. However, passing all 10 items eliminates the most common and most exploitable vulnerabilities found in AI-generated prototypes. For higher-risk applications (fintech, healthtech), LaunchStudio can connect you with Manifera's enterprise security team for deeper penetration testing and ongoing security monitoring.
 
 <script type="application/ld+json">
 {

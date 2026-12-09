@@ -1,21 +1,25 @@
-🚨 Wouter Claessens watched nine customers try to pay him and get silently treated as churned - because his own code never retried a declined card. 😳
+Wouter Claessens spent a month making his product more convincing. Nine customers had already been convinced.
 
-A low trial-to-paid rate feels like a product problem, but check this first: 🧠
+Wouter runs Dossierly, a document-organisation tool for small legal practices, built in Bolt. A 14-day trial, card details collected at signup. Conversion sat at 9%, and he assumed the product just wasn't compelling enough.
 
-❌ His expiry check redirected accounts to a subscribe page with zero access to the documents customers had spent two weeks uploading
-❌ Failed charges were caught once, the subscription marked inactive, no retry, no notification
-❌ Of 11 declined first charges, 9 were soft declines a standard retry would very likely have cleared
-❌ Subscription status was checked in the frontend only, with no read-only enforcement at the database level
+Two behaviours in his own code were responsible.
 
-✅ Make expiry read-only, not locked - customers can still see the work that's arguing for them to pay
-✅ Enforce access rules at the database level, not by hiding a button in the interface
-✅ Retry failed charges on a schedule, with a grace period, before ever marking someone churned
-✅ Send a card-failure email with a direct link to update payment details, immediately
+The first: an hourly expiry check. When it fired, the account was redirected to a subscribe page with no access to anything. Including the documents the customer had spent two weeks uploading. Several firms assumed their files had been deleted.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we test trial expiry with real declined and retried provider test cards before you rely on it for revenue. 💳
+The second: failed charges were caught and the subscription marked inactive. No retry. No notification.
 
-His result: trial and billing lifecycle rebuilt in 4 business days - trial-to-paid conversion moved from 9% to 21% over the next two months. 🚀
+Three months of payment provider logs showed 11 declined first charges. Nine were soft declines that a standard retry would very likely have cleared.
 
-👉 Find out what your trial-expiry moment is actually doing: https://launchstudio.eu/en/blog/what-happens-when-a-trial-ends-the-moment-nobody-designs
+Nine customers had tried to pay, and been silently treated as churned.
+
+The rebuild changed expiry to a read-only state enforced at database level. It added a three-message notification sequence, a 3-day grace period with a retry schedule, and card-failure emails linking straight to a card-update page.
+
+Over the next two months, trial-to-paid conversion rose from 9% to 21%. The recovered soft declines accounted for roughly half the increase. Trial and billing lifecycle rebuild: 4 business days, fixed price.
+
+"I spent a month trying to make the product more convincing. The problem was that nine people had already been convinced and my own code turned them away." - Wouter Claessens
+
+What does your product do when a customer's first charge fails?
+
+https://launchstudio.eu/en/blog/what-happens-when-a-trial-ends-the-moment-nobody-designs
 
 #SaaS #Billing #ChurnPrevention #FounderLife #LaunchStudio #Manifera

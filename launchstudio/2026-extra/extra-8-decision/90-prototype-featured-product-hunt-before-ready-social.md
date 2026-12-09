@@ -1,21 +1,23 @@
-🚨 9:00 AM: "Top 5 Product of the Day," 450 concurrent users, Twitter exploding. 10:15 AM: 504 errors on every new visit and the comments turn into "Is the site down?" 😳
+Myths about launching on Product Hunt with a prototype.
 
-A Product Hunt spike doesn't break software randomly - it hits four specific bottlenecks that default AI prototypes leave wide open. 🧠
+Joost Bakker, a SaaS founder in Amsterdam, built BriefBot: an AI tool that turns messy customer voice notes into structured client project briefs. With his Product Hunt launch scheduled, he booked a LaunchStudio pre-launch audit 5 days before go-live.
 
-❌ Direct-to-database serverless connections exhaust PostgreSQL's 60-100 connection cap the moment 200 instances spin up at once
-❌ Static assets served off the app server instead of a CDN eat bandwidth and starve your API of resources at the worst possible time
-❌ Synchronous OpenAI/third-party API calls on page load trigger rate-limit bans and burn 3 months of API budget in one morning
-❌ Cold-start serverless latency adds 1-3 seconds to the very first wave of traffic when auto-scaling limits are hit
+MYTH: If it works for your testers, it will survive launch day.
+FACT: The audit found BriefBot's Vercel frontend opening direct connections to a basic Supabase tier, which would have collapsed at approximately 80 concurrent users.
 
-✅ Supabase Supavisor/PgBouncer connection pooling to funnel thousands of requests through a fixed pool
-✅ Edge CDN caching for all static assets, decoupled from API routes
-✅ Async job queues for writes and third-party AI calls instead of synchronous blocking
-✅ Load-tested at 5-10x expected peak before launch day, not during it
+MYTH: Heavy processing is fine as long as each request works.
+FACT: The voice-to-text audio endpoint had no queue. 15 simultaneous uploads would have caused serverless timeout errors.
 
-At **LaunchStudio**, hardened using the resilience standards Manifera has built over 11+ years for global enterprise clients. 🔍
+MYTH: Hardening for a launch spike takes weeks.
+FACT: LaunchStudio implemented Supabase Supavisor connection pooling, moved audio processing to an asynchronous worker queue, and configured Cloudflare edge caching for all UI assets. Launch Ready Package, concurrency hardening, connection pooling and queue configuration: completed in 3 business days, €1,400.
 
-Joost's BriefBot hit #3 Product of the Day, absorbed 18,500 visitors and 2,400 signups with zero downtime and 140ms average latency - hardened in 3 business days for €1,400. 🚀
+MYTH: A traffic spike means downtime, whatever you do.
+FACT: BriefBot reached #3 Product of the Day, absorbing 18,500 unique visitors and 2,400 new signups with zero downtime and an average API latency of 140ms.
 
-👉 Get a pre-launch concurrency audit before you post to Product Hunt: https://launchstudio.eu/en/blog/prototype-featured-product-hunt-before-ready
+"If we had launched with our raw Lovable setup, BriefBot would have crashed within 15 minutes of hitting the Product Hunt homepage. LaunchStudio made our little MVP feel like it was built by a 50-person engineering department." - Joost Bakker
+
+At how many concurrent users would your app fall over?
+
+https://launchstudio.eu/en/blog/prototype-featured-product-hunt-before-ready
 
 #LaunchStudio #Manifera #ProductHunt #SaaSScaling #Supabase #VibeCoding #LaunchDay

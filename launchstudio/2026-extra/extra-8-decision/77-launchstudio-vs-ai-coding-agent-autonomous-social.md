@@ -1,21 +1,22 @@
-🤖 The AI agent ran for 45 minutes, made 23 commits, and reported "All security improvements applied. Tests passing." A human engineer found four critical gaps in twenty minutes. 😳
+"All security improvements applied. Tests passing." What the agent did vs what was still missing. WerkStroom, before and after.
 
-An autonomous coding agent can generate a definitive-looking solution regardless of whether the underlying decision is sound - and that confidence is exactly the problem. Here's the gap nobody's prompt closes: 🧠
+Ruben Peters, a product designer in Utrecht, asked an AI coding agent to "harden for production" his Lovable-built project management tool, WerkStroom. It ran for 45 minutes and produced 23 commits: input sanitisation on form fields, HTTPS enforcement and rate limiting on the login endpoint. Then it reported success.
 
-❌ An agent can't judge where your trust boundary should be - like authentication that's client-side only
-❌ It can't decide RLS policies should filter by company_id instead of user_id - that's a business logic call, not a code generation task
-❌ It can't evaluate compliance edge cases, like a European bank requiring SCA re-authentication on a recurring charge
-❌ Its "all tests passing" is circular - the tests were written by the same agent that wrote the code
+BEFORE ➜ AFTER
 
-✅ LaunchStudio audits the agent's output alongside the original build, keeping what's genuinely solid
-✅ Manifera's team fills the specific gaps agents consistently miss: RLS policies, webhook verification, CORS, server-side authorization
-✅ €1,600 (Launch Ready Package: security audit of agent output + gap filling) - live in 6 business days
-✅ You don't have to choose between the agent and a human engineer - the fastest path to production uses both
+Any authenticated user could read any project ➜ Row-Level Security policies on the Supabase database
+The payment endpoint accepted unverified Stripe events ➜ Webhook signature verification
+The API accepted requests from any domain ➜ Proper CORS configuration
+Hardening only at the frontend form layer ➜ Server-side authorisation checks on API endpoints
+Tests that only checked what the agent was told to check ➜ A human audit of the agent's output alongside the original Lovable code
+"Choose the agent or an engineer" ➜ Both: the agent's valid improvements kept, the missing layers added
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every AI-generated commit gets reviewed by someone who knows what "production-ready" actually requires. 🔍
+The tests all passed because the prompt said "harden for production", not "implement these specific security measures". LaunchStudio found four critical gaps in twenty minutes. Launch Ready Package, security audit of agent output and gap filling: live in 6 business days, €1,600. WerkStroom launched with both the agent's improvements and the security layer.
 
-Ruben Peters' WerkStroom launched with the agent's code improvements AND LaunchStudio's security layer - the fastest path to production, not a choice between the two. 🚀
+"The agent told me everything was secure. A human engineer found four critical gaps in twenty minutes. Both did useful work - but only one could tell me what was missing." - Ruben Peters
 
-👉 Send your AI-generated or agent-enhanced prototype for a human assessment of what's missing: https://launchstudio.eu/en/blog/launchstudio-vs-ai-coding-agent-autonomous
+When your AI agent says "tests passing", what were the tests checking?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-ai-coding-agent-autonomous
 
 #LaunchStudio #Manifera #AICodingAgent #VibeCoding #ProductionReady #SaaSSecurity #AIAgents

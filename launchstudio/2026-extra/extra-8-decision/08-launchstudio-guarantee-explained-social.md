@@ -1,21 +1,28 @@
-🚨 He'd been burned before: a freelancer's "security review" turned out to mean unexplained silent code changes he couldn't verify or check. So he asked a harder question before signing. 😳
+Burned by a "security review" before? Tick what you'd want this time:
 
-"We guarantee our work" means nothing on its own. Here's what a guarantee actually needs to survive scrutiny from someone who can read the diff: 🧠
+☐ A written scope naming exactly which risk categories get audited
+☐ A fixed price, regardless of what the audit finds within reasonable bounds
+☐ Every change documented with a before-and-after explanation
+☐ Documentation specific enough to verify the fix yourself
+☐ A direct line to the same engineer after delivery
 
-❌ A vague promise nobody can actually verify after the fact
-❌ Silent fixes with no explanation of what changed or why
-❌ Hourly pricing that shifts a vendor's uncertainty onto you
-❌ A closed support ticket the moment the invoice is paid
+How many did you tick? Niels de Boer wanted all five.
 
-✅ A fixed price that doesn't move once work begins - full stop
-✅ Frontend explicitly untouched - checkable with a version control diff
-✅ Every finding documented, not just quietly patched
-✅ A named contact reachable weeks after delivery, not a support queue
+Niels, a logistics analyst and indie hacker in Leiden, built RouteWise with Cursor: an AI-powered delivery route optimiser for small courier companies. A past freelance "security review" had turned out to be an unexplained handful of silent code changes he couldn't verify or understand. He brought that exact concern into his scoping call with LaunchStudio, and got a specific answer instead of general reassurance: all five, in writing.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we name what's covered - and what isn't. 🔍
+What the audit found: RouteWise's route-optimisation API accepted requests without rate limiting, leaving it exposed to a competitor scraping the algorithm's behaviour through repeated queries.
 
-His result: rate limiting closed on his core API, verified against his own understanding of the code, direct line to the same engineer three weeks later. 🚀
+What was delivered:
+✔ Rate limiting and request authentication on RouteWise's core API
+✔ Documentation specific enough for Niels to check the fix against his own understanding of the codebase
+✔ A direct line to the same engineer for three weeks after delivery, which mattered when a related edge case surfaced under real traffic
 
-👉 Get a fixed-price quote with these protections built in: https://launchstudio.eu/en/blog/launchstudio-guarantee-explained
+Launch Ready Package, API rate limiting and request authentication: live in 8 business days, €1,600.
+
+"I didn't need someone to just tell me it was fixed. I needed to be able to check it myself - and actually be able to reach the same person when something came up two weeks later." - Niels de Boer
+
+Could you verify the last security fix someone made to your app?
+
+https://launchstudio.eu/en/blog/launchstudio-guarantee-explained
 
 #IndieHacker #BuildInPublic #LaunchStudio #Manifera #ProductionReady #TechFounder

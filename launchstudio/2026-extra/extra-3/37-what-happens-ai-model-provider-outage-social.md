@@ -1,20 +1,22 @@
-🚨 A two-hour outage at Sven's AI provider hit SupportSchrijver, and every single user who tried the feature during that window saw the exact same generic "something went wrong" message. No explanation, no timeline. Several customers assumed his product itself was broken and contacted him directly, confused and frustrated. 😤
+An open letter to every founder whose product depends on an AI provider
 
-A single failed request and a two-hour provider outage look identical to your error handling - unless you've specifically built something to tell them apart. 🧠
+Dear founder,
 
-❌ Per-request error handling covers a timeout or a malformed response - it was never designed for every request failing for hours straight
-❌ Without deliberate outage detection, users see the same confusing, context-free error on every single attempt for the entire outage
-❌ "Technically handled" (nothing crashes) isn't the same as genuinely helpful - repeated confusing errors make a fine product look broken
-❌ The first time you learn how your product behaves during a real outage shouldn't be during a real outage hitting real customers
+Your provider will have a bad afternoon. What will your users see?
 
-✅ Detect the pattern - multiple consecutive failures to the same provider - not just each isolated failed request
-✅ Communicate honestly with one clear, product-wide status message instead of repeating the same generic error
-✅ Test for this deliberately: point your product at an unresponsive endpoint for an extended window before a real outage does it for you
+Sven Kramer, a former customer support trainer in Alkmaar, built SupportSchrijver with Bolt: an AI tool that drafts suggested customer support responses for small e-commerce businesses. It had solid per-request error handling for brief, isolated failures, but nothing that told a sustained outage apart from an occasional failed request.
 
-At **LaunchStudio**, we specifically test for sustained provider outage behavior as part of broader error-handling review - distinct from single-request failure testing. Backed by Manifera's experience architecting resilience against dependencies clients don't control. 🛡️
+Then his AI provider had a roughly two-hour outage. For that entire window, SupportSchrijver's users saw the same generic "something went wrong, please try again" message on every attempt. No hint of what was happening or how long it would last. Several customers understandably assumed SupportSchrijver itself was broken, and contacted Sven directly, confused and frustrated.
 
-His result: outage-pattern detection and clear, honest status messaging - so when a real outage hit again months later, users got one clear explanation instead of two hours of repeated, confusing errors. 🚀
+LaunchStudio implemented outage-pattern detection and a clear, honest status message for sustained provider issues, separate from the existing per-request error handling. When another outage did happen several months later, users got a single, clear explanation instead of repeated, confusing errors. Sustained outage detection and messaging: 3 business days, €900.
 
-👉 Ever tested what your product actually does during a real AI provider outage? Most founders haven't: https://launchstudio.eu/en/blog/what-happens-ai-model-provider-outage
+"Two hours of the exact same unhelpful error message, repeated every time anyone tried to use the feature, made it look like my product itself was broken rather than a provider having a bad afternoon. The actual fix wasn't complicated - it just required someone to specifically think about the difference between one failed request and two straight hours of them." - Sven Kramer
+
+Plan for the long outage, not just the single failure,
+The LaunchStudio team
+
+P.S. Can your app tell one failed request apart from two hours of them?
+
+https://launchstudio.eu/en/blog/what-happens-ai-model-provider-outage
 
 #Uptime #ErrorHandling #AINativeFounder #LaunchStudio #Manifera

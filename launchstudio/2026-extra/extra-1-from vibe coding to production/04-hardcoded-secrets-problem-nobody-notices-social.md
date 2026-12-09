@@ -1,20 +1,21 @@
-🚨 She "fixed" it the moment she moved the key to an environment variable. She had no idea the old version was still sitting in 3 public commits anyone could see. 😱
+Building in public, with a private problem. RuimteSchets, before and after.
 
-Hardcoded API keys are the #1 security gap in AI-generated code. Here's the mechanism nobody explains: 🧠
+Femke Dijkstra, a freelance interior designer turned founder in Assen, built RuimteSchets with Cursor: an AI tool that suggests room layouts and furniture from uploaded floor plans and style preferences. In her first week, following advice about building in public, she made the repository public. Later she brought it to LaunchStudio for a general pre-launch review, and the git history scan found something immediately.
 
-❌ Git never deletes - every commit is a permanent snapshot, forever
-❌ "I removed it" only removes it from the CURRENT file, not history
-❌ Automated bots scan public repos specifically hunting for this pattern
-❌ Visual inspection of current files misses exposures sitting in old commits
+BEFORE ➜ AFTER
 
-✅ Scan FULL git history, not just current code (git-secrets, trufflehog)
-✅ Rotate the credential at the source - makes old exposure harmless
-✅ Automate secret scanning in CI so it's caught before it's ever committed
+A Google Maps API key hardcoded during an early session to add location lookup ➜ The exposed key rotated immediately
+Later moved to an environment variable, so it felt "fixed" ➜ Recognised as still exposed in history
+Still readable in three commits of a public repository ➜ Confirmed: no unauthorised usage, checked in the provider's usage logs
+Anyone running the same scan could have found it ➜ Secret scanning in the CI pipeline
+Nothing stopping it happening again ➜ Future hardcoded credentials caught and blocked before they reach a commit
 
-At **LaunchStudio**, a full secrets audit - codebase + complete git history - is step one of every Launch Ready engagement. Backed by Manifera's security culture shaped by clients like TNO. 🛡️
+3 business days. €650.
 
-Her result: exposed key rotated same day, zero unauthorized usage, CI scanning now blocks it from ever happening again. 🚀
+"I'd genuinely 'fixed' it in my head the moment I moved the key to an environment variable. I had no idea the old version was still sitting in three commits anyone could see in my public repo." - Femke Dijkstra
 
-👉 Get your repo history audited before you regret not checking: https://launchstudio.eu/en/blog/hardcoded-secrets-problem-nobody-notices
+What's still sitting in your git history?
+
+https://launchstudio.eu/en/blog/hardcoded-secrets-problem-nobody-notices
 
 #AISecure #LaunchStudio #Manifera #IndieHacker #GitSecurity

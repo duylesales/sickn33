@@ -1,21 +1,27 @@
-🚨 Marit sat at her kitchen table the night before her first call, cursor blinking in an empty document - she knew a paused subscription shouldn't reset her loyalty counter, but nothing was written down anywhere. 😳
+CASE FILE: The night-before document
 
-The knowledge that makes a build fast usually lives only in the founder's head. Here's why that costs you week one: 🧠
+SUBJECT: Marit Hendriks, founder of Groenteboxen, preparing to hand her product to a LaunchStudio engineer for payments hardening.
 
-❌ A loyalty-discount counter bug nobody had flagged, quietly annoying customers for months
-❌ Four customers running on manual discount codes that didn't exist anywhere in the system
-❌ A "delivery day" field that meant two different things depending on when the account was created
-❌ Treating known compromises as embarrassing instead of writing them down before day one
+ACTION: Two evenings writing down everything about Groenteboxen she'd never told anyone:
+- The loyalty-counter bug.
+- Four customers with manual discount codes.
+- A delivery-day field inconsistency from her March onboarding change.
+- A dozen smaller things she'd been quietly working around for months.
 
-✅ Write one plain-language paragraph per core feature describing what should happen end to end
-✅ Log every edge case a real customer has already hit - your support inbox is the raw material
-✅ State business rules as explicit if-then statements, not vague intentions
-✅ List who owns what outside the code - domain, payment processor, sender email
+KICKOFF: Her engineer read the document before the call, not during it. Planned for an hour, the call took twenty-five minutes, mostly confirming priorities instead of extracting facts.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we ask new clients for exactly this kind of input before scoping a fixed-price quote. 📝
+FINDING: The loyalty-counter bug and the delivery-day inconsistency both affected the database migration already planned for payments hardening. They were folded into the same piece of work, instead of being discovered separately later and needing a second pass.
 
-Her result: what Marit budgeted as a two-and-a-half-week engagement finished in 9 business days, because the discovery questions that usually eat week one were already answered on paper. 🚀
+BUDGET VS ACTUAL:
+- Expected: a two-and-a-half-week engagement, with the usual back-and-forth.
+- Actual: nine business days (Launch & Grow Package, €2,200).
 
-👉 Get the handover template before your next build starts: https://launchstudio.eu/en/blog/what-to-write-down-before-you-hand-your-product-to-anyone
+WHY: The first three days, typically spent on discovery questions, had already been answered on paper before the engineer started.
+
+STATEMENT: "I thought I was writing notes for myself. I was actually writing the thing that made the whole engagement fast. I wish I'd known that four months earlier." - Marit Hendriks
+
+What are you quietly working around that nobody else knows about?
+
+https://launchstudio.eu/en/blog/what-to-write-down-before-you-hand-your-product-to-anyone
 
 #FounderLife #ProductDevelopment #SaaS #StartupTips #LaunchStudio #Manifera

@@ -1,21 +1,26 @@
-🚨 Two quotes for the same booking app: €3,400 and €12,800. He assumed the pricier one was thorough, until a twelve-row spreadsheet showed more blank cells, not fewer. 😳
+Thijs van Ommeren nearly signed the €12,800 quote. It was missing the two things that kept him up at night.
 
-Two quotes for one prototype rarely describe the same work - the cheaper number alone means nothing: 🧠
+Thijs, a former events producer in Eindhoven, built StageCrew with Lovable: an app for booking freelance technical crew for venues. He received two quotes: €3,400 and €12,800. His assumption was the obvious one. The expensive quote was thorough. The cheap one was naive.
 
-❌ The pricier quote skips venue-level permissions, the exact thing keeping data apart
-❌ Neither quote mentions transactional email or a staging environment, so nobody asks
-❌ The expensive vendor's answer to "what if this runs 50% over?" is "we'd discuss it"
-❌ Code sits in the vendor's GitHub org until the invoice clears
+Then he spent an evening putting both on a twelve-row sheet.
 
-✅ Build one sheet with both quotes' own words in matching rows: auth, payments, hosting
-✅ Mark every silence "not mentioned" in red instead of assuming it's included
-✅ Send both vendors the same three questions about overruns and account ownership
-✅ Price the red cells yourself so both totals finally mean the same thing
+The expensive proposal:
+- excluded permissions between venues, crucial because venues must never see each other's booking rates,
+- said nothing about transactional email,
+- kept the repository in the vendor's own GitHub organisation until final payment.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we'll sit in column three of your sheet and run the same red-cell test. 📋
+The cheaper one covered all three explicitly.
 
-His result: he hired the cheaper vendor at €3,400, added the missing permissions for €900, and launched in eleven days with every account in his name. 🚀
+Then he sent both vendors the same three questions. To the question about overruns, the expensive vendor answered "we'd discuss it". The cheaper vendor named a cap.
 
-👉 Get a sanity-check number with the price calculator: https://launchstudio.eu/en/blog/comparing-two-quotes-when-you-cant-judge-the-detail
+So Thijs hired the cheaper vendor for €3,400 fixed, and agreed up front on a further €900 for venue-level data separation and Mollie subscription billing. StageCrew went live in eleven working days, with every account in his own name.
+
+The reading he started with turned out to be exactly backwards.
+
+"I nearly paid four times more for a proposal that was missing the two things I actually lay awake about. The spreadsheet took me an evening and it was the highest-paid evening of my year." - Thijs van Ommeren
+
+Have you put your quotes side by side, row by row?
+
+https://launchstudio.eu/en/blog/comparing-two-quotes-when-you-cant-judge-the-detail
 
 #AIFounder #NoCode #LaunchStudio #Manifera #HiringADeveloper #StartupTips

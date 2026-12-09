@@ -1,20 +1,23 @@
-🚨 Rick booked an hour with LaunchStudio expecting a general chat about his roadmap. Within eight minutes, the reviewing engineer had already found an exposed API key sitting in an early commit of VrachtVolger - one Rick had genuinely forgotten existed. The scoping call hadn't even reached its planned agenda yet. 🔑
+Myths about a first scoping call, from a founder who got a finding in minutes.
 
-Ten minutes, in a specific order, before a single line of application logic gets read. That's not luck - it's process. 🧠
+Rick Janssen, a former logistics coordinator in Almere, built VrachtVolger with Bolt: an AI tool tracking freight shipment status for small logistics brokers. He booked an hour-long initial scoping call with LaunchStudio.
 
-❌ An exposed third-party API key had been sitting in git history since one of the app's earliest development sessions
-❌ Solo development and testing never once surfaced it - nobody else was ever looking at that commit history
-❌ Founders' own functional testing checks whether things work, never whether credentials were ever exposed along the way
-❌ Without a structured first pass, this kind of finding often surfaces only much later, deep into a review
+MYTH: A first scoping call is a broad, general chat about your roadmap.
+FACT: Within the first ten minutes of the engineer opening VrachtVolger's codebase, a git history scan found an exposed API key for a third-party shipping-rate provider.
 
-✅ Run a fast, fully automatable git history scan for exposed credentials before reading any application code
-✅ Follow it with a quick pass over authentication code and how environment variables and secrets are actually used
-✅ Order the review by blast radius - fastest checks with the highest consequence, first, every time
+MYTH: Old commits don't matter once the code has moved on.
+FACT: The key sat in an early commit Rick had genuinely forgotten existed. It had been exposed since one of the earliest development sessions.
 
-At **LaunchStudio**, we apply exactly this consistent, blast-radius-ordered first pass to every new codebase we review, surfacing the highest-consequence findings within the earliest minutes. Backed by Manifera's engineering discipline across 160+ delivered projects. 🛡️
+MYTH: Findings only come at the end of a long review.
+FACT: The ten-minute sequence checks this first. Rick had something concrete to act on before the planned scope discussion had even started.
 
-His result: the exposed key was rotated the same day, closing a real, active exposure that had existed since VrachtVolger's earliest commits. 🚀
+MYTH: Acting on it would take weeks.
+FACT: The key was rotated the same day. The initial scoping call cost nothing; key rotation and a follow-up secrets audit cost €500, completed the same week.
 
-👉 Curious what the first ten minutes would find in your codebase? Let's look: https://launchstudio.eu/en/blog/what-engineer-looks-for-first-ten-minutes-reviewing-prototype
+"I expected the call to be a general conversation about my roadmap. Instead, within maybe eight minutes, I had a specific, concrete finding about an actual exposed key I'd genuinely forgotten was ever there. That's not what I thought 'initial scoping call' meant, in a good way." - Rick Janssen
+
+What's sitting in your app's earliest commits?
+
+https://launchstudio.eu/en/blog/what-engineer-looks-for-first-ten-minutes-reviewing-prototype
 
 #AINativeFounder #LaunchStudio #Manifera #CodeReview #SecretsManagement

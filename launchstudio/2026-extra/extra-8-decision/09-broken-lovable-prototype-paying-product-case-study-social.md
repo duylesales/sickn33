@@ -1,21 +1,38 @@
-🚨 Stripe's dashboard showed successful charges for 6 months. His own app never once reflected a single upgrade. He almost rebuilt his entire billing system to fix it. 😳
+TafelTijd: six months of silent failure, in numbers.
 
-"Broken" doesn't always mean it crashes. For a lot of Lovable prototypes, it means it looks perfect and quietly can't take your money. Here's the trap: 🧠
+1 paid premium tier
+Wouter Smits, a former restaurant manager in Breda, built TafelTijd with Lovable: a reservation and waitlist tool for independent restaurants, with paid advanced table analytics.
 
-❌ Checkout charges the card successfully - the app just never finds out
-❌ A webhook silently fails signature verification and gets discarded
-❌ Your own testing never triggers it - one user, one card, always works
-❌ Founders assume "broken payments" means "rebuild the whole system"
+6 months
+Effectively unlaunched. A handful of restaurants on the free tier, but every attempt to activate a paid subscription failed silently.
 
-✅ The failure is almost always narrow: one misconfigured signing secret
-✅ Diagnosis first - trace the actual transaction end-to-end, don't guess
-✅ The fix lives in the plumbing, not the pricing tiers or interface
-✅ 30 days is realistic for ONE well-defined product, diagnosed properly
+2 different stories
+Stripe's dashboard showed the customer's card charged successfully. TafelTijd's own system never reflected the upgrade.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we find exactly where the chain breaks. 🔧
+1 daunting plan
+Wouter assumed something was fundamentally wrong with his billing approach and began exploring a rebuild from scratch. It felt so risky that TafelTijd simply stayed on the free tier for months.
 
-His result: 4 premium subscriptions converted in the first week - 6 months after the feature was first built. 🚀
+Within hours
+The scoping call and first day of LaunchStudio's audit traced the real failure. The webhook endpoint was receiving Stripe's payment confirmations correctly, but a misconfigured signing secret made every event fail signature verification silently, so the app discarded them without updating the subscription.
 
-👉 Find out what's actually broken in your prototype: https://launchstudio.eu/en/blog/broken-lovable-prototype-paying-product-case-study
+1 misconfigured secret
+That was the whole cause.
+
+3 fixes
+1. Webhook signature configuration corrected.
+2. Idempotent event handling added to prevent duplicate processing.
+3. Clear customer-facing error messages for any future payment issues.
+
+14 business days, €1,900
+Launch Ready Package, payment webhook diagnosis and repair.
+
+4 premium subscriptions
+Converted the following week, six months after the feature was first built.
+
+"I genuinely thought I'd have to rebuild my entire billing system. It turned out to be one misconfigured secret that had been silently breaking every single upgrade for six months." - Wouter Smits
+
+Does your app actually record the upgrades Stripe says succeeded?
+
+https://launchstudio.eu/en/blog/broken-lovable-prototype-paying-product-case-study
 
 #Lovable #VibeCoding #LaunchStudio #Manifera #Stripe #SaaS

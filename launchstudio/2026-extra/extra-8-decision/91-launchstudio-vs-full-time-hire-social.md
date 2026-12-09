@@ -1,21 +1,28 @@
-🚨 He planned to hire a full-time senior engineer at €75,000/year plus recruiter fees to harden his prototype. A mentor told him to test one fixed-price quote first. 😳
+The job listing Sjoerd never posted (dramatized, real facts)
 
-A full-time hire in Western Europe is €7,000-€9,500/month before there's even 40 hours of real work to fill - a fixed cost your revenue has to justify from day one. 🧠
+SJOERD: We've raised €120,000 from angels. The plan: hire a full-time senior engineer at €75,000 a year, plus recruiter fees, to harden the Bolt prototype and build billing and integrations.
+MENTOR: Before you post that listing, test a fixed-price option.
 
-❌ Recruiting a senior engineer takes 45-75 days, plus a 15-22% placement fee (€12,000-€18,000) that resets to zero if the hire doesn't work out
-❌ Even great hires need 3-6 weeks to ramp - full salary for partial output the whole time
-❌ One generalist rarely covers Stripe SCA compliance, RLS policies, and SOC2 infrastructure all at once - exactly the specialist work an early product needs most
-❌ Post-launch maintenance often needs 10-15 hours/month, yet you're paying for 160 - plus vacation, sick leave, and key-person risk if they walk
+(Sjoerd brings HuurVast to LaunchStudio.)
 
-✅ Fixed-price, milestone-based hardening instead of permanent payroll
-✅ €49/month Launch & Grow plan for monitoring, backups, and critical updates
-✅ Access to 120+ senior Manifera engineers - payments, DevOps, security, database performance - matched to the problem at hand
-✅ Delay full-time hiring until MRR comfortably covers payroll with 12+ months of runway
+ENGINEER: Supabase multi-tenancy, Stripe Connect payouts for landlords, automated email notifications. €3,800, three weeks.
+SJOERD: And after launch? Hosting, monitoring, backups?
+ENGINEER: The Launch & Grow support plan, €49 a month.
+SJOERD: And new features?
+ENGINEER: You build the frontend pages in Lovable. When you need backend work, we run a scoped sprint.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of enterprise delivery, with zero recruitment fees and zero onboarding delay. 🔍
+Ten months later.
 
-Sjoerd spent €8,441 total over 10 months versus an estimated €82,000+ for a full-time hire - funding a sales rep instead and growing HuurVast to €14,500 MRR. 🚀
+SJOERD: Two backend extension sprints, €4,200 in total. All-in engineering: €8,441 over 10 months.
+MENTOR: Versus?
+SJOERD: An estimated €82,000+ for a full-time developer and recruiter fees.
 
-👉 Compare the cost of your next technical hire against a LaunchStudio proposal: https://launchstudio.eu/en/blog/launchstudio-vs-full-time-hire
+Sjoerd van der Meer, a founder in Utrecht, built HuurVast with Bolt: a lease management and tenant communication platform. The initial hardening went live in 15 business days (Launch & Grow Package, €3,800). With €73,000+ of runway preserved, he hired a dedicated sales rep and grew HuurVast to €14,500 MRR before making his first full-time technical hire, from a position of financial strength.
+
+"If I had hired a full-time engineer on day one, my angel funding would have run out in six months. LaunchStudio gave me enterprise engineering on-demand, allowing me to invest our capital into sales and customer acquisition instead." - Sjoerd van der Meer
+
+What would your runway look like without a full-time engineering salary in year one?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-full-time-hire
 
 #LaunchStudio #Manifera #StartupHiring #SaaSFounders #FractionalEngineering #FixedPrice #Runway

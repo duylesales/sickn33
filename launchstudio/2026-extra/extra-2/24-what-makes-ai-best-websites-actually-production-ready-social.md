@@ -1,20 +1,24 @@
-🚨 A visiting web developer submitted a harmless script snippet into a testimonial form, designed only to trigger a browser alert if it executed. It did. Confirming the field displayed submitted content without escaping it at all. 💻
+A testimonial form that ran code instead of displaying it (dramatized, real facts)
 
-"Best AI websites" lists rank by visual polish and load speed. None of that says anything about whether user-submitted content is safely handled once displayed back to other visitors. 🧠
+DEVELOPER: Hanna, I was looking at the testimonial form on RuimteVorm. Professional curiosity.
+HANNA: The form where clients leave reviews on project pages?
+DEVELOPER: That one. I submitted a harmless script snippet. All it does is pop up a browser alert if it executes.
+HANNA: And?
+DEVELOPER: It executed. The page shows submitted testimonials without escaping the content.
+HANNA: So someone could run anything on my site?
+DEVELOPER: My test was harmless. The next person's might not be.
 
-❌ Any field where a visitor's text later shows to others needs escaping - so HTML or script tags display as harmless plain text, not executable code
-❌ Testing with normal, expected text never reveals this - normal text contains nothing a browser would try to interpret as code
-❌ If malicious script gets through, it executes in every future visitor's browser - capturing sessions, redirecting, acting on their behalf
-❌ "Website" versus "web application" isn't a meaningful distinction here - any public input field of any kind carries this risk
+Hanna Vermeer, a Dutch founder in Brussels serving clients across the Benelux, built RuimteVorm with v0: an interior design portfolio and client booking website. LaunchStudio's review found the same unescaped-display pattern on every user-submitted field on the site, and then:
+- applied consistent output escaping to every public-facing field showing user-submitted content,
+- closed the vulnerability sitewide,
+- verified that nobody other than the reporting developer had submitted malicious content.
 
-✅ Apply consistent output escaping across every field displaying user-submitted content
-✅ Re-verify whenever a new user-facing input field gets added - safe today doesn't mean safe after the next feature
-✅ React and Next.js reduce this risk by default, but specific APIs injecting raw HTML can still bypass that protection
+Stored XSS remediation and output escaping audit: 4 business days, €1,300.
 
-At **LaunchStudio**, we check for this systematically across an entire codebase as part of our production-readiness review. Backed by Manifera's 11+ years of frontend security experience across React, Vue, and Next.js. 🛡️
+"It was a completely harmless test on his part, thankfully. It could just as easily have been someone testing the exact same thing with much worse intentions." - Hanna Vermeer
 
-Her result: consistent output escaping applied sitewide, closing the vulnerability and confirming no malicious content had actually been submitted. 🚀
+What happens when someone types a script into your public forms?
 
-👉 Run your project through our pricing calculator: https://launchstudio.eu/en/blog/what-makes-ai-best-websites-actually-production-ready
+https://launchstudio.eu/en/blog/what-makes-ai-best-websites-actually-production-ready
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #WebSecurity

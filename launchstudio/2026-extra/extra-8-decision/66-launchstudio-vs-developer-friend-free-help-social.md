@@ -1,21 +1,27 @@
-🚨 Six weeks after her friend offered to build the backend "in her spare time," it was 40% done, there was no ETA, and every "how's it going? no rush!" message felt like it was eroding a fifteen-year friendship. 😳
+A developer friend offered to build your backend for free? Tick what's true:
 
-Free help sounds like the best possible outcome - until "free" turns out to mean no timeline, no accountability, and no way to say "this isn't working" without risking the relationship. 🧠
+☐ They have a demanding day job with its own sprints
+☐ Progress depends on their spare time, holidays and catch-up weeks
+☐ You can't estimate when the backend will be finished
+☐ Every "how's it going? no rush!" message feels a bit heavier than the last
+☐ The friendship matters more to you than the deadline
 
-❌ No contract means no definition of "done" - scope quietly drifts from "help me deploy" to "let's restructure the database"
-❌ Your friend has a paying job - when their employer's crunch hits, your prototype drops to zero priority, and that's rational, not personal
-❌ No code review process means the quality bar is whatever "good enough in a spare evening" looks like - not good enough for handling users' money
-❌ Three months in, every option (push harder, bring in someone else, wait) damages either the friendship or the business
+How many did you tick? Rosanne ter Haar ticked all five.
 
-✅ A contract, a fixed price, and a delivery date - accountability that free favors structurally lack
-✅ Audits existing friend-built code first and builds on top of what's already sound, rather than replacing it
-✅ €800–€3,500 for the Launch Ready Package - usually less than the hidden cost of a three-month stall
-✅ NDA-based delivery - no public credit required, the relationship stays yours to manage
+Rosanne, a food blogger turned founder in Haarlem, built ReceptRijk with Lovable: an AI-curated Dutch recipe discovery app. Her college friend Nienke, a backend developer at a Dutch fintech company, offered to handle authentication, the recipe database and user favourites in her spare time. The first two weeks went well: Supabase tables and basic auth were set up. Then came a product sprint at work, a two-week vacation and a catch-up period. Six weeks in, the backend was 40% complete, and every check-in felt like it was eroding a fifteen-year friendship.
 
-At **LaunchStudio**, backed by Manifera's 11+ years delivering to paying clients who need things done, not hoped for, money creates the accountability favors can't. 🔍
+Rosanne brought the project to LaunchStudio, asking specifically to build on Nienke's work, not replace it:
+✔ Nienke's contributions audited, and the sound parts (table structure, basic auth) kept
+✔ RLS policies added
+✔ A recipe recommendation API endpoint built
+✔ User favourites with proper data isolation, plus deployment to Vercel
 
-Her result: backend finished in 8 business days, her friend relieved rather than offended, and a bottle of wine instead of a broken friendship. 🚀
+Launch Ready Package, completing the backend and deployment while preserving existing work: live in 8 business days, €1,900. ReceptRijk launched. Nienke was relieved rather than offended, Rosanne sent her a bottle of wine and a thank-you note, and the friendship went back to dinner, not deadlines.
 
-👉 Get a quote for the specific work your prototype needs: https://launchstudio.eu/en/blog/launchstudio-vs-developer-friend-free-help
+"Nienke is one of my best friends. She's also a great developer. But asking a great friend to be a reliable contractor on my timeline was unfair to both of us. The €1,900 I paid LaunchStudio was cheaper than losing a friend." - Rosanne ter Haar
+
+Is a favour holding up your launch date?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-developer-friend-free-help
 
 #LaunchStudio #Manifera #StartupAdvice #VibeCoding #AINativeFounder #ProductionReady #FixedPrice

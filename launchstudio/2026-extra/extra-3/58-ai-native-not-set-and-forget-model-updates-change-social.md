@@ -1,20 +1,20 @@
-🚨 Kim spent months carefully tuning SchrijfAssist's prompts to a warm, approachable tone that had become part of the product's actual value. Then her AI provider quietly updated the underlying model. Nothing broke. Customers just started noticing the copy felt colder - before Kim did. 🌡️
+A model update changed the tone, and nobody chose it. SchrijfAssist, before and after.
 
-AI-native isn't a one-time integration. It's an ongoing relationship with a dependency that keeps changing underneath you. 🧠
+Kim Verbeek, a founder in Eindhoven, runs SchrijfAssist, built with Cursor: an AI tool that generates marketing copy suggestions for small businesses. Over several months she carefully tuned its prompts toward a specific warm, approachable tone, which became part of the product's value proposition.
 
-❌ A model update can shift established, well-tuned prompt output without you touching a single line of your own code
-❌ No error gets thrown - quality or tone drift produces no "broken" signal, so nothing flags it internally
-❌ Customer-facing tone can shift in ways that feel like an unannounced inconsistency to anyone who's used your product before
-❌ Cost and performance characteristics can change alongside quality with each update, not just the output itself
+BEFORE ➜ AFTER
 
-✅ Periodically re-evaluate your AI feature's actual output quality against your own established standard - don't assume continuity just because nothing broke outright
-✅ Subscribe to your AI provider's changelog or model update announcements where available
-✅ Treat any significant model update as a deliberate trigger for re-verification, not a non-event
+A routine model update from the AI provider, announced but never reviewed for impact ➜ An ongoing review process triggered by every future model update
+Copy suggestions that quietly felt more formal and less warm ➜ Prompts re-tuned against the updated model to restore the established tone
+A shift discovered through customer feedback ➜ Shifts caught and addressed proactively
+"Nothing broke, so nothing to check" ➜ Tone treated as something that can drift underneath you
 
-At **LaunchStudio**, we help founders establish exactly this ongoing vigilance around AI model updates as part of broader observability practice. Backed by Manifera's engineering discipline in maintaining product quality against evolving external dependencies. 🛡️
+Prompt re-tuning and model-update review process: 3 business days, €700.
 
-Her result: SchrijfAssist's prompts re-tuned against the updated model to restore the expected tone, plus an ongoing review process triggered by future updates. 🚀
+"Nothing technically broke, which is exactly why I never thought to check anything. The tone had just quietly shifted underneath me because my AI provider updated their model, and customers who were used to a specific voice noticed before I did." - Kim Verbeek
 
-👉 When did you last check whether your AI provider quietly changed what "working" produces? Get an ongoing process for catching drift before customers do: https://launchstudio.eu/en/blog/ai-native-not-set-and-forget-model-updates-change
+When your AI provider updates its model, who checks your product's output?
+
+https://launchstudio.eu/en/blog/ai-native-not-set-and-forget-model-updates-change
 
 #AINativeFounder #LaunchStudio #Manifera #AIOps #ModelDrift

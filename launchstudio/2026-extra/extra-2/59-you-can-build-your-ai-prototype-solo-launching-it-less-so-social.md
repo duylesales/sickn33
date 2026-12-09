@@ -1,20 +1,19 @@
-🚨 A member forwarded her personal invite link to a friend in a completely different region, purely as an enthusiastic recommendation. That friend fully joined and accessed the platform despite living well outside the co-op's actual, legally defined service area. Nobody had any way of knowing that was even possible. 🔗
+Picture an enthusiastic co-op member forwarding her invite link to a friend. A genuine compliment.
 
-You can build your AI prototype solo. Launching it, less so. An invite-link feature worked exactly as intended - for every neighbor personally sent it - until it reached someone who was never supposed to have it. 🧠
+Her friend loves the idea, clicks, and joins. Full access. The only problem: the friend lives in a completely different region, well outside the co-op's legally defined service area.
 
-❌ Generating a link that lets someone join a private group is conceptually straightforward - AI tools implement the core mechanic quickly and correctly
-❌ What's easy to leave unaddressed: verifying whoever actually uses the link is genuinely who it was intended for
-❌ Building and testing solo means testing only with people you personally invited and trust - the "wrong hands" scenario simply never arises
-❌ Links get forwarded constantly with good intentions - without verification, well-meaning forwarding can quietly breach a boundary nobody protected
+That happened on BuurEnergie, an AI-assisted community solar and energy co-op management platform built with Cursor by Marit Jansen, a former local council sustainability volunteer in Goes. By design, it's limited to households within a specific local service area.
 
-✅ Add a verification step tied to the invite link - confirming an email domain, requiring identifying information, or requiring approval
-✅ Ensure the link's actual use matches its original intent regardless of how it was obtained
-✅ Applies to any platform depending on closed, criteria-based membership - professional associations, alumni networks, similar groups
+Neither the member nor Marit had realised the platform had no way of knowing who was eligible.
 
-At **LaunchStudio**, we implement exactly this kind of invite verification as part of our access-control review. Backed by Manifera's 11+ years building membership and access-verification systems. 🛡️
+LaunchStudio's review confirmed it: the invite-link feature granted full membership to anyone who used it, with no verification of the recipient's eligibility at all.
 
-Her result: an eligibility verification step added to the invite process - the straightforward experience for genuinely eligible neighbors unchanged. 🚀
+The fix added an eligibility verification step to the invite process. A prospective member's location must match the co-op's service area before full access is granted. Genuinely eligible neighbours still get a straightforward invite experience. Invite eligibility verification implementation: 5 business days, €1,500.
 
-👉 Book a free 15-minute call to talk it through: https://launchstudio.eu/en/blog/you-can-build-your-ai-prototype-solo-launching-it-less-so
+"She meant it as a genuine compliment, recommending us to a friend she thought would love it. It just never occurred to either of us that our own platform had absolutely no way of knowing her friend wasn't actually eligible to join at all." - Marit Jansen
+
+Who can join your platform with a forwarded invite link?
+
+https://launchstudio.eu/en/blog/you-can-build-your-ai-prototype-solo-launching-it-less-so
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #VibeCoding

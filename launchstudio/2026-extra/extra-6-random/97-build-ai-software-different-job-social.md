@@ -1,20 +1,21 @@
-🍳 Stef Oostzaan set out to build AI software for SmaakGids, a recipe app - a custom recommendation engine trained on his own data. Two months in, he was still chasing accuracy gains nobody would notice. 😅
+Building AI software vs building software that uses AI well. SmaakGids, before and after.
 
-"Build AI software" and "build software that uses AI" sound alike but are entirely different jobs. 🧠
+Stef Oostzaan, a founder in Oostzaan, set out to build a custom recommendation engine for SmaakGids, a recipe app, trained on his own recipe and preference data. A genuinely interesting engineering problem, and Stef, technically capable, dug in seriously: gathering training data, testing model architectures, iterating on accuracy.
 
-❌ Stef gathered training data and tested model architectures for a custom recommendation engine
-❌ What users actually needed was a well-used off-the-shelf API, not a custom model
-❌ An off-the-shelf model with good inputs produced recommendations users found just as satisfying
-❌ The custom-model detour cost roughly two months he didn't need to spend
+BEFORE ➜ AFTER
 
-✅ Test an off-the-shelf API on the real problem before building anything custom
-✅ Retire the custom model and wire in a well-established recommendation API instead
-✅ Redirect the freed-up time into the data pipeline and interface polish that actually move the needle
+A custom model chasing marginal accuracy gains ➜ The custom model retired
+Two months spent on a problem users didn't feel ➜ SmaakGids wired into a well-established recommendation API
+Engineering time going into model architecture ➜ Freed-up time redirected into the data pipeline and interface polish
+"Is the model sophisticated enough?" ➜ "Do suggestions feel relevant, and is the app easy to use?", the part users actually felt
+Gains nobody outside the training data would ever notice ➜ User engagement matching what the custom-model effort had been chasing
 
-At **LaunchStudio**, powered by Manifera's 11+ years of software development experience, we have this exact build-vs-integrate conversation with founders before any engineering work begins. 🛡️
+What users needed was much simpler: software that used an existing recommendation API well, fed with clean data about what people cooked and liked, wrapped in a well-designed interface for browsing suggestions. Given good inputs, the off-the-shelf model produced recommendations users found just as satisfying. LaunchStudio helped make the switch. API integration, data pipeline and interface work: 8 business days, €1,200. Once redirected, SmaakGids shipped its recommendation feature in under two weeks.
 
-His result: SmaakGids shipped its recommendation feature in under two weeks once redirected, matching two months of custom-model effort. 🚀
+"I was so focused on building AI software that I never stopped to test whether software that just used AI well would already be enough. It was." - Stef Oostzaan
 
-👉 Not sure if you need a custom model or just a well-used API? Talk to us: https://launchstudio.eu/en/blog/build-ai-software-different-job
+Would an existing API, used well, already be enough for your users?
+
+https://launchstudio.eu/en/blog/build-ai-software-different-job
 
 #AINativeFounder #LaunchStudio #Manifera #AIProductDevelopment #BuildVsBuy

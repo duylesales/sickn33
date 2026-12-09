@@ -1,21 +1,23 @@
-⚖️ Anouk brought eleven "concerns," six weeks past launch, all feeling urgent on one list. Three were blockers. Eight weren't. 😳
+Myths about what you must fix before launch.
 
-No product launches risk-free. The skill isn't eliminating risk, it's sorting it instead of fixing whatever feels alarming: 🧠
+Anouk Willemsen's team had been sitting on a near-finished B2B scheduling SaaS for six weeks past its intended launch date. She brought a list of eleven "concerns" to a scoping call: unsorted, and each sounding roughly as alarming as the next.
 
-❌ "Fix everything first" substitutes one risk for another: a week hardening a low-probability gap is a week not learning if it works
-❌ A broken authorization check is exploitable at ten users, or ten thousand
-❌ Founders over-index on whatever risk was recently in the news, ignoring a mundane one
-❌ A register built at launch and never revisited gets surprised by an old item
+MYTH: Every item on the scary list is equally urgent.
+FACT: Sorted by probability and impact, only three were genuine Category One issues: an authorisation gap letting any logged-in user view another company's schedule data, unencrypted storage of a synced calendar API token, and no automated database backups.
 
-✅ Rate every risk on two dimensions: real probability, impact in money or trust
-✅ Must-fix: unencrypted data, broken authorization, non-compliant payments, no backups - non-negotiable
-✅ Ship-and-monitor: track with a trigger that moves it to must-fix
-✅ Safe to defer: SOC 2 before any ask, multi-region for one country - no trigger yet
+MYTH: You need SOC 2 and multi-region hosting to launch B2B.
+FACT: Both were on her list. Both belonged firmly in Category Two or Three, alongside the rest of the eight, for a product whose early customers were all Benelux-based.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our reviews separate what blocks a launch from what can wait. ✅
+MYTH: Deferred risks are ignored risks.
+FACT: The three blockers were fixed in nine days at a fixed price of €2,900. Anouk launched with the remaining eight documented on a tracked risk register, reviewed monthly since.
 
-Her result: three blockers fixed in nine days for €2,900, launched with the rest tracked monthly - one deferred item has crossed into must-fix. 🚀
+MYTH: Deferring means it will hurt you later.
+FACT: Fourteen months on, exactly one deferred item, enterprise SSO, has crossed into Category One, triggered by a specific prospect's request. It's being scoped on its own timeline, instead of having delayed the original launch by months.
 
-👉 Get a fixed-price quote and a risk breakdown: https://launchstudio.eu/en/blog/deciding-which-risks-are-acceptable-to-launch-with
+"I had eleven things that all felt equally urgent because they were all on the same scary-sounding list. Splitting them into what actually mattered now versus later is the reason we launched in September instead of, realistically, never." - Anouk Willemsen
+
+Which items on your pre-launch list are true blockers, and which belong on a register?
+
+https://launchstudio.eu/en/blog/deciding-which-risks-are-acceptable-to-launch-with
 
 #SaaS #RiskManagement #LaunchStudio #Manifera #StartupGrowth #ProductionReady

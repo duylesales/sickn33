@@ -1,20 +1,25 @@
-🚨 Matteo Conti built ClientSphere, a CRM for boutique consulting firms, using v0 and grew it to dozens of paying customers over eight months. Then a larger EU enterprise customer entered late-stage procurement and sent a standard vendor security questionnaire: subprocessor list, data residency confirmation, deletion SLA, breach notification process. Matteo had none of it documented. 😳
+Could you answer an enterprise vendor security questionnaire this week? Tick what you have ready:
 
-By the time you're big enough to hire a privacy specialist, the architecture decisions are already locked in. 🧠
+☐ A subprocessor list, with proper agreements in place
+☐ Confirmed EU data residency
+☐ A deletion SLA your architecture can actually meet
+☐ Data export and deletion at the account level, not just per user
+☐ A breach notification process backed by real monitoring
 
-❌ No subprocessor documentation existed for any third-party service touching customer data
-❌ Data residency had never been confirmed, let alone guaranteed
-❌ There was no working data export or deletion function at the account level
-❌ The deal's timeline meant this was surfacing under maximum pressure, not on Matteo's own schedule
+How many could you tick? Matteo Conti could tick none.
 
-✅ Document every subprocessor with proper agreements in place
-✅ Confirm and adjust hosting to guarantee EU data residency
-✅ Build account-level data export and deletion, plus ongoing monitoring to support breach notification
+Matteo, a founder in Milan, built ClientSphere with v0: a CRM for boutique consulting firms, grown to several dozen paying customers over eight months. Then a larger EU enterprise customer entered late-stage procurement and sent a standard vendor security questionnaire. None of it was documented. Worse, he wasn't confident the underlying architecture supported the answers he'd want to give.
 
-At **LaunchStudio**, we treat this as engineering work wearing a legal document's clothes - closed with Manifera's decade-plus of enterprise compliance delivery, on a fixed scope that keeps the product customers already use untouched. 🛡️
+He brought ClientSphere to LaunchStudio with the deal's timeline as the hard constraint. In 10 business days, for €4,500 fixed plus €49/month ongoing monitoring:
+✔ Every subprocessor documented, with proper agreements in place
+✔ Hosting confirmed and adjusted to guarantee EU data residency
+✔ A working data export and deletion function at the account level
+✔ Ongoing monitoring to support a credible breach notification process
 
-Matteo's result: full subprocessor documentation, confirmed EU residency, and working data rights in place in time to close the deal - not lose it to a stalled procurement review. 🚀
+"The deal almost died on a spreadsheet, not on the product. Getting the actual architecture and documentation aligned in time was the difference between closing it and losing it." - Matteo Conti
 
-👉 Enterprise procurement asking data-handling questions your AI-built SaaS can't answer yet? See the fastest path to ready: https://launchstudio.eu/en/blog/privacy-and-ai-what-eu-founders-need-before
+What would your next enterprise deal find in your answers?
+
+https://launchstudio.eu/en/blog/privacy-and-ai-what-eu-founders-need-before
 
 #AINativeFounder #LaunchStudio #Manifera #GDPRCompliance #EnterpriseReady

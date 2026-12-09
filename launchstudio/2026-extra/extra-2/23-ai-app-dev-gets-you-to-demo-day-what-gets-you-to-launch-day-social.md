@@ -1,20 +1,26 @@
-🚨 That admin panel never once came up when the client showed the agency the app. It only surfaced because they specifically run this exact check before anything goes live under their name - an internal API used to approve vehicle listings, completely unauthenticated and reachable by anyone who found the URL. 🚗
+CASE FILE: The admin panel nobody demoed
 
-AI app dev gets a founder to demo day. Demo day and launch day aren't the same milestone - and agencies inherit the gap between them. 🧠
+SUBJECT: RijDeel, a peer-to-peer car-sharing app a client built solo with Bolt, which reached a working pilot among friends. The client then asked Koen Peeters's small digital agency in Ghent to take it to a wider public launch.
 
-❌ By handoff, the core described workflow already works correctly - that's what the client demos proudly, and it's genuinely working
-❌ Internal admin tooling built for the founder's own convenience was never meant to be reachable by the public - an assumption that breaks the moment it's live
-❌ A client demo focuses attention on the customer-facing product, exactly what an agency naturally gets shown first
-❌ Internal admin routes rarely come up in that conversation because the client doesn't think of them as "the product"
+INITIAL SCOPE: The customer-facing booking flow the client proudly demoed in the first meeting.
 
-✅ Run a systematic check for exposed internal routes and admin functionality as standard practice on every handoff
-✅ White-label engagement under the agency's own branding and NDA - the client never needs to know a third party was involved
-✅ Ideally repeated, not one-time - a new admin feature later can reintroduce the same pattern
+STANDARD PRACTICE: A pre-launch technical audit through LaunchStudio before any client project goes live under the agency's branding.
 
-At **LaunchStudio**, we work as a white-label technical partner for agencies handling exactly this kind of handoff. Backed by Manifera's 11+ years across founder-built and enterprise systems alike. 🛡️
+EVIDENCE:
+- An internal admin API, used by the client to manually approve new vehicle listings.
+- Completely unauthenticated.
+- Reachable by anyone who found the URL.
+- Never came up in the client's demo, and not in the agency's original scope.
 
-His result: the admin API secured before public launch, protecting both the client's launch and the agency's own reputation. 🚀
+REMEDY (LaunchStudio, white-label admin route security audit, 5 business days, €1,600):
+- The admin API secured with proper authentication before the public launch.
 
-👉 Running an agency? We can be your quiet production partner behind the scenes: https://launchstudio.eu/en/blog/ai-app-dev-gets-you-to-demo-day-what-gets-you-to-launch-day
+VERDICT: The client's launch and the agency's reputation for genuinely complete handoffs both protected.
+
+STATEMENT: "That admin panel never once came up when the client showed us the app. It only surfaced because we specifically run this exact kind of check before anything goes live under our name." - Koen Peeters
+
+Agencies: what parts of a client's app never come up in the demo?
+
+https://launchstudio.eu/en/blog/ai-app-dev-gets-you-to-demo-day-what-gets-you-to-launch-day
 
 #Agency #Freelancer #LaunchStudio #Manifera #WhiteLabel

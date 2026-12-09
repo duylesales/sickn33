@@ -1,21 +1,27 @@
-🚨 Three clients in one quarter walked in with the same request: "We built a prototype in Lovable. Can you help us launch it?" His four-person branding agency had never done backend engineering - and couldn't afford to keep saying no. 😳
+How a branding agency turned "can you help us launch it?" into a service line, phase by phase.
 
-He didn't need to hire engineers. He needed a backend partner willing to deliver invisibly, under his own brand. Here's the offering he built around it: 🧠
+PHASE 1: The recurring request
+Luuk Hendriks runs LH Digital, a four-person agency in Tilburg doing branding and web design for Dutch startups: logos, Webflow sites, pitch decks, social campaigns. No backend engineering. In early 2026, three clients in one quarter asked the same thing: "We built a prototype in Lovable. Can you help us launch it?"
 
-❌ Non-technical founders trusted his agency's design work and assumed it could also handle "the technical part" - it couldn't, but the trust was real
-❌ Turning away three same-quarter requests meant turning away recurring revenue his team had no way to capture
-❌ Hiring engineers just to occasionally say yes to launch requests made no financial sense for a 4-person shop
-❌ Client-facing backend delivery risked breaking the brand relationship his agency had spent years building
+PHASE 2: The insight
+Those clients trusted the agency already. Trust, Luuk realised, was the hard part. The engineering could come from elsewhere, as long as the delivery felt like it came from his agency.
 
-✅ Quick Launch (€3,500, ~€2,300 margin), Full Launch (€5,500, ~€3,000 margin), Launch & Scale (€8,000+, ~€4,500 margin) - three productized tiers, LaunchStudio invisible throughout
-✅ Full NDA, no client-facing contact - invoices go to the agency, delivery lands branded as the agency's own
-✅ Five engagements in the first quarter: €27,200 revenue, roughly €14,000 margin, zero engineering headcount added
-✅ Launched clients came back for design refreshes and marketing work - a retention loop that didn't exist before
+PHASE 3: The white-label terms
+Luuk sells an "AI App Launch" service at his own price. LaunchStudio handles all backend work under NDA, with no client-facing contact, and invoices the agency, not the client.
 
-At **LaunchStudio**, backed by Manifera's engineering team, agencies get invisible backend delivery under their own brand - no hires, no NDA risk, no dropped clients. 🔍
+PHASE 4: The first delivery
+A Rotterdam founder's Lovable-built job board for the creative industry needed authentication, Supabase RLS policies and deployment. Luuk priced it at €4,200; LaunchStudio's backend delivery cost €1,800.
 
-His result: three new retainer clients and a service line that didn't exist six months earlier, now his highest-margin offering. 🚀
+PHASE 5: Productised
+Three packages on the agency's website: Quick Launch (€3,500), Full Launch (€5,500) and Launch & Scale (€8,000+). The agency adds brand integration, client communication and project management; the engineering is LaunchStudio's domain.
 
-👉 Tell us about your agency and the clients asking for launch services: https://launchstudio.eu/en/blog/agency-productized-ai-launch-service-case-study
+PHASE 6: Three months in
+Five AI launch engagements, €27,200 in revenue, €11,200 in LaunchStudio costs, zero engineering headcount, three more engagements in scoping. Clients who launched through the agency came back for design updates, campaigns and brand refreshes.
+
+"I was turning away revenue because I thought I'd need to hire engineers to say yes. I didn't need engineers - I needed a backend partner I could trust to deliver under my brand. LaunchStudio is that partner." - Luuk Hendriks
+
+How many launch requests has your agency turned away this year?
+
+https://launchstudio.eu/en/blog/agency-productized-ai-launch-service-case-study
 
 #LaunchStudio #Manifera #WhiteLabel #AgencyPartner #VibeCoding #ProductizedService #FixedPrice

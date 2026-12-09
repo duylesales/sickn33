@@ -1,20 +1,29 @@
-🚨 A resident in Floor Achterberg's neighborhood app posted an inflammatory complaint naming a specific neighbor - and her AI "highlight" feature read it, judged it high-engagement, and pinned it to the top of every resident's feed. Nobody approved that. No moderator saw it. 😳
+BuurtBord and the highlight that amplified the worst post, step by step.
 
-🧠 Once an AI feature reads, summarizes, or ranks user content, you have a second publisher in your app - and it needs its own review logic, not a pass on the original filter.
+STEP 1: The feature
+Floor Achterberg, a founder in Nieuwegein, built BuurtBord with Cursor: a neighbourhood community app where residents post local updates. An AI feature summarised recent activity and pinned a "community highlight" to the top of each neighbourhood feed. Built for engagement, not safety. Neither user posts nor AI summaries were checked against any moderation policy.
 
-❌ The AI summarizer had no sense that a post might be unsuitable to feature - it just compressed what it was given
-❌ Content that light moderation would've caught on the way in got laundered through the AI layer and came out looking "official"
-❌ Neither raw posts nor AI-generated summaries were ever checked against any moderation policy - the feature was built for engagement, not safety
-❌ A pinned "community highlight" carries implicit endorsement users don't get with a random post
+STEP 2: The post
+A resident posted an inflammatory complaint targeting a specific neighbour by name.
 
-✅ Run raw posts through a policy classifier before they're even eligible for AI summarization
-✅ Never let an AI feature auto-promote content to a featured slot without one manual approval
-✅ Log what the AI selected and why, so patterns are auditable later
+STEP 3: The amplification
+The summariser read it, judged it "high engagement" from the comment volume, and did exactly what it was built to do: wrote a clean summary and pinned it as the neighbourhood's highlight. Instead of quietly gathering a few replies, it became the first thing every resident saw when they opened the app.
 
-At **LaunchStudio**, we build exactly this two-layer moderation architecture into AI-generated apps as standard. Backed by Manifera's 11+ years of production engineering. 🛡️
+STEP 4: The fix
+LaunchStudio added a moderation layer between the AI summariser and the publish step:
+- raw posts run through a policy classifier before they're eligible for summarisation,
+- anything the AI selects as a highlight waits in a pending state until one manual approval,
+- an admin review queue shows Floor what the AI flagged and why.
 
-Her result: BuurtBord kept its AI highlight feature - but nothing reaches a neighborhood feed anymore without passing a policy check first. 🚀
+The AI feature's core logic was untouched. It got the review gate it should have had from the start. Moderation layer for user posts and AI summaries, plus admin review queue: 6 business days, €950.
 
-👉 Built an app where users AND your AI both publish content? Get it checked: https://launchstudio.eu/en/blog/content-moderation-ai-generated-user-content
+STEP 5: The result
+BuurtBord kept its highlight feature, but no AI-selected content reaches a feed without passing a policy check first.
+
+"I built the highlight feature to make BuurtBord feel alive. I never once thought about what happens when the AI picks the worst post to make it 'alive' with." - Floor Achterberg
+
+What would your AI feature promote if the worst content got the most engagement?
+
+https://launchstudio.eu/en/blog/content-moderation-ai-generated-user-content
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #ContentModeration

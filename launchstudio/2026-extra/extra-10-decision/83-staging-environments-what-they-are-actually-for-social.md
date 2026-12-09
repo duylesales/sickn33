@@ -1,21 +1,34 @@
-🚨 Jelle tested a reminder-schedule change in staging and it sent 412 real SMS and email reminders to actual dental patients about appointments that already happened. 😳
+CASE FILE: The test emails that reached four hundred patients
 
-A staging environment built as a raw copy of production feels safe - until it isn't. Here's what went wrong: 🧠
+SUBJECT: Herinnering, an appointment-reminder service for dental practices, built in Bolt by Jelle Doornbos.
 
-❌ Staging was a duplicate of production, including the live database and, unnoticed, the production email credentials
-❌ Running the reminder job against copied real data fired real messages to real patients from what looked like their dental practice
-❌ The copied patient data was four months old, sitting on a cheap hosting plan with no access restrictions
-❌ The staging URL was publicly reachable and had been indexed by search engines - nobody had ever noticed
+SETUP: Staging was created by duplicating production: a copy of the database and, unnoticed, the production email credentials.
 
-✅ Anonymise personal data as part of a scheduled refresh, so staging keeps realistic shape without holding real people's records
-✅ Route all outgoing email and SMS to a trap service, and remove production credentials from staging entirely
-✅ Block search engine indexing and restrict access to any non-production environment
-✅ Add a persistent visible banner so nobody mistakes which environment they're acting in
+INCIDENT: Testing a change to the reminder schedule, Jelle ran the reminder job in staging against the copied data.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build staging environments and anonymised data pipelines that make testing meaningful instead of dangerous. 🧪
+DAMAGE:
+- 412 SMS and email reminders sent to real patients.
+- For appointments that had already happened.
+- From what looked like their own dental practice.
+- Practices spent the next morning explaining to confused patients.
+- Two treated it as a data protection incident and asked for a formal explanation.
 
-His result: staging rebuilt with anonymisation, trapped outbound messaging, blocked indexing, restricted access, and an environment banner - delivered in 3 business days. 🚀
+FURTHER EVIDENCE: The staging copy of production data:
+- Was four months old.
+- Held patient names, phone numbers and appointment histories.
+- Sat on a hosting plan with no access restrictions.
+- Had a publicly reachable URL that search engines had indexed.
 
-👉 Check what your staging environment can actually reach: https://launchstudio.eu/en/blog/staging-environments-what-they-are-actually-for
+REMEDY (environment separation and anonymised data pipeline, delivered in 3 business days):
+- Staging rebuilt with an anonymisation step replacing all personal data on a scheduled refresh.
+- Email and SMS routed to a trap service, with production credentials removed from the environment entirely.
+- Indexing blocked, access restricted.
+- A persistent environment banner.
+
+STATEMENT: "The dangerous part was not the emails. It was that a copy of four hundred patients' data had been sitting on a cheap hosting plan with a public URL for four months and I had never once thought about it." - Jelle Doornbos
+
+Does your staging environment hold real customer data, or real credentials?
+
+https://launchstudio.eu/en/blog/staging-environments-what-they-are-actually-for
 
 #SaaS #IndieHacker #DevOps #DataPrivacy #LaunchStudio #Manifera

@@ -1,21 +1,42 @@
-🚨 Lieke added one index to speed up slow queries. It ran instantly in staging against 900 rows. Production held 2.4 million trips - and the lock took her product offline for nine minutes during evening shifts. 😳
+One index, nine minutes offline. Rittenboek, in numbers.
 
-Founders treat schema changes like they did before launch: instant, reversible, no big deal. Here's why that instinct becomes dangerous: 🧠
+1 slow query
+Lieke Groothuis runs Rittenboek, a trip-registration tool for Dutch delivery firms, built in Cursor. Trip queries had grown slow. The fix was clear: add an index on the trips table.
 
-❌ Prompting a schema change during building is a five-second action with no memory of what "live data" means
-❌ A standard index build locks writes on the whole table for its duration - imperceptible at 900 rows, over nine minutes at 2.4 million
-❌ A planned address-field migration was written as one step that would drop the original column, tested against the same 900 staging rows
-❌ Two duplicate driver entries were created when a retried request landed during the outage
+900 rows
+In staging, where the index built instantly.
 
-✅ Use expand-and-contract: add new structure alongside the old, write to both, backfill in the background, then switch reads over
-✅ Build indexes concurrently instead of with a standard lock
-✅ Test every migration against a restored copy of production, timed for real
-✅ Keep every schema change in version control, applied through a migration tool - never typed into a console
+2.4 million trips
+In production.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we plan and execute live migrations so customers never notice the change happened. 🗄️
+9+ minutes
+How long the index build locked writes, during a "quiet" evening.
 
-Her result: the index rebuilt concurrently, migrations moved into version control, and the address change re-planned as expand-and-contract - the backfill caught 3,100 addresses the naive transformation would have gotten wrong. 🚀
+Evening shifts
+Drivers finishing them couldn't register trips. The app returned timeouts.
 
-👉 Learn the pattern that makes schema changes safe on live data: https://launchstudio.eu/en/blog/changing-your-database-after-real-customers-are-using-it
+2 phone calls
+From customers.
+
+4 duplicate entries
+From one driver's tablet retrying until the lock released.
+
+1 bigger risk waiting
+A planned split of a combined address field into separate columns, written as one migration that would drop the original after transforming it, and tested against the same 900 staging rows.
+
+3,100 addresses
+The transformation handled incorrectly. Found by the backfill after the change was re-planned as expand-and-contract, before anything read the new columns.
+
+0 locks
+The index was rebuilt concurrently. Migrations moved into version control with a captured baseline, and every migration is now timed against a restored production copy.
+
+3 business days
+Migration workflow and staged schema change.
+
+"Nine minutes offline from one line that had taken half a second on my laptop. The staging database was a thousandth the size and I had never thought about what that meant." - Lieke Groothuis
+
+How big is your staging database compared with production?
+
+https://launchstudio.eu/en/blog/changing-your-database-after-real-customers-are-using-it
 
 #SaaS #DatabaseMigration #IndieHacker #FounderLife #LaunchStudio #Manifera

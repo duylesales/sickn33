@@ -1,21 +1,30 @@
-🚨 "It's basically finished, right? I just need someone to flip the switch." Femke's client insisted on it, and pushed back hard when the real scope meant rebuilding data permissions from scratch. 😅
+"It's basically done." How Femke van Dijk turned a souring kickoff around, step by step.
 
-The client's belief isn't naivety - it's an accurate read of the experience they had: 🎭
+STEP 1: The kickoff
+Femke runs a small brand studio in Nijmegen. Her client, a wellness-app founder, insisted repeatedly on the kickoff call that his Lovable-built app was "basically done".
 
-❌ AI tools make the visible layer look finished, with nothing surfacing underneath
-❌ Vague language like "it needs hardening" gives a client nothing concrete to update
-❌ "This code is a mess" puts the founder on defense about a good-faith decision
-❌ Leading with jargon before the client buys the premise reads as evasive
+STEP 2: The pushback
+Femke's technical partner quoted a scope that included rebuilding the app's data permissions from scratch. The founder pushed back hard.
 
-✅ Validate what's real, then name specifically what's missing - not vague, not judgmental
-✅ Use concrete comparisons: a finished stage set, not the wiring behind
-✅ Show evidence from a scoping pass rather than asserting more work is needed
-✅ Set the expectation in writing before kickoff, so findings confirm, not surprise
+STEP 3: The risk
+His tone shifted from confused to visibly frustrated. Femke sensed the relationship could sour before any real work started.
 
-Behind **LaunchStudio** is Manifera's team of 120+ engineers - 160+ delivered projects is why this conversation has a tested way of being had. 🔍
+STEP 4: The change of approach
+Instead of repeating the explanation, she asked her technical partner for a short, written findings document with two specific, demonstrable examples.
 
-Her result: a short findings document with two screenshots got the founder to approve the revised scope within the hour - no further negotiation. 🚀
+STEP 5: The evidence
+Screenshots showing that a logged-in test account could view another user's private journal entries just by changing a URL parameter.
 
-👉 Describe the project and get language you can use with your client: https://launchstudio.eu/en/blog/managing-client-expectations-about-ai-built-code
+STEP 6: The message
+She sent it with no extra commentary. Just: "here's exactly what we found, take a look when you have a minute."
+
+STEP 7: The reply
+Within the hour, the founder apologised for the pushback and approved the revised scope without further negotiation. He later told Femke that seeing the screenshots, rather than hearing a description, made the gap real in a way the conversation hadn't.
+
+"I didn't need to be convinced with more words. I needed to see it. Once I saw it, there was nothing left to argue about." - The founder, wellness app client of Studio van Dijk
+
+When a client doubts the scope, do you explain again, or show the evidence?
+
+https://launchstudio.eu/en/blog/managing-client-expectations-about-ai-built-code
 
 #AgencyLife #WhiteLabel #AICoding #ClientCommunication #LaunchStudio #Manifera

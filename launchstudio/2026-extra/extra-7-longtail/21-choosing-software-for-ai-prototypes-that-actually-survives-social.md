@@ -1,20 +1,24 @@
-🚨 Thibault Van Damme built WerfPlan, a job-site scheduling tool for construction crews, using v0 - and onboarded his first three contracting firms straight off a clean, working demo. Two weeks in, an overnight reset on the app's free-tier database wiped a full week of schedule changes for one of his pilot firms. 😳
+WerfPlan, from clean demo to a database you can run a business on.
 
-A demo that "works" and a database built to survive real use are two different questions. 🧠
+STEP ONE: The demo
+Thibault Van Damme, a founder in Antwerp, built WerfPlan with v0: a scheduling tool showing which job site each worker on a small construction crew is assigned to each day. Crews could be added, schedules updated, everything synced in real time on screen.
 
-❌ The data layer ran on a free development tier that periodically reset during idle periods
-❌ No automated backups were configured at all
-❌ Nothing in the demo ever surfaced the gap, because a solo test session never restarts mid-use
-❌ It took losing a week of a real customer's data to find out the app was never built to persist it
+STEP TWO: The first customers
+He started onboarding his first three contracting firms, confident the hard part was done.
 
-✅ Migrate to a proper managed Postgres instance with automated daily backups
-✅ Add connection pooling to handle concurrent crew updates safely
-✅ Leave the existing frontend completely untouched - this is an infrastructure fix, not a redesign
+STEP THREE: The hidden setup
+The data layer ran on a free development tier that periodically reset during idle periods. No automated backups were configured at all.
 
-At **LaunchStudio**, this is exactly the gap our engineers look for first: the software choices founders make in week one of prompting, and whether they hold up by week twelve of real users. Backed by Manifera's 11+ years of production engineering. 🛡️
+STEP FOUR: The overnight reset
+Two weeks in, an overnight reset wiped a week of schedule changes for one of his pilot firms. Nothing malicious happened. The app was simply never built to persist data the way a production tool needs to.
 
-Thibault's result: WerfPlan now runs on a backed-up production database with connection pooling, and the scheduling calendar he designed himself didn't change a single pixel. 🚀
+STEP FIVE: Before it happened again
+Thibault brought WerfPlan to LaunchStudio before a second customer could be hit. In 6 business days, for €1,450, engineers migrated the app to a proper managed Postgres instance with automated daily backups, added connection pooling for concurrent crew updates, and load-tested it. The scheduling calendar Thibault designed himself stayed completely untouched.
 
-👉 Not sure your AI-built prototype's software choices will survive launch? Get a specific read before you find out the hard way: https://launchstudio.eu/en/blog/choosing-software-for-ai-prototypes-that-actually-survives
+"I thought the app just worked. I didn't know 'working in the demo' and 'safe to actually run a business on' were two different questions until I'd already lost a week of someone else's data." - Thibault Van Damme
+
+Do you know which tier your database is running on, and when it last backed up?
+
+https://launchstudio.eu/en/blog/choosing-software-for-ai-prototypes-that-actually-survives
 
 #AINativeFounder #LaunchStudio #Manifera #SoftwareForAI #ProductionReady

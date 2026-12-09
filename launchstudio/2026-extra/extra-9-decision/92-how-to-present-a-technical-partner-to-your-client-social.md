@@ -1,21 +1,27 @@
-🚨 Do you tell your client who actually built their backend? Bram didn't - until a client asked about token refresh, and his pause was more damaging than an honest answer would've been. 😬
+Agency owner subcontracting backend work? Tick what's true:
 
-There's no universally correct posture - only the wrong one for this client: 🎭
+☐ You stay fully invisible about who does the technical work
+☐ You relay the partner's work secondhand without fully understanding it
+☐ Some of your projects touch payments or regulated data
+☐ A technically literate client could ask a detailed question mid-project
+☐ You'd have to guess at the answer
 
-❌ Staying invisible with a sophisticated client is one question from an awkward stumble
-❌ Naming a partner reflexively can make a brand-focused client wonder why they need you at all
-❌ Improvising an explanation live, under pressure, is worse than deciding one in advance
-❌ A missing subcontracting clause protects your comfort, not your legal exposure
+How many did you tick? Bram Oudshoorn, who runs a small product-design studio in Eindhoven, ticked them all, until one question.
 
-✅ Invisible works when the client hired you for brand, not engineering credibility, and risk is low
-✅ Naming the partner builds trust once payments, regulated data, or procurement enter the picture
-✅ Introduce the specialist directly only when the client's process genuinely requires it
-✅ Default by client sophistication and risk, decided deliberately, not by habit
+On a fintech client's Bolt-built expense-tracking app, the client, a former engineer himself, asked exactly how token refresh was handled on the payment integration. Bram didn't have a confident answer, and the pause before his non-answer hurt the relationship more than the honest truth would have.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, naming the partnership tends to read as reassurance, not a downgrade in your capability. 🛡️
+What changed afterwards:
+✔ For any engagement touching payments or regulated data, his default became named delivery partner
+✔ He introduces his production engineering team by name in the kickoff call, instead of waiting to be asked
+✔ His next fintech-adjacent client, briefed upfront that a specialist backend team handled the security-critical work under his account management, asked more technical questions overall
+✔ Bram routed them to a short call with the specialist instead of guessing
 
-His result: Bram's studio closed three fintech-adjacent engagements after adopting a named-partner posture, with clients citing technical confidence as why they chose him. 🚀
+His studio has closed three fintech-adjacent engagements since, with client feedback specifically citing confidence in the technical depth as a reason for choosing him over an agency that stayed vague about who was doing the work.
 
-👉 Book a 15-minute intro call to work out your disclosure posture: https://launchstudio.eu/en/blog/how-to-present-a-technical-partner-to-your-client
+"Staying invisible felt like protecting my credibility. It was actually just delaying the moment my credibility got tested. Naming the partner up front means I'm never caught guessing." - Bram Oudshoorn
+
+If a client asked a deep technical question tomorrow, who would answer it?
+
+https://launchstudio.eu/en/blog/how-to-present-a-technical-partner-to-your-client
 
 #AgencyLife #WhiteLabel #ClientTrust #AgencyOwner #LaunchStudio #Manifera

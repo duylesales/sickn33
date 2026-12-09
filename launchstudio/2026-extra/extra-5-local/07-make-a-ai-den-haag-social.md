@@ -1,30 +1,24 @@
-⏱️ 10 minutes.
+An open letter to every founder about to pilot with legal or professional clients
 
-That's how long it took a legal consultancy's IT team to find out PolicyPilot wasn't ready.
+Dear founder,
 
-Nina de Groot, a former policy analyst, built PolicyPilot in Cursor. It's a document review tool that helps NGOs and legal consultancies track regulatory changes and flag compliance risks in contracts. Two consultancies near the city center piloted it.
+Their IT team will look. Probably faster than you think.
 
-Then one of them ran its standard vendor check. If you sell to Den Haag's institutions, this is roughly the exam:
+Nina de Groot, a former policy analyst in Den Haag, built PolicyPilot with Cursor: a document review tool for NGOs and legal consultancies that tracks regulatory changes and flags compliance risks in contracts. It worked well enough to pilot with two small legal consultancies near the city centre.
 
-☐ Do API endpoints require authentication?
-→ ❌ Several didn't. The right URL pattern returned data without a login.
-☐ Is there rate limiting?
-→ ❌ None.
-☐ Are client documents encrypted at rest?
-→ ❌ No, in a tool built for confidential legal material.
-☐ Does the API reject malformed input?
-☐ Is there a written data retention and deletion policy?
+As part of its own vendor process, one consultancy's IT team ran a basic security check. Here's what it found:
+- Several API endpoints had no rate limiting and no request authentication. Anyone who found the right URL pattern could pull data without logging in.
+- Client documents were stored without encryption at rest, a serious issue for firms handling confidential legal material.
 
-Those last two are the questions an institutional buyer usually asks next. Have your answers ready.
+LaunchStudio added authentication middleware across all API routes, implemented rate limiting and encrypted document storage at rest. It took 7 business days and cost €1,750. Afterwards, the same IT team signed off on PolicyPilot for full deployment.
 
-The fix: authentication middleware on every API route, rate limiting, and document storage encrypted at rest.
+In Nina's words: "I'd built something that looked ready for legal clients. It took their IT team about ten minutes to find out it wasn't." - Nina de Groot
 
-The outcome: the same IT team that flagged the gaps signed off on PolicyPilot for full deployment.
+With respect for your clients' confidentiality,
+The LaunchStudio team
 
-"I'd built something that looked ready for legal clients. It took their IT team about ten minutes to find out it wasn't." - Nina de Groot
+P.S. Which of your API endpoints answer without asking who's calling?
 
-In a city this networked, your first reference client opens the door to the next one. Worth passing the exam first.
-
-👉 Making an AI product for institutional clients? Get your backend reviewed first: https://launchstudio.eu/en/blog/make-a-ai-den-haag
+https://launchstudio.eu/en/blog/make-a-ai-den-haag
 
 #AINativeFounder #LaunchStudio #Manifera #MakeAnAIProduct #DenHaag

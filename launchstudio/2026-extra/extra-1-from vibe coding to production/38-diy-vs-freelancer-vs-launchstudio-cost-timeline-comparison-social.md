@@ -1,21 +1,26 @@
-🚨 She got quotes from 2 freelancers - €8-12K, 6-8 weeks, neither could describe their actual AI-codebase experience when asked directly. That was the red flag that changed her decision. 📊
+Choosing who takes your AI-built app to production? Tick what you've done:
 
-DIY vs. freelancer vs. specialist - 3 real paths, 3 honest cost-and-risk profiles. No single one wins universally. 🧠
+☐ Honestly ruled DIY in or out based on your own technical background
+☐ Got more than one quote
+☐ Asked each provider directly about their experience with AI-generated codebases
+☐ Treated a vague answer to that question as a red flag
+☐ Compared fixed price and timeline, not just the headline number
 
-❌ DIY's real risk: reviewing your own implementation confirms intent, doesn't surface what you missed
-❌ Freelancer/agency: €5K-€20K, weeks to months, real risk of scope creep and unverified AI-code experience
-❌ "Cheapest" on paper isn't cheapest if it needs redoing after a competence gap surfaces later
-❌ A "completed" freelancer engagement can still leave core vulnerabilities untouched
+How many did you tick? Floor Willems ticked all five.
 
-✅ DIY works if you have real skill + time + a second reviewer for your blind spots
-✅ Freelancer works if you can verify their specific AI-codebase experience directly
-✅ Specialist: €800-€7,500, 1-3 weeks fixed, pattern recognition across many similar builds
-✅ Ask any provider the same direct questions - vague answers are the real signal
+Floor, a former marketing consultant in Gorinchem, built ContentKalender with Lovable: an AI tool that generates and schedules social media content calendars for small local businesses. With limited runway, she wanted an informed choice, not a default one.
 
-At **LaunchStudio**, we're path three - specific, demonstrated depth in AI-generated code across 160+ delivered projects. Backed by Manifera's 11+ years of engineering experience. 🛡️
+✔ DIY: her technical background was minimal, so she ruled it out quickly.
+✔ Freelancers: two quotes, both in the €8,000-€12,000 range with 6-8 week estimated timelines.
+✔ The direct question: neither freelancer could describe specific experience with AI-generated codebases.
+✔ LaunchStudio: a scoped estimate, with a team that could describe, concretely, its process for auditing AI-generated code.
 
-Her result: a fixed €2,400 quote, 9-day timeline, beating both freelancer quotes on cost AND clarity. 🚀
+She chose LaunchStudio: a fixed €2,400 quote and live in 9 business days with the Launch Ready Package, meeting the criteria she'd researched, at a cost and timeline meaningfully better than either freelancer quote.
 
-👉 Get a scoped estimate to compare against your other options: https://launchstudio.eu/en/blog/diy-vs-freelancer-vs-launchstudio-cost-timeline-comparison
+"I didn't want to just default to whoever I found first. Comparing all three seriously - including asking the freelancers direct questions about AI code experience that neither could really answer - made the actual decision pretty clear once I had real numbers and real answers to compare instead of guessing." - Floor Willems
+
+Which question will you ask every provider before you choose?
+
+https://launchstudio.eu/en/blog/diy-vs-freelancer-vs-launchstudio-cost-timeline-comparison
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #StartupDecisions

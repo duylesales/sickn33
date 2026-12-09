@@ -1,20 +1,36 @@
-📊 Wessel Wassenaar ran three AI SaaS products under one company. His flagship had a proper security review before its biggest customer signed. The other two - smaller, still profitable - had never been reviewed, and secretly shared a login system with a known, unpatched session-handling bug. 😬
+Three products, one unpatched login, in numbers.
 
-Due diligence doesn't audit your best product. It audits your company.
+3 AI SaaS products
+Wessel Wassenaar, a founder in Wassenaar, ran three small products under a single company.
 
-❌ Wessel couldn't confidently answer which products shared infrastructure or when it was last reviewed
-❌ The investor's technical advisor found the session-handling bug within a day
-❌ A session token for one product could, in principle, be misused on another
-❌ Two of his three products had never had a security review at all
+1 reviewed
+His genuine revenue driver had gone through a proper security review before its biggest customer signed.
 
-✅ Prioritize the shared login system first - patch the bug, add proper token scoping
-✅ Run a full security review of the previously unreviewed products in parallel
-✅ Document every gap found so the next advisor finds a remediation plan, not a surprise
+2 never reviewed
+Smaller, still profitable, and, unknown to Wessel until diligence began, sharing one login system with each other.
 
-At **LaunchStudio**, we bring Manifera's enterprise-grade engineering - the same standard behind 160+ delivered projects for clients like Vodafone and TNO - to multi-product portfolio reviews. 🔍
+1 known session-handling bug
+In that shared login, unpatched. In principle, it could let a session token meant for one product be misused on the other.
 
-Wessel's result: all three products now have documented, current security reviews, and the shared login system enforces per-product token scoping - the exact gap the advisor flagged. 🚀
+1 question
+From an investor's technical advisor during due diligence: which of your products share infrastructure, and when was the shared layer last reviewed? Wessel had no confident answer.
 
-👉 Heading into diligence? Calculate the scope of a portfolio-wide review before an advisor finds the gaps first: https://launchstudio.eu/en/blog/ai-saas-products-portfolio-audit
+1 day
+For the advisor's own quick check to find the session-handling issue.
+
+LaunchStudio, under time pressure with the raise still in progress:
+- shared login system prioritised first,
+- session-handling bug patched,
+- proper token scoping added, so a session for one product can no longer be valid on another,
+- full reviews of the two previously unreviewed products run in parallel.
+
+6 business days, €2,400
+Shared-infrastructure fix plus two full product reviews. All three products now have documented, current security reviews.
+
+"I'd reviewed my best product like it was the whole company. It wasn't. The other two were connected the whole time." - Wessel Wassenaar
+
+Which of your products share infrastructure you've never reviewed?
+
+https://launchstudio.eu/en/blog/ai-saas-products-portfolio-audit
 
 #AINativeFounder #LaunchStudio #Manifera #DueDiligence #SaaSPortfolio

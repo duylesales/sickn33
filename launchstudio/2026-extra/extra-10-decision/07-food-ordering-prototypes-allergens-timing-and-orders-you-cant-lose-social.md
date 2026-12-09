@@ -1,21 +1,34 @@
-🚨 "Did the peanut allergy note actually go to the kitchen, or just the confirmation screen?" A restaurant owner asked Nils that three days before launch. He didn't know. 😳
+A letter to the founder whose app connects to a kitchen tablet
 
-Food ordering apps fail in ways that hurt people or lose paid orders - none of it shows up in a calm demo with one test order: 🧠
+Dear founder,
 
-❌ Allergen notes were a generic free-text field, styled identically to "ring the doorbell twice"
-❌ Three paid orders never reached the kitchen tablet after WiFi briefly dropped - no one noticed
-❌ "Payment succeeded" and "kitchen received the order" were treated as the same event
-❌ Time estimates were a static formula with no way for a slammed kitchen to signal "add 15 minutes"
+What happens when the restaurant's WiFi drops on a Saturday night?
 
-✅ Give allergen notes their own bold, separated field that survives every handoff to the kitchen ticket
-✅ Add a heartbeat check with a persistent "kitchen display offline" banner the moment connectivity drops
-✅ Pause new orders automatically during an outage instead of accepting payment into a void
-✅ Switch to authorize-on-order, capture-on-acceptance, so a declined order never needs a manual refund
+Nils de Vries built Buurtmaaltijd in Lovable, a food ordering platform for a small group of independent Rotterdam restaurants, connected to each kitchen through a tablet-based order display.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the reliability layer that turns a good demo into something that survives a real Friday night. 🍽️
+During a busy Saturday trial with one restaurant:
+- the restaurant's WiFi briefly dropped,
+- the tablet's connection silently failed to reconnect,
+- the platform had no way of knowing the kitchen wasn't receiving anything,
+- three paid orders never appeared on the tablet,
+- all three customers were charged, and none got food until a phone call sorted it out forty minutes later.
 
-His result: Buurtmaaltijd ran its next four Saturday services, including two WiFi interruptions at different restaurants, without a single lost paid order. 🚀
+The review added:
+- a heartbeat check between the kitchen tablet and the platform,
+- a persistent, unmissable "kitchen display offline - do not accept new orders" banner the moment connectivity dropped,
+- an automatic pause on new orders from that restaurant during an outage, instead of accepting payment into a void,
+- allergen notes in their own bold, separated field on the kitchen ticket,
+- authorise-on-order, capture-on-acceptance payments, so a declined order never needs a manual refund.
 
-👉 Find out what your ordering flow does when the WiFi drops: https://launchstudio.eu/en/blog/food-ordering-prototypes-allergens-timing-and-orders-you-cant-lose
+The next four Saturday services, including two WiFi interruptions at different restaurants, ran without a single lost paid order. Launch Ready Package: live in 9 business days, €2,300.
+
+"I'd tested the app maybe fifty times myself, always with perfect WiFi and one order at a time. The first real Saturday night broke every assumption I didn't know I'd made." - Nils de Vries
+
+Test with bad WiFi,
+The LaunchStudio team
+
+P.S. Have you ever tested your app with the connection pulled mid-order?
+
+https://launchstudio.eu/en/blog/food-ordering-prototypes-allergens-timing-and-orders-you-cant-lose
 
 #FoodTech #StartupFounders #ProductionReady #DeliveryApps #LaunchStudio #Manifera

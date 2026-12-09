@@ -1,20 +1,22 @@
-🔓 Vincent Voskuil built "MeldStroom," an incident-reporting tool, using Cursor - and on deployment day, pushed the same config straight to production. The AI provider's API key, meant for server-only use, ended up bundled directly into the public frontend JavaScript. A curious early user found it sitting in plain view in a script file.
+Picture a curious early user opening their browser's developer tools, just to see how your app works, and finding your AI provider's API key sitting in plain view.
 
-Nothing looked wrong at deploy time - the app worked, the feature worked. That's exactly the problem. ⏰
+That's how Vincent Voskuil found out.
 
-❌ Development mixed client-side and server-side config in one place, with no explicit split before deploy
-❌ The API key lived in a file that got pulled into the client-side build, same as in local dev
-❌ Nobody inspected the compiled frontend bundle for the literal key string before calling it done
-❌ The key sat exposed for as long as the deployment had been public
+Vincent, a founder in Enkhuizen, built MeldStroom with Cursor: an incident-reporting tool for small operational teams. It used an AI provider's API to categorise incoming reports automatically, a feature he wired up early and tested extensively in development. On deployment day, he pushed the same configuration straight to production, without separating which environment variables belonged where.
 
-✅ Route every AI provider call through a server-side endpoint, never directly from the browser
-✅ Keep separate environment files for dev and production - never one `.env` serving both
-✅ Rotate any key that touched a public build, and search the bundle for exposed strings before shipping
+The key, which only ever needed to be called from the server, ended up bundled into the public frontend JavaScript. Visible to anyone looking at the network tab or the compiled scripts. Nobody had done anything malicious. The key simply lived in a configuration file that got pulled into the client-side build, exactly as it had in local development, because nothing in the deployment step separated the two.
 
-At **LaunchStudio**, Manifera's Singapore-based engineers bring 11+ years of production engineering experience to exactly this class of gap, reviewing deployments before launch, not after. 🛡️
+Vincent brought MeldStroom to LaunchStudio immediately. Engineers:
+- rotated the exposed key,
+- restructured the app so all AI provider calls route through a server-side endpoint instead of the browser,
+- set up properly separated development and production environment configurations.
 
-His result: MeldStroom's API calls now happen entirely server-side, with the key never present in any browser-shipped code, plus rate-limit monitoring to catch future misuse. 🚀
+Key rotation, server-side API routing and environment separation: 4 business days, €1,100. The key is no longer present in any code shipped to a browser, and rate-limit monitoring is in place to catch any future misuse.
 
-👉 About to push your first production deploy? Talk to an engineer first: https://launchstudio.eu/en/blog/ai-deployment-day-checklist
+"I tested the feature a hundred times in development and it worked perfectly every time. It never once occurred to me that 'working' and 'safe to deploy' were different questions." - Vincent Voskuil
+
+Have you checked what your production build actually ships to the browser?
+
+https://launchstudio.eu/en/blog/ai-deployment-day-checklist
 
 #AINativeFounder #LaunchStudio #Manifera #AIDeployment #APISecurity

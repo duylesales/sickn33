@@ -1,21 +1,32 @@
-🚨 Wouter Dijkstra was two weeks from launching Ferra with a plan to bolt Google Analytics onto the landing page and call it done - nothing inside the actual app. His co-founder assumed usage would be "obvious." It wasn't. 😳
+Two weeks from launch, the tracking plan was "add Google Analytics to the landing page". Ferra, step by step.
 
-Founders love to believe the first users will explain themselves. Here's why that assumption quietly costs you your best data forever: 🧠
+STEP 1: The product
+Wouter Dijkstra built Ferra, a scheduling tool for small physiotherapy practices, mostly in Bolt with a Supabase backend.
 
-❌ No activation event meant nobody could tell a booked appointment from a login that went nowhere
-❌ "We'll add analytics once we have real users" sounds responsible and is exactly backwards
-❌ Retrofitted tracking can't look backward - every session before install is gone for good
-❌ AI-generated code often fires the "success" event on click, not on confirmed outcome, quietly inflating every funnel step
+STEP 2: The plan
+Google Analytics on the landing page. Nothing inside the authenticated app. His co-founder assumed usage would be "obvious" once the first ten clinics signed up.
 
-✅ Define 6-10 events before you flip the switch: signup, activation, core action, paywall seen, payment success/fail, churn signal
-✅ Fire events server-side with account ID and plan tier attached, not inferred later
-✅ Test each event manually in staging before launch to catch races and double-fires
-✅ Pick one naming convention on day one, before a second person starts adding events
+STEP 3: The pre-launch review
+Nobody could say whether a clinic that signed up had booked a single appointment through Ferra, or logged in once and gone back to its paper diary. No activation event. No difference between a completed booking and an abandoned one. No record of where users dropped off in onboarding.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we wire this instrumentation in alongside the security, payments and hosting work that gets a product actually live. 📊
+STEP 4: The fix
+Under two days: six events defined and wired server-side, sent to PostHog, with account ID and plan tier attached to each.
 
-His result: 6 of Ferra's first 11 clinics had never completed the real activation step - all from the same referral partner - turning a mystery into a two-day fix, delivered in 9 business days. 🚀
+STEP 5: Launch
+The first cohort of eleven clinics launched with tracking live from their very first login.
 
-👉 See what your pre-launch event set is missing: https://launchstudio.eu/en/blog/what-to-instrument-before-you-launch-not-after
+STEP 6: Three weeks in
+The data showed 6 of 11 clinics had never completed calendar sync, the real activation moment.
+
+STEP 7: The pattern
+All six had signed up through the same referral partner. A briefing gap, not a product problem.
+
+Instrumentation reviewed and rebuilt alongside a Launch Ready engagement, delivered in 9 business days.
+
+"If we'd waited to add tracking until we 'had enough users,' we would have fixed the wrong thing. The partner conversation happened because we could see exactly where those six clinics stopped." - Wouter Dijkstra
+
+Could you tell today whether your newest customer has reached your activation moment?
+
+https://launchstudio.eu/en/blog/what-to-instrument-before-you-launch-not-after
 
 #SaaSAnalytics #ProductInstrumentation #IndieHacker #StartupMetrics #LaunchStudio #Manifera

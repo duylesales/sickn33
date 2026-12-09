@@ -1,21 +1,29 @@
-🚨 Nobody reads the ownership clause until there's a dispute. Joris found out when his freelance developer published a case study naming his biggest client directly - details the client never agreed to make public. 😳
+A letter to the agency owner working on a handshake
 
-White-label work bundles three ownership questions most contracts never address: ⚖️
+Dear agency owner,
 
-❌ A subcontractor agreement silent on code ownership defaults to unclear jurisdiction rules
-❌ No non-solicitation clause means your best subcontractor becomes your next competitor
-❌ No agreed credit policy means a well-intentioned case study becomes a trust crisis
-❌ An informal, trust-based arrangement works fine until trust stops being the factor
+Write down who gets credit before anyone publishes a case study.
 
-✅ Get explicit, written IP assignment - all deliverables transfer to the client, no retained rights
-✅ A mutual, time-bound non-solicitation clause (12–24 months) protects both sides fairly
-✅ Agree in advance what each party can reference publicly, and how specifically
-✅ Build a sub-processor clause into the agreement wherever the subcontractor touches user data
+Joris Bakker ran a small product studio in Delft. For over a year he'd worked with the same freelance backend developer on white-label launch projects, on an informal day-rate agreement with no written IP or non-solicitation terms.
 
-At **LaunchStudio**, backed by Manifera's 11+ years running this kind of commercial relationship at scale, these clauses aren't theoretical - they're our actual starting terms. 📝
+Then the developer published a portfolio case study:
+- naming Joris's biggest client directly,
+- describing the security work in specific technical detail,
+- detail the client had never agreed to make public.
 
-His result: Joris moved to a written agreement covering ownership, a two-year non-solicitation term, and a sign-off policy on credit - zero recurrence across the eleven engagements since. 🚀
+The client believed the whole engagement had been handled invisibly by Joris's studio. They called him, upset and confused about who else had access to their systems.
 
-👉 Book a 15-minute call to get our standard subcontractor terms: https://launchstudio.eu/en/blog/who-owns-what-client-relationships-code-and-credit
+Joris had no contractual basis to have prevented it, because nothing in the informal arrangement covered credit or public reference rights. His relationship with the developer, and more damagingly with the client, became strained over something that had nothing to do with the quality of the work.
+
+Since then, every technical partner signs a written subcontractor agreement covering code ownership, a two-year non-solicitation term and a credit policy requiring his sign-off before any project reference goes public. Zero recurrences across the eleven engagements since.
+
+"The work was excellent. The falling-out had nothing to do with skill and everything to do with something we'd simply never written down. That's a cheap lesson compared to what it could have cost." - Joris Bakker
+
+Put it in writing,
+The LaunchStudio team
+
+P.S. Does your agreement with your technical partner say anything about public case studies?
+
+https://launchstudio.eu/en/blog/who-owns-what-client-relationships-code-and-credit
 
 #AgencyLife #WhiteLabel #AgencyOwner #ContractLaw #LaunchStudio #Manifera

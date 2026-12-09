@@ -1,28 +1,24 @@
-On launch day, Anouk van Dijk tidied up her DNS. 🌐
+DNS myths that took a founder's company email offline on launch day.
 
-She'd built Huurcontractcheck with Bolt and Supabase, a tool that helps tenants and small landlords check rental contracts against Dutch rules. Following a tutorial, she pointed her .nl domain at her hosting platform and deleted what looked like old records, just to keep things clean.
+Anouk van Dijk built Huurcontractcheck with Bolt and Supabase: a tool that helps tenants and small landlords check rental contracts against Dutch rules. On launch day she followed a tutorial to point her .nl domain at her hosting platform.
 
-Within an hour, the website was live. It felt like a good day.
+MYTH: Old-looking DNS records are safe to clean up.
+FACT: The records Anouk deleted "to clean up" included the MX records for her Microsoft 365 mailbox and the SPF record. The website went live within an hour. Company email stopped, and nobody noticed until a journalist mentioned she hadn't replied to an interview request.
 
-It wasn't until a journalist mentioned she'd never replied to an interview request that Anouk found out her company email had stopped working.
+MYTH: If the site loads, the launch worked.
+FACT: Password reset emails, sent through an unauthenticated provider, landed in spam. Supabase Auth still redirected users to the Bolt preview URL after email confirmation. A leftover CNAME pointed beta. to a hosting project deleted months earlier.
 
-The "old records" she'd deleted included the MX records for her Microsoft 365 mailbox, and her SPF record. And once someone looked properly, there was more:
-• Password reset emails from the app, sent through an unauthenticated provider, landing in spam
-• Supabase Auth still sending users to the Bolt preview URL after they confirmed their email
-• A leftover beta. CNAME pointing at a hosting project deleted months earlier
-• The domain registered under the account of a freelancer who'd helped with an earlier website
+MYTH: Your domain is yours because you pay for it.
+FACT: It was registered under the account of a freelancer who had helped with an earlier website.
 
-LaunchStudio put it back together (4 business days, €1,450):
-→ MX and SPF restored from the email provider's documentation, the same day
-→ DKIM for Microsoft 365 and for a transactional provider on a mail. subdomain, one combined SPF record, and DMARC in monitoring mode
-→ Supabase Auth's site URL and redirect URLs set to the production domain
-→ The dangling beta. record removed, and DNSSEC enabled at the registrar
-→ HTTPS redirects and HSTS configured
-→ The domain transferred to Anouk's company account, with registrar lock and MFA
+MYTH: Fixing DNS is a long project.
+FACT: LaunchStudio did it in 4 business days, for €1,450. MX and SPF restored from the email provider's documentation. DKIM added for Microsoft 365 and for a transactional provider on a mail. subdomain, one combined SPF record and a DMARC policy in monitoring mode. Auth site and redirect URLs updated, the dangling record removed, DNSSEC enabled, HTTPS redirects and HSTS configured, and the domain transferred to Anouk's company account with registrar lock and MFA.
 
-Company email came back that same day, app emails began reaching inboxes, and the Internet.nl test showed full marks for HTTPS and email authentication. Anouk now keeps a document listing every DNS record and why it exists.
+The result: company email back the same day, app emails reaching inboxes, and full marks for HTTPS and email authentication on the Internet.nl test. Anouk now keeps a DNS document listing every record and its purpose.
 
 "I thought I was tidying up old records. I was actually unplugging my own email." - Anouk van Dijk
+
+Do you know what every record in your DNS does?
 
 https://launchstudio.eu/en/blog/dns-setup-for-launch-domain-email-and-ssl
 

@@ -1,21 +1,29 @@
-🚨 Two candidates, same codebase, same deadline. One delivered a dependency list on day four, no questions asked. The other asked about deposit handling within six hours, then found the price set client-side. 😳
+A letter to agency owners choosing between two backend partners
 
-A pilot isn't a skills test - references cover skill. It tests what references can't: how a partner behaves inside your process, on deadline: 🧠
+Dear agency owner,
 
-❌ A free trial gets staffed with whoever's free, not who you'd hire
-❌ A clean sample repo hides how someone works inside real AI-built inconsistency
-❌ Without deliberate ambiguity, you never see who asks and who assumes
-❌ Skipping the pilot means discovering behaviour in week six, not week one
+When two production partners send similar quotes, you don't have to guess. You can test them on the same job.
 
-✅ Pick something that ships in the real product - three to five days, one deliverable
-✅ Run it on the actual codebase, one requirement left underspecified
-✅ Price it at standard rates, billed to the client as discovery
-✅ Score response time, question quality and white-label discipline before going sentimental
+Lieke Vermeulen runs Studio Meridiaan, a six-person brand and product studio in Nijmegen. A client had a Bolt-built marketplace for equipment rental and a launch date eleven weeks out. Her team could handle design and content, not the backend, and she had two partners with similar quotes.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we work as a silent partner behind agencies - start with an audit pilot. 🧪
+Instead of picking, she bought a €650 repository audit from each:
+- the same codebase,
+- the same three-day deadline,
+- one deliberately vague line in the brief about how deposits should be held.
 
-Her result: the €650 audits resized a €9,000 project to €11,200, and the winning partner ran the seven-week engagement under her own branding. 🚀
+Partner one delivered a competent list of dependency issues on day four, without asking anything.
 
-👉 Bring one real client project as a paid pilot: https://launchstudio.eu/en/blog/should-you-run-a-small-paid-pilot-first
+Partner two asked about the deposit handling within six hours, then delivered eleven findings with file references. One of them: the rental price was sent from the browser to the payment call. A renter could set their own price.
+
+Studio Meridiaan billed both audits through to the client as a discovery phase. Using the stronger findings, it rescoped the build from €9,000 to €11,200 with the client's agreement, and ran the full engagement with the second partner, under the studio's own branding, across seven weeks.
+
+"The audits cost my client €1,300 and saved them from a marketplace where the buyer picks the price. I've run every partner through the same three-day test since." - Lieke Vermeulen
+
+Test before you choose,
+The LaunchStudio team
+
+P.S. What vague line could you put in a brief to see who asks about it?
+
+https://launchstudio.eu/en/blog/should-you-run-a-small-paid-pilot-first
 
 #AgencyLife #WhiteLabel #LaunchStudio #Manifera #ProductionReady #AICoding

@@ -1,20 +1,26 @@
-🚨 Rick Nieuwenhuis's first developer hire spent two full weeks reading code before writing a single feature - because the only "documentation" was Bolt's auto-generated README, and it explained the folder structure, not why anything actually worked the way it did. 📚
+About to hire your first developer onto an AI-built codebase? Tick what's true:
 
-🧠 A new hire joining an AI-built codebase isn't learning a stack - they're reconstructing a decision history that lived entirely in the founder's head and a long-scrolled-past AI chat.
+☐ The only documentation is the README your AI tool generated
+☐ It describes the folder structure and dependencies, not how things connect
+☐ Nobody has written down why some parts work the way they do
+☐ You can answer questions from memory, but not reliably
+☐ Some code is leftover from approaches you abandoned
 
-❌ Basic questions had no answers anywhere: why feedback ran through two separate queues, why one integration retried three times and an identical one didn't
-❌ Rick could answer some of it from memory, but not reliably, and not fast enough to keep his hire productive
-❌ AI tool READMEs list dependencies and folder names - never why the billing logic routes through two services or which parts are load-bearing versus leftover scaffolding
-❌ A new hire has to test their way to understanding, guessing which code is real business logic and which is AI debris nobody cleaned up
+How many did you tick? Rick Nieuwenhuis ticked all five.
 
-✅ Have someone read the codebase fresh, the way a new hire would, and document as they go
-✅ Map the actual architecture in plain language - not a folder listing, an explanation of how systems connect
-✅ Flag the fragile areas likely to have real bugs, so new hires don't waste time trusting unreviewed code
+Rick, a founder in Winschoten, built KlantSignaal with Bolt: customer feedback SaaS. After a year of solo iteration, he hired his first developer. The new hire spent two full weeks just working out how the codebase was structured before writing a line of feature code. Why were feedback submissions processed through two separate queues? Why did one integration have custom retry logic while a nearly identical one didn't? Which parts of the auth flow were intentional, and which were leftovers?
 
-At **LaunchStudio**, producing exactly this kind of handover documentation is routine work for our engineers, backed by Manifera's 160+ onboarded codebases. 🛡️
+What LaunchStudio produced, in 6 business days for €1,050:
+✔ An architecture map of how feedback ingestion, processing and notifications actually connect
+✔ A list of every third-party integration and the reasoning behind each, reconstructed from Rick's memory and code archaeology
+✔ A flagged list of fragile areas, including the duplicated retry logic, to address before building further
 
-His result: Rick's next hire ramped up in under three days using LaunchStudio's documentation - instead of the two weeks his first hire needed with nothing to work from. 🚀
+Rick's next hire ramped up in under three days, instead of two weeks.
 
-👉 About to bring on your first engineer? Get the codebase documented first: https://launchstudio.eu/en/blog/handover-documentation-first-engineer-hire
+"My first hire basically had to become an archaeologist before they could become a developer. I never want to put someone through that again." - Rick Nieuwenhuis
+
+How long would your first developer need to understand your codebase?
+
+https://launchstudio.eu/en/blog/handover-documentation-first-engineer-hire
 
 #AINativeFounder #LaunchStudio #Manifera #FirstHire #EngineeringOnboarding

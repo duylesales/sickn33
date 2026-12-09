@@ -15,7 +15,7 @@ target_persona: "Software Architect / Product Manager"
   "description": "An architecture guide to multi-channel notification systems: notification types, a central notification service, event ingestion with publish-subscribe, routing and channel selection, user preferences and consent, templates and localisation, mobile push via FCM and APNs, Web Push, SMS, in-app inboxes and real-time delivery, batching and digests, rate limits and quiet hours, reliability with queues and idempotency, tracking, privacy, build versus buy, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-18",
+  "datePublished": "2027-03-12",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/notification-system-architecture"},
   "about": [{"@type": "Thing", "name": "Notification system"}, {"@type": "Thing", "name": "Push notifications"}],

@@ -1,21 +1,39 @@
-📈 Sander's hosting bill jumped from €40 to €300 in one cycle. He'd watched database costs like a hawk - the real driver was a line item he'd never isolated. 😳
+Notarize's hosting bill, in numbers.
 
-Hosting cost is line items that each hit a free-tier ceiling at different points, founders discover each by hitting it: 🧠
+€40
+Sander Willems's usual monthly hosting bill for Notarize, a document e-signature tool for small Dutch businesses built with Cursor and a self-managed backend.
 
-❌ At ~100 users, a bill above €30/month usually means a bad query or stray AI call
-❌ Around 1,000 users, database, email, and monitoring tiers tip one at a time
-❌ Bandwidth egress is priced separately from storage, rarely on a pricing page
-❌ AI API spend has no free tier at scale, billing from the first token
+€300+
+The bill one billing cycle later, after a feature launch drove a spike in file uploads.
 
-✅ Estimate line items now, then at 10x users, to see which grow fastest
-✅ Cache AI queries, use a smaller model, cap usage per user
-✅ A managed platform's higher cost is often right - the alternative costs hours
-✅ Set budget alerts at 50% and 90% - turn a shock into a warning
+2 things he was watching
+Database growth and compute.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, Launch & Grow includes hosting, monitoring, and backups. 📊
+1 thing he wasn't
+Bandwidth egress, never separated out as its own line item.
 
-His result: routing document delivery through a CDN cut Notarize's bandwidth cost over half in one cycle, no product changes needed. 🚀
+Several megabytes
+The size of a typical signed document, often downloaded multiple times. That was the real driver.
 
-👉 Describe your project, get a realistic infrastructure estimate within a day: https://launchstudio.eu/en/blog/what-hosting-actually-costs-at-100-1000-10000-users
+0 CDN layers
+The LaunchStudio infrastructure review found every download served straight from the storage bucket at full bandwidth cost, with nothing caching repeat downloads. Most AI-assisted setups skip it, because it's an infrastructure decision, not a feature.
+
+1 fix
+Routing file delivery through a properly configured CDN. Not a bigger budget.
+
+More than half
+The cut in monthly bandwidth cost within the first billing cycle after the change.
+
+0 lines of user-facing code changed
+No change to the product itself.
+
+5 business days, €1,100
+Scoped infrastructure review and CDN configuration.
+
+"I was watching my database bill like a hawk and completely missed that bandwidth was the thing actually spiking. Nobody tells you egress is its own budget line until you're staring at an invoice that doesn't match anything you were tracking." - Sander Willems
+
+Do you know what share of your hosting bill is egress?
+
+https://launchstudio.eu/en/blog/what-hosting-actually-costs-at-100-1000-10000-users
 
 #IndieHacker #SaaS #LaunchStudio #Manifera #ProductionReady #AICoding

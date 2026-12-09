@@ -1,20 +1,28 @@
-🚨 A previously fixed multi-tenant isolation gap quietly came back. A routine feature update - a new bulk-export option - was built without the same ownership-check discipline as the original fix. Ongoing monitoring flagged it within DAYS. No customer had reported or apparently even noticed. 🔁
+CASE FILE: The fix that quietly came undone
 
-A one-time security review answers "is this safe as of right now?" That answer doesn't stay true indefinitely. Every new feature is a fresh chance to reintroduce a gap already fixed once. 🧠
+SUBJECT: PandBeheer, an AI-assisted property management SaaS built by Bart Scholten, a former real estate portfolio manager in Hengelo, with Cursor.
 
-❌ A fix addresses a specific piece of code as it existed at a specific point in time - later changes can silently undo it without anyone intending to
-❌ The original fix working and a later change reintroducing a similar gap aren't contradictory - ongoing development inevitably touches that code again
-❌ Once told an issue is closed, it's entirely reasonable to move on - there's no reason to suspect an unrelated-seeming update months later touches the same pattern
-❌ Continuous monitoring catches this specifically because it doesn't rely on anyone remembering to manually revisit an old fix
+HISTORY: Months earlier, LaunchStudio had closed a multi-tenant data isolation gap affecting tenant-facing maintenance requests.
 
-✅ Combine automated scanning integrated into the development process with periodic manual review of known-sensitive areas
-✅ Catch regressions close to when they're introduced, not after months of unknown live exposure
-✅ A one-time review establishes the baseline - ongoing monitoring is complementary, not a replacement
+TRIGGER: A routine feature update added a bulk-export option for maintenance requests.
 
-At **LaunchStudio**, this ongoing monitoring is part of our Launch & Grow package. Backed by Manifera's 11+ years maintaining long-term production system security. 🛡️
+EVIDENCE:
+- The new export was built without the ownership-check discipline applied in the original fix.
+- It quietly reintroduced a version of the same isolation gap, specifically for the new feature.
+- LaunchStudio's ongoing monitoring, part of Bart's continued Launch & Grow engagement, flagged the pattern within days of the update going live.
+- No customer had reported or apparently even noticed anything wrong.
 
-His result: the regression corrected within the same monitoring cycle that flagged it - before any measurable real-world impact. 🚀
+REMEDY:
+- The new gap corrected within the same monitoring cycle that flagged it.
+- The identical ownership-check discipline from the original fix applied to the export feature.
+- Included in the existing €49/month Launch & Grow monitoring plan. Identified and corrected within 3 business days of the triggering update.
 
-👉 Move from prototype to production in weeks, not months - let's start: https://launchstudio.eu/en/blog/why-ai-security-monitoring-matters-more-after-launch-than-before
+VERDICT: Regression closed before it had any measurable real-world impact.
+
+STATEMENT: "If we hadn't already been on the ongoing plan, this could easily have sat there for months before anyone noticed, exactly the same way the original gap did before the first review. The monitoring caught what my own memory of 'we already fixed this' obviously couldn't." - Bart Scholten
+
+What checks that your old fixes still hold after every new feature?
+
+https://launchstudio.eu/en/blog/why-ai-security-monitoring-matters-more-after-launch-than-before
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #ProductionReady

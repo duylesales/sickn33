@@ -1,20 +1,33 @@
-🐛 Daan Wouters built CodeVolg, an internal dev-metrics tool, using Cursor. He ran it the classic "move fast" way: shipped straight to production daily, no staging, no review cadence. For weeks, that held up fine. 😳
+CodeVolg's "three bugs", by the numbers.
 
-Then he started seeing three "unrelated" bugs in the same week. 🧠
+One internal tool
+Daan Wouters, a founder in Leiden, built CodeVolg with Cursor: an internal dev-metrics tool.
 
-❌ The metrics dashboard occasionally showed stale numbers
-❌ A notification fired twice for the same event
-❌ A report export silently failed for a subset of users
-❌ All three traced back to a cluster of changes made weeks earlier that had quietly altered shared logic nobody was auditing
+Daily ships
+Straight to production. No staging, no review cadence. It was internal, low-stakes, and "move fast" had never burned him. For weeks it held up fine.
 
-✅ Traced the dependency chain back to the original stacked changes
-✅ Fixed the actual shared logic those changes had corrupted
-✅ Set up a lightweight review step Daan could run before any future daily ship
+Three symptoms in one week
+A metrics dashboard occasionally showing stale numbers. A notification firing twice for the same event. A report export silently failing for a subset of users.
 
-At **LaunchStudio**, we're backed by Manifera, an engineering group with 11+ years of production experience across 160+ delivered projects, with a meaningful share of this exact review work running through our Ho Chi Minh City center. 🛡️
+Days
+Spent chasing each one as its own isolated problem.
 
-His result: all three bugs resolved from their common root cause instead of three separate patches, and CodeVolg gained a five-minute pre-ship review habit. 🚀
+One root cause
+A cluster of changes across several daily ships weeks earlier. Each looked fine on its own, but together they quietly altered shared logic none of them was individually responsible for checking.
 
-👉 Still shipping AI-generated code straight to production with no second set of eyes: https://launchstudio.eu/en/blog/move-fast-advice-ai-codebases
+One fix, not three patches
+LaunchStudio traced the dependency chain back to the stacked changes and repaired the shared logic they had corrupted.
+
+Five minutes
+A lightweight pre-ship review step Daan now runs before every daily release, without giving up the speed he values.
+
+5 business days, €950
+Root-cause diagnosis and review-cadence setup.
+
+"I thought I was debugging three problems. It was one problem wearing three costumes. I still ship daily - I just don't ship blind anymore." - Daan Wouters
+
+Are your separate bugs really separate, or one problem in disguise?
+
+https://launchstudio.eu/en/blog/move-fast-advice-ai-codebases
 
 #AINativeFounder #LaunchStudio #Manifera #TechnicalDebt #ProductionReady

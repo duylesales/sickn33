@@ -1,20 +1,24 @@
-🚨 A promising deal stalled during procurement review. Their IT security team flagged the absence of two-factor authentication on payroll-approval accounts as a BLOCKING requirement, not a suggestion. Not one account, regardless of role, had any form of MFA available. 💰
+Selling B2B software that touches money? Tick what's true:
 
-Every AI-in-SaaS marketing page reads like a feature list. A prospective enterprise customer's procurement team reads a completely different list. The two rarely overlap as much as founders assume. 🧠
+☐ Your product has every feature the prospect wants to use
+☐ Some accounts can approve payroll, payments or other sensitive actions
+☐ No account, whatever its role, has multi-factor authentication
+☐ You haven't been through a larger customer's procurement security review yet
+☐ You assume security questions are suggestions, not blockers
 
-❌ Automated payroll, approval workflows, direct deposit - a genuinely strong feature list, and none of it answers the foundation question
-❌ Procurement asks: is sensitive data encrypted at rest, is there an audit trail, is MFA required for high-risk actions like approving real paychecks?
-❌ Adding 2FA introduces friction - a completely reasonable early trade-off that becomes a liability if never revisited approaching bigger customers
-❌ For payroll-adjacent products, missing MFA isn't an abstract security risk - it can be a literal, non-negotiable deal-blocker
+How many did you tick? Gijs van der Berg ticked all five.
 
-✅ Add two-factor authentication specifically to sensitive, high-risk actions - not universally, avoiding unnecessary friction everywhere
-✅ A targeted, bounded implementation calibrated to where compromise consequences are highest
-✅ Implement proactively before targeting larger customers, not reactively while a live deal is stalling
+Gijs, a former HR operations manager in Ede, built LoonLijn with Bolt: an AI-assisted HR payroll SaaS with automated payroll calculation and approval workflows for small and mid-sized businesses. A promising deal with a larger prospect stalled in procurement. Their IT security team flagged the absence of two-factor authentication on payroll-approval accounts as a blocking requirement, not a suggestion.
 
-At **LaunchStudio**, we implement exactly this kind of risk-calibrated authentication hardening as part of our Launch & Grow package. Backed by Manifera's 11+ years building enterprise-ready authentication systems. 🛡️
+LaunchStudio's review confirmed that no account in LoonLijn had any form of multi-factor authentication available. What was done, in 9 business days for €2,700:
+✔ Mandatory two-factor authentication for payroll-approval and administrative actions
+✔ Standard, lower-risk logins left unaffected
+✔ The specific gap from the procurement review closed, and the negotiation unblocked
 
-His result: mandatory 2FA for payroll-approval and admin actions, standard logins unaffected - the stalled deal unblocked. 🚀
+"That one specific question nearly cost us a deal we'd been working toward for two months. We had every feature they actually wanted to use - we just hadn't thought about the layer their security team cared about most." - Gijs van der Berg
 
-👉 Get going - production-ready in weeks, not months: https://launchstudio.eu/en/blog/ai-in-saas-products-the-feature-list-vs-the-foundation
+Which security question could stall your next big deal?
+
+https://launchstudio.eu/en/blog/ai-in-saas-products-the-feature-list-vs-the-foundation
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #EnterpriseReady

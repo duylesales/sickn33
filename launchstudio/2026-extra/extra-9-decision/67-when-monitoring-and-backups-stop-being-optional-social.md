@@ -1,21 +1,22 @@
-💾 "I have backups." Joris believed that for eight months - until a botched migration corrupted his invoices and the backup job turned out to have been silently failing for months. 😳
+"I set up backups once" vs proof they run. Ledgerly, before and after.
 
-"I'll add monitoring later" - later usually arrives as a support email describing a bug nobody knew existed: 🧠
+Joris Terpstra runs Ledgerly, a small-business invoicing tool built with Cursor and a self-managed Postgres database. Shortly after launch he configured what he believed were daily automated backups through his hosting provider. Eight months and around 200 paying customers later, a botched database migration corrupted part of his invoice records.
 
-❌ A background job error fails silently unless something explicitly captures it
-❌ "We have backups" and "we tested a restore" are different claims
-❌ An untested backup is one you believe exists, not one you know works
-❌ Noisy monitoring trains you to ignore it - same as having none
+BEFORE ➜ AFTER
 
-✅ The clearest threshold: the day real money or real user data starts flowing
-✅ Start with error monitoring - cheapest, fastest, catches what affects real users
-✅ Test a restore once, in an isolated environment, confirming data is intact
-✅ A minimum stack - monitoring, verified backups, one uptime check - runs under €50/month
+Daily backups "configured" ➜ A backup pipeline audited and fixed
+A credentials change that silently broke the backup connection months earlier ➜ Failures that trigger an alert
+No alert when the job failed ➜ A scheduled, alerting test-restore process
+Discovering the problem only when trying to restore last night's backup ➜ Proof the backups actually work
+Mid-incident, with corrupted invoices ➜ Most data recovered through transaction log replay and partial exports
+"I set it up once" ➜ "It's actually running"
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, Launch & Grow includes uptime monitoring and verified backups as standard. 🔔
+Not everything came back. A small number of recent invoice edits were permanently lost, a gap Joris now describes as the closest his business has come to ending, and entirely preventable. Incident recovery plus monitoring and backup pipeline rebuild: stabilised in 4 business days, full pipeline hardened in 9, €1,850.
 
-His result: most corrupted data was recovered via transaction log replay, the pipeline rebuilt with alerting - the closest his business came to ending. 🚀
+"I had backups. I just didn't have proof they worked, and it turned out they hadn't worked in months. I will never again treat 'I set it up once' as the same thing as 'it's actually running.'" - Joris Terpstra
 
-👉 Send us your prototype link and we'll tell you, for free, what monitoring gaps you have: https://launchstudio.eu/en/blog/when-monitoring-and-backups-stop-being-optional
+When did you last test-restore your backup?
+
+https://launchstudio.eu/en/blog/when-monitoring-and-backups-stop-being-optional
 
 #IndieHacker #SaaS #LaunchStudio #Manifera #ProductionReady #DataSecurity

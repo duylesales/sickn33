@@ -1,21 +1,22 @@
-🚨 "Is this the 48-hour window, or a new ticket?" Asked eleven days after launch - nobody had drawn the line clearly enough for him to answer it himself. 😳
+Repo access only vs an extended handover. Werkrooster, before and after.
 
-You keep building on this codebase once the engagement ends, so the boundary and handover matter more than you'd think: 🧠
+Tobias Reinders, a backend-leaning solo founder in Leiden, built Werkrooster mostly in Cursor, with an AI-generated Node.js backend: a shift-scheduling tool for small retail teams. After a two-week LaunchStudio hardening engagement covering auth and payment integration, he specifically asked for the extended handover package, planning to keep building the product himself.
 
-❌ "Here's your GitHub repo link" passed off as a complete handover package
-❌ An SSL certificate silently failing to auto-renew after an unflagged DNS change
-❌ No dependency inventory - discovered missing three months later, worst possible moment
-❌ AI-generated code with three names for one concept: `user_id`, `userId`, `uid`
+BEFORE ➜ AFTER
 
-✅ Define the bug-versus-new-work line before the engagement starts, tied to the scoping document
-✅ Insist on environment docs, architecture notes, access transfer, and dependency inventory
-✅ Build a maintenance calendar at handover: quarterly SSL checks, monthly audits, annual reviews
-✅ Ask directly: "if I open this in Cursor in six months, can it extend safely?"
+"I'll just keep the repo" ➜ Handover documentation with a maintenance checklist and a full dependency inventory
+An SSL renewal nobody would check ➜ A calendar check Tobias copied straight from the checklist
+His own DNS change silently breaking the automated renewal's verification ➜ Caught four months later, fixed in twenty minutes, three weeks before expiry
+A site that would have shown a security warning to live customers ➜ No downtime
+No list of what each package does ➜ Every dependency named, with its role
+Re-engaging someone for every audit ➜ A self-run security audit six months after launch, updating two packages with newly disclosed vulnerabilities, with his AI coding tools able to act on the documentation
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we hand over documentation built to feed back into Cursor or Lovable, not just a repo link. 🗂️
+Launch Ready package, auth and Mollie integration, extended handover documentation: live in 10 business days, €2,900.
 
-His result: a maintenance-calendar check caught a failed SSL renewal three weeks before it would have taken the site down. 🚀
+"The code was never the hard part for me. Knowing what would quietly break in month five if I didn't check - that's what the handover doc actually gave me." - Tobias Reinders
 
-👉 Describe what's still open on your build - a reply within one day: https://launchstudio.eu/en/blog/after-the-engagement-ends-who-fixes-what
+What in your app will quietly break in month five if nobody checks?
+
+https://launchstudio.eu/en/blog/after-the-engagement-ends-who-fixes-what
 
 #IndieHacker #TechnicalFounder #LaunchStudio #Manifera #AICoding #SaaS

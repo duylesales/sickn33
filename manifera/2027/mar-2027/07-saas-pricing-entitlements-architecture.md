@@ -15,7 +15,7 @@ target_persona: "CTO / Head of Product of a SaaS company"
   "description": "A technical and product guide to SaaS entitlements: why plan names in code break pricing agility, the entitlement model (features, limits, quotas, add-ons), the relationship with billing and feature flags, architecture of an entitlement service, enforcing limits, usage metering, trials and grandfathering, enterprise contracts and overrides, multi-tenant considerations, user experience of upgrades, testing, migration from hard-coded plans, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-06",
+  "datePublished": "2027-03-04",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/saas-pricing-entitlements-architecture"},
   "about": [{"@type": "Thing", "name": "SaaS entitlements"}, {"@type": "Thing", "name": "SaaS pricing"}],

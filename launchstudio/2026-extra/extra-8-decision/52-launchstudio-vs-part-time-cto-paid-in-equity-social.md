@@ -1,21 +1,26 @@
-🚨 A backend engineer offered to be her CTO for 8% equity - "general technical guidance, a few hours a week, as needed." She spent two weeks seriously considering it because she had zero cash budget. 😳
+An experienced backend engineer offered to become Noor Farouk's part-time CTO for eight percent equity. She almost said yes.
 
-Equity for a CTO title feels free the moment you're most anxious about cash. It almost never stays free. Here's the math founders skip: 🧠
+Noor, a founder in Woudenberg, built Coachdesk with Bolt while running her own coaching practice: a booking and client-management platform for independent life coaches. She met the engineer at a founder meetup. With no cash budget, the offer felt like the only path forward she could see, and she spent two weeks seriously considering it.
 
-❌ "No cash required" isn't the same as no cost - equity is a permanent, compounding claim on every future round
-❌ A part-time CTO's offer usually comes with a vague scope: "a few hours a week, as needed"
-❌ Availability shrinks after the first few exciting weeks, but the equity grant never shrinks back
-❌ Hands-on production work - auth, RLS, monitoring - priced in permanent equity is a mismatch that surfaces late
+Before signing anything, she asked one question: what exactly would the eight percent cover, in writing?
 
-✅ A fixed-price engagement buys a defined outcome, not a title or an ongoing stake in the company
-✅ Server-side authentication, row-level data isolation, and uptime monitoring - delivered, not promised
-✅ No lingering equity claim on the next funding round once the work is done
-✅ €2,400 (Launch Ready Package) - a total cost she could calculate in full before committing to anything
+The answer was vague. "General technical guidance, a few hours a week, as needed."
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every engagement is fixed-price - never equity - so founders keep full ownership. 🔍
+So she compared it with a fixed-price LaunchStudio quote for the specific work Coachdesk actually needed:
+- securing client data,
+- fixing authentication that only existed in the frontend,
+- setting up monitoring.
 
-Her result: Coachdesk shipped production-ready in 3 weeks with zero equity given away - and one real quote made the "free" offer look like the most expensive option on the table. 🚀
+The fixed price came to a fraction of what eight percent of Coachdesk would plausibly be worth, even at a modest future valuation.
 
-👉 See what a part-time CTO's equity would actually cost you: https://launchstudio.eu/en/blog/launchstudio-vs-part-time-cto-paid-in-equity
+Noor declined the equity offer and brought the same scope to LaunchStudio. Delivered: server-side authentication, row-level data isolation between coaches' client rosters, and basic uptime monitoring, at a price she could calculate in full before committing. Launch Ready Package, authentication and data isolation: live in 14 business days, €2,400. Zero equity given away.
+
+She now prices every equity-for-services offer against a written, fixed-cost alternative before agreeing to anything verbally.
+
+"He made it sound like the equity was free because I wasn't writing a check. It took one real quote to see it was actually the most expensive option on the table." - Noor Farouk
+
+What would the equity you're about to give away actually cost?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-part-time-cto-paid-in-equity
 
 #LaunchStudio #Manifera #StartupEquity #FractionalCTO #FixedPrice #VibeCoding #FounderTips

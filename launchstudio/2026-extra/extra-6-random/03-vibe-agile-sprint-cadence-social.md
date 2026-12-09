@@ -1,20 +1,27 @@
-🔥 Anne Dekker built "SprintBoard" using Cursor and reviewed every AI-assisted diff the way she'd been trained to review human code: line by line, sign off before merging. It worked for sprint one, when Cursor's output was still modest. 😳
+CASE FILE: Burnout by sprint three
 
-Then the volume caught up with her, and something had to give. 🧠
+SUBJECT: SprintBoard, an internal team productivity tool built with Cursor by Anne Dekker, a founder in Zwolle.
 
-❌ By sprint three, Cursor's agent mode was generating far more code per session than she'd planned around
-❌ Her review backlog started outpacing her available hours, so she started working nights just to keep up
-❌ The volume simply exceeded what any single person could vet at that pace
-❌ Quality checks slipped exactly where slipping mattered most - authentication and permission logic
+METHOD: Standard two-week sprints. Every AI-assisted change reviewed the way she was trained to review human-written code at her previous job: read every diff, understand every change, sign off line by line before merging.
 
-✅ Introduce smaller, triggered review checkpoints tied to what the AI actually generated
-✅ Prioritize security- and data-sensitive changes for manual review while low-risk UI moves faster
-✅ Clear the unreviewed backlog that piled up during the crunch before it compounds further
+EVIDENCE:
+- Sprint one worked, more or less, while Cursor's output was still modest.
+- By sprint three, Cursor's agent mode was generating far more code per session than she'd planned for.
+- Her review backlog outpaced her available hours. She kept the same cadence and worked nights to keep up.
+- The volume exceeded what one person could realistically vet. She burned out.
+- Quality checks slipped exactly where it mattered most: authentication and permission logic.
 
-At **LaunchStudio**, Manifera brings 120+ engineers and 160+ delivered projects worth of process discipline to exactly this problem - including a team in Ho Chi Minh City that works directly in founders' codebases. 🛡️
+REMEDY (LaunchStudio, review process restructuring and backlog audit, 5 business days, €850):
+- Smaller, triggered review checkpoints tied to what Cursor actually generated.
+- Security- and data-sensitive changes prioritised for manual review; lower-risk UI changes allowed to move faster.
+- The backlog of unreviewed code from the crunch cleared.
 
-Her result: Anne now reviews AI-generated changes in the cycle they're created rather than in a two-week pileup, and the review load has dropped to something one person can sustainably carry. 🚀
+VERDICT: Anne now reviews AI-generated changes in the cycle they're created, at a load one person can sustain.
 
-👉 Sprint cadence not keeping up with your AI output? See what a proper review structure would cost: https://launchstudio.eu/en/blog/vibe-agile-sprint-cadence
+STATEMENT: "I was running someone else's sprint length for a completely different production rate. Once that clicked, everything else made sense." - Anne Dekker
+
+Is your review process sized for how fast your AI tool actually produces code?
+
+https://launchstudio.eu/en/blog/vibe-agile-sprint-cadence
 
 #AINativeFounder #LaunchStudio #Manifera #AgileForAI #CodeReview

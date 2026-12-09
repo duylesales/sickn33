@@ -1,35 +1,34 @@
-Submission #1: ❌ Rejected
-Submission #2: ❌ Rejected
-Submission #3: ✅ Approved
+🛍️ Bundelbaas, in numbers
 
-Here's what changed between them. 🛍️
+10 merchants installed it first as a custom app. Lisa Brouwer, who ran a Shopify store for sustainable baby products in Haarlem, built it with Cursor to sell bundles with automatic stock deduction per component. She started from a tutorial, not the official template.
 
-Lisa Brouwer ran a Shopify store for sustainable baby products in Haarlem and wanted a better way to sell bundles, with stock deducted automatically for each component. She built Bundelbaas with Cursor, starting from a tutorial instead of the official template. Ten merchants she knew installed it as a custom app.
+1st App Store submission: rejected. Charges ran through Stripe instead of the Billing API.
 
-SUBMISSION #1
-Rejected: charges ran through Stripe instead of Shopify's Billing API.
+2nd submission: rejected. Compliance webhooks returned success without doing anything, and the install flow showed a blank page for several seconds.
 
-SUBMISSION #2
-Rejected: the compliance webhooks returned success without doing anything, and the install flow showed a blank page for several seconds.
+9 access scopes requested. 4 actually used.
 
-WHAT THE CODE REVIEW ADDED
-• Webhook verification had been removed after it kept failing
-• The app requested nine access scopes but used four
-• Merchants' access tokens were stored unencrypted
-• Stock updates sometimes ran twice when Shopify retried a webhook
+0 webhook verification. It had been removed after it kept failing.
 
-BEFORE SUBMISSION #3 (LaunchStudio, 14 business days, €4,700)
-→ Moved onto Shopify's official template, bundle logic carried across, session token handling instead of custom OAuth
-→ Webhook verification restored on the raw body, duplicates skipped by webhook ID, heavy work in a background queue
+2 stock updates for one change, whenever Shopify retried a webhook.
+
+And merchants' access tokens stored unencrypted.
+
+What LaunchStudio changed:
+→ 1 move to Shopify's official template, bundle logic carried across, session token handling instead of custom OAuth
+→ Webhook verification restored with the raw body, duplicates skipped by webhook ID, heavy work in a background queue
 → Compliance webhooks that really export and delete data
-→ Scopes cut to four, tokens encrypted at rest
-→ Billing API with three plans and a usage charge for large catalogues
+→ 4 scopes, tokens encrypted at rest
+→ 3 plans on the Billing API, plus a usage charge for large catalogues
 → EU hosting, monitoring and a staging app
 
-SUBMISSION #3
-Approved, 14 business days after the first call. Within four months: around 230 installs, and no more duplicate stock deductions.
+3rd submission: approved, 14 business days after the first call. €4,700.
+
+4 months later: around 230 installs. Duplicate stock deductions: gone.
 
 "Cursor helped me build the features merchants wanted. LaunchStudio made it the kind of app Shopify was willing to list." - Lisa Brouwer
+
+Building a Shopify app with AI tools?
 
 https://launchstudio.eu/en/blog/building-a-shopify-app-with-ai-tools-review-billing-and-launch
 

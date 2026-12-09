@@ -1,20 +1,21 @@
-🚨 A stranger emailed support asking why she kept getting order confirmations for a subscription she never signed up for. Someone else had registered using her email by typo - and the app never verified it belonged to the person who entered it. 📧
+CrateCurate: a weekend-built signup flow, stage by stage.
 
-You can code with AI all weekend and have a working signup flow by Sunday night. Skipping email verification doesn't break anything visible - that's exactly the problem. 🧠
+STAGE ONE: The weekend
+Sander Hoekstra, a former retail buyer in Zwolle, built CrateCurate with Lovable over a single intensive weekend: an AI-assisted subscription box curation tool. He built the whole signup flow in an afternoon. Within two weeks it launched to an initial group of interested subscribers.
 
-❌ Verification's absence produces no error message and no broken screen - easy to defer indefinitely once the exciting parts work
-❌ Without it, anyone can create an account using an email they don't own, including someone else's real address
-❌ Password reset flows that trust that same unverified email as proof of ownership turn this into a genuine takeover vector
-❌ Testing your own signup with your own real email never generates this failure mode at all
+STAGE TWO: The confused stranger
+A woman contacted support asking why she was getting order confirmation emails for a subscription she'd never signed up for. Someone else had registered with her email address by typo.
 
-✅ Add a confirmation step - a link or code sent to the provided email - with account capabilities restricted until it completes
-✅ Enforce that requirement consistently across every path that grants access, not just the primary signup form
-✅ Even Supabase Auth or Firebase Auth need this explicitly turned on - it isn't active by default
+STAGE THREE: The gap
+LaunchStudio's review confirmed that signup granted full account access immediately. No verification step anywhere in the flow. CrateCurate had never checked that an email address belonged to the person who entered it.
 
-At **LaunchStudio**, this verification flow is part of our standard authentication review. Backed by Manifera's 11+ years implementing Auth0, Supabase Auth, and Firebase Auth-based systems. 🛡️
+STAGE FOUR: The fix
+A mandatory email verification step before any account gains full access, plus an audit of the password reset flow so it also depends on that verified status. That closed both the immediate confusion and the underlying takeover risk. Email verification and account security audit: 6 business days, €1,700.
 
-His result: mandatory email verification before full access, closing both the confusion and the underlying takeover risk. 🚀
+"I built the whole signup flow in an afternoon and it felt complete because nothing about it looked unfinished. It took a genuinely confused stranger emailing us to realize what was actually missing." - Sander Hoekstra
 
-👉 Tell us what you built - you'll hear back within a business day: https://launchstudio.eu/en/blog/you-can-code-with-ai-all-weekend-shipping-takes-longer
+Does your signup confirm that an email address actually belongs to the person typing it?
+
+https://launchstudio.eu/en/blog/you-can-code-with-ai-all-weekend-shipping-takes-longer
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #VibeCoding

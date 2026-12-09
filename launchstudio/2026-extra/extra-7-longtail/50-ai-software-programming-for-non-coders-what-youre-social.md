@@ -1,20 +1,25 @@
-🚨 Aoife Byrne, a non-technical ops lead in Dublin, built "TaskFlow," an internal workflow tool for her 10-person team, using Bolt. It worked perfectly in her own testing. The moment her whole team used it together, two people editing the same task at once would silently overwrite each other's changes - no warning, no conflict message. 😳
+Myths about building your own internal tool without code.
 
-80% of AI-built projects never reach production - and it's rarely about the idea. 🧠
+Aoife Byrne, a non-technical operations lead in Dublin, built TaskFlow with Bolt over several weeks of evenings and weekends: an internal workflow tool for her ten-person team. She had never written code. Through careful, iterative prompting, she got it managing task assignments, deadlines and approvals convincingly well.
 
-❌ Solo testing is sequential; it never triggers what happens with two people at once
-❌ Simultaneous edits silently overwrote each other with zero warning
-❌ Aoife had no way to have caught this alone, no matter how thoroughly she tested
-❌ The gap only surfaced once her real team used the tool together
+MYTH: If you use your tool constantly, you know your tool.
+FACT: Aoife always used it alone. Once the whole team used it at the same time, a new pattern appeared.
 
-✅ Add proper conflict detection so simultaneous edits trigger a warning, not a silent overwrite
-✅ Learn the vocabulary of the gap - what a race condition actually is - to prompt more precisely next time
-✅ Pair your product instincts with a systems-level review before the stakes rise
+MYTH: When two people edit the same thing, the app sorts it out.
+FACT: When two team members changed the same task's status at nearly the same moment, one person's change sometimes silently overwrote the other's. No warning, no conflict message.
 
-At **LaunchStudio**, we specialize in exactly this middle path - no need to learn to code or hire a technical co-founder, just Manifera's 120+ engineers reviewing what you built. 🛡️
+MYTH: Careful testing catches everything.
+FACT: Nothing in a single-user testing process can surface a concurrency issue that only appears with several simultaneous editors.
 
-Her result: TaskFlow now catches conflicting edits instead of silently losing someone's work. 🚀
+MYTH: Non-coders can't prompt for technical requirements.
+FACT: LaunchStudio's engineers added proper conflict detection, so simultaneous edits now trigger a warning instead of a silent overwrite. Then they explained in plain language what a race condition is, so Aoife can specify requirements like this more precisely in future prompts.
 
-👉 Only ever tested your AI-built tool alone? Here's what your team using it together exposes: https://launchstudio.eu/en/blog/ai-software-programming-for-non-coders-what-youre
+6 business days. €1,300.
+
+"I thought I understood my own tool because I'd used it constantly while building it. It took my actual team using it together to find the exact thing I could never have found alone." - Aoife Byrne
+
+Has your team ever used your tool at the same moment?
+
+https://launchstudio.eu/en/blog/ai-software-programming-for-non-coders-what-youre
 
 #AINativeFounder #LaunchStudio #Manifera #RaceCondition #NonTechnicalFounder

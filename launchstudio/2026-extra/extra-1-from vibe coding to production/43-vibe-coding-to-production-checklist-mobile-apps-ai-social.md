@@ -1,21 +1,22 @@
-🚨 App Store rejected her app for inadequate data protection. Turned out patient progress photos were cached on-device in plain, unencrypted storage. Her own testing never once checked HOW data was stored. 📱
+An App Store rejection that was really a security finding (dramatized, real facts)
 
-Mobile apps inherit every general production gap - plus a whole extra layer web apps never face. 🧠
+MELISSA: Apple rejected HerstelApp. They flagged inadequate data protection disclosure for the photo data.
+ENGINEER: What does the app store?
+MELISSA: Patients track home rehabilitation exercises and log progress photos. The photos are cached on the device for offline access.
+ENGINEER: Cached how?
+MELISSA: My testing confirmed they save and load correctly every time.
+ENGINEER: That's whether they work. Let's look at how they're stored.
+MELISSA: And?
+ENGINEER: Plain, unencrypted local storage. It functions, but if a patient's phone is lost, stolen or used by someone else, those photos are exposed.
+MELISSA: So the rejection wasn't just paperwork.
+ENGINEER: It surfaced a genuine gap. We fix both: device-level encryption for cached patient data, and a disclosure that accurately describes the corrected storage.
 
-❌ App store review isn't a guideline, it's a gate - and it specifically checks data handling, auth, permissions
-❌ Locally cached data for offline access can sit unencrypted, readable by anyone with the unlocked phone
-❌ AI-generated mobile code assumes connectivity - offline behavior is a genuinely different error category
-❌ A secret embedded in a compiled binary is extractable by anyone who decompiles it - worse than a git leak
+Melissa Kortekaas, a former physical therapist in Nieuw-Vennep, built HerstelApp as a React Native app generated with Cursor. After LaunchStudio's mobile-specific hardening (data encryption and review compliance, live in 10 business days, €2,600), HerstelApp passed App Store review on resubmission. The patient photos are now actually protected on-device, not just superficially compliant.
 
-✅ Use the device's secure storage APIs, not plain local storage, for anything sensitive
-✅ Test with airplane mode ON - deliberately, systematically, across every major flow
-✅ Keep sensitive keys server-side entirely - obfuscation raises the bar but doesn't remove the risk
-✅ Test on real device/OS fragmentation, not just your own dev device or simulator
+"My testing confirmed the photos saved and loaded correctly every time. It never occurred to me to check how they were actually stored on the device itself - Apple's review was, honestly, the first time anyone looked at that specific question, and it turned out the answer wasn't good enough." - Melissa Kortekaas
 
-At **LaunchStudio**, we harden AI-generated mobile apps against exactly these platform-specific gaps. Backed by Manifera's React Native and Flutter production experience. 🛡️
+Do you know how your mobile app stores sensitive data on the device?
 
-Her result: passed App Store review on resubmission - and patient photos genuinely protected, not just superficially compliant. 🚀
-
-👉 Get your mobile app tested against real device conditions: https://launchstudio.eu/en/blog/vibe-coding-to-production-checklist-mobile-apps-ai
+https://launchstudio.eu/en/blog/vibe-coding-to-production-checklist-mobile-apps-ai
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #MobileApp

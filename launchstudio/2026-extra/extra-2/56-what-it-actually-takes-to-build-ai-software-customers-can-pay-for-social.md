@@ -1,20 +1,26 @@
-🚨 A relatively minor scripting bug in a newer feature turned out to be more serious than it first looked - specifically because session and saved-address details sat in the browser's local storage rather than a properly protected cookie. The otherwise-limited bug could directly read and potentially exfiltrate that data. 📦
+Where does your web app keep sensitive data in the browser? Tick what's true:
 
-"The original bug itself was honestly pretty minor on its own." It was specifically how they'd chosen to store data that turned a minor bug into something with real teeth. 🧠
+☐ Session details are stored in the browser's local storage
+☐ Users' saved addresses are stored there too
+☐ You've never asked how a small scripting bug could reach that data
+☐ You judge each vulnerability on its own, not by what it could touch
+☐ You plan to keep adding features as you grow
 
-❌ Storing a payment token reference, saved address, or session details in local storage is fast and convenient - and works correctly regardless
-❌ Data in local storage is directly readable by ANY JavaScript on the page, including malicious script injected through a completely unrelated vulnerability
-❌ A properly flagged cookie resists exactly this kind of access - local storage generally cannot, removing a layer of protection entirely
-❌ On its own, storing non-payment data in local storage causes no obvious problem - the risk only becomes concrete combined with a separate scripting vulnerability
+How many did you tick? Renske Bosman ticked all five.
 
-✅ Identify which pieces of data genuinely need to be stored client-side at all
-✅ For anything sensitive, migrate to a properly configured, protected cookie or a server-side session reference instead
-✅ As a product scales and adds features, more surface area exists for an unrelated vulnerability to eventually appear - reducing exposure now is a real precaution
+Renske, a former dry-cleaning shop manager in Sittard, built WasService with Bolt: an AI-assisted laundry and dry-cleaning pickup booking SaaS that grew from a single local pilot to a multi-city customer base. A relatively minor scripting vulnerability turned up in a newer feature, and it was more serious than first assessed.
 
-At **LaunchStudio**, we perform exactly this kind of client-side data storage review. Backed by Manifera's 11+ years with secure frontend architecture across production SaaS products. 🛡️
+LaunchStudio's review, prompted by that discovery, explained why. WasService stored session and saved-address details in local storage instead of a properly protected cookie, so the otherwise-limited bug could read, and potentially exfiltrate, that data.
 
-Her result: the initial vulnerability fixed, sensitive client-side data migrated to protected cookie-based storage - future risk reduced. 🚀
+What was done, in 7 business days for €2,200:
+✔ The initial scripting vulnerability fixed
+✔ Sensitive client-side data migrated to properly protected cookie-based storage
+✔ Less potential impact from any future, currently unknown scripting vulnerability
 
-👉 Ready to launch? Weeks, not months, from prototype to production: https://launchstudio.eu/en/blog/what-it-actually-takes-to-build-ai-software-customers-can-pay-for
+"The original bug itself was honestly pretty minor on its own. It was specifically how we'd chosen to store data that turned a minor bug into something with real teeth, and I never would have connected those two things without this review." - Renske Bosman
+
+What could a small bug in your app read from the browser?
+
+https://launchstudio.eu/en/blog/what-it-actually-takes-to-build-ai-software-customers-can-pay-for
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #WebSecurity

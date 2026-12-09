@@ -1,21 +1,22 @@
-🚨 "Whose name is the domain actually registered under?" "...I'm not sure." Ruben's domain was eleven days from renewal, and nobody on his team had the login. 😳
+A domain nobody could log into vs a domain the founder owns. Toolwissel, before and after.
 
-Founders sort account ownership by how technical it feels - instead of by what happens if it disappears tomorrow. 🧠
+Ruben Verhoeven's team ran Toolwissel, a tool-sharing platform for small construction firms, on a domain a freelancer had registered two years earlier. The freelancer had since gone quiet. It surfaced during a pre-engagement ownership check.
 
-❌ A domain registered two years earlier by a freelancer who'd since gone quiet
-❌ A recovery email pointing at an address that no longer existed
-❌ Letting a co-founder or early hire become the sole admin on Stripe or Workspace "for convenience"
-❌ Assuming "we'll transfer it to you at the end" is a plan, when it depends on someone remembering under pressure
+BEFORE ➜ AFTER
 
-✅ Keep your domain, business email/Workspace, payment processor, code org and hosting account always in your own name
-✅ Delegate day-to-day repo access, staging config and monitoring tools freely - those are working tools, not assets
-✅ Check the recovery email and phone on every critical account, not just who's logged in today
-✅ Run a five-minute audit this week: open each account and confirm the billing contact is unambiguously "me"
+Nobody on the team had the registrar login ➜ Ruben as the verified owner
+The recovery email pointed to an address that no longer existed ➜ Access regained through the registrar's account-recovery process, using old invoices and a notarised ownership statement
+Renewal eleven days away ➜ Resolved five days before the deadline, after two days of work
+Domain under a freelancer's account ➜ Re-registered under Toolwissel's own business account
+Hardening about to start with the domain exposed ➜ Domain flagged by the LaunchStudio engineer as priority zero, ahead of any code work
+A lapsed domain that would have taken the whole product offline, however secure the backend ➜ The hardening engagement starting on schedule once it was fixed
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we walk every new client through exactly this ownership audit before work begins. 🔑
+Ruben has since said the domain scare was more stressful than anything in the technical work that followed. Launch Ready Package plus domain-ownership remediation: live in 11 business days after the domain issue was resolved, €2,600.
 
-His result: the domain was re-registered under Toolwissel's own business account with Ruben as the verified owner, and the hardening engagement started on schedule five days before the renewal deadline. 🚀
+"I'd been worried about security bugs the whole time. It turned out the thing that could have actually killed the business was a domain login nobody had, sitting there quietly for two years." - Ruben Verhoeven
 
-👉 Run the five-minute ownership audit on your own accounts: https://launchstudio.eu/en/blog/what-to-keep-control-of-and-what-to-hand-over
+Can you log into your domain registrar right now?
+
+https://launchstudio.eu/en/blog/what-to-keep-control-of-and-what-to-hand-over
 
 #FounderLife #StartupTips #SaaS #DataSecurity #LaunchStudio #Manifera

@@ -1,21 +1,27 @@
-🚨 Jasmijn Verstraete opened her feature-request spreadsheet every Monday with a sigh - 211 rows, nine months old, zero clear link to anything her team had actually built. 😳
+Collecting customer feedback? Tick what's true:
 
-Collecting every idea feels responsible. Here's why it usually just produces a graveyard: 🧠
+☐ Every request goes into one long spreadsheet
+☐ It's been running for months
+☐ There's no clear link between the list and what gets built
+☐ Features get picked by whichever request you reread most recently
+☐ The most important problem might be buried somewhere in the rows
 
-❌ A 211-row spreadsheet doesn't tell you what to build next any more clearly than having no spreadsheet at all
-❌ Public voting boards reward whichever request is easiest to click in ten seconds, not whichever moves a real metric
-❌ A quarterly NPS score with no follow-up question can't tell "I love it but the price bothers me" from indifference
-❌ Silence isn't satisfaction - most unhappy customers just stop logging in instead of complaining
+How many did you tick? Jasmijn Verstraete ticked all five. She runs Huisly, a Lovable-built platform helping small property managers handle tenant communication. Her feedback spreadsheet had 211 rows and nine months of history.
 
-✅ Cut down to three owned channels: a targeted in-app prompt, a small invited customer group, a mandatory cancellation survey
-✅ Ask "what almost stopped you finishing that?" right after a meaningful action, not a generic "how's it going?"
-✅ Run one fixed 30-minute weekly review: act on it, park it with a reason, or discard it
-✅ Close the loop publicly - tell the customer who asked in March that it shipped last week
+She retired it entirely and replaced it with three small channels:
+✔ A one-question in-app prompt after a tenant message was sent
+✔ A twelve-person WhatsApp group of her most active property managers
+✔ A mandatory one-question cancellation survey
+✔ A weekly 30-minute review
 
-At **LaunchStudio**, backed by Manifera's 11+ years of engineering experience, we build the in-app prompts and cancellation survey that turn scattered feedback into a working weekly habit. 💬
+The first month surfaced something the spreadsheet had buried among 211 rows for months: tenants routinely couldn't tell whether a message had actually sent. Three of the twelve WhatsApp group members mentioned it unprompted in the same week.
 
-Her result: three of twelve WhatsApp group members independently flagged the same delivery-confirmation gap within one week, a two-day fix cut repeat-message complaints roughly in half - delivered in 5 business days. 🚀
+A two-day fix adding a clear "delivered" confirmation cut repeat-message complaints by roughly half. The weekly 30-minute review became the only prioritisation meeting her small team needed. Feedback loop redesign and in-app prompt build: delivered in 5 business days.
 
-👉 Turn your feedback pile into three weekly decisions: https://launchstudio.eu/en/blog/building-a-customer-feedback-loop-that-isnt-just-noise
+"I thought I was being thorough by writing everything down. I was actually just avoiding the harder job of deciding what mattered. Three small channels and thirty minutes a week does more than nine months of that spreadsheet ever did." - Jasmijn Verstraete
+
+What's buried in your feedback spreadsheet right now?
+
+https://launchstudio.eu/en/blog/building-a-customer-feedback-loop-that-isnt-just-noise
 
 #CustomerFeedback #ProductManagement #FounderLife #SaaSFeedback #LaunchStudio #Manifera

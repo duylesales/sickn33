@@ -15,7 +15,7 @@ target_persona: "CEO / CTO of a marketplace venture"
   "description": "A practical guide to building B2B marketplace platforms: marketplace models, the core domain (sellers, catalogues, offers, orders, fulfilment), seller onboarding and verification, catalogue and product data, search and matching, payments and split settlements with platform payment solutions, invoicing and VAT, regulatory obligations such as the Digital Services Act and DAC7, trust and quality, integrations with sellers' systems, architecture, build versus platform software, a worked example and launch strategy.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-04",
+  "datePublished": "2027-03-02",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/b2b-marketplace-platform-development"},
   "about": [{"@type": "Thing", "name": "Online marketplace"}, {"@type": "Thing", "name": "B2B e-commerce"}],

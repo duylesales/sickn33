@@ -1,34 +1,33 @@
-Two kinds of logs. Which one does your app write? 🪵
+🔍 CASE FILE: The class cards that never arrived
 
-THE OLD KIND (illustrative)
-console.log(request)
-console.log(member)
-→ full names, emails, phone numbers
-→ no request ID
-→ no line saying whether processing succeeded
+THE REPORT
+A dance and yoga studio owner noticed several members had paid for ten-class cards, yet their accounts showed zero classes.
 
-THE NEW KIND (illustrative)
-webhook.received · request_id · payment_id
-webhook.verified
-webhook.processed · result · duration_ms
-→ internal IDs only
-→ every step visible
+THE PLATFORM
+Leskaart, by Joris Peters in Arnhem. Built with Bolt and Supabase. Studios sell class cards and subscriptions through Mollie.
 
-Joris Peters built Leskaart with Bolt and Supabase: bookings and subscriptions for Dutch dance and yoga studios, where members buy class cards through Mollie. One studio owner noticed that several members had paid for ten-class cards, but their accounts still showed zero classes.
+THE LOGS
+The Mollie webhook edge function used console.log to print the entire request and the full member object: names, emails, phone numbers. Full of personal data, yet no clear record of whether processing succeeded. No request IDs. Errors returned a 200 response even when the database update failed. Retention: the platform default.
 
-With the old logs, finding out why took two days. Error handling returned 200 even when the database update failed, so Mollie never retried. Retention was the platform default. In the end: a schema change had broken card crediting eleven days earlier, affecting 63 payments across five studios.
+THE RECONSTRUCTION
+Two days of digging. A schema change had broken card crediting eleven days earlier. 63 payments across five studios affected.
 
-What LaunchStudio changed (7 business days, €2,400):
-✓ A structured logger recording receipt, verification, result and duration, with internal IDs only
-✓ A request ID for every request, returned in error messages
-✓ An error status when processing fails, so Mollie retries, plus a structured error that triggers an alert
-✓ A table tracking each payment's processing state, and 30-day log retention
-✓ A daily job comparing Mollie payments with credited cards, alerting on mismatches
-✓ The 63 payments credited and members notified
+THE REMEDY (LaunchStudio, 7 business days, €2,400)
+• A structured logger recording receipt, verification, result and duration, internal IDs only
+• A request ID for every request, returned in error messages
+• An error status when processing fails, so Mollie retries, plus a structured error that triggers an alert
+• A table recording each payment's processing state
+• 30-day retention for application logs
+• A daily job comparing Mollie payments with credited cards, alerting on mismatches
+• All 63 payments credited, members notified
 
-Two months later, a provider timeout caused a handful of webhook failures. The alert fired within minutes, Mollie retried successfully, and reconciliation confirmed nothing was missing. Joris had the full story from the logs in under five minutes.
+THE FOLLOW-UP
+Two months later, a provider timeout caused a handful of webhook failures. The alert fired within minutes, Mollie retried successfully and reconciliation confirmed nothing was missing. Joris had the full story in under five minutes.
 
+STATEMENT
 "My old logs were full of my customers' phone numbers and told me nothing. Now they tell me exactly what happened, and nothing about anyone's personal life." - Joris Peters
+
+What do your webhook logs say right now?
 
 https://launchstudio.eu/en/blog/structured-logging-for-small-saas
 

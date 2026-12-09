@@ -1,20 +1,19 @@
-🚨 A security researcher uploaded a file disguised with a legitimate-looking document extension but containing different, executable content. The platform accepted and processed it without any verification of the actual file content. She was completely upfront and responsible about it - it could just as easily have been someone with worse intentions. 📄
+A security researcher uploaded a "contract template" to ContractKlaar. It wasn't a document at all.
 
-This category of vulnerability - accepting a file based on its name rather than what it actually contains - stays completely invisible until a specifically crafted file finally tests it. 🧠
+The file had a legitimate-looking document extension. Inside was different, executable content. ContractKlaar accepted it and processed it, without checking what the file actually contained.
 
-❌ Checking a file "is a document" by looking only at its filename extension trusts a label the uploader fully controls
-❌ Nothing stops malicious content from simply being renamed to carry a document-like extension, passing the check entirely
-❌ A disguised file can potentially be executed or served to other users in a way that exploits their device or browser
-❌ Testing with genuine, legitimate documents confirms the feature works - it reveals nothing about a file whose content doesn't match its claimed type
+The researcher was testing several small business tools as part of independent, responsible research, and was completely upfront about what they'd found.
 
-✅ Verify an uploaded file's actual content against its claimed type, not merely its filename extension
-✅ Reject anything that doesn't genuinely match what it claims to be
-✅ Responsible disclosure by researchers happens but isn't guaranteed - a proactive review doesn't depend on someone else's goodwill
+ContractKlaar was built with Lovable by Floor Aerts, a former paralegal in Woerden. It's an AI-assisted legal document generation tool: small business owners upload existing contract templates and customise them with the platform's AI-assisted editing.
 
-At **LaunchStudio**, we implement exactly this kind of content-verification check as part of our file-handling security review. Backed by Manifera's 11+ years securing file upload and processing features across production systems. 🛡️
+LaunchStudio's review confirmed the gap. The upload feature checked only the filename's extension. Nothing verified that the file's actual content matched a genuine, expected document format.
 
-Her result: proper content-type verification implemented on every upload, closing the gap before it could be exploited by anyone less benign. 🚀
+The fix: proper content-type verification on every uploaded file, rejecting anything whose actual content doesn't match its claimed type. It was closed before anyone with less benign intentions could exploit it. File content verification implementation: 8 business days, €2,400.
 
-👉 Get a free look at your prototype - just send the link: https://launchstudio.eu/en/blog/the-ai-vulnerabilities-nobody-checks-until-something-breaks
+"The researcher was completely upfront and responsible about it, which I'm genuinely grateful for. It could just as easily have been someone testing the exact same thing without any intention of telling us." - Floor Aerts
+
+Does your upload feature check what a file is, or only what it's called?
+
+https://launchstudio.eu/en/blog/the-ai-vulnerabilities-nobody-checks-until-something-breaks
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #WebSecurity

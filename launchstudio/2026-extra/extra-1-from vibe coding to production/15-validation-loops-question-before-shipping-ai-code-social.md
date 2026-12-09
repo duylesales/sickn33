@@ -1,21 +1,21 @@
-🚨 He couldn't answer the question when a mentor asked directly. "It worked when I tried it" was ALL he had. Turns out that was true for exactly 1 of 3 scanner brands he needed to support. 📊
+"What proves it's safe to ship, beyond you trying it?" VoorraadOgen, before and after.
 
-"Can AI write good code?" is already answered - yes. The real question is narrower and matters more: 🧠
+Stef Bakker, a former warehouse operations manager in Zwolle, built VoorraadOgen with Lovable: an AI tool that flags inventory discrepancies for small warehouse operators from uploaded scanner data. After weeks of hands-on use with his own sample data, he planned to launch within days. Then a mentor asked him the validation-loop question, and he couldn't answer it beyond his own manual testing.
 
-❌ "It worked when I tried it" is confirmation, NOT validation
-❌ It only checks inputs and conditions YOU happened to think of
-❌ A validation loop that's never run means "nothing yet" is your honest answer
-❌ This applies identically whether you used Lovable, Bolt, Cursor, or v0
+BEFORE ➜ AFTER
 
-✅ The real question: what validation loop proves this specific code is safe to ship?
-✅ Reviewed by someone other than the tool that generated it or you confirming it matches?
-✅ Tested against conditions you DIDN'T anticipate, deliberately and adversarially?
-✅ It's a LOOP - new changes need the same validation applied again, not once
+All testing done with one data format, from his own former warehouse job ➜ Tested against all three major scanner brands he planned to support
+Two of the three brands produced silently incorrect discrepancy flags ➜ Parsing logic fixed for all three scanner formats
+Unsupported formats failed silently ➜ Format validation with clear error messages
+Unreliable for roughly two-thirds of the intended market on day one ➜ Fixed before launch
+A launch date based on "it worked when I tried it" ➜ A launch date based on an honest answer
 
-At **LaunchStudio**, we're the validation loop your prototype is missing - reviewing, testing adversarially, verifying what "it worked when I tried it" never confirmed. Backed by Manifera across 160+ projects. 🛡️
+8 business days. €1,800, under the Launch Ready Package.
 
-His result: found that 2 of 3 scanner formats silently produced wrong data - fixed before a single confused customer hit it. 🚀
+"I couldn't actually answer the question when I was asked directly. 'It worked when I tried it' was all I had, and it turned out that was true for exactly one of three scanner brands I was planning to support. I'm glad I found that out before launch instead of from a confused customer." - Stef Bakker
 
-👉 Get an actual validation loop applied to your prototype: https://launchstudio.eu/en/blog/validation-loops-question-before-shipping-ai-code
+What proves your app is safe to ship, beyond you trying it?
+
+https://launchstudio.eu/en/blog/validation-loops-question-before-shipping-ai-code
 
 #AINativeFounder #LaunchStudio #Manifera #ValidationLoop #VibeCoding

@@ -1,21 +1,22 @@
-🚨 Six calls, three partners. Every referee said the same: responsive, professional, on time. She signed with the founder she liked most, then learned the pitching engineers had rotated onto a bigger account. 😳
+A happy-client reference vs a went-wrong reference. Choosing a dev partner, before and after.
 
-A standard reference call is theatre: the vendor picks the referee, and "were you happy?" has one acceptable answer: 🧠
+Joris Kamphuis, founder of Veldwerk Suite, a 340-customer field-service SaaS in Almere, was choosing between two partners to take over payment infrastructure and multi-tenant data isolation on a product his team originally shipped from a Bolt prototype. After normalising, both polished proposals were within €1,400 of each other.
 
-❌ Asking for "two references" gets the two happiest clients on file
-❌ "Were you satisfied?" produces a feeling, not an actionable fact
-❌ Nobody asks whether the team that pitched is the team that delivered
-❌ A glowing reference gets treated as proof of quality it can't show
+BEFORE ➜ AFTER
 
-✅ Ask for a client from a failed project, and one from 18+ months ago
-✅ Find one reference yourself via LinkedIn - they owe the vendor nothing
-✅ Ask about events, not feelings: "walk me through your riskiest week"
-✅ Ask the 18-month reference how fast a new developer could pick up the codebase
+Two proposals that looked equally good ➜ One request: a reference from a project that went wrong
+Partner one sent another happy recent client ➜ Not hired
+Partner two connected him with a founder whose migration ran three weeks long ➜ An honest account of a hard project
+"Who actually did the work?" ➜ The lead engineer was swapped at week two, flagged in advance, with the second engineer kept on through handover eleven months later
+"How easy was it to hand over?" ➜ A new developer picked up the codebase in a day and a half, using the written architecture note
+A generic agreement ➜ A named-engineer clause, written from what the reference said
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we'll give you the hard reference and name your engineers upfront. 📞
+Joris hired the second partner and shipped tenant isolation and Stripe subscription billing in fourteen working days, with the same two engineers throughout.
 
-His result: he hired the partner whose reference revealed a transparent engineer swap, added a named-engineer clause, and shipped billing and isolation in 14 days, same team. 🚀
+"The reference who told me about the engineer swap is the reason I hired them. The one who sent me another happy client is the reason I didn't hire the other." - Joris Kamphuis
 
-👉 Book a 15-minute call and ask for the awkward reference: https://launchstudio.eu/en/blog/reference-checks-that-tell-you-something-real
+Have you asked your next partner for a reference from a project that went wrong?
+
+https://launchstudio.eu/en/blog/reference-checks-that-tell-you-something-real
 
 #SaaS #StartupGrowth #LaunchStudio #Manifera #DueDiligence #AgencyLife

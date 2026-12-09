@@ -15,7 +15,7 @@ target_persona: "Security Officer / Platform Engineer"
   "description": "A practical guide to container and Kubernetes security for business applications: the layered threat model, secure base images and minimal containers, image scanning and signing, Pod Security Standards, least-privilege service accounts and RBAC, network policies, secrets handling, admission control and policy as code, runtime detection, cluster and node hardening, managed Kubernetes responsibilities, supply chain integration, monitoring and incident response, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-13",
+  "datePublished": "2027-03-08",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/container-security-kubernetes"},
   "about": [{"@type": "Thing", "name": "Container security"}, {"@type": "SoftwareApplication", "name": "Kubernetes"}],

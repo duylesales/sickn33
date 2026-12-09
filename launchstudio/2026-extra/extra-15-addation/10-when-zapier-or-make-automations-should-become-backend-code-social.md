@@ -1,31 +1,30 @@
-🁢 The domino chain behind one course enrolment
+🔁 BEFORE ➜ AFTER: what happens when a student pays
 
-Domino 1: A student pays through Mollie. A webhook fires.
-Domino 2: Make creates the student in a CRM.
-Domino 3: Another scenario grants course access in Supabase.
-Domino 4: A third generates and emails an invoice through the accounting tool.
-Domino 5: A fourth adds the student to the group call calendar.
+Noor El Amrani, a financial coach in Almere, runs Geldcoach Academie, a Lovable course platform with video lessons, worksheets and monthly group calls. Payments through Mollie. Around 300 enrolments a month.
 
-When every domino falls in order, it's magic. Noor El Amrani, a financial coach in Almere, built Geldcoach Academie this way in Lovable: video lessons, worksheets and monthly group calls.
+BEFORE: four Make scenarios in a chain. Payment webhook ➜ CRM ➜ course access in Supabase ➜ invoice by email ➜ group call calendar.
+AFTER: one Supabase edge function handles access, invoicing and calendar invitations, with clear failure handling and retries.
 
-At around 300 enrolments a month, dominoes started falling the wrong way:
-💥 A retried Mollie webhook sometimes sent two invoices
-💥 Twice, the access scenario broke after an API change, and students who had paid couldn't log in for two days
-💥 Refunds meant manual work in four tools
-💥 Make became one of the biggest monthly costs
-💥 Student names, emails and payment amounts passed through three platforms missing from the privacy policy
+BEFORE: a retried Mollie webhook could send two invoices.
+AFTER: webhooks verified, recorded by payment ID and processed once. Invoices created with idempotency keys.
 
-What LaunchStudio did (10 business days, €3,300):
-• Documented all eleven scenarios and moved the four critical ones into Supabase edge functions
-• Verified Mollie webhooks, recorded by payment ID and processed once
-• Access, invoicing and calendar invites handled in one function, with retries and clear failure handling
-• Invoices created with idempotency keys, and a refund flow that removes access and creates credit notes
-• Alerts to Noor by email and SMS, convenience scenarios left in Make, and the privacy policy updated
+BEFORE: twice, the access scenario failed after an API change. Paying students couldn't log in for two days.
+AFTER: failures alert Noor by email and SMS.
 
-Since then: no student double-invoiced or locked out after paying. Make costs down about 70%. Refunds are one button.
+BEFORE: refunds done by hand in four tools.
+AFTER: one button. Access reversed and a credit note created automatically.
+
+BEFORE: names, emails and payment amounts passed through three platforms not listed in the privacy policy.
+AFTER: every processor listed.
+
+KEPT: the convenience scenarios stayed in Make, now triggered by clean backend events. LaunchStudio documented all eleven scenarios and moved only the four critical ones.
+
+THE RESULT: since the switch, nobody double-invoiced, nobody locked out after paying. Make costs down about 70%. 10 business days, €3,300.
 
 "Make let me start without a developer. It was never meant to be the place where my students' access depended on everything going right." - Noor El Amrani
 
-When should automations become backend code? https://launchstudio.eu/en/blog/when-zapier-or-make-automations-should-become-backend-code
+Which of your automations touches money or access?
+
+https://launchstudio.eu/en/blog/when-zapier-or-make-automations-should-become-backend-code
 
 #Make #Zapier #Mollie #EdTech #AIFounder #LaunchStudio #Manifera

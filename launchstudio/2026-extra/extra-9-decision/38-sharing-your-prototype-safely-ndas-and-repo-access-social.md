@@ -1,21 +1,29 @@
-🚨 Before inviting three developers to quote on her repository, a friend suggested a secret scan. It found four live keys, including a Supabase key that bypasses every database permission. 😳
+About to give developers access to your repo so they can quote? Tick what you've done:
 
-Founders worry a stranger will steal their idea. What actually costs money is the keys sitting in the repo they're about to share: 🧠
+☐ Run a secret scan over the full git history, not just the current files
+☐ Rotated every key it found, even ones in long-deleted files
+☐ Created a fresh set of test credentials
+☐ Given candidates read-only access
+☐ Asked each one where your code will be stored, who sees it, and what happens to their copies afterwards
 
-❌ Credentials get pasted into chat instead of invited through platform roles
-❌ A cleaned copy never happens - the AI tool's .env file goes out as-is
-❌ Real production data gets copied to a contractor's laptop "to work faster"
-❌ Nobody sets a reminder to revoke access the day the project ends
+How many did you tick? Nadia el Amrani had ticked none, until a friend suggested the first one.
 
-✅ Scan git history for secrets - deleting a key doesn't remove it
-✅ Rotate anything ever pasted anywhere, hand over test keys, never live ones
-✅ Share access in stages: read-only to quote, a branch to build, production last
-✅ Ask every candidate where your code lives and what happens to their copies
+Nadia, a former recruitment consultant in Rotterdam, built TalentLoop with Lovable: an app matching contract researchers to short university projects. She was about to invite three developers to quote. Her worry was someone stealing the idea.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we quote from a read-only copy and never need production credentials. 🔐
+The scan took eleven minutes and found four secrets: a Supabase service role key, a Resend API key and two versions of an OpenAI token, all committed in week two and all still live, though the files had been deleted months earlier. The service role key was the serious one: it bypasses every database permission rule, so anyone holding it could read or delete every candidate profile.
 
-Her result: her backend hardened in nine days for €2,650, candidate visibility moved into database policies, and a data processing agreement joined the contract. 🚀
+What she did next:
+✔ Rotated all four
+✔ Generated fresh test credentials
+✔ Gave the three candidates read-only access
+✔ Asked each of them the storage question: two answered in a paragraph within a day, one never answered
 
-👉 Send your access practice request and compare answers: https://launchstudio.eu/en/blog/sharing-your-prototype-safely-ndas-and-repo-access
+TalentLoop's backend was then hardened over nine working days for €2,650, including moving candidate visibility rules into database policies, with a data processing agreement signed alongside the contract because real applicant data was involved from day one.
+
+"I was worried someone would steal the idea. Meanwhile my master database key had been sitting in a public-ish history for four months. The scan took eleven minutes." - Nadia el Amrani
+
+What would a secret scan find in your git history?
+
+https://launchstudio.eu/en/blog/sharing-your-prototype-safely-ndas-and-repo-access
 
 #AIFounder #NoCode #LaunchStudio #Manifera #GDPR #CyberSecurity

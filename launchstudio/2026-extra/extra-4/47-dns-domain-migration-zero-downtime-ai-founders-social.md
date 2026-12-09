@@ -1,19 +1,28 @@
-🚨 Launch morning, Milo flipped his DNS records to point ReisPlanner at its shiny new custom domain. Simple change, five minutes, done - except for the next eight hours, roughly half his launch-day visitors got a broken page depending purely on which DNS cache happened to be serving them. 🌐
+An open letter to every founder switching to a custom domain on launch day
 
-🧠 DNS changes feel instant. They're not - and the fix has to happen a day before you touch anything, not the moment things break.
+Dear founder,
 
-❌ The existing DNS record's TTL was left at its long default, so caches around the world kept serving the old destination for hours after the change
-❌ Some visitors reached the new app immediately; others hit a dead endpoint, purely based on when their local resolver last refreshed
-❌ There's no way to speed this up retroactively once the migration is already in motion
+It looks like a simple step: update the DNS records and point your new domain at the app. Milo Prins thought so too.
 
-✅ Lower the TTL on the existing record - often to 300 seconds or less - well before touching anything else
-✅ Wait out the *old* TTL window so every cache worldwide has picked up the shorter value first
-✅ Only then change the actual record; propagation now happens in minutes, and TTL can be raised back once stable
+Milo, a founder in Purmerend, built ReisPlanner with Bolt: a travel itinerary SaaS. During development it ran on a temporary subdomain. On launch morning, he switched to his purchased custom domain.
 
-At **LaunchStudio**, domain and infrastructure migrations are a standard part of moving an AI-built prototype toward a real launch - sequencing knowledge Manifera's 11+ years of production engineering is built on. 🛡️
+What he hadn't accounted for was the existing DNS record's TTL, left at its long default value. Resolvers that had already cached the old configuration kept using it for hours. Resolvers that refreshed sooner picked up the new domain right away. The result: a patchy, unpredictable eight-hour window in which roughly half of ReisPlanner's launch-day visitors got a broken experience, depending only on their location and their ISP's DNS cache. On the day he could least afford it.
 
-His result: ReisPlanner's subsequent infrastructure changes, including a later hosting migration, completed with zero visitor-facing downtime. 🚀
+LaunchStudio audited the DNS configuration and rebuilt Milo's process for future changes:
+- lower the TTL a full day before any planned DNS change,
+- wait out the old TTL window before cutting over,
+- make the actual record change when propagation will be near-instant,
+- restore normal TTL only after confirming stability.
 
-👉 Domain switch still ahead of you? Talk to an engineer about your migration plan first: https://launchstudio.eu/en/blog/dns-domain-migration-zero-downtime-ai-founders
+DNS audit, migration sequencing and documented cutover procedure: 2 business days, €450. Later infrastructure changes, including a hosting migration, went through with no visitor-facing downtime.
+
+"I didn't even know DNS caching was a thing that could bite me for eight hours. It felt like such a small technical step, right up until it wasn't." - Milo Prins
+
+Plan the cutover before the launch,
+The LaunchStudio team
+
+P.S. What's the TTL on your DNS records right now?
+
+https://launchstudio.eu/en/blog/dns-domain-migration-zero-downtime-ai-founders
 
 #AINativeFounder #LaunchStudio #Manifera #DNS #ZeroDowntime

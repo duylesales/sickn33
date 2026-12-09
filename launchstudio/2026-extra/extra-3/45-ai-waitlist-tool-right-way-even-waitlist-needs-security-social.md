@@ -1,20 +1,30 @@
-🚨 Within weeks of going live, Lucas's simple waitlist form for VoorraadSlim was drowning in thousands of fake, bot-generated entries. He'd built it fast with Bolt months before launch, reasoning a plain email-collection form wasn't worth protecting yet. 🤖
+VoorraadSlim's waitlist, by the numbers.
 
-🧠 "It's just a waitlist" undersells what's actually happening: real email addresses from real people, sitting in a form nobody bothered to lock down.
+One simple form
+Lucas Vermeer, a founder in Groningen preparing to launch VoorraadSlim, an AI inventory forecasting tool for small retailers, built a quick waitlist signup form with Bolt several months before launch.
 
-❌ No input validation on the signup form - an open target for automated spam bots
-❌ Waitlist data often gets stored with even less care than the "real" product's data will eventually get
-❌ No disclosure of what the collected data would actually be used for
-❌ Automated bots specifically scan for and target unprotected public forms - this isn't a rare edge case
+Zero protection
+No input validation. No spam protection. A simple email-collection form didn't seem to warrant much technical attention yet.
 
-✅ Add basic input validation and spam/bot protection to any public signup form, even a "just a waitlist" one
-✅ Store collected emails with genuine, if simple, security from day one
-✅ Include a brief, honest note on what the data will be used for
+Weeks
+Before automated spam bots discovered it.
 
-At **LaunchStudio**, we apply a proportionate but genuine standard of care to pre-launch tools like waitlists - real personal data deserves real protection, however early-stage the product. Backed by Manifera's broader commitment to taking any personal data collection seriously. 🛡️
+Thousands
+Of fake, garbage entries filling the waitlist database.
 
-His result: bot protection and input validation now in place, plus a cleaned database - restoring the waitlist to something actually usable for finding real, interested early users. 🚀
+One unusable list
+It could no longer do its job: identifying real, interested early users. Considerable manual cleanup would be needed before it could be used at launch.
 
-👉 Building a waitlist before launch? Get it reviewed for free first: https://launchstudio.eu/en/blog/ai-waitlist-tool-right-way-even-waitlist-needs-security
+Two fixes
+Basic bot protection and input validation on the form. And help cleaning the existing database, separating genuine entries from fake ones.
+
+2 business days, €400
+Waitlist form hardening and data cleanup by LaunchStudio.
+
+"I genuinely thought a waitlist form was about as low-stakes as anything I'd ever build, so I didn't put any real thought into protecting it. It took a few weeks of automated spam garbage flooding my supposedly simple list to realize 'low stakes' and 'no protection needed at all' weren't actually the same claim." - Lucas Vermeer
+
+How many of the signups on your waitlist are real?
+
+https://launchstudio.eu/en/blog/ai-waitlist-tool-right-way-even-waitlist-needs-security
 
 #AINativeFounder #LaunchStudio #Manifera #WebSecurity #DataProtection

@@ -1,21 +1,28 @@
-🚨 Her 45-second demo video hit 30,000 views and 300 waitlist signups on LinkedIn. Within 48 hours of sending access, 78% of invited users clicked around for 40 seconds and never came back. 😳
+Giselle van Dijk's launch video went viral. Her product didn't keep up with it.
 
-A demo video is an orchestrated illusion - you know exactly which inputs avoid errors, and you edit out every second of latency. Real users bring chaos. 🧠
+Giselle, a marketing consultant in Hilversum, built ContentChef: an AI marketing calendar generator. Her LinkedIn launch video brought in 420 beta signups.
 
-❌ New users landed on a sterile, empty dashboard with zero "First Step" guidance
-❌ AI generation took 9 seconds with only a tiny, easy-to-miss spinner - users assumed the app had crashed
-❌ Clicking away to another tab during generation silently dropped the WebSocket connection and killed the request
-❌ Refreshing the page during a half-finished task wiped state stored only in a React hook, never saved to the database
+But only 18% of those users actually generated a marketing calendar after logging in.
 
-✅ 3-step onboarding modal with pre-loaded industry templates replacing the blank grid
-✅ Dynamic step-by-step progress bar ("Analyzing your niche...", "Drafting 30 days of posts...") instead of a static spinner
-✅ Generation decoupled into a resilient background job worker that emails users if they navigate away
-✅ Fault-tolerant session persistence so page refreshes never erase progress
+On video, it looked like magic. For a real person logging in, it felt confusing and slow. LaunchStudio audited the onboarding journey and found three drop-off points:
 
-At **LaunchStudio**, backed by Manifera's 11+ years of building intuitive digital experiences for enterprise leaders. 🔍
+1. Users logged in to an empty white grid with zero instructions.
+2. AI generation took 9 seconds, with only a tiny, easy-to-miss spinner in the corner.
+3. If users switched tabs during generation, the browser dropped the WebSocket connection and the generation failed silently.
 
-Giselle's ContentChef jumped from 18% to 64% user activation in two weeks, with paid trial conversions up 280% - fixed in 6 business days for €1,800. 🚀
+The fixes:
+- a 3-step onboarding modal with pre-loaded industry templates,
+- a step-by-step progress bar ("Analyzing your niche...", "Drafting 30 days of posts...") instead of the tiny spinner,
+- generation moved to a resilient background job worker that emails users if they navigate away.
 
-👉 Turn your demo excitement into real, activated daily users: https://launchstudio.eu/en/blog/why-demo-video-converts-better-than-actual-product
+Launch Ready Package, UX state polish, background job queue and template onboarding: completed in 6 business days, €1,800.
+
+Within two weeks of the updates going live, ContentChef's activation rate jumped from 18% to 64%, and paid trial conversions rose by 280%.
+
+"Our demo looked like magic on video, but our live app felt confusing and slow to real people. LaunchStudio added the polish, onboarding flow, and background reliability that made our real product match the promise of our demo." - Giselle van Dijk
+
+What does a brand-new user see in the first ten seconds after logging in to your app?
+
+https://launchstudio.eu/en/blog/why-demo-video-converts-better-than-actual-product
 
 #LaunchStudio #Manifera #UserActivation #ProductOnboarding #SaaSGrowth #VibeCoding #UXEngineering

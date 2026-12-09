@@ -1,21 +1,27 @@
-🚨 He felt basically ready. A structured self-score forced him to admit he'd never actually run one specific test - and that gap turned out to let any support account see another company's ticket data. 📊
+HelpdeskAI's honest self-score, in numbers.
 
-"Do you feel ready to launch?" is an unreliable question. Confidence and readiness are only loosely correlated. Here's a real scoring system: 🧠
+Months
+Of active development and testing behind Ruben Aarsen's confidence. A former IT support technician in Hoofddorp, he built HelpdeskAI with Cursor to automate first-line IT support ticket triage and resolution suggestions for small businesses.
 
-❌ 0 = never checked. 1 = checked informally. 2 = specifically, concretely VERIFIED - no in-between
-❌ "My login screen works" only earns a 1 - a 2 requires testing directly against the API
-❌ Generic error handling that's never been tested against a deliberate failure isn't a 2
-❌ A pipeline that "exists and runs" isn't a 2 - only one confirmed to actually BLOCK bad changes is
+3, 4 and 7
+The categories he scored strongly when he applied the production readiness scoring framework honestly: error handling, testing and CI. They reflected his real technical background and deliberate effort.
 
-✅ 7 categories, 0-2 each, 14 points total - secrets, auth, errors, testing, persistence, observability, CI
-✅ 11-14: genuinely strong. 6-10: real gaps needing focus. 0-5: needs a comprehensive review
-✅ Binary, evidence-based criteria are specifically designed to resist self-review optimism
-✅ Non-technical? Use the same categories as questions to ask whoever's doing the technical work
+1, not 2
+His forced score for category 2, authentication. His login screen worked, but he had never tested his API directly with an unauthorised request.
 
-At **LaunchStudio**, we can verify or produce this exact score for your app. Backed by Manifera's discipline across 160+ delivered projects scored with this same framework. 🛡️
+One specific test
+Prompted by the scoring exercise rather than a vague sense of uncertainty, Ruben ran the API-level test himself.
 
-His result: an honest score surfaced the one gap he'd never actually tested - closed in 4 days. 🚀
+One real gap
+A support technician account could access another company's ticket data by modifying a request directly. Role verification was client-supplied, not server-verified.
 
-👉 Get your app scored professionally against this exact framework: https://launchstudio.eu/en/blog/production-readiness-score-grade-your-own-ai-built-app
+4 business days, €1,300
+Targeted authorisation remediation by LaunchStudio, following the gap Ruben identified himself.
+
+"I would have told you I was basically ready before doing this scoring exercise honestly. Forcing myself to answer 'did I actually run this specific test' instead of 'do I feel good about this' is what made me realize I'd never actually checked the one thing that turned out to be broken." - Ruben Aarsen
+
+Did you actually run the test, or do you just feel good about it?
+
+https://launchstudio.eu/en/blog/production-readiness-score-grade-your-own-ai-built-app
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

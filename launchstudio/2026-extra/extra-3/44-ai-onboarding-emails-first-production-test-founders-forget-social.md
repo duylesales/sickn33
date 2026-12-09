@@ -1,20 +1,26 @@
-🚨 Customers who finished setting up OnboardFlow fast kept getting "you haven't finished setup yet" emails - for days. Eva had tested her onboarding sequence exactly once, in one clean, standard-paced signup. Real customers didn't move at her pace. 😳
+CASE FILE: Reminder emails that wouldn't stop
 
-🧠 A founder's own test signup produces one data point, in one order, at one speed. Real signups don't behave that politely - and onboarding emails are the very first thing a new customer experiences.
+SUBJECT: OnboardFlow, built by Eva Bakker, a former customer success manager in Amersfoort, with Bolt. An AI tool generating personalised setup checklists and reminder emails for small SaaS companies' own customer onboarding.
 
-❌ Personalization and sequence logic only ever tested with the founder's own clean, single-pass signup
-❌ Real signup patterns - fast completions, cancel-and-resignup, multiple attempts - trigger logic solo testing never produces
-❌ No state-checking confirmed whether a customer had already finished setup before sending the next reminder
-❌ Errors here land during the single highest-trust-sensitivity moment in the whole customer relationship
+PRE-LAUNCH TESTING: Eva tested the onboarding email sequence exactly once, in a single clean signup at a standard pace.
 
-✅ Add a state check before every reminder email - confirm the customer hasn't already completed the step
-✅ Test with deliberately varied, imperfect signups: fast completion, cancel-and-resignup, rapid repeats
-✅ Treat onboarding sequences as core infrastructure, not a marketing afterthought
+INCIDENT: Several early customers who finished setup quickly kept receiving "you haven't finished setup yet" reminders for days afterward.
 
-At **LaunchStudio**, we test onboarding email sequences against real, imperfect signup scenarios as standard launch-readiness practice. Backed by Manifera's broader engineering discipline treating first-impression systems with real rigor. 🛡️
+EVIDENCE:
+- The sequence logic had never been tested against a customer completing setup faster than its built-in timing assumed.
+- The mismatch was invisible in Eva's single, standard-paced test run.
+- A genuinely bad first impression, created by accident.
 
-Her result: proper state-checking before every reminder, plus edge-case testing covering fast completion and cancellation - closing a gap that had been quietly damaging first impressions. 🚀
+REMEDY (LaunchStudio, onboarding sequence state-checking and edge-case testing, 3 business days, €700):
+- State-checking before each reminder sends, confirming the customer hasn't already completed that step.
+- Varied-scenario testing covering fast completion, cancellation and other edge cases.
 
-👉 Get your onboarding sequence stress-tested before real customers find the gaps: https://launchstudio.eu/en/blog/ai-onboarding-emails-first-production-test-founders-forget
+VERDICT: Reminders now match what customers have actually done.
+
+STATEMENT: "My one test signup went exactly the way I expected, in the order I expected, at the pace I expected. It never occurred to me that a customer completing setup faster than my assumed timeline would keep getting told to do something they'd already done, which is a genuinely bad first impression to accidentally create." - Eva Bakker
+
+Do your automated emails check what the customer has already done?
+
+https://launchstudio.eu/en/blog/ai-onboarding-emails-first-production-test-founders-forget
 
 #AINativeFounder #LaunchStudio #Manifera #CustomerOnboarding #SaaSFounder

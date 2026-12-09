@@ -1,19 +1,28 @@
-🚨 He tested it 50 times himself. Worked every single time. Turns out he was the ONLY person testing with his own specific setup. 🤦
+CASE FILE: The bug that only existed for everyone else
 
-"AI can code your entire app" - sure. Nobody mentions "looks complete" and "is safe to ship" are answers to two completely different questions. 🧠
+SUBJECT: VoorraadSlim, built by Bram Kuijpers, a former retail store manager turned founder in Roosendaal, with Bolt. An AI tool that forecasts inventory needs for small retailers from sales history and seasonal patterns.
 
-❌ Missed edge cases - AI optimizes for what you described, not what users accidentally trigger
-❌ Generic error handling - a network blip and a payment failure look identical to your app
-❌ Dependencies chosen for speed, not security or maintenance status
-❌ Access control that exists in the UI but was never verified at the API level
-❌ Better prompting doesn't fix this - it's a missing verification step, not a prompt problem
+TESTING HISTORY: Extensive. Bram uploaded his own store's sales data again and again, refined the forecasting prompts and demoed it to three fellow shop owners, who asked about pricing.
 
-✅ The real question isn't "can AI write code" - it's "what validation loop proves this is safe to ship?"
+FINDING (LaunchStudio pre-launch review): The forecasting feature broke silently whenever uploaded sales data came from one particular popular point-of-sale system, whose CSV export used a different date format and column order.
 
-At **LaunchStudio**, we build exactly that validation layer around your existing AI-generated frontend - reviewing, testing, hardening, not rebuilding. Backed by Manifera's discipline across 160+ delivered projects. 🛡️
+EVIDENCE:
+- The AI-generated parsing logic was built and validated only against Bram's own export format.
+- No fallback for any other format.
+- No error shown: to users, the tool would simply look like it didn't work.
+- All three interested shop owners used the affected point-of-sale system.
 
-His result: a silent parsing bug fixed before 3 interested shop owners ever hit it - the fix nobody's own testing could have found. 🚀
+REMEDY (8 business days, €1,900):
+- Format detection.
+- Graceful handling of the export variation.
+- Validation and edge-case testing.
 
-👉 Find out what "looks done" is hiding: https://launchstudio.eu/en/blog/why-ai-code-looks-done-not-safe-to-ship
+VERDICT: Fixed before any of the three shop owners hit a silent failure.
+
+STATEMENT: "I'd tested it probably fifty times myself and it worked every single time. It turns out I was the only person testing with my own specific setup. The bug only existed for everyone else." - Bram Kuijpers
+
+Have you tested your app with anyone's data except your own?
+
+https://launchstudio.eu/en/blog/why-ai-code-looks-done-not-safe-to-ship
 
 #AICoding #LaunchStudio #Manifera #AINativeFounder #ProductionReady

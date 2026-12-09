@@ -1,20 +1,19 @@
-🚨 Niels's startup mentor had spent months asking only about customers and pricing. Then one session, he asked something different: has anyone besides you actually reviewed this technically? Niels started answering - and realized mid-sentence he had nothing more than his own confidence to offer. 😳
+Niels Bakker's mentor asked him one new question. He couldn't answer it.
 
-A working demo can mask a real gap generic startup diligence never thinks to check for. 🧠
+Niels, a former operations manager in Haarlem, built OnderhoudsPlan with Lovable: an AI tool that schedules preventive maintenance for small facility management companies. He met regularly with an experienced startup mentor. Their conversations had always been about customer acquisition and pricing strategy. The right things to focus on, it seemed.
 
-❌ Standard questions - market size, customer validation, unit economics - assume a demo that works means the engineering underneath is proportionate. AI-generated prototypes break that assumption
-❌ "It works" usually just means "I tested it myself" - founders rarely run adversarial tests on their own product
-❌ A founder's own confidence can sound exactly like verification to an advisor without a way to tell the difference
-❌ Months of active development and real customer conversations can happen with zero external technical review ever occurring
+Then the mentor learned about a different category of question, and asked it directly:
 
-✅ Ask direct, plain-language questions: has anyone else tried to break this, where are your payment/auth secrets stored, what happens if your AI provider goes down tomorrow
-✅ Listen for specificity - "an external review found and fixed two things last month" beats "I think it's fine" every time
-✅ When answers reveal gaps, connect the founder to an actual technical review rather than trying to resolve it yourself
+"Has anyone besides you technically reviewed OnderhoudsPlan?"
 
-At **LaunchStudio**, we work directly with founders' advisors and mentors to translate exactly these questions and their answers accurately. Backed by Manifera's experience communicating technical findings across 160+ delivered projects. 🛡️
+Mid-answer, Niels realised he had nothing more specific to offer than his own confidence in his own testing. That was after months of active development, with real customer conversations already under way.
 
-His result: that one question sent Niels to LaunchStudio for the external review his own testing never provided - surfacing and closing two real gaps before OnderhoudsPlan's launch to its first paying clients. 🚀
+The question pushed him to bring OnderhoudsPlan to LaunchStudio for exactly the external, adversarial review his own testing had never provided. Two genuine gaps were found and closed before the planned launch to his first paying facility management clients. Launch Ready Package: live in 8 business days, €1,900.
 
-👉 Advisor or mentor to an AI-native founder? Bring these five questions to your next conversation: https://launchstudio.eu/en/blog/what-advisors-should-ask-ai-native-founder
+"Every advisory conversation I'd had before that point was about customers and pricing, which felt like the right things to focus on. One specific, different question - has anyone besides you actually checked this technically - was the first time anyone had asked me something I genuinely didn't have a confident answer to." - Niels Bakker
+
+Has anyone besides you technically reviewed your app?
+
+https://launchstudio.eu/en/blog/what-advisors-should-ask-ai-native-founder
 
 #DueDiligence #StartupAdvisors #AINativeFounder #LaunchStudio #Manifera

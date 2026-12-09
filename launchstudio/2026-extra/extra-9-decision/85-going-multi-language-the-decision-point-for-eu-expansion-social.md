@@ -1,21 +1,33 @@
-🚨 A customer in Lyon politely asks for a French interface. Joris quoted his own client three months, assuming it meant touching nearly every part of the app. 😅
+Klantflow says yes to France, in numbers.
 
-"Add translations" and "become multi-language" are not the same task: 🌍
+2 languages
+Joris Meerman built Klantflow, a customer-feedback platform for retail chains, entirely in Dutch and English using Bolt, with no thought given to future languages.
 
-❌ Interface strings hardcoded directly into components instead of key files
-❌ Dates and currency formatted with assumptions baked into logic, not a locale setting
-❌ No concept in the database that content might exist in more than one language
-❌ Retrofitting locale-based routing after launch risks every backlink and existing ranking
+40 stores
+The size of the French retail group asking about a French-language rollout.
 
-✅ Separate one polite email from a real market-entry decision before scoping the fix
-✅ Build the cheap structural pieces now - key files, locale-aware formatting, logical CSS
-✅ Defer the expensive schema migration and full translation until demand is real
-✅ A proper scoping pass finds the two or three things that actually need fixing, not a rebuild
+3 months
+Joris's rough estimate, assuming it would mean touching nearly every part of the application.
 
-At **LaunchStudio**, backed by Manifera's 11+ years across EU and Southeast Asian markets, we sequence this so saying yes to a new market doesn't mean a ground-up rebuild. 🗺️
+0 multi-language support in the schema
+The LaunchStudio scoping review confirmed the content schema had no concept of it, a change Joris had hoped to avoid.
 
-His result: the French rollout shipped in eighteen business days instead of the three months Joris had quoted, closing the retail group's contract ahead of their internal deadline. 🚀
+But: centralised interface strings
+They were reasonably centralised already, which made the problem more bounded than he feared.
 
-👉 Book a 15-minute call to talk through your first non-English market: https://launchstudio.eu/en/blog/going-multi-language-the-decision-point-for-eu-expansion
+3 specific things
+The real work: the content schema migration, locale routing, and correct date and currency formatting for the French market, alongside the translated interface strings.
+
+18 business days
+How long the French rollout actually took.
+
+1 contract
+Closed before the retail group's internal deadline.
+
+"I assumed 'add French' meant rebuilding half the product. It turned out to mean fixing three specific things I never would have identified myself." - Joris Meerman
+
+Have you checked how centralised your interface strings really are?
+
+https://launchstudio.eu/en/blog/going-multi-language-the-decision-point-for-eu-expansion
 
 #SaaS #EUExpansion #Internationalization #ScaleUp #LaunchStudio #Manifera

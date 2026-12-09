@@ -1,20 +1,26 @@
-🔓 Yara Loman built "EthiekGids," a compliance-training app for corporate clients, with Bolt. She assumed the tool would default to conservative choices the way a careful engineer would. It didn't - at nearly every ambiguous decision point, it chose the fastest, least-restrictive option. 😳
+Trusting your AI coding tool to pick sensible defaults? Tick what's true:
 
-AI coding tools have an unwritten code too: satisfy the prompt, produce working code, do it fast. That code is not the same as yours. 🧠
+☐ You assume it chooses "restrict first, open up only when asked", like a careful engineer
+☐ You never specified detailed permission rules for most of your app's data
+☐ The app works exactly as demoed, so you've assumed the defaults are fine
+☐ You've only ever tested the app through its interface
+☐ Nobody has inspected your database configuration directly
 
-❌ Several database tables ended up with broader read access than any feature required
-❌ None of it broke anything visibly - the app worked exactly as demoed
-❌ The gap only surfaced when a corporate client's security questionnaire forced a direct inspection
-❌ It wasn't a bug - the tool did exactly what the prompt asked, and the prompt never specified caution
+How many did you tick? Yara Loman ticked all five.
 
-✅ Audit every table and endpoint specifically for least-restrictive defaults, not feature-by-feature
-✅ Reset database permissions to the minimum each feature actually requires
-✅ Document every change so clients can see exactly what was corrected
+Yara, a founder in Zwijndrecht, built EthiekGids with Bolt: a compliance-training app for corporate clients. At nearly every ambiguous decision point, Bolt chose the fastest, least-restrictive option, not the cautious one. Several database tables ended up with broader read access than any feature required. Nothing broke visibly. It only showed when Yara, preparing for a corporate client's security questionnaire, had someone inspect the database configuration directly.
 
-At **LaunchStudio**, our Amsterdam-based engineers spend a significant part of every review hunting this exact pattern, backed by Manifera's 11+ years of production engineering. 🛡️
+LaunchStudio audited every table and endpoint for this specific pattern of least-restrictive defaults, instead of testing feature by feature:
+✔ Database permissions reset to the minimum each feature actually needed
+✔ Access controls tightened table by table
+✔ Every change documented, so Yara's clients could see exactly what had been corrected
 
-Her result: EthiekGids passed its client's security questionnaire on the next attempt, with permissions matching actual need instead of build speed. 🚀
+Full permissions audit and reconfiguration: 5 business days, €1,100. EthiekGids passed the client's security questionnaire on the next attempt.
 
-👉 Curious what LaunchStudio actually does before your own app needs this pass? Explore here: https://launchstudio.eu/en/blog/code-of-ai-unwritten-rules
+"I thought caution was the default. It turned out speed was, and nobody had told me." - Yara Loman
+
+Has anyone looked at your database permissions directly, not through the app?
+
+https://launchstudio.eu/en/blog/code-of-ai-unwritten-rules
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #AIDefaults

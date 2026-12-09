@@ -1,20 +1,21 @@
-🚨 Tomás Rocha read every "best AI website builder" list he could find before choosing Bolt for "Estadia," his short-term rental dashboard. The tool comparisons served him well - until the dashboard synced listings across three booking platforms at once and quietly started dropping updates. 😳
+Two months of research picked the right tool. It didn't warn him about the rest. Estadia, before and after.
 
-No roundup of AI tools tells you what happens after you pick one. 🧠
+Tomás Rocha, a founder in Lisbon, read every "best AI website builder" list he could find before choosing Bolt to build Estadia, a dashboard for managing short-term rental listings across multiple booking platforms. Bolt was genuinely a good fit. But none of those lists mentioned what would happen when his dashboard met real APIs.
 
-❌ No rate-limiting or caching layer around the third-party API calls
-❌ Simultaneous syncs across three platforms triggered silent API throttling
-❌ Updates just vanished - no error, no alert, nothing in the logs
-❌ He only found LaunchStudio through a Slack thread, not a single tool roundup
+BEFORE ➜ AFTER
 
-✅ Add request queuing and retry logic around every external API call
-✅ Set up monitoring that flags a failing sync before a customer does
-✅ Treat "which tool" and "is it production-ready" as two separate research questions
+No rate limiting or caching layer ➜ Request queuing around third-party API calls
+Syncing across three booking platforms at once occasionally triggered API throttling ➜ Retry logic, so throttled calls are tried again
+Throttled updates silently dropped ➜ Monitoring that alerts Tomás when a sync fails
+Finding out from an angry property manager ➜ Finding out from an alert first
+Advice from tool roundups ➜ LaunchStudio, found through a fellow founder in a Slack thread about post-launch problems
 
-At **LaunchStudio**, we're the resource most best-of-AI lists never point you to - Manifera's engineering depth applied to exactly this kind of production gap. 🛡️
+8 business days. €1,850.
 
-His result: reliable syncing across all three marketplaces, with alerts that catch a failure before an angry property manager does. 🚀
+"Every list I read told me which AI tool to pick. Not one of them told me my dashboard would quietly drop data the moment I connected it to real APIs at scale." - Tomás Rocha
 
-👉 Already picked your AI tool? Here's what the lists never cover next: https://launchstudio.eu/en/blog/best-websites-for-ai-founders-to-learn
+What does your app do when an API says "slow down"?
+
+https://launchstudio.eu/en/blog/best-websites-for-ai-founders-to-learn
 
 #AINativeFounder #LaunchStudio #Manifera #APIReliability #IndieHacker

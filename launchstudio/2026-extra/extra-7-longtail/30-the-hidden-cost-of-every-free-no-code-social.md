@@ -1,20 +1,25 @@
-🚨 Tobias Lindqvist, a technical founder in Stockholm, built InvoiceNest - an invoicing tool for independent freelancers - on Lovable's free tier. When usage crossed the platform's monthly active user threshold, the pricing jumped enough that Tobias decided to migrate to his own infrastructure. What looked like a weekend project turned into a stretched, high-stakes scramble with live customer data on the line. 😬
+Myths about leaving a no-code AI platform, from a founder who tried it solo.
 
-"Free" is scoped to prototyping traffic - it stops being free the moment your app does what you built it to do. 🧠
+Tobias Lindqvist, a technical founder in Stockholm, built InvoiceNest on Lovable's free tier: invoicing for independent freelancers, validated with a small group of early users. When usage crossed the free tier's monthly active user threshold, the price jumped, and he decided to move to his own infrastructure to control long-term costs.
 
-❌ The platform's authentication used a proprietary session format that didn't map cleanly to any standard auth provider
-❌ The "export" function only pulled raw table data, leaving all relational logic linking invoices to clients and payments for Tobias to manually reconstruct
-❌ He was halfway through a solo migration attempt over a single weekend before realizing the scope
-❌ Live user invoicing data was on the line the entire time, with no room for a mistake
+MYTH: Free stays free as you grow.
+FACT: Crossing the user threshold made the free tier's convenience no longer worth it.
 
-✅ Complete the migration to a standard Postgres database with a compatible auth provider
-✅ Rebuild the relational data model correctly instead of leaving it flattened
-✅ Verify every existing user's invoicing history migrated intact before cutting traffic over
+MYTH: Authentication moves over cleanly.
+FACT: The platform used a proprietary session format that didn't map cleanly to a standard auth provider.
 
-At **LaunchStudio**, we handle exactly this migration path regularly - untangling proprietary no-code conventions safely, backed by Manifera's engineering team working from its Amsterdam hub. 🛡️
+MYTH: The export button exports your app.
+FACT: It only extracted raw table data. All the relational logic connecting invoices to clients and payments was left for Tobias to reconstruct by hand.
 
-Tobias's result: a completed migration to infrastructure he controls, with every customer's invoicing history verified intact, finished in 9 business days. 🚀
+MYTH: A technical founder can just do it over a weekend.
+FACT: Halfway through a solo attempt over a stretched weekend, with live user data on the line, he brought InvoiceNest to LaunchStudio to finish it properly.
 
-👉 Free tier pricing catching up with your no-code AI app? Run the real migration math first: https://launchstudio.eu/en/blog/the-hidden-cost-of-every-free-no-code
+The finish, in 9 business days for €3,900: a migration to a standard Postgres database with a compatible auth provider, a correctly rebuilt relational data model, and verification that every existing user's invoicing history arrived intact before traffic was cut over.
+
+"I could technically do the migration myself. What I couldn't do safely was do it fast enough, with live customer invoices on the line, without professional help finishing what I'd started." - Tobias Lindqvist
+
+Have you checked what your platform's export button actually exports?
+
+https://launchstudio.eu/en/blog/the-hidden-cost-of-every-free-no-code
 
 #AINativeFounder #LaunchStudio #Manifera #NoCodeAI #PlatformMigration

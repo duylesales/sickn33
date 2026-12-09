@@ -1,29 +1,33 @@
-🧊 Groeiplan, Almere: the iceberg
+Groeiplan, in numbers.
 
-ABOVE THE WATERLINE (what everyone saw)
-A beautifully interactive dashboard, built in Bolt, that helps small urban farming initiatives plan crop rotations and track yield data. Almere urban planning consultant Jasper Wetering made something that impressed everyone who saw it, including two municipal sustainability programs that wanted to pilot it.
+One beautiful frontend
+Jasper Wetering, an urban planning consultant in Almere, built Groeiplan with Bolt: an interactive dashboard where small urban farming initiatives plan crop rotations and track yield data. It impressed everyone who saw it.
 
-〰️〰️〰️〰️〰️〰️〰️〰️〰️〰️
+Two municipal sustainability programmes
+Interested in piloting it.
 
-BELOW THE WATERLINE (what nobody saw)
-• The whole backend was a single Firebase collection
-• No schema validation
-• No server-side logic beyond basic reads and writes
-• When several people edited the same crop rotation plan, their changes silently overwrote each other
+One Firebase collection
+The entire backend: no schema validation, and no server-side logic beyond basic reads and writes.
 
-For a tool built for planning teams to use together, that last one sinks the ship.
+Zero
+Conflict resolution. When several users edited the same crop rotation plan at once, their updates silently overwrote each other, in a tool meant for collaborative planning teams.
 
-WHAT LAUNCHSTUDIO BUILT UNDERWATER (9 business days, €1,750)
-⚓ A proper API layer with optimistic locking for concurrent edits
-⚓ Server-side validation, so malformed data can't corrupt yield records
-⚓ Real-time sync, so collaborators see each other's changes instead of overwriting them
-⚓ Not one pixel of the frontend changed
+9 business days, €1,750
+LaunchStudio built a proper API layer with optimistic locking for concurrent edits, server-side validation to stop malformed data corrupting yield records, and real-time sync so collaborators see each other's changes instead of overwriting them.
 
-THE RESULT
-The municipal pilot launched with three planning teams working simultaneously and zero data-loss incidents. It led straight to a second pilot conversation with a Flevoland regional sustainability office.
+Three planning teams
+Working simultaneously in the municipal pilot.
 
-"My frontend looked ready. What I didn't realize was that 'looks ready' and 'survives two people editing the same plan at once' are completely different problems." - Jasper Wetering
+Zero
+Data-loss incidents.
 
-How deep does your AI frontend go? https://launchstudio.eu/en/blog/ai-frontend-almere
+One more conversation
+A second pilot discussion, with a Flevoland regional sustainability office.
+
+"My frontend looked ready. What I didn't realize was that 'looks ready' and 'survives two people editing the same plan at once' are completely different problems. LaunchStudio solved the second one without changing a pixel of the first." - Jasper Wetering
+
+What happens when two of your users edit the same thing?
+
+https://launchstudio.eu/en/blog/ai-frontend-almere
 
 #AINativeFounder #LaunchStudio #Manifera #Almere #AIFrontend

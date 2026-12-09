@@ -1,20 +1,25 @@
-⏱️ Bart Hoekstra built "BouwKoppel," a construction project sync tool, using v0. He tested it carefully and repeatedly, alone, and it seemed solid. Then real construction crews started using it simultaneously - and two crew members updating the same project status at nearly the same moment could silently overwrite each other's changes.
+CASE FILE: The bug that only existed with two crews working at once
 
-Some bugs literally cannot exist until two real users touch the app at once. 🧠
+SUBJECT: BouwKoppel, a construction project synchronisation tool built with v0 by Bart Hoekstra, a founder in Wormerveer.
 
-❌ Race conditions require genuine concurrency - no amount of solo testing, however thorough, can trigger them
-❌ Two updates racing to write the same record could silently overwrite one another
-❌ AI coding tools generate code for sequential, one-user-at-a-time scenarios by default
-❌ Nothing flagged the risk because "it worked when I tested it" and "it's safe under concurrency" are different claims
+BACKGROUND: Every bug Bart found and fixed during his own testing was a single-user issue: a display glitch, an incorrect calculation, a form that didn't validate properly. He tested carefully and repeatedly. Working alone, by every measure available to him, the app was solid.
 
-✅ Rebuild shared-update logic using database-level transaction locks
-✅ Write automated concurrency tests that deliberately simulate multiple simultaneous actors
-✅ Treat concurrency safety as architecture to design in, not a bug to discover later
+EVIDENCE:
+- Once real crews used BouwKoppel simultaneously, race conditions appeared in shared project updates.
+- Two crew members updating the same project status or task list at nearly the same moment could make one update silently overwrite the other.
+- Or leave the record in an inconsistent state neither user intended.
+- No amount of solo testing could produce this. It required two real, independent actors acting on the same data in the same narrow window.
 
-At **LaunchStudio**, Manifera's Amsterdam-based team of 120+ engineers tests exactly this category of concurrency issue as a standard part of every production readiness review. 🛡️
+REMEDY (LaunchStudio, concurrency audit, transaction locking and simulated multi-user test suite, 6 business days, €1,400):
+- Shared-update logic rebuilt with database-level transaction locks, so simultaneous edits resolve safely and predictably.
+- Automated concurrency tests that deliberately simulate multiple crews updating the same record at once.
 
-His result: BouwKoppel now handles simultaneous updates from multiple crews without data loss or inconsistent state, verified under tests that intentionally recreate the original race condition. 🚀
+VERDICT: BouwKoppel now handles simultaneous updates from multiple crews without data loss or inconsistent state, verified under conditions that intentionally recreate the original race condition.
 
-👉 Handling shared, simultaneously-editable data? Get your project reviewed: https://launchstudio.eu/en/blog/ai-bugs-only-appear-in-production
+STATEMENT: "I'd tested this app more than any single piece of software I've ever built. It never occurred to me that the bugs I couldn't find weren't about how hard I looked - they just didn't exist yet with only one of me using it." - Bart Hoekstra
+
+Has your app ever been tested with two people editing the same record at once?
+
+https://launchstudio.eu/en/blog/ai-bugs-only-appear-in-production
 
 #AINativeFounder #LaunchStudio #Manifera #RaceConditions #ConcurrencyTesting

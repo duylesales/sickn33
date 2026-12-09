@@ -1,29 +1,26 @@
-⛵ SAILSYNC: THE CAPTAIN'S LOG
+An open letter to every founder whose app depends on a scheduled job
 
-ENTRY: The build
-Lisa Postma builds SailSync in Cursor, a booking and maintenance scheduling SaaS for marinas around Sneek. It includes a nightly payment reconciliation job to keep marina availability and customer charges in sync. The code looks right. Every manual test passes.
+Dear founder,
 
-ENTRY: Every night after launch
-Reconciliation job written: yes.
-Reconciliation job registered with a task scheduler in production: no.
-Times it ran on its own: never.
+Your code might be right. That doesn't mean it's running.
 
-ENTRY: The weeks that follow
-Availability across three marinas slowly drifts out of sync. Nobody notices. Nothing alerts.
+Lisa Postma built SailSync with Cursor: a booking and maintenance scheduling SaaS for marinas around Sneek. Alongside the booking flow, she wrote a nightly payment reconciliation job to keep marina availability and customer charges in sync. The logic looked correct in the code and passed every manual test she ran.
 
-ENTRY: A busy sailing weekend
-Double bookings.
+But the job had never been registered with a task scheduler in production. It simply never ran by itself. Night after night, availability across three marinas slowly drifted out of sync, until a busy sailing weekend brought double bookings.
 
-ENTRY: LaunchStudio comes aboard (5 business days, €920)
-• The missing scheduler configuration found
-• The reconciliation job deployed properly, with monitoring and alerting attached
-• A manual override, so marina staff can trigger reconciliation on demand
+LaunchStudio's engineers found the missing scheduler configuration. In 5 business days, for €920, they:
+- deployed the reconciliation job properly, with monitoring and alerting attached,
+- and added a manual override, so marina staff can trigger reconciliation on demand.
 
-ENTRY: Current position
-The job runs reliably every night across all connected marinas. If it ever fails to complete, an alert fires immediately.
+SailSync's reconciliation job now runs reliably every night across all connected marinas, and an alert fires immediately if it ever fails to complete.
 
-"The code was right. It just wasn't actually running. I never would have caught that without someone checking the infrastructure, not just the code." - Lisa Postma
+Lisa's lesson is worth passing on: "The code was right. It just wasn't actually running. I never would have caught that without someone checking the infrastructure, not just the code." - Lisa Postma
 
-Check your own log: is your nightly job really running? https://launchstudio.eu/en/blog/ai-saas-products-sneek
+With respect for the jobs nobody watches,
+The LaunchStudio team
+
+P.S. When did your app's background jobs last run, and how would you know if they hadn't?
+
+https://launchstudio.eu/en/blog/ai-saas-products-sneek
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSReliability #Sneek

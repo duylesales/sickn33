@@ -1,21 +1,33 @@
-🙅 Yusuf came to us with a patient-monitoring idea - a slide deck, mockups, a near-certain regulated-device classification. We didn't scope it, we told him it wasn't the time. 🤝
+The best advice was not to hire anyone yet. Yusuf's idea, step by step.
 
-Most of what we write makes the case for LaunchStudio. This doesn't - the honest answer here is "not us, not yet": 🧠
+STEP 1: The idea
+Yusuf Aydın came to LaunchStudio with a remote patient-monitoring concept that would flag abnormal readings to clinicians. Genuinely promising.
 
-❌ No prototype to preserve leaves nothing for our last-mile model to attach to
-❌ A team need gets re-scoped every few weeks inside a fixed engagement
-❌ Medical or banking regulation needs specialists with a track record, not a hardening sprint
-❌ Hardening before demand exists spends money on a problem you may not have
+STEP 2: The reality
+It lived entirely in a slide deck and a handful of low-fidelity mockups. No working prototype. No validated clinical workflow.
 
-✅ Full custom build or ongoing capacity - a conversation for Manifera's services
-✅ A regulated build-out needs a partner with prior work in that exact space
-✅ Not validated yet? Test cheaply, come back once people ask for it
-✅ A mismatched engagement costs more than the invoice, in time lost
+STEP 3: The regulatory catch
+The conversation surfaced a near-certain classification as a regulated medical device once it processed real patient data for clinical decision-making.
 
-We'd rather spend fifteen minutes telling you **LaunchStudio** isn't the fit than solve a problem we can't. 🧭
+STEP 4: The redirect
+Rather than scope an engagement to harden a prototype that didn't exist, for a regulatory category the service isn't built to navigate, the intro call redirected Yusuf on both counts at once.
 
-His result: spent six weeks validating a simpler version, confirmed interest from two clinics, then opened a conversation about the regulated build. 🚀
+STEP 5: Build simpler first
+A non-clinical version: a wellness-tracking tool without diagnostic claims, to test demand and workflow assumptions cheaply.
 
-👉 Describe your project honestly - we'll reply within one business day, even if that's "not us": https://launchstudio.eu/en/blog/when-launchstudio-isnt-the-right-fit
+STEP 6: Plan the regulated build separately
+A structured conversation about what a properly regulated build would require, once the concept was validated and the clinical scope clearer.
+
+STEP 7: Six weeks of testing
+Yusuf built and tested the non-regulated version himself in Bolt, and validated real interest from two physiotherapy clinics.
+
+STEP 8: The real conversation
+Only then did the regulated build-out discussion begin, with a validated concept and much clearer scope than going in cold.
+
+"They talked me out of paying them for something that wasn't ready to be paid for. That's the reason I trusted them enough to come back six weeks later with an actual conversation worth having." - Yusuf Aydın
+
+Is your idea ready to be hardened, or still ready to be tested?
+
+https://launchstudio.eu/en/blog/when-launchstudio-isnt-the-right-fit
 
 #AINativeFounder #StartupAdvice #LaunchStudio #Manifera #FounderLife #HealthTech

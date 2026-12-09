@@ -1,21 +1,27 @@
-🚨 Femke was three days from signing when a friend told her to ask one question: "will the code live in my GitHub account from day one?" The answer - "transferred once the project wraps up" - changed everything. 😳
+A letter to the founder about to wire a deposit to a developer
 
-"What if they hold my code hostage" isn't one fear, it's three disguised as one. Here's how to make each of them structurally impossible: 🧠
+Dear founder,
 
-❌ The developer's plan was to keep the repository under his own account "for cleaner version control" until final delivery
-❌ Stripe and Supabase accounts would also be created under his logins "to keep things simple," credentials shared over email at handover
-❌ Formal escrow gets reached for as a magic fix, but it's often a substitute for the simpler protection: owning the repo from commit one
-❌ Owning every file still leaves you dependent on the original developer if nobody documented the architecture or deployment process
+Ask one question before any money moves: will the code live in a GitHub repository under my account, from the start?
 
-✅ Insist the repository lives under your organization from the first commit, with you as admin throughout
-✅ Register every infrastructure account - hosting, database, domain, payments - under your own login, developer added as collaborator
-✅ Ask for handover documentation as a named line item: architecture overview, deployment guide, list of every external service
-✅ Notice resistance to any of this - it's the most important information you'll get in the entire relationship
+Femke Aarts was three days from signing with a freelance developer to finish her subscription-box platform in Eindhoven. A friend who'd been burned before told her to ask exactly that.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every engagement puts your repository and accounts in your hands from day one. 🔑
+The answers:
+- the code would be "transferred once the project wraps up", living in his own repository until then for "cleaner version control",
+- the Stripe and Supabase accounts would also be created under his logins, "to keep things simple",
+- credentials would be shared over email at handover.
 
-Her result: Femke declined the risky arrangement and launched with a partner who set up GitHub, Supabase, and Stripe under her own ownership - live in 12 business days, the hostage scenario structurally impossible rather than merely unlikely. 🚀
+He wasn't lying, and he probably would have transferred everything fine. But Femke declined the engagement.
 
-👉 Ask any partner to describe their ownership model before discussing price: https://launchstudio.eu/en/blog/what-if-they-hold-my-code-hostage
+Instead, she brought in a partner who set up the GitHub organisation, Supabase project and Stripe account under her own ownership on day one, with the developer added as a collaborator. The identical work, on roughly the same timeline, with the hostage scenario structurally impossible rather than merely unlikely. Launch Ready package, access control and payment integration, all infrastructure under founder ownership from day one: live in 12 business days.
+
+"He wasn't lying to me, and he probably would have transferred everything fine. But 'probably fine' isn't the same as 'can't go wrong,' and it turned out the second version cost nothing extra to ask for." - Femke Aarts
+
+Own it from day one,
+The LaunchStudio team
+
+P.S. Whose login created your Stripe account?
+
+https://launchstudio.eu/en/blog/what-if-they-hold-my-code-hostage
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

@@ -15,7 +15,7 @@ target_persona: "CFO / CTO of a subscription business"
   "description": "A practical guide to subscription billing for SaaS and subscription businesses: billing models, the subscription lifecycle, plan changes and proration, usage-based pricing and metering, invoicing and taxes, payment collection and strong customer authentication, dunning, credits and refunds, revenue recognition under IFRS 15, build versus buy, integration with accounting and CRM, testing billing logic, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-03",
+  "datePublished": "2027-03-02",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/subscription-billing-software"},
   "about": [{"@type": "Thing", "name": "Subscription billing"}, {"@type": "Thing", "name": "Recurring revenue"}],

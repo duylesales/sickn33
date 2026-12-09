@@ -1,21 +1,24 @@
-🚨 Every test during development had ~10 properties - always fit in one API response. He had no idea 80% of a real client's listings were silently vanishing into an unhandled second page. 📄
+MakelaarSync: how a sync tool silently dropped most of a big agency's listings, step by step.
 
-Third-party integrations tested against clean data behave completely differently once real, messy data arrives. 🧠
+STEP 1: The build
+Tim Bosscher, a former real estate assistant in Almelo, built MakelaarSync with Cursor. It synchronises property listings between a real estate agency's internal system and several public listing platforms. During development he tested the integration against a handful of sample properties, all fitting comfortably within a single API response.
 
-❌ Development testing never approaches real rate limits - production concurrent usage hits them directly
-❌ AI-generated code assumes a consistent response shape based on whatever test calls happened to return
-❌ No pagination handling = silently returns only page one, forever, with zero error
-❌ Token refresh logic often goes unimplemented - dev sessions rarely last long enough to trigger it
+STEP 2: The bigger customer
+He onboarded a larger agency with several hundred active property listings.
 
-✅ Explicit rate-limit handling with backoff and retry, not generic failure
-✅ Defensive parsing that validates response shape instead of assuming it
-✅ Pagination handling for any endpoint that CAN return large result sets
-✅ Monitor provider changelogs - APIs evolve outside your control, with no code change on your end
+STEP 3: The symptom
+Some listings simply weren't appearing on the public platforms, despite existing correctly in the agency's internal system. MakelaarSync was only syncing the first fifty listings from each agency and silently ignoring the rest. No error. No warning.
 
-At **LaunchStudio**, we harden integrations against exactly these real-data conditions as standard. Backed by Manifera's experience integrating dozens of third-party services in production. 🛡️
+STEP 4: The diagnosis
+LaunchStudio identified it immediately: no pagination handling at all. Tim's testing had never produced a dataset large enough to span multiple response pages. The review also found no rate-limit handling, which would likely have caused similar silent failures as sync volume grew.
 
-His result: pagination + rate-limit handling fixed - recovering listings that were quietly never syncing. 🚀
+STEP 5: The fix
+Proper pagination handling across all of MakelaarSync's API integrations, plus rate-limit backoff logic and response validation. 6 business days, €1,500. It closed a gap that had silently kept over 80% of the larger agency's listings off the public platforms they were paying to be synced with.
 
-👉 Get your integrations tested against real-data conditions: https://launchstudio.eu/en/blog/api-connections-what-breaks-prototype-meets-real-data
+"Every test I ran during development had maybe ten properties in it, which always fit in one response perfectly. It never crossed my mind that a bigger agency's real listing count would actually span multiple pages of a response - and nothing in the app told me it was silently dropping most of them." - Tim Bosscher
+
+Has your integration ever been tested with more data than fits on one page?
+
+https://launchstudio.eu/en/blog/api-connections-what-breaks-prototype-meets-real-data
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #APIIntegration

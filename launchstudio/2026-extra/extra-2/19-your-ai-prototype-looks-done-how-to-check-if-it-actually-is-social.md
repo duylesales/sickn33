@@ -1,20 +1,33 @@
-🚨 A volunteer developer opened the browser's dev tools out of habit while evaluating a donation platform as a vendor - and found Stripe's SECRET key sitting directly in the bundled frontend JavaScript. Donations had been processing successfully the entire time. 💳
+SchenkPunt's exposed Stripe key, by the numbers.
 
-"Looks done" is optimized specifically to produce that impression, regardless of what's actually happening underneath. Here's a free, two-minute check. 🧠
+One donation platform
+Wouter Smeets, a former nonprofit program coordinator in Dordrecht, built SchenkPunt with v0: an AI-assisted platform helping small nonprofits collect and track recurring donations, integrated with Stripe.
 
-❌ Every browser's dev tools show the raw JavaScript bundle sent to every visitor - publicly visible, not a hidden hacking technique
-❌ Search that bundle for "sk_", "secret", "private" - a key that should only exist server-side may have ended up in code sent to every browser
-❌ AI tools use whichever key was given in the prompt without distinguishing publishable from secret - if you pasted the wrong one, it has no way to know
-❌ A working payment flow doesn't rule this out - the mistake doesn't necessarily produce an error, it just sits there readable by anyone
+One volunteer developer
+Helping another nonprofit evaluate SchenkPunt as a vendor, they opened the browser's developer tools out of habit.
 
-✅ Open Network/Sources tab, search for secret-key patterns - five minutes, real signal
-✅ A proper audit checks every integration systematically, confirms correct key type in each context
-✅ The same two-tier key structure (publishable vs. secret) is standard across Stripe, Mollie, and PayPal alike
+One secret key
+Stripe's secret key, sitting directly in the bundled frontend JavaScript, readable by anyone who did the same.
 
-At **LaunchStudio**, this systematic key-and-secrets audit is a standard first step in our production-readiness review. Backed by Manifera's 11+ years integrating Stripe and Mollie securely. 🛡️
+The entire checkout integration
+LaunchStudio's review confirmed the secret key had been used in place of the publishable key throughout.
 
-His result: exposed key rotated, publishable/secret usage correctly separated - donation flow completely untouched. 🚀
+Zero visible symptoms
+Donations processed successfully the whole time.
 
-👉 Describe what you're building - we reply within one business day: https://launchstudio.eu/en/blog/your-ai-prototype-looks-done-how-to-check-if-it-actually-is
+Three fixes
+The exposed Stripe key rotated immediately. Publishable and secret key usage correctly separated across frontend and backend. The rest of the integration audited for similar mistakes.
+
+Zero disruption
+To the donation flow nonprofits were already using.
+
+5 business days, €1,400
+Stripe key audit and secure integration remediation.
+
+"Donations were processing successfully the entire time, so nothing about using the app ever suggested anything was wrong. It took a volunteer with a developer background poking around out of habit to find it." - Wouter Smeets
+
+Which Stripe key is in your frontend code?
+
+https://launchstudio.eu/en/blog/your-ai-prototype-looks-done-how-to-check-if-it-actually-is
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #Payments

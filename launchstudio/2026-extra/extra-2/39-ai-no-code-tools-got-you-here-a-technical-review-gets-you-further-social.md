@@ -1,20 +1,20 @@
-🚨 A parent contacted support, confused after briefly seeing what looked like a fragment of a different family's conversation flash on screen while navigating between messages. Conversation IDs were sequential and predictable - the endpoint never verified the requester was actually a participant. 💬
+Picture a parent scrolling through tutoring messages and, for barely a second, seeing a fragment of a different family's conversation.
 
-AI no code tools built impressive functionality with zero lines of code written by hand. It took one confused parent to reveal the messaging feature wasn't keeping conversations as separate as everyone assumed. 🧠
+Easy to dismiss as a glitch. This parent didn't. She contacted support.
 
-❌ A messaging feature seems simple - but every retrieval request needs to explicitly verify the requester is actually a participant in that specific conversation
-❌ No-code and AI tools correctly implement the described, tested behavior - sending, displaying to intended participants - because that's what gets tested
-❌ Two test accounts messaging each other and confirming both see it correctly proves nothing about whether a third, uninvolved account could retrieve it too
-❌ Messaging gaps carry a particular kind of trust risk - conversations people reasonably expect to stay private between named participants
+The app was LesMaatje, an AI-assisted tutoring marketplace connecting families with independent tutors. Nadia Bouras, a former school administrator in Doetinchem, built it largely with v0 and a connected no-code backend, including built-in messaging for coordinating lessons.
 
-✅ Add an explicit participant check to every message and conversation-retrieval request
-✅ Confirm the requester is genuinely one of the actual participants before returning anything
-✅ Apply consistently across the entire messaging feature - even a well-known plugin's reputation doesn't guarantee correct configuration
+LaunchStudio's review found what was behind the flash:
+- conversation IDs were sequential and predictable,
+- the message-retrieval endpoint didn't verify that the requester was a participant in the requested conversation,
+- under specific navigation timing, that could briefly expose the wrong conversation's content.
 
-At **LaunchStudio**, we audit exactly this kind of feature for founders who built with no-code and AI-assisted tools. Backed by Manifera's 11+ years building secure, multi-party communication features. 🛡️
+The fix added explicit participant verification to every conversation and message request. That closed the exposure entirely, whatever the navigation timing and however guessable the IDs. The messaging interface and user experience didn't change. Messaging access control audit and participant verification: 6 business days, €1,800.
 
-Her result: explicit participant verification added to every conversation request, closing the exposure without changing the messaging experience. 🚀
+"It was just a flash on screen, barely a second, and I could have easily written it off as a glitch. I'm genuinely glad that parent mentioned it instead of assuming it was nothing." - Nadia Bouras
 
-👉 Share a link to your prototype - we'll look it over for free: https://launchstudio.eu/en/blog/ai-no-code-tools-got-you-here-a-technical-review-gets-you-further
+Does your messaging check that the person asking is actually in the conversation?
+
+https://launchstudio.eu/en/blog/ai-no-code-tools-got-you-here-a-technical-review-gets-you-further
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #NoCode

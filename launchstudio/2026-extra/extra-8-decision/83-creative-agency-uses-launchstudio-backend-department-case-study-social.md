@@ -1,21 +1,25 @@
-🎨 An €38,000 project landed on his desk: an interactive carbon-audit portal with client logins, automated PDF reports, and subscription billing. Turn it down, and the client walks straight to a technical agency that might poach the branding retainer too. 😳
+CASE FILE: A design studio that kept the whole project
 
-Creative agencies keep getting asked for software their team was never built to ship. Here's the dilemma - and how one 8-person studio solved it: 🧠
+SUBJECT: Studio Koppel, an 8-person branding and interactive design studio in Utrecht, led by co-founder and Creative Director Maarten van Leeuwen.
 
-❌ Hiring a senior full-stack engineer in the Netherlands runs €85,000–€110,000 a year - brutal fixed payroll on project-based revenue
-❌ A single freelancer on retainer means one point of failure - a holiday or better offer exposes the whole delivery timeline
-❌ Enterprise clients now expect RLS, SSO, and audit logging - expertise that typically requires a team, not one hire
-❌ Declining the scope hands the client's technical relationship (and future budget) to a competitor
+THE BRIEF: A longstanding client, a sustainable energy consultancy with over 150 corporate accounts, wanted an interactive carbon footprint audit portal: client logins, automated PDF report generation and subscription billing. Budget: €38,000.
 
-✅ White-label partnership - LaunchStudio builds the backend, the agency keeps 100% of the client relationship
-✅ Fixed-scope pricing locked in before work begins, so agency margin is protected from the signed proposal onward
-✅ Multi-tenant Postgres with RLS, automated signed PDF certificates, and Google/Azure AD SSO - built to pass a procurement security review
-✅ €7,200 (Launch & Grow custom scope: full enterprise backend + PDF worker + SSO) - delivered in 6 weeks, two weeks early
+THE RISK: Turning down the development portion meant handing the client to an outside technical agency that might eventually poach the branding retainer too.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineer delivery center and 11+ years of enterprise experience, agencies pitch software scopes with the same confidence as a brand refresh. 🔍
+DIVISION OF WORK:
+- Studio Koppel designed the full UI in Figma and built interactive components with Lovable and React.
+- LaunchStudio built the architecture underneath: a multi-tenant PostgreSQL database on Supabase with granular organisational permissions, a server-side carbon calculation engine, a background worker generating signed, tamper-evident PDF audit certificates, multi-currency billing via Stripe and Mollie with automated tax, and enterprise SSO (Google Workspace and Microsoft Azure AD).
 
-Studio Koppel captured over €30,000 in gross margin on that single project while keeping 100% client ownership. 🚀
+KEY DETAILS:
+- Row-Level Security scoped to each account's organization_id, so one client's audit data is never queryable from another session, even if the application layer has a bug.
+- Certificates rendered server-side in a Supabase Edge Function and signed with a detached cryptographic signature, a requirement the consultancy's compliance team called non-negotiable.
 
-👉 Partner with LaunchStudio to offer full-stack development without the hiring overhead: https://launchstudio.eu/en/blog/creative-agency-uses-launchstudio-as-backend-department
+VERDICT: Delivered in 6 weeks, two weeks ahead of schedule. LaunchStudio's fixed-price backend: €7,200 (Launch & Grow Custom Scope). Studio Koppel captured over €30,000 in gross margin and kept 100% of the client relationship.
+
+STATEMENT: "Before LaunchStudio, we were leaving tens of thousands of euros on the table every quarter because we were terrified of botching backend security. Now, we pitch custom web applications with complete confidence, knowing we have 120+ senior engineers backing up our designs." - Maarten van Leeuwen
+
+Which client projects is your studio handing away because of the backend?
+
+https://launchstudio.eu/en/blog/creative-agency-uses-launchstudio-as-backend-department
 
 #LaunchStudio #Manifera #CreativeAgency #WhiteLabel #AgencyLife #WebDevelopment #SaaS

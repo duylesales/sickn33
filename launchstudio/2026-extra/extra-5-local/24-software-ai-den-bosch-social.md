@@ -1,25 +1,25 @@
-BEFORE ➜ AFTER: CivicDesk, Den Bosch 🏛️
+CivicDesk and the lost status update (dramatized, real facts)
 
-Thijs Verhoeven is a developer. He built CivicDesk, a citizen-request tracking tool for small municipalities, with v0 in about three weeks, and he could read every line of the generated backend. What he hadn't stress-tested: two staff members updating the same request at the same moment.
+MUNICIPAL STAFF MEMBER: I updated this citizen request this morning. My change is gone.
+COLLEAGUE: I updated it too. Around the same time.
+MUNICIPAL STAFF MEMBER: Then which one counts? And where's the record of mine?
+COLLEAGUE: There isn't one.
 
-During a pilot with a small Noord-Brabant gemeente, exactly that happened.
+That happened during a pilot with a small Noord-Brabant gemeente. Thijs Verhoeven, a solo technical founder in Den Bosch, had built CivicDesk with v0 over roughly three weeks: citizen-request tracking for small municipalities.
 
-BEFORE: Two people edit one citizen request at once, and nothing notices.
-AFTER: Optimistic locking catches the conflict.
+THIJS: I'm a developer. I read the backend v0 generated. It looked fine.
+ENGINEER: It is fine, for one user at a time. When two staff members write to the same request at once, one update silently overwrites the other. No conflict warning, no audit trail.
+THIJS: For government-adjacent software, that's disqualifying.
+ENGINEER: Agreed. We'll add optimistic locking on request records, an audit log tracking every field change with a timestamp and user ID, and the database-level constraints v0's schema left out.
+THIJS: How long?
+ENGINEER: 7 business days. €1,600.
 
-BEFORE: One staff member's status update silently overwrites the other's.
-AFTER: Database-level constraints that v0's generated schema had left out.
-
-BEFORE: No record of which change was lost.
-AFTER: An audit log of every field change, with timestamp and user ID.
-
-BEFORE: Unexplained data loss, which disqualifies government-adjacent software.
-AFTER: CivicDesk passed its next municipal procurement review, with the audit trail named as meeting the record-keeping requirement.
-
-Time: 7 business days. Cost: €1,600.
+Epilogue: CivicDesk passed its next municipal procurement review, and the audit trail was specifically cited as meeting their record-keeping requirement.
 
 "I could read the code v0 gave me. What I couldn't see was what it hadn't accounted for. That's a different skill, and LaunchStudio had it." - Thijs Verhoeven
 
-Building software for a gemeente with AI? Plan for two people clicking Save at once: https://launchstudio.eu/en/blog/24-software-ai-den-bosch
+What happens in your app when two people save the same record at once?
+
+https://launchstudio.eu/en/blog/24-software-ai-den-bosch
 
 #AINativeFounder #LaunchStudio #Manifera #SoftwareArchitecture #DenBosch

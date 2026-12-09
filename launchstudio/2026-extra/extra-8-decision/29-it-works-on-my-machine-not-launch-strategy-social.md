@@ -1,21 +1,26 @@
-🚨 Her code had never failed once in weeks of solo testing. It took about 40 real users logging in at the same time to break it in the first hour. 😳
+CASE FILE: "It works on my machine" meets fifty paying customers
 
-"It works on my machine" has been an engineering joke for decades - because it's a real predictor of what's about to go wrong: 🧠
+SUBJECT: PulseMetrics, an analytics dashboard for e-commerce stores, built with v0 by Yara Hulshof, a self-taught developer in Dordrecht.
 
-❌ Local testing = one developer, one browser tab, one configuration
-❌ Production = concurrent users, real network conditions, real data volume
-❌ AI tools validate code against the environment they were generated in - not production
-❌ Being technical doesn't mean you can predict conditions you've never observed
+CONTEXT: Yara tested thoroughly on her own laptop for weeks. Her code never once failed during that testing. Confident, she opened PulseMetrics to her first fifty paying customers on launch day, without a staging environment or a load test.
 
-✅ Race conditions, stale env vars, migration timeouts only show up under real load
-✅ A staging environment mirroring production catches what local never can
-✅ Load testing simulates real concurrent usage, not sequential solo clicks
-✅ This is a structural gap, not a sign your code is bad
+EVIDENCE:
+- Within the first hour, PulseMetrics began returning stale, occasionally cross-account dashboard data to a growing number of customers logging in at the same time.
+- The cause: a race condition in how dashboard data was cached.
+- It never surfaced in her testing, because she never had more than one browser tab open against the app at once.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we test AI-built codebases against production-like conditions before real users ever do. 🛡️
+FINDINGS (LaunchStudio, same day): The issue traced directly to a caching layer that assumed single-user access patterns. A reasonable assumption during solo local testing, and one that broke immediately under concurrent production load.
 
-Her result: caching logic fixed for real concurrency, staging environment built - every future release load-tested before launch. 🚀
+REMEDY (Launch Ready Package, concurrency fix and staging environment setup, live in 8 business days, €2,500):
+- Caching logic corrected to handle concurrent access safely.
+- A staging environment configured to mirror production.
 
-👉 Tell us what your local testing hasn't covered yet: https://launchstudio.eu/en/blog/it-works-on-my-machine-not-launch-strategy
+VERDICT: Yara now load-tests every future release against that staging environment before any real launch.
+
+STATEMENT: "My code had never failed for me, not once, in weeks of testing. It took about forty real users at the same time to prove that had never actually meant what I thought it meant." - Yara Hulshof
+
+Has your app ever been tested by more than one user at the same time?
+
+https://launchstudio.eu/en/blog/it-works-on-my-machine-not-launch-strategy
 
 #ProductionReady #IndieHacker #LaunchStudio #Manifera #SoftwareEngineering #SaaS

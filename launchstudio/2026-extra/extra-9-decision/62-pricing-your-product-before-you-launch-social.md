@@ -1,21 +1,29 @@
-🚨 Two nights before launch, Femke was choosing flat vs. tiered pricing - only to realize her Lovable app never built the limits her tiers were meant to enforce. 😳
+A letter to the founder with a three-tier pricing page
 
-Founders treat pricing as a whiteboard decision handed off as copy. It isn't: 🧠
+Dear founder,
 
-❌ Tiered pricing needs plan enforcement at the moment of use, not just at checkout
-❌ Proration - crediting a mid-cycle upgrade correctly - is what AI checkouts skip
-❌ A one-time-purchase system often has no "account" concept, which bites later
-❌ VAT-inclusive vs. VAT-added gets decided silently, usually by accident
+Is your pricing page a promise your code actually keeps?
 
-✅ Settle the shape of pricing - flat, tiered, usage, one-time - before backend work starts
-✅ Ask: "if I invoiced tomorrow, what sets the amount?" - the answer reveals what to build
-✅ Two tiers with limits checked in code beat three tiers only shown on a page
-✅ Write the pricing logic down for whoever builds payments
+Femke Bakker, founder of Rosterly, a staff-scheduling tool for small retail chains built in Lovable, launched with three tiers: Starter, Growth and Enterprise, designed to signal room to scale.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we treat payments and pricing as one decision. 💳
+Six weeks in, a Growth-tier customer added a ninth team member. That was supposed to trigger an upsell prompt to Enterprise. Nothing happened.
 
-Her result: tier enforcement and proration went live in 11 days, and four over-using accounts upgraded within a month - revenue the page promised but never collected. 🚀
+The tier limits on the pricing page had never been implemented anywhere in the application logic. Every account, whatever its tier, had identical access. Customers could quietly use Enterprise-level features at Starter prices, a revenue leak, and in one case a support headache when a customer assumed a Starter limit was a bug.
 
-👉 Use the price calculator to see what your pricing model adds to the build: https://launchstudio.eu/en/blog/pricing-your-product-before-you-launch
+When Femke reached out, the LaunchStudio scoping call:
+- mapped her three advertised tiers to real, enforced limits in the codebase,
+- added proration for mid-cycle upgrades,
+- built metering to flag accounts approaching their tier's team-size cap.
+
+Tier enforcement went live in 11 business days (Launch & Grow Package, €2,900). In the first month, four accounts that had been quietly over-using their tier upgraded to the correct plan, recovering revenue the pricing page had promised but never collected.
+
+"My pricing page was a promise my code wasn't keeping. I didn't realize how much of 'pricing' was actually a backend problem until it was costing me real revenue every month." - Femke Bakker
+
+Check the code behind the price,
+The LaunchStudio team
+
+P.S. If a customer exceeds their tier limit today, what actually happens?
+
+https://launchstudio.eu/en/blog/pricing-your-product-before-you-launch
 
 #SaaS #PricingStrategy #LaunchStudio #Manifera #StartupGrowth #ProductionReady

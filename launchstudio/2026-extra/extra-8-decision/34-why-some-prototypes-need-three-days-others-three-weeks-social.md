@@ -1,21 +1,25 @@
-⏱️ Two prototypes. Same AI tool. Same polish. One needs 3 days of hardening. The other needs 3 weeks. Here's why that's not inconsistency - it's math. 🧮
+CASE FILE: The three-day surprise
 
-Founders constantly misjudge their own timeline in both directions. The truth: 🧠
+SUBJECT: FactuurFlow, an invoicing and expense-tracking tool for small Dutch businesses, built with Bolt by Quirijn Baas, an accountant turned founder in Zwolle.
 
-❌ Visual polish and structural risk are produced by completely different processes
-❌ A clean-looking demo tells you nothing about what's underneath
-❌ "My app looks as complex as theirs" is not a reliable data point
-❌ Self-estimating without opening the codebase is basically guessing
+EXPECTATION: Quirijn assumed FactuurFlow needed the full three-week engagement he'd seen quoted for a friend's more complex marketplace app. From the outside it looked "at least as complicated": a dashboard, recurring billing and PDF generation, all working smoothly in his testing.
 
-✅ What matters: what data flows through it, how many integrations, how it was built
-✅ Sensitive data + more integrations = more surface area to verify
-✅ A careful, prompt-by-prompt build often needs far less work than a rushed one
-✅ Only a scoping call - not a screenshot - reveals the real number
+EVIDENCE (once an engineer actually opened the codebase):
+- A single external integration: one payment processor, already reasonably well-scoped.
+- No multi-tenant data isolation problem: each business's data was already cleanly separated by design.
+- A consistent, carefully built codebase, reflecting Quirijn's habit of reviewing every generated block before accepting it.
+- The actual gaps were narrow: a few hardcoded API keys and missing rate limiting on the invoice-generation endpoint.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we scope every project individually. No flat timelines. 📋
+REMEDY (LaunchStudio, Launch Ready Package, credential rotation and rate limiting, live in 3 business days, €950):
+- Credentials rotated and moved into proper environment configuration.
+- Rate limiting added to the invoice-generation endpoint.
 
-His result: budgeted for 3 weeks based on a friend's app, actually needed 3 days. 🚀
+VERDICT: FactuurFlow launched at a fraction of the timeline and cost Quirijn had budgeted for, based on a friend's unrelated project. What decides scope isn't how complicated an app looks, but its data and its integrations.
 
-👉 Get your real timeline, not a guess: https://launchstudio.eu/en/blog/why-some-prototypes-need-three-days-others-three-weeks
+STATEMENT: "I'd mentally prepared for three weeks and a much bigger invoice, based on someone else's app that had nothing to do with mine. The actual answer was three days, because the questions that actually mattered - my data, my integrations - turned out to be simple." - Quirijn Baas
+
+Are you budgeting from your own app, or from someone else's?
+
+https://launchstudio.eu/en/blog/why-some-prototypes-need-three-days-others-three-weeks
 
 #SaaSFounder #MVP #ProductionReady #LaunchStudio #Manifera #AICoding

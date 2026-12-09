@@ -1,21 +1,37 @@
-🚨 "I used to hand clients a recommendation and watch them struggle to execute it. Now I hand them a working product." A consulting relationship went from "that was helpful" to "you're indispensable" - without him writing a line of code. 😳
+From advice to a working product: one consultant's engagement, in numbers.
 
-Bolt let him prototype a client's solution live in the meeting. But a demo isn't a product - and the gap between the two used to be exactly where his consulting value ended. 🧠
+1 consultant
+Martijn Dekker, a freelance business consultant in The Hague, helps Dutch SMEs digitise their operations. For years his deliverables stopped at "you need a tool that does X". With Bolt, he could prototype X in the same session, but production still wasn't his to deliver.
 
-❌ A Bolt prototype looks finished in a demo but runs on scaffolding meant for exploration - no real auth, no persistent multi-user database, no payments
-❌ 60+ catering staff needed role-based access (managers vs. staff) - the prototype had none
-❌ No notification system when shifts were assigned or swapped, no payroll-ready hour logging
-❌ Most consultants can't cross the "advice to execution" gap themselves, and most clients can't find or vet a developer on their own
+1 catering client
+A mid-sized catering company in Delft needed a staff scheduling and shift-swap tool, matching staff to events by certification (food safety, alcohol service, first aid), proximity and hourly-rate preferences.
 
-✅ Supabase auth with two roles enforced through RLS, so staff queries only ever return their own data
-✅ Full PostgreSQL schema with certifications, shift assignments, and swap requests properly linked
-✅ Mollie-connected hour logging exporting straight into the client's existing payroll software
-✅ Delivered white-label under his name - the client never knew LaunchStudio existed
+60+ staff
+Who needed role-based authentication, a persistent database, notifications and hour logging. The Bolt prototype had the matching UI, not the backend.
 
-At **LaunchStudio**, backed by Manifera's engineering team, freelancers and consultants get an invisible delivery capability - you describe the business problem, we build the backend. 🔍
+5 backend pieces, white-label, from LaunchStudio
+1. Supabase auth with manager and staff roles, enforced through RLS.
+2. A proper PostgreSQL schema for staff, events, certifications, assignments and swaps.
+3. Hour logging connected to Mollie, exported as a payroll-ready CSV.
+4. Resend emails on assignment, swap request and swap approval.
+5. Vercel deployment on a subdomain that felt like the client's own.
 
-His result: 64 staff onboarded, 147 shift assignments processed in month one, replacing 12 hours/week of WhatsApp-and-Excel chaos - €6,200 billed, €3,400 margin on top of his consulting fee. 🚀
+12 business days, €2,800
+Launch & Grow Package.
 
-👉 Tell us about your client engagement: https://launchstudio.eu/en/blog/freelance-consultant-bolt-prototype-revenue-product
+64 staff live
+First month: 23 events, 147 shift assignments, 31 shift swaps.
+
+12 hours per week
+The operations manager's estimate of the time WhatsApp groups, Excel sheets and phone calls used to consume.
+
+€6,200 billed, €3,400 margin
+On top of Martijn's consulting fee.
+
+"I used to hand clients a recommendation and watch them struggle to execute it. Now I hand them a working product. The consulting relationship went from 'that was helpful' to 'you're indispensable.'" - Martijn Dekker
+
+What recommendation could you deliver as a working product instead?
+
+https://launchstudio.eu/en/blog/freelance-consultant-bolt-prototype-revenue-product
 
 #LaunchStudio #Manifera #WhiteLabel #Freelancer #VibeCoding #BoltAI #FixedPrice

@@ -1,20 +1,28 @@
-🚨 Every lesson completion and quiz attempt tracked in Tygo Peters's e-learning app was quietly sending the full name and email of minors to a third-party analytics tool - with no data processing agreement covering that use, and no one who'd decided it should happen. 😳
+CASE FILE: An analytics tool that knew every student's name
 
-🧠 Adding analytics is a five-minute integration. Deciding what data that integration is allowed to send is a decision most AI coding tools never surface - so it defaults to "everything."
+SUBJECT: LeerVolg, an e-learning progress tracking SaaS used by schools, built with Cursor by Tygo Peters, a founder in Wageningen.
 
-❌ The AI wired the tracking call to whatever user object was already in memory - name and email included, by default
-❌ Nobody had reviewed what fields were actually leaving the system, because nothing flagged it as a decision to make
-❌ Full names and emails of students sat inside a vendor's platform with no review of their data-handling practices
-❌ This risk category scales with sensitivity - education, healthcare, and financial data carry obligations a general productivity app never triggers
+ACTION: To understand engagement, Tygo added a popular third-party analytics tool to track lesson completions and quiz attempts, following the AI-generated integration exactly as suggested. The dashboard filled with useful data immediately.
 
-✅ Track events with a stable hashed identifier, never a name or email
-✅ Keep the mapping between that identifier and real identity inside your own database, not the vendor's
-✅ Audit exactly what fields attach to every event before instrumentation ships, not after someone asks
+EVIDENCE:
+- Every tracked event sent the full student name and email address as standard event properties.
+- That data was already attached to the user object the tracking call referenced.
+- Nothing in the setup flagged it.
+- Full names and emails of minors sat inside a third-party analytics platform.
+- No data processing agreement covered that use, and the vendor's handling of student information had never been reviewed.
 
-At **LaunchStudio**, this kind of data-flow audit is a few hours of focused work - backed by Manifera's enterprise-grade privacy review process. 🛡️
+REMEDY (LaunchStudio, analytics audit, identifier hashing and vendor data-flow documentation, 5 business days, €850):
+- Every analytics call in the codebase audited.
+- Identifying fields replaced with a hashed, non-reversible student identifier.
+- The mapping between identifier and real student records kept in LeerVolg's own database, out of the vendor's reach.
+- Dashboard metrics working exactly as before.
 
-His result: LeerVolg's analytics now carry zero personally identifiable student data, and Tygo has documentation ready for any school's data protection review. 🚀
+VERDICT: Zero personally identifiable student data in analytics, with documentation of exactly what leaves the platform, ready for any school's data protection review.
 
-👉 Want to know what your analytics tool is actually receiving? Ask us: https://launchstudio.eu/en/blog/usage-analytics-privacy-safe-ai-saas
+STATEMENT: "I would never have knowingly sent student names to a third-party tool. The fact that it happened automatically, without anyone deciding it, was the scariest part." - Tygo Peters
+
+What personal data are your analytics events sending without anyone deciding it?
+
+https://launchstudio.eu/en/blog/usage-analytics-privacy-safe-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #DataPrivacy #EdTech

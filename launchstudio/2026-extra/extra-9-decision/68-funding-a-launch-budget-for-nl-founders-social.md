@@ -1,21 +1,33 @@
-🚨 Nienke spent two months on a subsidy application for €4,000 in launch hardening - before getting a single quote for the work. 😳
+Two months on a grant application, before getting a single quote. Klantlijn, step by step.
 
-You don't need €50,000 to launch, just €800–€7,500 - yet founders reach for the heaviest funding route before checking if they need it: 🧠
+STEP 1: The founder
+Nienke van Dijk, a former marketing consultant with no technical background, built Klantlijn, a customer-feedback collection tool for small Dutch retailers, using Bolt.
 
-❌ A grant decision can add months to a launch savings alone could cover
-❌ WBSO reduces labor cost you're already paying, not cash for a fixed-price service
-❌ Equity given up at the earliest, lowest valuation is expensive for a small need
-❌ Program terms shift with budget cycles - treat any figure as a starting point
+STEP 2: The budget
+She set aside €4,000 for launch hardening.
 
-✅ Get the real number first - the actual gap is often smaller than budgeted
-✅ Qredits microcredit exists for founders with no collateral a bank would accept
-✅ Bootstrapping is often fastest - no timeline, dilution, or debt
-✅ Routes combine: savings, a right-sized Qredits loan, WBSO running for later R&D
+STEP 3: The detour
+She spent nearly two months researching and preparing a regional innovation subsidy application, before getting a single quote for what the engineering work would actually cost.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we price the actual gap with a fixed quote before you chase a number. 💶
+STEP 4: The nudge
+A conversation at a local founder meetup pushed her to book a scoping call alongside the grant application, instead of waiting for it to resolve.
 
-Her result: launched on savings seven weeks before the subsidy decision, at €2,200 - nearly half her budget. 🚀
+STEP 5: The real number
+The LaunchStudio quote came back at €2,200 for the specific gaps Klantlijn needed closed. Smaller than her budget, and well within savings she already had.
 
-👉 Describe your project - we'll reply within one business day with a realistic price range: https://launchstudio.eu/en/blog/funding-a-launch-budget-for-nl-founders
+STEP 6: The comparison
+The subsidy application, still pending months later, would have delayed her launch by a full quarter, for money she turned out not to strictly need.
+
+STEP 7: The launch
+Klantlijn went live in 8 business days on the Launch Ready Package, funded entirely from existing savings, seven weeks before the subsidy decision came back.
+
+STEP 8: The grant, reframed
+She still pursued it, for a later product iteration, now knowing the gap between how long funding routes take to resolve and how long a fixed-price quote takes to arrive.
+
+"I was solving a funding problem I hadn't actually confirmed the size of yet. Getting the real number first would have saved me two months of assuming I needed a grant I didn't end up needing." - Nienke van Dijk
+
+Have you confirmed the size of the funding problem you're solving?
+
+https://launchstudio.eu/en/blog/funding-a-launch-budget-for-nl-founders
 
 #EUStartups #FounderLife #LaunchStudio #Manifera #AINativeFounder #DutchStartups

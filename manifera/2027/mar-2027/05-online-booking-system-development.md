@@ -15,7 +15,7 @@ target_persona: "Operations Director / Product Owner"
   "description": "A practical guide to developing online booking and reservation systems: when custom booking software makes sense, modelling resources and availability, rules and buffers, preventing double bookings with transactions and holds, time zones, calendar synchronisation with iCalendar, CalDAV, Google and Microsoft calendars, payments and deposits, cancellations and no-shows, notifications, capacity and pricing, accessibility, integrations, performance under peak demand, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-04",
+  "datePublished": "2027-03-03",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/online-booking-system-development"},
   "about": [{"@type": "Thing", "name": "Booking system"}, {"@type": "Thing", "name": "Scheduling software"}],

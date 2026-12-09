@@ -1,21 +1,28 @@
-🚨 3 prospective customers saw a frozen, blank screen during a busy conference weekend. He lost all 3 signups and didn't find out why for WEEKS. 😱
+EventSync and the frozen screen (dramatized, real facts)
 
-Generic try/catch feels like error handling. It isn't. Here's what's actually missing: 🧠
+DAAN: Look at my signup analytics. A cluster of abandoned sessions, all on one conference weekend.
+ENGINEER: What happened that weekend?
+DAAN: I checked the calendar provider's status page history. Their API was intermittently slow. Not an outage. Just degraded response times, which it documents as an occasional condition.
+ENGINEER: And EventSync depends on that API for scheduling.
+DAAN: Yes. But it works every time I test it.
+ENGINEER: On a stable office connection, where the calendar API always answers. What does a user see when it doesn't?
+DAAN: I've never seen it.
+ENGINEER: A blank, frozen screen. No timeout is configured, so the app waits indefinitely, with no error message.
+DAAN: So three prospective users saw a frozen screen and left without telling me why.
 
-❌ No timeout = your app hangs forever waiting for a slow external service
-❌ A declined card and an unreachable payment processor get the SAME vague message
-❌ Malformed data reaches external services instead of being caught locally
-❌ No retry-and-backoff logic for transient failures nobody anticipated
+Daan Verstappen, a former event planner in Barneveld, built EventSync with Bolt to coordinate vendor schedules and guest communications for small event planning businesses.
 
-✅ Explicit timeouts on every external call
-✅ Typed error distinction - different failures need different responses
-✅ Input validation BEFORE the call, not after a confusing rejection
-✅ Deliberately break things to verify it actually works
+The fix, in 5 business days for €1,300:
+- Explicit timeout handling with a five-second threshold.
+- Clear fallback messaging: "Calendar sync is temporarily slow, your event was saved and will sync automatically."
+- An automatic background retry.
 
-At **LaunchStudio**, structured, service-specific error handling is standard when we take your prototype from vibe coding to production - tested by triggering failures your dev process never had a reason to trigger. 🛡️
+A silent failure became a transparent one.
 
-His result: a frozen screen became "sync is temporarily slow, saved and syncing automatically" - silent failure turned into trust-preserving transparency. 🚀
+"I lost three signups and never even knew why until I went digging through analytics weeks later. The app wasn't broken - it just had nothing to say when something else broke." - Daan Verstappen
 
-👉 Get your error paths tested, not just your happy path: https://launchstudio.eu/en/blog/structured-error-handling-what-ai-coding-tool-skipped
+What does your app say when a service it depends on is slow?
+
+https://launchstudio.eu/en/blog/structured-error-handling-what-ai-coding-tool-skipped
 
 #ErrorHandling #IndieHacker #LaunchStudio #Manifera #VibeCoding #SaaS

@@ -1,21 +1,23 @@
-🚨 Ruben Aerts installed Hotjar on Bloomcart to figure out why 30% of customers abandoned the delivery-address form. It was live within an hour, defaults untouched. 😳
+Session replay on defaults vs configured responsibly. Bloomcart, before and after.
 
-Session replay feels harmless until you check what it's actually recording. Here's the gap that took six weeks to notice: 🧠
+Ruben Aerts installed Hotjar on Bloomcart, a Bolt-built subscription flower delivery platform, to work out why 30% of customers abandoned the delivery-address form. Session replay was live within an hour of signing up for the free tier, defaults untouched.
 
-❌ The "gift message" field was recorded in full, unmasked, capturing personal notes to recipients
-❌ A "special delivery instructions" field had customers typing building access codes, also unmasked
-❌ Masking isn't the default in most session-replay tools - the tool has no idea which of your fields are sensitive
-❌ A generic "we use cookies" banner isn't specific enough consent for full session replay under GDPR
+BEFORE ➜ AFTER
 
-✅ Mask by exception: block everything, then deliberately unmask only what you're actively investigating
-✅ Name session recording explicitly in your consent banner, not folded into a general analytics toggle
-✅ Set retention to 30-90 days - long enough to be useful, short enough to limit exposure
-✅ Limit dashboard access to whoever is actually doing support or UX work, not the whole team
+The "gift message" field, with personal notes to recipients, recorded in full and unmasked ➜ Masked
+A "special delivery instructions" field where some customers had typed building access codes, also recorded ➜ Masked
+Default retention ➜ Retention set to 30 days
+Session recording folded into a generic "analytics cookies" toggle ➜ A specific line in the consent banner naming session recording explicitly
+Six weeks of unmasked recordings ➜ Deleted, not left to age out
+Nobody had checked ➜ Found in a routine review before scaling ad spend, before any customer complained
+The original question unanswered ➜ Answered within two weeks: the postcode lookup was silently failing for a common address format
 
-At **LaunchStudio**, backed by Manifera's 11+ years of engineering experience, we review exactly this kind of masking and consent configuration before a tool like Hotjar goes live on a real product. 🔒
+Nothing had gone wrong yet. But the exposure was real, and it had run for six weeks. Privacy configuration review and fix: completed in 1 business day, with the masking itself taking under an hour.
 
-His result: the six weeks of unmasked recordings were deleted, the original postcode-lookup bug was found within two weeks of the fix, and the whole privacy review was completed in 1 business day. 🚀
+"I installed it to solve one problem and nearly created a much bigger one without realizing it. The masking settings took an hour. Finding out I needed them took a deliberate look nobody had taken yet." - Ruben Aerts
 
-👉 Check what your session replay tool is actually capturing: https://launchstudio.eu/en/blog/session-replay-and-support-tooling-helpful-or-creepy
+Which free-text fields is your session replay tool recording right now?
+
+https://launchstudio.eu/en/blog/session-replay-and-support-tooling-helpful-or-creepy
 
 #SessionReplay #GDPRCompliance #DataPrivacy #SaaSPrivacy #LaunchStudio #Manifera

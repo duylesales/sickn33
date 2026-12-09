@@ -1,20 +1,26 @@
-🚨 The first daylight saving clock change after AfspraakPlan launched, appointments booked before the transition suddenly displayed at the wrong time. Bram had built the entire scheduling tool with Bolt, tested only during a period when the clocks never changed - so the bug was invisible until real customer bookings hit reality. ⏰
+Does your scheduling app store times safely? Tick what's true:
 
-🧠 Every timestamp your product stores depends on a time zone decision most founders never explicitly make. It works silently, right up until a real user in a different zone - or just a normal clock change - breaks it.
+☐ Timestamps are stored in whatever time zone your development machine uses
+☐ No explicit time zone offset is recorded
+☐ All your testing happened between two clock changes
+☐ Real appointments are already booked in the system
+☐ You've never checked what happens on the night the clocks change
 
-❌ AI-generated code often defaults to storing timestamps in whatever local time zone the developer's own machine happens to use
-❌ Converting to local time before storage, instead of at display time, creates ambiguity the moment more than one time zone or a clock change is involved
-❌ A codebase built across many AI-generated sessions can end up with inconsistent time zone handling in different areas
-❌ Testing entirely within one time-zone period never surfaces the bug - it only shows up once real, live data exists to migrate
+How many did you tick? Bram Kuijpers ticked all five.
 
-✅ Store all timestamps in UTC in the database - the industry-standard, unambiguous pattern
-✅ Convert to a user's local time zone only at the point of display, never before storage
-✅ Establish this from day one - it costs nothing extra early and a real, careful migration later
+Bram, a founder in Deventer, runs AfspraakPlan, an AI appointment scheduling tool for small service businesses, built entirely with Bolt. The first time the clocks changed for daylight saving after launch, several appointments booked before the transition showed at the wrong time afterward. The bug had been invisible through his entire development and testing period, which happened to fall within one consistent offset.
 
-At **LaunchStudio**, we verify UTC-first timestamp handling as a standard part of production hardening, catching exactly the local-time and inconsistency patterns AI-generated code frequently introduces. Backed by Manifera's engineering discipline applying established conventions consistently. 🛡️
+What LaunchStudio did, in 5 business days for €1,200:
+✔ Existing timestamp data migrated to proper UTC-based storage
+✔ Explicit conversion to local time only at display
+✔ Future daylight saving transitions can no longer shift displayed times
 
-His result: AfspraakPlan's timestamp data migrated to proper UTC storage, permanently closing the gap and preventing any future clock change from causing the same confusion. 🚀
+By then it was real customer data that had to be migrated carefully, not a clean decision he could have made for free at the start.
 
-👉 Get your timestamp handling checked before it becomes a real migration problem: https://launchstudio.eu/en/blog/choosing-timezone-default-ai-product-database
+"Everything I tested happened to fall within one consistent time period, so I never once noticed a problem. The very first clock change after real appointments were already booked is when things started displaying an hour off, and by then it was real customer data I had to carefully migrate rather than a clean decision I could have made for free at the very start." - Bram Kuijpers
+
+What time zone are your timestamps really stored in?
+
+https://launchstudio.eu/en/blog/choosing-timezone-default-ai-product-database
 
 #AINativeFounder #LaunchStudio #Manifera #DatabaseDesign #ProductionReady

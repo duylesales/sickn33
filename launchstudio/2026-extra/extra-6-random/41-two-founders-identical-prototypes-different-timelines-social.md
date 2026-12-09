@@ -1,20 +1,31 @@
-🕰️ Noor Hendriks built ProefPlan, a lab sample tracking tool, using Bolt - and skipped an early security review to keep momentum going. A peer founder with nearly identical scope and tooling had a review done before adding any real user data. 😳
+Same prototype quality, very different launch timeline. ProefPlan, stage by stage.
 
-Same prototype, same timeline-so-far - until one decision quietly forked their paths. 🧠
+STAGE 1: The demo
+Noor Hendriks, a founder in Wageningen, built ProefPlan in Bolt over a few intense weeks. Lab technicians could log samples, track chain-of-custody and generate reports without friction. By every visible measure, it looked production-ready.
 
-❌ Authentication tokens that never expired
-❌ An API endpoint returning sample data for any valid-looking ID, regardless of client
-❌ No rate limiting anywhere in the system
-❌ None of it visible in a demo - all of it visible to any client's IT team doing due diligence
+STAGE 2: The skipped review
+She held off on a review, thinking it would save her a week.
 
-✅ Rebuild the authentication layer properly
-✅ Add real access scoping between client accounts
-✅ Retrofit rate limits before onboarding real customers
+STAGE 3: The findings
+When she finally brought in a review ahead of onboarding her first paying lab client, the findings were more extensive than a quick pre-launch check would normally produce:
+- authentication tokens that never expired,
+- an API endpoint that returned sample data for any valid-looking ID, regardless of which client it belonged to,
+- no rate limiting anywhere in the system.
+None were visible in a demo. All would have been visible to any lab client's IT team doing basic due diligence.
 
-At **LaunchStudio**, our Amsterdam-based team specializes in exactly this kind of early-stage review - the same rigor behind Manifera's 160+ delivered projects. 🛡️
+STAGE 4: The real delay
+The three months came from what happened before the review even started: back-and-forth with a nervous client, an internal debate about pausing outreach entirely, and time lost trying to diagnose the problems herself.
 
-Her result: ProefPlan launched with its first three lab clients onboarded cleanly, and Noor now runs a security review as a fixed checkpoint before any new client integration. 🚀
+STAGE 5: The fix
+LaunchStudio engineers rebuilt the authentication layer, added proper access scoping between client accounts and retrofitted rate limits, without touching the frontend Noor had built and refined. Security remediation and authentication rebuild: 12 business days, €1,400.
 
-👉 Wondering if your prototype has the same hidden gap: https://launchstudio.eu/en/blog/two-founders-identical-prototypes-different-timelines
+STAGE 6: The launch
+ProefPlan launched with its first three lab clients onboarded cleanly. Noor now runs a security review as a fixed checkpoint before any new client integration.
+
+"I thought skipping the review would save me a week. It cost me a quarter instead." - Noor Hendriks
+
+Where is the review checkpoint in your launch plan?
+
+https://launchstudio.eu/en/blog/two-founders-identical-prototypes-different-timelines
 
 #AINativeFounder #LaunchStudio #Manifera #SecurityReview #AIDevelopment

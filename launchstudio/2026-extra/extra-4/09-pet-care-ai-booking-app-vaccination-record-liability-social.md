@@ -1,20 +1,30 @@
-🚨 A dog with an expired vaccination record got booked into a group daycare session alongside a dozen other dogs - through Fenne Wouters' own app, DierenAgenda. The certificate had expired in the weeks between signup and this booking. Nothing flagged it, because the eligibility check had only ever run once, at initial approval. 😳
+DierenAgenda's vaccination gap, in numbers.
 
-An app that checks vaccination status once at signup looks fully compliant in a demo - upload, approve, book - while having zero mechanism to catch a certificate that expires between visit one and visit twelve. 🧠
+One booking app
+Fenne Wouters, a founder in Tilburg, built DierenAgenda with Cursor: a booking app for dog daycare centres managing reservations, owner communication and vaccination compliance.
 
-❌ Cursor built exactly what was asked: a field to upload a vaccination document at onboarding, plus an approval checkbox - nothing that re-checks it later
-❌ The expiry date never got compared against the calendar on any subsequent booking
-❌ Kennel cough and parvovirus spread fast in shared spaces, and daycare operators carry real liability for letting an unvaccinated animal into a group setting
-❌ The app implied "this dog is cleared," forever, from a single moment in time - which simply wasn't true
+One upload-and-approve flow
+Owners uploaded a certificate, staff approved it, and the dog was marked eligible. Exactly as designed in her testing.
 
-✅ Move the vaccination-expiry check from a one-time signup gate to a validation that runs against the booking date on every new booking
-✅ Add an expiry-aware status indicator to the operator's dashboard so staff see certificate status at a glance
-✅ Send automated owner reminders 14 days before a certificate's expiry, so re-uploads happen before they become a blocker
+One check, run once
+Eligibility was only ever checked at the moment of initial approval.
 
-At **LaunchStudio**, this is exactly the kind of silent logic gap Manifera's 120+ engineers look for - not just "does it crash," but "does the app's behavior actually match what the business needs to be true." 🛡️
+Weeks
+Between a dog's original signup and a later booking. In that time its vaccination certificate expired.
 
-Her result: every new booking is now validated against current, non-expired vaccination records, giving daycare operators a real-time compliance view instead of a static signup-day snapshot. 🚀
+About a dozen other dogs
+In the group session the dog was booked into. A daycare centre using DierenAgenda flagged it. Nothing in the app had.
 
-👉 Not sure if your booking app re-checks time-sensitive credentials? Walk through a technical review first: https://launchstudio.eu/en/blog/pet-care-ai-booking-app-vaccination-record-liability
+Three fixes
+Validation moved to the point of booking instead of signup. An expiry-aware status indicator on the operator dashboard. Automated owner reminders 14 days before a certificate expires, so re-uploads happen before they become a blocker.
+
+2 business days, €550
+Booking-time vaccination validation, expiry-aware dashboard and automated reminder system. Every new booking is now checked against current, non-expired records, and operators get a real-time compliance view instead of a signup-day snapshot.
+
+"I built the check once and assumed 'checked' meant 'checked forever.' It doesn't - and for a daycare center, that gap is exactly the kind of thing that ends up in an incident report." - Fenne Wouters
+
+Which of your app's checks run once, when they should run every time?
+
+https://launchstudio.eu/en/blog/pet-care-ai-booking-app-vaccination-record-liability
 
 #AINativeFounder #LaunchStudio #Manifera #PetTech #AILiability

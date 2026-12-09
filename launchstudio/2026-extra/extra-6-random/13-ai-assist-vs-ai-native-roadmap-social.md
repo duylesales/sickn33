@@ -1,20 +1,29 @@
-⚙️ Job Willems built TaakSlim, a task automation app, with Bolt - an "AI assist" feature that suggested task groupings on top of an otherwise manual workflow. But his pitch deck and roadmap described it as fully "AI native" from top to bottom.
+CASE FILE: A roadmap built on the wrong category
 
-Calling AI-assist a product "AI native" (or the reverse) isn't a labeling mistake - it's a wrong bet on where your infrastructure money should go. 🧠
+SUBJECT: TaakSlim, a task-management tool for small teams built with Bolt by Job Willems, a founder in Eindhoven. Standout feature: an AI assistant suggesting how to group and prioritise tasks.
 
-❌ Infrastructure was sized for constant model calls that were never actually the bottleneck
-❌ The real manual-workflow backend, handling the bulk of real usage, was left under-resourced
-❌ When a real customer arrived with real volume, task creation slowed and team sync started lagging
-❌ Nobody had planned for the parts of the app that were actually straining under load
+FRAMING: Pitch deck, investor conversations and internal roadmap all called TaakSlim "AI native". AI was the headline feature, so the framing felt right.
 
-✅ Get an honest architecture review to confirm which category the product actually falls into
-✅ Re-prioritize engineering around the real bottleneck - in this case, database indexing and query optimization
-✅ Leave the parts that already work (the AI suggestion feature) alone instead of over-investing there
+TRIGGER: The first mid-sized customer with real usage volume.
 
-At **LaunchStudio**, part of Manifera's team of 120+ engineers working out of offices including Ho Chi Minh City, we help founders get this category right before a roadmap gets built on the wrong premise. 🛡️
+EVIDENCE:
+- The AI suggestion feature scaled fine. It was called only occasionally, at the edges of the workflow.
+- The core workflow ran on conventional, rules-based task logic.
+- Infrastructure and engineering priorities had been planned around the model layer as the bottleneck.
+- The manual-workflow backend handling the overwhelming majority of real usage was underinvested.
+- Task creation slowed, sync between team members lagged, and unwatched parts of the product broke under ordinary load.
 
-TaakSlim's response times under real customer load improved, and Job's team now scopes new features against the correct category from the start. 🚀
+REMEDY (LaunchStudio, architecture review, backend optimisation and roadmap re-scoping, 5 business days, €1,300):
+- Confirmed TaakSlim is genuinely "AI assist": the core needed conventional backend work, not more model infrastructure.
+- Database indexing and query optimisation on the task-management core.
+- The AI suggestion feature left largely as-is, since it was never the bottleneck.
 
-👉 Not sure if your product is AI assist or AI native? Get it mapped honestly: https://launchstudio.eu/en/blog/ai-assist-vs-ai-native-roadmap
+VERDICT: Better response times under real customer load, and new features now scoped against the right category from the start.
+
+STATEMENT: "I was planning for a bottleneck that didn't exist and ignoring the one that did." - Job Willems
+
+Is your product AI native or AI assist? The answer changes where your bottleneck is.
+
+https://launchstudio.eu/en/blog/ai-assist-vs-ai-native-roadmap
 
 #AINativeFounder #LaunchStudio #Manifera #ProductRoadmap #TechArchitecture

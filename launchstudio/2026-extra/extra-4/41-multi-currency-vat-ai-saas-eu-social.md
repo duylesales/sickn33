@@ -1,20 +1,28 @@
-🚨 Quinten built FactuurFlow, an invoicing tool for freelancers, on Lovable - then found out it was invoicing its own subscribers wrong. Every customer, no matter which EU country they signed up from, got charged Dutch VAT. His own bookkeeper caught it during a routine review. 🧾
+FactuurFlow and the VAT it got wrong on itself, stage by stage.
 
-🧠 "It calculates tax" and "it calculates tax correctly" are two very different claims - and EU VAT doesn't run on one number.
+STAGE ONE: The irony
+Quinten Adriaans, a founder in Roosendaal, built FactuurFlow with Lovable: invoicing SaaS for freelancers. A tool built to help freelancers invoice correctly was invoicing its own subscribers incorrectly. Every customer, in any EU country, was charged VAT at the Dutch rate, the only rate the AI-generated billing logic had ever been given.
 
-❌ The AI-generated billing logic had only ever been given one rate: the founder's own country
-❌ EU digital services VAT is charged at the buyer's country rate, not the seller's - this stayed invisible while customers were mostly Dutch
-❌ It surfaced only once Belgian and German freelancers signed up and their invoices didn't match what their own accountants expected
-❌ A full quarter of cross-border invoices had to be reissued once the bug was found
+STAGE TWO: Invisible for months
+Early customers were mostly Dutch, so nobody noticed.
 
-✅ Determine customer location from two independent signals - IP address and billing address
-✅ Pull the correct rate automatically from an auto-updating EU rate table, and validate VAT numbers via VIES for B2B reverse charge
-✅ Regenerate every affected historical invoice with the correct line items and legal basis
+STAGE THREE: The cross-border signups
+Freelancers in Belgium and Germany signed up, and their invoices didn't match what their accountants expected. A few customers flagged it. Quinten's own bookkeeper caught the rest in a routine review, and estimated a full quarter of cross-border invoices needed reissuing.
 
-At **LaunchStudio**, we treat VAT determination as a structured checklist, not guesswork - built on Manifera's 11+ years shipping billing and compliance systems for clients like Vodafone. 🛡️
+STAGE FOUR: The rebuild
+LaunchStudio rebuilt the billing logic to:
+- determine each customer's country from both IP and billing address,
+- pull the correct VAT rate from an auto-updating EU rate table,
+- apply reverse-charge automatically when a valid VAT number is provided, with VIES integration,
+- regenerate the affected historical invoices with correct line items.
 
-His result: FactuurFlow now bills correctly across every EU country it operates in, with an audit trail an accountant can actually sign off on. 🚀
+STAGE FIVE: The result
+FactuurFlow now bills correctly in every EU country it operates in, with an audit trail an accountant can actually sign off on. VAT engine rebuild, VIES integration and historical invoice correction: 9 business days, €1,800.
 
-👉 Selling across EU borders? Get your billing logic reviewed before the next quarterly filing: https://launchstudio.eu/en/blog/multi-currency-vat-ai-saas-eu
+"I built an invoicing tool and somehow shipped the exact bug I was trying to help my customers avoid. Fixing the tax logic properly wasn't optional - it was the whole product." - Quinten Adriaans
+
+If a customer signed up from another EU country today, would your app charge them the right VAT?
+
+https://launchstudio.eu/en/blog/multi-currency-vat-ai-saas-eu
 
 #AINativeFounder #LaunchStudio #Manifera #EUVAT #SaaSFounder

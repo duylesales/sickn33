@@ -1,21 +1,27 @@
-🚨 Timo Baars's biggest account, €480 a month, cancelled with three days' notice - every warning sign had been sitting in his own data for six weeks. 😳
+Could you spot a big customer about to leave? Tick what's true:
 
-A rising aggregate dashboard feels like good news. Here's what it can hide: 🧠
+☐ You only have an aggregate dashboard
+☐ There's no per-account activity view
+☐ Errors aren't attributed to specific accounts
+☐ New customers could hide a decline in an old one
+☐ Nobody reviews at-risk accounts weekly
 
-❌ Active users on the account fell from nine to four, six weeks before cancellation
-❌ Published rotas dropped from roughly thirty a week to six, four weeks out
-❌ The same CSV import error fired eleven times for that account in the final three weeks
-❌ His aggregate dashboard showed total rotas rising the whole time, because two new customers masked the decline
+How many did you tick? Timo Baars could have ticked all five.
 
-✅ Track the meaningful action per account against that account's own baseline, not an average
-✅ Watch team accounts for seats going quiet one at a time - it precedes cancellation by weeks
-✅ Attribute errors to the account experiencing them, not just a global failure count
-✅ Run a 15-minute weekly review sorted by revenue at risk, not by signal severity
+Timo runs Wisselplan, a per-seat rota-planning tool for regional healthcare staffing agencies. His largest account, €480 a month, cancelled at renewal with three days' notice and no prior complaint. Every warning had been recorded:
+✔ Six weeks before: active users on the account fell from nine to four
+✔ Four weeks before: published rotas dropped from roughly thirty a week to six
+✔ Three weeks before: the same CSV import error hit that account eleven times, an encoding problem with rotas exported from one specific payroll system
+✔ The aggregate dashboard showed total rotas rising, because two new customers joined in the same period and masked the decline
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the per-account instrumentation that makes churn signals visible before renewal day. 📉
+The fix: per-account activity tracking, error attribution by account, and a weekly at-risk list sorted by revenue. The import bug was fixed in a day once identified.
 
-His result: per-account instrumentation and at-risk reporting delivered in 3 business days - of three accounts later showing the same pattern, two were retained. 🚀
+Over the next eight months, three accounts showing the same pattern were contacted early. Two were retained. The third turned out to have an unreported bug affecting four other customers. Per-account instrumentation and at-risk reporting: 3 business days.
 
-👉 See what your own churn signals are already telling you: https://launchstudio.eu/en/blog/churn-signals-your-product-can-see-before-the-customer-leaves
+"The aggregate number went up every single week while my biggest customer was leaving. I was reading a chart that could not possibly have told me." - Timo Baars
+
+Which of your accounts is quietly using your product less this month?
+
+https://launchstudio.eu/en/blog/churn-signals-your-product-can-see-before-the-customer-leaves
 
 #SaaS #ChurnPrevention #CustomerSuccess #Analytics #LaunchStudio #Manifera

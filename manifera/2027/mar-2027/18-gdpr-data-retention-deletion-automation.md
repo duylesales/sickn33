@@ -15,7 +15,7 @@ target_persona: "Data Protection Officer / CTO"
   "description": "A practical guide to implementing data retention and deletion in software under the GDPR: the storage limitation principle, defining retention schedules, legal retention obligations, the right to erasure, mapping where personal data lives, deletion strategies (hard delete, anonymisation, pseudonymisation, archiving), backups and logs, third parties and processors, automation architecture, verification and evidence, data subject request workflows, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-14",
+  "datePublished": "2027-03-09",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/gdpr-data-retention-deletion-automation"},
   "about": [{"@type": "Legislation", "name": "General Data Protection Regulation"}, {"@type": "Thing", "name": "Data retention"}],

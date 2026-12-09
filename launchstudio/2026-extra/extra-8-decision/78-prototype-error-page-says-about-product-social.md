@@ -1,21 +1,35 @@
-⚪ A promoted LinkedIn campaign drove 280 visitors. 40 of them hit a blank white screen when the assessment API timed out - no message, no retry button, just white. She found out three days later, from an analytics report. 😳
+The blank screen that cost 40 signups, stage by stage.
 
-A blank screen and a broken product look identical to a user in under two seconds - and that impression is almost impossible to reverse. Here's what AI-generated prototypes almost always skip: 🧠
+STAGE 1: The campaign
+Lieke Jansen, a career coach in Amsterdam, built LoopbaanKompas with Lovable: a career assessment tool. A promoted LinkedIn campaign drove 280 visitors.
 
-❌ "Something went wrong" tells a user nothing they can act on - they just leave
-❌ Raw JSON, console errors, or a UI that silently stops responding with no indication anything happened
-❌ A session that expires mid-form and discards a user's half-finished work with a silent logout
-❌ Framework default 404 pages and stack traces that signal nobody's maintained this path since launch
+STAGE 2: The white screen
+When the assessment API returned a timeout error, 40 users saw a blank white screen. No error message, no retry button, no explanation.
 
-✅ Custom error boundaries with user-friendly messages and automatic retry logic for API timeouts
-✅ Loading skeletons that show progress instead of a blank screen reading as broken
-✅ A custom, on-brand 404 page and session handling that preserves in-progress work
-✅ €800 add-on (error handling + loading states + custom 404) - live in 2 business days
+STAGE 3: The silent loss
+Those 40 users assumed the product was broken and left.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, error states get the same design attention as the happy path - because they're often the most frequently encountered states in the whole app. 🔍
+STAGE 4: The late discovery
+Lieke found out three days later, when analytics showed a 14% drop-off at the assessment step.
 
-Lieke Jansen's identical LinkedIn campaign went from a 14% drop-off at the assessment step to just 2% - a 12-point improvement from error handling alone. 🚀
+STAGE 5: The fix
+LaunchStudio added:
+- error boundaries with user-friendly messages,
+- automatic retry logic for API timeouts,
+- a loading skeleton showing progress during assessment generation,
+- a custom 404 page matching the product's design.
+Launch Ready Package add-on, error handling, loading states and custom 404: live in 2 business days, €800.
 
-👉 Get your prototype's error states reviewed before they cost you signups: https://launchstudio.eu/en/blog/prototype-error-page-says-about-product
+STAGE 6: The rerun
+The next LinkedIn campaign, with identical targeting, showed a 2% drop-off at the assessment step: a 12-percentage-point improvement from error handling alone.
+
+STAGE 7: The payback
+With more users completing the assessment and converting to paid coaching sessions, the revenue impact exceeded the cost of the entire LaunchStudio engagement within the first month.
+
+"Forty people saw a white screen and never came back. The fix wasn't new features - it was telling users what happened when something went wrong." - Lieke Jansen
+
+What does a user see in your app when an API call times out?
+
+https://launchstudio.eu/en/blog/prototype-error-page-says-about-product
 
 #LaunchStudio #Manifera #ErrorHandling #UXDesign #VibeCoding #ProductionReady #SaaSFounders

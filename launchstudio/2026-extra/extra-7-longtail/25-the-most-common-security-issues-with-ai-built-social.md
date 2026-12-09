@@ -1,20 +1,23 @@
-🚨 Elke Van Acker runs a small digital agency in Bruges. A new client landed on her desk with WellnessLoop, a class-booking app built independently in v0, and a launch date already promised to studio partners three weeks out. Her first afternoon of digging found any logged-in user could pull up any other studio's private booking data just by changing a numeric ID in the app's requests. 😳
+An agency, a v0 app and a launch date already promised. Before and after.
 
-The build is usually fine. The security posture underneath it almost never is. 🧠
+Elke Van Acker runs a small digital agency in Bruges, mostly for local hospitality and wellness businesses. A new client arrived with WellnessLoop, a class-booking app for boutique fitness studios built independently in v0, and a launch date three weeks out, already announced to studio partners. Elke's team had strong frontend and design skills. No in-house security specialist, and no time to hire one. So she brought the project to LaunchStudio under a white-label engagement.
 
-❌ Broken access control let any account view other studios' member names and class attendance by editing an ID
-❌ A payment provider API key was sitting visibly inside the frontend bundle
-❌ None of it was visible in a click-through demo, since the client was always logged in as themselves, requesting their own data
-❌ The agency had strong frontend and design skills but no in-house security specialist, and no time to hire one before launch
+BEFORE ➜ AFTER
 
-✅ Fix authorization at the query level so every request is verified against the logged-in account
-✅ Move the exposed payment key into secure server-side configuration
-✅ Deliver both fixes within the original three-week timeline, under NDA, under the agency's own brand
+Any logged-in user could view any studio's private booking data, including other members' names and class attendance, by changing a numeric ID in the API request ➜ Access control fixed at the backend level
+A payment provider API key visible in the frontend bundle ➜ The credential remediated
+A launch date the agency wasn't sure it could meet safely ➜ Delivered within the original timeline
+An agency without a security specialist ➜ A specialist partner working under the agency's brand
+A risky deliverable ➜ A secure app handed to the client under Elke's own branding
 
-At **LaunchStudio**, we back agencies exactly like Elke's with Manifera's engineers - 160+ enterprise projects delivered, working white-label so the client never has to know who's behind the fix. 🛡️
+The ID-changing flaw is the broken-access-control pattern that shows up most often in reviews like this one.
 
-Elke's result: a secure app delivered on time under her agency's own branding, with her client none the wiser about who did the engineering. 🚀
+6 business days. €1,850.
 
-👉 Agency taking on AI-built client projects without a security specialist in-house? See how white-label works: https://launchstudio.eu/en/blog/the-most-common-security-issues-with-ai-built
+"My client never knew LaunchStudio was involved. They just knew we delivered a secure app on time, which is exactly the outcome I needed as the agency they hired." - Elke Van Acker
+
+Agencies: what happens in your client's app if a user changes one number in a request?
+
+https://launchstudio.eu/en/blog/the-most-common-security-issues-with-ai-built
 
 #AINativeFounder #LaunchStudio #Manifera #WhiteLabel #AISecurity

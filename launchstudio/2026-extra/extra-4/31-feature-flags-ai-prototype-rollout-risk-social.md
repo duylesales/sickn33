@@ -1,20 +1,26 @@
-🚨 Wessel Groen shipped a new shift-swap feature to every RoosterFlex user at once - no staged rollout, no kill switch, just a git push and a "looks good" Slack message to himself. Four hours later it was silently approving shift swaps that broke labor-hour rules, and he had no way to turn it off except redeploy. ⏱️
+RoosterFlex and the bug nobody could switch off, step by step.
 
-"It works" in a demo just means nobody has needed to turn it off yet. Most AI-generated apps ship features with zero rollback lever. 🧠
+STEP 1: The new feature
+Wessel Groen built RoosterFlex with Cursor: employee scheduling SaaS for shift-based teams in the Hengelo region. The core scheduling engine worked well. A few weeks after launch he added shift swaps, which were supposed to check that a swap kept both employees under their contracted weekly hour limits.
 
-❌ Tools like Cursor generate the happy path - build it, wire it to the database, ship it - but never the operational layer that lets you kill a feature in production
-❌ Without a flag, "rolling back" means reverting a commit, rebuilding, and redeploying - 15+ minutes during which the bug keeps running against real data
-❌ Seven scheduling violations got auto-approved across three customer accounts before the hotfix even finished deploying
-❌ Anything that auto-approves, auto-charges, or auto-sends on a user's behalf is exactly the kind of logic AI tools never gate by default
+STEP 2: The subtle bug
+The comparison checked against the wrong reference value. Swaps that pushed someone over their legal labour-hour cap were silently approved instead of flagged for manual review.
 
-✅ Wrap every state-changing workflow behind a lightweight feature flag - a Postgres table and an admin toggle is enough for most early-stage apps
-✅ Launch new logic-changing features at 5-10% of traffic first, with an instant off switch that doesn't depend on a deploy pipeline
-✅ Treat this as a habit, not a hard engineering problem - it's rarely a rewrite
+STEP 3: No off switch
+The feature had gone live to 100% of users at once. No flag, no staged rollout. The only way to stop it was a hotfix and a deploy, roughly 15 minutes during which more swaps kept getting approved.
 
-At **LaunchStudio**, we build exactly this kind of rollout safety net into a founder's stack as standard during a production-readiness pass. Backed by Manifera's 11+ years of production engineering. 🛡️
+STEP 4: The damage
+Seven scheduling violations auto-approved across three customer accounts. Each needed a manual correction and an apology email.
 
-His result: Wessel now ships new scheduling logic weekly instead of quarterly, because a bad rollout costs him a flag flip, not an incident. 🚀
+STEP 5: The fix
+LaunchStudio rebuilt the swap approval with the correct hour-limit comparison. More importantly, it put this and every other state-changing workflow behind a lightweight feature flag system: a Postgres table and a small admin toggle Wessel can use from his phone. New logic now rolls out to 10% of accounts first, with an instant off switch that needs no deploy. Shift-swap logic fix plus feature flag infrastructure across three core workflows: 6 business days, €950.
 
-👉 Not sure your app has a kill switch? Find out before your next feature ships: https://launchstudio.eu/en/blog/feature-flags-ai-prototype-rollout-risk
+Wessel now ships new scheduling logic weekly instead of quarterly.
+
+"I used to be terrified of shipping anything that touched approvals. Now if something looks off, I turn it off in ten seconds and fix it without customers even noticing." - Wessel Groen
+
+If a new feature misbehaved right now, how fast could you switch it off?
+
+https://launchstudio.eu/en/blog/feature-flags-ai-prototype-rollout-risk
 
 #AINativeFounder #LaunchStudio #Manifera #FeatureFlags #RolloutRisk

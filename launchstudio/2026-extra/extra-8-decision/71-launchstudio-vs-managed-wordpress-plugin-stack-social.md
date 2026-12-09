@@ -1,21 +1,29 @@
-🚨 A WordPress consultant kept saying "we can make the plugin do that." After two weeks of making the plugin do that, her booking page looked nothing like what she'd designed in Lovable - and took 3.8 seconds to load. 😳
+"We can make the plugin do that." (dramatized, real facts)
 
-A €2,800 WordPress quote sounds like the mature, battle-tested path. But for a founder with a working custom prototype, the real comparison isn't "custom vs. WordPress" - it's "finish what I built vs. throw it away." 🧠
+WORDPRESS CONSULTANT: Let's rebuild BalansBoek on WordPress. Amelia for booking, MemberPress for memberships, WooCommerce for class packages. €2,800, and easier to maintain long-term.
+EVA: Okay. Let's try.
 
-❌ Booking plugin couldn't replicate the real-time, color-coded capacity visualization she'd already designed and tested with users
-❌ Membership plugin had no concept of her "10-credit package, use on any class, expires in 90 days" model
-❌ Stacking booking, membership, and e-commerce plugins pushed page load to 3.8 seconds - fatal for a page where users decide in 2 seconds
-❌ Plugins that work fine alone can conflict once combined, and debugging cross-plugin issues eats the time savings WordPress was supposed to offer
+Two weeks later.
 
-✅ Hardened her existing Lovable prototype instead of rebuilding it from scratch
-✅ Supabase authentication with studio-scoped access
-✅ Mollie integration plus a full credit-balance system with expiration logic - the exact model no plugin supported
-✅ Deployed to Vercel on the studio's own domain, live in 10 business days for €2,200
+EVA: Where's the real-time capacity view? Spots remaining, colour-coded by availability?
+CONSULTANT: Amelia's booking flow can't display that.
+EVA: And class credits? Buy 10, use them for any class type, expire after 90 days?
+CONSULTANT: MemberPress can't handle that model.
+EVA: And why does the page take 3.8 seconds to load? People decide in 2 seconds whether to book or close the tab.
+CONSULTANT: We can make the plugin do that...
 
-At **LaunchStudio**, backed by Manifera's team who've shipped both WordPress enterprise sites and custom SaaS platforms, you get an honest answer on which path actually fits - not a sales pitch for either. 🔍
+(Eva abandons the rebuild and brings her original Lovable prototype to LaunchStudio.)
 
-Her result: every feature she'd originally designed shipped - including the capacity visualization no WordPress plugin could replicate - for less than the WordPress quote plus the two weeks she'd already lost. 🚀
+ENGINEER: We'll harden what you already designed. Supabase authentication with studio-scoped access, Mollie for credit package purchases, a credit balance system with expiration logic, and deployment to Vercel on the studio's custom domain.
+EVA: Including the capacity view?
+ENGINEER: It's already in your prototype. It stays.
 
-👉 Bring us the prototype you've already built: https://launchstudio.eu/en/blog/launchstudio-vs-managed-wordpress-plugin-stack
+Eva Smits, a pilates instructor in Eindhoven, built BalansBoek with Lovable: a class booking and progress tracking app for boutique fitness studios. Launch & Grow Package, auth, payments, credit system and deployment: live in 10 business days, €2,200. BalansBoek launched with every feature she originally designed, at less than the WordPress quote plus the time already lost on the abandoned build.
+
+"The WordPress developer kept saying 'we can make the plugin do that.' After two weeks of 'making the plugin do that,' I had something that looked nothing like what I'd designed and took four seconds to load." - Eva Smits
+
+Would rebuilding on plugins keep the features that make your product different?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-managed-wordpress-plugin-stack
 
 #LaunchStudio #Manifera #WordPressVsCustom #VibeCoding #AINativeFounder #ProductionReady #SaaSFounders

@@ -1,20 +1,21 @@
-🚨 Antoine Lefebvre built "BoîteSuivi," a logistics tracker for his subscription box business, on Bolt's free tier, then upgraded to the paid plan for a custom domain - assuming that covered him for launch. Within a week of signing his first three paying customers, his fulfillment dashboard was quietly out of sync with actual payment status for two of them. 😳
+Antoine Lefebvre thought he had paid for launch.
 
-An upgrade prompt and a launch-ready app are two completely different things. 🧠
+In Marseille, over several evenings, he built BoîteSuivi on Bolt's free tier: a logistics tracking tool for a small subscription box business. It worked well enough that he upgraded to Bolt's paid plan, for a custom domain and more generation credits. Surely that covered him for launch.
 
-❌ The paid AI tool tier added generation credits and a domain - nothing about production logic
-❌ No handling for failed monthly recurring charges, common with subscription billing
-❌ Fulfillment status silently drifted from what customers had actually paid
-❌ He assumed "paid tier" meant "covered for launch" - it never was
+He signed his first three paying subscription box customers.
 
-✅ Rebuild the subscription billing webhook handling to process failed and retried charges
-✅ Sync fulfillment status automatically instead of trusting it stays aligned
-✅ Budget production-hardening as its own line item, separate from the AI tool subscription
+Then the first week happened. Recurring subscription billing comes with failed monthly charges as a matter of course, and BoîteSuivi's payment flow had no handling for them. Within that first week, his fulfilment dashboard was quietly out of sync with the actual payment status of two of his three customers. A week of confused customers followed.
 
-At **LaunchStudio**, we help founders see that gap clearly - Manifera's 11+ years of production engineering, scoped to a founder's actual budget. 🛡️
+That's when Antoine understood the gap. It wasn't a building-capacity problem that a higher tier could solve. It was a production logic problem, and no paid plan of his AI tool was ever going to fix it.
 
-His result: billing and fulfillment status that stay correctly in sync, even when a charge fails. 🚀
+He brought BoîteSuivi to LaunchStudio. In 7 business days, for €1,750, engineers rebuilt the subscription billing webhook handling to correctly process failed and retried charges, and to sync fulfilment status automatically.
 
-👉 Just upgraded your AI tool's paid tier? Here's what it still doesn't cover: https://launchstudio.eu/en/blog/why-your-app-ai-free-trial-ends-right
+Now, when a monthly charge fails, the dashboard knows.
+
+"I thought paying for Bolt's higher tier meant I'd covered the upgrade I needed. It took me a week of confused customers to realize that was never what it was for." - Antoine Lefebvre
+
+What does your AI tool's paid plan actually cover, and what doesn't it?
+
+https://launchstudio.eu/en/blog/why-your-app-ai-free-trial-ends-right
 
 #AINativeFounder #LaunchStudio #Manifera #SubscriptionBilling #StartupCosts

@@ -1,21 +1,24 @@
-🚨 Every test moved forward through the 5 steps. A tester hit the browser BACK button mid-flow - a totally normal thing to do - and it silently corrupted the whole record. No error. No warning. 🔙
+ClaimAssist and the back button nobody tested, phase by phase.
 
-A green checkmark on your test suite is proof of something narrower than it feels: your code works for the scenarios someone thought to test. 🧠
+PHASE ONE: The flow
+Iwan Claassen, a former insurance claims adjuster in Roermond, built ClaimAssist with Bolt. It helps small insurance brokers guide clients through a structured, multi-step claims documentation process, with a five-step onboarding flow.
 
-❌ AI-generated code embeds implicit assumptions about usage order that never get stated, let alone tested
-❌ "More tests" only covers scenarios someone thinks to write - same blind spot, just bigger
-❌ Interrupted flows, out-of-order actions, multi-tab use - none of these are edge cases, they're normal behavior
-❌ A prompt describing the forward path gives the AI tool no way to know what it's quietly assuming
+PHASE TWO: The tests
+That flow passed every test Iwan and his testers had written. Every one of those tests moved forward through the steps, in the intended sequence.
 
-✅ Exploratory adversarial testing: deliberately use your OWN product like an unpredictable real user
-✅ Click out of order, abandon flows and return later, open multiple tabs and act in both
-✅ This is a different discipline from smoke testing - open-ended discovery, not confirming known paths
-✅ Fixing these gaps is usually additive state handling, not a rearchitect
+PHASE THREE: The exploratory review
+During LaunchStudio's exploratory review, a tester pressed the browser's back button midway through step three, then continued forward again. A natural, unremarkable action that many real users perform instinctively to double-check an earlier entry.
 
-At **LaunchStudio**, exploratory adversarial testing is standard in our production-readiness review. Backed by Manifera's discipline across 160+ delivered projects. 🛡️
+PHASE FOUR: The failure
+The flow entered an inconsistent state. It showed step three again, but had silently lost track of the data entered in step two. The result: an incomplete claim record, with no error or warning to the user.
 
-His result: proper state handling added, preserving data regardless of navigation pattern - a gap his own testing structurally could never have found. 🚀
+PHASE FIVE: The fix
+Proper state management that handles backward navigation within the flow and keeps previously entered data, whatever the navigation pattern. Exploratory testing and workflow state hardening: 5 business days, €1,400.
 
-👉 Get your app tested the way real users actually use it: https://launchstudio.eu/en/blog/hidden-workflow-problem-ai-code-passes-tests-fails-real-use
+"Every test we wrote moved forward through the steps because that's how we designed it to be used. It never occurred to anyone that hitting back to double-check something - which is an incredibly normal thing to do - would quietly corrupt the whole record. Nothing in our tests ever pressed that button." - Iwan Claassen
+
+What happens in your app when a user goes back a step?
+
+https://launchstudio.eu/en/blog/hidden-workflow-problem-ai-code-passes-tests-fails-real-use
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

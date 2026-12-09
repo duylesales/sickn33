@@ -1,21 +1,23 @@
-🚨 Weeks 1-2 post-launch: completely uneventful. Week 3: concurrent studio count crossed a threshold and a subtle race condition finally triggered. Caught within a day - because they never stopped watching. 📅
+Post-launch myths, and the bug that waited until week three.
 
-Pre-launch testing is synthetic. Real usage is the first genuine validation - and it's a distinct phase with its own priorities. 🧠
+Sophie Brouwer, a former yoga studio manager in Wageningen, built LesRooster with Lovable: an AI tool that manages class scheduling and waitlist automation for small fitness and wellness studios. She launched through LaunchStudio with the full pre-launch hardening completed and verified.
 
-❌ "Tested thoroughly" and "validated against real conditions" are different claims
-❌ Relaxing scrutiny after an uneventful first two weeks misses threshold-dependent issues entirely
-❌ Some bugs are probabilistic and volume-dependent - they simply can't trigger until real usage arrives
-❌ "Being available" post-launch without a structured plan misses predictable, sequenced risk windows
+MYTH: Once pre-launch hardening is done, you can stop watching.
+FACT: Sophie and the LaunchStudio team followed a structured post-launch attention pattern and kept monitoring through week three.
 
-✅ First 48 hours: actively watch dashboards, don't just configure alerts and walk away
-✅ Week one: compare expected user behavior against what's actually happening
-✅ Weeks 2-4: keep watching specifically for threshold effects as real volume grows
-✅ Real user feedback surfaces workflow gaps no technical test was ever designed to catch
+MYTH: Two uneventful weeks means you're in the clear.
+FACT: In week three, LesRooster's number of concurrent studios crossed a threshold. Enough simultaneous class-booking activity surfaced a subtle, low-probability race condition in waitlist position assignment that hadn't triggered in weeks one and two at lower volume.
 
-At **LaunchStudio**, structured post-launch monitoring is part of every Launch & Grow package, informed by exactly this predictable pattern. Backed by Manifera's experience across 160+ delivered projects. 🛡️
+MYTH: Problems like that take months to notice.
+FACT: Because the team was watching for exactly this kind of threshold-dependent pattern, it was caught and fixed within a day of first occurring, before it affected more than a handful of waitlist positions.
 
-Her result: an issue found and fixed within 24 hours of first occurring - not weeks or months later. 🚀
+MYTH: Ongoing support means an extra bill every time something happens.
+FACT: The fix was included in the Launch & Grow Package (€49/month ongoing support), resolved within 24 hours of first occurrence.
 
-👉 Get structured support for the window when real usage first tests everything: https://launchstudio.eu/en/blog/post-launch-checklist-what-changes-real-users-arrive
+"The first two weeks were completely uneventful, which could have easily made me relax and stop paying close attention. Because we specifically knew to keep watching for a few more weeks as more studios came on board, we caught something that only showed up once real usage actually got busy enough to trigger it." - Sophie Brouwer
+
+Who is still watching your app in week three?
+
+https://launchstudio.eu/en/blog/post-launch-checklist-what-changes-real-users-arrive
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #PostLaunch

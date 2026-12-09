@@ -1,21 +1,25 @@
-🚨 She closed the tab twice before submitting the form - terrified that "get a free quote" secretly meant "get locked into a sales funnel." 😳
+Tessa Mulder spent two weeks closing tabs before submitting a single form.
 
-Most founders hesitating over that button aren't worried about price. They're worried about what happens next. Here's the actual answer: 🧠
+Tessa, a freelance bookkeeper in Haarlem, built FactuurFlow with v0: an AI tool that auto-generates and tracks invoices for other freelancers. She browsed agency websites and freelancer profiles, closing every tab before reaching out. Her worry: getting in touch would commit her to something expensive before she even understood what she needed.
 
-❌ Fear of a pushy sales call disguised as a "free consultation"
-❌ Fear the quote is really a starting point for endless scope creep
-❌ Fear of a form that demands details before revealing anything useful
-❌ A past bad experience with a freelancer or agency coloring every new button
+Eventually, she submitted a short description of FactuurFlow through LaunchStudio's contact page.
 
-✅ A real human replies within 1-2 business days - no drip sequence
-✅ A 20-30 min scoping call, real questions, zero pressure to decide
-✅ A written, fixed-price quote broken into specific line items
-✅ Say no and nothing happens - no chasing, no discount spam later
+The reply came the next morning. Not a sales pitch: a proposal for a twenty-minute call.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, the quote process is exactly as described - nothing more. 📋
+On the call, she was asked two specific questions:
+- How does FactuurFlow store users' banking references?
+- Does payment data ever touch your own servers directly?
 
-Her result: one honest question about banking data storage, a fixed price the next day, live in 9 business days. 🚀
+She hadn't fully thought either through. That turned out to be exactly the point of the call.
 
-👉 See for yourself what happens next: https://launchstudio.eu/en/blog/what-happens-after-free-quote-launchstudio
+What it identified: FactuurFlow was storing partial banking details in plain text, instead of going through a properly scoped payment processor integration.
+
+The written quote arrived the next day, with a specific fixed price and a nine-business-day timeline, and no pressure to decide immediately. Launch Ready Package, payment data handling: live in 9 business days, €1,450.
+
+"I'd built up this idea in my head that reaching out would mean getting locked into something. Instead I got a straight answer to a question I didn't even know how to ask properly." - Tessa Mulder
+
+Do you know how your app stores your users' banking details?
+
+https://launchstudio.eu/en/blog/what-happens-after-free-quote-launchstudio
 
 #StartupTips #AINativeFounder #LaunchStudio #Manifera #MVP #FounderJourney

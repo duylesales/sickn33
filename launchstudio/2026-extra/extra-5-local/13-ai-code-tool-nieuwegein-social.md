@@ -1,27 +1,26 @@
-Unpopular opinion: there is no "best" AI code tool for launching a real product.
+CASE FILE: The admin dashboard anyone could open
 
-Tessa van Dijk picked a good one. She chose Cursor to build DocuTrack, a document-approval workflow for logistics and office-services firms around Nieuwegein, because it gave her speed and control over her codebase.
+SUBJECT: DocuTrack, built by Tessa van Dijk, a solo technical founder in Nieuwegein, with Cursor. A document-approval workflow tool for small logistics and office-services firms in the region. She liked Cursor's control over the codebase and moved fast, but backend wasn't her specialisation.
 
-It also carried out her architecture decisions as fast as she made them. One of them was an auth pattern Cursor suggested that checked user roles only in the frontend React components.
+INCIDENT: A beta user, testing with a colleague's account out of curiosity, navigated straight to the admin approval dashboard's URL. Nothing stopped them.
 
-A beta user, testing with a colleague's login out of curiosity, typed the admin dashboard URL straight into the browser. It opened. Nothing on the server asked whether they were allowed in.
+EVIDENCE:
+- Authentication followed a pattern Cursor suggested: user roles were checked only in the frontend React components.
+- No role check at the server level.
+- API routes returned data without rejecting unauthorised requests first.
 
-🧪 Try this on your own app tonight. It takes 2 minutes:
-1. Log in as your lowest-permission user
-2. Paste in the URL of an admin page
-3. If it loads, your role checks live in the UI, not on the server
+REMEDY (LaunchStudio, 5 business days, €1,000):
+- Server-side role verification through middleware tied to the session.
+- The relevant API routes rebuilt to reject unauthorised requests before they reach any data.
+- Automated tests covering all three user roles in DocuTrack's workflow.
+- Nothing else she had built was touched.
 
-What LaunchStudio changed for DocuTrack (5 business days, €1,000):
-→ Server-side role verification through session-tied middleware
-→ API routes that reject unauthorized requests before they touch any data
-→ Automated tests covering all three user roles
+VERDICT: DocuTrack passed a follow-up security review from its first paying logistics client, and four Nieuwegein-area firms now use it.
 
-DocuTrack passed a follow-up security review from its first paying logistics client and now runs at four Nieuwegein-area firms.
+STATEMENT: "Cursor gave me speed and control, but it doesn't know what a secure authorization pattern looks like unless I do. LaunchStudio filled that specific gap without touching anything else I'd built." - Tessa van Dijk
 
-"Cursor gave me speed and control, but it doesn't know what a secure authorization pattern looks like unless I do." - Tessa van Dijk
+Where does your app actually check who's allowed in: the browser or the server?
 
-Lovable, Bolt, Cursor or v0: the tool matters less than what you check afterwards.
-
-👉 https://launchstudio.eu/en/blog/ai-code-tool-nieuwegein
+https://launchstudio.eu/en/blog/ai-code-tool-nieuwegein
 
 #AINativeFounder #LaunchStudio #Manifera #AICodeTool #Nieuwegein

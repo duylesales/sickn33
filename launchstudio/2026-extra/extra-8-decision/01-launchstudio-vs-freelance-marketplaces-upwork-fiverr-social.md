@@ -1,21 +1,30 @@
-🚨 He hired THREE different Upwork freelancers to fix the same data leak in his app. Each one patched the bug he reported - and left the actual cause untouched. 😳
+Three freelancers, three fixes, one problem still open. ClauseCheck, step by step.
 
-"Fix my Lovable app, cheap and fast" pulls in two dozen five-star proposals in an hour. Here's what that rating doesn't tell you: 🧠
+STEP 1: The leak
+Daniel Verhoeven, a legal-operations consultant in Eindhoven, built ClauseCheck with Bolt: an AI tool that flags risky clauses in supplier contracts. Early beta users reported the app occasionally showing one company's uploaded contracts to another.
 
-❌ A 5-star rating measures client satisfaction, not AI-codebase-specific risk
-❌ Freelancers are paid to fix the symptom you reported, not audit the rest
-❌ When the gig ends, so does your accountability - good luck with a dispute ticket
-❌ The "cheap fix" often means paying twice once the real gap surfaces
+STEP 2: Freelancer one
+Daniel posted the bug on Upwork and hired a freelancer, who patched the specific symptom reported.
 
-✅ Production hardening is a systematic audit, not a scoped one-off task
-✅ Fixed price, set before work begins, scaled to what's actually found
-✅ A defined team and a named contact who's still reachable after delivery
-✅ Your frontend stays untouched - only the risk layer underneath gets fixed
+STEP 3: The second leak
+Three weeks later, a different cross-account leak appeared, in a part of the app the first fix hadn't touched.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit the whole system instead of chasing the one bug you happened to notice. 🛡️
+STEP 4: Freelancers two and three
+Each resolved the individual bug in front of them. None touched the underlying pattern: authorisation checks that existed inconsistently across different parts of the codebase.
 
-His result: one coordinated fix across the entire data layer - twenty new pilot users onboarded with zero cross-account leaks. 🚀
+STEP 5: Still no trust
+After paying three separate freelancers, Daniel still had an app he didn't trust to onboard his next batch of pilot customers.
 
-👉 Get a fixed-price quote before your next freelance gig: https://launchstudio.eu/en/blog/launchstudio-vs-freelance-marketplaces-upwork-fiverr
+STEP 6: The whole-system audit
+LaunchStudio's audit found the root cause within the first day. ClauseCheck's row-level security policies had never been applied consistently across every table holding contract data. Each "fix" had only closed the one leak someone happened to notice, while structurally identical leaks stayed open elsewhere.
+
+STEP 7: One coordinated pass
+Consistent row-level security applied across the entire data layer at once, instead of table by table. Launch & Grow Package, data isolation and access control: live in 11 business days, €2,600. Daniel onboarded his next twenty pilot users without a single cross-account data report.
+
+"I'd paid three different people to fix the same underlying problem three separate times, without knowing it was the same problem. Someone finally looked at the whole system instead of the one bug I happened to report." - Daniel Verhoeven
+
+Are you fixing bugs one by one, or the pattern behind them?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-freelance-marketplaces-upwork-fiverr
 
 #VibeCoding #AINativeFounder #LaunchStudio #Manifera #ProductionReady #Upwork

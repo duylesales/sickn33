@@ -1,30 +1,27 @@
-Quick quiz. 30 seconds. Be honest. 👇
+Security myths, and one client question that saved an Amersfoort startup.
 
-A prospective client asks: "Can you confirm our data is isolated from other customers?"
+Bram Kuipers built FietsFlow with Bolt: route optimisation for last-mile bike courier companies in the Amersfoort region. It demoed well, and two local delivery firms were interested. Before signing, one asked: "Can you confirm our route data is isolated from other customers?" Bram didn't know.
 
-Before you answer, can you answer these?
-1️⃣ Where does your Stripe secret key live: in the frontend bundle or on the server?
-2️⃣ If a logged-in user changes an ID in a request, do they get someone else's data?
-3️⃣ If someone opened a customer's records yesterday, would you know?
+MYTH: If the demo works, the data is safe.
+FACT: A LaunchStudio security review found that any authenticated user could query any customer's route data by changing an ID in the request.
 
-Bram Kuipers couldn't answer the client's question.
+MYTH: Payment keys are hidden somewhere in the code.
+FACT: The Stripe secret key was embedded in the frontend JavaScript bundle, visible to anyone who opened the browser console.
 
-He'd built FietsFlow in Bolt, a route-optimization app for last-mile bike couriers around Amersfoort. Great demos. Two local delivery firms interested. Then one of them asked that one question before signing.
+MYTH: You'll know who's accessing what.
+FACT: There was no activity logging at all.
 
-So he sent the code to LaunchStudio for a security review. The answers:
-1️⃣ Frontend bundle. Visible to anyone with the browser console open.
-2️⃣ Yes. Any authenticated user could pull any customer's route data.
-3️⃣ No. There was no activity logging at all.
+MYTH: Clients won't ask about this until much later.
+FACT: The very first prospective client asked before signing.
 
-6 business days and €1,100 later:
-✓ Sensitive keys moved to a secured backend
-✓ Row-level security per customer account
-✓ Activity logging: who accessed what, and when
+The fix, in 6 business days for €1,100: all sensitive keys moved to a secured backend environment, row-level security tied to customer accounts, and basic activity logging so Bram can see who accessed what.
 
-FietsFlow passed the client's security review and signed both logistics contracts within a month.
+The result: FietsFlow passed the prospective client's security review and signed both logistics contracts within a month.
 
 "I had no idea our Stripe key was sitting in plain view. That one question from a client probably saved my business before it even started." - Bram Kuipers
 
-How many did you get right? Drop your score in the comments. The full checklist: https://launchstudio.eu/en/blog/ai-secure-amersfoort
+Could you answer "is our data isolated?" with certainty today?
+
+https://launchstudio.eu/en/blog/ai-secure-amersfoort
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurity #Amersfoort

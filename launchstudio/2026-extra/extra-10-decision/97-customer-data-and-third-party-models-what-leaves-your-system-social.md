@@ -1,21 +1,23 @@
-🏥 An 11-clinic healthcare group loved Ruben's AI feature - until procurement asked where patient data went, and he had no answer for any of it. 😬
+Consumer-tier AI with patient notes vs a procurement-ready setup. Zorgnotitie, before and after.
 
-Treating a model API like a library instead of a data processor is how deals die in procurement. Here's the full list: 🧠
+Ruben Aarts runs Zorgnotitie, a note-taking tool for allied health practices, built in Bolt. A practice group of eleven clinics reached procurement, and the questionnaire asked the standard questions. He couldn't answer them, and the process ended there.
 
-❌ Full session notes - patient name, date of birth, clinical detail - sent to a consumer-tier account with no data processing agreement
-❌ No regional processing configuration, so he couldn't say where the data was even handled
-❌ Model inputs and outputs were logged in full to a third-party service with 90-day retention - a fourth system nobody had considered
-❌ Two customers who'd requested deletion still had generated summaries and logs containing their patients' data
+BEFORE ➜ AFTER
 
-✅ Move to a business tier with a signed data processing agreement and European processing
-✅ Redact patient identifiers before sending, restore them afterward - the model works fine on placeholders
-✅ Reduce input/output logging to metadata only, not full clinical content
-✅ Add an account-level switch to disable AI processing entirely, and bring generated content into the deletion path
+Full session notes, with patient name, date of birth and clinical detail, sent to a model provider on a consumer-tier account ➜ A business-tier account with a data processing agreement and European processing
+No idea where processing happened, or whether data was used for training ➜ A written data-flow document for procurement questionnaires
+Patient identifiers sent as-is ➜ Identifiers redacted before sending, and restored afterwards
+Model inputs and outputs logged in full to a third-party logging service with 90-day retention ➜ Logging reduced to metadata only
+No way to turn the feature off for an account ➜ An account-level switch to disable AI processing
+Two customers who'd requested deletion still present in generated summaries and logs ➜ Generated content brought into the deletion path
+A lost deal ➜ The practice group re-engaging the following quarter, and signing
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we get your AI data flow answerable before the procurement questionnaire arrives. 🔐
+Data minimisation, provider configuration and documentation: 4 business days.
 
-His result: the practice group re-engaged the following quarter and signed, after data minimisation and documentation delivered in 4 business days. 🚀
+"The feature was the reason they were interested and the reason they said no. Everything they asked was reasonable and I had answers to none of it." - Ruben Aarts
 
-👉 Get ready for the procurement questionnaire before it costs you a deal: https://launchstudio.eu/en/blog/customer-data-and-third-party-models-what-leaves-your-system
+Could you tell a procurement team exactly where your AI feature sends customer data?
+
+https://launchstudio.eu/en/blog/customer-data-and-third-party-models-what-leaves-your-system
 
 #GDPR #DataPrivacy #HealthTech #SaaS #LaunchStudio #Manifera

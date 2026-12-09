@@ -1,21 +1,23 @@
-🚨 Sander de Wit's referral programme paid out roughly €2,400 in credits in eleven days - about €300 of it to real customers. 😳
+Eleven days after launching a referral programme, one person had created forty accounts.
 
-A referral reward feels like a marketing widget. Here's what it actually is: 🧠
+Sander de Wit launched referrals for Bonnetje, a receipt-scanning tool for freelancers built in Cursor. €20 in account credit per referral. Paid on signup. No verification.
 
-❌ €20 in credit was paid on signup, with no verification - a reward that's trivially farmed
-❌ One participant generated 40 signups using plus-addressed variants of two Gmail accounts and three disposable domains
-❌ Credits were stored as a single balance number, so there was no record of which credit came from which referral
-❌ Reversing the fraud meant reconstructing it by hand from signup timestamps and email patterns - catching two genuine customers in the cleanup
+Within eleven days, one participant had generated 40 signups using plus-addressed variants of two Gmail accounts and three disposable email domains. €800 in credits.
 
-✅ Reward on first payment, or first payment plus a 30-day retention window - never on signup
-✅ Normalise email addresses before comparing them to kill plus-addressing and dot-variant self-referrals
-✅ Record every credit as a separate ledger entry - what, when, how much, why - not one mutable balance
-✅ Track processed webhook event IDs so a payment-provider retry never credits the same referral twice
+Two other participants were running smaller versions of the same trick.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we treat referral programmes like the small payments systems they actually are. 💸
+Total credits issued: roughly €2,400. About €300 of that corresponded to genuine customers.
 
-His result: referral logic, ledger, and abuse controls rebuilt in 4 business days - the relaunched programme produced 34 paying customers over the next four months with no material abuse. 🚀
+Then came the cleanup. The credit balance was stored as a single number, with no record of which credit came from which referral. Reversing the fraudulent portion meant reconstructing it by hand from signup timestamps and email patterns. Two legitimate customers were briefly caught up in it.
 
-👉 Treat your referral programme like the payments system it is: https://launchstudio.eu/en/blog/referral-flows-and-the-abuse-you-should-expect
+The rebuild moved the qualifying event to first payment plus 30 days. Email addresses were normalised before comparison, disposable domains blocked, self- and circular referrals rejected. Credits became an entry-based ledger with expiry.
+
+The programme relaunched, and over the next four months produced 34 paying customers with no material abuse. Referral logic, ledger and abuse controls rebuilt in 4 business days.
+
+"I built a marketing feature. What I had actually built was a way for strangers to withdraw money from my business, and it took eleven days for someone to notice before I did." - Sander de Wit
+
+What stops one person from referring themselves forty times in your product?
+
+https://launchstudio.eu/en/blog/referral-flows-and-the-abuse-you-should-expect
 
 #SaaS #GrowthEngineering #FraudPrevention #IndieHacker #LaunchStudio #Manifera

@@ -15,7 +15,7 @@ target_persona: "IT Manager / HR Systems Owner"
   "description": "A practical guide to integrating AFAS Profit with custom applications and other systems: typical integration scenarios, the connector model with GetConnectors and UpdateConnectors, the REST API and token authentication, designing GetConnectors, writing data safely, employee lifecycle and identity provisioning, finance and project integrations, error handling, performance, privacy of HR data, testing, an integration architecture, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-05",
+  "datePublished": "2027-03-03",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/afas-profit-integration"},
   "about": [{"@type": "SoftwareApplication", "name": "AFAS Profit"}, {"@type": "Thing", "name": "System integration"}],

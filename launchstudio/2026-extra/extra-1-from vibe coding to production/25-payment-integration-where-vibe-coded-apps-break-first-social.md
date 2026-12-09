@@ -1,21 +1,21 @@
-🚨 Two customers got charged twice in her first week live. Both just clicked "subscribe" again when the page seemed to hang. Her app had zero protection against that. 💳
+Two customers, charged twice in the first week. AdemRuimte, before and after.
 
-Payment integration surfaces production gaps faster than any other feature - because a broken payment costs real money the instant it happens. 🧠
+Sanne Bruggeman, a former yoga instructor in Deventer, built AdemRuimte with Lovable: an AI tool recommending personalised breathing and mindfulness sessions on a simple monthly subscription, with Mollie for payments. She tested checkout successfully several dozen times before a small launch to her yoga community. Within the first week, two customers reported being charged twice. Both had hit a brief connectivity delay, the page seemed to hang, and they clicked "subscribe" again.
 
-❌ "It charged me correctly in testing" only proves the happy path on a clean connection
-❌ No idempotency check = a slow connection + a retry click = a duplicate charge
-❌ Webhook handling often gets under-built - a demo never naturally exercises it
-❌ Payment success + downstream failure = customer charged without getting the service
+BEFORE ➜ AFTER
 
-✅ Idempotency keys ensure a retried request doesn't double-charge
-✅ Verify webhooks are actually from your payment provider, not spoofed
-✅ Explicit partial-failure handling flags mismatches for reconciliation
-✅ This risk applies at ANY transaction volume, not just high-volume businesses
+No idempotency protection: every click started a separate charge ➜ Idempotency keys, so a retried checkout within a short window is recognised and safely ignored
+Clean, single-attempt testing that never clicked twice ➜ The payment flow audited for real-world behaviour on slow connections
+Payment confirmation not properly verified ➜ Proper webhook verification
+Partial failures left unhandled ➜ Reconciliation handling for partial failures
+A launch she'd felt good about, shaken ➜ A hardened payment flow
 
-At **LaunchStudio**, we build this in from the start on every Launch & Grow engagement. Backed by Manifera's experience integrating Stripe and Mollie across production SaaS. 🛡️
+5 business days. €1,400.
 
-Her result: idempotency, webhook verification, and reconciliation handling - before it cost a third customer. 🚀
+"I tested checkout probably thirty times myself and it always worked exactly once per click, because I always waited patiently and never had a reason to click twice. Two real customers on slow connections did exactly that in the first week, and I had no idea my app would just charge them again instead of recognizing it was the same request." - Sanne Bruggeman
 
-👉 Get your payment flow tested against real failure conditions: https://launchstudio.eu/en/blog/payment-integration-where-vibe-coded-apps-break-first
+What happens in your checkout when an impatient customer clicks twice?
+
+https://launchstudio.eu/en/blog/payment-integration-where-vibe-coded-apps-break-first
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #PaymentSecurity

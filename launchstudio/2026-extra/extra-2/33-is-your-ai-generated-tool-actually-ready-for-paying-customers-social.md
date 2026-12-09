@@ -1,20 +1,20 @@
-🚨 Within two days of opening public registration beyond the beta group, the community forum was flooded with dozens of automated spam posts. Beta members expressed discomfort with the space feeling suddenly unsafe - in a mental health journaling app, of all places. 💬
+Two days after opening registration (dramatized, real facts)
 
-"Ready for paying customers" means something different from "ready for beta testers." Beta testers found you through a personal connection. Whoever finds you next didn't. 🧠
+BETA MEMBER: Dries, what happened to the forum?
+DRIES: We opened public registration beyond the beta group two days ago.
+BETA MEMBER: It's full of spam. Dozens of posts advertising unrelated products. I can't find anyone's real reflections anymore.
+ANOTHER MEMBER: Honestly, it doesn't feel like a safe space right now.
+DRIES: That's the opposite of what StilMoment is for.
+ENGINEER: We checked. Registration and posting have no bot detection and no rate limiting at all.
+DRIES: Can we stop the bots without making it harder for real members?
+ENGINEER: Yes. Calibrated bot detection and posting rate limits, tuned to keep friction low for genuine members while meaningfully deterring automated spam.
 
-❌ Open, unmoderated registration works flawlessly during beta - every "user" is a real, engaged person
-❌ The very first time a feature is truly public, automated spam tools test it too, often within hours
-❌ Adding bot protection introduces friction that serves no purpose during development - easy to treat as a "do it eventually" item
-❌ A sudden flood of spam or scam links in a space meant to feel safe causes a different, more serious kind of harm for vulnerable users
+Dries Claassen, a former mental health peer-support volunteer in Gouda, built StilMoment with Cursor: an AI-assisted mental health journaling app with a moderated community forum where members share reflections and support one another. LaunchStudio's fix restored the forum to the supportive environment it was designed to be. Bot detection and posting rate limit implementation: 5 business days, €1,500.
 
-✅ Add appropriately calibrated bot-detection and rate limiting to open registration and posting features
-✅ Strong enough to meaningfully deter automated abuse, without discouraging the genuine, vulnerable users the feature was built to support
-✅ Calibration requires understanding your specific, sensitive context - not just copying a generic anti-spam config
+"Watching that space fill up with spam within two days, right after finally opening it up more widely, was honestly one of the worst feelings I've had building this. It felt like exactly the wrong thing to happen to exactly the wrong kind of space." - Dries Claassen
 
-At **LaunchStudio**, we implement exactly this kind of calibrated protection as part of our production-readiness review. Backed by Manifera's 11+ years building community and user-generated content features at scale. 🛡️
+What stops bots from flooding your community the day you open registration?
 
-His result: calibrated bot detection and rate limits restored the forum to the supportive environment it was designed to be. 🚀
-
-👉 Set up a free 15-minute kickoff call: https://launchstudio.eu/en/blog/is-your-ai-generated-tool-actually-ready-for-paying-customers
+https://launchstudio.eu/en/blog/is-your-ai-generated-tool-actually-ready-for-paying-customers
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #TrustAndSafety

@@ -1,20 +1,23 @@
-📋 Job Vermeer built BouwPlan, a construction project tool, using Lovable. A traditional agency pitched him on a full rebuild to make it production-ready - confident, plausible-sounding, and enough that he signed without getting a second opinion first. 😳
+Myths about an agency pitch that says "rebuild it".
 
-An agency has a natural incentive to size the engagement generously. 🧠
+Job Vermeer, a founder in Elburg, built BouwPlan to help small construction firms track project documents, timelines and subcontractor updates in one place. As it grew, he asked a traditional agency for help making it production-ready.
 
-❌ "We'd really need to rebuild this properly" - without ever naming which part, or why it couldn't be fixed in place
-❌ Vague findings like "there are a lot of underlying issues" instead of a specific, checkable list
-❌ A pitch that discouraged getting a second opinion at all
-❌ Job significantly overpaid before the truth surfaced: only two targeted fixes were actually needed
+MYTH: If an agency describes extensive underlying problems, a full rebuild must be justified.
+FACT: The agency's pitch said exactly that, and Job signed on. Partway through the rebuild, on a colleague's recommendation, he brought BouwPlan to LaunchStudio for a second opinion, mostly out of curiosity about whether the cost was reasonable.
 
-✅ Ask for the specific technical reason the existing frontend or backend can't be kept
-✅ Get an independent second read from a team with no financial interest in the size of the engagement
-✅ Treat "we need to rebuild this" as a claim to verify, not a conclusion to accept
+MYTH: The real problems were spread throughout the codebase.
+FACT: Engineers reviewed the actual code and found a much narrower set of issues: project data access wasn't properly scoped between different construction firms on the platform, and file uploads lacked validation, letting potentially unsafe file types through.
 
-At **LaunchStudio**, our engineers in Amsterdam, Singapore, and Ho Chi Minh City are regularly the second opinion founders bring in after a pitch like Job's - backed by Manifera's 11+ years of production engineering experience, with fixed-scope pricing typically €800–€7,500. 🛡️
+MYTH: Fixing them meant starting over.
+FACT: Both were fixable directly, without touching the frontend Job had already built and refined. He stopped the agency's rebuild, and LaunchStudio implemented targeted fixes against the existing codebase. Data access scoping and file upload validation: 9 business days, €1,450.
 
-His result: BouwPlan launched with its original frontend intact, its actual security gaps closed, at a fraction of what the abandoned rebuild would have cost. 🚀
+MYTH: A second opinion mid-project is wasted money.
+FACT: BouwPlan launched with its original frontend intact, its actual security gaps closed, at a fraction of what the abandoned rebuild would eventually have cost.
 
-👉 Been pitched a "full rebuild" you haven't verified yet? Get a second opinion first: https://launchstudio.eu/en/blog/reading-between-lines-agency-pitch
+"I paid for a rebuild I never needed before someone finally told me what was actually wrong." - Job Vermeer
+
+Has anyone itemised what is actually wrong before you agreed to a rebuild?
+
+https://launchstudio.eu/en/blog/reading-between-lines-agency-pitch
 
 #AINativeFounder #LaunchStudio #Manifera #SecondOpinion #ProductionReady

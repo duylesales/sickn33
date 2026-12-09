@@ -1,21 +1,29 @@
-🚨 Before the pipeline, he saved up changes for weeks because deployment was scary. Now he ships Friday, checks metrics Saturday, plans the next move Sunday. "The tool that changed my startup wasn't the AI - it was the deploy button." 😳
+Stijn Meijer had a new feature ready for VrachtSlim. He was too scared to deploy it.
 
-52 rounds of real feedback a year vs. 12 rounds of assumptions. The gap between weekly shippers and monthly planners isn't mindset - it's infrastructure. 🧠
+Stijn, a former logistics analyst in Zwolle, built VrachtSlim with Lovable: a route optimisation tool for Dutch delivery companies. After LaunchStudio's initial launch work, he wanted to add real-time ETAs for customers.
 
-❌ No staging environment, so every deploy tests changes against production and real user data
-❌ Database changes made by editing the schema directly - no migration history, no safe rollback
-❌ Manual pushes with no automated pipeline means every deployment is a small act of courage
-❌ The bigger the change, the scarier the deploy, the longer the founder waits - a vicious cycle of growing batch sizes and growing anxiety
+Then he hit the deployment wall:
+- no staging environment to test the change,
+- no migration tooling for the database update,
+- no confidence that deploying wouldn't break what already worked.
 
-✅ CI/CD pipeline (GitHub Actions + Vercel) automating deployment on every merge
-✅ Staging environment with its own Supabase instance, mirroring production
-✅ Versioned database migration tooling that can apply changes forward and roll them back
-✅ Deployments running under 4 minutes from merge to production, rollback under 5 minutes if something breaks
+So changes piled up. He saved them for weeks, because every deployment felt like a risk.
 
-At **LaunchStudio**, backed by Manifera's CI/CD expertise across 160+ production projects, launch is one deployment - everything after that is where your product actually grows. 🔍
+LaunchStudio set up the missing pieces:
+- a CI/CD pipeline with GitHub Actions,
+- a staging environment on a separate Vercel project with its own Supabase instance,
+- a migration workflow using the Supabase CLI.
 
-His result: 16 feature updates shipped in three months, user feedback answered within a week, weekly active users up 40%. 🚀
+An €800 add-on to the initial Launch Ready engagement, configured in 2 business days.
 
-👉 Ask us about the deployment pipeline when you request your quote: https://launchstudio.eu/en/blog/founders-ship-weekly-outperform-plan-monthly
+Now Stijn uses Lovable for frontend changes and Cursor for API adjustments, and deploys an average of 1.3 times per week. Each deployment takes under 4 minutes from merge to production.
+
+In the three months after the setup, VrachtSlim shipped 16 feature updates and responded to 9 pieces of user feedback within a week of receiving them. Weekly active users grew 40%, growth Stijn attributes directly to the speed of iteration.
+
+"Before the pipeline, I saved up changes for weeks because deployment was scary. Now I ship on Friday, check the metrics on Saturday, and plan the next improvement on Sunday. The tool that changed my startup wasn't the AI - it was the deploy button." - Stijn Meijer
+
+How long do your changes wait before you feel safe deploying them?
+
+https://launchstudio.eu/en/blog/founders-ship-weekly-outperform-plan-monthly
 
 #LaunchStudio #Manifera #CICD #ShipFast #VibeCoding #SaaSFounders #ProductionReady

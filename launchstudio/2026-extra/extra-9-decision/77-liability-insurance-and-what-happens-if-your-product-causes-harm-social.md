@@ -1,21 +1,21 @@
-🛡️ "I've got insurance, so I'm covered." Casper never questioned it - until a law firm's questionnaire asked for a certificate for coverage he'd never bought. 😳
+"Insurance is a someday expense" vs a certificate ready to attach. LegalPing, before and after.
 
-Insurance gets treated as a binary switch: have it or don't. That's not how policy reads: 🧠
+Casper Dujardin built LegalPing, a deadline-tracking tool for small law firms. He had never seriously considered liability insurance, until a mid-sized firm's procurement team sent a vendor security questionnaire with a direct line item: "Please attach your certificate of professional indemnity and cyber liability insurance."
 
-❌ A claim gets denied if the incident traces to a neglected control, like plaintext passwords
-❌ EU jurisdictions restrict insuring the fine - defense costs covered, the fine often isn't
-❌ Insurance covers future incidents from the start date, not ones you know about
-❌ Enterprise procurement asks for a certificate of coverage as standard onboarding
+BEFORE ➜ AFTER
 
-✅ Professional indemnity and cyber insurance are separate policies - evaluate both
-✅ For ordinary business data, indemnity coverage often starts around €300-800/year - modest against incident cost
-✅ Pre-revenue is fine to defer coverage, as long as the security work isn't deferred too
-✅ Documentation habits - a data inventory, an incident write-up - are what make a claim go smoothly
+No policy at all ➜ A professional indemnity and cyber policy sized for LegalPing's revenue and data sensitivity
+No clear answer to several underlying security questions ➜ Two weeks spent closing the specific gaps a quick audit surfaced
+A deal champion flagging the gaps back to him ➜ A deal that closed, six weeks later than hoped
+Starting every questionnaire from scratch ➜ A certificate of insurance and completed security questionnaire template kept ready in advance
+A process that took weeks ➜ Under 48 hours, for the three enterprise deals that have asked since
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, the security in every engagement keeps a claim from being denied. 🛡️
+The deal was already basically won on the product. The missing document was what stood in the way, and the champion chose to tell him rather than quietly fail him out of the process.
 
-His result: closed the security gaps found, secured coverage, and the stalled deal closed six weeks later. 🚀
+"I thought insurance was a 'someday' expense. It turned out to be the specific document standing between me and a deal that was already basically won on the product itself." - Casper Dujardin
 
-👉 Use the price calculator to see what closing your security gaps costs: https://launchstudio.eu/en/blog/liability-insurance-and-what-happens-if-your-product-causes-harm
+If a prospect asked for your insurance certificate tomorrow, could you attach it?
+
+https://launchstudio.eu/en/blog/liability-insurance-and-what-happens-if-your-product-causes-harm
 
 #SaaS #Insurance #LaunchStudio #Manifera #GDPR #StartupGrowth

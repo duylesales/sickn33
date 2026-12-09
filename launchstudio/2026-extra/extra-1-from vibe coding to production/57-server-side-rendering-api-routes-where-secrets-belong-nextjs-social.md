@@ -1,21 +1,27 @@
-🚨 A build error blocked his launch. An AI coding assistant's fix made it go away instantly. What actually happened: his secret API key got bundled directly into public-facing JavaScript, visible to anyone who viewed his site's source - for months. 🔓
+An open letter to every Next.js founder who fixed a build error with NEXT_PUBLIC_
 
-Next.js blends frontend and backend in one project. That convenience is exactly what makes the boundary easy to blur. 🧠
+Dear founder,
 
-❌ `NEXT_PUBLIC_` explicitly means "bundled into client code, visible to anyone" - not a generic fix for a build error
-❌ An unprefixed secret referenced in client-side code fails at build time - tempting to "fix" by just adding the prefix
-❌ An API call needing a secret key, written client-side instead of through a server-side API route, forces the exposure
-❌ A broadly-marked client component can pull server-only logic, including secret references, into the client bundle
+The build failed, a suggestion appeared, you added a prefix, and the error went away. Jelle Verstegen did exactly that.
 
-✅ Search every environment variable reference: genuinely public and correctly prefixed, or server-side only - never both
-✅ Build your app and inspect the actual compiled client bundle for anything sensitive-looking
-✅ This is structurally different from hardcoded secrets in source - a secret stored correctly, exposed by where it's referenced
-✅ If exposed, rotate the credential - the same principle as any other exposed secret
+Jelle, a former data analyst in Dordrecht, built AnalyseHub with Cursor: an AI-generated Next.js tool that turns small businesses' uploaded spreadsheet exports into automated data visualisations. Early in development, a data-processing API's secret key was referenced in what turned out to be client-side code, and the build failed.
 
-At **LaunchStudio**, we specifically review Next.js apps for this server-client boundary issue, checking source and the compiled bundle. Backed by Manifera's production Next.js experience. 🛡️
+An AI coding assistant suggested a fix for the immediate error: add the NEXT_PUBLIC_ prefix to the environment variable. It worked. The build passed. Neither Jelle nor the quick fix recognised what it meant: the secret API key was now bundled into AnalyseHub's public JavaScript, visible to anyone who inspected the site's source. For months.
 
-His result: the exposed key rotated immediately, the call restructured through a proper server-side route. 🚀
+LaunchStudio found it during a routine Next.js-specific check and:
+- rotated the credential immediately,
+- moved the data-processing call into a proper server-side API route,
+- and so solved the original build error's underlying cause correctly, not with the prefix workaround.
 
-👉 Get your Next.js app checked for secrets crossing the server-client boundary: https://launchstudio.eu/en/blog/server-side-rendering-api-routes-secrets-belong-nextjs
+Next.js secret exposure remediation and API route restructuring: 3 business days, €800.
+
+"The build error went away the moment I added that prefix, so as far as I could tell, the problem was solved. It never occurred to me that 'fixed' in that specific sense meant 'now visible to literally anyone who looked at my site's JavaScript,' since nothing about the app breaking or working differently ever signaled that." - Jelle Verstegen
+
+Secrets belong on the server,
+The LaunchStudio team
+
+P.S. Have you searched your environment variables for NEXT_PUBLIC_ keys that should be secret?
+
+https://launchstudio.eu/en/blog/server-side-rendering-api-routes-secrets-belong-nextjs
 
 #IndieHacker #LaunchStudio #Manifera #NextJS #AISecure

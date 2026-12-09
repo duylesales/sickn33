@@ -1,20 +1,30 @@
-🚨 A customer called BelBestel to fix their order mid-sentence: "no, wait." Background noise on the line meant the system transcribed just "no," heard silence after, and quietly dropped the correction - no cancellation, no clarification, no updated order. The customer never got what they actually asked for. 📞
+BelBestel and the misheard "no", by the numbers.
 
-Binary yes-no logic works great in a quiet room. Real phone calls aren't quiet rooms. 🧠
+One voice ordering tool
+Wouter Peeters, a former call centre manager in Tilburg, built BelBestel with Cursor: an AI tool that lets customers of small local food businesses place orders entirely by phone.
 
-❌ Confirmation logic tested exclusively in quiet-room conditions, never against real background noise
-❌ Numbers and short confirmation words are exactly the input transcription systems misread most often
-❌ Background noise transcribed as if it were part of the user's actual intent
-❌ No read-back or explicit confirmation step before the order was finalized based on the transcription
+Two possible answers
+Order confirmation worked by transcribing the customer's spoken "yes" or "no" to a final order summary.
 
-✅ Redesign the confirmation flow to explicitly read back the interpreted order before finalizing anything
-✅ Require an unambiguous, repeated confirmation before any consequential, voice-triggered action executes
-✅ Add fallback logic that asks a clarifying follow-up on ambiguous input instead of silently defaulting
+One noisy test call
+Lots of background noise. The customer said "no, wait", meaning: cancel and change the order.
 
-At **LaunchStudio**, we review voice-driven AI products specifically for this transcription-to-action risk - treating input validation as a security question, not just a quality one. Backed by Manifera's engineering discipline around consequential input handling. 🛡️
+One word transcribed
+Just "no", followed by unintelligible noise.
 
-His result: BelBestel now reads back every order before confirming, with fallback logic that clarifies instead of silently dropping ambiguous speech. 🚀
+Zero follow-up
+Expecting a binary yes/no, BelBestel read it as a rejection followed by no further action. The customer's corrected order was silently dropped instead of the modification being processed.
 
-👉 Building voice AI that triggers real actions? Let's check where a misheard word becomes a real problem: https://launchstudio.eu/en/blog/voice-ai-transcription-errors-security-question
+Three changes
+An explicit read-back of the interpreted order. An unambiguous, repeated confirmation before finalising. Fallback logic that answers ambiguous or partial responses with a clarifying follow-up instead of silently assuming.
+
+5 business days, €1,400
+Voice confirmation flow redesign by LaunchStudio.
+
+"The binary yes-no logic worked great in my own quiet-room testing. It took a real, slightly noisy phone call with someone trying to correct their order mid-sentence to reveal that ambiguous speech just got silently dropped instead of actually clarified." - Wouter Peeters
+
+What does your voice or chat flow do with an answer it doesn't quite understand?
+
+https://launchstudio.eu/en/blog/voice-ai-transcription-errors-security-question
 
 #AINativeFounder #LaunchStudio #Manifera #VoiceAI #ConversationalAI

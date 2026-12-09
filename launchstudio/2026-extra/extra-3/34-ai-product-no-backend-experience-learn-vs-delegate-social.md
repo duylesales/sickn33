@@ -1,20 +1,24 @@
-🚨 Renske thought she had exactly two options: learn to code seriously, or hand the entire technical side of BewegingsPlan to someone else. Neither felt right - until a conversation showed her a third option she hadn't realized existed. 💡
+CASE FILE: Learn to code, or hand it all over?
 
-"Learn everything" or "delegate everything" is a false choice - most non-technical founders land somewhere in between, and that middle ground is genuinely learnable in hours, not years. 🧠
+SUBJECT: Renske Voskuil, a former physical therapist in Nijmegen, founder of BewegingsPlan, built with Bolt. An AI tool generating personalised rehabilitation exercise plans for small physiotherapy practices.
 
-❌ Framing "learn" as "become a real backend engineer" makes delegating look like the obvious default - and understates what a realistic, partial learning investment can actually achieve
-❌ Actually implementing server-side authorization, database locking, or CI pipelines takes real, sustained practice - trying to learn these just to avoid delegation cost usually backfires
-❌ Assuming the only real choices are full technical competency or stepping back entirely
-❌ Founders without the right vocabulary have no way to evaluate whether delegated work is actually good
+ASSUMPTION: Only two options. Learn to code seriously, or hand the entire technical direction of her company to someone else.
 
-✅ Learn the vocabulary and diagnostic questions - authentication vs. authorization, whether something's enforced server-side, spotting vague reassurance vs. a specific answer - achievable in a few focused hours
-✅ Delegate the actual implementation to someone with genuine backend depth
-✅ Stay meaningfully involved reviewing findings and trade-offs, without needing to write a line of code yourself
+EVIDENCE:
+- An initial conversation with LaunchStudio walked through the specific vocabulary and diagnostic questions from broader production-readiness guidance.
+- Renske realised she could meaningfully evaluate and direct technical decisions, asking pointed questions about authentication and data handling, without implementing any of it herself.
+- A middle path she hadn't considered a real option.
 
-At **LaunchStudio**, we translate findings and decisions to whatever level of technical fluency a founder actually has - no gatekeeping, no jargon dump. Backed by Manifera's experience communicating clearly across a wide range of client technical backgrounds. 🛡️
+REMEDY (LaunchStudio, Launch Ready Package, live in 9 business days, €2,050):
+- Technical hardening delegated to LaunchStudio.
+- Renske kept genuine, informed involvement in reviewing findings and understanding trade-offs.
 
-Her result: Renske delegated the actual hardening to LaunchStudio while staying genuinely, informedly involved in every decision - real engagement, without the unrealistic time investment full technical competency would have required. 🚀
+VERDICT: Meaningfully engaged with her product's technical direction, without the unrealistic time investment that full independent technical competency would have needed.
 
-👉 Not sure whether to learn backend basics or delegate entirely? Figure out the right mix for you: https://launchstudio.eu/en/blog/ai-product-no-backend-experience-learn-vs-delegate
+STATEMENT: "I thought my only real choices were becoming technical myself or completely stepping back from that whole side of the business. Learning just enough to ask smart questions and actually understand the answers turned out to be a genuinely achievable middle ground I hadn't realized existed." - Renske Voskuil
+
+How much do you need to know to direct your own app's technical decisions?
+
+https://launchstudio.eu/en/blog/ai-product-no-backend-experience-learn-vs-delegate
 
 #NonTechnicalFounder #LearnVsDelegate #AINativeFounder #LaunchStudio #Manifera

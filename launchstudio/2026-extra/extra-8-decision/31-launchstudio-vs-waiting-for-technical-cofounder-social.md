@@ -1,21 +1,30 @@
-🔍 Nine months. Three founder meetups a month. Zero technical co-founder. His app just sat there, "finished," waiting for someone to marry. 💍
+Nine months looking for a co-founder, two weeks to launch. MeldPunt, step by step.
 
-"I just need to find a technical co-founder before I can launch" - sound familiar? Here's the trap: 🧠
+STEP 1: The product
+Wietse Kamphuis, a former occupational therapist in Enschede, built MeldPunt with Bolt: an AI-assisted app letting residents report neighbourhood maintenance issues directly to municipal contractors.
 
-❌ The search has no fixed timeline - it stalls when it stalls
-❌ You're trying to solve a 2-3 week hardening problem by finding a life partner
-❌ Equity offered early is priced at maximum uncertainty - 15-50%, permanent
-❌ Meanwhile the product just sits there, unshipped, unused, untested
+STEP 2: The search
+For nine months he split his time between refining MeldPunt and attending founder meetups to find a technical co-founder, convinced the app couldn't launch safely without one on the team permanently.
 
-✅ A technical co-founder = long-term architectural ownership, years of commitment
-✅ Production hardening = a bounded, scoped task with a start and end date
-✅ Ship first with real usage data, decide on a partner later, deliberately
-✅ No equity, no seat at the table - just a safe, live product
+STEP 3: Three walk-aways
+Three promising engineers backed out after learning the equity ask was tied to fixing a fairly contained list of production gaps, not an ongoing architectural challenge.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we close the hardening gap - no cofounder search required. 🛡️
+STEP 4: The mentor's question
+Was he looking for someone to run engineering for the next five years, or someone to make MeldPunt safe to launch in the next three weeks? He had no confident answer. It led him to LaunchStudio.
 
-His result: live product with real municipal partners using it, before he ever signed an equity agreement. 🚀
+STEP 5: The scoping call
+A contained set of issues: unauthenticated municipal-contractor endpoints and unencrypted resident location data. Nothing to do with long-term technical vision, everything to do with focused hardening work.
 
-👉 Find out if you actually need a cofounder or just need a scoping call: https://launchstudio.eu/en/blog/launchstudio-vs-waiting-for-technical-cofounder
+STEP 6: The launch
+Proper endpoint authentication and encrypted location handling. Launch Ready Package: live in 10 business days, €1,400. MeldPunt went live with real municipal partners before Wietse ever signed an equity agreement.
+
+STEP 7: A clearer future
+He now has a much clearer sense of what kind of technical partner, if any, he actually wants down the line.
+
+"I was trying to solve a three-week problem by finding someone to marry. Once I separated those two questions, the answer to the first one took two weeks and cost no equity at all." - Wietse Kamphuis
+
+Are you looking for a five-year partner, or a three-week fix?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-waiting-for-technical-cofounder
 
 #AINativeFounder #TechnicalCofounder #LaunchStudio #Manifera #StartupAdvice #MVP

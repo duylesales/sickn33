@@ -1,21 +1,28 @@
-🚨 Ilja's product broke for 60-120 seconds on every single deploy involving a schema change - eleven times over four months, blamed on "the platform being slow." 😳
+How do you deploy? Tick what's true:
 
-Deploying by hand and running migrations manually feels fine until it doesn't. Here's the trap: 🧠
+☐ You push to the hosting platform, then run migrations by hand
+☐ There's a short window after each deploy where requests fail
+☐ You've explained it away as "the platform being slow"
+☐ You've never tried a rollback
+☐ A half-applied migration has no way back
 
-❌ Migrations were applied manually against production after each deploy, creating a window where new code met an old database
-❌ He'd explained the same 60-120 second failure away eleven separate times instead of investigating it
-❌ A migration failed halfway one day, leaving live code mismatched with the database for 40 minutes of errors
-❌ There was no rollback path - reverting the code wouldn't have undone the partially applied migration
+How many did you tick? Ilja Pietersen ticked all five.
 
-✅ Apply migrations as an ordered pipeline step: additive changes first, destructive changes only in a later deployment
-✅ Run automated tests and build checks before anything reaches customers
-✅ Add a post-deploy verification check so a broken release is caught in seconds, not by a customer
-✅ Test your rollback deliberately, once, and time it - a plan nobody has executed isn't a capability
+Ilja runs Contractbeheer, a contract-renewal tracker for facility management firms, built in Lovable. What it cost:
+✔ Every deploy with a schema change left 60 to 120 seconds where new code ran against an unchanged database, and every request failed
+✔ Eleven times in four months, each blamed on the platform
+✔ Then a migration failed halfway, leaving the new code running against a database it didn't match
+✔ The product returned errors for 40 minutes while the cause was found
+✔ Reverting the code wouldn't have undone the partial migration, and nobody had ever attempted a rollback
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the deployment pipeline that turns releases boring instead of breath-holding. 🛠️
+The fix: a pipeline running tests and build checks before deployment, migrations applied automatically as an ordered step with additive changes separated from destructive ones, an automated post-deploy verification check, and a one-command rollback tested on purpose and timed at 90 seconds.
 
-His result: automated tests and build checks, ordered migrations, post-deploy verification, and a one-command rollback tested at 90 seconds - deploy frequency went from weekly to several times a week. 🚀
+Deploys went from roughly weekly to several times a week, and the deploy-window failures stopped entirely. Deployment pipeline and rollback capability: 3 business days.
 
-👉 See what a boring deploy actually requires: https://launchstudio.eu/en/blog/deploying-changes-without-holding-your-breath
+"I had been deploying in a way that broke the product for ninety seconds every single time, and I had explained it away eleven times because it always fixed itself." - Ilja Pietersen
+
+How long does your rollback take, and have you ever actually timed it?
+
+https://launchstudio.eu/en/blog/deploying-changes-without-holding-your-breath
 
 #SaaS #IndieHacker #DevOps #CICD #LaunchStudio #Manifera

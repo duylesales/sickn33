@@ -1,32 +1,34 @@
-⏳ Countdown to 1 January: the Belgian Peppol mandate
+✉️ An open letter to SaaS founders with Belgian customers
 
-AUTUMN 2025
-Kevin Peeters, a Flemish-Dutch founder living in Breda, runs Praktijkfactuur, built with Lovable and Supabase. Independent physiotherapists and small group practices in Flanders and the southern Netherlands use it to plan sessions and invoice clients, including companies that pay for employee treatments. About 140 practices, two thirds of them in Belgium.
+Dear founder,
 
-Practices start asking: can we send Peppol invoices to the companies we bill?
+Kevin Peeters lives in Breda and built Praktijkfactuur with Lovable and Supabase: scheduling and billing for independent physiotherapists and small group practices in Flanders and the southern Netherlands. By autumn 2025 he had about 140 practices, two thirds in Belgium.
 
-The honest answer: not yet.
+Then his users started asking one question: can we send Peppol invoices to the companies we bill?
+
+The honest answer was no:
 • Invoices were PDFs generated in the browser
-• Business recipients' VAT numbers were optional free-text fields
+• Business recipients' VAT numbers were optional free text
 • Credit notes weren't supported
 • Totals sometimes differed by one cent from the sum of the lines, because amounts were stored as decimals
 
-THE WORK (LaunchStudio, 15 business days, €5,800)
-→ An access point provider integrated through its API
-→ The invoice model mapped to Peppol BIS Billing 3.0, with validation and Dutch-language errors before sending
-→ Required VAT and company number fields, plus a Peppol directory lookup that shows whether a company can receive e-invoices
-→ Money migrated to integer cents, with consistent VAT rounding
-→ Structured credit notes
-→ Delivery and rejection statuses returned through verified, idempotent webhooks into a visible status column
-→ Sent UBL files stored for the retention period
+If any of that sounds like your app, this is what LaunchStudio did for Kevin in 15 business days (€5,800):
+• An access point provider integrated through its API
+• The invoice model mapped to Peppol BIS Billing 3.0, with validation and Dutch error messages before sending
+• Required VAT and company number fields, plus a Peppol directory lookup showing whether a company can receive e-invoices
+• Money migrated to integer cents with consistent VAT rounding
+• Structured credit notes
+• Delivery and rejection statuses back through verified, idempotent webhooks, visible to users
+• Sent UBL files stored for the retention period
 
-MID-DECEMBER
-Peppol sending goes live, two weeks before the mandate applies.
-
-Q1 2026
-Around 3,900 Peppol invoices sent, with a rejection rate below 1%, almost all caused by recipients' incomplete registrations. Several Dutch practices began using it for corporate clients as well.
+Peppol sending went live in mid-December, two weeks before the Belgian mandate applied. In the first quarter of 2026, practices sent around 3,900 Peppol invoices, with a rejection rate below 1%, almost all caused by recipients' incomplete registrations.
 
 "My users were physiotherapists, not accountants. They needed the invoices to just work on 1 January, and they did." - Kevin Peeters
+
+Warm regards,
+LaunchStudio
+
+P.S. Several of Kevin's Dutch practices now use Peppol for corporate clients too.
 
 https://launchstudio.eu/en/blog/peppol-e-invoicing-for-saas-in-belgium-and-the-netherlands
 

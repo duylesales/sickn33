@@ -1,21 +1,23 @@
-📄 She almost signed a freelance contract that let the developer keep ownership of "reusable components" - which turned out to be broad enough to cover the CORE logic of her own product.
+Myths about who owns the code you pay for.
 
-Paying for code doesn't automatically mean you own it. Here's the trap most founders miss before signing:
+Lieke Terpstra, a former UX researcher turned founder in Nijmegen, built FeedbackLoop with Cursor: a tool that lets product teams collect and cluster qualitative user feedback automatically. Before her seed round closed, she was preparing to sign a freelance backend developer to add payment processing and multi-tenant data isolation.
 
-❌ Assuming "I paid for it" means "I own it" - legally, it often doesn't
-❌ Contracts silent on IP assignment default in the vendor's favor
-❌ Vague "reusable component" clauses can quietly claim your core logic
-❌ No guaranteed handoff clause = access depends on the vendor's goodwill
+MYTH: If you pay for it, you own it.
+FACT: Reviewing the freelancer's standard contract with a lawyer friend, Lieke found a clause: the developer kept ownership of any "reusable utility modules" built during the engagement.
 
-✅ Full IP assignment, immediate and complete, upon payment - in writing
-✅ Explicit terms on pre-existing code and open-source modifications
-✅ Guaranteed source code and credential handoff, no negotiation required
-✅ Read every silent clause as answered against you until it's spelled out
+MYTH: A carve-out like that only covers generic helpers.
+FACT: There was no definition of reusable versus product-specific. The clause was broad enough to plausibly cover the multi-tenant isolation logic, which was, in effect, the core of what she was paying for.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, full IP assignment to the founder is standard, not negotiated after the fact. 📝
+MYTH: Standard templates are safe to sign as-is.
+FACT: She declined that contract and brought the same scope to LaunchStudio, specifically because its standard terms assign full IP ownership to the client immediately upon payment, with no reusable-component carve-out.
 
-Her result: she declined the risky contract, got full ownership terms instead, and had a clean IP position ready for investor due diligence three weeks later. ✅
+MYTH: IP questions only matter later.
+FACT: The payment and multi-tenant work was completed under a contract unambiguously assigning Lieke full ownership of everything delivered (Launch & Grow Package: live in 16 business days, €3,200). Three weeks later, she had a clean IP position to show investors during due diligence.
 
-👉 Know exactly which 6 questions to ask before you sign anything: https://launchstudio.eu/en/blog/ip-ownership-questions-before-signing
+"I almost signed a contract that would have let someone else own the core logic of my own product. Reading it twice, with someone who knew what to look for, was the best hour I spent that month." - Lieke Terpstra
+
+What does your developer's contract say about "reusable" code?
+
+https://launchstudio.eu/en/blog/ip-ownership-questions-before-signing
 
 #StartupIP #FounderContracts #IndieHacker #LaunchStudio #Manifera #DueDiligence

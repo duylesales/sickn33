@@ -1,21 +1,27 @@
-🚨 Her client asked: "is it safe and ready to actually launch?" She's a UX/frontend freelancer. That question was genuinely outside what she was equipped to answer - and she didn't want to guess. 🎨
+Freelancers: what do you do when a client asks a question outside your specialism? Tick what's true:
 
-Clients now ask design freelancers to "finish" AI-generated prototypes - a request that quietly includes backend security and infrastructure work. 🧠
+☐ You were hired for design and frontend.
+☐ The client's app was built with an AI tool.
+☐ The client asks whether it's "safe and ready to actually launch".
+☐ Backend security and infrastructure aren't your field.
+☐ You don't want to hand the client to a second vendor.
 
-❌ Finishing the visible, client-facing parts ≠ closing the invisible production gaps
-❌ A well-intentioned freelancer can deliver something that LOOKS done while real risk stays open
-❌ Turning down every backend-adjacent request costs real business
-❌ You don't need to personally become a backend security expert to serve these clients
+How many did you tick? Charlotte Reijnders ticked all five.
 
-✅ Keep the primary client relationship, scope, and everything in your core expertise
-✅ Partner on specifically the dimensions outside your skill - client sees one cohesive delivery
-✅ Look for a partner with pattern-specific experience in AI-generated code, not generalist backend
-✅ Your expertise plus theirs, under one client relationship - no second vendor hand-off
+Charlotte, an independent UX and frontend freelancer in Utrecht, was hired for her design portfolio. A small business client had built a customer loyalty tracking tool with Lovable and wanted the interface refined and a few features added before launching to its retail partner network. Midway through, the client asked whether the app was safe and ready to launch. Charlotte didn't guess, and didn't decline. She brought the codebase to LaunchStudio as a white-label partner and kept working on the design in parallel.
 
-At **LaunchStudio**, we partner with freelancers on exactly the production-readiness dimensions, delivered under YOUR branding. Backed by Manifera's dedicated experience with this exact codebase category. 🛡️
+What that looked like, in 6 business days for €1,600:
+✔ A white-label audit and hardening, delivered under Charlotte's branding
+✔ Authentication gaps closed
+✔ Error-handling gaps closed
+✔ Both fixed before the client's retail partners could find them in their own vendor security review
 
-Her result: answered her client's real question honestly, closed real gaps, kept the relationship. 🚀
+Charlotte delivered a genuinely complete engagement and kept the client relationship.
 
-👉 Expand what you can offer without changing what you build: https://launchstudio.eu/en/blog/white-label-production-readiness-guide-freelancers
+"I'm good at what I do, and what I do isn't backend security. Partnering on that specific piece meant I could actually answer my client's real question honestly instead of either guessing or telling her I couldn't help with that part of what she needed." - Charlotte Reijnders
+
+How would you answer your client's "is it safe to launch?" today?
+
+https://launchstudio.eu/en/blog/white-label-production-readiness-guide-freelancers
 
 #Freelancer #LaunchStudio #Manifera #WhiteLabel #VibeCoding

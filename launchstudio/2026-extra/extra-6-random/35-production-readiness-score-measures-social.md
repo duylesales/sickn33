@@ -1,20 +1,21 @@
-📊 Sophie Aarts got her production-readiness report back for ZorgKoppel, her healthcare matching app built with Bolt. Her first reaction was relief - the score wasn't zero. Her second reaction, a day later: what does this number actually mean, and what isn't it telling me? 😳
+Expecting a pass/fail grade, getting something more useful. ZorgKoppel, before and after.
 
-She'd expected a pass/fail grade. She got something more useful, and more specific. 🧠
+Sophie Aarts, a founder in Bussum, built ZorgKoppel with Bolt: a healthcare matching app connecting patients with care providers. Before a planned launch, she requested a LaunchStudio production-readiness review, expecting something close to a single grade for the whole product. What she got was an itemised report, and at first it felt slightly deflating.
 
-❌ Expected a simple "you're ready" or "you're not" - got a structured, itemized report instead
-❌ A flagged gap in how role-based access separated patient and provider views
-❌ Predictable match-record URLs that could let one user guess at another's data
-❌ The report explicitly said nothing about whether the matching algorithm itself was any good
+BEFORE ➜ AFTER
 
-✅ Closed the access-control gap directly
-✅ Secured the predictable URLs
-✅ Gave Sophie a clear-eyed understanding of what the score covers - and what still needs separate validation
+"Am I ready or not?" ➜ A clean bill on deployment configuration
+A vague unease about the whole product ➜ Two concrete fixes with clear scopes
+Role-based access that didn't properly separate patient and provider views ➜ Access-control gap closed by LaunchStudio
+Predictable match-record URLs that could let one user guess at another's data ➜ URLs secured
+Hoping the review validated the product ➜ An explicit note that the report said nothing about whether the matching logic itself was good, a question for real users
 
-At **LaunchStudio**, we bring Manifera's enterprise-grade engineering discipline to exactly this kind of scoped, honest review, and our Singapore hub handles a steady volume of these assessments across Southeast Asia and Europe. 🛡️
+Production-readiness review, access control and URL exposure fixes: 8 business days, €1,300. ZorgKoppel launched with its security gaps closed, and no illusions about what the report had validated.
 
-Her result: ZorgKoppel launched with its security gaps closed and no illusions about the report having validated anything beyond safety and stability. 🚀
+"The report didn't tell me my product was good. It told me it was safe. Once I understood those were two different questions, the whole thing made a lot more sense." - Sophie Aarts
 
-👉 Got a production-readiness score back and not sure what it actually covers: https://launchstudio.eu/en/blog/production-readiness-score-measures
+Do you know which questions a security review answers, and which ones only your users can?
+
+https://launchstudio.eu/en/blog/production-readiness-score-measures
 
 #AINativeFounder #LaunchStudio #Manifera #ProductionReadiness #ProductionReady

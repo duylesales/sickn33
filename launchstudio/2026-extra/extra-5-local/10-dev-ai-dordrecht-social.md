@@ -1,27 +1,21 @@
-4 shipping agents.
-2 months.
-1 server that couldn't scale.
-0 monitoring.
-4 hours offline.
-2 phone calls at once.
+Four hours offline during a shipment window. Dockflow, before and after.
 
-That's the Dockflow story in six lines.
+Eva Mulder built Dockflow in Dordrecht with Lovable: berth scheduling and cargo-handoff coordination for small shipping agents working the rivers around the city. It launched cleanly and picked up four regional shipping agents in its first two months. Then came a week of unusually high shipping traffic.
 
-Eva Mulder built Dockflow in Lovable for berth scheduling and cargo-handoff coordination between small shipping agents on the rivers around Dordrecht. It launched cleanly. It ran on a single server instance that had been fine in testing.
+BEFORE ➜ AFTER
 
-Then came a week of unusually heavy shipping traffic. The server hit its resource limit and went down with zero warning. Eva found out when two agents called mid-operation asking where their berth schedules had gone. The emergency fix went live by hand and untested, because there was no deployment pipeline.
+One non-scaling server instance that had been fine in testing ➜ Auto-scaling infrastructure
+The server hit its resource limit and went down for four hours, without warning ➜ Uptime monitoring with real-time alerts
+Eva found out when two agents called mid-operation, unable to reach their berth schedules ➜ Alerts reach Eva before customers have to call
+An emergency fix pushed manually, live, with no testing step ➜ A CI/CD pipeline with a staging environment
+Unplanned downtime during real operations ➜ Zero unplanned downtime in the four months since
 
-Now the other numbers:
-
-6 business days to fix it
-€1,850 in total
-3 changes: auto-scaling infrastructure, uptime monitoring with real-time alerts, and a CI/CD pipeline with staging
-0 unplanned downtime in the 4 months since
+6 business days. €1,850.
 
 "Four hours doesn't sound like much until it's four hours during an actual shipment window, and two clients are calling you at once." - Eva Mulder
 
-Dev AI tools make the first version cheap. Keeping it online belongs in the budget too.
+What happens to your app during your customers' busiest week?
 
-👉 https://launchstudio.eu/en/blog/dev-ai-dordrecht
+https://launchstudio.eu/en/blog/dev-ai-dordrecht
 
 #AINativeFounder #LaunchStudio #Manifera #DevAI #Dordrecht

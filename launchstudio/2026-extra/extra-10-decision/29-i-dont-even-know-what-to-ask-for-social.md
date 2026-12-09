@@ -1,21 +1,31 @@
-🚨 Anneke put off calling anyone for months because "I wouldn't even know how to describe what I need." She showed up with three fears and a screenshot instead of a spec - and it was enough. 😳
+CASE FILE: The founder who brought a list of worries instead of a spec
 
-"I don't even know what to ask for" feels like a disqualifying gap. It's actually a translation problem, and the translation isn't your job: 🧠
+SUBJECT: Anneke Voss, running a booking platform for freelance makeup artists in The Hague, built in Lovable.
 
-❌ She'd been treating vocabulary as a prerequisite to even starting the conversation, delaying it for months
-❌ A screenshot of a strange Supabase dashboard message, taken once and never investigated, turned out to describe a failed database migration
-❌ That missing migration had left one table without the ownership field the rest of the schema used - precisely the mechanism behind her worst fear
-❌ Translating "make it work" into a checkable scope is the engineer's job, not something you're supposed to arrive already knowing
+DELAY: Months, because "I wouldn't even know how to describe what I need."
 
-✅ Describe what you're afraid of in plain language - "what if another artist sees a client's booking" is a complete, usable input
-✅ Bring screenshots of anything confusing you noticed, even without understanding it
-✅ List every login and third-party service the product touches - that inventory alone answers most technical questions
-✅ Ask the questions that don't require vocabulary: "if I fix one thing on this list, which one, and why?"
+WHAT SHE BROUGHT TO THE CALL:
+- Three things she was scared of.
+- One thing that had happened once that she didn't understand.
+- Every login she could find associated with the product.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our intake process is built for founders who arrive with worries, not a spec. 🗣️
+THE THREE FEARS:
+- Another artist seeing a client's booking details.
+- A payment "disappearing", the way one had during testing.
+- Not knowing who to call if the site went down.
 
-Her result: the scoping call produced a written plan addressing all three fears, the missing migration was completed first, and Anneke's booking platform launched live in 10 business days. 🚀
+THE ONE THING: A message she'd once seen in her Supabase dashboard, screenshotted, and never investigated.
 
-👉 Describe your product exactly as you'd tell a friend: https://launchstudio.eu/en/blog/i-dont-even-know-what-to-ask-for
+EVIDENCE: Translated by the engineer on the call, the screenshot described a failed database migration that had left one table without the ownership field the rest of the schema used. Precisely the mechanism behind her first fear.
+
+REMEDY (Launch Ready package, database migration completion and access control, live in 10 business days): A written plan addressing all three fears, with the missing migration completed first.
+
+VERDICT: The platform launched two weeks later, and Anneke could explain in her own words exactly what had been fixed and why it mattered.
+
+STATEMENT: "I thought I needed to learn to talk like a developer before I could even start the conversation. It turned out I just needed to talk like myself, and let him do the translating." - Anneke Voss
+
+What screenshot have you been saving but never asked anyone about?
+
+https://launchstudio.eu/en/blog/i-dont-even-know-what-to-ask-for
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

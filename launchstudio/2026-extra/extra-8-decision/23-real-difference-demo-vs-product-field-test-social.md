@@ -1,21 +1,28 @@
-🚨 A friend told him to try one simple test before onboarding his first paying customer: open two browser tabs, log in as two different accounts. What he found in under a minute changed everything. 😳
+CASE FILE: The two-tab test that changed everything
 
-"It worked every time I tried it" feels like proof. It isn't. Here's the trap: 🧠
+SUBJECT: ClaimClear, a tool that helps small insurance brokers triage incoming claims by urgency and completeness, built with Lovable by Bas Terhorst, a former insurance claims adjuster in Hilversum.
 
-❌ Your own testing only proves the intended path works, on your terms
-❌ Real users arrive with no knowledge of the "right" way to use your app
-❌ Malformed input, dropped connections, concurrent users - none of it shows up solo
-❌ "Demo-ready" and "production-ready" are answers to different questions
+CONTEXT: Bas had personally tested ClaimClear across dozens of sample claims and was confident it was ready for his first paying broker. A friend suggested one more test before signing anyone: open the app in two browser tabs, as two different broker accounts.
 
-✅ Try invalid input, two accounts at once, a dropped connection mid-action
-✅ Search your own code for "TODO," "temporary," and "api_key"
-✅ These field tests reveal gaps - they don't certify their absence
-✅ A structured audit catches what a solo field test structurally can't
+EVIDENCE:
+- Within minutes, one broker account could view claims submitted under another broker's account, simply by changing a number in the address bar.
+- The gap was invisible in single-account testing, because he'd never had a reason to test as two brokers at once.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we run the full version of this test against the trust boundary a demo never crosses. 🛡️
+FINDINGS (LaunchStudio audit, before any paying broker was onboarded):
+- The pattern went further than the one gap Bas found.
+- Authorisation checks existed inconsistently across ClaimClear's claim-viewing and claim-editing endpoints.
+- The exposure wasn't limited to the one screen his field test happened to catch.
 
-His result: consistent server-side authorization across every endpoint - fixed before his first broker ever logged in. 🚀
+REMEDY (Launch Ready Package, authorisation and access control, live in 9 business days, €2,400):
+- Consistent server-side authorisation across every claim-related endpoint.
+- Both the gap Bas found and the ones his manual test never reached, closed.
 
-👉 Run your field test, then bring us what you found: https://launchstudio.eu/en/blog/real-difference-demo-vs-product-field-test
+VERDICT: Fixed before his first broker ever logged in.
+
+STATEMENT: "One test I almost didn't bother running showed me my 'finished' product wasn't finished at all. I don't know what I would have found if a real broker had tried it instead of me." - Bas Terhorst
+
+Have you tested your app as two different users at once?
+
+https://launchstudio.eu/en/blog/real-difference-demo-vs-product-field-test
 
 #ProductionReady #VibeCoding #LaunchStudio #Manifera #AINativeFounder #SaaS

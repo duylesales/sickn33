@@ -1,30 +1,36 @@
-Imagine ordering your groceries with a screen reader. 🛒
+🛒 BEFORE ➜ AFTER: one grocery checkout, tested with a screen reader
 
-You add vegetables from a local farm to your cart. The quantity buttons have no names, so you hear "button, button, button." You reach the delivery slot picker, and your screen reader can't find it at all. You give up halfway through checkout.
+It started with an email. A customer who is blind had given up halfway through checkout at Buurtboer, because her screen reader couldn't find the delivery slot picker.
 
-That's what one customer of Buurtboer told its founder by email.
+Buurtboer is Thijs van der Meer's grocery delivery service around Apeldoorn, connecting local farms with households. 14 employees, a Lovable webshop on Supabase, selling to consumers. Not a microenterprise, so the European Accessibility Act applies.
 
-Thijs van der Meer runs Buurtboer, a regional grocery delivery service around Apeldoorn that connects local farms with households. With 14 employees, it isn't a microenterprise, and its Lovable webshop on Supabase sells to consumers. So the European Accessibility Act applies.
+BEFORE: a slot picker made of clickable divs, with no keyboard support
+AFTER: an accessible radio group, fully usable by keyboard
 
-An audit showed the problem went far beyond one picker:
-• The slot picker was built from clickable divs with no keyboard support
-• Quantity buttons had no accessible names
-• Form fields relied on placeholder text
-• Errors appeared only as red borders
-• The brand green on white failed contrast requirements
-• The cart drawer trapped keyboard focus
-• There was no accessibility statement
+BEFORE: quantity buttons without accessible names
+AFTER: every icon button named
 
-What LaunchStudio changed (9 business days, €2,900):
-✓ The slot picker rebuilt as an accessible radio group with full keyboard support
-✓ Accessible names on every icon button, visible labels, text error messages linked to fields
-✓ A brand green with enough contrast, identity intact
-✓ Proper focus management in the cart, and status messages announced to screen readers
-✓ Automated accessibility checks in the pipeline, an accessibility statement, and accessibility rules in the Lovable project instructions
+BEFORE: placeholder text instead of labels, errors shown only as red borders
+AFTER: visible labels and text error messages linked to each field
 
-The customer who wrote in completed her first order the next week and became a regular. Checkout completion across all users rose about 7% over two months.
+BEFORE: brand green on white that failed contrast
+AFTER: an adjusted green with sufficient contrast, same identity
+
+BEFORE: a cart drawer that trapped keyboard focus
+AFTER: proper focus management, with status messages announced to screen readers
+
+BEFORE: no accessibility statement
+AFTER: a statement with a contact route
+
+PLUS: automated accessibility checks in the deployment pipeline, and accessibility rules in the Lovable project instructions.
+
+LaunchStudio, 9 business days, €2,900.
+
+The customer who reported the problem completed her first order the following week and became a regular. Checkout completion across all users rose by about 7% in two months, which Thijs credits mainly to clearer labels and error messages.
 
 "I thought accessibility was a legal checkbox. It turned out to be a checkout problem that affected everyone, just most severely the people who couldn't see it." - Thijs van der Meer
+
+Is your checkout ready for the EAA?
 
 https://launchstudio.eu/en/blog/european-accessibility-act-for-saas-and-webshops
 

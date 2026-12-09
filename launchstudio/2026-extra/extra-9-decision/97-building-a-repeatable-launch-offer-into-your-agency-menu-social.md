@@ -1,21 +1,23 @@
-🚨 Two agencies get the same inquiry the same week. One opens a blank proposal and spends three days pricing it. The other pulls up three tiers and has a proposal out by end of day. 🤔
+Bespoke quotes vs a launch menu. Studio Hendriks, before and after.
 
-Bespoke quoting feels precise - but the precision has a cost nobody counts: 📋
+Lotte Hendriks runs a five-person digital studio in Amersfoort. For over a year she bespoke-quoted every AI-prototype launch project.
 
-❌ Every bespoke quote requires a full scoping-to-pricing cycle, every time
-❌ Every sales conversation is a new negotiation with no anchor
-❌ More than three tiers creates decision fatigue and edge cases that fit nowhere
-❌ Pricing tiers as thin variations of each other hides what the extra spend buys
+BEFORE ➜ AFTER
 
-✅ Three genuinely distinct tiers - Launch Fix, Launch & Grow, Custom Build - not five price points
-✅ Price each with the full cost-plus method: subcontractor cost, PM time, buffer, margin
-✅ Handle boundary projects with a base tier plus a named, fixed-price add-on
-✅ Standardize the delivery checklist behind each tier, not just the price
+Every project quoted from zero ➜ A three-tier menu built from the studio's actual delivery history
+Guessing at cost inputs ➜ LaunchStudio's fixed subcontractor ranges as the cost input for each tier
+Roughly nine days from inquiry to signed proposal ➜ Under three days
+Days lost to internal back-and-forth on scope and pricing ➜ Clients self-identifying their likely tier from the menu before the first call
+Four launch engagements in a quarter ➜ Six in the following quarter, with no increase in team size
+Time spent negotiating price ➜ Time redirected entirely into more client conversations
+Margin unknown until the end ➜ Margin predictable before saying yes
 
-At **LaunchStudio**, backed by Manifera's 160+ delivered projects, our fixed-cost ranges are what makes an agency's tier pricing hold up project to project. 🧱
+The team didn't grow. The pricing conversation got shorter.
 
-Her result: Lotte's time from inquiry to signed proposal dropped from nine days to under three, and her studio closed six launch engagements next quarter, up from four. 🚀
+"I used to dread quoting these projects because every single one felt like starting from zero. Now it's a menu conversation, not a negotiation, and I can actually predict my margin before I say yes." - Lotte Hendriks
 
-👉 Talk to us about building your fixed-tier menu: https://launchstudio.eu/en/blog/building-a-repeatable-launch-offer-into-your-agency-menu
+How many days does it take your studio to go from inquiry to signed proposal?
+
+https://launchstudio.eu/en/blog/building-a-repeatable-launch-offer-into-your-agency-menu
 
 #AgencyLife #WhiteLabel #AgencyOwner #ProductizedServices #LaunchStudio #Manifera

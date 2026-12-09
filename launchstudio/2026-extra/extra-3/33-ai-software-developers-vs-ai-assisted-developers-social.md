@@ -1,20 +1,21 @@
-🚨 Iris hired a contractor advertised as an "AI software developer" to harden FactuurFlow's payment processing before launch. The title sounded exactly right. It wasn't - and she only found out mid-engagement. 😳
+An "AI software developer" and the job they weren't suited for (dramatized, real facts)
 
-"AI software developer" describes two genuinely different people. Knowing which one you hired changes everything about what you can actually expect from them. 🧠
+IRIS: I hired a contractor advertised as an "AI software developer" to harden FactuurFlow's payment processing before launch. The title sounded exactly right.
+ENGINEER: How's it going?
+IRIS: They're genuinely skilled. They generate and iterate on features incredibly fast through AI prompting.
+ENGINEER: And the payment hardening?
+IRIS: That's where they're struggling. I need someone to independently verify our webhook handling is secure against the known failure modes.
+ENGINEER: And their process relies heavily on AI-generated suggestions.
+IRIS: Which they can't independently evaluate for correctness on this specific, specialised security question.
+ENGINEER: Then split the work. We do the payment security verification. Keep the contractor on what they're strong at: rapid feature iteration.
+IRIS: I didn't ask the follow-up questions that would have shown the mismatch.
 
-❌ One role uses AI tools to work faster on top of real, independent engineering judgment - the other's entire process is prompt-and-generate, with limited ability to verify if output is actually correct or secure
-❌ A job title alone doesn't tell you which one you're getting - a resume line reading "AI software developer" fits both
-❌ Iris's contractor was genuinely strong at rapidly generating and iterating features through AI prompting - and genuinely unable to independently verify whether FactuurFlow's payment webhook handling was secure
-❌ Their actual working process relied on AI-generated suggestions they couldn't evaluate for correctness on a specialized security question
+Iris Terpstra, a founder in Leiden, runs FactuurFlow, an AI invoicing tool for small creative agencies. LaunchStudio's payment security verification, complementary to her existing contractor relationship: 5 business days, €1,500. The result was a better-matched division of work than her original single-hire assumption.
 
-✅ Ask a candidate to explain, without reaching for an AI tool, how they'd verify an authorization check is enforced server-side - a direct, revealing test
-✅ Match the role to the actual capability a candidate has, rather than trusting the title
-✅ Keep a rapid-iteration contractor doing exactly that, and bring in independent verification as a separate, complementary layer
+"I hired based on a job title that sounded exactly right and didn't ask the follow-up questions that would have revealed the specific mismatch. The contractor was genuinely talented at what they actually did well - it just wasn't the specific thing I'd hired them to do." - Iris Terpstra
 
-At **LaunchStudio**, we complete exactly this kind of independent payment-security verification alongside a founder's existing contractor relationships. Backed by Manifera's engineering team spanning both experienced engineers and AI-tooling specialists. 🛡️
+What follow-up question would reveal whether a hire can do the specific thing you need?
 
-Her result: Iris brought FactuurFlow to LaunchStudio for the verification work her contractor's actual skill profile wasn't suited for, while keeping them on for what they did best - a better-matched division of labor than her original single-hire plan. 🚀
-
-👉 Hiring an "AI software developer"? Know which role you actually need before you sign: https://launchstudio.eu/en/blog/ai-software-developers-vs-ai-assisted-developers
+https://launchstudio.eu/en/blog/ai-software-developers-vs-ai-assisted-developers
 
 #Hiring #PaymentSecurity #AINativeFounder #LaunchStudio #Manifera

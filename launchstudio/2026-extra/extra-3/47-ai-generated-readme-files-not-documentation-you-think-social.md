@@ -1,20 +1,27 @@
-🚨 A new contractor at BestelBeheer found a strange-looking piece of payment code, saw no explanation for it, and confidently "cleaned it up." It wasn't leftover mess - it was a deliberate fix for a real edge case, and removing it silently reintroduced the exact bug it had been built to prevent. 😬
+An open letter to every founder who thinks an AI-generated README counts as documentation
 
-🧠 An AI-generated README describes what your code does. It structurally can't explain why a specific, unusual piece of it exists - and that "why" is exactly what a new contributor needs before they touch it.
+Dear founder,
 
-❌ A generated README accurately describes current structure but has no access to reasoning that lived only in a previous developer's head
-❌ A new contributor, without that context, can confidently make a change that reintroduces a previously-solved problem
-❌ Technical due diligence reviewers move far slower reverse-engineering intent from structure alone
-❌ Even a solo founder's own memory of "why" fades - a generated README was never designed to preserve it
+Your README probably describes your codebase's structure accurately. Casper Willemsen's did too.
 
-✅ Specifically document the reasoning behind non-obvious decisions, not just what the code does
-✅ Flag known constraints, gotchas, and deliberate workarounds before a new contributor touches that area
-✅ A few sentences per genuinely non-obvious decision covers most of the practical protective value
+Casper, a founder in Utrecht, runs BestelBeheer, an AI order management tool for small online retailers. A previous LaunchStudio engagement had discovered a genuine edge case in the payment processing code and fixed it with a specific, deliberate workaround. The AI-generated README said nothing about it.
 
-At **LaunchStudio**, we help founders document exactly the "why" layer AI-generated README files structurally can't capture, as part of broader handoff and production-readiness preparation. Backed by Manifera's experience onboarding new contractors onto unfamiliar codebases safely. 🛡️
+A new contractor, brought on for an unrelated feature, found the workaround unusual-looking, with no explanation of why it existed. They confidently "cleaned it up" as part of an unrelated change, treating it as leftover complexity. That silently reintroduced the exact edge-case bug the fix had been designed to prevent.
 
-His result: the key decisions across BestelBeheer's codebase are now documented, the reintroduced fix was restored, and a lightweight "document the why" practice is now standard going forward. 🚀
+LaunchStudio:
+- restored the reintroduced fix,
+- documented the reasoning behind this and several other non-obvious decisions across BestelBeheer's codebase,
+- set up a lightweight practice of documenting the "why" behind any deliberate workaround going forward.
 
-👉 Is your codebase actually documented, or just described? Find out: https://launchstudio.eu/en/blog/ai-generated-readme-files-not-documentation-you-think
+Documentation of key decisions and fix restoration: 3 business days, €750.
+
+"The generated README described my codebase's structure accurately, which made me assume it was 'documented.' It said nothing about why a specific piece of code that looked unusual was actually there on purpose, which is exactly the information a new contractor needed and didn't have when they confidently removed it." - Casper Willemsen
+
+Document the why, not just the what,
+The LaunchStudio team
+
+P.S. Which unusual-looking piece of your code would a new contractor be tempted to "clean up"?
+
+https://launchstudio.eu/en/blog/ai-generated-readme-files-not-documentation-you-think
 
 #AINativeFounder #LaunchStudio #Manifera #TechDebt #CodeQuality

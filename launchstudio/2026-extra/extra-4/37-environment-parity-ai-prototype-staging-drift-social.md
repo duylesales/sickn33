@@ -1,20 +1,27 @@
-🚨 Levi Kramers tested ShiftManager's new conflict-detection feature cleanly across dozens of scenarios in staging. The moment it launched to production, real managers publishing schedules hit an invisible rate limit and the feature started failing - on day one, in front of paying customers. A config flag had been set differently in staging than in production for months, and nobody knew. 😬
+An open letter to every founder who trusts staging
 
-"It worked in staging" is rarely a lie. The problem is that staging and production quietly stopped being the same environment weeks earlier. 🧠
+Dear founder,
 
-❌ Staging and production spun up through Lovable, Bolt, or Cursor often get created at different times, through different manual steps, with different default settings
-❌ Some difference between environments is expected and fine - but config flags that change actual application behavior, drifting unnoticed, are not
-❌ A feature can pass every test in staging specifically because a flag happens to be set differently there
-❌ Nothing in a typical deploy process flags the mismatch - the code is identical, but the environment it runs against isn't
+Your feature passed in staging. Is staging still the same as production?
 
-✅ Define environment configuration as code, in version control, so staging and production are provably derived from the same source
-✅ Run an automated diff between staging and production config before every deploy
-✅ Treat any intentional difference as a documented choice, not an accident nobody remembers making
+Levi Kramers, a founder in Zutphen, built ShiftManager with Bolt: a staff scheduling tool. A redesigned shift-conflict detection engine tested cleanly in staging across dozens of scenarios over a week before he launched it.
 
-At **LaunchStudio**, standardizing environment configuration as code is one of the first things we set up during a production-readiness pass. Backed by Manifera's engineering discipline used with enterprise clients like Vodafone and TNO. 🛡️
+What Levi didn't know: months earlier, during an unrelated debugging session, a rate-limiting configuration flag had been set differently in staging than in production, and never reconciled. The new feature needed a generous limit to handle a burst of conflict checks when a manager publishes a full week's schedule at once. Staging's looser setting meant every test passed. Production had quietly stayed much tighter. On day one, real managers publishing schedules hit the limit immediately, and the engine started failing requests for the exact workflow it was built for, in front of paying customers.
 
-His result: Levi hasn't had a staging-versus-production surprise since, because drift is now caught automatically before it ever reaches a launch. 🚀
+LaunchStudio:
+- traced the discrepancy to the undocumented config difference,
+- standardised both environments from a single version-controlled configuration source,
+- added an automated pre-deploy check that blocks a deploy if any environment variable or feature flag differs between staging and production.
 
-👉 Talk to us about your deployment setup before your next feature launch surprises you: https://launchstudio.eu/en/blog/environment-parity-ai-prototype-staging-drift
+Environment configuration audit, config-as-code migration and automated drift detection: 5 business days, €800. Levi hasn't had a staging-versus-production surprise since.
+
+"I tested that feature for a week. It never occurred to me the environments themselves weren't the same anymore." - Levi Kramers
+
+Keep your environments honest,
+The LaunchStudio team
+
+P.S. How many config values differ between your staging and production right now?
+
+https://launchstudio.eu/en/blog/environment-parity-ai-prototype-staging-drift
 
 #AINativeFounder #LaunchStudio #Manifera #StagingDrift #ConfigAsCode

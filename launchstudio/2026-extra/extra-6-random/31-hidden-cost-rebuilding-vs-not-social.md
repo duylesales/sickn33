@@ -1,20 +1,24 @@
-💸 Anouk Willemse built SchoolMeld, an education admin tool, using Cursor - and a developer flagged early that its permissions model worked fine for one school but broke down the moment multiple school administrations needed properly isolated access. She got a quote for the fix and put it off for eight months. 😬
+SchoolMeld: the eight-month delay that cost more than the fix, step by step.
 
-A "someday" problem quietly becomes a monthly bill nobody sends you an invoice for. 🧠
+STEP 1: The warning
+Anouk Willemse, a founder in Katwijk, built SchoolMeld with Cursor: an education administration tool, running with a handful of local schools within a few months. Early on, a developer flagged that its permissions model, which controlled who could see which students' data, worked for one school but broke down once multiple school administrations needed separate, properly isolated access. Fixing it meant a real refactor.
 
-❌ Every new feature touching permissions had to be built around the flawed structure instead of on top of a clean one
-❌ Two larger regional deals stalled in procurement once IT teams asked pointed questions about data isolation between schools
-❌ By month eight, the workaround hours plus the stalled-deal value added up to several times the original fix cost
-❌ None of it ever showed up as a single line item - it just kept compounding quietly
+STEP 2: The postponement
+Anouk got a quote and put it off. The tool worked, customers weren't complaining, and the number felt large against her runway at the time.
 
-✅ Price the delay honestly: workaround hours, deal risk, and compounding difficulty, not just the quote itself
-✅ Treat a structural refactor as urgent the moment new features start being built around it instead of on it
-✅ Get a fixed-scope second opinion before deciding a fix can wait
+STEP 3: The hidden bill
+For eight months, every feature touching permissions had to be built around the old structure, and each took noticeably longer than it should have.
 
-At **LaunchStudio**, we walk founders through exactly this framework before any fixed-price scope is written - the same rigor Manifera's engineers apply across 160+ delivered projects. 🛡️
+STEP 4: The stalled deals
+Two larger regional deals stalled in procurement when the prospects' IT teams asked pointed questions about data isolation between schools that SchoolMeld couldn't fully answer.
 
-Her result: the refactor Anouk delayed for eight months ended up far cheaper than the cumulative cost of avoiding it, and she closed one of the two stalled deals within a month of the fix landing. 🚀
+STEP 5: The math
+At month eight, Anouk added up the engineering hours spent working around the issue and the value of the two stalled deals. The total was several times the original fix. She had it addressed properly: permissions architecture refactor, data isolation testing and migration, 12 business days, €2,200. She closed one of the stalled deals within a month of the fix landing.
 
-👉 Wondering if your "someday" fix is actually costing you every month: https://launchstudio.eu/en/blog/hidden-cost-rebuilding-vs-not
+"I kept treating the quote as the cost. It never occurred to me that not fixing it was also a bill - I just wasn't getting sent an invoice for it every month." - Anouk Willemse
+
+What is the fix you keep postponing actually costing you each month?
+
+https://launchstudio.eu/en/blog/hidden-cost-rebuilding-vs-not
 
 #AINativeFounder #LaunchStudio #Manifera #TechnicalDebt #SaaSFounders

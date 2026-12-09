@@ -1,20 +1,21 @@
-🚨 8 months, 200 paying customers, zero incidents. He'd genuinely become complacent. The audit found 2 real gaps that had been sitting there THE ENTIRE TIME. 😬
+For eight months, nothing went wrong. That was the problem Rick van der Meer didn't see.
 
-"Nothing has gone wrong" isn't evidence of safety. It's evidence nobody with bad intent has looked yet. Here's the actual math: 🧠
+Rick, a former insurance broker in Hilversum, built VerzekerCheck with Lovable: an AI tool that compares insurance policy terms and flags coverage gaps for small business owners. It grew to roughly 200 paying customers. Revenue grew. Nothing visibly broke. So he never commissioned a security review.
 
-❌ A security audit costs a fixed, bounded, predictable amount
-❌ A security incident costs an UNBOUNDED amount - investigation, notification, regulatory, reputation
-❌ Automated scanners hunt for exactly these gaps continuously, at scale, across the internet
-❌ Direct remediation cost is similar either way - everything ELSE about an incident isn't
+Then a larger insurance comparison platform proposed an enterprise partnership. Nobody suspected anything was wrong. But before any data-sharing arrangement, the partner required a third-party security assessment as standard due diligence.
 
-✅ Treat this as insurance against a bounded-probability, unbounded-cost event
-✅ Test authentication, secrets, and access control BEFORE launch, not after a forced question
-✅ Most incidents stem from the exact same recurring gaps - secrets, auth, access control
+Rick brought VerzekerCheck to LaunchStudio. After eight months live with real customer data, it was the product's first genuine security review.
 
-At **LaunchStudio**, we run exactly this kind of proactive audit - backed by Manifera's cybersecurity practices and CEO Herre Roelevink's background in the field. 🛡️
+The audit found two moderate-severity access control gaps. Based on the available access logs, neither had been exploited. But both had been there, discoverable, since launch. Undiscovered by luck, not by design.
 
-His result: 2 real gaps closed on his own terms - before a partner's security team found them, or worse. 🚀
+LaunchStudio closed them in 7 business days, for €2,200. VerzekerCheck passed the partner's assessment on the second review, after remediation, and the partnership went ahead.
 
-👉 Close this gap at the predictable cost, not the unpredictable one: https://launchstudio.eu/en/blog/real-cost-skipping-security-audit-ai-generated-code
+For Rick, the difference was how he found out: through a bounded, predictable engagement on his own terms, not from the partner's security team, and not from a real incident forcing the same fix under far worse circumstances.
+
+"Eight months of nothing going wrong had genuinely made me complacent about it. The audit found two real gaps that had just been sitting there the whole time, undiscovered by luck rather than by design. I'd rather pay to find that out on my own terms than have a partner's security team find it, or worse." - Rick van der Meer
+
+Is your app secure, or just lucky so far?
+
+https://launchstudio.eu/en/blog/real-cost-skipping-security-audit-ai-generated-code
 
 #AISecurity #LaunchStudio #Manifera #SaaS #DataProtection

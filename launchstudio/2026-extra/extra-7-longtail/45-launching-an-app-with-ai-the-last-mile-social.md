@@ -1,20 +1,30 @@
-🚨 Núria Serra built "Cita Fácil," a booking app for hair and beauty salons, in Lovable and handed it to a local agency to launch. Their last-mile checklist caught it just in time: the Stripe integration only recorded successful charges, leaving declined-card bookings stuck in limbo with no payment ever collected. 😳
+Cita Fácil, in numbers.
 
-"It's basically done, we just need to launch it" is rarely the whole story. 🧠
+One app
+A scheduling and booking app for hair and beauty salons, built by Núria Serra, a founder in Barcelona, with Lovable.
 
-❌ Booking flow worked end to end - in testing, with cards that never declined
-❌ No handling at all for a card being declined mid-booking
-❌ Appointment slots would sit reserved with nothing actually paid
-❌ A gap invisible to anyone not specifically checking payment failure paths
+One agency
+The small local agency she brought it to for launch.
 
-✅ Rebuild the payment webhook logic to correctly process declines and failed charges
-✅ Auto-release the appointment slot and notify the salon owner when it happens
-✅ Deliver it white-label, under the agency's own branding, with the client none the wiser
+One standard checklist
+The agency's last-mile checklist. The booking flow worked end to end in testing.
 
-At **LaunchStudio**, we work quietly behind agencies and freelancers as their production partner - Manifera's engineering, your client relationship. 🛡️
+One missing branch
+The Stripe integration only recorded successful charges. There was no handling at all for a card declined mid-booking. Client bookings would have been left in limbo, with no payment collected.
 
-Her result: a booking app that went live properly, with payments that work correctly even when they fail. 🚀
+Zero
+Times Núria dealt with the production team directly. The agency worked white-label with LaunchStudio, and the fix shipped under the agency's own branding.
 
-👉 Agency or freelancer with a client's AI-built app to launch? See how the last mile works: https://launchstudio.eu/en/blog/launching-an-app-with-ai-the-last-mile
+6 business days, €1,400
+Payment webhook logic rebuilt to correctly process declines and failed charges, release the appointment slot automatically and notify the salon owner.
+
+Months later
+When Núria found out there had been a production team behind her agency at all.
+
+"My agency handled everything from my side - I didn't even know there was a production team behind them until months later. All I saw was my booking app going live properly, with payments that actually worked when they failed too." - Núria Serra
+
+Does your payment flow work when the payment doesn't?
+
+https://launchstudio.eu/en/blog/launching-an-app-with-ai-the-last-mile
 
 #AINativeFounder #LaunchStudio #Manifera #WhiteLabel #AgencyPartner

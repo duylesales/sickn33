@@ -1,28 +1,18 @@
-Would you put the fire alarm in the kitchen? 🔥
+Picture a user of Sporthal Online, the day after the monthly newsletter went out.
 
-Every time someone cooks, it goes off. Soon nobody trusts it. And when there's a real fire, nobody hears it.
+They want to book a court. They've forgotten their password, so they click reset. Nothing arrives. A new sign-up on the same day waits for a confirmation email that never comes. Someone else books a hall and gets no confirmation at all. They all do the same thing: open a support ticket.
 
-That's roughly what happened to Sporthal Online's email.
+That was the wave Jeroen Bos faced. He built Sporthal Online with Lovable and Supabase, a booking platform for sports halls and courts run by municipalities and sports foundations. Confirmation and password reset emails went through Supabase's default email service. The monthly newsletter went out from the same domain through a marketing tool. Neither had domain authentication.
 
-Jeroen Bos built Sporthal Online with Lovable and Supabase: a booking platform for sports halls and courts run by municipalities and sports foundations. Password resets and confirmations went through Supabase's default email service. A monthly newsletter to all users went out from the same domain through a marketing tool. Neither was domain-authenticated.
+So after a newsletter with a large recipient list, some emails hit rate limits on the default service. Others landed in spam: the domain lacked SPF, DKIM and DMARC, and had just been tied to a newsletter several recipients marked as spam. Bounced addresses from old imports kept getting mail.
 
-Then one large newsletter went out, and support tickets poured in:
-• Users couldn't reset their passwords
-• New sign-ups never got confirmation emails
-• Booking confirmations went missing
+LaunchStudio separated the two worlds in 6 business days, for €1,900. Transactional email moved to Postmark on a dedicated subdomain, with SPF, DKIM and a DMARC policy starting in monitoring mode, and Supabase Auth connected through custom SMTP with branded Dutch and English templates. Booking confirmations and reminders joined that stream through an edge function. The newsletter moved to Brevo on its own authenticated subdomain, with consent records and unsubscribe links. Bounce and complaint webhooks fed a suppression table, and users with invalid addresses were asked to fix them at their next login.
 
-Some emails hit the default service's rate limits. Others landed in spam, because the domain had no SPF, DKIM or DMARC and had just been linked to a newsletter several recipients marked as spam. And bounced addresses from old imports kept getting mail.
-
-Moving the alarm out of the kitchen (LaunchStudio, 6 business days, €1,900):
-🚨 Transactional email on Postmark, from its own subdomain, with SPF, DKIM and a DMARC policy starting in monitoring mode
-🚨 Supabase Auth connected through custom SMTP, with branded Dutch and English templates
-🚨 Booking confirmations and reminders on the same transactional stream, through an edge function
-🍳 The newsletter moved to Brevo, on a separate authenticated subdomain, with consent records and unsubscribe links
-🧹 Bounce and complaint webhooks feeding a suppression table, and users with invalid addresses asked to fix them at next login
-
-Within days, password resets and confirmations reached inboxes reliably. Tickets about missing emails dropped by more than 90%. The next newsletter went out without touching transactional delivery.
+The ending for that user: password reset and confirmation emails reached inboxes reliably within days. Tickets about missing emails dropped by more than 90%. The next newsletter went out without touching transactional delivery.
 
 "One newsletter took down my login process. Separating the two kinds of email was like moving the fire alarm out of the kitchen." - Jeroen Bos
+
+Do your password resets share a domain with your newsletter?
 
 https://launchstudio.eu/en/blog/transactional-email-providers-resend-vs-postmark-vs-brevo
 

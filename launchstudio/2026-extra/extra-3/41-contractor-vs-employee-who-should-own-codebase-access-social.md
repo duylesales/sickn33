@@ -1,20 +1,21 @@
-🚨 A contractor who'd left ProjectVolg months earlier still had full production database access - nobody revoked it, because nobody had a process for noticing when a contractor relationship quietly ended. Joost only found out by chance, scrolling through an access list for an unrelated reason. 😳
+ProjectVolg and the contractor access nobody switched off, stage by stage.
 
-🧠 Personal trust was never the problem. The problem was treating contractor access like employee access, with no plan for when the engagement ends.
+STAGE ONE: The shortcut
+Joost Hendriks, a founder in Leiden, runs ProjectVolg, an AI tool tracking project milestones and deliverables for small consultancy firms. He brought on a contractor for a specific integration feature and granted full production database access. It was the fastest way to let the contractor work independently without constantly asking Joost for data.
 
-❌ Contractors were granted the same broad, company-wide access an employee accumulates over years, not access scoped to their actual task
-❌ The engagement ended abruptly with no formal offboarding conversation - access simply kept working
-❌ Full production database access sat active for weeks after the working relationship was genuinely over
-❌ Nobody was specifically watching for this - it surfaced by accident, not by process
+STAGE TWO: The abrupt ending
+The contractor took on a full-time role elsewhere. No formal offboarding conversation. No immediate review of what access they still had.
 
-✅ Default contractor access to task-scoped, not company-wide, from day one
-✅ Build a prompt, deliberate offboarding checklist triggered the moment any contractor engagement ends
-✅ Treat access to production databases, payment systems, and customer data as a deliberate decision, not a convenience default
+STAGE THREE: The lingering access
+Full production database access stayed technically active for several weeks after the working relationship had ended. Joost found out only when he reviewed his system's access list for an unrelated reason. Nobody misused anything. The trust was never the problem.
 
-At **LaunchStudio**, we help founders build employment-status-aware access policies as standard, distinguishing what's reasonable for contractors versus employees. Backed by Manifera's own internal practices managing access across a distributed team spanning Amsterdam, Singapore, and Ho Chi Minh City. 🛡️
+STAGE FOUR: The fix
+LaunchStudio helped Joost implement task-scoped access for future contractor engagements and a clear, prompt offboarding checklist triggered whenever a contractor relationship ends. That closed both the lingering access and the process gap behind it. Contractor access policy and offboarding process: 3 business days, €800.
 
-His result: task-scoped access for every future contractor, plus an offboarding checklist that closes the gap the moment any engagement ends. 🚀
+"I trusted this person completely, and that trust wasn't actually the problem - nobody misused anything. The problem was that I'd given contractor-level access the same broad scope I'd give a long-term employee, and had no actual process for noticing when that access should have ended along with the working relationship." - Joost Hendriks
 
-👉 Not sure who still has access to your systems? We'll review it for free: https://launchstudio.eu/en/blog/contractor-vs-employee-who-should-own-codebase-access
+When a contractor leaves, what switches their access off?
+
+https://launchstudio.eu/en/blog/contractor-vs-employee-who-should-own-codebase-access
 
 #AINativeFounder #LaunchStudio #Manifera #AccessControl #SaaSFounder

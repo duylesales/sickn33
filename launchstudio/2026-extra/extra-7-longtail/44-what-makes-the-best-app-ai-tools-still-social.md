@@ -1,20 +1,24 @@
-🚨 Marc Dubois compared four AI app builders on features and pricing before choosing v0 to build "DossierClair," a legal document tool for French law firms. Not one comparison mentioned that any authenticated user could pull another law firm's confidential documents just by adjusting a request parameter. 😳
+CASE FILE: One law firm, another firm's documents
 
-45% of AI-generated code ships with a security vulnerability serious enough to matter - regardless of which tool built it. 🧠
+SUBJECT: DossierClair, built by Marc Dubois, a founder in Lyon. A legal document generation tool for small French law firms. Frontend and basic structure built with v0, chosen after comparing several AI app builders for its polished component output. The interface was clean and professional, exactly what a law firm would expect.
 
-❌ No per-firm access control on the document storage endpoint
-❌ The frontend simply never showed the option - the backend never actually blocked it
-❌ Any logged-in user could request any other firm's stored documents
-❌ For a product handling confidential legal files, that's not a minor gap
+THE GAP: The document storage endpoint had no per-firm access control.
 
-✅ Add server-side authorization scoped to each firm's own account
-✅ Enforce it on every document endpoint, not just the ones users normally see
-✅ Run automated tests attempting the exact cross-firm access that used to work
+EVIDENCE:
+- Any authenticated user could request another firm's stored documents by adjusting a request parameter.
+- The frontend simply never showed the option. The backend never blocked it.
+- For a tool handling confidential legal documents, a serious liability Marc hadn't known to test for.
 
-At **LaunchStudio**, our fixed-price fixes run about a fifth of a traditional agency rebuild - Manifera's bench, the same team trusted by Vodafone and TNO, reviewing exactly this class of gap. 🛡️
+REMEDY (LaunchStudio, 10 business days, €2,400):
+- Server-side authorisation scoped to each firm's account on every document endpoint.
+- Automated tests that deliberately attempt the same cross-firm access that previously succeeded, confirming it now fails.
 
-His result: cross-firm access now correctly fails, confirmed by automated tests built to try it. 🚀
+LESSON: Hiding a button is not access control.
 
-👉 Comparing AI tools on features alone? Here's what none of them tell you about security: https://launchstudio.eu/en/blog/what-makes-the-best-app-ai-tools-still
+STATEMENT: "I'd compared four different AI tools on features and pricing. Nobody compared them on the one thing that actually mattered for a legal product - whether one client could see another client's files." - Marc Dubois
+
+Has anyone tried to open another customer's files in your app, on purpose?
+
+https://launchstudio.eu/en/blog/what-makes-the-best-app-ai-tools-still
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #LegalTech

@@ -1,32 +1,29 @@
-What the pricing page promised vs. what the database did 💳
+📈 How a survey tool got its free plan back under control: the timeline
 
-Arjen Dijkstra built Enquetewerk with Lovable, Supabase and Stripe: a survey tool for schools and associations. Revenue grew more slowly than usage, and some free accounts had dozens of surveys.
+THE SETUP
+Arjen Dijkstra built Enquetewerk with Lovable, Supabase and Stripe for schools and associations. Free plan: up to three surveys and 100 responses. Paid plans: unlimited surveys, branding, exports and AI summaries of open answers.
 
-PRICING PAGE: Free plan, up to three surveys.
-DATABASE: Accepted unlimited inserts. The "New survey" button was only hidden after three, and duplicating a survey skipped the check entirely.
+THE SIGNAL
+Revenue grew slower than usage. Some free accounts had dozens of surveys.
 
-PRICING PAGE: Free plan, up to 100 responses.
-DATABASE: Nothing enforced it.
+THE DIAGNOSIS
+• The "New survey" button disappeared after three surveys, but the database accepted unlimited inserts
+• Duplicating a survey bypassed the check entirely
+• Export and AI summary buttons were hidden for free users, but the edge functions didn't check plans, so AI summaries ran for anyone who called them
+• The plan was a text field set by the checkout success page. Customers who closed the browser after paying stayed free, and some who cancelled kept Pro forever
 
-PRICING PAGE: Exports, branding and AI summaries on paid plans.
-DATABASE: The buttons were hidden for free users, but the edge functions never checked the plan. AI summaries ran for anyone who called them.
+THE BUILD (LaunchStudio, 11 business days, €4,300)
+First: plans, entitlements, subscriptions and usage counters in Supabase, synced by verified, idempotent Stripe webhooks
+Then: survey creation and duplication in a database function that enforces limits atomically, response limits via an insert check
+Next: entitlement checks in every edge function for exports, branding and AI summaries
+Finally: a seven-day grace period for past-due subscriptions, downgrades that keep surveys readable but block new ones above the limit, and upgrade prompts at the moment a user tries a paid feature
 
-PRICING PAGE: Pay, and you're upgraded.
-DATABASE: The plan was a text field set by the checkout success page. Close the browser after paying, and you stayed on Free. Cancel, and you might keep Pro forever.
-
-Making the database keep the promises (LaunchStudio, 11 business days, €4,300):
-✓ A model of plans, entitlements, subscriptions and usage counters, synced by verified, idempotent Stripe webhooks
-✓ Survey creation and duplication in a database function that enforces limits atomically
-✓ Response limits enforced by an insert check
-✓ Every edge function for exports, branding and AI summaries checks entitlements first
-✓ A seven-day grace period for past-due subscriptions
-✓ Downgrades keep existing surveys readable, but block new ones over the limit
-✓ Upgrade prompts at the exact moment a user tries a paid feature
-✓ Entitlement tests on every deployment
-
-Two months later: free-to-paid conversions roughly doubled, AI costs from free accounts close to zero, and no paying customer locked out by a closed browser.
+TWO MONTHS LATER
+Free-to-paid conversions roughly doubled. AI costs from free accounts fell to almost zero. No paying customer lost access because of a closed browser. Entitlement tests run on every deployment.
 
 "My pricing page said one thing and my database did another. Making the product keep the pricing page's promises was the best growth project I did that year." - Arjen Dijkstra
+
+Does your database enforce your pricing page?
 
 https://launchstudio.eu/en/blog/plan-limits-and-entitlements-in-saas
 

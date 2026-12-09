@@ -1,27 +1,27 @@
-What the AI planned for vs. what customers actually did 💳
+An open letter to every founder about to run their first billing cycle
 
-PLANNED: A customer signs up, takes the style quiz, and gets charged every month.
-ACTUAL: Payments failed. Cards expired. Customers paused. All within the first billing cycle.
+Dear founder,
 
-PLANNED: When a charge fails, the system retries.
-ACTUAL: The retry loop had no idempotency check. Several customers were charged twice.
+Your subscription flow probably looks complete. Iris Bakker's did too.
 
-PLANNED: The founder knows who's subscribed.
-ACTUAL: There was no way to see which subscriptions were in good standing.
+Based in Arnhem and connected to the city's ArtEZ-adjacent creative scene, she built StyleCrate with Cursor: a curated fashion subscription box with a styling-preference portal. Sign-ups, preference quizzes and box customisation worked beautifully in her testing. She converted the first 60 waitlist signups into paying subscribers within two weeks.
 
-This was StyleCrate, a curated fashion subscription box from Arnhem founder Iris Bakker, part of the city's ArtEZ-adjacent creative scene. She built it in Cursor. Sign-ups, preference quizzes and box customization all worked beautifully, and her first 60 waitlist signups became paying subscribers within two weeks.
+Then the first billing cycle arrived, and with it, everything the "happy path" hadn't covered:
+- No handling for failed payments, expired cards or subscription pauses.
+- A retry loop with no idempotency check, so several customers were charged twice.
+- No way for Iris to see which subscriptions were actually in good standing.
 
-The happy path was perfect. Billing doesn't live on the happy path.
+LaunchStudio rebuilt the billing logic properly around Stripe's subscription lifecycle events, added idempotency keys to prevent duplicate charges, and built a simple internal dashboard showing subscription status at a glance. It took 8 business days and cost €1,400.
 
-What LaunchStudio rebuilt (8 business days, €1,400):
-→ Billing logic driven by Stripe's subscription lifecycle events
-→ Idempotency keys, so a retry can never charge twice
-→ A simple internal dashboard showing subscription status at a glance
+StyleCrate's next three billing cycles ran with zero duplicate charges. It now manages over 180 active subscribers.
 
-The next three billing cycles: zero duplicate charges. Today: 180+ active subscribers.
+Iris said it best: "Cursor built me a subscription flow that looked complete. It had never seen what happens when a real customer's card expires mid-cycle. That's not something you find until it happens to a real person." - Iris Bakker
 
-"Cursor built me a subscription flow that looked complete. It had never seen what happens when a real customer's card expires mid-cycle." - Iris Bakker
+To your first clean billing cycle,
+The LaunchStudio team
 
-Running subscriptions on AI-generated code? Test the unhappy path: https://launchstudio.eu/en/blog/ai-software-development-arnhem
+P.S. What does your app do when a subscriber's card expires halfway through the month?
+
+https://launchstudio.eu/en/blog/ai-software-development-arnhem
 
 #AINativeFounder #LaunchStudio #Manifera #StripeBilling #Arnhem

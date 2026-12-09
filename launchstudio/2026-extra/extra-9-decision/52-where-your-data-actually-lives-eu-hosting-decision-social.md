@@ -1,21 +1,23 @@
-🚨 Everyone selling to EU customers says "your data stays in the EU." Almost nobody has actually verified that's true for every layer of their stack. 😳
+Femke Bosman answered the security questionnaire with total confidence. "Everything's in the EU."
 
-EU region is not one setting - it's a decision made tool by tool, and most founders make it once: 🧠
+Femke runs Ordly, a B2B procurement dashboard built on Bolt and hosted across Supabase and Vercel, serving mid-sized Dutch manufacturers. When a prospective enterprise customer's IT team asked exactly where data was processed, she knew the answer. She'd selected the Frankfurt region on her Supabase project at setup.
 
-❌ A Supabase project in Frankfurt while Vercel functions run wherever a request originates
-❌ A Slack notification quietly routing signup data through a US webhook relay
-❌ An AI chatbot sending user messages to a provider with no EU processing option
-❌ Answering "everything's in the EU" without checking six separate vendor settings first
+LaunchStudio was brought in to help answer the questionnaire accurately. The review found two things the Supabase dashboard could never have shown her.
 
-✅ List every service and confirm its region or its DPA transfer mechanism
-✅ Pin Vercel functions to an EU region explicitly - it isn't the default
-✅ Strip personal identifiers before an AI API call instead of paying for an EU-only tier
-✅ Keep a living sub-processor list naming every vendor, role, region, and transfer mechanism
+First, Ordly's Vercel functions had no regions config set. Depending on where traffic came from, some request processing ran outside the EU.
 
-At **LaunchStudio**, backed by Manifera's 11+ years architecting systems for EU clients, we audit every layer, database to AI calls, before procurement finds the gap. 🧭
+Second, a Slack notification integration added months earlier was routing new-signup data, including company names and email addresses, through a US-based webhook relay. No DPA on file.
 
-Her result: pinned EU functions, a replaced US webhook relay, and a precise answer that closed the deal two weeks later. 🚀
+Neither gap was malicious. Neither was visible from the one place Femke had checked.
 
-👉 Use the price calculator to scope a residency audit for your stack: https://launchstudio.eu/en/blog/where-your-data-actually-lives-eu-hosting-decision
+So the team pinned the Vercel functions to the EU edge region and replaced the Slack relay with a direct EU-region integration. Femke went back to the enterprise customer with a precise, tool-by-tool residency statement instead of a blanket claim.
+
+The deal closed two weeks later.
+
+"I thought 'EU region' was one setting I'd already handled. It turned out to be six settings, and I'd only actually checked one of them." - Femke Bosman
+
+How many of your tools have you actually checked for where they process data?
+
+https://launchstudio.eu/en/blog/where-your-data-actually-lives-eu-hosting-decision
 
 #SaaS #EUHosting #LaunchStudio #Manifera #ScaleUp #GDPR

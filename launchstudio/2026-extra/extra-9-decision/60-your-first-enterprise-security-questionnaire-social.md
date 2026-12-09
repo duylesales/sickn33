@@ -1,21 +1,23 @@
-🚨 "Do you have a SOC 2 report?" No. "A dedicated CISO?" There are two of you. Twenty-three questions in, most founders conclude the deal is already dead. 😳
+Myths about your first enterprise security questionnaire.
 
-A security questionnaire is a risk assessment, not a pass/fail exam checking whether you look like a 200-person company: 🧠
+Lotte Hermans co-founded Voorraadgrip, an inventory management SaaS for small retailers built on Bolt. For eighteen months she sold only to small businesses with no formal procurement. Then a regional supermarket chain's six-figure annual contract arrived with a 40-question security questionnaire.
 
-❌ Implying MFA is enforced everywhere when it's only ever been on for one account
-❌ Describing a penetration test as "planned" in language that reads as "completed"
-❌ An unanswered question, which reviewers read as a weakness, not an honest gap
-❌ Reconstructing a sub-processor list from memory under the exact pressure that causes mistakes
+MYTH: An honest "no" will kill the deal, so answer generously.
+FACT: Under deal pressure, that was Lotte's first instinct: implying MFA was enforced everywhere when it was only on her own account, and describing a penetration test as "planned" in language that read closer to "completed". A colleague flagged the risk before submission.
 
-✅ Pair every honest "no" with what you do instead, specifically
-✅ Enforce MFA across the whole team the same day - a settings change, not a project
-✅ Write a short, real incident response commitment before a questionnaire asks for one
-✅ Keep the sub-processor list current so this section takes minutes, not days
+MYTH: Gaps can't be fixed fast enough to matter.
+FACT: With LaunchStudio's help, MFA was enforced across the full team within a day, a genuine same-day fix. A written incident response commitment was drafted and reviewed.
 
-At **LaunchStudio**, backed by Manifera's 11+ years working with clients like Vodafone and TNO, we get a small company's posture questionnaire-ready. 📋
+MYTH: "Not done yet" is a dead-end answer.
+FACT: The penetration test question was answered honestly as not yet done, with a scoped test commissioned and its expected completion date included directly in the response.
 
-Her result: honest answers with concrete remediation timelines got follow-up questions instead of rejection, and the deal closed six weeks later. 🚀
+MYTH: Honest gaps lead to rejection.
+FACT: The chain's security team came back with follow-up questions, not a rejection, and engaged constructively with the gaps and the remediation timeline. The deal closed six weeks later, and the completed penetration test report was delivered exactly on the date Lotte had committed to.
 
-👉 Book a 15-minute call to talk through your gaps before your next questionnaire lands: https://launchstudio.eu/en/blog/your-first-enterprise-security-questionnaire
+"I almost answered generously instead of accurately, because I was scared an honest 'no' would kill the deal. The honest answers were what actually got us through - they trusted the specific plan more than they would have trusted a vague 'yes.'" - Lotte Hermans
+
+Would your questionnaire answers survive a follow-up call?
+
+https://launchstudio.eu/en/blog/your-first-enterprise-security-questionnaire
 
 #SaaS #SecurityQuestionnaire #LaunchStudio #Manifera #EnterpriseSales #ScaleUp

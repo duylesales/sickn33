@@ -1,21 +1,26 @@
-🚨 Roos Hendriksen spent six weeks building a full Slack app with OAuth, action buttons, and a slash command - for two customers who asked. 58 others never touched it. 😳
+Two customers asked for a Slack integration. Tick what you'd do:
 
-"Can you send this to Slack?" hides an enormous range of effort, and founders usually build the expensive end first: 🧠
+☐ Build a full Slack app with OAuth installation
+☐ Add per-user preferences and action buttons
+☐ Add a slash command for good measure
+☐ Ship it without asking the other customers what they use
+☐ Take on ongoing platform maintenance for it
 
-❌ Of 60 accounts, only the two who originally asked ever connected the finished Slack app
-❌ Most of the other 58 accounts turned out to run on Microsoft Teams, or nothing at all
-❌ Two Slack platform changes forced deadline-bound updates, and a signature verification bug broke the buttons silently for three weeks
-❌ The real, most common request underneath it all was simply "let me know without keeping the product open"
+How many did you tick? Roos Hendriksen did all five.
 
-✅ Start with an incoming webhook the customer pastes in themselves - no OAuth, no review, an afternoon of work
-✅ Build an in-app notification centre before any external channel - it's the one durable record customers can return to
-✅ Let customers choose which events go to a channel, separate from email, and group bursts into one message
-✅ Ask which tool is actually open on your customers' screens all day before building for a specific platform
+Roos runs Werkbon, a job-card tool for maintenance contractors, built in Bolt. The full Slack app, including platform review, took six weeks. Then:
+✔ Of 60 accounts, two connected it: the two who'd asked
+✔ A survey found most were maintenance firms using Microsoft Teams, or nothing at all
+✔ The most common real request: know about new jobs without keeping the product open
+✔ Two Slack platform changes required updates within a deadline
+✔ A signature verification issue made buttons fail silently for three weeks
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build notification delivery that batches sensibly and reports its own health - not the version nobody uses. 🔔
+The interactive components were retired, replaced by a simple incoming-webhook option supporting both Slack and Teams, built in two days. And the real lesson was applied: an in-app notification centre and a configurable daily summary email. Within a month, 41 of 60 accounts had adopted them. Notification centre, digest email and webhook-based channel delivery: 4 business days.
 
-Her result: interactive Slack components retired, an in-app notification centre and daily digest email built in two days, adopted by 41 of 60 accounts within a month. 🚀
+"I built the most sophisticated version of the thing two people asked for, and skipped the simple version that everyone actually wanted." - Roos Hendriksen
 
-👉 Work out the cheapest version of "send this to Slack": https://launchstudio.eu/en/blog/where-notifications-should-go-slack-teams-and-email
+Before building what two customers asked for, have you asked the other fifty-eight?
+
+https://launchstudio.eu/en/blog/where-notifications-should-go-slack-teams-and-email
 
 #SaaS #Slack #ProductStrategy #IndieHacker #LaunchStudio #Manifera

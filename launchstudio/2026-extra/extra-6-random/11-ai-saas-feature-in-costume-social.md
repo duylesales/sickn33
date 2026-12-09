@@ -1,20 +1,30 @@
-🎭 Wouter Peeters built PlanPilot, an AI scheduling tool, with Lovable - and marketed it as an AI SaaS from day one. In reality, the entire "AI" layer was one unmanaged GPT API call with zero fallback logic wrapped around it.
+PlanPilot: when the API bill changed and the product didn't, stage by stage.
 
-Most "AI SaaS" products are really a single API call away from total failure, and nobody finds out until the bill changes. 🧠
+STAGE ONE: The pitch
+Wouter Peeters, a founder in Amersfoort, built PlanPilot with Lovable for a problem he'd lived through: small service businesses drowning in manual scheduling back-and-forth. The headline feature in every piece of marketing was an AI assistant that suggested optimal meeting slots.
 
-❌ No retries, no queue, no cached fallback - if the API goes down, the whole product stops
-❌ The differentiation lived entirely in a system prompt, not in any real data moat
-❌ When the model provider adjusted its pricing tiers, PlanPilot's per-request cost jumped and its scheduling suggestions just stopped returning results
-❌ No degraded mode - the app didn't get worse, it stopped doing the one thing it was sold on
+STAGE TWO: What was underneath
+A single, unmanaged call to a GPT API. No retry logic. No caching. No plan for what happened if the call failed or got more expensive.
 
-✅ Add request queuing and response caching for repeat patterns
-✅ Build a graceful fallback to simpler rules-based logic when the AI call fails
-✅ Add cost monitoring so a pricing shift triggers an alert instead of a silent outage
+STAGE THREE: The months it worked
+Pricing stayed stable and usage was low, so nothing went wrong.
 
-At **LaunchStudio**, powered by Manifera and its 120+ engineers, we check exactly these failure points on every prototype review before recommending production work. 🛡️
+STAGE FOUR: The change
+The provider adjusted its pricing tiers. PlanPilot's per-request cost jumped, its usage tripped new rate limits, and the scheduling suggestions, the entire reason customers signed up, stopped returning results. No fallback, no degraded mode. It stopped doing the one thing it was sold on.
 
-PlanPilot now degrades gracefully instead of failing outright, and Wouter has visibility into API cost trends before they become emergencies. 🚀
+STAGE FIVE: The layer
+Wouter realised the fix wasn't "swap the API key". LaunchStudio built a real layer between user and model:
+- request queuing,
+- response caching for repeat scheduling patterns,
+- graceful fallback to a simpler rules-based suggestion when the AI call fails,
+- cost monitoring that alerts on pricing shifts instead of failing silently.
 
-👉 Not sure if your "AI SaaS" is really just an AI feature in costume? Get a second opinion: https://launchstudio.eu/en/blog/ai-saas-feature-in-costume
+API resilience layer, caching, fallback logic and cost monitoring: 6 business days, €1,400. PlanPilot now degrades gracefully instead of failing outright.
+
+"I thought I'd built an AI product. I'd actually built a single point of failure with a nice login screen." - Wouter Peeters
+
+If your AI provider changed its pricing tomorrow, what would your product do?
+
+https://launchstudio.eu/en/blog/ai-saas-feature-in-costume
 
 #AINativeFounder #LaunchStudio #Manifera #AISaaS #ProductArchitecture

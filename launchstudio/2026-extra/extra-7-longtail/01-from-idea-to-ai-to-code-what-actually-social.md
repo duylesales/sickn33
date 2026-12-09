@@ -1,20 +1,24 @@
-🚨 Sanne de Groot built "RoosterFlow," a shift-scheduling tool for restaurant chains, in Lovable over ten days of evenings and weekends. The demo looked finished. Then two managers edited the roster on the same evening - and by morning half the week's shifts had silently reverted, with two staff showing up for shifts that no longer existed. 😳
+From demo to production: how RoosterFlow got there, stage by stage.
 
-A demo proves your idea works. It never proves your data survives real, concurrent use. 🧠
+STAGE ONE: The build
+Sanne de Groot, a founder in Utrecht, built RoosterFlow in Lovable over about ten days of evenings and weekends: a shift-scheduling tool for small restaurant chains. Managers built weekly rosters, staff swapped shifts, everything updated live on screen.
 
-❌ No persistent, properly structured database underneath - just something that worked fine for a solo demo
-❌ Zero conflict handling when two people edited the same data at once
-❌ Changes an owner had personally approved simply vanished overnight
-❌ Nothing about this was visible from the outside - the demo and the broken version looked identical on screen
+STAGE TWO: The yes
+She showed it to three restaurant owners. All three said yes immediately.
 
-✅ Rebuilt the data layer on real PostgreSQL with proper real-time conflict resolution
-✅ Added automatic backups and deployed to a stable production environment
-✅ Added an audit log so conflicting edits get flagged instead of silently overwritten
+STAGE THREE: The first real pilot
+Two managers logged in on the same evening and both edited the roster. By morning, half the week's shifts had silently reverted to an earlier version. There was no persistent, properly structured database underneath, and no conflict handling at all. One owner called Sanne, confused that changes he had personally approved had vanished. Two staff members showed up for shifts that no longer existed.
 
-At **LaunchStudio**, we finish exactly this stretch - the invisible layer between "working demo" and "safe for real customers" - without touching the frontend you already built, backed by Manifera's 11+ years of production engineering. 🛡️
+STAGE FOUR: The call for help
+Sanne brought RoosterFlow to LaunchStudio the same week, worried she might lose the pilot accounts if it happened again.
 
-Sanne's result: the full scheduling system now handles concurrent edits safely, and her pilot restaurants never lost another shift. 🚀
+STAGE FIVE: The invisible layer
+In 6 business days, for €1,450, LaunchStudio engineers rebuilt the data layer on a proper PostgreSQL database with real-time conflict resolution, added automatic backups and deployed to a stable production environment, without touching the scheduling interface she had designed. A simple audit log now flags it visibly when two managers edit the same shift, instead of silently picking a winner.
 
-👉 Think your AI-built demo is further from production than it looks: https://launchstudio.eu/en/blog/from-idea-to-ai-to-code-what-actually
+"I genuinely thought the app was finished because it looked finished. I didn't know 'finished' had a whole invisible layer I couldn't see from the outside." - Sanne de Groot
+
+Which stage is your AI-built app at right now?
+
+https://launchstudio.eu/en/blog/from-idea-to-ai-to-code-what-actually
 
 #AINativeFounder #LaunchStudio #Manifera #AIPrototype #ProductionReady

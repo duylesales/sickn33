@@ -1,21 +1,30 @@
-🚨 Nadia reused her portfolio-upload component for ID verification on Craftlink. It quietly gave every artisan's ID document a public, guessable URL. 😳
+CASE FILE: The portfolio upload that became a public file server
 
-File uploads look like a few lines of code - until the file isn't what its extension claims: 🧠
+SUBJECT: Craftlink, a marketplace connecting freelance artisans with local clients, built in Lovable by Nadia Kowalski. Artisans upload photos of past work to a portfolio.
 
-❌ The bucket backing "portfolio photos" was public by default - fine for photos, a data exposure once reused for ID documents
-❌ Filenames and `Content-Type` headers aren't a security boundary - both are strings the uploader fully controls
-❌ An unset size limit meant a 380MB file renamed `photo.jpg` could hang a serverless function for minutes
-❌ Nothing checked the actual file bytes, so a handful of malformed uploads sat unflagged in the same bucket
+DESIGN: The portfolio bucket was set to public read by default. Fine for photos.
 
-✅ Split flows onto separate storage paths so a public bucket for photos never touches private documents
-✅ Validate by magic bytes - the file's real first bytes - not the filename or client-reported MIME type
-✅ Move verification documents behind private, expiring signed URLs scoped to admin review only
-✅ Serve uploads from a separate origin with `Content-Disposition: attachment` so nothing executes by accident
+THE REUSE: The same upload component was reused, unmodified, for a "verification document" step where artisans uploaded ID for account approval.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we catch the public-bucket-by-default pattern before a stranger with a guessed URL does. 📁
+EVIDENCE: A routine review found:
+- ID documents landed in the same public bucket as portfolio photos.
+- At predictable, sequentially generated URLs.
+- Anyone who could guess or enumerate the URL pattern could view another artisan's ID.
+- No login, no authorisation check, no log of who accessed what.
+- Nothing had been actively exploited before it was caught.
 
-Her result: verification documents are no longer publicly reachable under any URL, and the portfolio upload - genuinely fine to keep public - was left completely untouched. 🚀
+REMEDY (Launch Ready engagement, upload and storage hardening, delivered in 5 business days):
+- The two upload flows split onto separate storage paths.
+- Verification documents moved to a private bucket, with signed URLs scoped to admin review only.
+- Magic byte validation, rejecting the handful of malformed uploads already in the bucket.
+- Expiring, single-use signed URLs for the admin review interface.
 
-👉 Check whether your upload flow is quietly public: https://launchstudio.eu/en/blog/file-uploads-the-feature-that-looks-simple-and-isnt
+VERDICT: Verification documents are no longer publicly reachable under any URL. The portfolio upload, genuinely fine to keep public, was left untouched, so artisans' work displays exactly as before.
+
+STATEMENT: "It hadn't occurred to me that 'reuse the upload component' meant reusing its public bucket too. That's the kind of gap you don't see until someone who isn't you looks at it." - Nadia Kowalski
+
+Which upload components in your app were reused for something more sensitive?
+
+https://launchstudio.eu/en/blog/file-uploads-the-feature-that-looks-simple-and-isnt
 
 #IndieHacker #AICoding #ProductionReady #SaaS #LaunchStudio #Manifera

@@ -1,20 +1,30 @@
-🚨 A partner's due-diligence process ran an automated dependency scan and flagged an outdated library with a publicly disclosed, actively exploited vulnerability - still in use nearly a year after it was patched upstream. Nobody had ever updated it since launch. 📦
+RechtenRegel's forgotten library, in numbers.
 
-Fast AI code development is genuinely real. What it doesn't automatically include: a check on which packages got pulled in, and whether any carry known vulnerabilities at the versions used. 🧠
+One platform
+Vera Hoffmann, a Dutch founder in Luxembourg City serving independent musicians across the EU, built RechtenRegel with Bolt: an AI-assisted music licensing and rights-tracking platform handling sensitive contract documents and royalty calculations.
 
-❌ A founder reviewing a resulting feature focuses on whether it works, not on auditing every package version pulled in to make it work
-❌ A well-known, actively maintained library isn't inherently unsafe - but a specific outdated version can carry a documented, already-fixed flaw
-❌ Trust in a library's reputation and safety of the specific installed version are two different questions entirely
-❌ Nothing about ordinary feature development naturally revisits already-working dependencies - the gap compounds silently, month after month
+One partnership
+Ahead of a potential integration, the partner's technical due diligence ran an automated dependency scan on RechtenRegel's codebase.
 
-✅ Scan your full dependency tree against known vulnerability databases
-✅ Identify which specific packages carry actual, applicable risk - not every theoretical issue
-✅ Update or patch those specifically, without unnecessarily touching dependencies that are already safe
+One outdated library
+With a publicly disclosed, actively exploited vulnerability.
 
-At **LaunchStudio**, this dependency audit is part of our production-readiness process. Backed by Manifera's 11+ years maintaining dependency hygiene across Node.js, Python, and .NET projects. 🛡️
+Nearly a year
+That library version had still been in use after the vulnerability was patched upstream. LaunchStudio's review confirmed the dependency had never been updated since the initial build.
 
-Her result: the affected dependency updated, the rest of the tree audited - closed before the partnership's due diligence concluded. 🚀
+The whole dependency tree
+Audited for similarly outdated packages, after the affected dependency was updated.
 
-👉 Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-code-development-speed-is-real-so-is-the-gap-it-leaves
+Zero feature changes
+Needed.
+
+8 business days, €2,400
+Dependency vulnerability audit and remediation, done before the partnership's due diligence concluded.
+
+"We'd built and shipped features on top of that library for almost a year without a single thought about whether the version itself was still safe. It just worked, so nobody ever had a reason to look at it again." - Vera Hoffmann
+
+When did you last check whether the libraries under your app are still safe?
+
+https://launchstudio.eu/en/blog/ai-code-development-speed-is-real-so-is-the-gap-it-leaves
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #SoftwareEngineering

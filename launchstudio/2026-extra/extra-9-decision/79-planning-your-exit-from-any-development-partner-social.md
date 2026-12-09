@@ -1,21 +1,29 @@
-🚪 Milan almost signed a freelancer's contract without noticing: repo hosted under the freelancer's GitHub org "for consistency," Milan getting read access. A fellow founder flagged it. 😳
+A letter to the founder about to sign a developer's standard contract
 
-"What happens if we part ways?" is the question nobody asks at kickoff - the only moment both sides can negotiate: 🧠
+Dear founder,
 
-❌ If the repo lives in a partner's org, leaving depends on cooperation at the worst moment
-❌ Letting a partner set up hosting "for convenience" borrows against your flexibility
-❌ Secrets living only in a partner's setup mean nobody else knows what's configured
-❌ An export path never run isn't a capability - it's an assumption waiting to fail
+Read the clause about where your repository lives.
 
-✅ Create the repository in your own org from day one, partner added as collaborator
-✅ Negotiate a transition clause - one to four weeks, documentation included as baseline
-✅ Ask whether their approach uses standard tools or something proprietary to their practice
-✅ Test the data export path on a schedule - quarterly, like a backup restore
+Milan Petrović hired a freelance developer to extend his Cursor-built inventory tool with a more complex reporting module. The standard contract said the repository would be created under the freelancer's own GitHub organisation "for consistency with their other client work", with Milan getting read access only.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every engagement is built around your repository and documented handoff. 🔑
+He nearly signed it as provided.
 
-His result: when his freelancer's pace fell behind, Milan switched developers in six days with zero disruption. 🚀
+A conversation with another indie founder in his community prompted him to push back first. He asked for three things:
+- the repository created in his own organisation from the start,
+- a written two-week transition clause covering documentation and handover support,
+- a direct answer on whether the reporting module would use any tooling proprietary to the freelancer's practice.
 
-👉 Talk to an engineer about a clean handoff structure for your stack: https://launchstudio.eu/en/blog/planning-your-exit-from-any-development-partner
+The freelancer agreed to all three, without friction.
+
+Four months later, Milan needed to move faster than the freelancer's part-time availability allowed and brought in a second developer. The transition took six days, the first half of the two-week clause, with zero disruption to the product. No negotiation was needed for repository access, because Milan already had it.
+
+"I almost signed the version where I'd have been asking someone else's permission to access my own product's code. The version I actually signed meant switching developers was a scheduling conversation, not a negotiation." - Milan Petrović
+
+Plan the exit before you need it,
+The LaunchStudio team
+
+P.S. Whose GitHub organisation does your product's code live in today?
+
+https://launchstudio.eu/en/blog/planning-your-exit-from-any-development-partner
 
 #IndieHacker #SaaS #LaunchStudio #Manifera #AICoding #FounderLife

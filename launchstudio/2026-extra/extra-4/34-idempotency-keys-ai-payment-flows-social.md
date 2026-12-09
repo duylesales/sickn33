@@ -1,20 +1,27 @@
-🚨 A customer on a weak connection tapped "pay" on CheckoutSnel, saw nothing happen for a few seconds, and tapped it again out of frustration. Both taps went through. Britt Hofman's customer was billed twice for one order, and support only caught it while reconciling the day's transactions against order counts. 💳
+CASE FILE: The double tap that became a double charge
 
-Double charges aren't a payment-processor problem - they're a missing-idempotency-key problem, and AI checkout flows skip it almost every time. 🧠
+SUBJECT: CheckoutSnel, a checkout flow for a niche e-commerce brand, built with Lovable by Britt Hofman, a founder in Alphen aan den Rijn. In every test: click pay, charged once, confirmation received.
 
-❌ AI code generators wire up payment API calls competently, but routinely omit the idempotency key unless specifically prompted
-❌ Without one, every form submission is treated as a brand-new charge - whether it's a genuine new purchase or a retry of one that already succeeded
-❌ This isn't a hypothetical edge case: double-clicks, slow-network resubmits, and frontend retry-on-timeout patterns all trigger it
-❌ Stripe and most processors support idempotency keys natively - the gap is never the tooling, it's whether the integration code actually uses it
+INCIDENT: A customer on a weak mobile connection tapped "pay", saw no immediate response, and tapped again a few seconds later.
 
-✅ Generate a unique key client-side per checkout attempt and pass it through to the payment API call
-✅ Disable the pay button after the first tap while a request is in flight, as a frontend safeguard
-✅ Add server-side deduplication as a second layer against anything that slips past the frontend
+EVIDENCE:
+- No idempotency key attached to the payment request.
+- The second tap fired as an entirely separate charge.
+- Both went through. The customer was billed twice for one order.
+- Support caught it only when reconciling the day's transactions against order counts.
+- Britt had never tested a slow network combined with a frustrated customer.
 
-At **LaunchStudio**, payment-path review is a standard part of every pre-launch audit, not an optional extra. As Herre Roelevink, CEO of LaunchStudio and Managing Director of Manifera, puts it: the challenge now is the architecture that keeps a working demo correct under real conditions. 🛡️
+REMEDY (LaunchStudio, idempotency key implementation, frontend double-submit protection and server-side dedup, 4 business days, €700):
+- Idempotency keys generated per checkout attempt and preserved through any retry.
+- The pay button disabled after the first tap while a request is in flight.
+- Server-side deduplication as a second layer for anything that slips past the frontend.
 
-Her result: Britt hasn't had a single duplicate-charge support ticket since the fix shipped. 🚀
+VERDICT: Not a single duplicate-charge support ticket since the fix. Payment retries now resolve safely.
 
-👉 Book a free 15-minute intro call before your first real customer hits this bug: https://launchstudio.eu/en/blog/idempotency-keys-ai-payment-flows
+STATEMENT: "I didn't even know 'idempotency key' was a real term until this happened. Now it's the one thing I check first in any payment code." - Britt Hofman
+
+What happens in your checkout when a customer taps "pay" twice?
+
+https://launchstudio.eu/en/blog/idempotency-keys-ai-payment-flows
 
 #AINativeFounder #LaunchStudio #Manifera #PaymentReliability #NoDoubleCharge

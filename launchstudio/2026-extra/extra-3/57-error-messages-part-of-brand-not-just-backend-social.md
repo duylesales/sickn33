@@ -1,20 +1,22 @@
-🚨 Bo poured real care into KlantContact's tone everywhere - onboarding, everyday interface, all warm and carefully written. Except error messages, which still showed Lovable's raw default: "Error: Request failed with status code 500." One payment hiccup, and a customer briefly wondered if the whole product was as polished as it seemed. 💬
+An open letter to every founder who designed every screen except the error screen
 
-The moment something breaks carries more weight than any moment things go smoothly - and it usually gets the least design attention. 🧠
+Dear founder,
 
-❌ Generic, technical error text signals - intentionally or not - that the product wasn't built with the customer's actual failure experience in mind
-❌ Structured error handling covers technical correctness, not what the resulting message actually says to the person seeing it
-❌ AI coding tools generate technically correct error handling by default, with zero reason to also write brand-appropriate customer language unless specifically prompted
-❌ A customer's emotional state at the exact moment of failure is already elevated - frustrated, confused - so whatever they see there lands harder than equivalent polish elsewhere
+Your onboarding is warm. Your interface copy is careful. What does your app say when something breaks?
 
-✅ Write error messages in your product's actual voice and tone - the same care applied to marketing copy and onboarding
-✅ Be specific about what happened and what the customer can actually do, never expose raw stack traces or codes with no context
-✅ Deliberately trigger every failure condition and review what customers actually see, rather than discovering gaps one complaint at a time
+Bo Kramer, a former customer experience consultant in Haarlem, built KlantContact with Lovable: an AI tool that manages customer inquiry routing for small service businesses. The brand voice was genuinely warm throughout onboarding and the everyday interface. Except in error states, which still showed Lovable's default, generic technical error text.
 
-At **LaunchStudio**, we treat error messaging as a genuine design consideration during production hardening, not an engineering afterthought. Backed by Manifera's recognition that trust is built and lost disproportionately at exactly these high-emotion moments. 🛡️
+Then a customer hit a genuine, isolated payment processing hiccup and saw: "Error: Request failed with status code 500". No further explanation. A jarring contrast with everything else. The customer told Bo afterward that the cold message had briefly made them question whether the product was really as polished and trustworthy as the rest of the experience suggested.
 
-Her result: error messaging rewritten across every failure point to match the same warm, helpful voice already established everywhere else in the product. 🚀
+LaunchStudio rewrote KlantContact's error messaging at every failure point in the same warm, specific, helpful voice as the rest of the product. The moment most likely to shake customer confidence had been getting the least design attention of any part of the product. Error message design and rewrite across failure points: 2 business days, €600.
 
-👉 Know what your app actually says when something breaks? Get your error messages designed with the same care as the rest of your product: https://launchstudio.eu/en/blog/error-messages-part-of-brand-not-just-backend
+"I'd put so much genuine care into every part of the experience except exactly the moments when something actually broke, which turned out to be precisely the moments a customer's impression was most vulnerable. One raw technical error message undid more trust in that single moment than weeks of careful onboarding copy had built." - Bo Kramer
+
+Design for the bad moments too,
+The LaunchStudio team
+
+P.S. What does your app say to a customer when a payment fails?
+
+https://launchstudio.eu/en/blog/error-messages-part-of-brand-not-just-backend
 
 #AINativeFounder #LaunchStudio #Manifera #CX #ProductDesign

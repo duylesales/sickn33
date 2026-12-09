@@ -1,21 +1,21 @@
-🚨 Her first audit report landed with a mix of critical, medium, and low findings - genuinely overwhelming for a non-technical founder. With the right framework, it became a decision she could actually make instead of just hoping it was fine. 📋
+Picture a childcare centre director reading her first audit report. Critical, medium, low. It feels like a lot.
 
-A finding isn't an accusation your build was done poorly. It's the expected output of exactly the adversarial testing every AI-generated codebase warrants. 🧠
+That was Petra Willemsen. A former childcare centre director in Almere, she built KinderopvangPlanner with Lovable to help small childcare centres manage staff-to-child ratios and daily attendance tracking. Her first LaunchStudio audit report arrived with a mix of critical, medium and low findings, and with her non-technical background, it initially felt overwhelming.
 
-❌ Critical and high findings = exploitable immediately, at scale, minimal effort - resolve these before launch
-❌ A well-written finding needs all four parts: what was tested, what was found, why it matters, how it's fixed
-❌ Missing "what was tested" or "why it matters"? That's worth asking about directly
-❌ A report with zero findings on a first-time review deserves MORE scrutiny, not less
+She didn't ignore the complexity. She didn't freeze either. She used a framework for reading it.
 
-✅ Ask: "Can you explain this in plain language?" - a good auditor should translate any finding
-✅ Ask: "What's the realistic worst case if this isn't fixed?" to calibrate real urgency
-✅ A resolved finding should say specifically what changed - not "fixed auth," the actual before-and-after
-✅ Launch confidently once all critical/high items are resolved and you understand what's deliberately deferred
+First, the critical findings: frontend-only authentication, and a missing rate limit on the login flow. For each one she confirmed there was a clear "resolved" status, with a specific before-and-after description she could actually follow.
 
-At **LaunchStudio**, every audit report is written to be readable this way - clear severity, specific findings, plain-language explanations on request. Backed by Manifera's commitment to transparent reporting. 🛡️
+Then the two medium findings she didn't immediately understand. She asked plain-language clarifying questions until she understood their actual, bounded risk.
 
-Her result: a confident, informed launch decision - critical findings resolved, medium findings knowingly deferred. 🚀
+And then she decided. Launch, with every critical finding resolved and verified, and the two medium findings consciously and knowingly deferred to a follow-up phase. Not blind trust. Not unfounded anxiety. Real understanding.
 
-👉 Get an audit report you can actually read and act on: https://launchstudio.eu/en/blog/founders-guide-reading-production-readiness-audit-report
+Audit and remediation: 8 business days, €2,100.
+
+"The report was genuinely a lot to take in at first glance. Having an actual framework for what to focus on first, and specific questions to ask about the parts I didn't understand, turned something overwhelming into something I could actually make a real decision about instead of just hoping it was fine." - Petra Willemsen
+
+When you get an audit report, do you know what to read first?
+
+https://launchstudio.eu/en/blog/founders-guide-reading-production-readiness-audit-report
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #ProductionReady

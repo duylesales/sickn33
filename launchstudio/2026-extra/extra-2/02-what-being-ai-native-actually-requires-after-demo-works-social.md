@@ -1,20 +1,20 @@
-🚨 A second firm's admin changed one document ID in the URL, out of curiosity - and found herself looking at a different law firm's actual client contract, names and deal terms included. 😳
+Myths about multi-tenant apps, from a contract tool for law firms.
 
-Being AI native describes how fast you built it. It says nothing about whether it enforces the boundaries a multi-user product needs. 🧠
+Sophie Dekker, a former paralegal in Utrecht, built ClauseCheck with Bolt: an AI tool that flags risky clauses in client contracts for small law firms. Several firms were onboarded as separate accounts within the same application.
 
-❌ AI-generated backend code nails the happy-path query - but skips the explicit check that a request for someone else's record gets rejected
-❌ Testing your own account, with your own data, never triggers this failure mode - there's no second account to accidentally reach
-❌ Supabase's row-level security can prevent this - but AI-generated setups frequently leave RLS disabled or misconfigured by default
-❌ Risk compounds directly with growth - more accounts sharing an unguarded backend means more surface area for exposure
+MYTH: Separate accounts means separate data.
+FACT: A second firm's admin, testing out of curiosity, changed a document ID in the URL of a contract review page and found herself looking at a different firm's uploaded client contract, sensitive names and deal terms included.
 
-✅ Fixing this doesn't require re-architecting your data model - just explicit ownership checks at the query layer
-✅ Every request verified against the authenticated user's own scope before any data returns
-✅ The ideal time to close this gap is before your second paying customer signs up, not after the fifth notices something's wrong
+MYTH: If a user is logged in, the request is safe.
+FACT: LaunchStudio's review confirmed the document-fetch endpoint checked only whether a user was logged in, not whether the document belonged to that user's firm.
 
-At **LaunchStudio**, closing exactly this kind of gap is standard in our Launch Ready package. Backed by Manifera's 11+ years building multi-tenant B2B systems for enterprise clients. 🛡️
+MYTH: Fixing this means fixing it account by account.
+FACT: LaunchStudio added explicit ownership verification to every document query. A request outside the requesting firm's own scope is now rejected server-side, across every existing and future account. Multi-tenant isolation audit and remediation: 8 business days, €2,200.
 
-Her result: every document query now rejects requests outside the requesting firm's own scope - closed across every existing and future account. 🚀
+"The idea that changing a number in the URL could show someone another firm's actual client contract still makes me a little sick. I assumed accounts were just separate." - Sophie Dekker
 
-👉 Describe your project - we respond within 1 business day: https://launchstudio.eu/en/blog/what-being-ai-native-actually-requires-after-demo-works
+What happens in your app when someone changes an ID in the URL?
+
+https://launchstudio.eu/en/blog/what-being-ai-native-actually-requires-after-demo-works
 
 #IndieHacker #LaunchStudio #Manifera #AISecure #SaaS

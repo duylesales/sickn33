@@ -1,21 +1,33 @@
-⏱️ Nora thought her AI couldn't handle long contracts. The model finished every single one - her hosting platform just hung up first, at 30 seconds. 😤
+"It doesn't work with big contracts." The real reason, step by step.
 
-Blaming the model for what's actually a timeout is an easy mistake to make. Here's what was really happening: 🧠
+STEP 1: The product
+Nora Bakkali runs Contractlens, a contract-review tool for small legal practices, built in Lovable. Uploaded contracts were analysed by a model and returned as a summary with flagged clauses.
 
-❌ Contracts over roughly 15 pages exceeded the platform's 30-second limit and got terminated with a generic error
-❌ The model call kept running and completing anyway - she paid for every failed analysis
-❌ Customers re-uploaded 3–4 times after each error, multiplying cost for documents that never succeeded
-❌ Roughly a fifth of all uploads were failing this way, reported by customers as "doesn't work with big contracts"
+STEP 2: The setup
+The analysis ran inside a normal request on a serverless platform with a 30-second limit.
 
-✅ Move anything that might exceed the platform limit into a background job, not a live request
-✅ Show per-section progress instead of a spinner - "processing page 12 of 40" beats silence
-✅ Store results durably so a customer who closes the tab still finds their analysis later
-✅ Set your own shorter internal timeout with one retry, so you control the failure, not the platform
+STEP 3: The failure
+For anything over about fifteen pages, the call ran past 30 seconds and the platform killed the request, returning a generic error.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we design AI features around real request limits before customers discover them the hard way. ⚙️
+STEP 4: The hidden cost
+The model call kept running and completed on the provider's side. She paid for every failed analysis.
 
-Her result: long-contract failures dropped to zero, duplicate-upload spend disappeared, and background processing with progress reporting shipped in 3 business days. 🚀
+STEP 5: The multiplier
+Customers saw an error and uploaded again, often three or four times, multiplying the cost of a document that never succeeded.
 
-👉 See if your AI feature is quietly failing on your biggest inputs: https://launchstudio.eu/en/blog/streaming-timeouts-and-the-customer-who-is-waiting
+STEP 6: The misreading
+Roughly a fifth of uploads were failing. Customers reported "the product doesn't work with big contracts", and Nora took it as a model limitation, not a timeout.
+
+STEP 7: The fix
+Analysis moved to a background job with per-section progress. Results stored durably, so customers can close the tab. A shorter internal timeout with one retry on transient failures. Cancellation that actually stops the work. A clear expectation shown before starting.
+
+STEP 8: The result
+Long-contract failures went to zero, and the duplicate-upload spend disappeared. Background processing and progress reporting: 3 business days.
+
+"I thought the model could not handle long contracts. The model handled them fine every single time - my hosting platform hung up before the answer came back." - Nora Bakkali
+
+Is your slow AI call running inside a request with a timeout?
+
+https://launchstudio.eu/en/blog/streaming-timeouts-and-the-customer-who-is-waiting
 
 #AIUX #SaaS #LegalTech #IndieHacker #LaunchStudio #Manifera

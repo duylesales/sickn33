@@ -1,20 +1,30 @@
-🚨 A finance review noticed several processed refunds referencing order numbers that didn't correspond to any actual order in the system at all. Real payouts against transactions that had simply never happened. "It's a strange feeling realizing you've been paying out against orders that simply didn't exist." 💸
+PlantAbonnement's refunds for orders that never existed, by the numbers.
 
-Building AI app projects that survive real users means anticipating some of them, honest or deliberate, will interact with your product in ways your own testing never modeled. 🧠
+One subscription app
+Wim Peters, a former garden centre employee in Roermond, built PlantAbonnement with Cursor: an AI-assisted plant and garden care subscription app with a straightforward refund form for subscribers unhappy with a delivery.
 
-❌ A refund feature needs three separate checks: the order genuinely exists, genuinely belongs to the requester, and genuinely hasn't already been refunded
-❌ Building a form that accepts an order reference and processes a refund is the straightforward, directly described part - verification is a separate, additional step
-❌ Testing with real, existing orders that genuinely belong to the test account produces correct results every time - because that's exactly what was built and tested against
-❌ Without verification, a refund referencing a fabricated order reference can be processed and paid out with no legitimate transaction behind it at all
+One finance review
+It noticed something odd.
 
-✅ Verify the referenced order's existence, ownership, and current refund status against actual records before processing
-✅ Add this specific, necessary check without slowing down or complicating a legitimate customer's genuine request
-✅ This applies to any feature processing a payout based on a user-referenced transaction - credits, loyalty points, similar features
+Several refunds
+Processed against order numbers that didn't correspond to any actual order in the system. Real payouts, for transactions that never happened.
 
-At **LaunchStudio**, we implement exactly this kind of order-verification logic as part of our payment and business-logic review. Backed by Manifera's 11+ years building fraud-resistant transactional systems. 🛡️
+Zero order checks
+LaunchStudio's review confirmed the refund feature processed any request with a plausible-looking order reference, without checking it against real order records.
 
-His result: proper order verification implemented before any refund processes - legitimate customers experienced zero added friction. 🚀
+One fix
+Proper order verification against PlantAbonnement's actual order records before any refund is processed.
 
-👉 Get your payment flow tested against real-world failure conditions: https://launchstudio.eu/en/blog/how-to-build-ai-app-projects-that-survive-their-first-real-users
+Zero extra friction
+For genuine customers making legitimate refund requests.
+
+6 business days, €1,800
+Order verification and refund logic hardening.
+
+"We were genuinely just processing refunds trustingly, one after another, with no reason to suspect any of them weren't real until the finance review specifically flagged the mismatch. It's a strange feeling realizing you've been paying out against orders that simply didn't exist." - Wim Peters
+
+Does your refund flow check that the order actually exists?
+
+https://launchstudio.eu/en/blog/how-to-build-ai-app-projects-that-survive-their-first-real-users
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #Payments

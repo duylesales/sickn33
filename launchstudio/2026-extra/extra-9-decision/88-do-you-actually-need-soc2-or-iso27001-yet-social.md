@@ -1,21 +1,29 @@
-🚨 A SOC 2 Type II report takes a minimum of six months. Wouter had budgeted nearly that after losing one deal, before anyone checked what actually killed it. 😳
+CASE FILE: The certification that didn't lose the deal
 
-Most security questionnaires aren't secretly asking for a certification: ⚖️
+SUBJECT: Declareer, an expense-management platform, founder Wouter Dijkstra.
 
-❌ SOC 2 gets pursued a year early because it's the certification founders know
-❌ First-year cost commonly runs €15,000–€40,000, a number nobody budgets accurately for
-❌ A slow, incomplete questionnaire response looks identical to "no certification" from outside
-❌ Skipping to a formal audit means rebuilding controls a good answer would've needed anyway
+TRIGGER: Declareer lost one enterprise deal to a competitor with SOC 2 certification. Wouter's instinct: start a formal Type II audit immediately, budgeting nearly a year and tens of thousands of euros.
 
-✅ Most mid-market buyers accept documented, honest practices as real evidence
-✅ A third-party pen test report is concrete, credible, and achievable in one to two weeks
-✅ Documented core security policies demonstrate real maturity months before an audit could conclude
-✅ This interim work isn't wasted - it becomes the foundation if certification is needed later
+EVIDENCE: A scoping conversation with LaunchStudio's team reviewed the buyer's actual security questionnaire after the fact:
+- It asked detailed operational questions.
+- Declareer could have answered them convincingly with documented policies and a pen test report.
+- It never explicitly required a SOC 2 report as a hard gate.
 
-At **LaunchStudio**, backed by Manifera's 11+ years securing systems for TNO and CFLW, we build the readiness pass that satisfies most buyers immediately. 🛡️
+FINDING: The deal had more likely stalled on slow, incomplete answers than on the absence of a certification.
 
-His result: five weeks of documentation and a pen test, roughly a tenth of the planned audit cost - the next two enterprise deals closed without either buyer requesting certification. 🚀
+REMEDY: Five weeks of:
+- documented security policies,
+- a completed third-party penetration test,
+- a reusable questionnaire response template.
 
-👉 Use the price calculator to see what a security readiness pass costs: https://launchstudio.eu/en/blog/do-you-actually-need-soc2-or-iso27001-yet
+COST: Roughly a tenth of the audit track he'd originally planned.
+
+VERDICT: The next two enterprise deals in his pipeline closed without either buyer requesting formal certification.
+
+STATEMENT: "I was about to spend a year and our entire compliance budget chasing a certification that wasn't actually the thing that lost us the deal. Five weeks of honest documentation was." - Wouter Dijkstra
+
+Have you re-read the questionnaire from the deal you lost?
+
+https://launchstudio.eu/en/blog/do-you-actually-need-soc2-or-iso27001-yet
 
 #SaaS #Compliance #SOC2 #EnterpriseReady #LaunchStudio #Manifera

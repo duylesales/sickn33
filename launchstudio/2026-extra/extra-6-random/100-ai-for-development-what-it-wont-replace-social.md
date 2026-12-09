@@ -1,20 +1,22 @@
-🎬 100 articles in, one pattern held every single time: Roan Beemster built WeideBeheer, a pasture tool for dairy farms, with Bolt - and every iteration solved the typing completely while every judgment call stayed exactly where it started. 🧭
+Myths about what AI for development replaces.
 
-AI for development replaces the typing. It hasn't replaced the judgment. That's the whole series in one sentence. 🧠
+Roan Beemster, a founder in Beemster, built WeideBeheer with Bolt across several iterations over several months: a pasture-management tool for small dairy farms.
 
-❌ The interface worked, data entry flowed, the pasture-rotation calendar displayed correctly - every time
-❌ What never got solved by typing faster: reconciling conflicting entries from two people managing one herd
-❌ Or protecting one farm's herd and yield data from others sharing the platform
-❌ Or handling a farmer's return after time offline
+MYTH: Faster iterations mean you're getting closer to production.
+FACT: Each iteration was faster than the last and solved the typing problem completely. The interface worked, data entry flowed, the pasture-rotation calendar displayed correctly. But the parts that decided whether farmers trusted it with real decisions never got solved by typing faster.
 
-✅ Build in deliberate, tested behavior for the judgment calls your users actually face
-✅ Tighten access so shared platforms keep each customer's data genuinely separate
-✅ Get a second, experienced set of eyes on the decisions AI was never going to make for you
+MYTH: The AI will decide how your software should behave in hard cases.
+FACT: How should the app handle a farmer's return after a period offline? How should it reconcile conflicting entries from two people managing the same herd? How should it keep sensitive herd and yield data separate from other farms on the platform? Each needed someone to sit with the specific judgment calls users faced and decide, deliberately.
 
-"The challenge is no longer turning good ideas into software. It's the architecture and security needed to bring those products to maturity. We have eleven years of experience in exactly that." - Herre Roelevink, CEO of **LaunchStudio** and Managing Director of **Manifera**. 🛡️
+MYTH: AI for development replaces the developer entirely.
+FACT: On WeideBeheer it replaced the typing completely, and left every judgment call exactly where it started. That recognition brought Roan to LaunchStudio. Engineers worked through the data-reconciliation logic, tightened access so each farm's herd and yield data stayed genuinely separate, and built clear, tested behaviour for when offline entries meet the live calendar again. Data-reconciliation logic, access separation and production hardening: 7 business days, €1,600.
 
-His result: WeideBeheer moved from a fast, judgment-thin prototype to a production tool multiple dairy farms now run their real operations on. 🚀
+WeideBeheer is now a production tool multiple dairy farms run their actual operations on.
 
-👉 Built something fast with AI and not sure where the judgment gaps are? Get our free advice: https://launchstudio.eu/en/blog/ai-for-development-what-it-wont-replace
+"Bolt never slowed me down once. It also never once told me what to do about two farmers editing the same herd record. That part was always going to be mine to figure out - or to hand to someone who does this full-time." - Roan Beemster
+
+Which judgment calls in your app are still waiting for someone to make them?
+
+https://launchstudio.eu/en/blog/ai-for-development-what-it-wont-replace
 
 #AINativeFounder #LaunchStudio #Manifera #AIForDevelopment #ProductionReady

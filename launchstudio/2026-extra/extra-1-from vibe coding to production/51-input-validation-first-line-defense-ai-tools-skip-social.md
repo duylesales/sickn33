@@ -1,21 +1,24 @@
-🚨 A customer typed -4 into a quantity field. Technically a valid number. Nothing checked if it made sense. It silently corrupted an order total - took hours to trace back to one field nobody thought to specifically block. 🔢
+BestelBeheer and the negative quantity, stage by stage.
 
-Input validation sits upstream of EVERYTHING else. Weak validation doesn't risk one bug - it undermines every layer built on top of it. 🧠
+STAGE ONE: The build
+Wesley Verbeek, a former warehouse supervisor in Tilburg, built BestelBeheer with Bolt. It helps small wholesale distributors manage bulk order quantities and pricing calculations for their business customers. In his own testing, the quantity field always got reasonable, positive numbers.
 
-❌ A prompt describing "let users submit their name and email" never naturally includes format checking
-❌ Modern frameworks protect against classic vulnerabilities - they do NOT know your business rules
-❌ A negative quantity or a past-dated appointment passes generic type checks while being nonsensical
-❌ Bad data accepted without validation can corrupt reports and integrations discovered weeks later
+STAGE TWO: The input
+A business customer, apparently trying to correct an earlier order, typed what they meant as an adjustment: a negative quantity, straight into the order form.
 
-✅ Ask for every field: what values are technically valid but nonsensical for THIS field's purpose?
-✅ Validate on both frontend (UX) AND backend (the real security/integrity boundary)
-✅ Format, range, and length checks - plus proper escaping for anything used in queries or commands
-✅ Validation is computationally cheap - negligible cost for real protection
+STAGE THREE: The gap
+The field only verified that the input was numeric. Nothing checked whether it was a sensible, positive order quantity. The negative value flowed into the order total calculation and silently produced an incorrect total.
 
-At **LaunchStudio**, comprehensive input validation - security AND business-rule specific - is standard in production hardening. Backed by Manifera's discipline across 160+ delivered projects. 🛡️
+STAGE FOUR: The confusion
+When the customer's invoice looked wrong, it took Wesley several confused hours to trace it back to its source.
 
-His result: business-rule validation closed a gap generic framework protection was never designed to catch. 🚀
+STAGE FIVE: The fix
+LaunchStudio added business-rule-specific validation that rejects negative or otherwise nonsensical quantities at the point of entry, and reviewed validation across BestelBeheer's other input fields. Generic framework-level protection was never designed for this: a negative number is perfectly valid in the abstract, just not as an order quantity. Input validation review and business-rule hardening: 4 business days, €1,050.
 
-👉 Get your input validation checked against real requirements: https://launchstudio.eu/en/blog/input-validation-first-line-defense-ai-tools-skip
+"The field technically only needed to accept a number, and negative four is technically a number. Nothing checked whether it made sense for what the field was actually supposed to represent, and by the time the wrong total showed up on an invoice, tracing it back to one customer entering a value nobody had thought to specifically block was genuinely confusing." - Wesley Verbeek
+
+Which of your input fields accepts values that make no sense for your business?
+
+https://launchstudio.eu/en/blog/input-validation-first-line-defense-ai-tools-skip
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #AISecure

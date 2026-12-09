@@ -1,21 +1,24 @@
-🚨 She delayed getting help for 3 months, convinced a "rebuild" quote was inevitable - because that's what happened to a friend. It never was. Zero changes to her interface or core logic. 😌
+Judith Kramer waited three months because of someone else's bad experience.
 
-The fear that "production-ready" means "we'll rebuild everything" is common - and almost always wrong. 🧠
+Judith, a former veterinary assistant in Assen, built DierenDossier with Bolt: an AI tool helping small veterinary practices track patient records and generate treatment summaries. It worked. But she held off on any outside help for nearly three months. A friend had built a similar AI-generated prototype, and a different agency had quoted the friend a full rebuild.
 
-❌ Traditional agencies historically defaulted to rebuilds - more billable, more comfortable for unfamiliar code
-❌ That pattern doesn't reflect what hardening an AI-generated prototype actually requires
-❌ A provider proposing a rebuild BEFORE auditing your code hasn't earned that recommendation yet
-❌ Waiting months out of an unfounded fear just delays real risk staying open
+So when Judith finally reached out to LaunchStudio, she led with the fear. Before agreeing to any audit, she asked upfront: is a rebuild likely?
 
-✅ Moving a secret to an env variable doesn't touch your app logic
-✅ Server-side auth checks don't change your frontend
-✅ Your interface, your design, your core product logic - untouched
-✅ Real rebuild triggers exist (broken data models) but they're genuinely rare and audit-identified
+The team explained the audit-first approach and went ahead on that basis. They examined DierenDossier's actual codebase without assuming anything in either direction.
 
-At **LaunchStudio**, every engagement starts with a scoped audit - hardening what exists, not defaulting to a rebuild. Backed by Manifera's discipline across 160+ delivered projects. 🛡️
+What they found was a genuinely well-structured Bolt-generated codebase that needed targeted hardening:
+- server-side authentication,
+- error handling for the veterinary record database connection,
+- and basic testing coverage.
 
-Her result: targeted hardening only, live in 9 days - the rebuild she feared never even applied. 🚀
+Zero changes to the interface. Zero changes to the core record-keeping logic. The rebuild she'd spent three months anxiously expecting, based on her friend's unrelated experience, never came up.
 
-👉 Find out what your prototype actually needs before assuming the worst: https://launchstudio.eu/en/blog/production-ready-doesnt-mean-rebuilt-debunking-common-fear
+Launch Ready Package, targeted hardening: live in 9 business days, €2,050.
+
+"I'd basically decided a rebuild quote was inevitable before I even asked, because that's what happened to my friend. Getting an actual audit instead of an assumption in either direction was the thing that finally got me to move forward, three months later than I probably should have waited." - Judith Kramer
+
+What fear about your prototype is keeping you from getting it looked at?
+
+https://launchstudio.eu/en/blog/production-ready-doesnt-mean-rebuilt-debunking-common-fear
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #ProductionReady

@@ -1,21 +1,22 @@
-🚨 A free-tier account requested a paid chemistry course by ID, direct against the API. It got the full content back. Every student could've had the entire library for free. 🎓
+The paywall that only existed in the interface. ChemieCursus, before and after.
 
-For education platforms, frontend-only access control isn't just a security gap - it's a direct threat to your entire business model. 🧠
+Daniël Post, a former high school chemistry teacher in Zwolle, built ChemieCursus with Lovable: structured chemistry courses with video lessons and practice problems for secondary school students preparing for exams. A free-preview tier, and a paid tier unlocking the full course library. His own testing confirmed both tiers behaved correctly.
 
-❌ The interface correctly gates content - but that says nothing about the API underneath
-❌ Progress data that doesn't survive a restart undermines a certificate or grade students rely on
-❌ Beta testers are self-selected to want you to succeed - weak evidence for real-world access attempts
-❌ "It worked for my testers" doesn't tell you if content-serving verifies payment server-side
+Because the users are minors, LaunchStudio's pre-launch review tested content access directly against the API: a free-tier account's credentials, requesting a paid course's content by its ID. The request succeeded.
 
-✅ Server-side subscription verification on every single content request, not just the frontend gate
-✅ Progress data needs the same integrity rigor as any credential-bearing system
-✅ Serving minors triggers meaningfully stricter GDPR requirements - parental consent, tighter minimization
-✅ Video delivery adds bandwidth and content-protection considerations text-only SaaS never faces
+BEFORE ➜ AFTER
 
-At **LaunchStudio**, we harden education platforms with specific focus on content access control and minor-data compliance. Backed by Manifera's experience in education-sector production apps. 🛡️
+The subscription check lived only in the frontend's choice of which links to show ➜ Server-side subscription verification on every content request
+The content-serving API never verified the requester's subscription ➜ Every request checked independently
+Any registered user could pull the entire paid library ➜ Paid content only for paying accounts
+A direct threat to the core business model ➜ A closed gap before launch, plus a minor-data compliance review
 
-His result: closed a gap that would've given away his entire paid product for free. 🚀
+Launch Ready Package, content access control and minor-data compliance review: live in 11 business days, €2,700.
 
-👉 Get tested against what actually protects your revenue model: https://launchstudio.eu/en/blog/vibe-coding-to-production-education-course-creator-tools
+"The interface never showed anyone a way to see paid content without paying. It turns out that had nothing to do with whether someone could just ask for it directly. If I'd launched without catching this, I would have essentially been giving away the entire thing I was trying to sell." - Daniël Post
+
+If someone asked your API for paid content directly, would it say no?
+
+https://launchstudio.eu/en/blog/vibe-coding-to-production-education-course-creator-tools
 
 #EdTech #LaunchStudio #Manifera #AINativeFounder #VibeCoding

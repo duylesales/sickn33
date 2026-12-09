@@ -1,20 +1,28 @@
-🔓 Levi Uithoorn built VeiligMeld, an incident-reporting tool, with Bolt - and pointed to its AI-powered flagging feature as proof to investors and users that the app was secure. It wasn't. 😬
+Does your app have an AI security feature? Tick what's true:
 
-A feature you ship and a practice you maintain are two different claims. 🧠
+☐ You point to that feature as proof the app is secure
+☐ Nobody tracks security advisories for your dependencies
+☐ Nobody is assigned to patch them
+☐ You haven't reviewed who has admin access since early testing
+☐ Nothing monitors for unusual account activity
 
-❌ Nobody was tracking dependency advisories, because nobody had been assigned to
-❌ A vulnerable dependency sat in production for weeks before anyone knew
-❌ Stale admin accounts from early testing were still active, unnoticed
-❌ The AI flagging feature answered a narrow question while the broad one - is the whole system maintained safely - went unasked
+How many did you tick? Levi Uithoorn ticked all five.
 
-✅ Patch the vulnerable dependency immediately
-✅ Set up an ongoing monitoring and patch-review cadence
-✅ Run an access review and trim stale admin accounts
+Levi, a founder in Uithoorn, built VeiligMeld with Bolt: an incident-reporting tool. It shipped with a genuinely useful AI-powered flagging feature that highlighted reports likely to need urgent follow-up. In investor conversations and to early users, Levi pointed to it as proof the app was secure. A reasonable-sounding shorthand, and wrong. The flagging feature and the system's security posture were two unrelated things wearing the same word.
 
-At **LaunchStudio**, our Singapore hub turns "we have a security feature" into "we have a security practice," backed by Manifera's 120+ seasoned engineers. 🛡️
+Months after release, a routine dependency in VeiligMeld's stack turned out to have a known vulnerability. Nobody had been tracking advisories, because nobody had been assigned to. By the time Levi learned about it, the vulnerable version had been running in production for weeks, reachable by anyone who knew where to look.
 
-His result: VeiligMeld now runs a documented monthly review cycle, and Levi treats the AI feature as one input among several, not proof of security. 🚀
+LaunchStudio engineers:
+✔ Patched the vulnerable dependency
+✔ Set up an ongoing monitoring and patch-review cadence, so the next known vulnerability won't sit unnoticed for weeks
+✔ Ran an access review, trimming a handful of stale admin accounts from early testing that nobody remembered granting
 
-👉 Wondering if your security feature is actually a practice? Get our free advice: https://launchstudio.eu/en/blog/ai-and-security-feature-vs-practice
+Dependency patch, access review and monitoring setup: 4 business days, €900. VeiligMeld now has a documented monthly review cycle.
+
+"I thought having an AI security feature meant we were covered. It meant we had one good tool. The practice was the part nobody had built yet." - Levi Uithoorn
+
+Is security in your app a feature, or a practice someone owns?
+
+https://launchstudio.eu/en/blog/ai-and-security-feature-vs-practice
 
 #AINativeFounder #LaunchStudio #Manifera #AppSecurity #SecurityPractice

@@ -1,21 +1,36 @@
-🚨 Marit almost picked her development team on gut feeling alone - the local option felt safest on the call. Then she actually called the references, and the feeling and the facts pointed in completely different directions. 😳
+Choosing between three development teams, in numbers.
 
-"I've never met them in person" targets the wrong risk. Physical presence was never what predicted competence - here's what actually is: 🧠
+1 working app
+Marit Andersen's nutrition-coaching app, built in Bolt, in Bergen.
 
-❌ The local team's legal registration checked out, but neither reference she called had worked on anything resembling her project's scope
-❌ Their contract was silent on data ownership after the engagement ended - the exact ambiguity that turns into a fight later
-❌ One remote team's corporate registration didn't match the name on their own invoice template - that ended the conversation in a day
-❌ Testimonials on a website are marketing copy written to be read, not checked
+3 competing quotes
+One local team, two remote, found through different channels.
 
-✅ Verify the legal entity name and Chamber of Commerce number directly, not just the brand on the site
-✅ Call two references from similarly sized projects - ask what went wrong and how it was handled
-✅ Test the team's own process for specificity: "a status update every Monday and Thursday" beats "we communicate regularly"
-✅ Read the contract for what it doesn't say - code ownership, data handling, and exit terms after the relationship ends
+1 gut feeling
+The local option felt safest, despite being the most expensive and the least specific about process. Before deciding, she ran the same checks against all three.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering across a distributed Amsterdam–Ho Chi Minh City–Singapore team, we welcome exactly this kind of scrutiny. 🌍
+Team 1 (local)
+Legal registration checked out. But neither reference she called had worked with them on anything like her project's scope, and the contract said nothing about data ownership after the engagement.
 
-Her result: Marit chose the verified remote team over the locally reassuring option, and the Launch Ready engagement - access control and payment integration - closed in 9 business days. 🚀
+Team 2 (remote)
+Corporate registration didn't match the name on their invoice template. Conversation over in under a day.
 
-👉 Run your own verification checklist before you sign anything: https://launchstudio.eu/en/blog/ive-never-met-them-in-person-judging-a-remote-team
+Team 3 (remote)
+References specific, checkable and enthusiastic about exactly the access-control and payment work Marit needed. The contract stated she kept all code and infrastructure access, however the engagement ended.
+
+1 decision
+The verified remote team, over the locally reassuring but less-substantiated option.
+
+9 business days
+Launch Ready package, access control and payment integration review.
+
+1 thing she credits
+The reference calls, not the impressions from video calls.
+
+"I almost picked the team I felt best about on a call. The team I actually checked turned out to be the one that held up - the feeling and the facts pointed in different directions, and I'm glad I trusted the facts." - Marit Andersen
+
+Have you actually called your development partner's references?
+
+https://launchstudio.eu/en/blog/ive-never-met-them-in-person-judging-a-remote-team
 
 #IndieHacker #RemoteWork #SaaS #FounderLife #LaunchStudio #Manifera

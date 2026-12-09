@@ -1,20 +1,24 @@
-🚨 Two guests booked the exact same room for the exact same dates within seconds of each other through Lars's app - both got confirmation emails. Months of his own testing, one booking at a time, had never once triggered it. Then it happened on the busiest weekend of the year. 😬
+Running a booking tool? Tick what's true:
 
-Solo testing can't find this bug by definition - it only exists when two people race for the same slot at once. 🧠
+☐ You tested bookings extensively during development
+☐ Every test booked one thing at a time
+☐ Several businesses or users book the same inventory
+☐ Busy holiday weekends bring bursts of near-simultaneous bookings
+☐ You've never fired two bookings at the same slot at the same moment
 
-❌ Sequential solo testing structurally cannot reproduce the timing condition that causes double-booking
-❌ The natural "check availability, then write the booking" logic isn't one atomic step unless it's specifically built that way
-❌ Travel and hospitality bookings add ongoing reconciliation risk - cancellations and mid-stay changes touch the same availability data long after the original booking
-❌ Two real guests, two confirmed reservations, one room - discovered only when both parties showed up at the same property
+How many did you tick? Lars Peeters ticked all five, until one very bad morning.
 
-✅ Fire two near-simultaneous booking requests via an automated script and confirm exactly one succeeds, the other cleanly rejected
-✅ Implement database-level locking so the availability check and the booking write happen as a single, uninterruptible step
-✅ Apply the same concurrency discipline to every later touchpoint - cancellations, modifications - not just the first booking
+Lars, a former hotel front-desk manager in Valkenburg, built KamerPlan with Cursor: an AI tool that manages room availability and booking for small independent bed-and-breakfasts. During a busy holiday weekend, two guests booked the same room for the same dates within seconds of each other, through two different B&Bs using KamerPlan. Both bookings succeeded. Both guests got confirmation emails. Both arrived at the same property expecting the same room on the same night.
 
-At **LaunchStudio**, we test booking and reservation flows specifically for this concurrency failure mode as standard hardening. 🛡️
+What LaunchStudio did, in 5 business days for €1,450:
+✔ Database-level locking, so the availability check and the booking write happen as a single atomic operation
+✔ The race condition closed before it could recur
+✔ Verified by firing simultaneous test bookings at the same slot: exactly one succeeds, every time
 
-Lars's result: database-level locking closed the race condition, verified by firing simultaneous test bookings until exactly one succeeds every time. 🚀
+"Every single test I ran during development booked one thing at a time and worked flawlessly. It took an actual busy weekend, with two real guests booking within seconds of each other, to reveal a bug that had genuinely never once shown up in months of my own testing." - Lars Peeters
 
-👉 Get your booking flow tested against the condition your own testing can't reproduce: https://launchstudio.eu/en/blog/ai-booking-tool-double-booking-bug-survives-demo
+Have you ever tested two bookings for the same slot at the same moment?
+
+https://launchstudio.eu/en/blog/ai-booking-tool-double-booking-bug-survives-demo
 
 #AINativeFounder #LaunchStudio #Manifera #ConcurrencyBug #BookingTech

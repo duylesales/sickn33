@@ -15,7 +15,7 @@ target_persona: "CTO / Head of Platform"
   "description": "A practical introduction to chaos engineering for mid-sized companies and business applications: principles, prerequisites, steady state and hypotheses, choosing experiments, blast radius control, tools such as AWS Fault Injection Service, Azure Chaos Studio and LitmusChaos, game days, testing dependencies and degradation, experiments in staging versus production, learning from results, organisational aspects, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-11",
+  "datePublished": "2027-03-07",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/chaos-engineering-business-applications"},
   "about": [{"@type": "Thing", "name": "Chaos engineering"}, {"@type": "Thing", "name": "Site reliability engineering"}],

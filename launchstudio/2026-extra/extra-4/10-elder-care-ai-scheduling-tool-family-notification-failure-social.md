@@ -1,20 +1,20 @@
-🚨 Two caregivers swapped a shift between themselves inside Otto Jansen's ZorgAgenda. The visit stayed on the calendar exactly as before, just with a different name attached. When the substitute's swap fell through and the visit never actually happened, the family had no reason to check - their last notification had confirmed the visit was scheduled, and nothing since had told them otherwise. 😳
+A shift swap nobody announced. ZorgAgenda, before and after.
 
-For most software, "if the booking works, the notifications work." In home-care scheduling, the notification isn't a layer on top of the visit - for the family checking their phone, it *is* the visit. 🧠
+Otto Jansen, a founder in Maastricht, built ZorgAgenda with Bolt: a scheduling tool for home-care organisations to manage caregiver visits and keep families informed. Book a visit, the family is notified, the visit happens, the family gets a completion update. Then two caregivers swapped a shift through the app's reassignment feature. The visit stayed on the calendar with a different name attached. The substitute's swap fell through, and the visit never happened. The family had no reason to check: their last notification said the visit was scheduled.
 
-❌ Bolt built the core booking loop well - assign, confirm, calendar update - because that's exactly what was described
-❌ A shift swap only reassigned a caregiver ID on an existing calendar entry - no new event fired, no new notification went out
-❌ The app only treated initial booking and cancellation as notification-worthy; reassignment wasn't a recognized trigger
-❌ A silent reassignment quietly turned into a visit that never happened, with the family none the wiser
+BEFORE ➜ AFTER
 
-✅ Treat every schedule mutation - not just the initial booking - as an event that can trigger a notification
-✅ Add explicit rules for shift swaps, time changes, cancellations, and no-shows, each with their own notification
-✅ Add a visit-completion confirmation step so families get a clear signal when a visit actually happens, not just when it's planned
+Notifications only on initial booking and cancellation ➜ A notification system built around every schedule-state change
+A reassignment wasn't a recognised trigger ➜ Explicit swap and reassignment notifications
+"Scheduled" treated as "happened" ➜ A visit-completion confirmation, so families get a clear signal when a visit actually takes place
+A calendar that could disagree with reality ➜ Families notified of every material change to a scheduled visit
 
-At **LaunchStudio**, this is exactly what our CEO Herre Roelevink means when he says the hard part today isn't the idea - it's the architecture and security that make a product trustworthy at maturity. 🛡️
+Event-driven notification architecture, shift-swap and reassignment triggers, and visit-completion confirmations: 4 business days, €900.
 
-His result: families now receive a notification for every material change to a scheduled visit, closing the gap between what the calendar shows and what actually happened. 🚀
+"I tested booking a visit and cancelling a visit. I never tested two caregivers trading a shift between themselves - and that turned out to be the exact scenario where a family got left in the dark." - Otto Jansen
 
-👉 Building trust-critical scheduling software? See how our review process works: https://launchstudio.eu/en/blog/elder-care-ai-scheduling-tool-family-notification-failure
+Which changes in your app happen without anyone being told?
+
+https://launchstudio.eu/en/blog/elder-care-ai-scheduling-tool-family-notification-failure
 
 #AINativeFounder #LaunchStudio #Manifera #ElderCareTech #AITrust

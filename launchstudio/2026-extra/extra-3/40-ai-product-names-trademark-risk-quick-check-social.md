@@ -1,20 +1,23 @@
-🚨 Kirsten checked that FlowPlan.com was available, and went all in on the name - marketing, social presence, early customer communications. Six months later, a cease-and-desist letter arrived from an established project management company with a confusingly similar name and a trademark that predated her use. 😳
+Product name myths, from a founder who rebranded six months in.
 
-"Nobody else owns this exact domain" and "nobody else has a legal claim to this name in my industry" are completely different questions - and only one of them protects you. 🧠
+Kirsten Meijer, a former marketing coordinator in Enschede, built an AI tool for small event planners and named it FlowPlan.
 
-❌ Domain availability is a narrow, purely technical check - it tells you nothing about trademark conflict risk
-❌ The current wave of AI-native product naming has produced a genuinely crowded namespace, with founders independently gravitating toward the same naming patterns
-❌ A name can have a perfectly available domain while carrying real trademark risk invisible until real money is already invested in it
-❌ A conflict discovered after months of marketing spend and customer familiarity is a genuinely costly, disruptive problem - not a quick pivot anymore
+MYTH: If the domain is available, the name is yours.
+FACT: Kirsten confirmed only that FlowPlan.com was available before committing to the name across her marketing, social presence and early customer communications.
 
-✅ Search the specific name alongside your product category in a trademark database search tool
-✅ Check whether any company in a closely related space already uses the same or a confusingly similar name
-✅ Do this check as early as possible - ideally during initial brainstorming, before real attachment or investment forms
+MYTH: Name conflicts show up early.
+FACT: Roughly six months after launch, she received a formal cease-and-desist letter from an established project management software company using a confusingly similar name in a closely adjacent software category. Their registered trademark predated her use.
 
-At **LaunchStudio**, we help founders think through this proportionate naming risk check as part of broader launch preparation, flagging when a name warrants formal legal review before significant investment. Backed by Manifera's experience helping founders avoid costly, avoidable mistakes early. 🛡️
+MYTH: There was no way to see it coming.
+FACT: A basic trademark database search before committing to the name would very likely have surfaced the conflict early.
 
-Her result: Kirsten worked with LaunchStudio to plan and execute a rebrand under a properly-checked new name - this time verified against both domain and trademark risk, minimizing further disruption. 🚀
+MYTH: A rebrand just means picking a new name.
+FACT: Kirsten worked with LaunchStudio to plan and execute a rebrand under a new name, checked properly this time against both domain availability and trademark risk, keeping further disruption to a minimum. But six months of marketing investment, customer familiarity and brand materials built around the original name were a real, avoidable cost. Naming risk assessment for rebrand: 3 business days, €700.
 
-👉 Named your product based on domain availability alone? That's not the same question as trademark safety: https://launchstudio.eu/en/blog/ai-product-names-trademark-risk-quick-check
+"I checked the domain, saw it was available, and just went with it. It never occurred to me that 'nobody else owns this exact domain' and 'nobody else has a legal claim to this name in my industry' were completely different questions, until a lawyer's letter arrived six months and a lot of marketing spend later." - Kirsten Meijer
+
+Have you checked your product name against trademark databases, not just domains?
+
+https://launchstudio.eu/en/blog/ai-product-names-trademark-risk-quick-check
 
 #Trademark #Branding #AINativeFounder #LaunchStudio #Manifera

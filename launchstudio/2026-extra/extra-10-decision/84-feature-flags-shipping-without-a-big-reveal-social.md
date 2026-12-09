@@ -1,21 +1,23 @@
-🚨 Lotte shipped three months of redesign work to all 90 accounts at once on a Monday morning. Within an hour, two things broke - for everyone, simultaneously. 😳
+Three months of work reached all 90 accounts in one second. Taking it back took ninety minutes.
 
-Releasing a big change to 100% of customers in one shot feels like the finish line. Here's why it's a trap: 🧠
+Lotte Vermeer runs Studiolijn, a client-project tool for design studios, built in Cursor. On a Monday morning, she deployed a redesigned project workspace to every account at once.
 
-❌ The new workspace loaded every project file at once - fine at eleven projects, 40 seconds for her four largest customers
-❌ A missed permissions check let studio members see budget figures meant only for owners - exposed on every account
-❌ With no flag to disable, both fixes required emergency deployments under pressure
-❌ Fixing the permissions issue took 90 minutes, during which every account's financial data stayed exposed
+Within an hour, two problems appeared.
 
-✅ Ship code switched off, then turn it on for yourself, a few volunteers, 10%, 50%, then everyone
-✅ Evaluate flags on the server - a flag that only hides a button leaves the endpoint reachable
-✅ Make percentage rollouts stable per account by hashing the account ID, not random per request
-✅ Decide your stop condition in advance: "if errors exceed twice baseline, switch it off"
+The new workspace loaded all project files at once instead of paginating. On her test account, with eleven projects, nobody would notice. For the four largest customers, it took 40 seconds.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the flag infrastructure that lets you disable a problem from your phone instead of deploying an emergency fix. 🚦
+And a permissions check had been missed on one panel. Studio members could now see budget figures previously restricted to owners.
 
-Her result: server-side flags with per-account stability rolled out founder-first, then volunteers, then 10%, then all - her next major change caught a similar bug in 11 minutes for 3 accounts instead of 90 minutes for everyone. 🚀
+There was no flag to switch it off. Both fixes needed emergency deployments. The permissions issue took 90 minutes to find and correct, and for all of that time, every account was exposed. Two customers noticed, and asked whether their financial data had been visible to freelancers on their team. It had.
 
-👉 Learn which flags actually earn their complexity: https://launchstudio.eu/en/blog/feature-flags-shipping-without-a-big-reveal
+Afterwards, Lotte added flag infrastructure: server-side evaluation, stable per account, with a database-backed switch. Significant changes now roll out to her first, then five volunteer studios, then 10%, then everyone, with a written stop condition at each step.
+
+The next major change, a rebuilt file browser, surfaced a similar performance problem at the 10% stage. It affected three accounts for eleven minutes, instead of ninety. Feature flag infrastructure and rollout process: 2 business days.
+
+"Three months of work reached everyone in one second, and it took ninety minutes to take back. The next one reached nine accounts, and I turned it off from my phone." - Lotte Vermeer
+
+If your next release goes wrong, can you switch it off without a deploy?
+
+https://launchstudio.eu/en/blog/feature-flags-shipping-without-a-big-reveal
 
 #SaaS #IndieHacker #DevOps #FeatureFlags #LaunchStudio #Manifera

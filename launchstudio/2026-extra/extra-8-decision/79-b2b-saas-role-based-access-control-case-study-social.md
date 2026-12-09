@@ -1,21 +1,29 @@
-🔑 The enterprise prospect asked three words that nearly killed the deal: "Who sees what?" Every user in her Lovable-built dashboard had identical access - every store, every report, every setting. For 40 retail locations, that was a dealbreaker. 😳
+A letter to the B2B founder whose first enterprise prospect is about to ask "Who sees what?"
 
-Authentication and authorization are not the same thing, and AI prototyping tools only ever build the first one. Here's what was missing - and how it got fixed without touching the frontend: 🧠
+Dear founder,
 
-❌ Authentication without authorization - a front door with a lock, but no rooms behind it
-❌ Every authenticated user saw the same unfiltered dataset across all 40 store locations
-❌ Store managers, regional directors, and corporate analysts all needed different visibility - none of it existed
-❌ Rebuilding access control inside the frontend would mean threading role checks through every dashboard component - a rewrite disguised as a feature
+Your login works. But when an enterprise buyer asks who sees what, they're asking about authorisation, and that's a different problem.
 
-✅ Three-tier RBAC (store_manager, regional_director, corporate_analyst) built as data in Supabase, not code
-✅ Authorization enforced at the RLS layer - a store manager's "all sales" query silently filters to their store only
-✅ A new admin panel matching the existing dashboard design, letting IT assign roles without touching Supabase
-✅ €2,400 (Launch Ready Package: RBAC + admin panel + RLS policies) - live in 8 business days, frontend untouched
+Sophie de Wit, a founder in Rotterdam, spent four months building InzichtPro with Lovable: an analytics dashboard for Dutch retail chains. Every user had the same access to every dashboard, report and setting. Fine for small pilots. A deal-breaker for Blokker Netherlands, which wanted it across 40 stores with distinct access for store managers, regional directors and corporate analysts.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, access control gets enforced where it belongs - the database layer - so it scales to new clients by inserting rows, not shipping deploys. 🔍
+AI prototyping tools build authentication readily. Authorisation depends on each business's own structure, and no prototyping session produces it unprompted. InzichtPro had a front door with a lock. It didn't have rooms.
 
-Sophie de Wit's InzichtPro landed the Blokker pilot across 40 stores, and the contract was signed on day 10. 🚀
+LaunchStudio implemented role-based access control without touching a line of her frontend:
+- a roles table defining store_manager, regional_director, corporate_analyst and admin as data, not code,
+- a user_roles table mapping each user to a role plus a scope (a store, a region, or nationwide),
+- RLS policies on sales, inventory, foot_traffic and reports, filtering every query by role and scope at the database,
+- a read-only ceiling for corporate analysts, however senior,
+- an admin panel in her existing dashboard design, so the client's IT can manage users and roles themselves.
 
-👉 Tell us about the access control your next enterprise client needs: https://launchstudio.eu/en/blog/b2b-saas-role-based-access-control-case-study
+Launch Ready Package: live in 8 business days, €2,400. Blokker signed a pilot for 40 stores. When two more chains signed the next month, onboarding them meant inserting rows, not writing code.
+
+"One enterprise prospect's question - 'who sees what?' - was worth more than all my small clients combined. LaunchStudio's answer was ready in 8 days. The contract was signed on day 10." - Sophie de Wit
+
+Build the rooms, not just the door,
+The LaunchStudio team
+
+P.S. If your biggest prospect asked "who sees what?" tomorrow, what would you answer?
+
+https://launchstudio.eu/en/blog/b2b-saas-role-based-access-control-case-study
 
 #LaunchStudio #Manifera #RBAC #B2BSaaS #EnterpriseSales #Supabase #VibeCoding

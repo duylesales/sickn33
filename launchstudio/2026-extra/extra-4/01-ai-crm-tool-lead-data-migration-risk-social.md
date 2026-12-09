@@ -1,20 +1,24 @@
-🚨 Daan Verhoeven imported 3,000 real leads into the CRM he'd built with Lovable - two days before a live client demo - and watched roughly 200 of them quietly disappear. Not deleted. Merged. The import script had decided "Jan de Vries, Amsterdam" and "J. de Vries, Amsterdam-Zuid" were the same person, and kept only one. 😳
+LeadGrip and the import that made its own decisions, step by step.
 
-Sample data never triggers this. Only a real, messy spreadsheet does. 🧠
+STEP 1: The build
+Daan Verhoeven built LeadGrip, a CRM for local sales teams, with Lovable in about ten days. Pipeline stages, notes and task reminders all worked. It looked demo-ready.
 
-❌ AI-generated import logic passes every test with clean sample rows, then meets a decade of real sales data full of legitimate near-duplicates
-❌ A simple name-and-email similarity check auto-merged distinct leads that just happened to look alike on paper
-❌ The merge was silent - no review queue, no confidence score, just an automatic overwrite
-❌ Nobody noticed until the client started cross-checking pipeline totals against their old spreadsheet
+STEP 2: The real data
+Before a live client walkthrough, Daan had to migrate his first real customer's lead list: roughly 3,000 rows exported from a decade-old Excel sheet, full of the inconsistent formatting real sales data always has.
 
-✅ Route every import through a staging table before it touches production data
-✅ Score every proposed match for confidence instead of a binary merge/no-merge decision
-✅ Add a rollback log so a bad batch import can be undone in one click, not reconstructed by hand
+STEP 3: The silent problem
+The import ran without errors. Then the client cross-checked pipeline totals against the old spreadsheet. Active leads were missing. Some notes were attached to the wrong company entirely. The AI-generated import script had used a simple name-and-email similarity check to auto-merge "duplicates", and it had merged distinct leads that only looked alike on paper.
 
-At **LaunchStudio**, we treat this as a checklist item on every AI-built CRM or SaaS tool - the same rigor Manifera's engineers bring to enterprise data migrations for clients like Vodafone. 🛡️
+STEP 4: The fix
+LaunchStudio rebuilt the import pipeline with a staging-and-review step. New records land in a holding table, get scored for match confidence, and anything above a set threshold goes to a manual merge queue instead of an automatic overwrite. A rollback log means a bad batch can be reversed without touching a backup file. A small approval UI lets Daan's team handle it without engineering help.
 
-His result: Daan re-ran the full 3,000-record migration two days later with zero silent merges, and the client demo went ahead with accurate pipeline numbers. 🚀
+STEP 5: The re-run
+Two days later, Daan re-ran the full 3,000-record migration with zero silent merges, and the client demo went ahead with accurate pipeline numbers. Import pipeline rebuild, staging table and merge-review UI: 5 business days, €950.
 
-👉 Migrating real data into an AI-built CRM soon? Get a fixed-scope check first: https://launchstudio.eu/en/blog/ai-crm-tool-lead-data-migration-risk
+"I had no idea the import was making decisions for me until the numbers stopped adding up. The scary part is how confident it looked while it was doing it." - Daan Verhoeven
+
+What is your import script deciding for you?
+
+https://launchstudio.eu/en/blog/ai-crm-tool-lead-data-migration-risk
 
 #AINativeFounder #LaunchStudio #Manifera #AICRM #DataMigration

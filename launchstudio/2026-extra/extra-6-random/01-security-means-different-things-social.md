@@ -1,20 +1,24 @@
-🚨 Mila Verstappen built "KlantWacht," a queue management SaaS, with Lovable - HTTPS everywhere, a proper login screen, hashed passwords. Every box she knew to check was checked. She launched to her first pilot customers with confidence. 😳
+KlantWacht: secure by every checkbox she knew, step by step.
 
-There's a whole category of "secure" that checklists like hers never mention. 🧠
+STEP 1: The homework
+Mila Verstappen, a founder in Arnhem, built KlantWacht with Lovable: a queue management SaaS for small service businesses. HTTPS everywhere. A proper login screen. Hashed passwords. By every definition she'd been taught, it was secure, and she launched to her first pilot customers with confidence.
 
-❌ HTTPS protects the pipe, not who's allowed to ask for what once a request lands on the server
-❌ Every customer account could pull another customer's live queue data just by changing an ID in the request
-❌ The frontend only *showed* your own queue - the backend handed over anyone's if asked directly
-❌ Nobody flagged it because nothing in the AI build process forces authorization checks into existence
+STEP 2: The unchecked part
+Nothing in the build process flagged what happened after login. Any customer account could query any other customer's queue data just by changing an ID in the request. The frontend only showed your own queue by default, but the backend would hand over anyone's if asked directly. Not a sophisticated attack. A missing "if" statement.
 
-✅ Add server-side authorization checks tying every request to the logged-in account's own records
-✅ Enforce ownership at the database level, not just by hiding buttons in the frontend
-✅ Audit the rest of the schema for the same missing pattern before it's found the hard way
+STEP 3: The discovery
+A pilot customer, poking around out of curiosity, spotted another business's live queue in a network request.
 
-At **LaunchStudio**, our Amsterdam-based engineers see this exact gap on almost every AI-generated codebase we review - backed by Manifera's 11+ years of production engineering experience. 🛡️
+STEP 4: The fix
+LaunchStudio added server-side authorisation checks on every data endpoint, tying each request to the authenticated account's own records at the database level instead of trusting the frontend to hide things. The rest of the schema was audited for the same missing pattern.
 
-Her result: KlantWacht now enforces ownership checks on every query, verified with automated tests that attempt the exact cross-account access that used to work. 🚀
+STEP 5: The proof
+KlantWacht now enforces ownership checks on every query, verified by automated tests that attempt exactly the cross-account access that used to work. Authorisation audit and fix across all endpoints: 4 business days, €950.
 
-👉 Not sure your AI-built app has this gap? Describe your project and we'll tell you plainly what's missing: https://launchstudio.eu/en/blog/security-means-different-things
+"I thought I'd done everything right because I'd checked the boxes I knew about. I didn't know there were boxes I hadn't heard of." - Mila Verstappen
+
+Which security boxes haven't you heard of yet?
+
+https://launchstudio.eu/en/blog/security-means-different-things
 
 #AINativeFounder #LaunchStudio #Manifera #AppSecurity #Authorization

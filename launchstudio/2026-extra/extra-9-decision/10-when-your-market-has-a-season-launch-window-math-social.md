@@ -1,21 +1,22 @@
-🚨 Lotte's entire market bought in a nine-week spring window. Miss it, and the next chance was ten months away - no partial credit for launching late. 😳
+Launch when ready vs launch by the date the market buys. FestiCrew, before and after.
 
-A normal SaaS delay is elastic. A seasonal one has two edges, and missing either is a bad year, not a week: 🧠
+Lotte Verhoeven, a former festival production coordinator in Utrecht, built FestiCrew with Bolt: a scheduling and payroll tool for festival crew staffing. Her whole market buys in a nine-week window between April and early June, when Dutch festival organisers finalise crew rosters. Miss it, and the next chance is ten months away.
 
-❌ Backward-math showed engineering had to start by mid-February, earlier than instinct said
-❌ A secondary admin dashboard was eating scope a stranger would never touch
-❌ Payment processing for crew payouts had never been tested against a real surge
-❌ "We'll fix it after" rarely happens once deadline pressure disappears
+BEFORE ➜ AFTER
 
-✅ Work backward from the date that won't move, subtracting buffer and holiday slowdown
-✅ Rank scope by remaining weeks, not budget - payments and auth under surge come first
-✅ Write the defer list down and share it, or it becomes a "maybe never" list
-✅ Treat the weeks after season close as a second engagement with its own deadline
+"Launch when ready" ➜ Backward math done in late January: engineering had to start by mid-February for an April 1st soft launch to three pilot festivals
+Crew payout payments never tested under load ➜ Payment processing surge-tested before the pilot festivals sent their rosters
+An admin reporting dashboard assumed to be in scope ➜ Explicitly moved to an after-season defer list
+A hard deadline with no buffer ➜ Launched April 1st, on schedule
+One festival forwarding the signup link to its full 600-person crew list in an afternoon ➜ A 40x traffic spike survived
+A product at risk of entering the market a year late ➜ All three pilot festivals renewing for the following year
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build hardening against a real calendar date. 📅
+The deferred dashboard shipped in the June post-season window, on its own timeline. LaunchStudio's Launch & Grow Package, payment surge handling and crew data isolation: live in 15 business days, €4,200, ahead of the April 1st window. Zero missed-window revenue, and a validated product going into year two.
 
-Her result: FestiCrew launched on schedule, survived a 40x traffic spike from one festival's crew list, and all three pilots renewed. 🚀
+"I used to think 'launch when ready' was good advice. For a business that only exists nine weeks a year, ready by the wrong date is the same as not ready at all." - Lotte Verhoeven
 
-👉 Describe your season's opening date and get the backward-math timeline in one business day: https://launchstudio.eu/en/blog/when-your-market-has-a-season-launch-window-math
+When does your market actually buy, and what date does that put on your launch?
+
+https://launchstudio.eu/en/blog/when-your-market-has-a-season-launch-window-math
 
 #SaaS #StartupGrowth #LaunchStudio #Manifera #ProductionReady #AICoding

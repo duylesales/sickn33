@@ -1,20 +1,19 @@
-🚨 Anne spent weeks getting every single string in KlusPlanner translated into natural, well-written Dutch. She was confident her localization was done. Then early users started dropping off at checkout - because there was no iDEAL option, just international card payment. 💳
+Anne Verstappen translated every word of her app into natural Dutch. Her Dutch customers still got stuck at checkout.
 
-Localization isn't the same claim as translation, even when the language is genuinely flawless. 🧠
+Anne, a founder in Utrecht, runs KlusPlanner, built with Cursor: an AI tool matching homeowners with small local trade contractors, aimed explicitly at the Dutch market. She put real care into the interface. Every element in well-written Dutch that felt genuinely Dutch, not just technically translated. She was confident the localisation was complete.
 
-❌ Interface translation done carefully while payment integration silently stayed on the international-card default
-❌ iDEAL dominates Dutch payments - without it wired in through a provider like Mollie, friction hits at the exact payment moment regardless of how polished everything else is
-❌ AI-generated Dutch customer text can default to an inconsistent or inappropriate je/jij vs. u register unless specifically checked
-❌ Dutch-specific regulatory framing - beyond generic EU-wide GDPR language - often goes unaddressed
+Then several early users mentioned frustration at checkout.
 
-✅ Add iDEAL through a provider like Mollie alongside existing payment options
-✅ Have genuinely fluent Dutch speakers review customer-facing text specifically for register, not just translation accuracy
-✅ Verify Dutch-specific regulatory framing as its own separate check, not assumed to be covered by generic GDPR compliance
+KlusPlanner's payment integration offered only international card payment. No iDEAL. Anne had never noticed, because she'd used a card herself for testing and had never checked which payment method her target Dutch homeowners would expect and prefer.
 
-At **LaunchStudio**, we specifically verify Dutch-market localization completeness - iDEAL integration, formality register, regulatory framing - as standard for founders targeting this market. Backed by Manifera's Amsterdam headquarters and direct familiarity with real Dutch market expectations. 🛡️
+The problem had nothing to do with the language around the payment. It was the payment method itself.
 
-Her result: iDEAL support implemented through Mollie alongside KlusPlanner's existing options - the actual payment friction gone, not just the language around it. 🚀
+LaunchStudio implemented iDEAL support through Mollie alongside KlusPlanner's existing payment options. iDEAL payment integration: 4 business days, €950.
 
-👉 Building for Dutch customers? Get your product checked against what they actually expect, not just translated text: https://launchstudio.eu/en/blog/ai-product-localization-dutch-market-more-than-translation
+"I'd put real care into making sure every piece of text felt genuinely Dutch, not just technically translated. It never occurred to me that the actual payment method - not the language around it - was the specific thing my actual Dutch customers were frustrated about at checkout." - Anne Verstappen
+
+Does your checkout offer the payment method your customers actually expect?
+
+https://launchstudio.eu/en/blog/ai-product-localization-dutch-market-more-than-translation
 
 #AINativeFounder #LaunchStudio #Manifera #DutchMarket #iDEAL

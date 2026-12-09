@@ -1,20 +1,21 @@
-🔍 Milo Post built VeiligPunt, a safety incident reporting tool, using Bolt - and specifically chose a vendor marketing "AI-powered security" because he figured it would catch more than he could on his own. The landing page promised automated vulnerability detection and intelligent code review. 🤨
+Milo Post paid for "AI-powered security". He got a very well-marketed linter.
 
-An adjective on a landing page shouldn't decide who protects your codebase. 🧠
+Milo, a founder in Purmerend, built VeiligPunt with Bolt: a safety incident reporting tool. Because it handled sensitive incident reports, he went looking for a vendor that marketed AI-powered security, reasoning that a tool built around AI-driven analysis would catch more than he could alone. The landing page was confident: automated vulnerability detection, intelligent code review, continuous security monitoring.
 
-❌ The tool caught unused variables, inconsistent naming, and style violations - standard linter output with an LLM-written summary bolted on
-❌ Zero evidence it was reasoning about authentication flows, data exposure, or authorization logic at all
-❌ The incident report submission endpoint had no rate limiting - never flagged
-❌ Report attachments were stored with predictable, guessable URLs - never flagged either
+Then he integrated it and looked closely at what it flagged.
 
-✅ Ask what specific class of vulnerability a tool catches that a standard linter wouldn't
-✅ Ask for a real example finding, not a dashboard screenshot with green checkmarks
-✅ Get an actual production-readiness review before trusting sensitive data to a marketing claim
+Unused variables. Inconsistent naming. A handful of style violations. The output of a fairly standard code linter, with no sign it reasoned about authentication flows, data exposure or authorisation logic. The "AI" seemed limited to an LLM-written summary sentence on top of conventional lint output. Nothing it flagged mattered for a tool holding incident reports tied to real people.
 
-At **LaunchStudio**, Manifera's 120+ engineers spend real time distinguishing tools with genuine analysis capability from tools with genuine marketing budgets. 🛡️
+So Milo brought VeiligPunt to LaunchStudio for a real production-readiness review. Engineers found two gaps the "AI-powered" tool never flagged, because a linter isn't built to see them:
+- no rate limiting on the incident report submission endpoint,
+- report attachments stored at predictable, guessable URLs.
 
-Milo's result: he replaced the linter-dressed-as-security-tool with a real review process and closed both gaps before VeiligPunt's public launch. 🚀
+Security review, rate limiting fix and attachment access control: 6 business days, €950. Both gaps were closed before VeiligPunt's public launch, and Milo replaced the linter with a genuine review process.
 
-👉 Not sure if your "AI-powered" security tool is actually doing the job: https://launchstudio.eu/en/blog/skeptics-guide-ai-powered-marketing-claims
+"I paid for 'AI-powered security' and got a very well-marketed linter. What I actually needed was someone who could read what my app does and tell me where it breaks." - Milo Post
+
+What does your "AI-powered" security tool actually check?
+
+https://launchstudio.eu/en/blog/skeptics-guide-ai-powered-marketing-claims
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurity #DevTools

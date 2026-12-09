@@ -1,21 +1,19 @@
-🚨 A competitor's engineer found his auth gap out of casual curiosity - and told him instead of exploiting it. That was luck, not a plan. "Ship fast, fix what breaks" had quietly been applied to the wrong category. ⚖️
+Picture an engineer at a competing company, idly poking at a tool his team might use.
 
-"Ship fast" and "test thoroughly first" aren't actually in conflict - they apply to two different categories of risk. 🧠
+He's evaluating FeedbackFlow, an AI tool that aggregates and summarises customer feedback from multiple channels for small SaaS companies. Out of casual technical curiosity, not malice, he notices something: authentication only lives in the frontend. He tells the founder directly instead of exploiting it.
 
-❌ Applying "ship fast" uniformly to EVERYTHING, including security, is a common founder mistake
-❌ A disliked feature is fully reversible - remove it, users move on, no lasting damage
-❌ A security incident or duplicated payment is NOT reversible the same way - trust doesn't reset
-❌ "I'll fix it if it becomes a problem" assumes you'll find out before something bad happens
+The founder is Bart Hoekstra, a former product manager in Leiden, who built FeedbackFlow with Bolt. From his product management career he'd fully internalised "ship fast, fix what breaks", and he applied it to everything.
 
-✅ The real line: reversible vs. irreversible consequence, not "features vs. infrastructure"
-✅ Ship features fast, iterate on real feedback - that instinct is genuinely correct for product risk
-✅ Secrets, auth, data integrity, payment correctness need deliberate pre-launch verification
-✅ Ask before shipping: can I just fix this, or has something already happened that can't be undone?
+For features, it worked genuinely well. Rapid iteration on the summarisation interface, driven by real early-user feedback, gave him a better product faster than heavy upfront planning likely would have.
 
-At **LaunchStudio**, we help founders draw this exact line for their specific product. Backed by Manifera's engineering judgment across 160+ delivered projects spanning both categories. 🛡️
+For authentication and data handling, the same philosophy meant launching with the frontend-only gap and planning to "fix it if it became a problem". It became one. This time the person who found it was well-intentioned. It easily could have gone differently.
 
-His result: closed the gap, re-sorted his roadmap by the right distinction - no longer relying on luck. 🚀
+Bart brought FeedbackFlow to LaunchStudio right after the warning. The authentication gap was closed, and he re-sorted his remaining roadmap: "ship fast" for what's reversible, deliberate verification for what isn't. Launch Ready Package, priority authentication scope: live in 7 business days, €1,600.
 
-👉 Get help drawing the line for your specific product: https://launchstudio.eu/en/blog/testing-in-production-vs-before-founders-dilemma
+"'Ship fast and fix what breaks' had genuinely worked great for every feature decision I'd made. I just never separated that from the stuff where 'breaking' means someone's data was exposed the whole time it was live, not just a UI element that looked wrong for a week. Getting warned instead of actually being exploited was luck, not a plan." - Bart Hoekstra
+
+Which parts of your app are reversible, and which aren't?
+
+https://launchstudio.eu/en/blog/testing-in-production-vs-before-founders-dilemma
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

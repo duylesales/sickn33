@@ -1,21 +1,26 @@
-🚨 Four weeks into her launch timeline, her Stripe account got flagged and frozen. She didn't even know PSD2 existed - she just knew every payment over €30 was about to get declined. 😳
+Taking group or recurring payments in Europe? Tick what your integration handles:
 
-The prototype worked. The demo was polished. Users had signed up. None of that mattered once the payment processor said "not until this is compliant." Here's what was actually missing: 🧠
+☐ The SCA / 3D Secure challenge when a bank requires it
+☐ Off-session recurring charges with the payment method attached and flagged correctly
+☐ Re-authentication when a bank demands active verification for a recurring charge
+☐ Identity verification for connected accounts receiving payouts
+☐ A specific error for the user, not a silent failure, when authentication fails
 
-❌ Her Cursor-built integration treated every payment as a single-step charge - no handling for the 3D Secure challenge banks require under PSD2
-❌ Off-session recurring splits lacked the `payment_method` attachment and `off_session: true` flag required to legally process in Europe
-❌ Connect onboarding for collective members skipped the identity verification EU anti-money-laundering rules require
-❌ 30–60% of European card payments trigger an SCA challenge - enough to silently kill nearly half her transactions
+How many did you tick? Lotte van der Berg's integration handled none of them, until Stripe flagged her account within 48 hours of going live.
 
-✅ Manifera replaced the single-step charge with Stripe's Payment Intents API, handling the `requires_action` 3D Secure flow end to end
-✅ Added GDPR-compliant off-session consent and a re-authentication email flow for recurring charges banks flag
-✅ Added identity verification to Connect onboarding via Stripe's hosted flow - no sensitive documents stored on her own infrastructure
-✅ €3,200 (Launch & Grow Package) - compliance work done in 12 business days, frontend completely untouched
+Lotte, a freelance bookkeeper in Rotterdam, built SplitWise Pro with Cursor: an expense-splitting tool for Dutch freelancer collectives, using Stripe Connect. In test mode everything worked. In live mode, her integration treated every payment as a single-step charge, so any payment triggering an SCA challenge failed silently. Off-session splits couldn't legally process in Europe, and Connect onboarding skipped the identity verification EU anti-money-laundering rules require. Four weeks into her launch timeline, live transactions were paused.
 
-**LaunchStudio** handles payment compliance the way Manifera handles enterprise security - scoped, documented, delivered without a rebuild. 11+ years behind every fix. 🔍
+LaunchStudio:
+✔ Replaced the single-step charge with Stripe's Payment Intents API, handling requires_action end to end
+✔ Attached payment methods with explicit, GDPR-compliant future-use consent, flagged off-session payments, and added a re-authentication email flow
+✔ Added identity verification via Stripe's hosted onboarding, so no sensitive documents sit on her own infrastructure
 
-Her result: Stripe unflagged the account, and in the first month SplitWise Pro processed €14,200 across 43 groups at a 97% success rate - 126 SCA authentications, zero user-facing errors. 🚀
+Launch & Grow Package: live in 12 business days, €3,200, frontend untouched. In the first month after reactivation: €14,200 across 43 groups, a 97% success rate, and 126 3D Secure authentications without a single user-facing error.
 
-👉 Get your payment compliance gaps scoped before your processor finds them: https://launchstudio.eu/en/blog/fintech-mvp-passes-psd2-compliance-case-study
+"I didn't know PSD2 existed until my Stripe account was frozen. I definitely didn't know I could fix it without rebuilding my entire payment system. Twelve days from 'we can't process payments' to 'we're processing payments' - with the same frontend I built in Cursor." - Lotte van der Berg
+
+How many of the five does your payment flow handle?
+
+https://launchstudio.eu/en/blog/fintech-mvp-passes-psd2-compliance-case-study
 
 #LaunchStudio #Manifera #PSD2 #FintechCompliance #StripePayments #VibeCoding #SCA

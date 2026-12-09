@@ -1,21 +1,26 @@
-🚨 The client's Lovable link lands at 4:50pm Thursday: "can you have a number by Monday?" Forty minutes into the demo, Sanne found the signup flow doesn't verify email, and the dashboard data is hardcoded in three of five places. 😳
+CASE FILE: The quote that nearly went out wrong
 
-The demo shows you the 20% of the build that's actually finished: 🔍
+SUBJECT: A client's Bolt-built subscription box platform, being quoted by Sanne Bakker, who runs a small digital studio in Groningen.
 
-❌ Quoting off a five-minute click-through instead of a structured technical pass
-❌ Server-side permission checks invisible behind a UI that just hides the admin panel
-❌ Hardcoded seed data that looks dynamic but never actually updates
-❌ A "fixed-price" quote that stops being fixed the moment the other 80% surfaces mid-build
+INITIAL QUOTE: €1,800, based on a fifteen-minute demo walkthrough that looked essentially finished.
 
-✅ Test authentication with two real accounts, not a trust-fall on the signup screen
-✅ Check payment readiness - a real Stripe integration versus a checkout mockup
-✅ Treat inconsistent patterns across similar features as a multiplier, not a line item
-✅ Document findings in plain language so the quote explains itself later
+DECISION: Before sending it, Sanne passed the link to LaunchStudio for a scoping pass, mostly to double-check her own instinct.
 
-At **LaunchStudio**, backed by Manifera's 11+ years turning AI prototypes into production systems, we run exactly this scoping pass before every fixed-price quote goes out. 🧩
+EVIDENCE:
+- The subscription billing in the demo was a UI mockup, with no real Stripe integration behind it.
+- The admin dashboard's data-export feature, which the client had specifically called important for launch, had no server-side permission check at all.
+- Any logged-in user could hit the export endpoint directly and pull every customer's data.
 
-Her result: Sanne requoted at €4,200 instead of €1,800, explained the specific security gap plainly, and her client approved the revised number without pushback. 🚀
+REVISED QUOTE: €4,200.
 
-👉 Send us the prototype link before you quote your client: https://launchstudio.eu/en/blog/scoping-a-clients-ai-prototype-before-you-quote-it
+HOW IT WAS HANDLED: Sanne explained the specific gaps to her client in plain terms, rather than absorbing the difference or walking away from the deal.
+
+VERDICT: The client, relieved to understand what was actually being fixed, approved the revised number without pushback. A security gap that serious was self-evidently worth fixing properly.
+
+STATEMENT: "If I'd quoted off the demo, I'd have eaten €2,400 in unplanned work or told my client mid-project that the price was going up. Neither of those conversations is one I want to have." - Sanne Bakker
+
+Are you quoting your clients' prototypes off the demo?
+
+https://launchstudio.eu/en/blog/scoping-a-clients-ai-prototype-before-you-quote-it
 
 #AgencyLife #WhiteLabel #AICoding #ClientProposals #LaunchStudio #Manifera

@@ -15,7 +15,7 @@ target_persona: "Software Architect / Lead Developer"
   "description": "A practical guide to real-time features in web applications: use cases, polling, long polling, server-sent events, WebSockets and WebTransport compared, choosing a transport, frameworks such as Socket.IO and SignalR, scaling connections across servers with pub/sub, load balancers and proxies, authentication and authorisation, message design and ordering, reconnection and missed messages, backpressure, mobile and battery considerations, security, observability, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-19",
+  "datePublished": "2027-03-12",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/realtime-websockets-sse"},
   "about": [{"@type": "Thing", "name": "WebSocket"}, {"@type": "Thing", "name": "Server-sent events"}],

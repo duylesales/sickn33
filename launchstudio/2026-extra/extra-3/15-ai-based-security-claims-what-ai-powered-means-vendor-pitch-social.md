@@ -1,20 +1,21 @@
-🚨 A security vendor pitched Job "AI-powered threat detection" for VoorraadWacht's infrastructure, full of confident language and zero technical detail. When Job pushed for specifics, the vendor couldn't describe what their AI actually detected. 🕵️
+An "AI-powered" security pitch, before and after the hard questions.
 
-A vendor's pitch deck is subject to the exact same gap between marketing language and real mechanism that founders are told to check in their own product. 🧠
+Job Willemsen, a founder in Delft, runs VoorraadWacht, an AI inventory monitoring tool for small warehouses. A third-party vendor pitched him "AI-powered threat detection" for VoorraadWacht's production infrastructure: confident marketing language, no specific technical detail. Before signing, Job brought the pitch to LaunchStudio for a second opinion.
 
-❌ "AI-based security" covers both genuinely valuable anomaly detection and a basic rule engine with AI-branded language slapped on top
-❌ Vendors pressed for concrete detail sometimes can't describe what their AI component actually detects beyond generic phrasing
-❌ Detection turns out, on closer inspection, to be a standard rule-based system - nothing meaningfully different from a traditional approach
-❌ That "AI premium" gets charged anyway, at a real cost markup over comparable, honestly-labeled alternatives
+BEFORE ➜ AFTER
 
-✅ Ask specifically: what does the AI detect that a rule-based approach wouldn't, how was it trained, what's the actual false-positive rate
-✅ Request a technical reference or case study - reluctance to provide one is informative on its own
-✅ Don't pay more for AI branding alone; cost should track actual capability and fit for your specific risk profile
+"AI-powered threat detection" ➜ Pointed, specific questions about what the AI component actually detects
+Confident language ➜ No concrete description beyond generic terms
+An impressive-sounding product ➜ A standard rule-based detection system with AI-branded marketing on top
+A meaningful price premium over honestly labelled alternatives ➜ A different, more transparent vendor, at a lower cost
+Paying an "AI premium" ➜ Not paying for a capability that wasn't meaningfully different from a traditional approach
 
-At **LaunchStudio**, we help founders translate vendor marketing language into concrete, checkable questions before contracts get signed. 🛡️
+Vendor evaluation consultation: 1 business day, €400.
 
-Job's result: he walked away from the AI premium and chose a more transparent vendor at a lower cost for comparable protection. 🚀
+"The pitch sounded genuinely impressive, full of AI language that matched exactly what I'd expect a good security tool to say about itself. It took someone asking the vendor pointed, specific questions to reveal there wasn't much AI actually happening underneath the pitch." - Job Willemsen
 
-👉 Get help evaluating a security vendor's AI claims before you sign: https://launchstudio.eu/en/blog/ai-based-security-claims-what-ai-powered-means-vendor-pitch
+What would your vendor say if you asked exactly what their AI does?
+
+https://launchstudio.eu/en/blog/ai-based-security-claims-what-ai-powered-means-vendor-pitch
 
 #AINativeFounder #LaunchStudio #Manifera #VendorDueDiligence #SecurityTools

@@ -1,20 +1,24 @@
-🚨 Sofia Bianchi asked her AI tool to fix a wrong currency symbol on "SpesaChiara," her expense-report tool for accounting teams. The symbol got fixed - and the same request quietly regenerated the surrounding component, breaking a category-filtering feature that had worked fine for two weeks. 😳
+She asked the AI to fix a currency symbol. Here's what else changed. SpesaChiara, before and after.
 
-"Fixed" and "changed only what needed to change" are two different claims - and AI tools only promise the first one. 🧠
+Sofia Bianchi, based in Turin, built SpesaChiara with Lovable over several weeks: expense-report automation for small accounting teams. Late in development, expense totals sometimes showed the wrong currency symbol, so she asked her AI tool to fix it.
 
-❌ A one-line currency fix triggered a broader regeneration of adjacent code
-❌ Category filtering silently broke, with no error and no warning
-❌ Sofia didn't notice until a beta user reported categories had "disappeared"
-❌ Tracing it back to the currency prompt took her most of a weekend
+BEFORE ➜ AFTER
 
-✅ Review the actual diff after every fix, not just whether the symptom is gone
-✅ Keep version checkpoints before every fix request so a bad rewrite is a rollback, not a mystery
-✅ Run a structured pre-launch audit comparing real behavior against original intent
+Wrong currency symbol on some totals ➜ Currency display corrected by the fix request
+A summary component that worked ➜ The same request regenerated it and quietly changed how expense categories were grouped
+A filtering feature that had worked correctly for two weeks ➜ Broken, with categories "disappearing" from a beta user's monthly view
+Most of a weekend tracing it back ➜ LaunchStudio reviewing the full commit history in a pre-launch audit and finding the unintended regression
+Broken filtering ➜ Correct filtering logic restored
+No safety net for future AI fixes ➜ A lightweight version-checkpoint habit, so every fix can be diffed and rolled back
 
-At **LaunchStudio**, catching exactly this kind of quiet regression is part of our standard pre-launch review - 11+ years of Manifera's engineering discipline applied to AI-generated commit history. 🛡️
+Nothing about the currency prompt suggested it would touch category filtering at all. That's exactly why it was so hard to find.
 
-Her result: filtering logic restored, and a checkpoint habit that makes future fixes safe to trust and easy to verify. 🚀
+5 business days. €1,150.
 
-👉 Last asked your AI tool to "just fix" something? Check what else it touched: https://launchstudio.eu/en/blog/is-there-really-an-ai-that-fixes-code
+"I asked it to fix a currency symbol. I didn't know that same request had quietly broken a feature I'd already tested and moved on from. I only found the connection because LaunchStudio actually looked at the history, not just the current bug." - Sofia Bianchi
+
+After your last AI fix, did you check what else changed?
+
+https://launchstudio.eu/en/blog/is-there-really-an-ai-that-fixes-code
 
 #AINativeFounder #LaunchStudio #Manifera #CodeReview #AIRegressions

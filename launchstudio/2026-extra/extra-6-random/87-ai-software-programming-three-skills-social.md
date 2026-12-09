@@ -1,20 +1,22 @@
-🏗️ Milan Noordwijk built "KustBeheer," a coastal-property maintenance tool, using Cursor. He was genuinely skilled at prompting and careful about reviewing every diff before merging. By any reasonable measure, he was good at AI software programming. Then a second customer wanted a second property manager. 😅
+Great at prompting and code review, missing the third skill. KustBeheer, before and after.
 
-Being strong at two skills says nothing about the third.
+Milan Noordwijk, a founder in Noordwijk, built KustBeheer with Cursor: a coastal-property maintenance tool. He was genuinely skilled at prompting, getting clean, working output on the first try, and he reviewed every diff carefully, catching several real bugs along the way. By any reasonable measure, he was good at AI software programming. What he hadn't treated as its own skill was data architecture.
 
-❌ The data model assumed exactly one property manager per account, baked in from the first schema decision
-❌ No AI session ever flagged the assumption, because nothing about it looked wrong in the demo
-❌ Adding a second manager wasn't a feature - it touched nearly every table in the schema
-❌ Prompting well and reviewing diffs carefully never built architecture skill on their own
+BEFORE ➜ AFTER
 
-✅ Redesign the data model around a proper many-to-many relationship between managers and properties
-✅ Migrate existing single-manager data into the new structure with zero downtime
-✅ Confirm the existing customer sees no change in behavior
+A data model built around one manager overseeing all properties, matching the first customer ➜ A proper many-to-many relationship between managers and properties
+No AI session ever flagged the one-manager assumption ➜ The assumption redesigned out of the schema by LaunchStudio engineers
+Every table, permission check and report assuming a single manager ➜ Existing single-manager data migrated into the new structure without downtime
+A second customer wanting a second property manager, with no way to add one ➜ Multiple managers per account supported
+"Adding a manager" that actually meant restructuring nearly every table ➜ The second customer onboarded the same week the fix shipped
+Risk of breaking the first customer ➜ Confirmed: the existing customer saw no change in behaviour
 
-At **LaunchStudio**, our engineers, working from Ho Chi Minh City, routinely step in exactly where prompting and diff-review skills are strong but the data model needs a second, experienced set of eyes - backed by Manifera's 160+ delivered projects. 🧠
+Milan brought the problem to LaunchStudio instead of attempting it solo, since it was clearly outside the skill he'd built up. Data model redesign and migration: 5 business days, €1,800.
 
-Milan's result: KustBeheer now supports multiple property managers per account, and the second customer was onboarded the same week the fix shipped. 🚀
+"I thought being good at prompting and code review meant I had this covered. I didn't know architecture was a separate muscle I hadn't built at all." - Milan Noordwijk
 
-👉 Wondering which of the three skills your product might be missing? Talk to an engineer who understands AI-generated code: https://launchstudio.eu/en/blog/ai-software-programming-three-skills
+What assumption about your first customer is baked into your data model?
+
+https://launchstudio.eu/en/blog/ai-software-programming-three-skills
 
 #AINativeFounder #LaunchStudio #Manifera #DataArchitecture #AICoding

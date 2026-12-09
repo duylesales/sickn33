@@ -1,20 +1,25 @@
-🚨 A team manager built his matchday roster, unaware a player was serving a one-game ban. The app clearly showed a red "suspended" badge on that player's profile - but the roster-builder screen never checked it. He played the full match. The opposing club filed a protest and the league overturned a result the team had won on the pitch. 😳
+Myths about sports league apps, from a forfeit nobody saw coming.
 
-A badge is a display feature. Blocking the action is a business-logic feature. Shipping one without the other is easy to miss - because the demo never builds a roster with an ineligible player. 🧠
+Kaylee Smit, a founder in Breda, built CompetitieBeheer with Cursor: an amateur sports league management app handling fixture scheduling, standings and player registration, with a clear suspension badge on player profiles.
 
-❌ Cursor generated a suspension badge on the profile page, but the roster-builder pulled from the full player list without cross-referencing it
-❌ Eligibility isn't one rule - suspensions, transfer windows, and age-group limits all interact, and none of them were enforced at submission
-❌ The gap is invisible until a real season with real disciplinary history tests it - which is exactly what happened
-❌ Once a suspended player is confirmed to have played, most leagues apply an automatic forfeit, no matter what happened on the pitch
+MYTH: If the suspension shows on the profile, the system is protecting you.
+FACT: The roster builder pulled from the full club player list without checking active suspensions at all. The badge only displayed information.
 
-✅ A live eligibility check at the moment of roster submission, not just at profile display time
-✅ Validation against suspension dates, transfer status, and age-group rules for the specific competition and matchday
-✅ Block the submission outright with a specific reason, so the manager isn't left guessing
+MYTH: A human will always catch it.
+FACT: A team manager, unaware a player was serving a one-game ban, added him to the matchday squad. He played the full match.
 
-At **LaunchStudio**, we review the actual data flow between your database and your user-facing actions - not just the interface - specifically to catch "display is right, enforcement isn't" gaps like this. Backed by Manifera's 120+ engineers across 160+ delivered projects. 🛡️
+MYTH: A won match stays won.
+FACT: The opposing club knew about the suspension from an earlier disciplinary notice and filed a formal protest. The league committee applied an automatic forfeit, overturning a result won on the pitch.
 
-Kaylee's result: CompetitieBeheer now blocks ineligible players at the point of roster submission across every pilot league, and no club has faced a forfeit due to eligibility oversight since the fix shipped. 🚀
+MYTH: Eligibility rules are too varied to enforce in software.
+FACT: LaunchStudio rebuilt roster submission to run a live eligibility check against suspension dates, transfer status and age-group rules the moment a player is added, blocking submission with a specific reason if any rule fails. Roster eligibility validation logic: 3 business days, €480.
 
-👉 Building league or roster software? Talk to an engineer who understands AI-generated code before your league finds the gap for you: https://launchstudio.eu/en/blog/sports-league-ai-app-roster-eligibility-bug
+Since the fix, no club using the updated system has faced a forfeit over an eligibility oversight.
+
+"The badge was right there on the screen. Everyone assumed that meant the system was protecting us. It wasn't - it was just showing us information and trusting a human to act on it correctly every single time, which of course eventually didn't happen." - Kaylee Smit
+
+Which warnings in your app only display information instead of enforcing a rule?
+
+https://launchstudio.eu/en/blog/sports-league-ai-app-roster-eligibility-bug
 
 #AINativeFounder #LaunchStudio #Manifera #SportsTech #BuiltWithCursor

@@ -1,20 +1,33 @@
-🔢 Ruben Achterberg's fleet inspection app RouteCheck, built with Lovable in Gouda, calculated per-vehicle fees using an AI-generated tiered pricing structure. It ran without errors, returned plausible numbers, and passed his own casual testing. It took weeks - and one sharp-eyed customer comparing their invoice to their own usage log - before anyone noticed something was off. 📊
+RouteCheck's quiet rounding error, in numbers.
 
-A plausible-looking wrong number is far more dangerous than an obvious crash, because nothing about it looks broken. 🧠
+One pricing engine
+Ruben Achterberg, a founder in Gouda, built RouteCheck with Lovable: a fleet inspection app that calculates per-vehicle inspection fees on a tiered pricing structure. The AI-generated calculation ran without errors, returned plausible numbers, and passed his own casual testing on a handful of accounts.
 
-❌ A small rounding flaw at one tier boundary quietly overcharged a subset of customers, week after week
-❌ Nothing in the interface suggested anything was wrong
-❌ Ruben's own testing never happened to land on an account that hit the broken boundary
-❌ "It ran and gave a number" got mistaken for "it gave the right number"
+One tier boundary
+Where a small rounding flaw lived.
 
-✅ Read business logic line by line instead of trusting that it compiled and ran
-✅ Trace calculations by hand against real scenarios before shipping anything touching money
-✅ Audit the entire pricing engine for similar boundary conditions, not just the one reported case
+A subset of customers
+Those whose usage landed exactly on certain thresholds. They were quietly overcharged by a modest but real amount.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers based out of Ho Chi Minh City, we treat business logic and security boundaries as the two buckets that always get full scrutiny. 🛡️
+Week after week
+For several weeks, with nothing in the interface suggesting anything was wrong.
 
-His result: RouteCheck's pricing engine was corrected across all tier boundaries, affected customers were refunded, and no further billing discrepancies were reported the following quarter. 🚀
+One sharp-eyed customer
+Who compared their invoice against their own usage log and spotted the discrepancy.
 
-👉 Not sure which of your features fall in the risky buckets? Calculate what a review would cost: https://launchstudio.eu/en/blog/how-much-ai-output-should-you-trust
+Every tier boundary
+LaunchStudio corrected the rounding logic, then audited the whole pricing engine for similar boundary conditions instead of patching just the reported case.
+
+Every affected customer
+Identified and refunded the difference.
+
+6 business days, €1,150
+Pricing logic audit, correction and affected-customer reconciliation. No further billing discrepancies were reported the following quarter.
+
+"It ran, it gave me a number, and the number looked right. That was exactly the problem - I never actually checked if it was right." - Ruben Achterberg
+
+Have you verified your pricing logic at every tier boundary, or just checked that it runs?
+
+https://launchstudio.eu/en/blog/how-much-ai-output-should-you-trust
 
 #AINativeFounder #LaunchStudio #Manifera #AICodeReview #TechnicalFounders

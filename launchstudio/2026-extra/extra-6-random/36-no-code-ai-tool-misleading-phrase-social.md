@@ -1,20 +1,30 @@
-🔌 Teun Molenaar, a founder in Huizen, built OfferteSnel - a quoting tool - using v0. He'd chosen v0 specifically because it was marketed as a no-code AI tool, and had genuinely assumed "no code" also meant "no ongoing maintenance." 😳
+OfferteSnel and the API that changed shape overnight, in numbers.
 
-Then a downstream API changed shape overnight, months after launch. 🧠
+One "no-code AI tool"
+Teun Molenaar, a founder in Huizen, built OfferteSnel with v0, paired with a connected backend for pricing data. The phrase "no code" led him to assume, reasonably, that it also meant no ongoing maintenance.
 
-❌ Assumed "no code to write" meant "no code to maintain" - never seen a single line of the underlying implementation
-❌ A downstream pricing API changed its response format without warning
-❌ The quoting feature stopped producing accurate numbers, then stopped working entirely, with a generic error and no useful detail
-❌ Teun had no idea where to even begin - no error log he knew how to read, no one to ask
+Zero lines
+Of the underlying implementation he had ever written or seen.
 
-✅ Traced the failure to the specific schema mismatch
-✅ Updated the integration to handle the new API response format
-✅ Added basic error handling so a future change fails gracefully, not silently
+Several months
+After launch, a downstream API OfferteSnel relied on for real-time pricing changed its response format without warning.
 
-At **LaunchStudio**, our engineering center in Ho Chi Minh City handles exactly this kind of diagnostic work regularly for founders whose apps depended on something that quietly changed underneath them. 🛡️
+Two stages of failure
+First the quoting feature produced inaccurate numbers. Then it stopped working entirely, with a generic error and no useful detail.
 
-His result: the quoting feature was restored, and OfferteSnel now fails gracefully with a clear message instead of silently, if the same dependency shifts again. 🚀
+Zero places to start
+He'd never seen the code making the API call, didn't know what a "response format" meant in his own app, and had nobody who could read what v0 generated.
 
-👉 Assumed "no code" meant "nothing to maintain": https://launchstudio.eu/en/blog/no-code-ai-tool-misleading-phrase
+Three fixes
+LaunchStudio traced the failure to the specific schema mismatch, updated the integration to handle the new response format, and added error handling so a future change can't silently take the whole quoting feature down.
+
+5 business days, €750
+Dependency diagnosis, API integration fix and error handling. OfferteSnel now fails gracefully with a clear message if the dependency shifts again.
+
+"I thought no code meant nothing to maintain. What it actually meant was that I didn't know what to maintain, until something forced me to find out." - Teun Molenaar
+
+Which external APIs does your app depend on, and what happens when they change?
+
+https://launchstudio.eu/en/blog/no-code-ai-tool-misleading-phrase
 
 #AINativeFounder #LaunchStudio #Manifera #NoCodeMaintenance #ProductionReady

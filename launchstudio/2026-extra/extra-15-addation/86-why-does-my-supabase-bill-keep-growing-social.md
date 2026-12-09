@@ -1,31 +1,28 @@
-🧾 ITEMISED: what one Supabase bill was really paying for
+How a Supabase bill outgrew the business, and how it came back down.
 
-Gijs Kramer built Evenementenhub with Bolt and Supabase: event organisers sell tickets, publish programmes and share photos with attendees. Revenue grew steadily. The Supabase bill grew faster, until it was one of the company's biggest costs. Gijs had upgraded compute twice when pages got slow, and was thinking about switching providers.
+PHASE ONE: Growth, and a bigger bill
+Gijs Kramer built Evenementenhub with Bolt and Supabase: event organisers sell tickets, publish programmes and share photos with attendees. Revenue grew steadily. The Supabase bill grew faster, until it was one of the company's largest costs.
 
-The review read the bill line by line.
+PHASE TWO: The wrong fix
+When pages got slow, Gijs upgraded compute. Twice. He started thinking about moving to another provider.
 
-LINE 1: Two old prototypes, still on paid compute
-LINE 2: A demo project for one large customer, still running
-LINE 3: A staging project, one of four with paid compute, plus point-in-time recovery switched on in one of them
-LINE 4: Egress, mostly event photos served at full size
-LINE 5: A request log table, written on every page view, grown to tens of gigabytes
-LINE 6: A realtime subscription on the programme page that reconnected on every navigation
-LINE 7: Thousands of retried function calls a day, from a ticketing webhook that kept failing
-LINE 8: Hundreds of fake accounts a week, created by bots through the open sign-up form
-LINE 9: Two compute upgrades, bought to hide slow queries
+PHASE THREE: The review
+Only part of the bill came from production. The organisation also held two old prototypes, a staging project and a demo built for a large customer, all on paid compute, one with point-in-time recovery enabled. In production:
+- Event photos served at full size generated most of the egress.
+- A request log table written on every page view had grown to tens of gigabytes.
+- A realtime subscription on the programme page reconnected on every navigation.
+- A failing webhook from the ticketing provider caused thousands of retried function invocations a day.
+- Bots created hundreds of fake accounts a week through the open sign-up form.
 
-The corrections (LaunchStudio, 6 business days, €2,400):
-✂️ The two prototypes deleted, the demo paused, staging on smaller compute without add-ons
-✂️ Photos resized into variants and served through a CDN
-✂️ The request log replaced by the hosting platform's logs, with the old table archived and dropped
-✂️ The realtime subscription cleaned up, and the webhook handler repaired
-✂️ Turnstile on sign-up, with unconfirmed accounts removed after a week
-✂️ Slow queries indexed and policies optimised, so production could move back to smaller compute
+PHASE FOUR: The cleanup
+In 6 business days, for €2,400, LaunchStudio deleted the two prototypes, paused the demo and moved staging to smaller compute without add-ons. Photos were resized into variants and served through a CDN. The request log gave way to the hosting platform's logs, and the old table was archived and dropped. The realtime cleanup was fixed, the webhook handler repaired, and Turnstile added to sign-up, with unconfirmed accounts removed after a week. With slow queries indexed and policies optimised, production went back to a smaller compute size.
 
-THE NEW TOTAL
-Roughly 60% lower, while usage kept growing. Pages faster than before the downgrade. Gijs stayed with Supabase and now checks the usage page every month.
+PHASE FIVE: The new normal
+The monthly Supabase bill fell by roughly 60% while usage kept growing, and pages got faster than before the downgrade. Gijs now reviews the usage page monthly, and he stayed with Supabase.
 
 "I was paying for prototypes I'd forgotten, photos nobody needed at full size and a webhook that kept failing at night." - Gijs Kramer
+
+When did you last open your usage page?
 
 https://launchstudio.eu/en/blog/why-does-my-supabase-bill-keep-growing
 

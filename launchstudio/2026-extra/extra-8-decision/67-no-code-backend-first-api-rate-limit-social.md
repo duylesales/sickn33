@@ -1,21 +1,21 @@
-🚨 His AI feature worked perfectly for 15 beta users. At 230 users, it stopped completely - not because OpenAI broke, but because his code didn't know how to ask politely. 😳
+An AI feature that worked for 15 people and stopped at 230. WoningWijs, before and after.
 
-HTTP 429: Too Many Requests. It shows up between your 100th and 500th real user, and your AI tool never taught you to handle it - because during testing, you never made enough requests to trigger it. 🧠
+Viktor de Vries, a real estate consultant in Rotterdam, built WoningWijs with Lovable: a tool using OpenAI's API to generate personalised property summaries for Dutch home buyers from listing data and buyer preferences. With 15 beta users, every summary generated instantly. After he shared it in a Rotterdam housing Facebook group, active users jumped to 230 in a single day.
 
-❌ AI-generated code builds the happy path - no retry logic, no request queue, no caching, no fallback
-❌ A 429 triggers an immediate retry, which gets another 429, which triggers another retry - hammering the API and risking a temporary key ban
-❌ Users just see a blank screen, an endless spinner, or a raw JSON error - they don't know it's a third-party rate limit
-❌ A rate-limited step mid-operation (charge, then email, then database update) can leave the system in an inconsistent state
+BEFORE ➜ AFTER
 
-✅ Request queuing that keeps calls below the API's limit - 40 requests/minute kept his OpenAI usage safely inside tier limits
-✅ Exponential backoff with jitter so retries don't all collide at once
-✅ Response caching for identical requests - cut redundant OpenAI calls by 60%
-✅ A graceful "generating your summary" message instead of a blank screen or cryptic error
+8-12 OpenAI calls per user session (initial summary, regenerations, comparisons) ➜ A request queue batching calls at 40 per minute, well within the tier limit
+Hundreds of 429 responses in the Supabase logs by mid-afternoon ➜ No 429-related user-facing errors at 400+ daily active users
+Identical listing and preference combinations generated from scratch every time ➜ Response caching, cutting redundant API calls by 60%
+A spinner that never resolved, or a raw JSON error in the UI ➜ A "generating your summary - this may take a moment" message with a progress indicator
+OpenAI costs scaling with every repeat request ➜ API costs down 55% per month, as a side benefit
 
-At **LaunchStudio**, backed by Manifera engineers who've handled API integrations at enterprise scale, the queuing and caching layer your prototype is missing gets built before your users find the limit. 🔍
+OpenAI didn't break. The code just didn't know how to stay inside the rate limit for its tier. Viktor brought WoningWijs to LaunchStudio. Launch Ready Package, rate limit handling, caching and graceful degradation: live in 6 business days, €1,600.
 
-His result: 400+ daily active users, zero 429-related errors, and a 55% drop in OpenAI costs as a side benefit. 🚀
+"My AI feature worked perfectly for 15 people. At 230 people, it stopped completely. Not because OpenAI broke - because my code didn't know how to ask politely." - Viktor de Vries
 
-👉 Tell us which APIs your prototype depends on: https://launchstudio.eu/en/blog/no-code-backend-first-api-rate-limit
+How many AI API calls does one user session in your app make?
+
+https://launchstudio.eu/en/blog/no-code-backend-first-api-rate-limit
 
 #LaunchStudio #Manifera #APIRateLimit #VibeCoding #IndieHacker #ProductionReady #NoCode

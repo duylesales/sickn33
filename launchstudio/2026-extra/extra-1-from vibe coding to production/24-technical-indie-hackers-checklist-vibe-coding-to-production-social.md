@@ -1,21 +1,22 @@
-🚨 He ran most of this checklist himself - DevOps background, knew what he was doing. The 2 items he specifically delegated found a real bug: any logged-in user could view another customer's monitoring config. 🔍
+ServerWacht: the two tests a DevOps engineer didn't run himself (dramatized, real facts)
 
-A checklist for technical founders who can run their own terminal commands. Every item is a TEST, not a belief. 🧠
+NIELS: I'm a former DevOps engineer. I built ServerWacht with Cursor: it monitors uptime and performance of small businesses' websites and sends plain-language alerts. I ran the secrets, error handling and CI checks myself in an evening. I trust those results.
+ENGINEER: So why are you here?
+NIELS: Authorisation and concurrency. Not because I can't run those tests. Because I'd be reviewing my own implementation, and that's a blind spot no amount of care fully removes.
+ENGINEER: Then let's run exactly those two. Starting with your alert-configuration endpoint.
+NIELS: What do you see?
+ENGINEER: It trusts a client-supplied account ID instead of checking it against the authenticated session.
+NIELS: Meaning?
+ENGINEER: Any logged-in user, with a modified request, can view or modify another customer's monitoring configuration.
+NIELS: My own review never tested for that.
+ENGINEER: That's the blind spot you described.
 
-❌ "Reading my own code and judging if it looks right" confirms what you already believe
-❌ Reviewing your own authorization logic has a structural blind spot no skill removes
-❌ A pipeline that "exists and runs" ≠ a pipeline that actually blocks bad merges
-❌ Sequential solo testing structurally cannot surface concurrency bugs
+Niels Verheij, based in Delft, scoped the engagement to just those two items: targeted authorisation and concurrency verification, 4 business days, €1,100.
 
-✅ git log --all --full-history for secrets - full history, not just current files
-✅ Call your API directly, bypassing the frontend - does it return a 403 or the data?
-✅ Fire two simultaneous requests at a shared resource - does exactly one succeed?
-✅ Restart the server process (not just refresh) - does the data survive?
+"I could genuinely run most of this checklist myself and trust my own results. The two items I skipped weren't because I couldn't technically do them - it's that I knew reviewing my own authorization logic has a blind spot no amount of care fully removes. Getting someone else to run exactly those two tests found a real gap." - Niels Verheij
 
-At **LaunchStudio**, we run this exact checklist with the same executable rigor - for founders who'd rather delegate than spend their own time. Backed by Manifera's engineering discipline. 🛡️
+Which part of your own code should someone else test?
 
-His result: knew exactly which 2 tests carried his own blind spot, delegated those, found a real gap. 🚀
-
-👉 Get this exact checklist run against your codebase: https://launchstudio.eu/en/blog/technical-indie-hackers-checklist-vibe-coding-to-production
+https://launchstudio.eu/en/blog/technical-indie-hackers-checklist-vibe-coding-to-production
 
 #IndieHacker #LaunchStudio #Manifera #VibeCoding #TechFounder

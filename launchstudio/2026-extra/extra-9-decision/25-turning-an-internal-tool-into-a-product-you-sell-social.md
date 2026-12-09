@@ -1,21 +1,22 @@
-🚨 Can you write the exact SQL that proves customer B has never read customer A's rows? Not app code - the constraint that makes it impossible. One founder found out when a driver switched employers and saw his old routes in a report. 😳
+An internal tool with a company_id column vs a product that enforces tenancy. Rittenboek, before and after.
 
-A `company_id` column isn't multi-tenant. It's a naming convention wearing a costume: 🧠
+Ruben de Wit, a founder in Zwolle, built Rittenboek with Cursor over two winters: a trip-logging and driver-hours tool for his family's transport company. A competitor's operations manager asked to buy access, and within four months five companies were paying. Ruben added a company_id column, filtered his queries, and shipped. Then a driver who moved between two customer firms reported seeing his old employer's routes in a report.
 
-❌ Child tables carry no tenancy, so a parent-level join pulls everything
-❌ Global unique constraints break when two customers share an employee number
-❌ Filtering fails quietly the day someone writes a new endpoint at 23:40
-❌ Hardcoded VAT rates, business hours and a stray Slack webhook leak through
+BEFORE ➜ AFTER
 
-✅ Propagate the tenant key through composite foreign keys, not just the parent
-✅ Enforce isolation at the database with row-level security, not app discipline
-✅ Write a CI test that logs in as tenant B and expects 404s
-✅ Move hardcoded values into a settings record before customer two hits them
+A report joining through child rows with no tenancy, so the parent-level filter pulled everything ➜ Composite foreign keys carrying company_id through every child table
+Three more paths to the same class of leak ➜ Postgres row-level security on all owned tables
+No proof isolation works ➜ A cross-tenant access test suite in CI
+A global unique index on driver number that blocked a customer's onboarding ➜ Tenant-aware constraints
+A Slack webhook still pointing at the family company's channel, among eleven hardcoded values ➜ A tenant settings record
+Two days of manual setup per new customer ➜ Onboarding in under an hour, plus an audit log with impersonation support
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we turn "works for us" into isolation you can prove. 🔒
+Nothing had been hacked. A naming convention just wasn't the same as enforcement. Fixed price €4,100, delivered in 11 business days. Rittenboek then passed its first procurement questionnaire, a 40-question spreadsheet, without Ruben guessing at a single answer.
 
-His result: the leak closed, provably, onboarding dropped from two days to under an hour, and he passed a 40-question security questionnaire without guessing once. 🚀
+"I'd read about multi-tenancy and assumed I had it because I had a company_id column. What I actually had was a naming convention. The database wasn't enforcing anything until we made it." - Ruben de Wit
 
-👉 Talk to an engineer who reads AI-generated code: https://launchstudio.eu/en/blog/turning-an-internal-tool-into-a-product-you-sell
+Is your tenancy enforced by the database, or by a naming convention?
+
+https://launchstudio.eu/en/blog/turning-an-internal-tool-into-a-product-you-sell
 
 #IndieHacker #SaaS #LaunchStudio #Manifera #MultiTenancy #AICoding

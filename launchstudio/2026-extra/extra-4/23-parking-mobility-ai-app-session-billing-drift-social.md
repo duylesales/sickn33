@@ -1,20 +1,27 @@
-🚨 A driver lost mobile signal the moment they left an underground parking spot. ParkeerTik never got the "end session" signal - so it just kept the meter running. Two hours later they were billed for parking time they never used, and left a review calling Dex Peters's app "a scam." 😳
+CASE FILE: Billed for a parking spot they'd already left
 
-The gap between what actually happened and what the app billed for has a name: session billing drift. And it's invisible until a real user's connection drops mid-session. 🧠
+SUBJECT: ParkeerTik, an app-based parking session app built with Lovable by Dex Peters, a founder in Dordrecht. Drivers start a session on arrival and end it on departure. It worked reliably in demos and early testing, on Dex's stable connection.
 
-❌ No maximum session duration - a lost signal meant a session stayed open indefinitely, quietly racking up charges
-❌ No reconciliation process to catch sessions stuck open past a reasonable duration
-❌ The app worked flawlessly in every test, because Dex's own connection was stable and he always remembered to tap "stop"
-❌ Dropped connections, backgrounded apps, and signal loss in structures aren't edge cases - they're ordinary, everyday events
+INCIDENT: A driver in an underground parking structure lost mobile signal just as they left their spot. The app never received the "end session" signal.
 
-✅ Add an automatic session timeout tied to reasonable parking durations
-✅ Run a background reconciliation job that flags stale open sessions for review
-✅ Apply a refund-eligible flag automatically whenever a session closes via timeout instead of an explicit stop signal
+EVIDENCE:
+- No timeout or fallback in the billing logic.
+- The session stayed open and kept charging.
+- The driver was billed for two extra hours after already driving home.
+- They disputed the charge that evening and left a review calling the app "a scam", though the cause was a technical gap, not intentional overbilling.
+- LaunchStudio's review: no maximum session duration, no reconciliation process, no handling for a stop signal that never arrives.
 
-At **LaunchStudio**, we build this kind of resilient, real-world session logic for apps that can't afford billing that only works when nothing goes wrong. Backed by Manifera's 11+ years of production engineering, including consumer payments work out of our Singapore hub. 🛡️
+REMEDY (LaunchStudio, session timeout and reconciliation logic, 5 business days, €950):
+- An automatic session timeout tied to reasonable parking durations.
+- A background reconciliation job flagging stale sessions for review.
+- A refund-eligible flag applied automatically when a session closes by timeout instead of an explicit stop.
 
-Dex's result: ParkeerTik no longer bills indefinitely for sessions with no confirmed end signal, and disputed charges dropped sharply in the weeks after the fix. 🚀
+VERDICT: No more indefinite billing for sessions without a confirmed end. Disputed charges dropped sharply in the following weeks.
 
-👉 Built a session-based billing app with AI? Get a free reliability check: https://launchstudio.eu/en/blog/parking-mobility-ai-app-session-billing-drift
+STATEMENT: "One bad review from a two-hour overcharge did more damage to my app's reputation than months of good service had built up. I didn't realize how fragile session billing actually was until it broke in the worst possible way." - Dex Peters
+
+What does your app do when the signal to stop never arrives?
+
+https://launchstudio.eu/en/blog/parking-mobility-ai-app-session-billing-drift
 
 #AINativeFounder #LaunchStudio #Manifera #MobilityApps #AIApp

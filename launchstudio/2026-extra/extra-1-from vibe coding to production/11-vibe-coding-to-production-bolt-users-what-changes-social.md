@@ -1,20 +1,26 @@
-🚨 He tested it dozens of times, one booking at a time. It never occurred to him "every time it worked" meant "one person at a time." Two customers at once told a different story. ⛷️
+PisteBoeking: how a booking flow that always worked turned out to double-book, step by step.
 
-Bolt is genuinely excellent at rapid full-stack scaffolding. Here's specifically where it diverges from production-ready: 🧠
+STEP ONE: Several intense weekends
+Job Bosman, a former ski instructor in Winterswijk, built PisteBoeking with Bolt: a tool for small ski and snowboard rental shops to manage equipment reservations and availability across a season. A pilot with three local shops was planned.
 
-❌ Credentials often land in config files instead of proper env variables
-❌ Auth checks "is logged in" but not "is THIS user allowed THIS resource"
-❌ Database logic written for sequential use, not concurrent access
-❌ External API calls wired for success, not retryable vs. permanent failures
+STEP TWO: Dozens of tests
+Job tested the booking flow dozens of times himself. It worked every time. Always one reservation at a time.
 
-✅ None of this means rebuilding - it means hardening these 4 specific areas
-✅ First check: git history secrets scan (Bolt's rapid connect-and-test makes this common)
-✅ Test concurrent requests to any shared/limited resource before real customers do
+STEP THREE: The scenario nobody tested alone
+Two customers try to reserve the last set of skis in a specific size within the same few seconds, on a busy Saturday morning.
 
-At **LaunchStudio**, we've reviewed enough Bolt-generated codebases to know exactly where to look first - closing the gap without discarding what Bolt got right. Backed by Manifera across 160+ projects. 🛡️
+STEP FOUR: The review
+LaunchStudio targeted that pattern, given how loosely Bolt-generated database logic tends to handle concurrent access by default. Tested directly, both reservations succeeded. The shop was double-booked for equipment that physically existed only once.
 
-His result: database-level locking closed a race condition before his first pilot shop ever double-booked real skis to real customers. 🚀
+STEP FIVE: The fix
+Database-level locking on the reservation check-and-write operation, before the pilot launch. 7 business days, €1,700, under the Launch Ready Package.
 
-👉 Get your Bolt app reviewed by people who know its specific patterns: https://launchstudio.eu/en/blog/vibe-coding-to-production-bolt-users-what-changes
+No shop owner had to stand in front of two customers expecting the same pair of skis.
+
+"Bolt built something that worked every time I tried it. It never occurred to me that 'every time I tried it' meant 'one person at a time' - the actual failure only exists when two people try at once, which I obviously never could test alone." - Job Bosman
+
+What happens when two customers want your last item in the same second?
+
+https://launchstudio.eu/en/blog/vibe-coding-to-production-bolt-users-what-changes
 
 #BoltAI #VibeCoding #LaunchStudio #Manifera #AINativeFounder

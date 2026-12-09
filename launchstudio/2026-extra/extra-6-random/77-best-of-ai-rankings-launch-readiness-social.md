@@ -1,21 +1,22 @@
-🏆 Jorik Ridderkerk picked an AI coding tool for "RangschikApp," an events-listing tool, based on a "best of AI" ranking that put it clearly at the top - impressive demo reel, strong UI benchmark scores. 📊
+Top of the ranking vs six weeks later. RangschikApp, before and after.
 
-A top ranking measures average performance on generic tasks. Your project isn't average. 🧠
+Jorik Ridderkerk, a founder in Zoetermeer, picked an AI coding tool for RangschikApp, an events-listing tool for local organisers, from a "best of AI" ranking. His choice sat clearly at the top, backed by an impressive demo reel and strong benchmark scores on UI generation speed.
 
-❌ The ranking never tested database migration handling - because migrations only matter once there's real data
-❌ As Jorik added event categories, migrations kept losing fields and duplicating data
-❌ The app's behavior became unpredictable every time the schema needed to evolve
-❌ The gap became disruptive enough to threaten a client demo before anyone caught it
+BEFORE ➜ AFTER
 
-✅ Test the tool against your specific risk areas: migrations, evolving access control, extending existing code
-✅ Rebuild the migration process with a safer, versioned schema-change approach
-✅ Clean up inconsistent historical data left behind by bad migrations
-✅ Add integrity checks that catch problems before they reach production
+A ranking built on demos and UI generation speed ➜ A clear view of what it never measured: this tool's unusually weak track record on database migrations
+Migrations that only mattered once the app had real data ➜ A safer, versioned schema-change approach
+New event categories and data-model tweaks causing inconsistencies ➜ A controlled migration process
+Existing event records losing fields ➜ Inconsistent historical data cleaned up
+Duplicated data and unpredictable behaviour each schema change ➜ Data integrity checks that catch inconsistencies before production
+A pattern disruptive enough to threaten a client demo ➜ Safeguards so future schema changes don't repeat the failure
 
-At **LaunchStudio**, our engineers - including the Singapore-based team - have reviewed apps built across nearly every major AI coding tool, backed by Manifera's enterprise-grade engineering. 🛡️
+No popular ranking tests migrations, because they only become relevant once an app has real data and needs to evolve, not during a fresh demo build. LaunchStudio was brought in once the problem threatened that client demo. Migration process rebuild and data cleanup: 5 business days, €1,200.
 
-His result: RangschikApp now handles schema changes through a controlled migration process with data integrity checks built in. 🚀
+"The ranking told me which tool builds the prettiest demo. It never mentioned it would scramble my data six weeks later." - Jorik Ridderkerk
 
-👉 Skip the rankings - book a free 15-minute intro call about your specific stack: https://launchstudio.eu/en/blog/best-of-ai-rankings-launch-readiness
+What happens to your existing data the next time you change your schema?
+
+https://launchstudio.eu/en/blog/best-of-ai-rankings-launch-readiness
 
 #AINativeFounder #LaunchStudio #Manifera #AICodingTools #DatabaseMigrations

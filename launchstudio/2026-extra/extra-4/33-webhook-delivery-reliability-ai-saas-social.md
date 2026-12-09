@@ -1,20 +1,21 @@
-🚨 Job Reijnders built KoppelHub to keep customers' order-sync integrations current in real time - until a brief network blip on one customer's server caused a handful of webhook deliveries to fail. No retry, no signature check, no delivery log. The requests were never attempted again, and nobody knew anything had gone missing until the customer's own inventory numbers stopped matching reality, weeks later. 📉
+The orders that never synced (dramatized, real facts)
 
-A webhook is a promise, not a fire-and-forget event - and most AI-generated ones are built like it's the latter. 🧠
+CUSTOMER: Job, our inventory numbers don't match reality. We're missing orders in our system from weeks ago.
+JOB: KoppelHub fires a webhook every time an order is created or updated. It worked reliably in testing.
+ENGINEER: In testing, the receiving endpoints were always responsive. What happens when one isn't?
+JOB: I'm not sure.
+ENGINEER: Your customer's server had a brief network blip. A handful of webhook deliveries failed.
+JOB: And then?
+ENGINEER: No retry logic, so they were never attempted again. No delivery log, so nobody knew. No signature verification either.
+CUSTOMER: So we silently missed orders, and nobody could have known.
+ENGINEER: Until your inventory drifted. We'll add exponential backoff retries over a six-attempt window, HMAC signature verification on every payload, and a delivery log in KoppelHub's admin panel showing the status of every webhook sent to every customer.
 
-❌ AI code generators build outbound webhooks that work perfectly in a demo, because the demo's receiving endpoint is always up, always fast, never drops
-❌ Real customer infrastructure isn't reliably any of those things - a receiving server can be mid-deploy, rate-limiting, or briefly offline, and a single failed attempt is gone forever with no error surfacing anywhere
-❌ Without HMAC signature verification, a receiving system has no way to confirm a webhook actually came from your app rather than being spoofed
-❌ For a B2B SaaS product, every missed webhook is a silent data desync that compounds - not a one-off annoyance like a missed push notification
+Job Reijnders, a founder in Tiel, built KoppelHub with Cursor: an integration platform connecting SaaS tools for SMBs. LaunchStudio's webhook retry infrastructure, HMAC signing and delivery logging across all integration endpoints took 6 business days and cost €1,100. KoppelHub now recovers automatically from transient network failures, and customers can see in real time whether their integration is receiving events.
 
-✅ Add retry-with-backoff over a multi-attempt window so transient failures recover automatically instead of vanishing
-✅ Sign every payload with HMAC so receivers can verify authenticity
-✅ Keep a delivery log so both sides can see, without guessing, what was actually sent and received
+"I used to just hope the webhooks arrived. Now I can actually show a customer proof that their data synced, or catch it myself before they even notice a gap." - Job Reijnders
 
-At **LaunchStudio**, we treat webhook reliability as core infrastructure for any integration-heavy SaaS, not an afterthought. Backed by engineering work built out of our Ho Chi Minh City office. 🛡️
+Can you prove to a customer that every webhook you sent actually arrived?
 
-His result: Job's customers can now see, in real time, whether their integration is receiving events - and KoppelHub automatically recovers from transient failures instead of silently dropping data. 🚀
-
-👉 If your app promises real-time sync, make sure it actually holds up: https://launchstudio.eu/en/blog/webhook-delivery-reliability-ai-saas
+https://launchstudio.eu/en/blog/webhook-delivery-reliability-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #WebhookReliability #SaaSIntegration

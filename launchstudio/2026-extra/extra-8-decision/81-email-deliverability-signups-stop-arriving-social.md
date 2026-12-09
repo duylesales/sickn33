@@ -1,21 +1,28 @@
-📧 400 people started registration. Only 150 confirmed their email. She assumed a 62% drop-off was just normal funnel loss - it was actually Microsoft 365 and Google Workspace quietly flagging her default sender as spam. 😳
+"The drop-off is normal." (dramatized, real facts)
 
-Nearly every AI-generated prototype gets transactional email wrong in the same three ways. Here's what was actually happening behind that "disinterest": 🧠
+PRIYA: My LinkedIn campaign drove 400 registration attempts to TalentTracker. Only 150 confirmed their email. A 62% drop-off. That's just normal, right?
+ENGINEER: Let's check where the confirmation emails went.
 
-❌ Sending from a shared default domain (like Supabase's) that thousands of other projects use - their spam complaints degrade your deliverability too
-❌ No SPF, DKIM, or DMARC records - unauthenticated mail looks identical to a phishing attempt to Gmail and Microsoft
-❌ Some prototypes don't send real transactional email at all - just a frontend confirmation state that breaks the moment a tab closes
-❌ Password resets running through the same broken infrastructure lock paying users out of accounts they can't recover
+(LaunchStudio audits the setup.)
 
-✅ Custom sending domain with SPF, DKIM, and DMARC configured at the DNS level
-✅ A reliable transactional provider (Resend, SendGrid, or Postmark) replacing the unauthenticated default sender
-✅ Setup typically under two hours once DNS access is available - it's configuration, not development
-✅ €400 (Launch Ready add-on: email domain authentication + provider setup) - configured in 1 business day
+ENGINEER: The Supabase default email sender is being flagged by Microsoft 365 and Google Workspace spam filters.
+PRIYA: How many people does that affect?
+ENGINEER: Roughly 60% of business email addresses. Your users signed up. They just never got the email.
+PRIYA: So the drop-off wasn't people losing interest.
+ENGINEER: No. We'll configure a custom sending domain with proper DNS records and switch to Resend as your transactional email provider.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, email deliverability gets configured once and fixes every user-facing email at the same time. 🔍
+(After the change.)
 
-Priya Gupta's TalentTracker confirmation rate jumped from 38% to 89% - 108 additional confirmed signups per 400 registrations, users who'd been there all along. 🚀
+ENGINEER: Confirmation rate: 89%.
+PRIYA: From 150 out of 400...
+ENGINEER: That's an additional 108 confirmed signups per 400 registrations. Users who were there all along.
 
-👉 Check whether your transactional emails are actually arriving: https://launchstudio.eu/en/blog/email-deliverability-signups-stop-arriving
+Priya Gupta, an HR tech founder in Amsterdam, built TalentTracker with Lovable: a candidate pipeline tool. Launch Ready add-on, email domain authentication and provider setup: configured in 1 business day, €400.
+
+"I spent €800 on LinkedIn ads driving signups. The email configuration that actually delivered those signups cost €400. The ads were wasted until the emails worked." - Priya Gupta
+
+How many of your signups never receive their confirmation email?
+
+https://launchstudio.eu/en/blog/email-deliverability-signups-stop-arriving
 
 #LaunchStudio #Manifera #EmailDeliverability #SaaSFounders #DKIM #VibeCoding #ProductionReady

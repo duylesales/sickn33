@@ -1,20 +1,24 @@
-🚨 A support ticket flagged a student with full course access and zero matching payment in the provider's dashboard. Turned out any correctly formatted payload - forged or genuine - granted access. They caught this one through pure luck. 💳
+An open letter to every founder who takes payments through webhooks
 
-At low volume, almost everything works exactly as designed. Real customers bring concurrency, retries, and edge cases small scale never surfaces. 🧠
+Dear founder,
 
-❌ A webhook handler processing "payment succeeded" correctly with test data proves the happy path - not that it verifies the event's origin
-❌ AI-generated webhook handlers frequently act on payload contents without checking the cryptographic signature first
-❌ The signature check adds no visible functionality during straightforward testing - it only matters against an event that was never legitimate
-❌ Risk compounds directly with scale - a public, discoverable endpoint processing real financial events is a concrete avenue for fraud
+How does your app decide that a payment really succeeded?
 
-✅ Add signature verification so only genuinely signed events from your payment provider can trigger access
-✅ A narrowly scoped, additive change - doesn't touch subscription logic or the customer-facing payment flow
-✅ The principle applies identically across Stripe, Mollie, PayPal, and others
+Joris Bakker, a former high-school teacher in Leiden, built LeerPad with Bolt: an AI-assisted online course platform with Mollie for subscription payments. It grew from a small pilot to several hundred paying students within two months.
 
-At **LaunchStudio**, this is standard in our Launch & Grow package for scaling SaaS founders. Backed by Manifera's 11+ years integrating Stripe, Mollie, and other payment infrastructure. 🛡️
+Then a support ticket flagged a student with full course access and no matching successful payment in Mollie's dashboard.
 
-His result: signature verification closed the gap before it could be exploited at any larger scale. 🚀
+LaunchStudio's review found the cause. LeerPad's webhook handler processed "payment succeeded" events without verifying the request's signature. Any correctly formatted payload, forged or genuine, granted access.
 
-👉 Get started - from prototype to production in weeks, not months: https://launchstudio.eu/en/blog/how-to-develop-ai-software-that-survives-real-users
+The fix: proper signature verification on the webhook endpoint, so only genuinely signed events from Mollie can grant access. It closed the gap before it could be exploited at any larger scale. Webhook security and payment reconciliation hardening: 10 business days, €3,200.
+
+"We caught one account this way through pure luck - a mismatched support ticket. There could easily have been others we never noticed at all." - Joris Bakker
+
+Verify every signature,
+The LaunchStudio team
+
+P.S. If someone sent your webhook a fake "payment succeeded" today, would your app believe it?
+
+https://launchstudio.eu/en/blog/how-to-develop-ai-software-that-survives-real-users
 
 #SaaSFounder #LaunchStudio #Manifera #AISecure #Payments

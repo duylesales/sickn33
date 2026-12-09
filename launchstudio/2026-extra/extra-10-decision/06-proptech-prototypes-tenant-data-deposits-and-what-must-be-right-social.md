@@ -1,21 +1,28 @@
-🚨 It's 11 PM and Wouter is staring at a bank confirmation for a tenant's €1,400 deposit - sitting in the same account that pays for his lunch and his AI tool subscriptions. He has no idea if that's legal. It isn't. 😳
+The question Wouter couldn't answer (dramatized, real facts)
 
-PropTech prototypes look simple: a listing, an application, a lease, a deposit. Each one hides an obligation an AI tool never asks about: 🧠
+LANDLORD: Quick one. Are the deposits registered with the Dutch rent deposit protections?
+WOUTER: I'll... check.
+(Later, alone, looking at Stripe.)
+WOUTER: Deposits. Subscriptions. Same account. The only difference is a label on the transaction.
+WOUTER: I can't even tell which payments are deposits.
 
-❌ Deposits paid straight into the same Stripe account as platform subscription revenue, with no separation
-❌ No way to even identify which transactions were deposits versus subscription payments
-❌ Rejected tenant applications persisted indefinitely, "just in case"
-❌ A landlord asked if deposits were registered with the Netherlands' rent deposit protections - nobody knew
+Wouter Jansen built Kamerbasis in Lovable, a platform helping small Amsterdam landlords list rooms and manage tenant applications. Eleven tenancies so far, each deposit paid into Kamerbasis's Stripe account alongside the platform's own subscription revenue.
 
-✅ Deposits are the tenant's money held in trust, not platform revenue - they need their own ledger
-✅ Move deposit funds into a distinctly labeled holding structure, separate from operating funds
-✅ Build a reporting view so a landlord can confirm exactly which deposits are held, for whom
-✅ Purge rejected applications after a defined retention window instead of keeping everything forever
+The review.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we separate the money that isn't yours from the money that is, before a dispute forces the question. 🏠
+REVIEWER: First, deposits get their own ledger table, with a clear chain of custody per tenancy.
+WOUTER: And the money itself?
+REVIEWER: Into a distinctly labelled holding structure, not your general operating account.
+WOUTER: Can landlords see it?
+REVIEWER: A simple reporting view: which deposits are held, for which tenant, current status.
+REVIEWER: And rejected tenant applications currently persist forever. They'll be purged automatically after a defined window.
 
-His result: Kamerbasis's landlords could see their deposit obligations clearly through the platform for the first time, fixed before any dispute ever forced the issue. 🚀
+For the first time, Kamerbasis's landlords could see their deposit obligations clearly through the platform. And the fix happened before any dispute forced the question. Launch Ready Package: live in 10 business days, €2,600.
 
-👉 Check whether your deposit handling would survive a landlord's question: https://launchstudio.eu/en/blog/proptech-prototypes-tenant-data-deposits-and-what-must-be-right
+"I built a rental platform. I hadn't actually thought about the fact that I was suddenly the one holding other people's deposit money, mixed in with my own subscription revenue, until a landlord asked me a question I couldn't answer." - Wouter Jansen
+
+Can you tell, at a glance, which money in your account isn't yours?
+
+https://launchstudio.eu/en/blog/proptech-prototypes-tenant-data-deposits-and-what-must-be-right
 
 #PropTech #StartupFounders #GDPR #RentalTech #LaunchStudio #Manifera

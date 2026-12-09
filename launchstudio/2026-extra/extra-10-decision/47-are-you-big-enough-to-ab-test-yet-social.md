@@ -1,21 +1,31 @@
-🚨 Sander Kuipers was staring at a dashboard showing 95% confidence: variant B was winning, 11 conversions to 6, out of 94 visitors. The team was ready to ship it and move on. 😳
+A letter to the founder about to declare an A/B test winner
 
-A "significant" result at 11pm feels like proof. At small sample sizes, it rarely is. Here's the trap: 🧠
+Dear founder,
 
-❌ 95% confidence from 94 visitors and 95% confidence from 10,000 look identical on a dashboard - they are not remotely equivalent
-❌ At Verso's baseline conversion rate, the test would have needed several times that traffic to reliably detect a difference that size
-❌ Checking results daily and stopping the moment it looks "significant" inflates false positives well past the 5% everyone assumes
-❌ Testing a button color at low volume is close to unfalsifiable - you'll never gather enough data to trust either result
+Before you ship the winner, check whether there was enough traffic to have one.
 
-✅ Run the power calculation before launching a test, not after seeing a number you like
-✅ Below a few thousand relevant actions per variant, switch methods instead of forcing an A/B test
-✅ Roll changes out to everyone with a guardrail metric and a pre-set rollback threshold
-✅ Pair the rollout with a handful of structured customer calls to find what a thin sample can't isolate
+Sander Kuipers runs Verso, a small subscription SaaS for freelance photographers, at roughly 180 signups a month. A pricing-page test of two headline variants showed:
+- variant B converting at 95% confidence after eight days,
+- 11 conversions versus 6,
+- out of a combined 94 visitors.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders build instrumentation that makes either path - a properly powered test or a guardrail rollout - actually trustworthy. 📐
+The team was ready to roll it out permanently.
 
-His result: the guardrail metric held steady, five customer calls surfaced a genuinely confusing plan-comparison table, and trial-to-paid conversion lifted by a clearer, more durable margin over two months - power analysis completed in 3 business days. 🚀
+A quick power calculation, run before shipping, showed the test would have needed several times that traffic to reliably detect a difference that size at Verso's baseline conversion rate. The "95% confidence" was real in the narrow statistical sense, but a fresh batch of visitors had a meaningful chance of showing the opposite result purely by chance.
 
-👉 Find out if your traffic actually supports A/B testing yet: https://launchstudio.eu/en/blog/are-you-big-enough-to-ab-test-yet
+So instead, Sander:
+- rolled variant B out to everyone, with a guardrail on trial-to-paid conversion over the next month,
+- ran five short customer calls asking specifically what made the pricing page confusing.
+
+The guardrail held steady, with no regression. The calls surfaced a genuinely confusing plan-comparison table that no A/B test at that volume would have isolated. Fixing it lifted trial-to-paid conversion by a clearer, more durable margin over the next two months. Power analysis and guardrail-metric setup: 3 business days.
+
+"We were one click away from calling a coin flip a strategy. The math took ten minutes and saved us from building a whole narrative around noise." - Sander Kuipers
+
+Run the math first,
+The LaunchStudio team
+
+P.S. How many visitors did your last "winning" test actually have?
+
+https://launchstudio.eu/en/blog/are-you-big-enough-to-ab-test-yet
 
 #ABTesting #StatisticalSignificance #SaaSGrowth #ProductAnalytics #LaunchStudio #Manifera

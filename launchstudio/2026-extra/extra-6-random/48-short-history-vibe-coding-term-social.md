@@ -1,20 +1,26 @@
-💬 Owen Jacobs built KassaKoppel, a point-of-sale integration tool in Ermelo, using Cursor - describing what he wanted in plain language and never once opening the underlying code himself. Weeks later he had a working product connecting retailers' POS systems to inventory and accounting. Textbook "vibe coding," in the term's original, narrower sense. 😳
+Built your app entirely by describing it? Tick what's true:
 
-🧠 The phrase spread faster than its definition did - and most people using it today mean something much blurrier than where it started.
+☐ You've never written code before
+☐ Your process is describe, look, describe what to change, repeat
+☐ You've never opened the underlying code yourself
+☐ The app now handles real transaction or customer data
+☐ Nobody has ever read the code directly
 
-❌ "Vibe coding" originally meant building purely by description, with zero engagement with the code
-❌ Today it's applied loosely to almost any AI-assisted development, blurring a real distinction
-❌ A founder building this way has no personal way to verify security or edge-case handling
-❌ Owen's product had a retry bug that could process the same sale twice, undetectable by description alone
+How many did you tick? Owen Jacobs ticked all five, and knew it.
 
-✅ Know which version of "vibe coding" actually describes your own process
-✅ If you build purely by description, treat that as a reason for review, not a reason to avoid building this way
-✅ Bring in a second, qualified set of eyes before real customers and real data depend on the result
+Owen, a founder in Ermelo, built KassaKoppel purely by conversation with Cursor. Within weeks he had a working tool connecting small retailers' point-of-sale systems to their inventory and accounting software, without ever opening the code. As KassaKoppel started handling real transaction data from retail clients, he brought it to LaunchStudio for a review, precisely because nobody had ever read it.
 
-At **LaunchStudio**, our engineers in Singapore, alongside teams in Amsterdam and Ho Chi Minh City, work with founders across the entire spectrum, from pure description-driven building to founders coding alongside AI directly - bringing Manifera's enterprise-grade engineering standard to both. 🛡️
+Engineers found the integration logic solid overall, with a handful of gaps typical of description-driven building:
+✔ Transaction retry logic that could, in rare failure cases, process the same sale twice: fixed
+✔ Insufficient validation on data from certain point-of-sale hardware models: proper validation added
+✔ A plain-language summary of what changed and why, in the same description-first style Owen built with
 
-His result: KassaKoppel now handles transaction retries correctly across all supported hardware, and Owen keeps building purely by description, with periodic reviews as a standing checkpoint. 🚀
+Transaction logic review and validation fixes: 6 business days, €950. KassaKoppel now handles retries correctly across all supported hardware. Owen keeps building new features by description, with periodic reviews as a standing checkpoint.
 
-👉 Building entirely by describing outcomes, never reading the code? Here's what to check before you scale: https://launchstudio.eu/en/blog/short-history-vibe-coding-term
+"I built this whole thing by talking to Cursor, not by reading a single line myself. Having someone actually check it afterward was the missing piece." - Owen Jacobs
+
+Has anyone actually read the code your app runs on?
+
+https://launchstudio.eu/en/blog/short-history-vibe-coding-term
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #ProductionReady

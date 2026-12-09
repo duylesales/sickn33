@@ -1,20 +1,26 @@
-🚨 A coach noticed a client's shared, supposedly view-only career plan had been modified. The client insisted they'd only ever clicked around without realizing edits were even possible. Turned out the "view-only" restriction existed only in which buttons the interface showed - not in what the server actually allowed. 📝
+Does your app offer "view-only" sharing? Tick what's true:
 
-"Cursor got you 80% of the way there" is a genuinely accurate observation. The remaining 20% concentrates in a specific, checkable list of permission edge cases. 🧠
+☐ Users can share documents as view-only or editable
+☐ View-only mostly means the edit buttons are hidden
+☐ The update endpoint doesn't check the share permission for that user
+☐ You've never tried saving changes as a view-only user
+☐ You'd assume an unexpected edit was user error
 
-❌ A "view-only" recipient's edit requests can still be processed and saved by the backend regardless of permission level - the interface hiding controls provides no real protection
-❌ Some permission systems check access level only once, at page load, without re-verifying before processing the actual save request
-❌ Inviting a real second account and confirming the interface hides edit controls looks completely correct - because it IS correct from the interface's view
-❌ Coaching-adjacent shared documents often contain genuinely personal content - unauthorized modification is a real breach of trust, not just a technical inconvenience
+How many did you tick? Luuk Timmermans could have ticked all five.
 
-✅ Re-verify permission level on every modifying request server-side, independent of what the interface displays
-✅ Apply consistently across every shared or collaborative feature in the product
-✅ This generalizes to any feature with multiple permission levels sharing access to the same resource - calendars, project boards, comments
+Luuk, a former HR career transition consultant in Harderwijk, built LoopbaanPad with Lovable: an AI-assisted career coaching platform where coaches share planning documents with clients, either view-only or editable. A coach noticed that a client's supposedly view-only career plan had been modified. The client insisted they'd only clicked around, without realising edits were even possible.
 
-At **LaunchStudio**, we test exactly this pattern as part of our access-control review. Backed by Manifera's 11+ years building permission systems for collaborative software. 🛡️
+LaunchStudio's review confirmed the document-update endpoint accepted and saved edits regardless of the sharing permission recorded for that user. "View-only" existed only in which buttons the interface showed.
 
-His result: server-side permission verification added to every document-update request - sharing configuration for coaches unchanged. 🚀
+What was fixed, in 6 business days for €2,000:
+✔ Server-side permission verification on every document-update request
+✔ A view-only share genuinely can't modify content, however the request is made
+✔ No change to how coaches configure sharing permissions
 
-👉 Walk us through what you built - we'll respond within a business day: https://launchstudio.eu/en/blog/ai-software-programming-gets-you-80-percent-whats-the-other-20
+"The client wasn't even trying to do anything wrong, near as we can tell - some UI action just happened to trigger a save that should never have been allowed to go through in the first place. It really could have been a much less innocent situation." - Luuk Timmermans
+
+Does your server enforce "view-only", or just your buttons?
+
+https://launchstudio.eu/en/blog/ai-software-programming-gets-you-80-percent-whats-the-other-20
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #VibeCoding

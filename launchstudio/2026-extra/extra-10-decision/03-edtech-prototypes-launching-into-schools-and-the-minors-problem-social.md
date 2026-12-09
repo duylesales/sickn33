@@ -1,21 +1,27 @@
-🚨 Iris built Huiswerkmaatje for two enthusiastic teachers in Rotterdam. Then one teacher tried to bring it to her school, and the DPO sent back a two-page questionnaire Iris had never seen before. 😳
+CASE FILE: The homework app whose real customer was the school
 
-Loving your app and approving it are two different processes - schools run the second one whether you're ready or not: 🧠
+SUBJECT: Huiswerkmaatje, an AI-assisted homework helper built in Lovable by Iris Bakker, piloted informally with two enthusiastic teachers and their classes in Rotterdam.
 
-❌ Supabase project hosted outside the EU by default, nobody had ever checked
-❌ No deletion workflow at all - accounts and homework history persisted indefinitely
-❌ Onboarding was built entirely around collecting parental consent, the wrong mechanism for a school-mediated product
-❌ No sub-processor list existed because nobody had ever assembled one
+TRIGGER: One teacher took it to her school's formal approval process. The data protection officer sent back a two-page questionnaire: hosting location, sub-processor list, retention policy, deletion process, and whether the product relied on parental consent or a processor agreement with the school.
 
-✅ The school is usually the data controller - your product needs a processor agreement, not a consent flow
-✅ Move hosting to an EU region and build a real deletion workflow tied to the school's own roster system
-✅ Replace consent-collection onboarding with a lightweight parental notification screen
-✅ Prepare hosting location, retention policy and a sub-processor list before the first procurement conversation, not during it
+EVIDENCE:
+- The Supabase project was hosted outside the EU by default.
+- No deletion workflow at all: accounts and homework history persisted indefinitely.
+- No sub-processor list, because nobody had assembled one.
+- Onboarding built entirely around collecting parental consent, the wrong mechanism, since the school needed a processor agreement and remained the data controller itself.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the paperwork-ready infrastructure a school's DPO actually checks. 🏫
+REMEDY (Launch Ready Package, live in 14 business days, €2,900):
+- Hosting moved to an EU region.
+- A genuine account-and-data deletion flow, triggered by the school's own student information system.
+- Consent collection replaced with a lightweight parental notification screen.
+- A sub-processor list and template data processing agreement the DPO could review directly.
 
-Her result: Huiswerkmaatje passed the school's procurement review on its second submission, and reused the same documentation to pass its next school pilot without rework. 🚀
+VERDICT: Passed the school's procurement review on the second submission. Now used across four classes, with the same documentation reused for a second school pilot without rework.
 
-👉 Get ready for the questionnaire before a school sends it: https://launchstudio.eu/en/blog/edtech-prototypes-launching-into-schools-and-the-minors-problem
+STATEMENT: "I built the app for the kids. I hadn't understood I also needed to build the paperwork for the school, and that the paperwork determined whether the kids ever got to use it at all." - Iris Bakker
+
+If a school's DPO sent you that questionnaire today, how many answers could you give?
+
+https://launchstudio.eu/en/blog/edtech-prototypes-launching-into-schools-and-the-minors-problem
 
 #EdTech #GDPR #StartupFounders #Compliance #LaunchStudio #Manifera

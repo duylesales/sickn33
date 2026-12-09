@@ -1,21 +1,27 @@
-🚨 A retail chain partner asked her cofounder specific security questions during due diligence. He'd taken coding courses, built a couple side projects - and honestly admitted he wasn't confident he could answer rigorously. 😳
+CASE FILE: "My cofounder can code a little"
 
-"Someone on the team can code" feels like coverage. It's a different, narrower skill than adversarially testing whether your product is actually safe. 🧠
+SUBJECT: VoorraadKijker, an AI-generated inventory tracking tool for small retail businesses, built with Bolt. Co-founded by Fenna Roelofs, a former marketing director in Nijmegen, and a business partner who had taken several online coding courses and built a couple of small personal projects.
 
-❌ General coding ability and adversarial security testing are genuinely different, specialized skills
-❌ "Some coding background" typically means less depth than a founder who's shipped production software professionally
-❌ "We'll figure it out as we go" works for a disliked feature - badly for a security incident already underway
-❌ Treating partial technical coverage as complete coverage is the actual risk, not the cofounder's real contribution
+ASSUMPTION: That background gave the founding team a general sense of technical coverage.
 
-✅ The concrete test: can your cofounder describe exactly how they'd verify server-side authorization independently of the frontend?
-✅ "I'd need to research that" is useful information - it means this skill isn't covered yet, not that your cofounder isn't valuable
-✅ A valuable skill and a different, valuable skill aren't the same thing
-✅ Either develop this expertise deliberately, or bring in external verification for exactly this narrower category
+TRIGGER: A potential retail chain partnership raised security questions during due diligence.
 
-At **LaunchStudio**, we provide exactly this specific verification layer, complementing what your cofounder already brings. Backed by Manifera's dedicated depth across 160+ delivered projects. 🛡️
+EVIDENCE:
+- Fenna's cofounder honestly admitted he wasn't confident he could answer them rigorously, despite his coding background.
+- For the first time, the team recognised explicitly that "can code" and "can verify production security" had never been the same claim.
+- They had been implicitly treating the two as equivalent.
 
-Her result: concrete, verified answers for the retail partner's due diligence questions, closing gaps internal capability hadn't covered. 🚀
+REMEDY (LaunchStudio, Launch Ready Package with priority security scope, 9 business days, €2,000):
+- A review designed to complement, not replace, the cofounder's real frontend and feature-development contributions.
+- Authentication gaps found and closed.
+- Error-handling gaps found and closed.
 
-👉 Get the specific verification your team's coding ability doesn't automatically cover: https://launchstudio.eu/en/blog/why-my-cofounder-can-code-a-little-isnt-production-strategy
+VERDICT: Concrete, verified answers for the retail partner's due diligence questions, instead of honest uncertainty.
+
+STATEMENT: "We genuinely thought having someone who could code meant we had this covered. It took an actual due diligence question neither of us could confidently answer to realize 'can build features' and 'can verify this is actually secure' were never really the same thing, even though we'd been treating them that way the whole time." - Fenna Roelofs
+
+Could your team confidently answer a partner's security questions today?
+
+https://launchstudio.eu/en/blog/why-my-cofounder-can-code-a-little-isnt-production-strategy
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #StartupAdvice

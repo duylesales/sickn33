@@ -1,21 +1,32 @@
-🚨 Ahmed Bensaid launched Sameninkopen with a free AI feature open right after signup, no email verification required. Nine days later, automated traffic had racked up a €1,900 bill in a single weekend. 😳
+CASE FILE: Four thousand accounts and a €1,900 bill
 
-Nothing in a prototype ever meets hostile traffic - launch day is the first time it does, and it moves fast: 🧠
+SUBJECT: Sameninkopen, a group-purchasing tool for hospitality businesses, built in Bolt by Ahmed Bensaid.
 
-❌ Roughly 4,000 fake accounts were created over one weekend, calling a paid AI model with every signup
-❌ The provider's budget alert was set at a monthly threshold, so nobody noticed the bill until Monday
-❌ Welcome emails to 4,000 non-existent addresses triggered a hard-bounce spike that got the sending domain flagged
-❌ Legitimate customers' verification emails landed in spam for the following three weeks as a result
+EXPOSURE: A free AI feature summarising supplier quotes, available immediately after signup, with no email verification, calling a paid model on every use.
 
-✅ Require a verified email before any metered or paid feature is reachable
-✅ Rate limit signups by IP and by address, and add a honeypot field that costs nothing and catches simple bots
-✅ Enforce per-account and global daily caps on model calls in your own code, not just the provider's dashboard
-✅ Set alerts on signup rate and daily spend so unusual activity surfaces the day it happens, not the day it's billed
+INCIDENT: Nine days after launch, signups jumped from a handful a day to several hundred. Automated traffic called the summariser continuously.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden public-facing endpoints - especially the ones that cost you money per call - before launch. 🛡️
+DAMAGE:
+- About 4,000 accounts created over one weekend.
+- A model bill of about €1,900.
+- Discovered on Monday, because the provider's budget alert was set at a monthly threshold that took until then to cross.
 
-His result: fake accounts removed, spend capped at the code level, and the sending domain's reputation recovered over about a month. 🚀
+SECONDARY DAMAGE: Welcome emails to 4,000 non-existent addresses caused a hard-bounce rate that got his sending domain flagged. For three weeks, real customers' verification emails landed in spam.
 
-👉 Check what your unauthenticated endpoints are exposed to: https://launchstudio.eu/en/blog/spam-bots-and-abuse-on-anything-public-facing
+REMEDY (abuse prevention and cost controls, delivered in 2 business days):
+- Email verification required before any metered feature.
+- Signup rate limits by address and by IP.
+- A honeypot field on the signup form.
+- Per-account and global daily caps on model calls, enforced in the product.
+- Disposable domains blocked.
+- Alerts on signup rate and daily spend.
+
+VERDICT: The fake accounts were removed, and the sending domain's reputation recovered over about a month.
+
+STATEMENT: "The AI feature was the reason people signed up. It was also a way for anyone in the world to spend my money, and it took nine days for someone to find it." - Ahmed Bensaid
+
+What stops a bot from calling your paid AI feature a thousand times tonight?
+
+https://launchstudio.eu/en/blog/spam-bots-and-abuse-on-anything-public-facing
 
 #SaaS #CyberSecurity #IndieHacker #AICoding #LaunchStudio #Manifera

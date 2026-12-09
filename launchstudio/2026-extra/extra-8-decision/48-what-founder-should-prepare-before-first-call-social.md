@@ -1,21 +1,27 @@
-📝 She spent 20 minutes the night before writing down 5 things she already knew. Her scoping call moved twice as fast - and caught two real gaps before a trade show full of technical eyes. ⏱️
+Preparing for your first scoping call? Tick what you could write down tonight:
 
-Most founders show up to their first call with "I think it needs some security stuff." That's fine - but a little prep changes everything. 🧠
+☐ Where your app runs (hosting, database)
+☐ How you take payments, and how many tiers
+☐ How many active paying users you have
+☐ Your actual deadline, and what happens on that date
+☐ What the app does, in plain words
 
-❌ "Needs security work" can mean a 1-day fix or a full rebuild - invisible until specifics surface
-❌ Describing your app by where it's HEADED, not where it actually stands, skews the scope
-❌ Vague budget signals lead to an ideal-case estimate that gets renegotiated later
-❌ Spending the first half of the call establishing basics wastes everyone's time
+How many did you tick? Saskia Overduin wrote down all five in twenty minutes the night before.
 
-✅ Know your hosting, database, and payment provider - that's precision enough
-✅ Separate what's actually live today from what's still planned
-✅ Say your real budget and timeline range out loud, upfront
-✅ Bring the urgency context (a launch date, a demo, a question you couldn't answer)
+Saskia, a former event planner turned founder in Oisterwijk, built PrepDeck with Lovable: an AI tool that generates run-of-show documents and vendor checklists for small event planning businesses. Her note: Supabase and Vercel, Stripe for a single subscription tier, 40 active paying users, and a wedding-industry trade show six weeks out, where she'd demo to potential reseller partners.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, we turn a plain description into an accurate fixed-price scope in a single call. 🛡️
+She had briefly tried looking up whether Stripe webhooks needed "signature verification", found the results confusing, and decided to just describe what PrepDeck did and let the scoping team ask the technical follow-ups. It saved more time than the research would have.
 
-Her result: accurate scope same-call, both gaps closed two weeks ahead of deadline. 🚀
+✔ The call skipped the basics and went straight to specifics: which endpoints handle subscription status, are webhook signatures verified, how is vendor data scoped per account
+✔ It found the subscription webhook unverified and vendor data improperly scoped across accounts, real risks with a curious, technical trade-show audience
+✔ An accurate fixed-price scope arrived by the end of the same call
 
-👉 See what to bring to your own first call: https://launchstudio.eu/en/blog/what-founder-should-prepare-before-first-call
+Launch Ready Package, payment and access control hardening: live in 9 business days, €1,550. Both gaps were closed two weeks before the trade show.
+
+"I thought I needed to understand my own tech stack better before that call would be useful. It turned out I just needed to write down the five things I already knew, and let them ask the technical questions." - Saskia Overduin
+
+What are the five things you already know about your app?
+
+https://launchstudio.eu/en/blog/what-founder-should-prepare-before-first-call
 
 #StartupPrep #AINativeFounder #LaunchStudio #Manifera #FirstCall #ProductionReady

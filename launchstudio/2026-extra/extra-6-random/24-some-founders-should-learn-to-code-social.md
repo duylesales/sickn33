@@ -1,20 +1,23 @@
-😬 Twan Hermans' app OogstData broke live, mid-demo, in front of a prospective pilot customer - a data import feature failed silently, showing stale harvest numbers instead of fresh ones. Rattled, he spent the weekend teaching himself to code so he could fix it himself. 📉
+The weekend Twan decided to learn to code (dramatized, real facts)
 
-Learning to code as a crisis response is almost always the wrong instinct. 🧠
+TWAN: OogstData broke during a live demo with our pilot customer. The data import failed silently and showed stale numbers instead of fresh harvest data.
+FRIEND: So call someone?
+TWAN: No. I'll learn enough code this weekend to fix it myself.
 
-❌ His weekend fix addressed a symptom without touching the actual underlying cause
-❌ In the process, he introduced a second bug - a data type mismatch that quietly corrupted historical records
-❌ The corruption wasn't discovered until the pilot customer tried to pull a historical report and got nonsensical numbers
-❌ A same-week fix turned into a two-week delay because of the extra damage
+He found tutorials, changed the import logic based on a partial understanding of what Bolt had generated, and believed he'd patched it. Two weeks later, the pilot customer pulled a historical report and got nonsensical numbers.
 
-✅ Call an experienced engineer immediately instead of self-teaching under pressure
-✅ Have someone untangle which code is original AI logic vs. your own patch before touching anything further
-✅ Save "learn to code" for genuine long-term literacy, not live production emergencies
+ENGINEER: First we need to separate the original AI-generated logic from your weekend patch. They behave differently under different conditions.
+TWAN: What did my patch do?
+ENGINEER: It treated a symptom, not the cause. And it introduced a second bug: a data type mismatch that corrupted part of the historical records every time the import ran.
+TWAN: And the original problem?
+ENGINEER: A missing error handler. The import should have surfaced the failure immediately instead of showing stale data. We'll fix that properly and reverse the corruption from the patch.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we exist specifically as the call you make instead of the tutorial you open. 🛡️
+Twan Hermans, a founder in Zaanstad, built OogstData with Bolt: an agricultural data tool. LaunchStudio's bug diagnosis, data recovery and import logic fix took 4 business days and cost €950. The historical records were restored, and a rescheduled demo went smoothly two weeks later than planned, saving the pilot relationship.
 
-His result: OogstData's import feature was fully repaired with proper error visibility, and the pilot relationship was salvaged after a rescheduled demo went smoothly two weeks later. 🚀
+"I thought learning to code myself would save time. It cost me exactly the two weeks I was trying to save, plus the two weeks it actually should have taken." - Twan Hermans
 
-👉 App breaking in front of a customer right now? Book a free 15-minute intro call before you open a tutorial: https://launchstudio.eu/en/blog/some-founders-should-learn-to-code
+When your app breaks mid-pilot, is a weekend of tutorials really the fastest fix?
+
+https://launchstudio.eu/en/blog/some-founders-should-learn-to-code
 
 #AINativeFounder #LaunchStudio #Manifera #LearnToCode #ProductionSupport

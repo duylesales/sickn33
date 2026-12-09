@@ -1,20 +1,27 @@
-🚨 One resident of Bram Kuiper's pilot HOA got a late notice for a bill he'd already paid. VvEKas, his Bolt-built finance tool, had been matching bank transfers to units with a literal string comparison - and "Unit 4B," "4-B," and "4B maart" don't match each other, even though they're the same payment. 😳
+An open letter to every founder building finance tools for homeowner associations
 
-In a demo, reconciliation looks solved: reference matches unit, balance updates, done. Real residents type payment references from memory, months after being told the format. 🧠
+Dear founder,
 
-❌ A literal string-match script - the default for most AI coding assistants because it's the simplest thing that passes a basic test - only catches the exact formats it was tested against
-❌ The failure mode isn't a crash, it's worse: payments get matched to the wrong unit or land in a manual review queue nobody checks
-❌ Several units showed as delinquent on the board's monthly report when they'd actually paid on time
-❌ One payment sat unmatched in the system for weeks before a resident got a late notice for money already paid
+How does your app decide which payment belongs to which unit?
 
-✅ Rebuild reconciliation with fuzzy string matching weighted by unit number, resident name, and amount
-✅ Generate a confidence score for every incoming payment, routing anything below a safe threshold to a manual review queue someone actually checks
-✅ Add a one-click reassignment tool and a full audit trail of every correction made
+Bram Kuiper, a founder in Middelburg, built VvEKas with Bolt: a finance tool for homeowner associations and co-ops covering dues tracking, expense logging and basic reporting. The pilot board liked how much manual spreadsheet work it removed.
 
-At **LaunchStudio**, reconciliation logic like this is a recurring fix across the AI-native finance tools we review - the same discipline Manifera applies to enterprise financial data work for clients like Statler BI. 🛡️
+Within the first full billing cycle, a gap appeared. VvEKas matched incoming bank transfers to units with a literal string comparison against the payment reference residents were asked to use. Residents typed references in slightly different formats: abbreviations, missing spaces, local language variants. A meaningful share of payments matched the wrong unit or landed in an unmatched queue nobody was monitoring. The monthly report showed several units as delinquent when they had paid on time. One resident got a late notice for a payment that had sat unmatched in the system for weeks.
 
-His result: VvEKas's next billing cycle reconciled with zero misattributed payments, clearing its unmatched queue within 48 hours instead of accumulating for weeks. 🚀
+LaunchStudio rebuilt the reconciliation engine:
+- fuzzy string matching weighted by unit number, resident name and amount, with a confidence score for every incoming payment,
+- anything below a safe threshold goes to a manual review queue the treasurer checks weekly,
+- a one-click reassignment tool, with a full audit trail of every correction.
 
-👉 Does your app touch real money and real bank data? Get a fixed-scope estimate first: https://launchstudio.eu/en/blog/hoa-community-ai-app-payment-reconciliation
+The next billing cycle reconciled with zero misattributed payments, and the unmatched queue cleared within 48 hours instead of piling up for weeks. Fuzzy-match reconciliation engine, confidence scoring and audit trail: 7 business days, €1,100.
+
+"I thought reconciliation was basically string-matching. It took one angry resident to learn it's actually a trust system, and trust systems need a lot more care than string-matching." - Bram Kuiper
+
+Treat reconciliation as trust,
+The LaunchStudio team
+
+P.S. Who checks your unmatched payments queue, and how often?
+
+https://launchstudio.eu/en/blog/hoa-community-ai-app-payment-reconciliation
 
 #AINativeFounder #LaunchStudio #Manifera #FinTech #PaymentReconciliation

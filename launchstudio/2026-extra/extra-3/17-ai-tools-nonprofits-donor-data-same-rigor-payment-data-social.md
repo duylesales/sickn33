@@ -1,20 +1,26 @@
-🚨 Every registered volunteer in Marijke's app could browse the full list of vulnerable beneficiaries awaiting help - including sensitive notes about their specific circumstances meant only for the case coordinator. Every spare euro had gone to the mission, not to access control. 😳
+An open letter to nonprofit founders building on a tight budget
 
-Nonprofit doesn't mean lower stakes - donor and beneficiary data often carries risk on par with, or beyond, commercial payment data. 🧠
+Dear founder,
 
-❌ Nonprofit AI tools get less production-readiness scrutiny simply because there's no direct revenue motive behind them
-❌ Beneficiary records can include financial hardship, health status, or immigration status - genuinely sensitive circumstances if exposed
-❌ Any registered volunteer could see the full beneficiary list, including private circumstance notes meant only for coordinators
-❌ Mission-first budgeting instinctively pushes every resource toward outreach, away from security work that doesn't visibly advance the mission
+You put every spare euro into the mission. So did Marijke Bosman.
 
-✅ Apply the same idempotency, webhook verification, and authentication rigor to donation processing as any commercial payment flow
-✅ Segment access so coordinators, case workers, and general volunteers each see only what their role needs
-✅ Frame security spend to a board as protection of the donor and beneficiary trust the whole mission actually depends on
+Marijke, a former social worker in Deventer, built HulpNetwerk with Lovable: an AI tool that matches local volunteers with vulnerable community members who need practical support. It was built on a tight, mission-focused budget that never included a dedicated security review.
 
-At **LaunchStudio**, we apply the same rigor to nonprofit AI tools as any commercial engagement - mission-first doesn't mean security-last. 🛡️
+The volunteer-matching feature let any registered volunteer see the full list of beneficiaries awaiting a match, including sensitive notes about their specific circumstances. That information was only ever meant for the case coordinator making final matching decisions, not for the wider pool of volunteers browsing opportunities.
 
-Marijke's result: proper access segmentation now restricts sensitive beneficiary details to coordinators, closing exposure to dozens of volunteers who never needed it. 🚀
+LaunchStudio implemented proper access segmentation:
+- beneficiary circumstance details restricted to coordinators,
+- general volunteers shown only the minimal information needed to express interest in a match.
 
-👉 Get your nonprofit's AI tool reviewed with the rigor its data actually deserves: https://launchstudio.eu/en/blog/ai-tools-nonprofits-donor-data-same-rigor-payment-data
+That closed a gap that had exposed genuinely sensitive personal circumstances to a far wider group than Marijke ever intended. Nonprofit-rate access control review and remediation: 5 business days, €1,300.
+
+"We put every spare euro into the actual mission, which felt like the responsible thing to do. It took someone specifically pointing out that our beneficiaries' sensitive circumstances were visible to dozens of volunteers who never needed to see any of that to make me realize security wasn't separate from the mission - it was protecting the trust the whole mission depends on." - Marijke Bosman
+
+Protecting trust is part of the mission,
+The LaunchStudio team
+
+P.S. Who in your organisation can see your most vulnerable people's details, and do they need to?
+
+https://launchstudio.eu/en/blog/ai-tools-nonprofits-donor-data-same-rigor-payment-data
 
 #AINativeFounder #LaunchStudio #Manifera #NonprofitTech #DataPrivacy

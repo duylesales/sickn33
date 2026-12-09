@@ -1,35 +1,22 @@
-⚙️ Two Cloudflare settings that made an app leak
+A salon owner opened her dashboard and, for a moment, saw appointments that weren't hers. Another salon's clients. Their names. Their phone numbers.
 
-Cache rule: Cache Everything
-SSL mode: Flexible
+Kapperplanner is Rik Smeets's booking app for hair salons, built with Lovable and Supabase: a public booking page per salon and a dashboard for staff. To make the public pages faster, a friend had put Cloudflare in front of everything, with a "Cache Everything" rule and Flexible SSL.
 
-Rik Smeets built Kapperplanner with Lovable and Supabase: online booking for hair salons, with a public booking page per salon and a dashboard for staff. To speed up the public pages, a friend put Cloudflare in front of everything, with those two settings.
+Within days, things went sideways. Some staff were stuck in a login loop. One owner saw the other salon's appointments. Mollie deposit webhooks failed, because Cloudflare's bot protection challenged them. And bots started making fake bookings on several public pages.
 
-Within days:
-• Staff members got stuck in a login loop on the dashboard
-• One salon owner briefly saw another salon's appointments, with clients' names and phone numbers
-• Mollie deposit webhooks failed, because bot protection challenged them
-• Bots made fake bookings on several public booking pages
+LaunchStudio sorted it out in 5 business days (€1,900):
+🔒 SSL switched to Full (strict), ending the login loops
+🧹 The broad cache rule removed. Only static assets and the booking pages' shared assets cached, app responses sent with "private, no-store" and excluded
+🧯 Edge caches purged, and the incident assessed for data exposure
+💳 Webhook paths excluded from bot challenges, protected by signature verification
+🤖 Turnstile on the booking form with server-side verification, rate limits on login and booking endpoints
+🌐 The app hostname on Vercel set to DNS-only, email records checked and preserved
 
-The corrected configuration (LaunchStudio, 5 business days, €1,900):
-
-SSL mode: Flexible ➜ Full (strict)
-That ended the login loops.
-
-Cache rule: Cache Everything ➜ removed
-Caching limited to static assets and shared assets of public booking pages. App responses sent with private, no-store headers and excluded. Edge caches purged, and the incident assessed for data exposure.
-
-Webhook paths: challenged ➜ excluded from bot challenges, protected by signature verification
-
-Booking form: open ➜ Turnstile, verified server-side
-
-Login and booking endpoints: unlimited ➜ rate limited
-
-App hostname on Vercel: proxied ➜ DNS-only, with email records checked and preserved
-
-The result: login loops and cross-salon exposure stopped immediately, deposits processed reliably again, and bot bookings fell to nearly zero. Public pages stayed fast thanks to asset caching, and Rik documented the setup so it won't happen again.
+The login loops and the cross-salon exposure stopped immediately. Deposits processed again. Bot bookings fell to nearly zero, and the public pages stayed fast thanks to asset caching. Rik documented the configuration so the next change won't repeat it.
 
 "Cloudflare was meant to make my app faster. Configured wrongly, it made it leak. Configured properly, it does both jobs it should." - Rik Smeets
+
+Is Cloudflare caching your logged-in pages?
 
 https://launchstudio.eu/en/blog/cloudflare-in-front-of-your-ai-built-app
 

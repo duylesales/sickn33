@@ -1,21 +1,23 @@
-🚨 There's roughly a dozen decisions between a finished-looking prototype and a product customers trust with their money - and almost no founder makes them in order, on purpose. 🤯
+Myths about walking into a scoping call.
 
-This is the framework behind this whole series - ten stages, start to finish: 🗺️
+Daan Verschuren spent four months building Ritmo, a scheduling tool for freelance music teachers, in Lovable, before reaching out to LaunchStudio. Instead of jumping straight to a quote request, he worked through the decisions in order first.
 
-❌ A payment provider chosen because a tutorial mentioned it, not because it fit
-❌ A launch date set because a co-founder pushed for it, not because constraints allowed
-❌ A technical partner hired for replying fastest, not for understanding AI code
-❌ Each skipped decision doesn't disappear - it resurfaces later, at a worse time
+MYTH: Keep your budget quiet so you don't get overcharged.
+FACT: Daan named his real constraint upfront: €4,000 remaining budget, five months of runway, no external deadline. Because he did, the team scoped a Launch Ready engagement that fit both, not a larger rebuild he couldn't have afforded or waited for.
 
-✅ Name your real budget, runway, and deadline before any vendor decision
-✅ Know your AI tool's likely gaps - Lovable, Bolt, Cursor, v0, Replit each fail differently
-✅ Match your production-readiness bar to your product type, not a generic checklist
-✅ Sequence compliance, money, and risk decisions, then launch with a real runbook
+MYTH: You can't know your risks until an engineer tells you.
+FACT: He identified Lovable's known gap pattern, permissions and data validation, as his most likely risk area, and recognised Ritmo as a booking product with a concurrency problem his demo had never surfaced, because he'd only ever tested it alone.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of engineering and 160+ delivered projects, this framework is the map behind every article in this series. 🧭
+MYTH: If the demo works in testing, it works.
+FACT: The scoping call confirmed it: under real concurrent usage, two teachers could be double-booked into the same time slot. Invisible in solo testing.
 
-His result: Daan named his constraints and product type honestly before requesting a quote - Ritmo launched in twelve days, concurrency bug fixed, GDPR compliance in place. 🚀
+MYTH: Compliance and payments get sorted after launch.
+FACT: Ritmo launched in twelve business days with the booking concurrency issue resolved, real payment processing through Mollie for Daan's largely Dutch customer base, and a documented GDPR-compliant data handling policy in place before his first paying student booked a lesson.
 
-👉 Start at Stage One - book a 15-minute call: https://launchstudio.eu/en/blog/the-complete-launch-decision-framework
+"I'd read enough to know I didn't want to find out my gaps the hard way. Going in with my constraints and my product type already named made the scoping call feel like a conversation, not an interrogation." - Daan Verschuren
+
+Could you name your budget, runway and product type before your scoping call?
+
+https://launchstudio.eu/en/blog/the-complete-launch-decision-framework
 
 #StartupFramework #AINativeFounder #SaaS #ProductionReady #LaunchStudio #Manifera

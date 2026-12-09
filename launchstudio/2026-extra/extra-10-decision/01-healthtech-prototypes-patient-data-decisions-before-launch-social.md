@@ -1,21 +1,30 @@
-🚨 Femke's triage app worked beautifully in demos. It also stored symptom descriptions in the same table as patient names, readable by any clinic staff account, and piped through a marketing tool with no Data Processing Agreement. 😳
+From "I agree to terms" to a clinic's privacy officer saying yes. RouteToRecovery, step by step.
 
-AI tools build a symptom field exactly like a name field. Here's why that's a problem the moment a real patient shows up: 🧠
+STEP 1: The product
+Femke Dijkstra built RouteToRecovery, a triage app for a small network of three physiotherapy clinics around Utrecht. Patients described their symptoms in a free-text field, and the app suggested which specialist to book. In demos, it worked beautifully.
 
-❌ One Supabase table, one RLS policy - every authenticated clinic account could read every patient's full symptom history
-❌ A general "I agree to terms" checkbox isn't explicit consent for special category health data under Article 9
-❌ Symptom text was flowing to a marketing email tool that had never seen a DPA
-❌ Lovable and Bolt projects on Supabase often default to a non-EU region nobody thought to check
+STEP 2: What was underneath
+Every symptom description sat in the same Supabase table as patients' names and phone numbers. One row-level security policy let any authenticated clinic staff account read every patient's full history. And the descriptions were sent on to a marketing email tool that had never seen a Data Processing Agreement.
 
-✅ Move symptom fields into a separate, encrypted table with staff-role access limited to a patient's own clinic
-✅ Add read-access logging so any clinic manager can answer "who opened this record, and when"
-✅ Replace the generic checkbox with a consent screen naming the specific purpose
-✅ List every sub-processor touching patient data before a clinic's procurement team asks for it
+STEP 3: Reclassify
+The review classed the symptom fields as special-category data and moved them into a separate, encrypted table, with staff-role access limited to the clinic a patient had actually booked with.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we turn "it's just a wellness log" into a build that survives a clinic's privacy review. 🩺
+STEP 4: Log access
+Read-access logging, so any clinic manager could see exactly who had opened a given record.
 
-Her result: RouteToRecovery signed its first clinic contract four weeks later, after the clinic's privacy officer reviewed the sub-processor list and access logs directly. 🚀
+STEP 5: Real consent
+The general "I agree to terms" checkbox was replaced with a specific consent screen naming what the symptom data was used for.
 
-👉 Find out what your patient data actually requires: https://launchstudio.eu/en/blog/healthtech-prototypes-patient-data-decisions-before-launch
+STEP 6: Clean data path
+The marketing tool was removed from the data path entirely, replaced by a transactional email provider covered by a proper DPA.
+
+STEP 7: The contract
+Four weeks later, RouteToRecovery signed its first clinic contract, after the clinic's own privacy officer reviewed the sub-processor list and access-log capability directly. Launch Ready Package: live in 12 business days, €3,100.
+
+"I thought GDPR meant a cookie banner. I didn't know my symptom field needed its own consent screen until someone showed me what 'special category data' actually meant for my database." - Femke Dijkstra
+
+Which of your free-text fields might be collecting special-category data?
+
+https://launchstudio.eu/en/blog/healthtech-prototypes-patient-data-decisions-before-launch
 
 #HealthTech #GDPR #StartupFounders #DataPrivacy #LaunchStudio #Manifera

@@ -1,20 +1,30 @@
-⏳ Iris van Beek built TuinPlan, a landscaping quote tool, using Lovable - and told her one remaining pilot customer "two weeks from done" for four consecutive months straight. She meant it every single time. 😅
+Four months of "two weeks from done" (dramatized, real facts)
 
-Each fix revealed a new door instead of closing the loop - that's the real trap. 🧠
+PILOT CUSTOMER: Iris, how close is TuinPlan?
+IRIS: Two weeks from done.
 
-❌ Quote calculations that didn't handle multi-day jobs correctly
-❌ A scheduling conflict that only appeared when two crews were booked the same week
-❌ An email notification that silently failed for a specific customer domain format
-❌ By month four, Iris no longer trusted her own "two weeks" even as she said it
+A month later.
 
-✅ Stop asking "how long until this feels done" and ask whether every input path and edge case has actually been tested
-✅ Get a structured external review to turn an open-ended feeling into a finite, itemized list
-✅ Price and scope each item individually instead of estimating the whole project as one blob
+PILOT CUSTOMER: And now?
+IRIS: Two weeks. I fixed the quote calculations, but multi-day jobs weren't handled correctly.
 
-At **LaunchStudio**, our Ho Chi Minh City team - Manifera's main engineering center - handles a steady stream of founders stuck in exactly this "two more weeks" loop. 🛡️
+Another month.
 
-Her result: the itemized list of eleven issues took nine business days to close, and Iris relaunched to her pilot customer with a completion date she actually hit. 🚀
+IRIS: Two weeks. There's a scheduling conflict that only shows up when two crews are booked in the same week.
 
-👉 Stuck saying "two weeks" for the third month in a row: https://launchstudio.eu/en/blog/founders-underestimate-almost-done
+Month four.
+
+IRIS: An email notification silently fails for one specific customer domain format. I meant it every time. I just don't trust my own estimates anymore.
+ENGINEER: Then stop estimating from the inside. We'll run a structured production-readiness review and draw the actual boundary of what's left.
+IRIS: And?
+ENGINEER: Eleven specific issues across quoting logic, scheduling conflicts and notification handling. Each with its own scope and time estimate. A finite, priced list instead of "almost done".
+
+Iris van Beek, a founder in Weesp, built TuinPlan with Lovable: a landscaping quote tool, with one pilot customer ready to pay once it was finished. The itemised list took nine business days to close: production-readiness review, quoting logic fixes, and scheduling and notification hardening, €1,400. She relaunched to her pilot customer with a completion date she actually hit.
+
+"I wasn't lying every time I said two weeks. I just had no way of knowing how much I didn't know. Having someone else draw the actual boundary of what was left was the only thing that worked." - Iris van Beek
+
+How many times have you said "two weeks from done"?
+
+https://launchstudio.eu/en/blog/founders-underestimate-almost-done
 
 #AINativeFounder #LaunchStudio #Manifera #AIPrototype #ProductionReady

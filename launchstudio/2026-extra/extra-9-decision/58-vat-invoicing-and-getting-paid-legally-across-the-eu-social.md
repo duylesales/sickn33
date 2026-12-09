@@ -1,21 +1,23 @@
-🚨 Sell a €10 subscription to a consumer in Germany and you owe German VAT, at Germany's rate, even if your company has never set foot there. 😳
+"Stripe handles taxes" vs invoices a finance team can actually process. Kasboekje, before and after.
 
-There's a specific EU mechanism built to avoid registering separately in every member state - knowing it exists and using it right are different things: 🧠
+Daan Peeters built Kasboekje, a bookkeeping SaaS for freelancers, using Cursor and Stripe. He sold mainly B2C across Benelux, with a small but growing base of small-business B2B customers elsewhere in the EU.
 
-❌ Believing "Stripe handles taxes" equals producing a legally compliant invoice
-❌ A German B2B customer's finance team rejecting an invoice with no VAT breakdown
-❌ Cross-border sales quietly crossing the €10,000 threshold months before anyone noticed
-❌ No sequential invoice numbering, no reverse-charge note, no separate VAT line anywhere
+BEFORE ➜ AFTER
 
-✅ Register once for VAT OSS instead of separately in every EU member state you sell into
-✅ Verify a claimed B2B customer's VAT number against VIES before applying reverse charge
-✅ Configure a billing tool like Stripe Tax to calculate destination-rate VAT automatically
-✅ Get an accountant to confirm your invoice format meets the mandatory content list
+Never registered for OSS, reasoning that Stripe "handled taxes" ➜ Registered for OSS
+Cross-border B2C sales that had quietly crossed the €10,000 OSS threshold four months earlier ➜ Stripe Tax reconfigured for destination-rate VAT calculation
+No reverse-charge notation for B2B customers ➜ Reverse-charge logic handled automatically
+One combined total, no separate VAT line ➜ Full mandatory invoice content
+No sequential invoice numbering ➜ Sequential numbering built into a rebuilt template
+A German B2B customer's finance team rejecting an invoice outright, unable to reclaim VAT ➜ Invoices a finance team can process
+Months of undercharged or miscalculated VAT on a meaningful share of EU consumer sales ➜ His accountant handling the back-filing correction for the months before OSS registration
 
-At **LaunchStudio**, backed by Manifera's 11+ years supporting EU software companies, we check whether a payment integration produces a genuinely compliant invoice. 🧾
+The trigger wasn't an audit. It was one rejected invoice.
 
-His result: OSS registration completed, Stripe Tax reconfigured for automatic reverse charge, and a template his accountant could finally stand behind. 🚀
+"I genuinely thought Stripe handled all of this by default. It handles the payment. It does not automatically handle whether the invoice it generates is actually legal." - Daan Peeters
 
-👉 Talk to an engineer who can review your billing setup against VAT rules: https://launchstudio.eu/en/blog/vat-invoicing-and-getting-paid-legally-across-the-eu
+When did you last check your cross-border sales against the €10,000 OSS threshold?
+
+https://launchstudio.eu/en/blog/vat-invoicing-and-getting-paid-legally-across-the-eu
 
 #SaaS #VATCompliance #LaunchStudio #Manifera #EUStartups #ScaleUp

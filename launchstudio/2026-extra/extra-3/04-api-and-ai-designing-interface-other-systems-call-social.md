@@ -1,20 +1,20 @@
-🚨 Sietse built a straightforward API endpoint for VoorraadSync at a client's request, letting their ERP system pull forecast data every morning. Then a misconfigured retry setting in that client's system started resending failed requests every few seconds instead of backing off - and because Sietse had never added rate limiting, it slowed the product down for every other customer at the same time. 😬
+One client's retry loop slowed down everyone else. VoorraadSync, before and after.
 
-The moment someone else's system calls your API, you're not the client deciding how carefully to behave anymore - you're the one being depended on. 🧠
+Sietse Groenewoud, a former supply chain analyst in Enschede, built VoorraadSync with Bolt: an AI tool forecasting inventory reorder points for small wholesale distributors. At one client's request, he added a straightforward API endpoint so their internal ERP system could pull forecast data automatically each morning. Then a misconfigured retry setting in that ERP integration started resending failed requests every few seconds instead of backing off.
 
-❌ A change that looks like a harmless internal refactor can silently break every external integration built against your API's old response shape
-❌ Without per-integrator rate limiting, one buggy retry loop or unexpectedly popular use case can take down performance for everyone else
-❌ Documentation isn't optional once external developers need to understand your API without asking you directly
-❌ Session-based login used for your own frontend isn't the same authentication model external integrators actually need
+BEFORE ➜ AFTER
 
-✅ Add per-integrator rate limiting so one client's system gets contained without affecting anyone else
-✅ Build in a versioning strategy from the start - retrofitting it once integrators are live is far more disruptive
-✅ Clear, documented error responses tell an integrator's system exactly what's happening instead of leaving it to silently retry forever
+No rate limiting on the API endpoint ➜ Per-integrator rate limiting
+One integrator's request flood slowed response times for every other customer ➜ One integrator can't degrade the product for everyone else
+The ERP silently retried indefinitely ➜ Clear, documented error responses telling an integrator exactly what's happening
+An API built only with himself in mind ➜ External API hardening, including versioning and documentation, ready for this and any future integrator
 
-At **LaunchStudio**, we design and harden external-facing APIs specifically for AI-native products moving from internal-only to integrator-ready. Backed by Manifera's experience building and securing production APIs for enterprise clients including Vodafone. 🛡️
+External API hardening (rate limiting, versioning, documentation): 5 business days, €1,350.
 
-His result: per-integrator rate limiting and documented error handling closed the gap before it could recur - with this or any future integrator. 🚀
+"One client's automated system accidentally hammered my API, and because I'd never planned for anyone besides myself calling it, there was nothing stopping it from slowing the whole product down for everyone else at the same time." - Sietse Groenewoud
 
-👉 Get your API ready for people whose code you'll never see: https://launchstudio.eu/en/blog/api-and-ai-designing-interface-other-systems-call
+What stops one client's integration from slowing down your whole product?
+
+https://launchstudio.eu/en/blog/api-and-ai-designing-interface-other-systems-call
 
 #AINativeFounder #LaunchStudio #Manifera #APIDesign #RateLimiting

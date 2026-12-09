@@ -1,20 +1,22 @@
-🚨 Willemijn's BoekhoudGemak already had several hundred paying customers when she added an AI-generated expense-categorization feature using Cursor. The new feature queried the transaction database directly - with a broader permission scope than the rest of the app used, a shortcut nobody had specifically checked against the app's existing, more carefully scoped rules. 😳
+An AI feature, bolted onto a live product (dramatized, real facts)
 
-A new AI feature bolted onto a live product inherits none of a prototype's grace period - a gap in it reflects immediately on a product people already trusted yesterday. 🧠
+WILLEMIJN: BoekhoudGemak has several hundred paying customers. We're adding an AI expense-categorisation feature, built with Cursor, that learns from each customer's historical spending.
+ENGINEER: How does it read the transaction data?
+WILLEMIJN: It queries the existing transaction database directly.
+ENGINEER: With which permissions?
+WILLEMIJN: A broader scope than the rest of the app. It made the feature quicker to build.
+ENGINEER: Has anyone checked that scope against your existing data access rules?
+WILLEMIJN: Not specifically. We treated it like any other feature.
+ENGINEER: It isn't. It touches the same sensitive data your whole product is carefully built around. And here it's not a handful of prototype test accounts. It's several hundred customers' live financial data.
+WILLEMIJN: So we fix it before general release.
+ENGINEER: We tighten the AI feature's database access to the same per-customer isolation the rest of BoekhoudGemak already enforces.
 
-❌ An AI feature typically needs access to data your app already holds - meaning its own security posture now determines whether that sensitive data gets a new path out
-❌ An AI model API call is a new external dependency your uptime never had before, and a new source of cost variability your budget never priced in
-❌ Treating a new AI feature as "just another feature," reviewed as casually as a UI tweak, misses how much has actually changed underneath
-❌ Isolated testing of the new feature alone wouldn't have caught this - the gap only appears when compared against the rest of the existing system
+Willemijn Dekkers, a founder in Haarlem, got that targeted review of the new AI feature's data access from LaunchStudio before general release: 4 business days, €1,050.
 
-✅ Review a new AI feature's data access, external dependency, and cost exposure as its own dedicated pass, not folded into general feature QA
-✅ Match the new feature's permission scope to the same per-customer isolation the rest of the product already enforces
-✅ Do this review before general release, closing any window where the gap sits live against real customer data
+"We treated the AI feature like any other feature we'd shipped before, and it genuinely wasn't - it touched the same sensitive data our whole existing product was built carefully around, with a permission shortcut nobody had specifically checked against." - Willemijn Dekkers
 
-At **LaunchStudio**, we review AI features added to already-live products with this exact distinction in mind, drawing on Manifera's experience integrating new capabilities into production systems already serving real enterprise users. 🛡️
+Does your new AI feature follow the same data rules as the rest of your app?
 
-Her result: the broader permission scope was caught before general release, tightened to match BoekhoudGemak's existing data access rules - closing a gap that would have sat against several hundred live customers' financial data. 🚀
-
-👉 Get your new AI feature reviewed before it touches customers you already have: https://launchstudio.eu/en/blog/ai-in-app-bolt-on-feature-vs-ai-native-product
+https://launchstudio.eu/en/blog/ai-in-app-bolt-on-feature-vs-ai-native-product
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #AIFeatures

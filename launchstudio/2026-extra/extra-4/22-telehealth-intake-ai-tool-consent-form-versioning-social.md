@@ -1,20 +1,22 @@
-🚨 A patient asked ConsultVoor, during a routine intake update, whether her data was being shared with a new referral partner. The practice couldn't answer - because they couldn't confirm she'd ever agreed to that specific arrangement. Her consent was months out of date and nobody knew it. 😳
+A patient asked a simple question during a routine intake update: "Is my data shared with the new referral partner?"
 
-A checkbox at signup proves consent to whatever terms existed *that day*. It says nothing about the policy you're running today. 🧠
+The practice couldn't confirm that the patient had ever agreed to it.
 
-❌ Consent was stored as a single unversioned flag with no link to specific policy text
-❌ When the practice updated its data-sharing policy, hundreds of existing patients were never re-prompted to review or accept it
-❌ They kept booking sessions under a consent record tied to a policy that no longer reflected how their data was actually used
-❌ Nothing in a prompt like "add a consent form to onboarding" implies re-consent when terms change - so it never gets built
+The practice used ConsultVoor, an intake tool for allied-health telehealth practitioners such as physiotherapists and dietitians, built with Bolt by Merel van Dam, a founder in Hilversum. New patient onboarding included a standard consent form covering how patient data would be stored and shared with referring practices. A checkbox at signup. Merel thought consent was a solved problem.
 
-✅ Treat the consent form itself as a versioned entity - every published version gets a unique ID and timestamp
-✅ Link every patient's consent record to the specific version they agreed to
-✅ Trigger an automatic re-consent gate the moment a new version publishes, blocking further bookings until confirmed
+Then, several months in, the practice updated its data-sharing policy to include a new referral partner. The change was published in the app. But existing patients, hundreds of them, were never asked to review or accept the new terms. They kept booking sessions under a consent record tied to a policy version that no longer described how their data was actually used.
 
-At **LaunchStudio**, we treat versioned consent tied to a gating check as a standard review item, not an edge case - a pattern Manifera has run in regulated, enterprise environments for over 11 years. 🛡️
+LaunchStudio's review found consent stored as a single, unversioned flag, with no link to any specific policy text. The fix:
+- versioned consent records tied to specific form content,
+- a re-consent gate that triggers automatically whenever a new version is published,
+- further bookings blocked until existing patients explicitly re-confirm.
 
-Merel's result: ConsultVoor can now show exactly which policy version any patient agreed to, at any point in time - and no update goes live without existing patients being re-prompted. 🚀
+The practice can now show, for any patient at any point in time, exactly which version of the policy they agreed to. Consent versioning and re-consent gating: 6 business days, €1,300.
 
-👉 Running a telehealth or intake tool built with AI? Get a free look at your consent flow: https://launchstudio.eu/en/blog/telehealth-intake-ai-tool-consent-form-versioning
+"I genuinely thought consent was a solved problem because we had a checkbox at signup. It never occurred to me that updating our policy meant our existing patients were technically still consenting to something we'd already changed." - Merel van Dam
+
+When your policy changes, what happens to consent your users gave to the old version?
+
+https://launchstudio.eu/en/blog/telehealth-intake-ai-tool-consent-form-versioning
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #HealthTech

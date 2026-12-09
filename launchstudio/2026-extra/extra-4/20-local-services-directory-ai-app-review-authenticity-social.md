@@ -1,20 +1,25 @@
-🚨 One of the directory's top-rated plumbers suddenly got a cluster of one-star reviews within a single afternoon - all vague, generic complaints, none tied to a real booking. The founder investigated and found the review form had no check tied to actual bookings at all. Anyone could review anyone, logged in or not. He couldn't prove it was a competitor, and couldn't remove the reviews with confidence either. 😳
+Review myths, from a directory where a competitor wrote the reviews.
 
-Reviews aren't a nice-to-have feature on a trust-based directory. They're the entire product - and an unverified review form is an open microphone with your best provider's name already filled in. 🧠
+Cas Rademaker, a founder in Leeuwarden, built VakmanVind: a local directory connecting homeowners with plumbers, electricians and contractors. He started with v0 for the frontend and later connected a backend for bookings and provider profiles. Providers were building solid review histories from genuine customer feedback.
 
-❌ v0's reviews section shipped as a form, a star rating, and a submit button - with no check on who's allowed to submit one
-❌ Nothing tied a review to whether the reviewer ever actually booked, paid for, or received the service
-❌ A competitor, an ex-employee, or a well-meaning stranger could all post a review indistinguishable from a genuine one
-❌ Your best providers are the ones most worth attacking - and the ones most likely to leave if you can't guarantee review authenticity
+MYTH: Reviews build trust automatically.
+FACT: One of VakmanVind's top-rated plumbers suddenly got a cluster of one-star reviews in a single afternoon. Vague, generic complaints. No booking reference behind any of them.
 
-✅ Tie review eligibility directly to a completed, platform-tracked booking record
-✅ Add a "Verified Booking" badge so genuine reviews carry meaningfully more weight than an anonymous rating
-✅ Enforce it as a database-level constraint tied to the booking system, not a frontend label anyone can bypass
+MYTH: Only real customers will bother to leave reviews.
+FACT: The review form had no link to actual bookings. Any visitor could review any provider, logged in or not. The pattern strongly suggested a competitor had targeted the plumber.
 
-At **LaunchStudio**, we build trust and verification systems as standard for directories and two-sided marketplaces - the architecture that makes "reviews build trust" actually true. Backed by Manifera's 11+ years of production engineering. 🛡️
+MYTH: You can always tell fake reviews from real ones.
+FACT: Cas couldn't prove anything, or remove the reviews with confidence. The system had no way to distinguish a real customer from a fabricated one.
 
-Cas's result: every new review on VakmanVind is now cryptographically tied to a real, completed booking, making a repeat of the fabricated review attack structurally impossible. 🚀
+MYTH: Verification is a nice-to-have.
+FACT: LaunchStudio rebuilt the review system so submission is only possible against a completed booking tied to that provider and reviewer account. Qualifying reviews get a "Verified Booking" badge, and existing unverified reviews were flagged for Cas to review and remove. Booking-verified review system, verified badge and retroactive review audit: 3 business days, €600.
 
-👉 Building a directory or marketplace on v0? Send us your review flow for a free technical read: https://launchstudio.eu/en/blog/local-services-directory-ai-app-review-authenticity
+Every new review is now cryptographically tied to a real, completed booking.
+
+"I built the reviews feature to build trust between homeowners and tradespeople. I never imagined it would be the exact feature someone used to attack one of my best providers." - Cas Rademaker
+
+Who can leave a review in your app, and how do you know they were a real customer?
+
+https://launchstudio.eu/en/blog/local-services-directory-ai-app-review-authenticity
 
 #AINativeFounder #LaunchStudio #Manifera #LocalServices #TrustAndSafety

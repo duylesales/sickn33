@@ -1,20 +1,21 @@
-🤖 Merel Timmermans built AfspraakSlim, a scheduling SaaS, using v0 with a connected backend - and assumed her AI chat assistant would fully replace human support. For a while, that looked like a reasonable bet. 😳
+The bot handled everything, until the moment it mattered most. AfspraakSlim, before and after.
 
-Then real usage hit the edge cases the bot couldn't touch. 🧠
+Merel Timmermans, a founder in Nunspeet, built AfspraakSlim so small service businesses could manage bookings without manual back-and-forth. Its AI chat assistant handled the bulk of questions smoothly in early testing, and kept up with routine "how do I reschedule" questions once real customers signed up.
 
-❌ Two customers got double-booked into the same slot after a syncing delay
-❌ A refund dispute over a cancelled service had no framework the assistant could evaluate
-❌ The bot gave generic, unhelpful answers, with no human anywhere in the loop to catch the frustration
-❌ Several affected users left negative reviews before Merel even knew there was a problem
+BEFORE ➜ AFTER
 
-✅ Define in advance which categories of requests get handed off, not attempted - anything involving money or a dispute
-✅ Build a handoff system that detects double-booking conflicts and refund disputes automatically
-✅ Route flagged requests straight to a real inbox with full context attached, instantly
+Two customers booked into the same slot due to a syncing delay, met with a generic bot reply ➜ Double-booking conflicts detected and routed straight to Merel's inbox with full context
+A customer disputing a charge after a provider cancelled without proper notice, met with a generic reply ➜ Refund disputes routed to a real person the same way
+No human anywhere in the loop ➜ Disputes and conflicts reach a real person within minutes instead of festering unanswered
+Negative reviews posted before Merel even knew there was a problem ➜ Merel sees exactly the requests that need her
+A bot expected to handle everything ➜ The assistant still handles routine scheduling questions on its own
 
-At **LaunchStudio**, our engineers work out of Ho Chi Minh City alongside teams in Amsterdam and Singapore, building exactly this kind of handoff logic for SaaS founders who started with an AI-only support assumption - the same enterprise-grade engineering standard behind Manifera's web app development work. 🛡️
+LaunchStudio engineers built the handoff system that detects exactly these categories and leaves the rest automated. Support handoff logic and escalation routing: 7 business days, €1,050. AfspraakSlim now resolves the vast majority of requests automatically.
 
-Her result: AfspraakSlim now resolves the vast majority of requests automatically, while disputes and conflicts reach a real person within minutes instead of festering unanswered. 🚀
+"I genuinely thought the bot could handle everything. It handled everything until the moment it mattered most, and then it handled nothing." - Merel Timmermans
 
-👉 Is your product's entire support plan currently "the bot handles it"? See what a proper fallback path looks like: https://launchstudio.eu/en/blog/ai-saas-never-needs-human-support
+Which requests should your AI assistant never try to answer alone?
+
+https://launchstudio.eu/en/blog/ai-saas-never-needs-human-support
 
 #AINativeFounder #LaunchStudio #Manifera #AISaaS #ProductionReady

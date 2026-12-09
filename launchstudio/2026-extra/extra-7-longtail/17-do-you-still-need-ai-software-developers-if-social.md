@@ -1,19 +1,25 @@
-🚨 Pieter Van Damme built "FactuurFlow," an invoicing tool for B2B service businesses, in Cursor over six weeks - then pushed an update straight to production over FTP and broke invoice PDF generation for every single user. No staging environment caught it. He found out from a client's email. 😳
+An open letter to every founder who still deploys by hand
 
-Every manual deploy was a small gamble, and Pieter only learned the odds after he lost one. 🧠
+Dear founder,
 
-❌ Deployment meant manually building the app locally and uploading it over FTP, a process learned from an old tutorial and never revisited
-❌ No staging environment existed to catch a broken feature before it reached live users
-❌ Rolling back meant guessing which of several local folders held the last working version - twenty stressful minutes he didn't want to repeat
+Pieter Van Damme, a founder in Ghent, built FactuurFlow with Cursor over about six weeks: an invoicing tool for small B2B service businesses. Clients generate invoices, track payment status and send automated reminders. The app worked well.
 
-✅ Set up a real CI/CD pipeline connected to his existing code repository
-✅ Added a staging environment so changes get verified before going live
-✅ Configured automated monitoring plus a clear, versioned history of every deploy
+Deployment was another story. Pieter built the app locally and uploaded the result to his hosting provider over FTP, a process from an old tutorial he had never revisited. It held together, until he pushed an update that broke invoice PDF generation, live, for every user. No staging environment had caught it. He found out when a client emailed to ask why their invoice download returned an error. Rolling back meant trying to remember which of several local folders held the last working version: a stressful twenty minutes he didn't want to repeat.
 
-At **LaunchStudio**, wrapping proper deployment infrastructure around code that already works is the whole job - the same production discipline Manifera's Amsterdam-based engineers, at Herengracht 420, have applied for 11+ years. 🛡️
+Afterwards, he brought FactuurFlow to LaunchStudio. In 7 business days, for €2,100, engineers:
+- set up a CI/CD pipeline connected to his existing code repository,
+- added a staging environment to verify changes before they go live,
+- and configured automated monitoring that flags errors immediately, instead of waiting for a client to notice.
 
-Pieter's result: when a second, unrelated bug surfaced weeks later, he isolated the exact deploy that caused it within minutes - pure guesswork under his old process. 🚀
+The setup also gave him something he hadn't asked for: a versioned history of every deploy, showing exactly what changed between any two releases. When an unrelated minor bug surfaced a few weeks later, Pieter isolated the deploy that introduced it within minutes. Under FTP, that would have been guesswork.
 
-👉 Still deploying by hand and hoping for the best? Here's what actually changes: https://launchstudio.eu/en/blog/do-you-still-need-ai-software-developers-if-a-prompt-built-your-app
+"The app itself was never the problem. It was that every deploy was a small gamble, and I only realized how bad the odds were after I lost one." - Pieter Van Damme
+
+Wishing you boring deploys,
+The LaunchStudio team
+
+P.S. If your last deploy broke something, how quickly could you get back to the version before it?
+
+https://launchstudio.eu/en/blog/do-you-still-need-ai-software-developers-if-a-prompt-built-your-app
 
 #AINativeFounder #LaunchStudio #Manifera #DevOps #CursorAI

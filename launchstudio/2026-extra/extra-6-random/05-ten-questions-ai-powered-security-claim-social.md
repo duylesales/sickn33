@@ -1,20 +1,19 @@
-🔍 Fenna Aarden built "ZorgMeld," a care coordination app, using Lovable. Before launch she ran a third-party "AI-powered security scan" and got a clean result - reassured, she moved forward with her launch plan. 😳
+Fenna Aarden ran an "AI-powered security scan" before launch. It came back clean.
 
-A green checkmark can mean almost anything. That's the problem. 🧠
+Fenna, a founder in Nijmegen, built ZorgMeld with Lovable: a care coordination app. Before launch, she signed up for a third-party tool advertising AI-powered security scanning, ran it, and got a green checkmark. Reassured, she moved ahead with her launch plan.
 
-❌ The scan only checked for hardcoded passwords and obviously exposed credentials in the source code
-❌ It never touched the bigger issue in ZorgMeld's data layer at all
-❌ Care coordinators could access patient records from other coordinators' caseloads by adjusting a request parameter
-❌ The clean scan gave her false confidence in exactly the area where the real risk lived
+What the scan actually checked: hardcoded passwords and obviously exposed credentials in the source code. Useful, but a small slice of what security covers.
 
-✅ Run a full authorization audit alongside standard credential checks, not instead of them
-✅ Implement server-side authorization tied to each user's actual assignments, not just their login
-✅ Treat a clean automated scan as a starting point, not a conclusion, for anything handling sensitive data
+What it never touched: ZorgMeld's data layer. Care coordinators could access patient records from other coordinators' caseloads just by adjusting a request parameter. No authorisation check tied record access to a coordinator's actual assignment. The clean result had given her false confidence in exactly the area where the real risk was.
 
-At **LaunchStudio**, Manifera's 120+ engineers combine automated checks with real human verification of authorization and data-access logic - coordinated in part through our Singapore hub. 🛡️
+A colleague referred her to LaunchStudio for a second opinion before launch. Engineers ran a full authorisation audit alongside the credential checks, found the caseload-access gap, and implemented server-side authorisation tied to each coordinator's actual patient assignments. The kind of check that requires understanding the data model, not just scanning code for suspicious strings.
 
-Her result: ZorgMeld now enforces authorization checks scoped to each coordinator's caseload, closing a gap the original "AI-powered" scan was never built to find. 🚀
+Full authorisation audit and caseload-access fix: 5 business days, €1,100.
 
-👉 Ran a security scan and got a clean result? Send us your prototype link and we'll tell you honestly what a real review would find: https://launchstudio.eu/en/blog/ten-questions-ai-powered-security-claim
+"The scan gave me a green checkmark. It just didn't check the thing that actually mattered for a healthcare app." - Fenna Aarden
+
+What did your last security scan actually check, and what did it skip?
+
+https://launchstudio.eu/en/blog/ten-questions-ai-powered-security-claim
 
 #AINativeFounder #LaunchStudio #Manifera #SecurityScanning #Authorization

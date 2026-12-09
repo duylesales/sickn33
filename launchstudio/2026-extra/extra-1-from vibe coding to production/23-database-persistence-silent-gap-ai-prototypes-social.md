@@ -1,21 +1,26 @@
-🚨 Every client record he'd entered over 3 weeks - just gone, overnight, after a routine feature update. The app looked identical. Nothing warned him. 💾
+CASE FILE: Three weeks of client data, gone after a routine update
 
-"I refreshed the page and my data was still there" tells you almost nothing about whether it survives a real restart. 🧠
+SUBJECT: VermogenOverzicht, built by Peter Jacobs, a former financial advisor in Alphen aan den Rijn, with Bolt. An AI tool helping small independent financial advisors track client portfolio summaries and generate periodic review reports. Peter had used it for several weeks with three real advisory clients' portfolio data while still adding features.
 
-❌ A page refresh test only proves data survives on YOUR machine, in YOUR session
-❌ In-memory storage vanishes completely the moment the server process restarts
-❌ Deployments - something you'll do constantly - often restart that process
-❌ An untested backup is a backup whose real reliability is simply unknown
+INCIDENT: After a routine feature update, Peter opened the app the next morning. Every client record from the previous three weeks was gone. The app looked and worked exactly the same. He first assumed it was a display bug.
 
-✅ Test it properly: save data, restart the server process (not just refresh), check it's still there
-✅ "Real database" solves restart loss - it does NOT automatically solve backup loss
-✅ Automated, regularly-scheduled backups with an actual tested restore process
-✅ This can happen to technically skilled founders too, not just non-technical ones
+EVIDENCE:
+- Since its earliest version, VermogenOverzicht stored data in the application's in-memory state.
+- It had never been migrated to genuine database storage as features were added.
+- Every deployment restarted the process and erased everything that lived only in memory.
+- This would have repeated, silently, with every future deployment.
 
-At **LaunchStudio**, we verify and migrate your storage to genuinely durable, backed-up infrastructure as standard. Backed by Manifera's experience running production databases across 160+ projects. 🛡️
+REMEDY (LaunchStudio, 5 business days, €1,650):
+- Migration to a properly configured PostgreSQL database.
+- Automated daily backups.
+- A verified restore process.
 
-His result: migrated to PostgreSQL with automated daily backups and a verified restore process - before it happened again. 🚀
+VERDICT: The data now survives deployments.
 
-👉 Find out if your data survives a restart, not just a refresh: https://launchstudio.eu/en/blog/database-persistence-silent-gap-ai-prototypes
+STATEMENT: "The app looked exactly the same before and after. Nothing about the interface ever suggested my data wasn't actually safe. It took losing three weeks of real client information to find out that 'it works when I refresh the page' meant almost nothing about whether it would survive an actual update." - Peter Jacobs
+
+Where does your app actually keep its data between deployments?
+
+https://launchstudio.eu/en/blog/database-persistence-silent-gap-ai-prototypes
 
 #AINativeFounder #LaunchStudio #Manifera #VibeCoding #DataLoss

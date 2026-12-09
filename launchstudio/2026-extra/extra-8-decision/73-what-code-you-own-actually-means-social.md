@@ -1,21 +1,25 @@
-🚨 She "owned the code" for eight months. She couldn't deploy it, couldn't access her own database, and couldn't hand it to another developer. She owned a piece of paper - not a product. 😳
+CASE FILE: Ownership that was only on paper
 
-Every developer says "you own the code." Legal ownership and practical ownership are different things, and the gap between them is exactly the size of what you can actually do without calling the person who wrote it. 🧠
+SUBJECT: ConsultIQ, the first SaaS product of Iris Willems, a former management consultant in Amsterdam. Built by a freelance developer who assured her she owned the code.
 
-❌ The Git repo lived on the freelancer's GitHub account - she had "collaborator" access, not ownership, and couldn't transfer it without his approval
-❌ The app was deployed on the freelancer's Heroku account - no credentials, no way to redeploy anywhere else
-❌ The database sat on the freelancer's Supabase project - her own data living on infrastructure she didn't control
-❌ Zero environment variables documented - a new developer couldn't even run the app locally
+TRIGGER: The freelancer took a new full-time job and became unavailable for three months. Iris tried to hire a different developer to add features.
 
-✅ Full repository transfer to her own GitHub account, complete commit history intact
-✅ Database migrated to her own Supabase account, deployment moved to her own Vercel account
-✅ Every environment variable and credential documented and handed over
-✅ A 10-point ownership checklist LaunchStudio meets as standard on every single engagement
+EVIDENCE:
+- The Git repository sat on the freelancer's GitHub account. Iris was a collaborator but couldn't transfer it without the owner's approval.
+- The app was deployed on the freelancer's Heroku account. Iris had no credentials and couldn't redeploy elsewhere.
+- The database lived in the freelancer's Supabase project. Her data was on someone else's infrastructure.
+- No environment variables were documented, so the new developer couldn't run the app locally.
 
-At **LaunchStudio**, backed by Manifera's team, "you own the code" means you can walk away and never need to call us again - code that's AI-readable and still extendable with Lovable, Cursor, or Bolt. 🔍
+REMEDY (LaunchStudio, Launch Ready Package, infrastructure migration, ownership transfer and production hardening, live in 9 business days, €2,600):
+- Step 1, technical extraction: repository cloned, database migrated to Iris's own Supabase account, app redeployed to her own Vercel account, every environment variable documented.
+- Step 2, the hardening she originally wanted: security fixes, payment integration and deployment configuration.
 
-Her result: full practical ownership across repo, database, and deployment - plus the production hardening she'd been waiting three months for - in 9 business days. 🚀
+VERDICT: Full practical ownership: repository, database and deployment under her own accounts, every credential documented, plus the production-ready infrastructure she'd been waiting three months for.
 
-👉 Ask any development partner to meet this checklist before you sign: https://launchstudio.eu/en/blog/what-code-you-own-actually-means
+STATEMENT: "I 'owned the code' for eight months. I couldn't deploy it, couldn't access my own database, and couldn't give it to another developer. I owned a piece of paper. Now I own a product." - Iris Willems
+
+Whose accounts are your repository, hosting and database actually on?
+
+https://launchstudio.eu/en/blog/what-code-you-own-actually-means
 
 #LaunchStudio #Manifera #CodeOwnership #VibeCoding #AINativeFounder #ProductionReady #StartupAdvice

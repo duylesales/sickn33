@@ -1,21 +1,24 @@
-📈 A conference booked his tool for 1,200 live voters on a keynote stage. Two weeks earlier, he didn't even know what a "connection pool limit" was - or that his was about to break on stage. 😬
+"About 1,200 attendees." (dramatized, real facts)
 
-His own testing had only ever seen a few hundred users at once. Viral (or just big) traffic doesn't rehearse. 🧠
+CONFERENCE ORGANISER, ON A PLANNING CALL: For the main-stage keynote, we're expecting roughly 1,200 attendees voting live at the same time.
+KASIMIR: (after the call) StreamSurge has never handled more than a few hundred concurrent users.
 
-❌ "It worked in testing" says nothing about concurrent, synchronized load
-❌ Default database connection limits sit far below what a spike generates
-❌ Unthrottled API calls hit third-party rate limits at the worst moment
-❌ The failure mode isn't "slow" - it's "completely down," right when it matters most
+Two weeks before the event. Kasimir brings StreamSurge to LaunchStudio for an emergency load-readiness review.
 
-✅ Surviving a spike ≠ building for permanent hyperscale - it's a narrower fix
-✅ Connection pooling, caching, and rate limiting close most of the risk
-✅ A load-readiness review finds the breaking point before real users do
-✅ None of it touches your frontend or product design
+ENGINEER: Your database connection pool is capped well below what 1,200 concurrent voters would generate.
+KASIMIR: And the polling endpoint?
+ENGINEER: No rate limiting, no caching. A keynote poll is a synchronised voting moment. It would hit the database with a spike far beyond its configured limit.
+KASIMIR: How sure are you?
+ENGINEER: We simulated it against your current configuration. The pool exhausted itself within roughly ninety seconds of concurrent voting, well before the keynote's expected two-minute polling window would close.
+KASIMIR: And with two weeks?
+ENGINEER: Connection pooling, a caching layer in front of the polling endpoint, and basic rate limiting.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, we harden exactly this layer before it's tested by surprise. 🛡️
+Kasimir Odendaal, a growth-stage founder from Cape Town, built StreamSurge with Bolt and a Supabase backend: a live-event audience polling tool for conference organisers. It had run smoothly for months across dozens of small events. Then a mid-sized tech conference in Lisbon booked it for its keynote. Launch & Grow Package, load and scaling hardening: live in 9 business days, €2,800. StreamSurge handled the live vote from all 1,200 attendees without a single failed request.
 
-His result: all 1,200 keynote voters handled live, zero failed requests. 🚀
+"I'd built for the events I'd already run, not the one I was about to run. Two weeks earlier, I didn't even know what a connection pool limit was, let alone that mine was about to become the reason my biggest booking failed on stage." - Kasimir Odendaal
 
-👉 Find out where your prototype would break first: https://launchstudio.eu/en/blog/prototype-survives-viral-traffic-spike-case-study
+Has your app been tested at the scale of your next big booking?
+
+https://launchstudio.eu/en/blog/prototype-survives-viral-traffic-spike-case-study
 
 #SaaS #ScaleUp #LaunchStudio #Manifera #ViralGrowth #ProductionReady

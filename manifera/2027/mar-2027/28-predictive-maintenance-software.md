@@ -15,7 +15,7 @@ target_persona: "Operations Director / Maintenance Manager"
   "description": "A practical guide to building predictive maintenance software: maintenance strategies from reactive to predictive, choosing assets and failure modes, sensors and data sources, connectivity with MQTT and OPC UA, time series storage, data quality, rule-based condition monitoring, anomaly detection, remaining useful life models, integration with maintenance management systems, alert design, edge versus cloud processing, the EU Data Act, security, measuring value, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-22",
+  "datePublished": "2027-03-14",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/predictive-maintenance-software"},
   "about": [{"@type": "Thing", "name": "Predictive maintenance"}, {"@type": "Thing", "name": "Industrial Internet of Things"}],

@@ -1,27 +1,27 @@
-⭐ REVIEW: Building PortWatch with Cursor
+An open letter to every founder who spent longer choosing the tool than checking the result
 
-Reviewer: Joost Dekker, founder of PortWatch, a berth scheduling and vessel-tracking tool for smaller shipping agents in Vlissingen's port
+Dear founder,
 
-Tool chosen after: a week of reading best-of-AI comparisons
+Choosing your AI tool carefully is smart. It's just not the finish line.
 
-Control over the code: ★★★★★
-Code quality: ★★★★★
-Extensible codebase: ★★★★★
-Production readiness: not rated in any comparison he read
+Joost Dekker builds PortWatch, a berth scheduling and vessel-tracking tool for smaller shipping agents operating out of Vlissingen's port. He read several best-of-AI comparisons that ranked Cursor highly for control and code quality, and chose it. It served him well: a clean, extensible codebase.
 
-The comparisons were right about Cursor. It gave Joost a clean, extensible codebase. What they never covered was his own database configuration: vessel schedules and agent contact details were readable by any logged-in user, whichever shipping agency they belonged to.
+What the rankings didn't measure:
+- His database configuration left vessel schedules and agent contact details readable by any logged-in user, whatever shipping agency they belonged to.
+- There was no rate limiting, so one agent's system could overwhelm the shared scheduling endpoints.
+- Schedule updates were trusted from the frontend, with no server-side validation.
 
-LaunchStudio's review (5 business days, €1,450):
-• Added the missing row-level security
-• Added rate limiting, so one agent's system can't overwhelm the shared scheduling endpoints
-• Moved validation of schedule updates to the server, instead of trusting the frontend
+In 5 business days, for €1,450, LaunchStudio added the missing row-level security, rate limiting and server-side validation. None of it was about Cursor being the wrong choice. It was about the gap between a good tool and a production-ready result.
 
-None of it was about Cursor being the wrong choice. It was the gap between picking a good tool and having a production-ready result.
+PortWatch now serves multiple shipping agents with properly isolated data and stable performance under real port-scheduling load.
 
-Rating after the fix: PortWatch now serves multiple shipping agents with properly isolated data and stable performance under real port-scheduling load.
+In Joost's words: "I spent a week comparing tools before I even started building. I spent zero minutes thinking about what happened to the code after. Turns out that second part was the part that actually mattered." - Joost Dekker
 
-"I spent a week comparing tools before I even started building. I spent zero minutes thinking about what happened to the code after. Turns out that second part was the part that actually mattered." - Joost Dekker
+With respect for your research,
+The LaunchStudio team
 
-Read the best-of-AI lists, then check what they leave out: https://launchstudio.eu/en/blog/best-of-ai-vlissingen
+P.S. How long did you spend picking your tool, and how long checking what it built?
+
+https://launchstudio.eu/en/blog/best-of-ai-vlissingen
 
 #AINativeFounder #LaunchStudio #Manifera #BestOfAI #Vlissingen

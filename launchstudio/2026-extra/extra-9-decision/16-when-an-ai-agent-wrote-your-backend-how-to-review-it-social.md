@@ -1,21 +1,23 @@
-🚨 Sixty-one files, fourteen thousand lines, nine agent sessions. Wessel had read a fifth of what shipped - and was about to charge six agencies for it. 😳
+Reviewing a backend you didn't write line by line (dramatized, real facts)
 
-Reading agent-written code end to end isn't a plan, it's eight hours of theatre. A review built around how agents fail works better: 🧠
+WESSEL: An agent wrote most of Merkwacht over five weeks. I directed every session and reviewed the plans. I've read maybe 20% of what shipped.
+ENGINEER: Then we start by listing every entry point.
+ENGINEER: (later) Thirty-one. Do you recognise all of them?
+WESSEL: ...Not four of them. What's /api/_debug/reindex?
+ENGINEER: A route from an early session. It accepts a client ID and triggers a full re-scrape. Unauthenticated.
+WESSEL: Each re-scrape costs real money in proxy fees.
+ENGINEER: It's been live for a month. Next, the isolation pass. Your mentions export scopes results by a clientId query parameter, not by the session.
+WESSEL: So any agency user could export another agency's competitive monitoring data.
+ENGINEER: Yes. The rest is routine: an empty catch block around Stripe signature verification, a JWT secret with a literal fallback, two abandoned date libraries.
+WESSEL: What changes?
+ENGINEER: One assertClientAccess layer for all thirty-one endpoints. The debug route removed. Strict, idempotent webhook verification. And a cross-tenant isolation test in CI that automatically checks every endpoint that accepts an ID.
 
-❌ A debug route from an early session triggered a full re-scrape, unauthenticated
-❌ The mentions export scoped results by a query parameter instead of session
-❌ An empty catch block swallowed a failed Stripe signature check, kept going
-❌ A JWT secret had a literal fallback string so local dev worked
+Wessel Duijn, a founder in Nijmegen, built Merkwacht with an agentic coding tool: a brand-monitoring service scraping mentions across forums and marketplaces, sold at €149 a month to six agencies in private beta. Launch Ready: five working days, €2,600. His front end and agent workflow stayed exactly as they were.
 
-✅ Map every entry point by grep, not memory - thirty-one endpoints beats fourteen thousand lines
-✅ Trace four flows end to end: sign-up, login, pay, delete - where failure gets expensive
-✅ Ask the agent to write the exploit, not assess the defence, then run it
-✅ Prove cross-tenant isolation with one automated test - it finds more bugs than reading
+"The debug endpoint was the one that got me. I didn't forget about it - I never knew it existed. It was in a plan I approved at 1am in week one and it had been sitting there, live, costing me proxy credits, for a month." - Wessel Duijn
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we close structural findings a per-session agent can't hold in mind at once. 🧩
+Do you recognise every endpoint your agent has shipped?
 
-His result: authorization consolidated behind one access layer across thirty-one endpoints, five days, frontend and workflow untouched. 🚀
-
-👉 Send us read-only access to the repo - findings first, quote second: https://launchstudio.eu/en/blog/when-an-ai-agent-wrote-your-backend-how-to-review-it
+https://launchstudio.eu/en/blog/when-an-ai-agent-wrote-your-backend-how-to-review-it
 
 #IndieHacker #AICoding #LaunchStudio #Manifera #ProductionReady #SaaS

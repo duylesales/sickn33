@@ -1,23 +1,26 @@
-3 myths about AI-built websites, debunked by one compliance officer in Rotterdam 🚢
+CargoLane meets a compliance officer (dramatized, real facts)
 
-MYTH 1: "My site has a cookie banner, so I'm covered."
-FACT: Ruben Visser's CargoLane had one too. It appeared, it had Accept and Reject buttons, it disappeared when clicked. The tracking scripts fired anyway, before anyone clicked anything.
+COMPLIANCE OFFICER: Ruben, we're evaluating CargoLane as a vendor. Before onboarding, a few questions.
+RUBEN: Sure. It's a freight-matching platform connecting independent truckers with shippers moving cargo through the Rotterdam port area. I built it with Bolt and had the marketplace live within two weeks.
+COMPLIANCE OFFICER: It looks professional. But your cookie banner doesn't actually stop tracking scripts from firing before consent.
+RUBEN: It doesn't?
+COMPLIANCE OFFICER: No. And I need a data processing agreement for business customers. Where's yours?
+RUBEN: I don't have one.
+COMPLIANCE OFFICER: Then we can't proceed yet.
 
-MYTH 2: "Compliance is a big-company problem."
-FACT: CargoLane is a freight-matching platform for independent truckers and shippers around the port, built in Bolt and live in two weeks. The first shipping company that evaluated it as a vendor asked for a data processing agreement. There wasn't one.
+Ruben Visser brought CargoLane to LaunchStudio.
 
-MYTH 3: "If something's wrong, I'll notice."
-FACT: Ruben didn't. A client's compliance officer did, during onboarding. In Rotterdam's B2B logistics world, buyers check compliance for a living.
+RUBEN: I built a website. Now I need to prove what it does with data.
+ENGINEER: Then we start with a consent-management layer that genuinely blocks non-essential scripts until consent is given. Then the missing security headers. Then we work with you on accurate privacy documentation and a standard data processing agreement template for business clients.
+RUBEN: How long?
+ENGINEER: 6 business days. €1,600.
 
-What LaunchStudio fixed in 6 business days (€1,600):
-• Consent management that actually blocks non-essential scripts until consent is given
-• The missing security headers
-• Accurate privacy documentation and a standard DPA template for business clients
-
-The result: CargoLane passed the vendor review on the second submission, then used the same documents to close two more enterprise logistics clients.
+Epilogue: CargoLane passed the shipping company's vendor compliance review on the second submission. Ruben has since used the same documentation to close two additional enterprise logistics clients.
 
 "I built a website. I didn't realize I'd also need to prove, in writing, exactly what it does with data - until a client asked for it." - Ruben Visser
 
-Selling to B2B buyers with an AI website? Run the compliance pass before procurement does: https://launchstudio.eu/en/blog/ai-websites-rotterdam
+Could you hand a business customer your data processing agreement today?
+
+https://launchstudio.eu/en/blog/ai-websites-rotterdam
 
 #AINativeFounder #LaunchStudio #Manifera #AIWebsites #Rotterdam

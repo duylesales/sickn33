@@ -15,7 +15,7 @@ target_persona: "CTO of a HealthTech Company / Hospital IT Manager"
   "description": "A practical guide to integrating healthcare software with HL7 FHIR: what FHIR is, resources and the REST API, versions, profiles and implementation guides, the Dutch context with Nictiz, health and care information models and MedMij, SMART on FHIR authorisation, legacy HL7 v2 messages, integration architecture, terminology, data mapping, subscriptions and events, testing and validation, security and the GDPR, the European Health Data Space, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-23",
+  "datePublished": "2027-03-15",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/hl7-fhir-integration"},
   "about": [{"@type": "Thing", "name": "HL7 FHIR"}, {"@type": "Thing", "name": "Healthcare interoperability"}],

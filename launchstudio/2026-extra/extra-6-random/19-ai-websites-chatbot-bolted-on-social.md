@@ -1,20 +1,30 @@
-🍽️ Niels Coenen, a founder in Maastricht, built MenuKaart - a restaurant website with a chatbot marketed as "AI-powered" - using Lovable. Ask it about dishes or allergens and it answered instantly and fluently. 😳
+MenuKaart's chatbot, by the numbers.
 
-It looked exactly as smart the day it was wrong as the day it was right - that's the part that should scare you. 🧠
+One "AI website"
+Niels Coenen, a founder in Maastricht, built MenuKaart with Lovable: a website for his restaurant with a chatbot answering visitor questions about dishes, ingredients and allergens, instantly and fluently.
 
-❌ The chatbot wasn't reading the restaurant's current menu system at all
-❌ It answered from a static block of menu text typed in once during the initial build, never connected to anything live
-❌ When dishes rotated, prices adjusted, or items got discontinued, the chatbot kept confidently describing menu items that no longer existed
-❌ A customer showed up asking about a dish the bot recommended that had been off the menu for six weeks
+One static text block
+Where the chatbot's knowledge actually came from: menu text typed in once during the initial build and never connected to anything live.
 
-✅ Connected the chatbot to Niels's actual, current menu data source
-✅ Every answer now reflects what's genuinely available that day
-✅ Added a simple sync step so future menu updates propagate automatically
+Several menu updates
+Seasonal dishes rotating in and out, prices adjusting, a couple of items discontinued. The chatbot kept confidently describing dishes that no longer existed and quoting prices months out of date.
 
-At **LaunchStudio**, our engineers have shipped 160+ projects for enterprise clients, and connecting live data into a chatbot is standard work for the team, including engineers based in Ho Chi Minh City. 🛡️
+Six weeks
+How long the dish the chatbot recommended one evening had been off the menu when a customer showed up asking for it.
 
-His result: MenuKaart's chatbot now answers from the real, current menu, and Niels can update dishes without worrying that the "AI" part of his site is quietly lying to customers. 🚀
+Zero visible difference
+Between the chatbot on the day it was right and the day it was wrong.
 
-👉 Ever tested whether your "AI website" chatbot actually knows what changed in your business yesterday: https://launchstudio.eu/en/blog/ai-websites-chatbot-bolted-on
+Two fixes
+LaunchStudio connected the chatbot to Niels's actual current menu data source, and added a sync step so menu updates propagate automatically instead of needing a manual rebuild of the chatbot's content.
+
+3 business days, €600
+Live menu data integration and automatic sync setup. Every answer now reflects what's genuinely available that day.
+
+"It looked exactly as smart the day it was wrong as the day it was right. That's the part that scared me - there was no visible difference." - Niels Coenen
+
+Where does your chatbot's knowledge actually come from, and when was it last updated?
+
+https://launchstudio.eu/en/blog/ai-websites-chatbot-bolted-on
 
 #AINativeFounder #LaunchStudio #Manifera #AIWebsites #ProductionReady

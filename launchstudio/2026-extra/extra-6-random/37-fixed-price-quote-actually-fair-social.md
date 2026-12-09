@@ -1,20 +1,27 @@
-📋 Femke Oosterhuis built AgendaKoppel, a scheduling SaaS in Blaricum, using Lovable. Ahead of a production push, she asked three vendors to quote the exact same scope - authentication hardening, a double-booking fix, and calendar data security. The prices came back at roughly €900, €3,200, and €6,000, for what was supposed to be the same job. 😳
+An open letter to every founder holding three wildly different quotes for the same job
 
-🧠 A number without a breakdown isn't a quote, it's a guess dressed up as one.
+Dear founder,
 
-❌ The €900 quote quietly omitted testing and data migration entirely
-❌ The €6,000 quote included a broader authentication rebuild nobody asked for
-❌ A vendor unwilling to itemize their price usually means it was set by instinct, not scope
-❌ A lower total missing a whole component isn't cheaper - it's incomplete
+€900, €3,200 and €6,000. Same scope, on paper. Which one is fair? Femke Oosterhuis had exactly that question.
 
-✅ Ask every vendor to itemize: specific tasks, and roughly how many hours or days each one takes
-✅ Write your own independent itemized list before you ever compare vendor breakdowns
-✅ Negotiate specific line items instead of asking "can you come down on price"
+Femke, a founder in Blaricum, built AgendaKoppel with Lovable: a scheduling SaaS. Before a planned production push, she asked three vendors to quote what she believed was the same scope: harden authentication, fix a double-booking bug in the scheduling logic, and secure calendar data shared between users.
 
-At **LaunchStudio**, every engagement is scoped and quoted as an itemized breakdown before a euro sign gets attached to it - a discipline our Amsterdam team walks founders through directly, refined across Manifera's 160+ delivered projects. 🛡️
+She had no framework to judge the numbers, so she built one. She wrote her own itemised list of what each part of the fix required, then asked every vendor to break their number down the same way.
 
-Her result: Femke picked the vendor whose itemization actually matched her scope, then used the breakdown to negotiate two unnecessary line items out of the final price. 🚀
+What the exercise revealed:
+- the €900 quote left out testing and data migration entirely,
+- the €6,000 quote included a broader authentication rebuild she hadn't asked for and didn't need,
+- the €3,200 quote most closely matched her own itemised scope, with a clear breakdown of hours per component.
 
-👉 Staring at three wildly different quotes for the same job? Here's how to actually compare them: https://launchstudio.eu/en/blog/fixed-price-quote-actually-fair
+She chose the vendor whose itemisation matched her actual scope, not the cheapest or the most expensive, and used the list to negotiate two unnecessary line items out of the final price. Authentication hardening, double-booking fix and calendar data access controls: 11 business days, €2,600.
+
+"Once I forced every quote into the same format, the prices stopped looking random. Two of them just weren't quoting the same job I was asking for." - Femke Oosterhuis
+
+Compare scope, not just price,
+The LaunchStudio team
+
+P.S. Could you write your own itemised list before asking for quotes?
+
+https://launchstudio.eu/en/blog/fixed-price-quote-actually-fair
 
 #AINativeFounder #LaunchStudio #Manifera #FixedPriceQuote #ProductionReady

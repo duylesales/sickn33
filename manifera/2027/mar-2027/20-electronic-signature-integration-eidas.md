@@ -15,7 +15,7 @@ target_persona: "CTO / Legal Operations Manager"
   "description": "A practical guide to integrating electronic signatures into business software under the EU eIDAS framework: simple, advanced and qualified signatures and seals, choosing the right level per document, trust service providers and trusted lists, signature formats, integration patterns with signing APIs, embedded and remote signing, identity verification, audit trails, long-term validation, eIDAS 2 and the European Digital Identity Wallet, privacy, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-16",
+  "datePublished": "2027-03-10",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/electronic-signature-integration-eidas"},
   "about": [{"@type": "Legislation", "name": "eIDAS Regulation"}, {"@type": "Thing", "name": "Electronic signature"}],

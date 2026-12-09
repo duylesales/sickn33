@@ -1,20 +1,28 @@
-🚨 Mikko Laine built RouteFleet, a route optimization SaaS for delivery fleets, with Bolt. In testing, with clean sample addresses, the routing logic worked impressively - correctly sequencing stops, estimating arrival windows. Then real customers connected their actual delivery data, and a route quietly skipped a delivery entirely. 😳
+An open letter to every founder whose AI feature was tested on clean sample data
 
-AI in saas products isn't wrong about what it built - it built exactly what got tested, and real usage tests things you never did. 🧠
+Dear founder,
 
-❌ Real addresses came in inconsistently formatted, nothing like the clean sample data the routing logic was built and tested against
-❌ Some deliveries had time-window constraints the original logic never accounted for
-❌ Malformed entries - missing postal codes, duplicate stops - caused the calculation to silently produce wrong sequences instead of erroring out
-❌ Nothing flagged the failure; it just quietly produced a wrong route until a customer noticed a skipped delivery
+Mikko Laine, a founder in Helsinki, built RouteFleet with Bolt: route optimisation SaaS for small delivery and logistics fleets, with an AI-assisted routing feature at its core. On clean sample data with straightforward addresses, it worked impressively. Stops sequenced correctly, arrival windows estimated well.
 
-✅ Add input normalization and validation ahead of the routing calculation
-✅ Build explicit handling for time-window and malformed-data edge cases the original logic missed
-✅ Add error surfacing so bad input flags clearly instead of silently producing a wrong result
+Then real customers connected their actual delivery data:
+- Addresses arrived inconsistently formatted.
+- Some deliveries had time-window constraints the original logic never accounted for.
+- A handful of malformed entries, with missing postal codes and duplicate stops, made the routing calculation silently produce wrong sequences instead of erroring out visibly.
 
-At **LaunchStudio**, this is the exact category of gap Manifera's 120-plus engineers review in AI-generated SaaS codebases every day - not a rewrite, just the edge-case handling nobody thought to specify. 🛡️
+The AI-generated core worked exactly as built. It just hadn't been built for the messiness of real fleet data, because nothing in Mikko's testing had produced that messiness. He brought RouteFleet to LaunchStudio after a customer flagged a route that skipped a delivery entirely.
 
-Mikko's result: input validation, edge-case handling, and clear error surfacing added to the routing engine - completed in 9 business days. 🚀
+In 9 business days, for €2,750, engineers:
+- added input normalisation and validation ahead of the routing calculation,
+- built explicit handling for the time-window and malformed-data edge cases,
+- and added error surfacing, so a bad input is flagged clearly instead of quietly producing a wrong route.
 
-👉 Wondering where AI in saas products stops being enough on its own? See the before-and-after: https://launchstudio.eu/en/blog/where-ai-in-saas-products-still-needs-a
+"The AI didn't build a bad routing engine. It built a routing engine for the addresses I tested with, which turned out to be nothing like the addresses my customers actually have." - Mikko Laine
+
+With respect for real-world data,
+The LaunchStudio team
+
+P.S. What does your AI feature do with the messiest record your biggest customer has?
+
+https://launchstudio.eu/en/blog/where-ai-in-saas-products-still-needs-a
 
 #AINativeFounder #LaunchStudio #Manifera #AIinSaaS #EdgeCaseHandling

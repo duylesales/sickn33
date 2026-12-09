@@ -1,20 +1,27 @@
-🚨 Giulia Moretti built "CoachSlot," a booking and payments app for fitness coaches, in Cursor after comparing four different tool roundups. Nobody told her what happens when a client's card gets declined mid-checkout - it happened 11 times in three weeks, silently leaving her calendar full of phantom holds with no payment ever collected. 😳
+CoachSlot and the phantom bookings (dramatized, real facts)
 
-Picking the right tool was never the hard part. Knowing what to test after is. 🧠
+GIULIA: I read four separate "best AI coding tools" comparisons before choosing Cursor over Bolt. I have some coding background, I like working in the editor, and the prototype worked well in testing.
+ENGINEER: So what made you call?
+GIULIA: My calendar. Real customers couldn't book because slots were held. But nobody had paid for them.
+ENGINEER: How many?
+GIULIA: Eleven, over three weeks, before I noticed.
+ENGINEER: Let's trace one. A client starts checkout, and their card is declined.
+GIULIA: And then?
+ENGINEER: Nothing. The slot stays marked as reserved. No payment collected, no notification to you.
+GIULIA: None of the comparisons mentioned that.
+ENGINEER: They compare tools. This is about what happens after you pick one. There's one more thing: the booking-cancellation endpoint has no authorisation check.
 
-❌ A declined card left the booking slot marked reserved with zero payment collected
-❌ No notification to Giulia when a charge failed
-❌ A missing authorization check on the booking-cancellation endpoint too
-❌ She only noticed after her calendar was full of blocked slots real customers couldn't book
+Giulia Moretti, based in Milan, built CoachSlot with Cursor: booking and payments for independent fitness coaches.
 
-✅ Rebuild payment webhook handling to properly process declined and failed charges
-✅ Auto-release the slot and notify both coach and client when a charge fails
-✅ Add the authorization check that should have shipped with the booking flow
+The fix, in 7 business days for €1,650:
+- Payment webhook handling rebuilt to properly process declined and failed charges.
+- The slot released automatically, with a notification to both coach and client.
+- The missing authorisation check added to the booking-cancellation endpoint.
 
-At **LaunchStudio**, this is exactly the kind of checklist item most "best of AI" roundups skip - backed by Manifera's more than 160 shipped projects. 🛡️
+"I ran through every tool comparison I could find before choosing Cursor. Not one of them mentioned that a declined card could quietly break my calendar for weeks before I noticed." - Giulia Moretti
 
-Her result: a payment flow that handles failure correctly, and a calendar that only holds slots someone actually paid for. 🚀
+Have you tested what your app does with a declined card?
 
-👉 Picked your AI tool already? Here's the 9-item checklist nobody hands you next: https://launchstudio.eu/en/blog/best-of-ai-prototyping-tools-and-what-happens
+https://launchstudio.eu/en/blog/best-of-ai-prototyping-tools-and-what-happens
 
 #AINativeFounder #LaunchStudio #Manifera #PaymentIntegration #SaaSFounder

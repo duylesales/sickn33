@@ -1,20 +1,26 @@
-🚨 Isabelle Moreau built PayRail, a payroll SaaS in Lyon, with a Stripe integration coded in v0 back when she had a handful of pilot customers on one flat rate. At 200+ paying customers on tiered pricing, a customer emailed asking why they'd been charged twice for the same upgrade - Isabelle checked her dashboard and found six more identical cases she'd never noticed, each needing a manual refund. 😳
+Does your Stripe integration still behave like the MVP it was built for? Tick what's true:
 
-Billing bugs that are invisible at 12 customers become a weekly spreadsheet of refunds at 200. 🧠
+☐ It was built in an AI tool when you had one flat-rate plan.
+☐ You've since added tiered subscription pricing.
+☐ A webhook retry could process the same upgrade twice.
+☐ Failed payments don't reliably move customers into a clear past_due state.
+☐ There's no dunning: failed cards aren't retried before access is cancelled.
+☐ You'd hear about billing bugs from customers, not from an alert.
 
-❌ Webhook retries occasionally double-processed plan upgrades, with no idempotency check on event IDs
-❌ Failed payments didn't consistently move customers into a proper past_due state
-❌ No dunning logic existed to retry failed cards before access got cancelled
-❌ No monitoring at all - the first signal of a problem was always a confused customer's email
+How many did you tick? Isabelle Moreau's PayRail ticked all six.
 
-✅ Implemented idempotent webhook handling keyed to Stripe event IDs
-✅ Built a real subscription state machine covering trialing, past_due, and grace-period states
-✅ Added dunning logic with automated retry emails, deployed onto managed, monitored hosting
+PayRail is a payroll SaaS for small businesses, based in Lyon. Isabelle built the Stripe integration inside v0 during the MVP phase, with a handful of pilot customers on one flat-rate plan. Past 200 paying customers, with tiered pricing, the cracks showed. The first sign wasn't an alert, because she had none. It was a customer asking why they'd been charged twice for the same upgrade. In her Stripe dashboard she found six similar cases from the previous month, each needing a manual refund and an apology email.
 
-At **LaunchStudio**, we harden exactly this billing-and-scale transition for growing SaaS founders - the same standard of engineering Manifera has delivered for clients like Vodafone and TNO. 🛡️
+What LaunchStudio rebuilt in 17 days, for €6,800 (Launch & Grow, plus €49/mo ongoing support):
+✔ Idempotent webhook handling keyed to Stripe event IDs
+✔ A proper subscription state machine covering trialing, past_due and grace-period states
+✔ Dunning logic with automated retry emails
+✔ Managed, monitored hosting under an ongoing support plan
 
-Isabelle's result: PayRail's billing now behaves like a real subscription system instead of a payment button that happened to work most of the time. 🚀
+"At 12 customers, our billing bugs were invisible. At 200, they were a spreadsheet of refund requests every week. LaunchStudio rebuilt it to actually behave like a subscription system, not a payment button that happened to work most of the time." - Isabelle Moreau
 
-👉 Scaling past MVP with real billing on the line: check whether your Stripe setup can take it: https://launchstudio.eu/en/blog/what-it-really-means-to-code-with-ai
+How many boxes did your billing tick?
+
+https://launchstudio.eu/en/blog/what-it-really-means-to-code-with-ai
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSBilling #StripeIntegration

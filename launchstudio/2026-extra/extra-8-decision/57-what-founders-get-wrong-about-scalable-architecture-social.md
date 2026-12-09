@@ -1,21 +1,27 @@
-🚨 An agency quoted her €18,000 and three months for a "scalable, production-ready backend" - Kubernetes, Redis caching, a Postgres read replica. She had twelve pilot customers. The quote described infrastructure for twelve thousand. 😳
+A letter to the founder quoted for "scalable architecture" before their first customer
 
-"Scalable" means something different to the founder than it does to whoever's billing the hours. Here's where that word actually goes wrong: 🧠
+Dear founder,
 
-❌ Founders read about Netflix handling 200 million subscribers and absorb architecture advice that's irrelevant to serving their first 500 users
-❌ A developer who (reasonably) takes "scalable" at face value quotes Stage Four infrastructure for a Stage One product
-❌ €15,000–€50,000 and three-to-six months can go into capacity for traffic that never materializes, while the real question - does anyone want this - stays untested
-❌ AI-generated prototypes blur frontend and backend, embedding logic in components instead of enforcing rules server-side
+Twelve pilot customers don't need infrastructure for twelve thousand. Femke Bakker nearly paid for it anyway.
 
-✅ Manifera's audit found the actual launch requirements: six unindexed Supabase queries, unvalidated forecast parameters, and unverified Shopify webhooks
-✅ "Production-ready" at launch stage means indexes, pooled connections, server-side validation and auth - not a distributed system
-✅ Targeted fixes delivered in 7 business days: indexes, input validation, Shopify webhook verification
-✅ €1,400 (Launch Ready Package, query optimization and API hardening) - built for the stage she was actually in
+Femke, a supply chain consultant in Amsterdam, built VoorraadWijs with Lovable: an AI-powered inventory forecasting tool for small Dutch e-commerce shops. Before launching, she approached a development agency. Their quote: €18,000 for a "scalable, production-ready backend", a three-month engagement with Kubernetes orchestration, Redis caching and a PostgreSQL read replica setup.
 
-**LaunchStudio** doesn't build architecture for problems you don't have yet - backed by Manifera's 11+ years of knowing exactly which problems show up at which stage. 🔍
+A founder in her BNI chapter suggested a second opinion. LaunchStudio audited the codebase and found the actual launch requirements:
+- six unindexed Supabase queries that would slow down beyond a few hundred inventory items per shop,
+- API endpoints accepting forecast parameters from the frontend without server-side validation,
+- no webhook handling for the Shopify integration that pulled product data.
 
-Her result: 12 pilot shops onboarded in 7 days, and six months later 89 shops running on real usage data instead of a speculative build. 🚀
+Targeted fixes only: indexes, input validation and Shopify webhook verification. Launch Ready Package, query optimisation and API hardening: live in 7 business days, €1,400.
 
-👉 Find out what your current stage actually requires: https://launchstudio.eu/en/blog/what-founders-get-wrong-about-scalable-architecture
+VoorraadWijs launched and onboarded its twelve pilot shops. Six months later, with 89 shops on the platform and real usage data, Femke could make informed decisions about the next stage of architecture, at a fraction of the speculative build she'd been quoted, because they were based on real bottlenecks, not imagined ones.
+
+"The agency wanted to build me a highway. I needed a parking spot. LaunchStudio gave me the parking spot and now I know exactly where the highway needs to go." - Femke Bakker
+
+Build for the customers you have,
+The LaunchStudio team
+
+P.S. Is the architecture you're being quoted sized for your pilot, or for a guess?
+
+https://launchstudio.eu/en/blog/what-founders-get-wrong-about-scalable-architecture
 
 #LaunchStudio #Manifera #ScalableArchitecture #StartupTech #VibeCoding #MVPDevelopment #FounderTips

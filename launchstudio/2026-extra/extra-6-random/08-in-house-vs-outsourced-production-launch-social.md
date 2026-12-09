@@ -1,20 +1,28 @@
-🚌 Iris Hendricks was building LabRooster, a lab scheduling SaaS for research facilities, using Bolt. She hired a freelancer to take it production-ready. Three weeks in, he stopped responding - no handoff call, no final commit message, nothing. 😳
+Handing your codebase to a single freelancer? Tick what's true:
 
-The scariest part wasn't that something was broken. It was that nobody knew what had changed. 🧠
+☐ One person has access and makes changes without documentation
+☐ You couldn't say which parts of your auth flow they've touched
+☐ You don't know whether their database migrations are finished
+☐ You're not sure what a rollback would break downstream
+☐ Paying customers are waiting on the result
 
-❌ The freelancer vanished mid-engagement with the codebase half-modified and undocumented
-❌ Authentication logic looked different, with new database migrations Iris didn't recognize
-❌ No record of why anything had changed or whether it was finished
-❌ One person's undocumented judgment calls become unrecoverable the moment they're unreachable
+How many did you tick? Iris Hendricks ticked all five.
 
-✅ Diffed every recent commit against the last known-stable state
-✅ Mapped which changes were complete versus abandoned mid-edit
-✅ Rebuilt the missing documentation before touching a single new feature
+Iris, a founder in Delft, needed LabRooster production-ready before her pilot labs became paying customers. The freelancer she hired vanished three weeks in, leaving the codebase half-modified and undocumented.
 
-At **LaunchStudio**, we're Manifera's team of 120+ engineers - the same group that has delivered 160+ projects for clients like Vodafone and TNO - with continuity that's structural rather than personal. 🛡️
+What LaunchStudio did first, before any new feature:
+✔ Diffed every recent commit against the last known-stable state
+✔ Mapped which changes were complete and which were abandoned mid-edit
+✔ Rebuilt the missing documentation
 
-Her result: LabRooster relaunched to its three pilot labs eight days later than planned, but with a documented, stable codebase and a paper trail her next contractor would never have to reconstruct from scratch. 🚀
+Only then could the real production work (secure auth, proper database access controls, deployment hardening) go ahead on top of Iris's existing Bolt-built frontend. Codebase forensics, documentation rebuild and production hardening: 11 business days, €2,100.
 
-👉 Handed your codebase to a single freelancer with no backup plan? See what a structural handoff looks like instead: https://launchstudio.eu/en/blog/in-house-vs-outsourced-production-launch
+LabRooster relaunched to its three pilot labs eight days later than her original timeline, but with a documented, stable codebase and a paper trail her next contractor or team will never have to reconstruct.
+
+"The scariest part wasn't that something was broken. It was that I had no idea what had changed. I'll never hand my codebase to one person again without a paper trail." - Iris Hendricks
+
+If your developer disappeared tomorrow, would you know what they'd changed?
+
+https://launchstudio.eu/en/blog/in-house-vs-outsourced-production-launch
 
 #AINativeFounder #LaunchStudio #Manifera #ProductionLaunch #ProductionReady

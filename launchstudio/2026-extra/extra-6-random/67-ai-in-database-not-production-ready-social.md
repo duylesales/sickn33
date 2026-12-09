@@ -1,20 +1,22 @@
-🔒 Willem Kloppers built "SchemaWacht," a maintenance scheduling tool, with Cursor - adding an AI-assisted vector search feature directly inside the production database. It worked perfectly in every test he ran. 😳
+An AI search feature that locked every booking. SchemaWacht, before and after.
 
-"AI in your database" is a schema change. Making it safe to run alongside your real workload is a completely different problem. 🧠
+Willem Kloppers, a founder in Montfoort, built SchemaWacht with Cursor: a maintenance scheduling tool. He added an AI-assisted vector search directly inside the production database, so users could find similar past maintenance jobs by description. In testing, with a handful of records and no concurrent traffic, it worked exactly as expected.
 
-❌ The vector column had never been properly indexed
-❌ Every search compared against every stored record's full embedding
-❌ That full scan locked the same tables the booking system needed to read and write
-❌ Every AI search someone ran made bookings elsewhere time out
+BEFORE ➜ AFTER
 
-✅ Build a proper index for the vector column
-✅ Restructure search queries to avoid holding locks on shared tables
-✅ Load-test the fix against realistic concurrent usage before calling it resolved
+A vector column that was never properly indexed ➜ A proper index built for the vector column
+Each search compared against every stored record's full embedding ➜ Search queries restructured
+That full scan locked the tables the booking system needed ➜ Searches no longer hold locks on the shared booking tables
+Bookings timing out whenever someone used search ➜ No measurable impact on booking availability
+Support messages about timeouts clustering around search usage, a correlation that took digging to confirm ➜ A fix load-tested against realistic concurrent usage before being called resolved
+Tests with one user and no traffic ➜ Verified under simulated concurrent load
 
-At **LaunchStudio**, our Amsterdam team - backed by Manifera's 11+ years of production engineering experience - specifically reviews database schema and indexing as part of every production-readiness assessment. 🛡️
+The two features looked completely unrelated on the surface, which is why the pattern took time to spot. Willem brought SchemaWacht to LaunchStudio to resolve it. Vector indexing and query isolation fix: 5 business days, €1,300.
 
-His result: SchemaWacht's AI search now runs on a properly indexed vector column with no measurable impact on booking availability, verified under simulated concurrent load. 🚀
+"The feature worked in every test I ran. I just never ran a test where someone was also trying to book something at the same time." - Willem Kloppers
 
-👉 Haven't load-tested your AI search feature against real concurrency? Calculate what a database review would cost: https://launchstudio.eu/en/blog/ai-in-database-not-production-ready
+What else is running against your database while users search?
+
+https://launchstudio.eu/en/blog/ai-in-database-not-production-ready
 
 #AINativeFounder #LaunchStudio #Manifera #VectorSearch #DatabasePerformance

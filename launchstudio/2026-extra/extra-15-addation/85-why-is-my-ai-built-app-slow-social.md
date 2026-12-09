@@ -1,34 +1,33 @@
-🍲 RECIPE: An 11-second recipe page
+Kookschrift, in numbers.
 
-Lisanne de Groot built Kookschrift with Lovable and Supabase, where home cooks share recipes, save favourites and plan weekly menus. Instagram brought around 15,000 users. Then reviews mentioned slowness, and most mobile visitors left before the recipe page loaded: up to eleven seconds on 4G.
+15,000
+Users on Lisanne de Groot's recipe platform, built with Lovable and Supabase, where home cooks share recipes, save favourites and plan weekly menus. Most of them came through Instagram.
 
-Here's how that dish was made.
+Eleven seconds
+How long a recipe page took to load on a 4G connection. Most mobile visitors left before it finished.
 
-INGREDIENTS
-• Phone photos served at full size, around 6 MB each, even in thumbnail grids
-• Three chart libraries and a rich text editor in the bundle of every page, though only two pages used them
-• A recipe list that fetched every recipe with every column, long instructions included, then filtered in the browser
-• Separate requests per recipe card for the author, the like count and the saved status
-• No index on user_id for favourites
+6 MB
+The size of each recipe photo uploaded from a phone, served at full size even in thumbnail grids.
 
-METHOD
-Combine everything. Serve on a 4G connection. Wait.
+Three chart libraries
+Plus a rich text editor, shipped on every page, though only the menu planner and the recipe editor used them.
 
-THE NEW RECIPE (LaunchStudio, 7 business days, €2,600)
-1. Resize photos on upload into thumbnail, medium and large variants, convert existing photos, and serve them through a CDN with lazy loading
-2. Load heavy libraries only on the pages that use them, and replace two chart libraries with one
-3. Serve the list from a database view with only card fields, author names, like counts and saved status in one query, with pagination
-4. Add indexes for favourites, likes and recipe filters
-5. Move search to a full-text index
+Three extra requests per card
+Author, like count and saved status, fetched separately for every recipe card, after the list loaded all recipes with all columns and filtered in the browser. And no index on user_id for favourites.
 
-READY IN
-Recipe page: around 1.5 seconds on 4G. List page: under a second.
+7 business days, €2,600
+The LaunchStudio fix: image resizing on upload with thumbnail, medium and large variants, existing photos converted and served through a CDN with lazy loading. Heavy libraries loaded only where needed, with one chart library replacing the other two. A database view returning only card fields, with author names, like counts and saved status in one paginated query. Indexes for favourites, likes and recipe filters, and full-text search.
 
-SERVES
-More people, for longer. Mobile bounce rate dropped noticeably, sessions grew longer, and app store ratings recovered within two months.
+1.5 seconds
+Recipe page load time on 4G now. The list page loads in under a second.
+
+Two months
+Until Lisanne's app store ratings recovered. Mobile bounce rate dropped noticeably, and average session length went up.
 
 "I thought my users needed better recipes. They actually needed pages that loaded before they lost interest." - Lisanne de Groot
 
-Why is your AI-built app slow? https://launchstudio.eu/en/blog/why-is-my-ai-built-app-slow
+How long does your app take on a phone, on 4G?
+
+https://launchstudio.eu/en/blog/why-is-my-ai-built-app-slow
 
 #Performance #WebVitals #Lovable #Supabase #AIFounder #LaunchStudio #Manifera

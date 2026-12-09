@@ -15,7 +15,7 @@ target_persona: "DevOps Lead / Platform Engineer"
   "description": "A practical guide to GitOps with Argo CD: the OpenGitOps principles, how Argo CD and Flux work, repository structure, environments and promotion, Helm and Kustomize, secrets management, multi-cluster and multi-tenant setups, progressive delivery, drift detection and self-healing, security and access control, integration with CI pipelines, observability, migration from push-based pipelines, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-12",
+  "datePublished": "2027-03-08",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/gitops-argo-cd"},
   "about": [{"@type": "Thing", "name": "GitOps"}, {"@type": "SoftwareApplication", "name": "Argo CD"}],

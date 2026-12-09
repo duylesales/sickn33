@@ -1,21 +1,23 @@
-🚨 Fatima's Dubai customer said monthly invoices never matched their own records. Fourteen months of invoices had been quietly wrong - and the product never once showed an error. 😳
+For fourteen months, every invoice for one customer was wrong by a few hours. The product never showed an error.
 
-Founders assume a timestamp is a timestamp everywhere. Here's why that's the bug that never announces itself: 🧠
+Fatima Zahra runs Uurtje, a time-tracking and invoicing tool for consultancies, built in Bolt. Her customers are across the Netherlands, Spain, and one in Dubai.
 
-❌ Time entries were stored as browser timestamps with no conversion, so their meaning depended on where the person happened to be sitting
-❌ Monthly totals were computed against UTC boundaries, so anything logged after 20:00 on the 31st in Dubai fell into the next month
-❌ Recurring weekly reminders stored as fixed UTC times had shifted an hour after the last clock change - customers adjusted their calendars manually rather than reporting it
-❌ Adding 24 hours to get "tomorrow at the same time" breaks on the two nights a year a day is 23 or 25 hours long
+The complaint came from Dubai. Monthly invoices didn't match the customer's own records, consistently, by a few hours' work. Entries logged late on the last day of a month were showing up in the next month's invoice.
 
-✅ Store every moment in UTC and convert only for display - never store a browser time without converting it
-✅ Compute report boundaries in each customer's own timezone, not the server's
-✅ Use a date type without a time component for calendar dates like birthdays and invoice dates
-✅ Store the timezone alongside recurring events so they stay correct across daylight saving changes
+The cause sat in two places. Time entries were stored as timestamps generated in the browser and inserted without conversion, so their meaning depended on where the person was sitting. Monthly totals were then computed against UTC month boundaries.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit date handling before a customer discovers it's been wrong for over a year. 🕐
+For a consultant in Dubai, four hours ahead, anything logged after 20:00 on the 31st fell into the next month.
 
-Her result: all timestamps converted to UTC with originating timezone retained, reporting fixed per account, and 14 months of entries corrected through a verified backfill. 🚀
+For the Spanish customers, the same defect existed, one hour wide. They'd dismissed it as rounding.
 
-👉 Find out where your product's dates are quietly lying: https://launchstudio.eu/en/blog/time-zones-and-dates-the-quiet-source-of-wrong-answers
+The review found one more. Recurring weekly reminders stored as fixed UTC times had shifted by an hour at the last clock change. Several customers had adjusted their calendars by hand instead of reporting it.
+
+All timestamps are now stored in UTC with the originating timezone kept. Reporting boundaries use each account's configured timezone. Calendar dates use a date type. Recurring schedules carry their timezone and are recomputed per occurrence. And the existing 14 months of entries were corrected through a verified backfill. Date and timezone audit, correction and historical backfill: 4 business days.
+
+"Every invoice we had produced for one customer was wrong by a few hours, for fourteen months, and the product never once showed an error." - Fatima Zahra
+
+Whose time zone decides where your month ends?
+
+https://launchstudio.eu/en/blog/time-zones-and-dates-the-quiet-source-of-wrong-answers
 
 #SaaS #Engineering #IndieHacker #FounderLife #LaunchStudio #Manifera

@@ -1,21 +1,34 @@
-🚨 A five-person team sent 19 emails in one afternoon on Marloes Hendriks's platform - three of five unsubscribed the next morning, killing their billing emails too. 😳
+A letter to the founder who sends an email for every event
 
-"Email the user when something happens" sounds harmless until real usage hits it: 🧠
+Dear founder,
 
-❌ Each member got notified about their own comments, plus four separate emails for four files uploaded in one batch
-❌ One unsubscribe flag suppressed activity, promotional, and payment emails all at once
-❌ Six weeks later a card expired and the failure notice was suppressed for the very owner who'd unsubscribed
-❌ Nobody found out until a support email asked why the product had simply stopped working
+Check what your unsubscribe link really switches off.
 
-✅ Split notifications into critical, activity, and promotional categories - never let one unsubscribe silence all three
-✅ Suppress notifications about a person's own actions; never tell someone they commented on their own comment
-✅ Batch activity into a 15-minute or daily digest instead of one email per event
-✅ Default new accounts to quiet, and let people opt into more - not the reverse
+Marloes Hendriks launched Projectlijn, a client-collaboration tool for architecture practices, built in Bolt. Notifications worked exactly as specified: an email whenever anything happened on a project.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build notification systems where an unsubscribe can never touch your billing emails. 🔔
+A five-person practice adopted it and spent one afternoon uploading drawings and leaving comments. Each member got nineteen emails, including:
+- notifications about their own comments,
+- four separate messages for four files uploaded in the same batch.
 
-Her result: system rebuilt in 3 business days - email volume per account fell roughly 80%, unsubscribes fell to near zero, and no billing notice has been silently suppressed since. 🚀
+By the next morning, three of the five had clicked unsubscribe. A single flag. It also suppressed payment and account emails.
 
-👉 Check what your unsubscribe link is actually switching off: https://launchstudio.eu/en/blog/notification-settings-the-feature-that-prevents-unsubscribes
+Six weeks later, the practice's card expired. The failure notice was suppressed for the account owner who'd unsubscribed. The subscription lapsed. The first anyone knew was a support email asking why the product had stopped working.
+
+The rebuild:
+- notification categories separated, with unsubscribes scoped to activity only,
+- self-caused events suppressed,
+- a fifteen-minute batching window,
+- defaults changed to a daily digest.
+
+Email volume per active account fell by roughly 80%, the unsubscribe rate fell to near zero, and no more billing notices were silently suppressed. Notification system and preference centre rebuilt in 3 business days.
+
+"One checkbox in my database turned a noise complaint into a cancelled subscription. Those two things should never have been the same setting." - Marloes Hendriks
+
+Keep billing emails separate,
+The LaunchStudio team
+
+P.S. If a customer unsubscribes today, will they still get your card-failure notice?
+
+https://launchstudio.eu/en/blog/notification-settings-the-feature-that-prevents-unsubscribes
 
 #SaaS #EmailDeliverability #ProductEngineering #CustomerExperience #LaunchStudio #Manifera

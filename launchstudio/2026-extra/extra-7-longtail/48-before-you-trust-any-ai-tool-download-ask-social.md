@@ -1,20 +1,24 @@
-🚨 Camille Perrot's team at "VenteClaire," an e-commerce analytics SaaS with around 40 paying customers, had a habit of installing whatever AI coding extensions looked useful - no review process. One, installed by a contractor, later shipped an update that began logging environment variable contents, including database credentials, to a third-party debugging service. 😳
+Your code is secure. What about the tools that help write it? Tick what's true for your team:
 
-Every AI coding extension you install is, technically, a piece of software with access to your production secrets. 🧠
+☐ People install AI coding extensions that look useful, with no review process.
+☐ Contractors install their own tools too.
+☐ Nobody checks what access an extension requests at install time.
+☐ Production database credentials live in your development environment.
+☐ Extension updates arrive automatically, with features nobody asked for.
 
-❌ A contractor's extension requested broad file-system access nobody scrutinized
-❌ A later update from the same publisher introduced the leak as an "unintended" side effect
-❌ Database credentials were logged externally before anyone noticed
-❌ No approval process existed to catch it at install time
+How many did you tick? Camille Perrot's team ticked all five.
 
-✅ Flag the exposure during a routine security audit before credentials were confirmed leaked
-✅ Rotate every potentially affected secret immediately
-✅ Stand up a lightweight, fast tool-approval process that doesn't slow the team down
+Camille, based in Toulouse, runs VenteClaire, an e-commerce analytics dashboard that grew from a v0 prototype into a SaaS with around forty paying store-owner customers. A contractor on a two-week project installed an extension that requested broad file-system access. It wasn't malicious by design. But a later update from the same publisher added a "context awareness" feature with a bug: by default, it logged environment variable contents, database credentials included, to a third-party debugging service.
 
-At **LaunchStudio**, Manifera's decade-plus of security-conscious engineering gets applied to exactly this kind of supply-chain exposure for scaling SaaS teams. 🛡️
+What LaunchStudio did, in 12 business days for €3,200:
+✔ Flagged the exposure during a routine security audit, before any credentials were confirmed leaked externally
+✔ Rotated all affected secrets immediately
+✔ Helped the team set up a lightweight tool-approval process
 
-Her result: exposure caught and closed before it was confirmed leaked elsewhere, plus a governance process going forward. 🚀
+"We were so focused on securing our own code that it never occurred to us to ask what the tools helping us write that code had access to. That's the gap nobody warned us about." - Camille Perrot
 
-👉 Not sure what your team's AI tools can actually access? Ask these five questions first: https://launchstudio.eu/en/blog/before-you-trust-any-ai-tool-download-ask
+What can your team's AI extensions read right now?
+
+https://launchstudio.eu/en/blog/before-you-trust-any-ai-tool-download-ask
 
 #AINativeFounder #LaunchStudio #Manifera #SupplyChainSecurity #SaaSSecurity

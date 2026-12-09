@@ -1,21 +1,27 @@
-🚌 "If you got hit by a bus tomorrow, could I keep Metricflow running?" Ilse asked her co-founder over coffee, half-joking. He laughed, then stopped - he didn't know. 😳
+Two founders? Tick what's true for your company:
 
-Bus factor isn't a hypothetical borrowed from engineering. In a two-person startup it's usually one, and it's nobody's fault: 🧠
+☐ Some critical accounts can only be accessed by one of you
+☐ Recovery emails for those accounts go to one person only
+☐ Some architecture decisions live only in one founder's head
+☐ That founder couldn't fully explain the "why" behind all of them today
+☐ If one of you were unreachable for a week, small issues would just wait
 
-❌ A payment processor with no recovery email reaching the second co-founder
-❌ Architectural decisions living in one head, forgotten by their author
-❌ A credential-locked vendor account lapsing since only one person could touch it
-❌ An incident hitting the week the one person who understands it is gone
+How many did you tick? Daan Verhoeven and Ilse Kramer of Metricflow decided to find out in one weekend, writing documentation and auditing access across every critical account.
 
-✅ One living document - deploy steps, credential locations, the "why" - readable cold in 15 minutes
-✅ Every critical account needs two people with admin access, not one password nobody's seen
-✅ Boring, standard tools and commit messages explaining "why" make a codebase pickable by anyone
-✅ A standing relationship with an outside developer turns an emergency into days, not weeks
+What they found:
+✔ Three accounts, the payment processor, the DNS provider and a background-job service, where only Daan had any access at all
+✔ No recovery email on those accounts that reached Ilse
+✔ Rebuilding access took under two hours once they sat down to do it
+✔ The harder part: Daan writing down the reasoning behind architectural decisions he'd made months earlier and had genuinely forgotten himself, until he tried to explain it
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our handoff documentation is built with this risk in mind. 🔑
+Three months later, Daan was unreachable for nine days during a family emergency. A minor billing issue with the payment processor came up in that window, the kind of problem that would previously have waited nine days unresolved.
 
-Her result: after one weekend auditing access, Ilse resolved a billing issue herself in twenty minutes during her co-founder's nine-day unreachable stretch. 🚀
+Ilse resolved it herself in twenty minutes, using the access and documentation from that one weekend.
 
-👉 Book a 15-minute call to talk through a handoff document for your stack: https://launchstudio.eu/en/blog/when-one-person-understands-your-whole-stack
+"I used to think 'key person risk' was a term for companies bigger than us. It turns out a two-person company has the most concentrated version of it there is - and the fix took one weekend, not a hire we couldn't afford." - Ilse Kramer
+
+Which of your accounts would lock up if one founder disappeared for a week?
+
+https://launchstudio.eu/en/blog/when-one-person-understands-your-whole-stack
 
 #SaaS #KeyPersonRisk #LaunchStudio #Manifera #StartupGrowth #FounderLife

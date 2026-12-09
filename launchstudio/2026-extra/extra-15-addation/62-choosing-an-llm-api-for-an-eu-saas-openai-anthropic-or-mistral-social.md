@@ -1,30 +1,23 @@
-📋 VACANCIES: three jobs, one candidate hired for all of them
+Dear founder who picked the most famous model for every task,
 
-JOB 1: Classify the area of law in a new client inquiry
-JOB 2: Extract the key facts
-JOB 3: Draft a first reply in Dutch
+You're in good company. Hugo Verheij did the same with Intakehulp, a tool built with Lovable and Supabase that helps small law firms process new client inquiries: extract key facts, classify the area of law and draft a first reply in Dutch. Every step used one large model through a US API endpoint, called from four different edge functions with slightly different code.
 
-Hugo Verheij built Intakehulp with Lovable and Supabase for small law firms, and gave all three jobs to the same large model, through a US endpoint, called from four edge functions with slightly different code.
+It worked, but:
+- costs were high relative to the subscription price,
+- responses sometimes took over twenty seconds,
+- a law firm's privacy officer asked where inquiries were processed, whether they were retained and whether a processing agreement covered them, and Hugo couldn't answer precisely,
+- and when the provider announced the retirement of his model version, he had no way to check whether a newer one would behave the same.
 
-The performance review wasn't great:
-• Costs high compared with the subscription price
-• Responses that sometimes took over twenty seconds
-• A law firm's privacy officer asking where inquiries were processed, whether they were retained and which agreement covered them, and Hugo couldn't answer precisely
-• Then the provider announced the retirement of his model version, and he had no way to check whether a newer one would behave the same
+Here's what LaunchStudio did in 12 business days, for €4,800. First, an evaluation set of 120 anonymised inquiries with expected classifications, extracted facts and approved reply drafts. Testing showed a smaller, cheaper model matched the large one on classification and fact extraction, while drafting benefited from a larger model. All calls moved behind one provider abstraction with configuration per task, schema-validated structured outputs, timeouts, retries and cost logging. Processing moved to EU regions through a cloud platform, under agreements with no training use and limited retention, with a fallback model for drafting outages.
 
-So LaunchStudio ran proper interviews (12 business days, €4,800):
-🧪 An evaluation set of 120 anonymised inquiries, with expected classifications, extracted facts and approved reply drafts
-🧪 The result: a smaller, cheaper model did jobs 1 and 2 just as accurately. Job 3 benefited from a larger model.
-
-Then the onboarding:
-→ All AI calls behind one provider abstraction, configured per task
-→ Structured outputs validated against schemas, with timeouts, retries and cost logging
-→ Both models processed in EU regions through a cloud platform, no training use, limited retention
-→ A fallback model for drafting outages
-
-The new team's numbers: AI cost per inquiry down about 70%, processing time from around 18 seconds to 5, and privacy approval from a one-page processing statement. When the old model version was retired, Hugo changed a setting and reran the evaluation set in an afternoon.
+What changed: AI costs per inquiry fell by about 70%. Average processing time dropped from around 18 seconds to 5. The privacy officer approved the integration based on a one-page processing statement. And when the model version was retired, Hugo switched by changing configuration and rerunning the evaluation set in an afternoon.
 
 "I had chosen the most famous model for everything. Testing showed that the right model depended on the task, and that the real asset was being able to switch." - Hugo Verheij
+
+Yours in model-agnostic engineering,
+The LaunchStudio team
+
+P.S. If your provider retired your model tomorrow, how would you know the replacement works?
 
 https://launchstudio.eu/en/blog/choosing-an-llm-api-for-an-eu-saas-openai-anthropic-or-mistral
 

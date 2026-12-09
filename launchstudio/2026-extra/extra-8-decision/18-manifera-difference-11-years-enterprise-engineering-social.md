@@ -1,21 +1,25 @@
-🤨 He asked 3 bidders the SAME question: "How would you verify one client's data can't be accessed by another?" One answer won him over instantly.
+Comparing bids to harden your app? Ask each one this question and tick what you hear:
 
-"My app is small - why would I need a team that's worked with Vodafone?" Fair question. Here's the actual answer:
+☐ "We'll add a filter in the app's interface."
+☐ "We follow best practices." (no specifics)
+☐ "We'll test Row Level Security policies by attempting cross-tenant access directly against the API."
 
-❌ The cheap bid described what you'd see on screen - a filter in the UI
-❌ The mid-size agency gave a vague "best practices" answer, no specifics
-❌ Assuming enterprise experience is oversized for a small AI-built app
-❌ Comparing vendor bids on price alone, without asking what's verified
+Only one of those is a real answer. Willem Postma heard all three.
 
-✅ Same underlying failure patterns exist at any scale - just less visible
-✅ Enterprise scrutiny builds a default habit: verify, don't assume
-✅ Dutch management + Vietnamese engineering mastery = accuracy AND execution
-✅ Real experience = a specific testing mechanism, not a general reassurance
+Willem, a founder in Amersfoort, built AuditFlow with Cursor: a compliance-checklist tool for small accounting practices. Before a wider launch, he got three bids: a marketplace freelancer at roughly a third of LaunchStudio's quote, a mid-size local agency, and LaunchStudio.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience (Vodafone, TNO), this rigor is the default, not an upsell. 🏢
+He asked all three the same question: how would you verify that one accounting firm's client data couldn't be accessed by another firm using AuditFlow?
 
-His result: the implementation passed a customer's security spot-check with zero follow-up questions. ✅
+✔ The freelancer described adding a filter in the interface
+✔ The agency described a general commitment to "best practices", without specifics
+✔ The LaunchStudio engineer described testing Row Level Security by attempting cross-tenant access directly against the API, the same verification method used on enterprise multi-tenant systems for larger clients
 
-👉 See why 11 years of enterprise engineering matters for a small app: https://launchstudio.eu/en/blog/manifera-difference-11-years-enterprise-engineering
+Willem chose LaunchStudio because of that answer. Launch & Grow Package, multi-tenant Row Level Security implementation: live in 13 business days, €3,400. The implementation passed a spot-check from one of AuditFlow's more security-conscious accounting-firm customers without any follow-up questions.
+
+"The cheap bid described what I'd see on screen. The experienced team described exactly how they'd try to break it before calling it done. That's the difference eleven years actually buys you." - Willem Postma
+
+What question would separate the bids on your desk?
+
+https://launchstudio.eu/en/blog/manifera-difference-11-years-enterprise-engineering
 
 #SaaSFounder #EnterpriseEngineering #StartupTrust #LaunchStudio #Manifera #ScaleUp

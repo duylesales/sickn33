@@ -1,21 +1,34 @@
-🚨 Wietse de Groot's invoices were one cent off, and an accountant noticed. Digging deeper turned up a payment that had charged €14.50 instead of €1,450.00. 😳
+A letter to the founder storing money as decimal numbers
 
-A support email about a single cent is rarely about the cent - it's a sign of how your product handles money everywhere: 🧠
+Dear founder,
 
-❌ Amounts were stored as ordinary floating-point decimals, and line sums quietly accumulated small errors on invoices with many entries
-❌ VAT was applied to the summed total instead of per line, disagreeing with the accountant's own bookkeeping software by a cent or two
-❌ Amounts sent to the payment provider were converted at the boundary, and two payments were transmitted as €14.50 instead of €1,450.00 - both refunded as "customer errors"
-❌ Invoices displayed `1,450.00` in English convention, leaving two Dutch customers unsure whether it meant one thousand or one point four
+One cent can point to a much bigger problem.
 
-✅ Store amounts as integers in the smallest unit - cents - so all arithmetic stays exact
-✅ Calculate and round VAT per line before summing, matching Dutch accounting convention, and apply the same rule everywhere
-✅ Store currency alongside every amount, and never let it cross a payment boundary as an ambiguous decimal
-✅ Format numbers with locale-aware functions instead of assembling strings by hand
+Wietse de Groot runs Uurloon, a freelance invoicing tool for Dutch technical contractors, built in Bolt. Amounts were stored as ordinary decimal numbers, and VAT was applied to the invoice total.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we correct money handling and verify totals against real invoices before launch. 💶
+A customer's accountant flagged three invoices whose totals were one cent off their bookkeeping. There were two independent causes:
+- floating-point amounts accumulated small errors on invoices with many lines,
+- VAT was applied to the summed total, while the accountant's software calculated and rounded per line.
 
-His result: all amounts migrated to integer cents, per-line VAT rounding fixed, and a 14-month reconciliation that found and reissued 40 invoices with a one-cent discrepancy. 🚀
+A third problem was worse, and had gone unnoticed. Amounts were sent to the payment provider as decimals and converted at the boundary. For two payments, the amount was transmitted wrongly: €14.50 charged instead of €1,450.00. Both had been treated as customer errors and refunded.
 
-👉 Check what your money handling is actually doing: https://launchstudio.eu/en/blog/currencies-numbers-and-formats-for-a-european-product
+And invoices displayed 1,450.00 in the English convention. Two customers had asked whether that meant one thousand four hundred, or one point four.
+
+The fix:
+- all amounts migrated to integer cents, with the currency stored alongside,
+- per-line VAT calculation and rounding matching Dutch accounting convention,
+- one formatting function using Dutch locale conventions,
+- a reconciliation of 14 months of invoices, which found 40 with a one-cent discrepancy, reissued with an explanation.
+
+Money handling migration and invoice reconciliation: 4 business days.
+
+"One cent, on three invoices, from an accountant who noticed. It turned out the same underlying problem had also charged someone a hundredth of what they owed." - Wietse de Groot
+
+Count in cents,
+The LaunchStudio team
+
+P.S. Does your VAT round per line, the way your customers' accountants do?
+
+https://launchstudio.eu/en/blog/currencies-numbers-and-formats-for-a-european-product
 
 #SaaS #FinTech #Invoicing #IndieHacker #LaunchStudio #Manifera

@@ -1,21 +1,23 @@
-🚨 She billed her client €8,500 for a "complete product delivery." Her client never learned the backend wasn't hers - because it wasn't supposed to be visible in the first place. 😳
+Myths about freelance designers and full products.
 
-A freelance designer used to hand off a Figma file and hope the developer didn't ruin it. Here's what changed the equation: 🧠
+Nina de Jong, a freelance UX designer in Leiden, was asked by a boutique interior design firm for a client portal: homeowners browse mood boards, approve material selections, track timelines and make milestone payments. She could design every screen. The client didn't want a Figma file. They wanted a working product.
 
-❌ Referring the client to a developer meant losing control of the project and the bigger engagement
-❌ Partnering with a freelance developer online meant variable quality she had no way to evaluate without technical knowledge
-❌ Declining the backend scope entirely meant leaving revenue on the table and watching the client struggle to find someone else
-❌ Lovable let her build everything the user sees - but nothing the user needs underneath: auth, database, payments, deployment
+MYTH: A designer has three options: refer out, partner with a random freelancer, or deliver design only.
+FACT: Nina had tried all three before. Each lost control, quality or revenue. This time, she used Lovable to turn her Figma designs into a functional React frontend with routing, animations, form handling and responsive layouts.
 
-✅ LaunchStudio ran the entire backend under her brand - Supabase auth with role-based access, RLS policies isolating each homeowner's data
-✅ Mollie milestone payments with webhook verification, Resend email notifications, and Vercel deployment on her client's own domain
-✅ No client-facing contact from Manifera's engineers at any point - the invoice, the support line, the branding stayed hers
-✅ €2,800 (Launch & Grow Package, white-label backend + deployment + support) - delivered in 11 business days
+MYTH: If you can build the frontend, you can ship the product.
+FACT: The portal still needed role-based authentication (homeowner vs designer), a database, Mollie milestone payments, email notifications and deployment on the client's domain. None visible in the UI, all required.
 
-**LaunchStudio** works as your silent production partner - your branding, your client relationship, Manifera's 11+ years of engineering underneath. 🔍
+MYTH: Bringing in backend engineers means losing the client relationship.
+FACT: Under a white-label partnership, LaunchStudio built Supabase auth with role-based access, Row-Level Security so homeowners only see their own projects, Mollie with webhook verification, Resend notifications, and Vercel deployment with SSL and uptime monitoring, adapting the API to her frontend. The client never knew LaunchStudio existed. Launch & Grow Package: delivered in 11 business days, €2,800.
 
-Her result: €8,500 billed to the client against a €2,800 LaunchStudio cost - and a permanent shift in how the client sees her, from "our designer" to "the person who built our platform." 🚀
+MYTH: It's not worth it financially.
+FACT: Nina billed her client €8,500 for the complete product, and the client's view of her shifted from "our designer" to "the person who built our platform".
 
-👉 Tell us about your next client project: https://launchstudio.eu/en/blog/freelance-designer-delivers-full-product-without-backend
+"I used to hand off a Figma file and hope the developer didn't ruin it. Now I hand off a working product and the developer is invisible. My clients think I do everything, and technically, I do - I just have a backend team they'll never meet." - Nina de Jong
+
+What's stopping you from delivering a working product instead of a design file?
+
+https://launchstudio.eu/en/blog/freelance-designer-delivers-full-product-without-backend
 
 #LaunchStudio #Manifera #WhiteLabel #FreelanceDesigners #VibeCoding #AgencyPartner #ProductionReady

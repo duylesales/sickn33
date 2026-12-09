@@ -1,21 +1,30 @@
-🚨 Sanne had €950 left, eleven pet-care providers waiting to pay, and a plan to split it across security, payments, email and hosting. Ten minutes reordered it all. 😳
+€950 and four wishes. PawPortal, step by step.
 
-A tight budget tempts founders to spread it across everything that sounds urgent. Here's why that backfires: 🧠
+STEP 1: The plan
+Sanne Vermeulen, a former veterinary nurse in Deventer, built PawPortal with Lovable: a small platform where independent pet-care providers keep client records, vaccination dates and visit notes. She had €950 left, a waiting list of eleven providers, and a plan to spread it across "security, payments, email and hosting".
 
-❌ Her Supabase tables had RLS switched off - every provider could read every other's client records
-❌ €900 buys one category done properly, not four done halfway
-❌ Spending €400 on Stripe while records sit readable across accounts is buying the wrong thing beautifully
-❌ Protecting a €900 budget for six months often costs more than €1,600 in delay
+STEP 2: The ten-minute reorder
+The scoping call found PawPortal's Supabase tables had row-level security disabled entirely. Every provider account could read every other provider's client records, including addresses and medical notes.
 
-✅ Decide which single risk you're buying down, not "everything, but cheaper"
-✅ No sensitive data means an €800–€1,200 job - deploy, protect the keys, launch
-✅ Payments can wait if customers will invoice or bank-transfer for a quarter
-✅ Access control at €1,000 becomes the foundation later payments work builds on
+STEP 3: What could wait
+The eleven providers had already agreed to pay by bank transfer for the first quarter, and email confirmations could be sent by hand at that volume. Spending €400 on Stripe while client records were readable across accounts would have been buying the wrong thing beautifully.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we tell founders exactly which half of a tight budget is fundable today. 💶
+STEP 4: One thing, done thoroughly
+- Row-level policies scoped to the provider that owns each record, enforced server-side, not in frontend routing.
+- An exposed mapping API key moved behind a server route and rotated.
+- A nightly database dump to storage outside the primary provider, with one restore performed and documented.
+Launch Ready Package, access control and secrets hardening: live in 7 business days, €950.
 
-Her result: PawPortal launched with eleven paying providers three weeks later, invoicing manually, funding a €2,400 payments engagement from that quarter's revenue. 🚀
+STEP 5: The launch
+PawPortal launched three weeks later with eleven paying providers, invoicing manually.
 
-👉 Run your project through the price calculator: https://launchstudio.eu/en/blog/under-1000-euro-what-you-can-and-cant-fix-before-launch
+STEP 6: The next step, paid by revenue
+A proper €2,400 payments-and-email engagement, funded from the first quarter's revenue instead of Sanne's savings.
+
+"I came in wanting four things and left with one. Six months on, it was obviously the right one - the other three were things I could do by hand, and that one wasn't." - Sanne Vermeulen
+
+With a small budget, which one thing can't you do by hand?
+
+https://launchstudio.eu/en/blog/under-1000-euro-what-you-can-and-cant-fix-before-launch
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

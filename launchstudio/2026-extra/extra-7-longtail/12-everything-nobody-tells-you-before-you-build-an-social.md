@@ -1,20 +1,25 @@
-🚨 Nina Callens built "RouteMate," a route optimization tool for delivery businesses, using Cursor - solid working logic, but no rate limiting on the API, session tokens that never expired, and a Stripe integration she'd stubbed out but never finished. 😬
+Myths about getting help with an AI-built app, from a founder who priced every option.
 
-Two freelancer quotes later, neither one could actually explain what was wrong. 🧠
+Nina Callens, a founder in Antwerp, built RouteMate with Cursor: route optimisation for small delivery businesses. She wrote a fair amount of the logic herself, and the prototype calculated optimised routes correctly. What worried her was the backend: no rate limiting on the API, session tokens that never expired, and a Stripe payment flow stubbed out but never finished.
 
-❌ No rate limiting on the route-calculation API
-❌ Session tokens that never expired, no matter how long a user stayed idle
-❌ A payment flow wired halfway to Stripe and left unfinished
-❌ Her optimization algorithm called a third-party mapping API using a key exposed right in the frontend bundle - anyone could copy it and run up her bill
+MYTH: Any freelancer can pick up where you left off.
+FACT: One freelancer quoted €7,000 and three weeks just to "get familiar with the codebase" before real work. The other was faster but couldn't clearly explain how they'd handle the session expiry issue when asked directly.
 
-✅ Fixed the session expiry logic and added rate limiting to the route-calculation API
-✅ Completed the Stripe integration without touching the routing logic Nina had written herself
-✅ Rotated the exposed mapping-API key behind a server-side proxy
+MYTH: An agency rebuild is the safe choice.
+FACT: The agency proposed rebuilding RouteMate from scratch in its own framework, a six-week minimum engagement for a product that already worked.
 
-At **LaunchStudio**, this is exactly the kind of scoped fix we specialize in on top of code you already trust - Manifera's engineers, coordinated through the Singapore team on Tras Street, review AI-generated projects from Cursor, Bolt, Lovable, and v0 regularly, so diagnosis is fast. 🛡️
+MYTH: You only get fixed what you asked about.
+FACT: LaunchStudio fixed the session expiry, added rate limiting to the route-calculation API and completed the Stripe integration, all without touching Nina's routing logic. The review also found her algorithm calling a third-party mapping API with a key visible in the frontend bundle, which anyone could have copied to run up her bill. It was moved to a server-side proxy in the same fix.
 
-Nina's result: a specific, written list of exactly what had actually been wrong - something neither of her two freelancer quotes had been able to produce upfront. 🚀
+MYTH: The fix is the only deliverable.
+FACT: For Nina, the most useful thing was a specific, written list of what had actually been wrong, something neither freelancer had produced upfront.
 
-👉 Comparing DIY, freelancer, agency, or a specialist for your AI-built app? Read the honest breakdown: https://launchstudio.eu/en/blog/everything-nobody-tells-you-before-you-build-an-app-with-ai
+9 business days. €3,200.
+
+"I'd already priced out the alternatives. One wanted three weeks just to read my code. The other wanted to throw it all away and start over. Neither made sense for something that already worked." - Nina Callens
+
+Can whoever quotes your fix tell you, in writing, what's actually wrong?
+
+https://launchstudio.eu/en/blog/everything-nobody-tells-you-before-you-build-an-app-with-ai
 
 #AINativeFounder #LaunchStudio #Manifera #CursorAI #IndieHacker

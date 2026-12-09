@@ -1,21 +1,25 @@
-🚨 Her launch reached 12,000 LinkedIn impressions by noon. By 10:30 AM, three separate bugs had already hit - a payment integration failing for one specific Dutch bank, verification emails vanishing for Outlook users, and a broken layout on Firefox. All three fixed by 2 PM the same day. 😳
+Picture launch day going perfectly: a LinkedIn post at 9 AM, 12,000 impressions by noon. Then picture three things breaking by 10:30.
 
-The build is the easy part. The 48 hours after launch - when real users, real devices, and real edge cases collide with your code for the first time - decide whether your product earns trust or loses it. 🧠
+That was Fleur Visser's Tuesday.
 
-❌ Your development environment is controlled; production isn't - different browsers, screen sizes, networks, and behaviors surface failures that never existed on your machine
-❌ A plus-addressed email, an apostrophe in a name, a 15 MB photo upload - edge cases AI-generated regex and validation never accounted for
-❌ A declined card from an SCA challenge flow you never handled - the customer doesn't email you, they just assume it's broken and leave
-❌ For every customer who complains, research shows ten others hit the same problem silently and never say a word
+Fleur, a former journalist in Maastricht, built PersBericht.nl with Lovable: a press release distribution tool for Dutch small businesses. She launched at 9 AM, timed to her LinkedIn post. By 10:30 AM:
 
-✅ Error tracking, uptime monitoring, and payment event logging - the minimum viable setup to see problems before users report them
-✅ 48 hours of post-launch support included standard in the Launch Ready Package, not billed separately
-✅ Production-critical issues get a 30–60 minute response during business hours
-✅ The team that built the infrastructure is the one watching it go live - no explaining the codebase to someone new
+First, users signing up with Microsoft addresses (@outlook.nl, @hotmail.com) never received their verification email. The SendGrid sending domain had no DKIM configured for the reply-to address. Gmail handled it gracefully. Outlook rejected it.
 
-At **LaunchStudio**, backed by Manifera's team who know launch day is when your product is most vulnerable and most valuable, the 48-hour window is part of delivery, not an add-on. 🔍
+Second, the Mollie integration returned an error for users choosing iDEAL with Triodos, because that bank's integration needed an extra redirect step the implementation didn't handle.
 
-Her result: three launch-day bugs fixed within hours, 67 signups and 4 paid distributions by end of day - instead of a first impression she'd spend weeks recovering from. 🚀
+Third, the press release preview broke on Firefox. A CSS grid feature in the layout wasn't supported in the Firefox version most Dutch users had installed.
 
-👉 Plan your launch with engineering support that stays through the critical window: https://launchstudio.eu/en/blog/first-48-hours-after-launch-matter-more
+Any one of those could have sunk the day. Fleur couldn't have diagnosed them herself.
+
+But the 48-hour post-launch support window was running. LaunchStudio fixed all three by 2 PM the same day: DKIM configured, the Triodos-specific iDEAL redirect handled, and the CSS adjusted for Firefox.
+
+By end of day: 67 completed signups and 4 paid press release distributions. Fleur estimates she'd otherwise have lost at least half of that first day's signups. Launch Ready Package, including the 48-hour support window: €2,200.
+
+"Three bugs in three hours. Any one of them would have ruined the launch if I'd had to find a developer, explain the problem, get them access, and wait for a fix. Having the team that built it watching the launch in real time saved the day - literally." - Fleur Visser
+
+Who is watching your app in the first 48 hours after launch?
+
+https://launchstudio.eu/en/blog/first-48-hours-after-launch-matter-more
 
 #LaunchStudio #Manifera #LaunchDay #VibeCoding #ProductionReady #SaaSFounders #PostLaunchSupport

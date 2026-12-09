@@ -1,36 +1,25 @@
-Log in.
-Open a pension record.
-Change one number in the address bar.
-Press Enter.
+CASE FILE: Another employee's pension, one number away
 
-Another employee's full pension contribution history.
-Their name.
-Their salary band.
+SUBJECT: PensioPortal, built by Mark Souren, based in Heerlen with a background close to the region's pension administration sector. Built with Lovable in about two and a half weeks. A tool helping small employers consolidate and explain employee pension contribution statements. Its whole value depended on handling sensitive financial data accurately and safely.
 
-That's what an HR staff member found while testing PensioPortal, during a pilot with a mid-sized Limburg employer.
+INCIDENT: During a pilot with a mid-sized Limburg employer, an HR staff member changed a numeric ID in the browser address bar. Another employee's full pension contribution history, name and salary band appeared.
 
-Mark Souren built it in Heerlen, coming from a background close to the region's pension administration sector.
-Lovable. Two and a half weeks.
-A tool that helps small employers consolidate and explain employee pension statements.
+EVIDENCE:
+- Lovable had built functional, good-looking pages for individual pension records.
+- No server-side check confirmed the logged-in user was allowed to view the record requested.
+- The security conversation had never happened before day one.
 
-The pages worked.
-The pages looked good.
-The server never checked whether you were allowed to see the record you asked for.
+REMEDY (LaunchStudio, 5 business days, €1,250):
+- Server-side authorisation checks on every record-level endpoint.
+- Structured audit logging, so any future access attempt is traceable.
+- A broader review confirming no other endpoint shared the same flaw.
 
-Sensitive financial data was the whole point of the product.
-Security was never a separate item on the list.
+VERDICT: PensioPortal relaunched with verified access controls and has since passed two employer security reviews without a single follow-up question.
 
-LaunchStudio. 5 business days. €1,250.
-Server-side authorization on every record-level endpoint.
-Structured audit logging for every access attempt.
-A wider review confirming no other endpoint shared the flaw.
+STATEMENT: "I genuinely didn't know 'security' was a separate task from 'building the app.' I thought Lovable handled that. Now I know exactly what it doesn't." - Mark Souren
 
-PensioPortal relaunched.
-Two employer security reviews since.
-Not one follow-up question.
+Does your server check permission for every record, or does it trust the URL?
 
-"I genuinely didn't know 'security' was a separate task from 'building the app.' I thought Lovable handled that. Now I know exactly what it doesn't." - Mark Souren
-
-Try the one-number test on your own app: https://launchstudio.eu/en/blog/29-ai-and-security-heerlen
+https://launchstudio.eu/en/blog/29-ai-and-security-heerlen
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurityRisk #Heerlen

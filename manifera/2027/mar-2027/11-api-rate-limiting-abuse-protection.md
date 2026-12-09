@@ -15,7 +15,7 @@ target_persona: "CTO / Platform Engineer"
   "description": "A practical guide to rate limiting and abuse protection for business APIs: why limits matter, threats from the OWASP API Security Top 10, rate limiting algorithms, where to enforce limits, identifying clients, per-tenant and per-endpoint limits, responses with HTTP 429 and rate limit headers, quotas and plans, protecting login and expensive endpoints, bot and scraping defence, distributed rate limiting, monitoring, communicating limits to developers, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-09",
+  "datePublished": "2027-03-06",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/api-rate-limiting-abuse-protection"},
   "about": [{"@type": "Thing", "name": "Rate limiting"}, {"@type": "Thing", "name": "API security"}],

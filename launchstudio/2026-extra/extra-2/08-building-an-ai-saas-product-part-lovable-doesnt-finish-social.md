@@ -1,20 +1,26 @@
-🚨 A user's payout bank details changed with zero login from an unfamiliar device - just a normal, authenticated session elsewhere on the internet. The idea that being logged in somewhere else could let an unrelated page change her bank details is honestly terrifying. 🏦
+Can a stranger's web page change your users' settings? Tick what's true for your app:
 
-80% of AI-built projects never reach production. The reason is rarely some deep, unknown flaw - usually it's one specific, boring, fixable gap. 🧠
+☐ Users manage sensitive settings, like payout bank details, through a simple form
+☐ The form works with any request from a logged-in session
+☐ You've never added CSRF tokens
+☐ You've never tested a request without a valid token
+☐ You'd only find out when a user complained
 
-❌ Building a form that submits data is straightforward for AI tools. Adding a CSRF token has zero visible effect on whether the form "works"
-❌ Testing your own settings form, on your own device, never generates the scenario CSRF protection defends against
-❌ Without it, your app can't distinguish a request the user intended from one their browser was tricked into sending
-❌ It applies to any state-changing request - API calls too, not just visible HTML forms
+How many did you tick? Eva Willems found out the hard way.
 
-✅ CSRF tokens on state-changing forms, server-side verification, and testing that requests without a valid token get rejected
-✅ A defined, bounded scope of work - not an open-ended rebuild
-✅ Fits comfortably within a fixed-price, 1-3 week engagement once actually identified
+Eva, a former events coordinator in Breda, built TicketFlow with Lovable: an AI-assisted event ticketing tool where organisers manage their own account and payout settings. A user reported that their payout bank details had changed without their knowledge. Support logs showed no login from an unfamiliar device, just a normal, authenticated session.
 
-At **LaunchStudio**, backed by Manifera's 11+ years closing exactly this category of gap for production applications. 🛡️
+LaunchStudio's review found the settings form had no CSRF protection. Any external page could have silently triggered the same change while the user was simply logged in elsewhere.
 
-Her result: CSRF tokens added to every state-changing form - same design, same workflow, exposure closed. 🚀
+What was fixed, in 6 business days for €1,800:
+✔ CSRF tokens on every state-changing form in TicketFlow
+✔ Verified rejection of any request missing a valid token
+✔ No change to the settings page's design or workflow
 
-👉 Get a cost estimate with our pricing calculator: https://launchstudio.eu/en/blog/building-an-ai-saas-product-part-lovable-doesnt-finish
+"The idea that just being logged in somewhere else on the internet could let a totally unrelated page change my bank details is honestly terrifying, and I had no idea it was even possible until this happened." - Eva Willems
+
+Which of your forms change something important, and are they protected?
+
+https://launchstudio.eu/en/blog/building-an-ai-saas-product-part-lovable-doesnt-finish
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #SaaS

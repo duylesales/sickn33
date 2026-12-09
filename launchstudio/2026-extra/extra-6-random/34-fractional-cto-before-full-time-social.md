@@ -1,20 +1,27 @@
-🎯 Daan Kloosterman built FactuurWacht, an invoice follow-up SaaS, using Cursor - and under investor pressure hired a full-time CTO with a strong background in scaling infrastructure for high-growth companies. Sounded great on paper. 📄
+CASE FILE: A scaling expert hired to fix a hardening problem
 
-The product didn't have a scaling problem. It had a basic hardening problem, and the mismatch cost three months. 🧠
+SUBJECT: FactuurWacht, an invoice follow-up SaaS built with Cursor by Daan Kloosterman, a founder in Naarden.
 
-❌ Authentication that had never been reviewed for edge cases
-❌ Invoice data stored without adequate access controls
-❌ Unhandled error states occasionally showing customers stale payment information
-❌ A skilled CTO spending his first months building infrastructure the product didn't need yet, while real gaps sat untouched
+DECISION: With early traction, investors and advisors pushed Daan to hire a full-time CTO. He hired someone with a strong background in scaling infrastructure for high-growth companies. Reasonable on paper.
 
-✅ Get a fixed-scope, external diagnosis before hiring full-time for a problem nobody's defined yet
-✅ Separate "hardening" needs from "scaling" needs - they require different people entirely
-✅ Let a full-time hire build on a known foundation instead of spending months figuring out what's broken
+EVIDENCE:
+- FactuurWacht didn't have a scaling problem. It had a basic production-hardening problem.
+- Authentication hadn't been reviewed for edge cases.
+- Invoice data was stored without adequate access controls.
+- Unhandled error states occasionally let customers see stale payment information.
+- None of that needs infrastructure-scaling expertise. The new CTO, skilled but mismatched to the need, spent the first months building infrastructure the product didn't yet require.
 
-At **LaunchStudio**, our Amsterdam team routinely acts as exactly this kind of fractional, diagnostic-first engagement before founders make a permanent technical hire. 🛡️
+REMEDY (LaunchStudio, production-readiness review, authentication and access control hardening, 10 business days, €1,800):
+- A fixed-scope, external diagnosis, separate from the CTO's instincts about what to build next.
+- Confirmed the gaps were about hardening, not scaling, and closed them directly.
+- The CTO refocused on the growth-stage work he was hired for, once the foundation was solid.
 
-His result: the actual gaps were identified and closed in under two weeks, and the CTO refocused on the growth work he'd actually been hired for. 🚀
+VERDICT: Roughly three months of misdirected effort before the real gaps were identified and closed in under two weeks.
 
-👉 About to hire a full-time CTO without a diagnosis first: https://launchstudio.eu/en/blog/fractional-cto-before-full-time
+STATEMENT: "I hired a great CTO for the company I thought I'd be in a year. What I actually needed first was someone to tell me what was wrong with the company I was in that week." - Daan Kloosterman
+
+Is your next hire matched to the problem you have now, or the one you expect later?
+
+https://launchstudio.eu/en/blog/fractional-cto-before-full-time
 
 #AINativeFounder #LaunchStudio #Manifera #FractionalCTO #TechHiring

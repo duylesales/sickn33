@@ -15,7 +15,7 @@ target_persona: "Software Architect / API Product Manager"
   "description": "A practical guide to API versioning and deprecation for public, partner and internal APIs: what counts as a breaking change, compatibility rules, versioning schemes (URL, header, date-based, media type), designing for evolution, deprecation and sunset policies with standard HTTP headers, communication with consumers, tooling and contract checks, versioning events and webhooks, internal APIs, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-08",
+  "datePublished": "2027-03-05",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/api-versioning-deprecation-strategy"},
   "about": [{"@type": "Thing", "name": "API versioning"}, {"@type": "Thing", "name": "API lifecycle management"}],

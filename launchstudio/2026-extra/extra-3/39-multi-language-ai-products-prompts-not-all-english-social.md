@@ -1,20 +1,15 @@
-🚨 Daan translated every single button and label in RecensieHulp into Dutch from day one. Job done, he thought. Except the AI prompt generating the actual review responses had only ever been tuned and tested against English samples - and once real Dutch hospitality clients used it, the drafts came back oddly formal, slightly unnatural. 🤔
+Picture a Dutch café owner reading an AI-drafted reply to a review on their own business. Something about the Dutch is slightly off. Oddly formal. Not quite natural.
 
-A translated interface tells you and your users the product is localized. It tells you nothing about whether the AI logic underneath actually works as well in that language. 🧠
+That's what several real clients of RecensieHulp noticed. RecensieHulp is an AI tool built with Bolt by Daan Willemsen, a founder in Rotterdam, that helps small hospitality businesses draft responses to customer reviews. The interface was in Dutch from day one, aimed squarely at Dutch hospitality businesses. Every button, every label.
 
-❌ Translating buttons and labels is the easy, visible part of localization - what happens to the actual AI prompts once real Dutch input arrives is the harder, invisible part
-❌ A prompt tuned exclusively in English has never actually been verified for Dutch output quality, only assumed to transfer reasonably well
-❌ Validation and parsing logic built around English text patterns can behave unexpectedly against Dutch-specific characters and compound words
-❌ AI models genuinely perform differently across languages depending on training data - technical language support doesn't guarantee equivalent quality
+But nearly all of Daan's own prompt development and testing used English sample reviews, before the interface was translated. The underlying prompt was tuned and refined entirely against English input, and never verified against genuine Dutch review text. The fully Dutch interface gave an impression of complete localisation that the AI output underneath hadn't earned.
 
-✅ Test the actual AI-generated output with genuine Dutch input, not just confirm the interface displays correctly
-✅ Check that validation and parsing logic correctly handles Dutch-specific text patterns
-✅ Where output quality genuinely differs, re-tune the prompting approach rather than assuming equivalence
+LaunchStudio re-tuned RecensieHulp's prompting approach against a genuine set of Dutch hospitality reviews. That closed the gap between the localised interface and the English-tested AI logic, and brought output quality in line with what the interface had implicitly promised. Multi-language prompt tuning and verification: 6 business days, €1,450.
 
-At **LaunchStudio**, we specifically test AI-generated products for genuine multi-language functionality, not just interface translation - core to how we work given our Dutch and EU market focus. 🛡️
+"I'd translated every single button and label into Dutch and felt like the localization job was done. It never occurred to me that the actual AI-generated text underneath had only ever been tested and tuned against English examples, even though every real customer was submitting genuine Dutch reviews from day one." - Daan Willemsen
 
-His result: LaunchStudio re-tuned RecensieHulp's underlying prompting approach against real Dutch hospitality reviews, closing the gap between the fully-localized interface and the previously English-tested AI logic underneath. 🚀
+Has your AI output been tested in the language your customers actually write in?
 
-👉 Fully translated your interface but never tested your AI prompts in the target language? Here's the gap that leaves open: https://launchstudio.eu/en/blog/multi-language-ai-products-prompts-not-all-english
+https://launchstudio.eu/en/blog/multi-language-ai-products-prompts-not-all-english
 
 #Localization #MultiLanguageAI #AINativeFounder #LaunchStudio #Manifera

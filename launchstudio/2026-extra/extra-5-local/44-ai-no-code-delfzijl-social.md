@@ -1,27 +1,27 @@
-🛃 CUSTOMS DECLARATION: PortPulse upload endpoint (before review)
+CASE FILE: The upload box that accepted anything
 
-Permitted file types: ☑ Any
-Maximum file size: ☑ None
-Contents inspected: ☐ No
-Executable files accepted: ☑ Technically, yes
-Storage isolated per supplier: ☐ No
-Declared purpose: shipping manifests and delivery confirmations (PDFs and images)
+SUBJECT: PortPulse, built by Jorn Wiersema with v0 and live in under two weeks. Scheduling and document sharing for small logistics suppliers working around the Delfzijl port. Suppliers upload shipping manifests and delivery confirmations straight into the app.
 
-Jorn Wiersema built PortPulse with v0 and had it live in under two weeks: a scheduling and document-sharing tool for small logistics suppliers around the Delfzijl port. Suppliers upload manifests and delivery confirmations straight into the app.
+FINDING: A routine review flagged that the upload endpoint could technically accept executable files, not just the PDFs and images it was meant for.
 
-Nobody had told the upload feature what it was allowed to accept. The gap went unnoticed until a routine review flagged that the endpoint could take executable files, not just the documents it was built for.
+EVIDENCE:
+- Any file type accepted.
+- Any file size accepted.
+- No validation of any kind.
+- Unnoticed until the review.
 
-CUSTOMS DECLARATION: after LaunchStudio (3 business days, €590)
+REMEDY (LaunchStudio, 3 business days, €590):
+- Strict file-type validation.
+- File size limits.
+- Virus scanning on every upload.
+- File storage moved to a properly isolated bucket, with access controls matching each supplier account.
 
-Permitted file types: ☑ Strictly validated
-Maximum file size: ☑ Enforced
-Contents inspected: ☑ Virus scan on every upload
-Storage isolated per supplier: ☑ A separate bucket, with access controls matching each supplier account
+VERDICT: PortPulse now safely handles daily document uploads from over a dozen local suppliers, with no exposure to malicious file uploads.
 
-CLEARED: PortPulse now handles daily document uploads from more than a dozen local suppliers, with no exposure to malicious files.
+STATEMENT: "I didn't even know 'file upload validation' was something I needed to think about. LaunchStudio caught it before it became a real incident." - Jorn Wiersema
 
-"I didn't even know 'file upload validation' was something I needed to think about. LaunchStudio caught it before it became a real incident." - Jorn Wiersema
+What would your upload box accept if someone tried?
 
-What does your upload button let through? https://launchstudio.eu/en/blog/ai-no-code-delfzijl
+https://launchstudio.eu/en/blog/ai-no-code-delfzijl
 
 #AINativeFounder #LaunchStudio #Manifera #AINoCode #Delfzijl

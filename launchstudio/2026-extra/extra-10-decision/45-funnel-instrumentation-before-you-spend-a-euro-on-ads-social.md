@@ -1,21 +1,42 @@
-🚨 Bram Hendricks had just increased Vintra's Google Ads spend by 50%. Three weeks later, cost per signup climbed from €22 to €38, and the whole team was ready to blame the campaign. 😳
+Vintra's "saturated" ad campaign, in numbers.
 
-The instinct to blame the ad the moment cost-per-signup rises is almost always wrong. Here's why: 🧠
++50%
+Bram Hendricks increased Google Ads spend for Vintra, a subscription SaaS for small accounting practices, based on early results.
 
-❌ A database migration two weeks earlier silently added 4 seconds of load time to the mobile signup step
-❌ Mobile visitors made up 58% of paid traffic - exactly where form completions were quietly collapsing
-❌ Landing-page-to-form-start conversion never moved, proof the ad itself was targeting the right people
-❌ UTM parameters that die at the landing page mean you can't tell a bad ad from a broken form at all
+€22 ➜ €38
+Cost per signup, three weeks later.
 
-✅ Instrument all five funnel steps - landing arrival, form start/complete, email verified, activation, payment - under one shared user ID
-✅ Pass campaign source to your backend at signup so it survives weeks, not just a session
-✅ Check form-completion rate before touching creative, targeting or budget
-✅ Treat ad-platform attribution as directional, not authoritative - your own funnel data is the source of truth
+1 team instinct
+The campaign had saturated its best audience and needed a creative refresh.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we wire end-to-end funnel tracking in before a founder commits real budget to paid channels. 📊
+0 change
+In landing-page-to-form-start conversion, according to a funnel review run before touching anything.
 
-His result: cost per signup returned to €21 within four days - without touching the ad creative, targeting or budget at all - diagnosed in 4 business days. 🚀
+2 weeks earlier
+A database migration had introduced a slower query on the signup confirmation step.
 
-👉 Find out what's actually broken before you blame the ad: https://launchstudio.eu/en/blog/funnel-instrumentation-before-you-spend-a-euro-on-ads
+~4 seconds
+The extra load time it added on mobile.
+
+58%
+The share of paid traffic on mobile. Form completions dropped specifically there; desktop was untouched.
+
+1 database index fix
+Restored confirmation-step load time to under a second.
+
+€21
+Cost per signup, within four days of the fix.
+
+0 changes
+To the ad creative, targeting or budget.
+
+4 business days
+Funnel instrumentation and diagnosis.
+
+"We were one creative refresh away from throwing out a campaign that was working fine. The instrumentation is the only reason we found the actual four-second delay instead." - Bram Hendricks
+
+When your ad costs jump, do you check the funnel before changing the creative?
+
+https://launchstudio.eu/en/blog/funnel-instrumentation-before-you-spend-a-euro-on-ads
 
 #FunnelTracking #PaidAcquisition #SaaSMarketing #GrowthMetrics #LaunchStudio #Manifera

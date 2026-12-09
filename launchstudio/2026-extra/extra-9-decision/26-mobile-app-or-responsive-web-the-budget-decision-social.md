@@ -1,21 +1,39 @@
-🚨 "So it's an app?" "It's a web app, works on your phone." "But is it in the App Store?" One founder heard that so often she requested quotes and stared at €14,000 before validating the product. 😳
+Kwiek: the app that turned out to be a web product, in numbers.
 
-The App Store isn't extra work bolted on - it's a different budget and commission - most founders answer before asking: 🧠
+1 coaching product
+Sofie Neefjes, a founder in Haarlem, built Kwiek with Lovable: it helps people rebuild an exercise habit after injury, with daily check-ins and a weekly plan.
 
-❌ A subscription sold in-app nets less after Apple's cut, forever
-❌ Releasing stops being instant - fixes wait on review and updates
-❌ Push needs server credentials, device tokens, a backend routing them
-❌ "Customers keep asking about the App Store" gets read as technical, not marketing
+€14,000
+An agency's quote for iOS and Android, because every early user asked about the App Store, before she had validated that anyone would pay for the coaching itself.
 
-✅ Check whether revenue is a digital good consumed in-app
-✅ Ask if the core loop needs location, Bluetooth or offline - most don't
-✅ Ship an installable web product first, let usage decide if the app is needed
-✅ Remember push works on Android, desktop, and iOS via the home screen
+20 minutes
+For the scoping call to take the decision apart.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders answer app-or-web with numbers, not a hunch. 📱
+€14 a month
+Kwiek's subscription for a digital service. On iOS, that revenue would have gone through in-app purchase and its commission.
 
-Her result: launched for a fraction of the app quote, seven weeks earlier, kept the full price, and picked up users through Google search no app listing would send. 🚀
+0 app-only needs
+The core loop was a form, a plan and a reminder. No Bluetooth, no background location, no offline requirement.
 
-👉 Run the numbers with the price calculator: https://launchstudio.eu/en/blog/mobile-app-or-responsive-web-the-budget-decision
+1 real need: a reminder at 07:30
+On Android and desktop it works through web push. On iOS it works once a user adds Kwiek to their home screen, which onboarding could ask for directly.
+
+4 pieces built instead
+1. Proper authentication.
+2. Subscription billing through her own payment provider.
+3. An installable home-screen setup.
+4. A reminder system, with authenticated email as the fallback channel.
+
+7 business days, €1,900
+Fixed price.
+
+About 7 weeks earlier
+Than the app route, at a fraction of the cost, keeping the full subscription price, plus a channel she hadn't priced in: users arriving from Google searches for injury-recovery routines.
+
+"I was about to spend fourteen thousand euros to answer a question my customers were asking out of habit. What they wanted was a reminder at 07:30. That's not an App Store problem." - Sofie Neefjes
+
+Do your users need an app, or do they need one specific thing an app does?
+
+https://launchstudio.eu/en/blog/mobile-app-or-responsive-web-the-budget-decision
 
 #NoCode #AIFounder #LaunchStudio #Manifera #MobileApp #ProductionReady

@@ -1,20 +1,26 @@
-🚨 In the final minutes before a sold-out exhibition's last handful of tickets went, several buyers checked out within seconds of each other on Guus Fransen's app. By morning, TicketZaal had sold six more tickets than the room's physical capacity allowed - all confirmed, all paid, all expecting entry on opening day. 😳
+Selling tickets with a hard capacity limit? Tick what's true:
 
-A ticket counter works perfectly every time exactly one purchase happens at a time. That describes almost all solo testing - and none of a real sellout. 🧠
+☐ Your app has handled smaller shows without a problem
+☐ It counts tickets with a simple counter
+☐ Nothing stops two simultaneous purchases from both seeing the last tickets as available
+☐ There's no short reservation hold during checkout
+☐ You've never load-tested the final minutes before a sell-out
 
-❌ Availability was checked, then payment processed, then count updated - logically correct in isolation, but not safe against two purchases running at once
-❌ Without an explicit lock, two requests can both read "2 tickets remaining," both charge the customer, and both decrement the count
-❌ This bug is statistically most likely to appear exactly when a founder can least afford it - a popular opening weekend, a limited preview
-❌ Triggering it requires genuinely simultaneous requests, which one person testing alone structurally cannot produce
+How many did you tick? Guus Fransen ticked all five.
 
-✅ Treat "check availability and reserve a ticket" as a single atomic operation using database-level locking
-✅ Place a short hold on a ticket the moment a purchase begins, releasing it only if the purchase fails or times out
-✅ Load-test with multiple simultaneous purchase attempts against the same limited inventory before launch
+Guus built TicketZaal with Bolt: a ticketing app for small venues, launched with a gallery in his home city of Roermond. It handled several smaller shows cleanly. Then a popular touring exhibition opened, with far more simultaneous demand than ever before. In the final minutes, several buyers checked out within seconds of each other. The next morning, TicketZaal had sold six more tickets than the room's physical capacity allowed. All confirmed, all paid. The gallery had to offer later timeslots and refunds, putting the venue partnership at real risk.
 
-At **LaunchStudio**, we build the concurrency-safe transaction patterns experienced backend engineers use by default - routine in enterprise booking systems, easy to miss in a fast AI build. Backed by Manifera's 120+ engineers. 🛡️
+What LaunchStudio rebuilt, in 6 business days for €1,200:
+✔ Database-level locking: the ticket count is locked for the duration of each purchase, so a simultaneous purchase waits before it can even check availability
+✔ A short reservation hold during checkout
+✔ Load testing, so actual capacity can never be exceeded, however many people buy at once
 
-Guus's result: TicketZaal has since handled two more high-demand openings - including one that sold out faster than the original bug's exhibition - with zero overselling incidents. 🚀
+TicketZaal has since handled two more high-demand openings, one selling out faster than the exhibition that triggered the bug, with zero overselling.
 
-👉 Selling limited tickets, slots, or inventory with an AI-built app? Get a free concurrency check: https://launchstudio.eu/en/blog/museum-ticketing-ai-app-capacity-overselling
+"I thought I'd built a simple counter. What I'd actually built was a race condition waiting for enough traffic to expose it. LaunchStudio fixed it in a way I never would have known to ask for." - Guus Fransen
+
+What happens when your last tickets get bought at the same second?
+
+https://launchstudio.eu/en/blog/museum-ticketing-ai-app-capacity-overselling
 
 #AINativeFounder #LaunchStudio #Manifera #TicketingTech #AIApp

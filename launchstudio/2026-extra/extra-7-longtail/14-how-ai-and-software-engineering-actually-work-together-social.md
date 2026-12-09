@@ -1,20 +1,21 @@
-🚨 Ingrid Vos built "Voorraadslim," an inventory tool for small retailers, using v0 and Cursor - then got a quote for nearly €45,000 to "properly rebuild" it with a traditional dev shop. A number that would have shelved the whole project. 😅
+Ingrid Vos was ready to shelve her project.
 
-Of the roughly 40 line items in that quote, only about six actually mapped to something Voorraadslim genuinely lacked. 🧠
+She and her cofounder, based in Leuven, had built Voorraadslim: inventory management for small retailers, with the interface in v0 and the logic wired up in Cursor. The prototype tracked stock levels and reorder thresholds across multiple store locations. Then a traditional development shop quoted nearly €45,000 to rebuild the whole product with "proper architecture". At that price, the project was over.
 
-❌ Authentication didn't correctly scope each retailer's users to their own stores only
-❌ Two staff members updating the same stock count at once could silently overwrite each other's changes
-❌ Nobody was personally responsible for uptime during retail hours
-❌ The €45,000 quote priced a full rebuild for a product that already worked fine
+But was that really what Voorraadslim needed? The answer was much narrower:
+- Authentication that scoped each retailer's users to their own stores only.
+- A fix for a race condition: two staff members updating the same stock count at once could overwrite each other.
+- Managed hosting, so Ingrid wasn't personally responsible for uptime during retail hours.
+None of it meant touching the interface they had already built.
 
-✅ Fixed authorization so each retailer's users are scoped to their own stores
-✅ Resolved the stock-count race condition with proper database-level locking
-✅ Added managed hosting and monitoring so uptime wasn't Ingrid's personal responsibility anymore
+LaunchStudio scoped it as a Launch & Grow engagement: authorisation fixes, the race condition resolved with proper database-level locking, and managed hosting with monitoring. Ingrid asked for one more thing: a line-by-line review of the €45,000 quote against what was actually needed. Of the roughly forty line items, only about six mapped to anything the codebase genuinely lacked. The rest was scope inflation from a full-rebuild quote applied to a project that didn't need rebuilding.
 
-At **LaunchStudio**, we scope fixes to what's actually missing, not what a rebuild-shaped quote assumes - Manifera's Amsterdam-based engineers have spent 11+ years pricing engineering work this honestly. 🛡️
+The work took 3 weeks and cost €4,600, plus €49/month for managed hosting.
 
-Ingrid's result: what Voorraadslim actually needed cost a tenth of the original quote, and she still doesn't have to think about hosting. 🚀
+The ending, in Ingrid's words: "I was ready to shelve the whole project at €45,000. What we actually needed cost a tenth of that, and I still don't have to think about hosting." - Ingrid Vos
 
-👉 Sitting on a scary five-figure quote for an app that mostly already works? See the real cost breakdown: https://launchstudio.eu/en/blog/how-ai-and-software-engineering-actually-work-together-at-launchstudio
+How many line items in your last quote does your product genuinely need?
+
+https://launchstudio.eu/en/blog/how-ai-and-software-engineering-actually-work-together-at-launchstudio
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSPricing #InventoryTech

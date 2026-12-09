@@ -1,20 +1,19 @@
-🚨 Niamh O'Sullivan, a former junior developer, built CoachTrail - a coaching platform - with Cursor. She read every line of the generated code herself: clean structure, sensible naming, nothing alarming. Then she found a live Stripe secret key sitting in plain text in a public JavaScript file, by accident, while debugging something else entirely. 😬
+Niamh O'Sullivan was debugging something else entirely.
 
-Being able to read the code and having measured its security risk are two very different claims. 🧠
+A former junior developer, based in Dublin, she had built CoachTrail with Cursor: an online coaching and accountability platform for personal trainers. Before launch, she read through what Cursor generated. Sensible file structure, readable functions, proper naming. Nothing alarming.
 
-❌ The Stripe secret key had been placed directly into a frontend config file instead of a server-side environment variable
-❌ It looked completely ordinary in the code - just a constant being imported like any other
-❌ A manual read-through by a technical founder caught the "wrong code" patterns and missed the "missing protection" pattern entirely
-❌ Anyone opening the browser's network tab or page source could have found a live payment-processing credential
+Then, chasing an unrelated issue, she opened the browser's network tab and looked at the page source. There, in plain text, in publicly served JavaScript, sat a live Stripe secret key.
 
-✅ Rotate the exposed key immediately once found
-✅ Move all payment-related secrets to a server-side proxy layer, out of anything shipped to the browser
-✅ Run a full pass across the rest of the codebase checking every other integration for the same exposure pattern
+It had been placed in a frontend configuration file instead of a server-side environment variable. In the code it looked completely ordinary: just a constant, imported like any other. Nothing about it read as wrong. That's why her own review had passed it.
 
-At **LaunchStudio**, we treat "I can read the code" and "the code has been audited" as two separate questions - because AI-generated code reads like something a competent developer wrote, and that familiarity is exactly what makes real risk easy to miss. 🛡️
+She brought CoachTrail to LaunchStudio immediately. In 6 business days, for €1,450, engineers rotated the exposed key, moved all payment-related secrets behind a server-side proxy layer, and checked the rest of the codebase for the same exposure pattern in other integrations.
 
-Niamh's result: exposed key rotated, secrets moved server-side, and a clean pass across every other integration - completed in 6 business days. 🚀
+What stayed with her wasn't the key itself. It was how normal it looked.
 
-👉 Technical enough to read your AI-generated code? That's not the same as having measured its risk: https://launchstudio.eu/en/blog/how-to-measure-the-ai-security-risk-in
+"I'm a developer. I read the code. It still looked fine to me - that's what scared me most." - Niamh O'Sullivan
+
+When did you last read your own app's page source, the way a stranger would?
+
+https://launchstudio.eu/en/blog/how-to-measure-the-ai-security-risk-in
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurity #SecretsManagement

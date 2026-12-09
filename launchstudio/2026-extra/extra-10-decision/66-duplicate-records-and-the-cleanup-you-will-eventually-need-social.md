@@ -1,21 +1,28 @@
-🚨 Marijke's product told her she had 1,847 clients. A customer complained about receiving the same quote twice at different prices - and the review found she actually had about 1,100 real companies. 😳
+How many customers do you really have? Tick what's true:
 
-Founders assume a check that looks for duplicates before inserting will actually prevent them. Here's why it doesn't: 🧠
+☐ Your duplicate check runs in the browser
+☐ It only matches exact names
+☐ A double tap on mobile can submit a form twice
+☐ Imports skip the duplicate check
+☐ You can't merge two records without losing history
 
-❌ A lookup-then-insert check in the browser does nothing for two requests arriving milliseconds apart - both find nothing, both write
-❌ 60% of her 1,847 records were double-submitted forms on mobile connections, where the frontend check never had a chance
-❌ "Jansen BV", "Jansen B.V.", and "jansen bv" were three separate records for one company
-❌ Because clients were referenced by quotes and invoices, no duplicate could simply be deleted - some companies had their history split across four records
+How many did you tick? Marijke Sanders ticked all five.
 
-✅ Add a real unique constraint in the database - the only thing that serialises simultaneous writes reliably
-✅ Warn on likely-but-uncertain matches ("a similar client already exists") instead of blocking or ignoring them
-✅ Disable the submit button on click and give each submission an identifier the server recognises
-✅ Build a merge function that repoints every invoice, note, and attachment to the surviving record
+She launched Offertepro, a quoting tool for construction subcontractors, built in Bolt. Nine months in, a customer complained they'd sent the same quote to one client twice, at different prices, from two records that both showed up in search.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we fix duplicate data at the database layer before it quietly corrupts every number you report. 🔗
+The review found:
+✔ 1,847 client records covering roughly 1,100 real companies
+✔ Around 60% of duplicates from double-submitted forms on mobile connections: two requests reached the server before either check finished
+✔ The rest from imports, and from name variations the exact-match check never caught
+✔ Several companies with their history split across three or four records, so no single one showed the full picture
+✔ No duplicate could just be deleted, because quotes, invoices and notes referenced them
 
-Her result: account-scoped unique constraints, double-submit protection, fuzzy warnings on similar names, and a merge tool that cleaned 747 duplicate records over two days. 🚀
+The fix: normalised email plus account-scoped unique constraints in the database, protection against double submission at the button and request level, a fuzzy warning on similar names at creation, and a merge function repointing quotes, invoices, notes and attachments. Existing duplicates were merged over two days, with a report for the customer to review before anything was applied. Deduplication, constraints and merge tooling: 4 business days.
 
-👉 Find out what's actually inflating your customer count: https://launchstudio.eu/en/blog/duplicate-records-and-the-cleanup-you-will-eventually-need
+"My product had been telling me I had 1,847 clients. I had about 1,100, and I had been making decisions with the bigger number for most of a year." - Marijke Sanders
+
+How many of your records are the same customer twice?
+
+https://launchstudio.eu/en/blog/duplicate-records-and-the-cleanup-you-will-eventually-need
 
 #SaaS #DataQuality #IndieHacker #FounderLife #LaunchStudio #Manifera

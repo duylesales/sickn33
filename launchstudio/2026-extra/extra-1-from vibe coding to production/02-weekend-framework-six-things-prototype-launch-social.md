@@ -1,20 +1,25 @@
-🚨 He ran a full git history scan, added retry logic, then hit a wall: role-based access testing meant simulating attacks he'd never done before. 🧩
+Myths about doing production work yourself, from a founder who split it in half.
 
-Most technical founders think closing the vibe-coding-to-production gap takes weeks. It's actually 6 specific fixes - IF you sequence them right: 🧠
+Thijs Mulder, a former logistics coordinator turned indie hacker in Hoorn, built RouteSlim with Cursor: an AI tool that optimises multi-stop delivery routes for small courier businesses.
 
-1️⃣ Secrets & environment variables - a leaked key gets scanned & exploited in minutes
-2️⃣ Structured error handling - stop treating a timeout like an outage
-3️⃣ API-level auth - your login screen means nothing if the API trusts everyone
-4️⃣ A CI pipeline that actually blocks bad deploys
-5️⃣ Test coverage for your 3-5 flows that actually matter
-6️⃣ Basic observability - find out from a dashboard, not an angry email
+MYTH: A technical founder should do all of it alone.
+FACT: Thijs did half himself over a weekend: a full git history scan for secrets, which came back clean, and timeout and retry logic around the mapping API calls that used to hang indefinitely on slow responses.
 
-The order isn't random - it follows blast radius: what causes the most damage, fastest, most automatically. ✅
+MYTH: Every remaining item is just more of the same work.
+FACT: Testing role-based access properly means simulating attack patterns he had little experience constructing.
 
-At **LaunchStudio**, we run this exact framework - same 6 dimensions, same sequencing logic, fixed price and timeline. 🛡️
+MYTH: Any CI pipeline is better than none.
+FACT: A CI pipeline done wrong gives false confidence, not real protection.
 
-His result: passed enterprise technical review 2 weeks later - the reviewer specifically flagged the CI pipeline and access control as differentiators. 🚀
+MYTH: Handing off work means you failed.
+FACT: With a demo deadline for a potential enterprise courier client, Thijs brought the remaining three items, auth hardening, CI pipeline and observability, to LaunchStudio. 6 business days, €1,450.
 
-👉 Get a scoped estimate for YOUR specific gaps: https://launchstudio.eu/en/blog/weekend-framework-six-things-prototype-launch
+The result: two weeks later, RouteSlim passed the client's technical review. The reviewing engineer specifically named the CI pipeline and access control setup as differentiators from other vendor demos that quarter.
+
+"I could do half of it myself, I just didn't want to spend a week learning the other half properly when someone already does it every day. Splitting it that way saved me both time and money." - Thijs Mulder
+
+Which half of your launch checklist should you really be doing yourself?
+
+https://launchstudio.eu/en/blog/weekend-framework-six-things-prototype-launch
 
 #IndieHacker #VibeCoding #LaunchStudio #Manifera #CI #AISecurity

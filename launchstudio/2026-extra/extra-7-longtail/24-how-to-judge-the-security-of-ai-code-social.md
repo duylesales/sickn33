@@ -1,20 +1,25 @@
-🚨 Lukas Peeters, a technical founder in Leuven, built StudyStack - a shared note and flashcard platform for university students - using Bolt. He ran his own security self-review before launch, checked auth and access control, and everything looked reasonable. What he missed was one search feature, built to concatenate raw search strings straight into a SQL query. 😬
+StudyStack and the search bar (dramatized, real facts)
 
-Code that runs fine on every normal input can still be one crafted input away from a breach. 🧠
+LUKAS: I've reviewed it myself. Authentication, the obvious access control paths. Everything looks reasonable.
+ENGINEER: You're a developer with backend experience, so that's a good start. Can we look at search?
+LUKAS: Search works fine. Students type, they get their notes and flashcards.
+ENGINEER: Typical searches work exactly as expected. But the query is built by concatenating the search string straight into a raw SQL statement.
+LUKAS: No parameterised queries?
+ENGINEER: No. A classic injection risk. It doesn't announce itself in normal use. It only shows up when someone deliberately crafts malicious input.
+LUKAS: I'd never have found that without testing for it specifically.
+ENGINEER: And the search endpoint has no throttling at all.
 
-❌ The search feature built its database query by directly concatenating user input instead of using parameterized queries
-❌ A classic injection risk that stays invisible during typical use and only surfaces under deliberately malicious input
-❌ The search endpoint had no rate limiting at all
-❌ A self-review from someone who "knows how to code" still missed it, because reviewing your own logic isn't the same skill as auditing a stranger's
+Lukas Peeters, a technical founder in Leuven, built StudyStack with Bolt: a shared note and flashcard platform for university students. He brought it to LaunchStudio for a full technical review before opening it to his university's student body.
 
-✅ Rewrite the vulnerable query using parameterized statements
-✅ Run a full dependency and secrets audit across the rest of the codebase
-✅ Add rate limiting to the previously unthrottled search endpoint
+The work, in 8 business days for €2,750:
+- Search rewritten with parameterised queries.
+- A dependency and secrets audit across the rest of the codebase.
+- Rate limiting on the search endpoint.
 
-At **LaunchStudio**, our engineers run every AI-generated codebase through the same structured framework - access control, injection, secrets, rate limiting, dependencies - built from over a decade of Manifera's production engineering work. 🛡️
+"I know how to code. I did not know how to specifically hunt for the one query in two hundred that was built the dangerous way. That's a different skill, and it's the one that actually matters here." - Lukas Peeters
 
-Lukas's result: a rewritten, injection-safe search feature and a clean dependency audit, delivered before StudyStack opened to his university's student body. 🚀
+Do you know how every query in your AI-generated code is built?
 
-👉 Technical founder auditing your own AI-generated code? Here's the framework we use: https://launchstudio.eu/en/blog/how-to-judge-the-security-of-ai-code
+https://launchstudio.eu/en/blog/how-to-judge-the-security-of-ai-code
 
 #AINativeFounder #LaunchStudio #Manifera #SQLInjection #CodeSecurity

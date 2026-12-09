@@ -1,32 +1,31 @@
-🔎 Spot the bugs. How many can you find?
+🌐 Does your app speak languages by accident? A quick check
 
-Screen 1: "Jouw taken vandaag"
-Screen 2: "Your tasks today"
-Date: 03/04
-Date: 04-03
-Hours worked: 7.5
-Hours worked: 7,5
-Password reset email: English, always
+Tick what you recognise:
 
-(Illustrative, but every type of bug here was real.)
+☐ Some screens are in Dutch, others in English, depending on how the prompt was written
+☐ Dates show as month-day-year in one place and day-month-year in another
+☐ The same hours appear as "7.5" in one report and "7,5" in another
+☐ Password reset emails always arrive in English
+☐ Typing a Dutch decimal comma breaks a total
 
-Dennis Brouwer built Schoonrooster with Bolt and Supabase: a scheduling tool for cleaning companies, where planners assign cleaners to locations and cleaners see their tasks on their phones. Many cleaners preferred English. Planners and clients expected Dutch. And a Belgian customer asked about French.
+Dennis Brouwer's Schoonrooster ticked every box.
 
-The app mixed languages unpredictably, depending on how each prompt had been written. Dates switched between month-day-year and day-month-year. Hours showed with a dot in some reports and a comma in others. Invoice totals sometimes failed to parse when planners typed a Dutch decimal comma.
+He built it with Bolt and Supabase for cleaning companies: planners assign cleaners to locations, cleaners see tasks on their phones. Many cleaners preferred English, planners and clients expected Dutch and a Belgian customer asked about French.
 
-The answers (LaunchStudio, 11 business days, €3,700):
-✓ react-i18next with Dutch and English translation files
-✓ Around 640 strings extracted into a feature-based key structure
-✓ A glossary of cleaning and scheduling terms, reviewed by Dennis and a customer
-✓ Dates, hours and amounts formatted with Intl APIs per user language, and number input that accepts Dutch commas
-✓ A language preference on every profile, with auth and notification emails sent in that language
-✓ PDF reports in the organisation's chosen language
-✓ /nl/ and /en/ paths with hreflang on the marketing site
-✓ Project instructions requiring translation keys for every new string
+LaunchStudio's fix (11 business days, €3,700):
+✅ react-i18next with Dutch and English files, around 640 strings extracted with feature-based keys
+✅ A glossary of cleaning and scheduling terms, reviewed by Dennis and one of his customers
+✅ Dates, hours and amounts formatted with Intl APIs per user language, and Dutch decimal commas accepted
+✅ Language preference stored per profile, with auth and notification emails sent in that language through a custom email function
+✅ PDF reports in the organisation's chosen language
+✅ /nl/ and /en/ paths with hreflang on the marketing site
+✅ Project instructions requiring translation keys for every new string
 
-The result: cleaners use English, planners and clients use Dutch, and nobody is confused. Support questions about dates and hours dropped sharply. French later took just a translation file and a review.
+Now cleaners use English, planners and clients use Dutch, and support questions about dates and hours dropped sharply. Adding French later took a translation file and a review.
 
 "My app spoke three languages by accident. Now it speaks two on purpose, and adding a third was easy." - Dennis Brouwer
+
+How many boxes did you tick?
 
 https://launchstudio.eu/en/blog/multilingual-saas-dutch-and-english-i18n-for-ai-built-apps
 

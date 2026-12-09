@@ -1,21 +1,28 @@
-🚨 Wouter arrived with a €5,400 scope built for a hundred strangers - self-serve signup, Stripe, rate limiting, analytics. Two actual buyers were waiting with purchase orders. 😳
+Budgeting for a hundred users? Tick what's true:
 
-One paying customer and a hundred free users are almost entirely different engineering jobs: 🧠
+☐ The "hundred users" number came from a dashboard, not from buyers
+☐ Your scope includes self-serve signup, rate limiting and a card subscription
+☐ The people who said they'd pay are operations managers who buy by purchase order
+☐ One of them has already sent a procurement questionnaire about hosting and a processing agreement
+☐ Nobody is actually waiting to self-serve
 
-❌ Nobody was waiting to self-serve - Kaliber's buyers expected an invoice, not a checkout page
-❌ Inspection photos sat on guessable public storage paths instead of signed, expiring URLs
-❌ A procurement questionnaire had already asked about hosting and a processing agreement
-❌ Half of a €5,400 scope was capability for an audience that hadn't shown up yet
+How many did you tick? Wouter Lansink ticked all five.
 
-✅ One question resolves most of it: can a customer's browser reach this directly?
-✅ Path A is depth - boundary, billing correctness, paperwork, continuity - cheaper than Path B
-✅ The shared floor - authorization, secrets, deployment, backups - carries forward either way
-✅ Paying-customer evidence beats free-user evidence for almost every B2B fundraising conversation
+Wouter, a founder in Nijmegen, ran Kaliber, a Bolt-built quality-inspection SaaS for metal fabrication workshops, as a free beta. He arrived with a €5,400 scope: self-serve signup, email verification, rate limiting, Stripe subscriptions and analytics. The scoping call asked a different question: who has actually said they would pay? Two fabrication workshops.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we price both paths side by side so you buy the one you actually need. ⚖️
+So the scope was rebuilt around them:
+✔ Workshop-scoped authorisation enforced with row-level policies, not route handlers
+✔ Inspection photos moved from guessable public storage paths to signed URLs
+✔ A nightly backup, with a restore Wouter performed himself
+✔ Uptime checks on login and report submission, plus a documented data export
+✔ No self-serve signup, no Stripe, no rate limiting: twenty-three users' accounts created by hand in under an hour
 
-His result: both workshops signed within five weeks at €480 a month each, invoiced quarterly, funding self-serve and Stripe eleven months later. 🚀
+Launch Ready Package: live in 10 business days, €2,650 instead of €5,400. Both workshops signed within five weeks at €480 a month each, invoiced quarterly. Self-serve signup, deliverability and Stripe came eleven months later, funded from revenue, at a price point customer conversations had shaped.
 
-👉 Price both paths in the calculator before you commit to either: https://launchstudio.eu/en/blog/first-paying-customer-or-first-100-users-build-budget
+"I'd budgeted for a hundred strangers and I had two buyers with purchase orders. Half of what I was about to build was for an audience I hadn't met yet." - Wouter Lansink
+
+Who has actually said they'll pay for your product?
+
+https://launchstudio.eu/en/blog/first-paying-customer-or-first-100-users-build-budget
 
 #SaaS #StartupGrowth #LaunchStudio #Manifera #ProductionReady #AICoding

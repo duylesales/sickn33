@@ -1,20 +1,27 @@
-🚨 A healthcare advisor reviewing Fleur's app ahead of a gym partnership flagged a line she'd written to sound confident and helpful: "you should avoid this movement for the next week given your reported knee pain." That reads as medical direction, not wellness advice. 😳
+HerstelCoach: when "helpful" started to sound medical, in numbers.
 
-Personalization is the whole value proposition of a wellness app - and it's exactly what pushes it toward regulated territory. 🧠
+One recovery app
+Fleur Aarts, a former physiotherapy assistant in Breda, built HerstelCoach with Bolt: an AI tool generating personalised post-exercise recovery suggestions from users' self-reported soreness and past injury history.
 
-❌ Personalized recommendations based on injury history or self-reported soreness sit closer to regulated medical advice than most founders realize
-❌ Directive phrasing ("you should avoid this") reads far more medically-adjacent than suggestive phrasing ("here are general considerations") - even with identical intent
-❌ "It's just fitness" doesn't exempt a tool once it asks about injuries, conditions, or medications to personalize suggestions
-❌ Health-adjacent data collected for personalization carries the same elevated data-handling stakes as any other sensitive data category
+One deliberate choice
+Confident, directive output language, because it felt more helpful and authoritative to users.
 
-✅ Reframe output as general considerations rather than directive instructions
-✅ Add explicit prompts to consult a genuine healthcare professional for anything beyond general guidance
-✅ Review how injury-history and health-adjacent data is stored and protected alongside the language fix
+One planned partnership
+With local gyms, which brought a healthcare-focused advisor in to review HerstelCoach.
 
-At **LaunchStudio**, we help wellness founders think through exactly this line - connecting personalization and language choices to real regulatory and data-handling stakes. 🛡️
+One flagged phrase type
+Lines like "you should avoid this movement for the next week given your reported knee pain" read as directive medical guidance, not general wellness suggestion. Because the output was personalised with self-reported injury history, that distinction had real regulatory implications.
 
-Fleur's result: output language revised toward general, clearly-framed wellness suggestion, resolved before it became an issue with the gym partnership. 🚀
+Two changes
+Output revised toward general, clearly framed wellness suggestions with explicit prompts to consult a physiotherapist for anything beyond general guidance. And a review of how injury-history data was stored and protected.
 
-👉 Get clarity on where your wellness product's output actually sits: https://launchstudio.eu/en/blog/ai-wellness-apps-line-helpful-regulated-health-advice
+4 business days, €1,150
+Output language and data-handling review, resolved before it became a real issue with the gym partnership.
+
+"I'd written the recommendations to sound confident and helpful, which felt like good product design at the time. It took an outside healthcare perspective to point out that 'confident and helpful' had drifted into language that sounded a lot more like medical direction than general wellness advice." - Fleur Aarts
+
+Does your AI's output sound like suggestion or like direction?
+
+https://launchstudio.eu/en/blog/ai-wellness-apps-line-helpful-regulated-health-advice
 
 #AINativeFounder #LaunchStudio #Manifera #HealthTech #RegulatoryCompliance

@@ -1,20 +1,30 @@
-🚨 Ingrid Solberg built BudgetBuddy, a finance app linking to users' bank accounts, in Oslo with Lovable. HTTPS, a login screen, a clean dashboard - everything looked right. What she didn't know: the bank-linking tokens were stored as plain, unencrypted text, and one was visible in the frontend's environment configuration too. 😳
+BudgetBuddy, in numbers.
 
-A padlock icon tells you nothing about how your data is stored once it arrives. 🧠
+About thirty
+Friends and family in Oslo in the private beta of Ingrid Solberg's personal finance app, built with Lovable. It links to users' bank accounts and shows spending categories on a clean dashboard.
 
-❌ Bank-linking tokens sat unencrypted in the database, readable to anyone with direct access
-❌ A token was also exposed in the frontend bundle, visible through any browser's developer console
-❌ "I told the AI tool to make it secure" was heard as password hashing and login screens, not encryption at rest
-❌ A beta tester found it by accident - the alternative was finding out from a breach
+Three things that looked right
+HTTPS. A login screen. A clean dashboard.
 
-✅ Encrypt all sensitive tokens and fields at rest, not just protect them with application-level checks
-✅ Move exposed credentials out of the frontend bundle and keep them server-side
-✅ Audit the rest of the schema for similarly stored sensitive fields before launch, not after
+Zero
+Encryption on the tokens connecting each user's bank account to the app. They sat in the database as plain text.
 
-At **LaunchStudio**, Manifera's 11+ years building production systems for clients like Vodafone and TNO means our engineers review AI-generated code for exactly this category of invisible gap as routine, not afterthought. 🛡️
+One exposed token
+Also visible in the frontend's environment configuration, readable by anyone who opened the browser's developer console.
 
-Ingrid's result: BudgetBuddy now actually protects what she'd always assumed it already did, with tokens encrypted and credentials off the frontend entirely. 🚀
+One lucky tip-off
+A beta tester with some technical curiosity found it and flagged it to Ingrid directly instead of posting about it. A bank-linking token in the wrong hands is far more consequential than a leaked password, and Ingrid knew it.
 
-👉 Not sure if your AI app encrypts data at rest? Ask the question that gets a real answer: https://launchstudio.eu/en/blog/ai-data-security-basics-every-non-technical-founder
+The same week
+When she brought BudgetBuddy to LaunchStudio.
+
+6 business days, €1,450
+Every bank-linking token encrypted at rest, the exposed credential moved out of the frontend bundle entirely, and the rest of the schema audited for sensitive fields stored the same way.
+
+"I would never have known to ask for 'encryption at rest' because I didn't know it was a separate thing from HTTPS. Now I do, and BudgetBuddy actually protects what I always assumed it already did." - Ingrid Solberg
+
+What does your app protect that you only assume it protects?
+
+https://launchstudio.eu/en/blog/ai-data-security-basics-every-non-technical-founder
 
 #AINativeFounder #LaunchStudio #Manifera #DataSecurity #FinTech

@@ -1,33 +1,30 @@
-🏋️ HOME EXERCISE PROGRAMME: getting a physio app ready for 14 practices
+Oefenmaatje meets a practice chain's quality officer (dramatized, real facts)
 
-Wouter Smit, a physiotherapist running two practices near Utrecht, built Oefenmaatje in Lovable and Supabase. Therapists put together home exercise programmes from a video library, patients follow them on their phones and log pain scores, and therapists see progress before the next appointment. After a year, a chain of fourteen practices wanted it. Its quality officer's requirements showed what the app couldn't do yet:
-• Every therapist in both practices could see every patient
-• Exercise videos and patients' photos of swelling sat in a public bucket
-• No access logs, no MFA, no processing agreement
-• A patient deleting their account also deleted treatment progress that was part of the patient record
-• Staging held a copy of real patient data
+WOUTER: I'm a physiotherapist with two practices near Utrecht. I built Oefenmaatje in Lovable and Supabase. Therapists put together home exercise programmes from a video library, patients follow them on their phones and log pain scores, and therapists see progress before the next appointment. We've used it for a year. Your chain of fourteen practices wants it.
+QUALITY OFFICER: We do. Here's our list of requirements.
+WOUTER: Go ahead.
+QUALITY OFFICER: Who can see which patients?
+WOUTER: Right now, every therapist in both my practices sees every patient.
+QUALITY OFFICER: Where are the exercise videos and the photos patients upload of swelling?
+WOUTER: In a public bucket.
+QUALITY OFFICER: Access logs? MFA? A processing agreement?
+WOUTER: None yet.
+QUALITY OFFICER: What happens when a patient deletes their account?
+WOUTER: Their treatment progress disappears. Which is part of the patient record. And our staging project has a copy of real patient data for testing.
 
-The programme (LaunchStudio, 17 business days, €6,700):
+Enter LaunchStudio. Over 17 business days, for €6,700:
+- Data separated per practice, therapists restricted to their own patients, a logged "stand-in" mechanism for colleagues and defined rights for practice managers.
+- Mandatory MFA for staff and an append-only access log for every view and change of patient data.
+- Videos and photos moved to private storage with signed links.
+- Patient account deletion redesigned to stop app access while keeping clinical data per the practice's retention obligations, with an export for practices.
+- Synthetic data in staging, hosting in Frankfurt with tested point-in-time recovery.
+- A security overview and data flow description for the chain's processing agreement.
 
-EXERCISE 1: Separation
-Data split per practice, therapists limited to their own patients, a logged "stand-in" for colleagues, and defined rights for practice managers.
-
-EXERCISE 2: Strength
-Mandatory MFA for staff, and an append-only log of every view and change of patient data.
-
-EXERCISE 3: Privacy
-Videos and photos moved to private storage with signed links.
-
-EXERCISE 4: Balance
-Patients can stop app access, while clinical data is kept according to the practice's retention obligations, with an export for practices.
-
-EXERCISE 5: Cool-down
-Real data out of staging, synthetic data in. Hosting in Frankfurt with tested point-in-time recovery, plus a security overview and data flow description for the processing agreement.
-
-PROGRESS CHECK
-The chain approved Oefenmaatje and rolled it out across all fourteen practices: around 4,000 active patients within six months. Next up: an integration with the chain's practice management system.
+Epilogue: the chain approved Oefenmaatje after the quality officer's review and rolled it out across all fourteen practices, reaching around 4,000 active patients within six months. Wouter is now discussing an integration with the chain's practice management system, starting from the documented data model.
 
 "I built the app as a physiotherapist. Making it ready for other practices meant thinking like a guardian of other people's patient records." - Wouter Smit
+
+Could your app answer that requirements list today?
 
 https://launchstudio.eu/en/blog/ai-built-app-for-physiotherapy-practices
 

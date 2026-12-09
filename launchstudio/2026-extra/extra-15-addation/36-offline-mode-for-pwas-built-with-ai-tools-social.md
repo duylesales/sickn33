@@ -1,39 +1,35 @@
-A rooftop.
-A stairwell.
-A basement.
+🏠 Dakcontrole, by the numbers
 
-No signal.
-A checklist item ticked.
-A save that fails without a word.
-A photo, gone when the app reloads.
-A browser error where the app should be.
-A duplicate inspection after a retry.
+1 former roofer turned building inspector: Hendrik Bos. He built Dakcontrole with Lovable and Supabase so inspectors can complete roof and facade checklists, take photos and generate reports for housing associations.
 
-And in the inspector's pocket: paper notes, just in case. 📋
+0 service workers. Open the app without signal and you got a browser error.
 
-Hendrik Bos, a former roofer turned building inspector, built Dakcontrole with Lovable and Supabase. Inspectors complete roof and facade checklists, take photos and generate reports for housing associations. They loved the interface. Within weeks, they were also losing reports.
+1 save per ticked checklist item, sent straight to Supabase. When the connection dropped on a rooftop or in a stairwell, saves failed silently.
 
-Every checklist item saved straight to Supabase.
-No service worker.
-No offline plan.
+Photos taken offline: lost when the app reloaded.
 
-LaunchStudio, 15 business days, €5,700.
-A PWA with a precached app shell, and stale-while-revalidate for checklist templates.
-Three days of assignments, with addresses and previous findings, downloaded to IndexedDB.
-Inspections created locally with client-generated UUIDs.
-Photos compressed and stored as blobs.
-A sync queue with retries and a visible status per inspection.
-Inspections locked to the assigned inspector.
-UUIDs on the server to stop duplicates.
-Row Level Security checking every synced record.
-Logout that clears local data only after everything has synced.
+2 inspections instead of 1, sometimes, when an inspector retried after reconnecting.
 
-Lost reports: none since.
-Inspections next quarter: around 2,800, many without signal.
-Paper notes: gone.
-Two housing associations cited the reliability when extending their contracts.
+And some inspectors kept paper notes, just in case.
+
+What LaunchStudio built (15 business days, €5,700):
+→ A PWA with a precached app shell and stale-while-revalidate caching for checklist templates
+→ 3 days of assignments per inspector, with addresses and previous findings, stored in IndexedDB
+→ Inspections created locally with client-generated UUIDs, which the server uses to prevent duplicates
+→ Photos compressed and stored as blobs
+→ A sync queue with retries and a visible status per inspection
+→ Inspections locked to the assigned inspector, Row Level Security checking every synced record
+→ Logout clearing local data only after everything has synced
+
+The results:
+0 lost reports since.
+Around 2,800 inspections in the following quarter, many without signal.
+0 paper backup notes.
+2 housing associations cited the reliability when extending their contracts.
 
 "On a roof you don't have time to wait for a connection. Now the app waits for the connection instead of my inspectors." - Hendrik Bos
+
+Does your app work in a basement?
 
 https://launchstudio.eu/en/blog/offline-mode-for-pwas-built-with-ai-tools
 

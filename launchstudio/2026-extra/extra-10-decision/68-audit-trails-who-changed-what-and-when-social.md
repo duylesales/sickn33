@@ -1,21 +1,30 @@
-🚨 Karel's distributor found eleven products silently discounted 40%, costing roughly €31,000 in margin over four months. Four people had access. All four denied it. His product had no history - just current values. 😳
+Four people, one wrong price list, no history. Prijslijst, stage by stage.
 
-Founders think server logs cover this. Here's why they don't: 🧠
+STAGE 1: The product
+Karel Boonstra runs Prijslijst, a quoting and price-list tool for wholesale suppliers, built in Cursor and sold to distributors with sales teams of five to twenty.
 
-❌ Technical logs record that an update endpoint was called - not what the record looked like before the change
-❌ The product recorded only current values, with zero history and no record of who edited what
-❌ The dispute could not be resolved, and the distributor concluded the product had done it and cancelled
-❌ Two other accounts asked whether user-level change history existed before one deferred renewal entirely
+STAGE 2: The discovery
+A distributor found a customer-specific price list had been changed: eleven products discounted by roughly 40%, applied across four months of orders, costing about €31,000 in margin.
 
-✅ Record who, what changed in plain language, which record, and the before-and-after value - that last field is the one that resolves disputes
-✅ Make the audit trail append-only and enforced at the database level, not by convention
-✅ Cover changes to money, permissions, deletions, and logins - not every read, which drowns the trail
-✅ Expose per-record history to customers so most disputes resolve themselves without contacting support
+STAGE 3: The denials
+Four people had access. All four denied making the change.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we implement audit trails that hold up when a customer, an auditor, or a security questionnaire asks. 📋
+STAGE 4: The gap
+The product stored only current values. No history. No record of who edited what.
 
-His result: an append-only audit trail with before-and-after values, database-level triggers, and customer-facing history - audit capability became a standard answer in every enterprise questionnaire since. 🚀
+STAGE 5: The fallout
+The dispute couldn't be resolved. The distributor concluded, without evidence either way, that the product had done it, and cancelled. Two similar accounts asked whether user-level change history existed, and one deferred renewal until it did.
 
-👉 See what an audit entry actually needs to be worth anything: https://launchstudio.eu/en/blog/audit-trails-who-changed-what-and-when
+STAGE 6: The rebuild
+An append-only audit trail with before-and-after values for price changes, permission changes, deletions, exports and logins, enforced in the database with triggers rather than application calls. Per-record history on every price list, plus a filterable account activity view for owners.
+
+STAGE 7: The result
+The cancelled account didn't return. The deferred renewal completed, and audit capability became a standard answer in later enterprise questionnaires. Audit trail and customer-facing history: 4 business days.
+
+"Four people, one wrong price list, and my product could not tell anyone which of them did it. I lost the customer over something I would have had for free if I had recorded it from the start." - Karel Boonstra
+
+If a customer asked who changed a record last month, could your product answer?
+
+https://launchstudio.eu/en/blog/audit-trails-who-changed-what-and-when
 
 #SaaS #AuditTrail #Compliance #FounderLife #LaunchStudio #Manifera

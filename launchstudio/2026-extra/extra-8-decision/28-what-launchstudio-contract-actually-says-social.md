@@ -1,21 +1,26 @@
-🚨 He'd already lost a quarter of runway to a contract dispute he didn't see coming - because he'd skimmed the fine print once and trusted it was boilerplate. He wasn't doing that twice. 😳
+About to sign a development contract? Tick what you can confirm, section by section:
 
-Most founders sign engineering contracts the way they sign phone contracts: skim for the price, ignore the rest. Here's what actually matters: 🧠
+☐ IP transfers to you explicitly and unambiguously on delivery
+☐ There is no ongoing licensing dependency
+☐ There is a defined remediation window for issues traced back to the delivered scope
+☐ Payment milestones are tied to specific, independently verifiable findings
+☐ Someone has walked you through each section, not just told you "it's all standard"
 
-❌ Vague scope sections like "general backend improvements" invite disputes later
-❌ Assuming IP ownership instead of reading it explicitly stated
-❌ Silence on what happens if something breaks after delivery
-❌ Payment milestones you can't independently verify were actually reached
+How many did you tick? Sem Vogel insisted on all five.
 
-✅ Scope tied directly to specific findings from the scoping call
-✅ Explicit, unambiguous IP transfer, no ongoing licensing dependency
-✅ A defined remediation window if something traces back to delivered work
-✅ Mutual confidentiality, standard in every engagement, not negotiated in
+Sem, a founder in Gouda, built ContractPilot with Cursor: a tool that flags risky clauses in freelance and vendor agreements for small businesses. He had been burned before by a development contract that was vague about IP ownership. The dispute took months and a lawyer's letter to resolve in his favour, and delayed ContractPilot's launch by nearly a quarter.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we walk every founder through these sections in plain language before anyone signs. 🛡️
+So before his LaunchStudio scoping call, he asked to review the contract in detail, flagging the IP ownership, liability and payment milestone sections. LaunchStudio walked him through each one:
+✔ Explicit, unambiguous IP transfer on delivery, with no ongoing licensing dependency
+✔ A defined thirty-day remediation window for any issue traced back to the delivered scope
+✔ Payment milestones tied to specific, independently verifiable findings from the scoping call, not vague progress checkpoints
 
-His result: signed with full confidence, zero scope or payment disputes across the entire engagement. 🚀
+Launch & Grow Package, authorisation and data handling hardening: live in 10 business days, €2,900. No scope or payment dispute, and Sem now reviews every vendor contract section by section.
 
-👉 Ask to see a sample contract before your scoping call: https://launchstudio.eu/en/blog/what-launchstudio-contract-actually-says
+"I'd been burned by a contract I didn't fully understand once already. This time, someone walked me through exactly what each section meant before I signed anything, and nothing about it surprised me later." - Sem Vogel
+
+Which section of your last contract couldn't you explain?
+
+https://launchstudio.eu/en/blog/what-launchstudio-contract-actually-says
 
 #ContractTerms #IPOwnership #LaunchStudio #Manifera #SaaSFounder #StartupLegal

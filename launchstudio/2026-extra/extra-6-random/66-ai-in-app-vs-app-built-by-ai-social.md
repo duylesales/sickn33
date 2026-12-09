@@ -1,20 +1,26 @@
-🎙️ Fenna Wildeboer built "MeldBrug," a citizen reporting app with an embedded AI chat widget, using Lovable - and described it as having "AI in the app," meaning just the chat feature. Her investors heard something much bigger. 😳
+Heading into due diligence with an AI product? Tick what's true:
 
-"AI in the app" and "app built by AI" share enough words that listeners fill in the more dramatic version themselves. 🧠
+☐ You describe your product as having "AI in the app"
+☐ You mean one specific feature, like a chat widget
+☐ The rest of the app (accounts, storage, routing) was built through a standard development process
+☐ You've never written down which parts are AI-assisted and which are conventionally built
+☐ You haven't had an independent look at where the real production gaps are
 
-❌ The rest of the app - accounts, storage, routing - was built conventionally, not AI-generated end to end
-❌ Investors assumed the entire backend had been AI-generated and production-hardened accordingly
-❌ Their technical questions probed the backend's "AI-generation history" - a history that didn't exist
-❌ Fenna spent the room correcting an assumption she'd never actually made
+How many did you tick? Fenna Wildeboer would have ticked all five.
 
-✅ Name the specific feature that uses AI, separately from how the rest was built
-✅ Get a plain, honest accounting of what's AI-assisted vs. conventionally built
-✅ Document the architecture clearly before the next due diligence conversation, not during it
+Fenna, a founder in Zevenaar, built MeldBrug with Lovable: a citizen reporting app whose embedded AI chat helps citizens describe issues in natural language before routing them to the right department. "AI in the app" meant that widget. During an investor due diligence conversation, the investors heard something else: that the entire backend had been AI-generated and, by implication, production-hardened. When their technical questions probed the backend's AI-generation history, Fenna found herself correcting an assumption she'd never made, in a room where corrections read worse than clarity would have.
 
-At **LaunchStudio**, our engineers - working out of Manifera's Ho Chi Minh City engineering center among others - regularly help founders document exactly this distinction before an investor asks. 🛡️
+Afterwards, she brought MeldBrug to LaunchStudio:
+✔ An accurate technical assessment of what had actually been built
+✔ A plain accounting of what was AI-assisted, what was conventionally built, and where the real production gaps were, regardless of how the app had been marketed
+✔ Documentation separating the AI chat feature from the rest of the architecture, ready for the next due diligence conversation
 
-Her result: MeldBrug now has documented architecture clarity separating the AI chat feature from the rest of the application, ready for the next due diligence conversation. 🚀
+Architecture documentation and due diligence prep: 3 business days, €720.
 
-👉 Preparing for a due diligence conversation? Describe your project and we'll respond within one business day: https://launchstudio.eu/en/blog/ai-in-app-vs-app-built-by-ai
+"I meant one feature. They heard the whole company. That gap cost me momentum in a room I couldn't afford to lose it in." - Fenna Wildeboer
+
+Could you show an investor exactly which parts of your app the AI touches?
+
+https://launchstudio.eu/en/blog/ai-in-app-vs-app-built-by-ai
 
 #AINativeFounder #LaunchStudio #Manifera #DueDiligence #AIClaims

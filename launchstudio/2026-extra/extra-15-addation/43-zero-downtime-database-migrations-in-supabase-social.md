@@ -1,40 +1,36 @@
-🍳 RECIPE: How to rename a column without ruining Monday morning
+🎬 "Monday Morning, 120 Advisers" (dramatized, real facts)
 
-First, the version that went wrong.
+SCENE 1. Rosa Jacobs at her laptop. Klantdossier, her Lovable and Supabase CRM for small insurance and mortgage advisers, is used daily by about 120 of them.
 
-Rosa Jacobs built Klantdossier with Lovable and Supabase: a CRM for small insurance and mortgage advisers, used daily by about 120 of them. One Monday morning she asked Lovable to rename client_name to full_name and split addresses into separate columns. The builder applied it straight to production.
+ROSA: Rename client_name to full_name. And split addresses into separate columns.
+LOVABLE: Done. Applied to the database.
+ROSA: Which database?
+LOVABLE: Production.
 
-For about forty minutes, advisers saw errors on every client page:
-• The rename broke every query in the app version still open in their browsers
-• The address split rewrote the large clients table while holding a lock
-• An index created in the same change blocked writes
+SCENE 2. Forty minutes of error pages.
 
-Underneath: the repo's migration history no longer matched production, and several RLS policies existed only in the dashboard.
+ADVISER: Every client page is broken.
+(The rename breaks every query in the app version still open in browsers. The address split rewrites the large clients table while holding a lock. An index in the same change blocks writes.)
 
-THE SAFE RECIPE (LaunchStudio, 9 business days, €3,400)
+SCENE 3. Rosa digs in. The repository's migration history no longer matches production. Several RLS policies exist only in the dashboard.
 
-To restore service:
-1. Add a compatibility view and redeploy the frontend
+CUT TO: LaunchStudio, 9 business days, €3,400.
+• Service restored with a compatibility view and a frontend redeploy
+• A clean migration baseline rebuilt from production, policies and functions included
+• Production separated from the Lovable-connected staging project
+• Migrations through GitHub, with review
+• The address split redone with expand and contract: new columns, a batched backfill, writes to both, then switched reads
+• Indexes created concurrently, a lock timeout on migrations, and a short guide in the repo
 
-To prepare the kitchen:
-2. Rebuild a clean migration baseline from production, including all policies and functions
-3. Separate production from the Lovable-connected staging project
-4. Send every migration through GitHub, with review
+EPILOGUE. Over forty schema changes since, without downtime.
 
-To split the addresses properly (expand and contract):
-5. Add the new columns
-6. Backfill them with a batched script
-7. Write to both old and new, then switch reads
-8. Create indexes concurrently
-9. Set a lock timeout on migrations
+LATER SCENE.
+AI MIGRATION: Drop and recreate this table.
+REVIEW STEP: Not in production.
 
-To keep it that way:
-10. A short guide in the repo explaining the patterns
+ROSA: "I used to think a database change was like editing a spreadsheet column. Now I know it's more like changing a tyre while the car is driving."
 
-SERVES
-Forty-plus schema changes since, all without downtime. When an AI-generated migration once tried to drop and recreate a table, the review step caught it before production.
-
-"I used to think a database change was like editing a spreadsheet column. Now I know it's more like changing a tyre while the car is driving." - Rosa Jacobs
+Changing your schema with an AI builder?
 
 https://launchstudio.eu/en/blog/zero-downtime-database-migrations-in-supabase
 

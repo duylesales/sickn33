@@ -1,21 +1,27 @@
-🚨 "Billing bugs don't look like bugs," said one founder after his accountant found a 9% gap between his MRR dashboard and his actual invoice ledger. Six churned accounts still had full access - one for four months. 😳
+CASE FILE: Three numbers that should have matched
 
-Recurring billing fails silently and asymmetrically, which is exactly why nobody catches it before it reaches an investor update: 🧠
+SUBJECT: Ploegkracht, a shift-planning SaaS for Dutch hospitality groups, built with Lovable and refined in Cursor by Thomas Vroegh, a founder in Groningen.
 
-❌ Webhook events processed without deduplication, creating duplicate subscription rows
-❌ Downgrades applied immediately, generating credits your MRR calculation ignores
-❌ Entitlements read from a cached boolean that never updates on cancellation
-❌ Invoices issued with duplicate numbers and no VAT treatment for EU B2B customers
+CONTEXT: Six months after launch: 74 paying accounts, and an MRR figure Thomas trusted enough for an investor update.
 
-✅ Store every webhook event ID with a unique constraint, drop duplicates on arrival
-✅ Move downgrades to period end instead of mid-cycle credits
-✅ Check entitlements server-side from one subscription record, on every route
-✅ Validate VAT numbers at checkout, issue sequential and gapless invoice numbers
+EVIDENCE: The payment dashboard, the internal MRR number and the invoice ledger disagreed by roughly 9%. Three defects, each invisible on its own:
+- Webhook events processed without deduplication, so retried events created duplicate subscription rows for eleven accounts.
+- Downgrades applied immediately, generating credits the internal MRR calculation ignored.
+- Plan entitlements stored in a cached boolean that never updated on cancellation, so six churned accounts kept full access, one of them for four months.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we fix the billing plumbing that decides whether your revenue number is real. 💳
+REMEDY (LaunchStudio, fixed price €3,900, live in 10 business days):
+- An event ID table with a unique constraint.
+- Background-job processing behind a 200 acknowledgement.
+- Entitlements read from a single subscription record on every server-side request.
+- Downgrades moved to period end, with a clear message in the UI.
+- Invoice numbering included in scope.
 
-His result: all three numbers reconciled to the cent, six free-riding accounts were converted or closed, and the investor update went out with a figure his bookkeeper actually signed off on. 🚀
+VERDICT: The three numbers reconciled to the cent. The six accounts using the product for free were converted or closed, and the investor update went out with a figure the bookkeeper signed off on.
 
-👉 Describe your billing setup and get a reply in one business day: https://launchstudio.eu/en/blog/subscription-saas-what-must-work-before-first-charge
+STATEMENT: "Nobody warns you that billing bugs don't look like bugs. Everything worked. The number was just wrong, in my favour, until my accountant found it - and then it was very much not in my favour." - Thomas Vroegh
+
+Do your payment dashboard, MRR figure and invoices agree to the cent?
+
+https://launchstudio.eu/en/blog/subscription-saas-what-must-work-before-first-charge
 
 #SaaS #Billing #LaunchStudio #Manifera #StartupGrowth #GDPR

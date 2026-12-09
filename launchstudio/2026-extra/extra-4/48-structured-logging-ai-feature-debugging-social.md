@@ -1,19 +1,27 @@
-🚨 A user emailed Isa a screenshot: "your AI gave me this completely wrong answer." She went looking for what actually happened. There was nothing - no record of the prompt sent, the model version, the parameters in play. Just an output with zero way to reproduce how it got there. 🕵️
+Does your app call an AI model? Tick what's true:
 
-🧠 During development, you don't need logs - you *are* the log, watching every output in real time. That workflow vanishes the second real users show up.
+☐ Your own testing never needed logs, so you never built them
+☐ You don't record the full prompt sent for each user request
+☐ You don't know which model version handled a given output
+☐ Temperature and token settings at the time aren't stored anywhere
+☐ Complaints about bad outputs end at "we'll look into it"
 
-❌ Cursor built the core AI feature well, but logging was never part of what Isa's own tight, immediate testing loop ever required
-❌ App logs captured whether an AI call succeeded or errored - never the actual prompt, model version, or parameters that produced a given output
-❌ Every bad-output complaint dead-ended at "we'll look into it," because there was genuinely nothing to look into
+How many did you tick? Isa Rovers ticked all five.
 
-✅ Log the full prompt as sent (not a paraphrase), the model name and version, key parameters like temperature, and the raw response - server-side, tied to a request ID
-✅ Retain logs long enough to investigate a complaint that lands days later, with personal data in prompts handled carefully
-✅ Wrap it around existing model calls without changing how the feature itself functions
+Isa, a founder in Winterswijk, built SchrijfHulp with Cursor: an AI writing assistant SaaS that generates and refines written content from user prompts. It worked well in her own testing. Then real users started reporting bad outputs: off-topic, oddly formatted, or factually wrong for their context. She couldn't investigate a single one. There was no record of the prompt sent, the model version, or the parameters active at the time.
 
-At **LaunchStudio**, structured observability is a standard part of preparing an AI feature for real users - Manifera has delivered this kind of tooling across 160+ enterprise projects. 🛡️
+What LaunchStudio added, in 3 business days for €600:
+✔ Structured, server-side logging on every AI call
+✔ Full prompt text, model version, temperature and token settings, and raw response
+✔ A request ID tied to the user's session
+✔ A retention policy with appropriate handling for any personal content in the logs
 
-Her result: the next batch of bad-output complaints were fully reproducible - she found the pattern and fixed the prompt template within a day instead of guessing. 🚀
+The next batch of bad-output complaints was fully reproducible. Isa could see exactly what had been sent, spot the pattern, and fix the underlying prompt template within a day instead of guessing.
 
-👉 Shipped an AI feature with no logging behind it? Get a quote before the next complaint lands: https://launchstudio.eu/en/blog/structured-logging-ai-feature-debugging
+"I didn't realize how much I was flying blind until I actually had the logs and could see, for the first time, exactly what my own product had done." - Isa Rovers
+
+When a user reports a bad AI output, can you see exactly what your app sent?
+
+https://launchstudio.eu/en/blog/structured-logging-ai-feature-debugging
 
 #AINativeFounder #LaunchStudio #Manifera #AIObservability #IndieHacker

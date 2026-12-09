@@ -1,21 +1,23 @@
-🎙️ And we're live in Heerenveen...
+A clean security review, then an attack nobody saw. RinkReady, before and after.
 
-It's pre-season, signups are flying in, and RinkReady takes to the ice. Renske de Boer built this one in Lovable: a SaaS platform for ice rinks and skating clubs to manage ice-time bookings and memberships across multiple facilities. A clean run through the pre-launch security review. No major issues. Lovely start.
+Renske de Boer built RinkReady with Lovable to go live quickly during a busy pre-season signup period: a SaaS platform for ice rinks and skating clubs around Heerenveen, handling ice-time bookings and memberships across multiple facilities. It passed a pre-launch security review with no major issues. Three months later, the login API began receiving thousands of automated login attempts a day, cycling through leaked password lists from unrelated breaches.
 
-Three months in, and something's coming down the lane. Thousands of automated login attempts a day, cycling through leaked password lists from unrelated breaches, hunting for a match against RinkReady accounts. Credential stuffing.
+BEFORE ➜ AFTER
 
-And nobody's watching. No monitoring in place. The attack keeps lapping for nearly two weeks, until unusual server load makes Renske take a closer look.
+No monitoring after launch ➜ Authentication anomaly detection
+Unlimited login attempts ➜ Rate limiting on the login API
+Accounts open to endless guessing ➜ Automatic account lockouts after repeated failures
+An attack undetected for nearly two weeks ➜ Real-time alerting that flags attack patterns within minutes
+Found by investigating unusual server load ➜ The founder alerted the moment it happens
 
-Time-out. LaunchStudio comes on (5 business days, €890):
-🧊 Authentication anomaly detection, with automatic account lockouts after repeated failures
-🧊 Rate limiting on the login API
-🧊 Real-time alerting, so the next attack is flagged within minutes instead of weeks
+5 business days. €890.
 
-Final lap: RinkReady now detects and blocks credential-stuffing attempts automatically, and Renske is alerted in real time instead of finding out after the fact.
+RinkReady now detects and blocks credential-stuffing attempts automatically.
 
-Post-race interview:
 "The review before launch was clean. What I was missing was someone watching after launch. That's the part that actually caught the attack." - Renske de Boer
 
-A clean review is the start of the race, not the finish line: https://launchstudio.eu/en/blog/ai-security-monitoring-heerenveen
+Who is watching your login page right now?
+
+https://launchstudio.eu/en/blog/ai-security-monitoring-heerenveen
 
 #AINativeFounder #LaunchStudio #Manifera #AISecurityMonitoring #Heerenveen

@@ -1,21 +1,27 @@
-🚨 Two customers booked the last spot on Lotte's kayak tour within four seconds of each other. Both got confirmation emails. Both showed up. The host had one spare kayak. 😳
+Running a booking marketplace? Tick what's true:
 
-It worked perfectly in solo testing - here's why that never catches the failure that matters: 🧠
+☐ Availability check and reservation are two separate database operations
+☐ You've only ever tested bookings one user at a time
+☐ Nothing stops two people booking the last spot seconds apart
+☐ Hosts get paid out immediately on booking
+☐ You can't claw back a payout if a customer cancels for free
 
-❌ Availability check and reservation write were two separate steps with no locking between them
-❌ Host payouts happened immediately on booking, weeks before the experience, with no clawback if a customer cancelled
-❌ "Cancel" was a single generic action - always full refund or none, no policy-aware calculation
-❌ Prepaid, undelivered bookings were tracked as regular revenue, with no real exposure number if suppliers failed
+How many did you tick? Lotte Verhagen's marketplace, Weekendje, ticked all five.
 
-✅ Add a database-level unique constraint on slot-and-timeslot, so a conflicting booking fails cleanly, not silently
-✅ Tie host payouts to the experience date, not the booking date
-✅ Calculate the correct refund tier at the moment of cancellation and show it before the customer confirms
-✅ Separate prepaid bookings into their own ledger, apart from recognized revenue
+Weekendje sells small-group day experiences around the Netherlands (cooking classes, guided walks, kayak tours) from around forty independent hosts, built initially in Bolt. On a bank-holiday weekend with unusually high traffic, two customers booked the last spot on the same kayak tour within four seconds of each other. Both got confirmations. Both showed up. The host had one spare kayak.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make the double-booking that only shows up under real concurrent traffic physically impossible to commit. ✈️
+The review fixed it:
+✔ A database-level unique constraint on slot-and-timeslot combinations, so a conflicting booking fails immediately and cleanly instead of silently succeeding
+✔ A clear "just booked by someone else" message
+✔ An instant refund path for the customer who lost the race
+✔ Host payouts moved to follow the experience date, not the booking date
 
-Her result: Weekendje has processed over 900 bookings since the fix with zero double-bookings, and the payout change ended a recurring dispute with hosts. 🚀
+Over 900 bookings since, with zero double-bookings, and the payout change ended a recurring clawback dispute with hosts. Launch & Grow Package: live in 16 business days, €5,800 plus €49/month managed monitoring.
 
-👉 See what your booking platform does under real concurrent traffic: https://launchstudio.eu/en/blog/travel-booking-prototypes-cancellations-inventory-and-money-held-in-advance
+"We got lucky that it was a kayak and not a hotel room fully paid six weeks in advance. The fix was two days of database work. Finding out about it from an angry customer was the expensive part." - Lotte Verhagen
+
+What would happen if two people booked your last slot four seconds apart?
+
+https://launchstudio.eu/en/blog/travel-booking-prototypes-cancellations-inventory-and-money-held-in-advance
 
 #TravelTech #Marketplace #StartupFounders #ProductionReady #LaunchStudio #Manifera

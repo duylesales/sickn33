@@ -1,6 +1,5 @@
 ---
 Title: "Zero-Downtime Database Migrations in Supabase"
-Description: "Run safe zero-downtime database migrations in Supabase: CLI workflow, expand and contract, concurrent indexes, batched backfills and lock timeouts."
 Keywords: supabase migrations, zero downtime migration postgres, expand contract migration, supabase cli migration workflow, LaunchStudio, Manifera
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -18,7 +17,7 @@ Target Persona: AI-Native Founder (Non-Technical)
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2028-05-30",
   "inLanguage": "en",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/zero-downtime-database-migrations-in-supabase/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/zero-downtime-database-migrations-in-supabase" },
   "citation": [
     { "@type": "CreativeWork", "name": "Supabase: Database migrations", "url": "https://supabase.com/docs/guides/deployment/database-migrations" },
     { "@type": "CreativeWork", "name": "PostgreSQL: Explicit locking", "url": "https://www.postgresql.org/docs/current/explicit-locking.html" },
@@ -54,7 +53,7 @@ Supabase supports migrations through its CLI. The basic workflow:
 
 The key rule: **production is changed only by migrations.** If someone changes a table in the dashboard, or an AI builder applies changes directly to the production project, the migration history no longer matches reality, and the next migration may fail or behave unexpectedly.
 
-For apps built with Lovable or Bolt connected directly to a production Supabase project, the first step is often to separate environments: a staging project connected to the builder, and a production project that only receives migrations. Our guide on [setting up a staging environment for a Lovable app](https://launchstudio.eu/en/how-do-i-set-up-a-staging-environment-for-a-lovable-app/) explains this.
+For apps built with Lovable or Bolt connected directly to a production Supabase project, the first step is often to separate environments: a staging project connected to the builder, and a production project that only receives migrations. Our guide on [setting up a staging environment for a Lovable app](https://launchstudio.eu/en/blog/how-do-i-set-up-a-staging-environment-for-a-lovable-app) explains this.
 
 ## Why Migrations Cause Downtime
 
@@ -186,7 +185,7 @@ Write the answers in the pull request description. It creates a record of decisi
 
 LaunchStudio sets up safe migration workflows for AI-built Supabase apps: separating staging and production, reconstructing a clean migration history from the current production schema, moving policies and functions into migrations, adding a pipeline that applies migrations with review, and planning complex changes with expand and contract, batched backfills and lock timeouts.
 
-The **Launch Ready** package [€800 - €3,500] covers environment separation, migration setup and deployment; **Launch & Grow** [€2,500 - €7,500 plus €49 per month] adds managed hosting, backups, monitoring and priority support for ongoing changes. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
+The **Launch Ready** package (€800-€3,500) covers environment separation, migration setup and deployment; **Launch & Grow** (€2,500-€7,500 plus €49 per month) adds managed hosting, backups, monitoring and priority support for ongoing changes. Use the [price calculator](https://launchstudio.eu/en/#calculator) for an estimate.
 
 LaunchStudio is backed by Manifera, a software development company with 11+ years of experience, 160+ delivered projects and 120+ engineers, with deep PostgreSQL experience on enterprise systems. Founders meet the team at Herengracht 420 in Amsterdam; engineering happens at the development centre on Pho Quang Street in Ho Chi Minh City, with a hub on Tras Street in Singapore.
 
@@ -205,9 +204,9 @@ LaunchStudio first restored service by adding a compatibility view and redeployi
 > *"I used to think a database change was like editing a spreadsheet column. Now I know it's more like changing a tyre while the car is driving."*
 > - **Rosa Jacobs, Founder, Klantdossier (Amersfoort)**
 
-**Cost & Timeline:** €3,400 [Launch Ready package: incident recovery, migration baseline, environment separation, migration pipeline and expand-and-contract rework] - completed in 9 business days.
+**Cost & Timeline:** €3,400 (Launch Ready package: incident recovery, migration baseline, environment separation, migration pipeline and expand-and-contract rework) - completed in 9 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Can I let Lovable or Bolt change my production database directly?
 

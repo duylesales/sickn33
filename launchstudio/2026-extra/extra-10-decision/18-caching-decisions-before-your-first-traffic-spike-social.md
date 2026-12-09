@@ -1,21 +1,27 @@
-🚨 A Metrivue customer briefly saw another store's revenue numbers on their own dashboard. Radek's cache key never asked whose data it was caching. 😳
+Just added a cache to speed up your dashboard? Tick what's true:
 
-Caching is conceptually trivial and practically treacherous - and the treacherous 20% is exactly where a data leak lives: 🧠
+☐ You tested the speed-up only with your own account
+☐ Your cache key is built from the route path alone
+☐ It doesn't include an account or user identifier
+☐ Nobody tested the cached endpoint as two different customers back to back
+☐ It shipped the same week it was written
 
-❌ The cache key was built from the route path alone - `dashboard:summary` - with no account identifier at all
-❌ Whichever customer requested the dashboard first within a 60-second window populated the entry every other customer briefly saw
-❌ The speed improvement was tested against one account, so nobody ever tested it as two customers back to back
-❌ Caching added at a proxy or CDN layer by URL alone can't tell a personalized response from a public one
+How many did you tick? Radek Świerczyński ticked all five.
 
-✅ Include the account or user ID in every cache key that varies by who's asking, full stop
-✅ Pick an invalidation strategy deliberately per value - TTL, explicit invalidation, or cache-aside as a backstop
-✅ Test every cached route with two logged-in accounts back to back before it ships
-✅ Audit any caching added under `/api/` broadly for the same per-user pattern, not just the one that leaked
+Radek runs Metrivue, a small analytics SaaS for e-commerce sellers, originally built in Lovable. Past forty accounts, dashboard load times crept up under heavy aggregation queries, so he put a Redis cache in front of the main dashboard endpoint. It tested well against his own account.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit cache keys for exactly this pattern before your first real traffic spike finds it. 🗂️
+Three days later:
+✔ A customer saw another store's revenue numbers on their own dashboard for a few seconds, until a refresh corrected it
+✔ The cache key was dashboard:summary, with no account ID
+✔ Whoever requested the dashboard first in a cache window populated the entry every other customer briefly saw
+✔ It stayed until the 60-second TTL expired and someone else's request repopulated it
 
-His result: the leak was closed within hours with no evidence of financial or competitive harm, and the two-account test now runs automatically on every deploy touching the caching layer. 🚀
+The fix rebuilt every cache key in the dashboard caching layer to include the account ID, audited the rest of that change for the same pattern, and added a standing test that hits the same cached endpoint with two different test accounts back to back before any caching deploy ships. The leak was closed within hours of the report, with no evidence of financial or competitive harm. Launch Ready engagement, cache key audit and remediation: delivered in 3 business days.
 
-👉 Check whether your caching layer knows whose data it's serving: https://launchstudio.eu/en/blog/caching-decisions-before-your-first-traffic-spike
+"I tested the speed improvement. I never thought to test it as two different customers, back to back, because in my own head there was only ever one account logged in." - Radek Świerczyński
+
+Does every cache key in your app include who it belongs to?
+
+https://launchstudio.eu/en/blog/caching-decisions-before-your-first-traffic-spike
 
 #IndieHacker #Redis #ProductionReady #SaaS #LaunchStudio #Manifera

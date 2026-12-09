@@ -1,20 +1,23 @@
-🚨 A popular electronics item appeared on Ruben Peeters's platform at a fraction of market value, posted by a brand-new account with no history. It sat live for two full days - visible in search, visible in browsing - before a user finally reported it, after nearly getting scammed off-platform. By then, Ruben had no idea how many people had already seen it. 😳
+Myths about fraud on classifieds platforms.
 
-"Post a listing" is an obvious feature to ask an AI tool for. "Detect that this listing is probably a scam" is not - until a scam has already happened on your platform. 🧠
+Ruben Peeters built TweedehandsLokaal with Cursor: a local classifieds platform for buyers and sellers around his home city of Venray. Listings and messaging were fully functional, and local adoption was healthy in the first weeks.
 
-❌ Nine out of ten AI-built classifieds platforms have zero fraud-listing detection - it's a missing category of feature, not a missing checkbox
-❌ Fraud detection isn't implied by "build me a listing form," so it never gets built unless someone explicitly asks for it
-❌ Below-market pricing paired with a brand-new account is one of the easiest fraud patterns to catch systematically - and nobody was catching it
-❌ Trust on a classifieds platform is earned or lost on a very small number of visible incidents, especially in local, word-of-mouth markets
+MYTH: Fraud detection can wait until after launch.
+FACT: A brand-new account with no history posted a popular electronics item at a fraction of its normal market value. It stayed live for two full days, visible in search and category browsing.
 
-✅ Run a rules-based check on every new listing, comparing price against a category benchmark
-✅ Flag new accounts posting high-value items and hold flagged listings for a quick manual review instead of publishing instantly
-✅ Keep the gate lightweight - legitimate listings clear it in seconds, with zero added friction for most sellers
+MYTH: Users will report scams quickly.
+FACT: It was only reported after a user nearly got scammed by the seller off-platform. By then Ruben had no record of who else had engaged with it, and no way to know how many people had been exposed.
 
-At **LaunchStudio**, we build this kind of lightweight trust-and-safety layer into marketplace platforms as a standard part of production-readiness work, not a post-launch afterthought. Backed by Manifera's 11+ years of production engineering. 🛡️
+MYTH: Screening listings means slowing down every seller.
+FACT: LaunchStudio built a lightweight fraud-flagging layer into the listing pipeline. Each new listing is checked against a category-based price benchmark. Listings far below it, from accounts without an established posting history, go to a review queue with an alert to Ruben. Everything else still publishes immediately.
 
-Ruben's result: TweedehandsLokaal now catches roughly a dozen suspicious listings a month before they ever go live, with zero repeats of the below-market scam pattern since. 🚀
+MYTH: You'll only catch the obvious cases.
+FACT: TweedehandsLokaal now catches roughly a dozen suspicious listings a month before they go live, with zero reports of the below-market scam pattern since. Fraud-flagging rule engine, review queue and category price benchmarking: 7 business days, €1,400.
 
-👉 Built a marketplace or classifieds platform with AI? Get a free trust-and-safety review: https://launchstudio.eu/en/blog/classified-ads-ai-platform-fraud-listing-detection
+"I built the parts of the platform I could picture - post an ad, message a buyer. I never pictured the scam until it had already run for two days. LaunchStudio built the part I didn't know to ask for." - Ruben Peeters
+
+What scam on your platform haven't you pictured yet?
+
+https://launchstudio.eu/en/blog/classified-ads-ai-platform-fraud-listing-detection
 
 #AINativeFounder #LaunchStudio #Manifera #Marketplace #AISecure

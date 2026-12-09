@@ -1,21 +1,22 @@
-🚨 €19 a month, from two beta nurseries. That single payment flipped Bram's entire priority list before he'd thought about what it meant. 😳
+Free beta vs €19 a month: how the first payment reorders the list. Kwekerij, before and after.
 
-Revenue isn't an amount, it's a switch - three things change the moment the first euro lands: 🧠
+Bram Nauta ran Kwekerij, a Groningen-based inventory and order SaaS for small plant nurseries, built with Bolt and running for five months with forty free beta users. He had budgeted €4,000 for monitoring, a staging environment and a performance pass. Then two beta nurseries asked to start paying, €19 a month each, and he took the money before thinking about what it changed.
 
-❌ Kwekerij read subscription status from the last webhook, not stored plan state
-❌ Backups had three-day retention and nobody had ever restored one
-❌ The `nursery_id` column existed on orders but not on photos - guessable for months
-❌ Monitoring and staging, what Bram had actually budgeted for, weren't urgent at all
+BEFORE ➜ AFTER
 
-✅ Reversibility, obligations and public failure all flip the instant money changes hands
-✅ Four items never move: server-side authorization, hidden secrets, transport security, minimal data
-✅ Payment state belongs in your database, not the last webhook you happened to receive
-✅ A dunning sequence catches a failed renewal before it shows up as a revenue dip
+Monitoring, staging and performance at the top of the list ➜ Staging and performance moved to a postpone list, with triggers written next to them
+Subscription status read from the most recent webhook received ➜ Proper plan state in the database, idempotent webhook handling and a dunning sequence
+A duplicate or missed webhook leaving a customer in the wrong state, undetected ➜ Plan state that can't silently drift
+Automatic backups with three-day retention, never restored ➜ A nightly dump to separate storage, with a documented restore Bram performed himself
+Product photo URLs guessable across accounts (nursery_id on orders, not on uploads) ➜ Scoped storage paths for uploads
+No visibility on critical endpoints ➜ Endpoint monitoring on signup and the webhook receiver
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we sequence the fix to match which side of the revenue switch you're on. 🔀
+Launch & Grow Package, payment state, storage isolation, backup and monitoring: delivered in 13 business days, €3,900 + €49/month. Over the next quarter, Kwekerij grew from two paying nurseries to thirty-one without a billing incident. The first failed renewal, in month three, from an expired card, was recovered by the dunning sequence, not discovered in a revenue report.
 
-His result: Kwekerij grew from two paying nurseries to thirty-one in a quarter without a billing incident, catching its first failed renewal automatically. 🚀
+"Taking €38 a month didn't feel like a milestone. It turned out to be the moment half my priority list became obsolete and a different half became urgent." - Bram Nauta
 
-👉 Describe your product and revenue stage, get a sequenced list back in one business day: https://launchstudio.eu/en/blog/pre-revenue-or-post-revenue-what-to-fix-first
+What changed on your priority list the day your first customer paid?
+
+https://launchstudio.eu/en/blog/pre-revenue-or-post-revenue-what-to-fix-first
 
 #SaaS #StartupGrowth #LaunchStudio #Manifera #ProductionReady #GDPR

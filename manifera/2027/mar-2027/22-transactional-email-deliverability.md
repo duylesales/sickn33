@@ -15,7 +15,7 @@ target_persona: "CTO / Lead Developer"
   "description": "An engineering guide to transactional email deliverability: why application emails land in spam or disappear, separating transactional and marketing streams, SPF, DKIM and DMARC alignment, mailbox provider sender requirements, one-click unsubscribe, MTA-STS, choosing an email service provider, sending architecture with queues and retries, bounces and complaints, content and templates, monitoring with DMARC reports and postmaster tools, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-18",
+  "datePublished": "2027-03-11",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/transactional-email-deliverability"},
   "about": [{"@type": "Thing", "name": "Email deliverability"}, {"@type": "Thing", "name": "DMARC"}],

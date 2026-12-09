@@ -1,21 +1,23 @@
-🚨 Ingrid's welcome emails landed perfectly in her own Gmail inbox for three weeks. Every Outlook and Hotmail address was silently dropped. 😳
+Shared sending domain vs its own. Bloomtrail, before and after.
 
-Testing sends to yourself proves nothing about deliverability - it just proves your own inbox already trusts you: 🧠
+Ingrid Larsen built Bloomtrail in Lovable, a subscription box service for houseplant care. Signup confirmation and order emails went through her email platform's default shared domain, because it worked instantly in testing. Every test email landed straight in her own inbox.
 
-❌ Confirmation emails went out on the platform's shared default domain - reputation built by strangers, not by Bloomtrail
-❌ No SPF, DKIM, or DMARC records meant mailbox providers treated every email as unverified by default
-❌ Nothing in the dashboard flagged that emails weren't arriving - the only signal was a quietly broken signup funnel
-❌ A brand-new sending domain, even configured correctly, starts with zero trust and looks statistically like a spammer's
+BEFORE ➜ AFTER
 
-✅ Move onto a dedicated sending subdomain so your reputation is entirely your own to build or damage
-✅ Configure SPF, DKIM, and DMARC - free DNS records, verified as passing before launch
-✅ Wire up bounce and complaint handling so one bad address doesn't drag down delivery to everyone else
-✅ Warm up gradually - send a launch list in batches over several days, not all at once
+Three weeks after launch, dozens of new accounts never completing email verification ➜ Verification completion across all providers matching Gmail's within a week
+Verification emails not even reaching spam at Outlook and Hotmail, just silently dropped ➜ Emails arriving at Outlook and Hotmail addresses
+Gmail, including Ingrid's own test account, working fine, so nothing looked wrong ➜ Tested across providers, not just her own inbox
+A shared sending domain whose reputation had been damaged by unrelated customers on the same platform tier ➜ Bloomtrail's own dedicated sending subdomain
+No authentication records ➜ SPF, DKIM and DMARC configured and verified as passing
+Problems discovered through a support pattern weeks later ➜ Bounce and complaint handling that catches reputation issues automatically
+Blaming the signup form ➜ An estimated quarter of signups recovered that had been silently lost
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we configure the DNS and deliverability setup no AI page-builder ever had a reason to touch. 📧
+Launch & Grow package, email deliverability setup: resolved in 4 business days.
 
-Her result: verification completion rates across all providers, including Outlook and Hotmail, matched Gmail's within a week - recovering an estimated quarter of previously lost signups. 🚀
+"I kept blaming my signup form. It never occurred to me the email itself just wasn't showing up for half my new customers, and nothing in my dashboard told me that was happening." - Ingrid Larsen
 
-👉 Test whether your emails are actually arriving: https://launchstudio.eu/en/blog/transactional-email-the-decisions-that-determine-whether-it-arrives
+Have you sent your verification email to an Outlook address from production?
+
+https://launchstudio.eu/en/blog/transactional-email-the-decisions-that-determine-whether-it-arrives
 
 #IndieHacker #Deliverability #ProductionReady #SaaS #LaunchStudio #Manifera

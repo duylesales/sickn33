@@ -1,20 +1,23 @@
-🚨 An enterprise client asked Koen for evidence of bias testing on KandidaatMatch - a request he'd never gotten before. When LaunchStudio actually ran the test, candidates with certain name characteristics ranked lower despite identical qualifications. Nobody had ever deliberately looked. 😳
+Myths about fairness in AI hiring tools.
 
-Bias testing usually gets filed under "nice-to-have ethics" instead of "core production requirement." That framing understates both the legal and functional stakes. 🧠
+Koen Willemsen, a former HR consultant in Eindhoven, built KandidaatMatch with Lovable: an AI tool that ranks job applicants for small and mid-sized companies based on resume content and stated job requirements. He tested it extensively for functional accuracy against sample resumes from his own HR consulting work.
 
-❌ AI hiring tools inherit historical bias patterns from training data - even when nobody involved intended it or coded for it
-❌ Normal functional testing against a handful of sample resumes has no mechanism to surface unfair patterns across a larger candidate pool
-❌ Several jurisdictions, including the EU, increasingly treat biased AI hiring outcomes as genuine anti-discrimination legal exposure
-❌ The pattern is invisible in the tool's stated logic - only visible in its actual output distribution across different candidate groups
+MYTH: If it ranks real resumes well, it's fair.
+FACT: A prospective enterprise client asked for evidence of bias testing as part of their vendor evaluation. Koen had never run one.
 
-✅ Run the tool against a deliberately varied test set - vary names and backgrounds, hold qualifications constant - and check for statistical patterns
-✅ Re-run the same structured test after any adjustment to confirm the gap actually closed
-✅ Treat bias testing with the same adversarial-testing discipline applied to security and data-handling categories
+MYTH: Bias would show up in normal testing.
+FACT: LaunchStudio ran a structured test with varied candidate profiles and identical underlying qualifications. It revealed a measurable pattern: certain name characteristics correlated with lower rankings, despite identical stated experience and skills.
 
-At **LaunchStudio**, we treat bias testing as a standard consideration for hiring and screening AI tools, using the same structured, adversarial methodology throughout. 🛡️
+MYTH: Once found, bias can only be acknowledged, not fixed.
+FACT: LaunchStudio helped Koen identify and adjust the specific factors driving the pattern.
 
-Koen's result: the pattern driving factor identified and adjusted, re-verified with the same test - concrete, tested proof of fairness for the enterprise client. 🚀
+MYTH: You can just assume the fix worked.
+FACT: The same structured test was re-run to confirm the adjustment had meaningfully closed the gap, giving Koen concrete, tested evidence for the client instead of an untested assumption of fairness. Bias testing, remediation and re-verification: 8 business days, €2,100.
 
-👉 Get your hiring tool tested for the pattern your own use of it would never surface: https://launchstudio.eu/en/blog/ai-hiring-tools-bias-testing-production-readiness-item
+"I'd tested KandidaatMatch against real resumes constantly and it always seemed to work well. It never occurred to me to specifically construct a test checking whether identical qualifications got ranked differently based on things that had nothing to do with the job requirements - until a client specifically asked, and the test found exactly that." - Koen Willemsen
+
+Have you tested whether identical qualifications get ranked the same in your tool?
+
+https://launchstudio.eu/en/blog/ai-hiring-tools-bias-testing-production-readiness-item
 
 #AINativeFounder #LaunchStudio #Manifera #ResponsibleAI #HRTech

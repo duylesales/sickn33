@@ -1,21 +1,30 @@
-🧾 Kasper's AI read a creased, faded receipt and confidently invented a total. A bookkeeper caught a €340 expense that was actually €34. 😬
+CASE FILE: The receipt totals that were sometimes invented
 
-Trusting confident-looking AI output without checking it is how this happens. Here's what he found: 🧠
+SUBJECT: Bonnetjesbox, an expense-processing tool for small businesses, built in Lovable by Kasper Lund. Photographed receipts go to a model that extracts vendor, date, total and VAT, written straight into the customer's expense records.
 
-❌ The model always returned a plausible total, even on unreadable photos - with zero indication of uncertainty
-❌ Extracted totals went straight into expense records with no validation against the receipt image
-❌ A 3-month review found 47 entries where the extracted total didn't appear anywhere in the receipt
-❌ Some of those 47 entries had already gone into VAT returns
+PATTERN: Accurate on clear photos. Unreliable on creased receipts, faded thermal paper or awkward angles. The model returned a plausible total regardless, with no validation and no sign of uncertainty.
 
-✅ Enforce schema validation and check the extracted total actually appears in the receipt image
-✅ Retry once on invalid output, then fall back to manual entry with the image shown
-✅ Flag any entry requiring review with a visible marker instead of silent approval
-✅ Track the correction rate (14% at launch) as the ongoing measure of feature quality
+INCIDENT: A customer's bookkeeper found a €340 expense for a receipt that actually totalled €34.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the validation and fallback paths that stop a wrong number from ever reaching a customer's books. ✅
+EVIDENCE:
+- A review of three months of data found 47 entries where the extracted total appeared nowhere in the receipt image.
+- Some had already gone into VAT returns.
 
-His result: the 47 flagged historical entries were sent back to customers for re-checking, and validation plus fallback handling shipped in 3 business days. 🚀
+REMEDY (output validation and fallback handling, delivered in 3 business days):
+- Structured output with schema validation.
+- The extracted total checked against the text found in the image, and flagged when absent.
+- One retry on invalid output, then a fallback to manual entry with the image shown.
+- A visible marker on any entry needing review.
+- Correction tracking.
 
-👉 Check whether your AI feature validates its own output: https://launchstudio.eu/en/blog/what-to-do-when-the-model-returns-nonsense
+MEASURE: The correction rate, 14% at first, became the yardstick for judging later changes.
+
+FOLLOW-UP: The 47 historical entries were flagged for the affected customers to re-check.
+
+STATEMENT: "It never said 'I could not read this'. It always returned a number, and thirty of those numbers went into someone's tax return." - Kasper Lund
+
+What does your AI feature do when it can't actually read the input?
+
+https://launchstudio.eu/en/blog/what-to-do-when-the-model-returns-nonsense
 
 #AIReliability #SaaS #Fintech #IndieHacker #LaunchStudio #Manifera

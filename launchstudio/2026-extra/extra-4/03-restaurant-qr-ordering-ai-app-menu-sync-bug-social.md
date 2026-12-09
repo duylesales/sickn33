@@ -1,20 +1,26 @@
-🚨 7:40pm on a Friday, every table full, and a customer at TafelScan's pilot restaurant is disputing his bill - the app charged him a price the kitchen says hasn't been valid since lunch. Milan Aydin's admin panel had updated the price an hour earlier. It just never reached the QR session already open on that customer's phone. 😬
+CASE FILE: The menu that forgot it changed
 
-A QR ordering app tested the obvious way - scan, order, check the kitchen queue - will never surface this, because in a demo the menu never changes mid-session. 🧠
+SUBJECT: TafelScan, a QR-code table ordering app built with Bolt in about two weeks by Milan Aydin, a founder in Rotterdam. Clean menu design, live order tracking for the kitchen, and a simple admin panel for prices and availability.
 
-❌ Most AI-built ordering apps fetch the menu once at scan time and treat that copy as the source of truth for the rest of the session
-❌ In a real restaurant, prices and availability change constantly - a dish sells out, a happy-hour discount ends, a typo gets fixed
-❌ Every table that scanned before a price change is now ordering off a stale menu, with no mechanism to catch it
-❌ The founder finds out from an angry customer at a full table, not from a bug report
+INCIDENT: A busy Friday service at the pilot restaurant. At 5pm, the owner switched a discounted lunch price back to the regular dinner price.
 
-✅ Re-validate price and availability at the moment an order is submitted, not just at scan time
-✅ Show a lightweight "this item just changed" notice if something shifts mid-session
-✅ Add a version stamp to every menu payload so the kitchen display and customer app can never silently drift apart
+EVIDENCE:
+- Several tables had scanned the QR code before the change and still had the old menu open on their phones.
+- One order went through at the earlier discounted price.
+- The kitchen printed a ticket that didn't match the register total.
+- The server had to explain and adjust the bill manually in front of a full dining room.
 
-At **LaunchStudio**, stale-state bugs like this are exactly what our structured pre-launch reviews are built to catch - real-time data and state-sync work our engineers in Ho Chi Minh City handle constantly. 🛡️
+REMEDY (LaunchStudio, real-time menu sync, order-time revalidation and version stamping, 6 business days, €850):
+- Price and availability re-validated at the moment an order is submitted, not just when the QR code is scanned.
+- A lightweight "this item just changed" notice if something shifts mid-session.
+- A version stamp on every menu payload, so the kitchen display and the customer app can never silently drift apart.
 
-His result: TafelScan ran its next three Friday services with zero price-mismatch tickets, and the pilot restaurant signed on for a second location. 🚀
+VERDICT: The next three Friday services ran with zero price-mismatch tickets. The pilot restaurant signed on for a second location.
 
-👉 Putting QR codes on real tables soon? Check what a pre-launch review costs first: https://launchstudio.eu/en/blog/restaurant-qr-ordering-ai-app-menu-sync-bug
+STATEMENT: "I never once thought about what happens to a menu a customer already has open. Now it's the first thing I check with any new feature." - Milan Aydin
+
+What happens in your app to data a customer already has open when you change it?
+
+https://launchstudio.eu/en/blog/restaurant-qr-ordering-ai-app-menu-sync-bug
 
 #AINativeFounder #LaunchStudio #Manifera #RestaurantTech #AIApps

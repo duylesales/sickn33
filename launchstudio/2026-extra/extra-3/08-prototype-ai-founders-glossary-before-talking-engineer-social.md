@@ -1,20 +1,27 @@
-🚨 Nadia used to nod along during calls with a freelancer, agreeing to terms she didn't actually understand, hoping it would make sense eventually. Before her first LaunchStudio scoping call for EventCheck, she read a plain-language glossary of the terms an engineer would use - and when he mentioned her app's "authorization" was frontend-only, she understood exactly what that meant. 💡
+About to talk to an engineer about your AI-built app? Tick what's true:
 
-Knowing the vocabulary doesn't make you technical. It's the difference between nodding through a finding and asking the one follow-up question that actually matters. 🧠
+☐ You've nodded along to terms you didn't actually understand
+☐ You'd struggle to explain the difference between frontend and backend
+☐ "Authorisation" sounds like the same thing as "login" to you
+☐ You don't know which features touch sensitive data
+☐ You hope it will all make sense eventually
 
-❌ A non-technical founder's first real conversation with an engineer often loses momentum in the first five minutes over vocabulary nobody paused to translate
-❌ Authentication ("who are you") and authorization ("what are you allowed to do") sound similar but describe entirely different gaps
-❌ Without that vocabulary, a founder can only agree and move on, rather than genuinely following what a finding actually means for their product
-❌ That gap forces an engineer to extract the same information indirectly, through several extra rounds of clarifying questions
+How many did you tick? Nadia Verschuur used to tick most of them.
 
-✅ Learn a short, practical glossary before your first scoping call - frontend/backend, authentication vs. authorization, API, secrets, deployment, schema
-✅ Ask an engineer to define any unfamiliar term on the spot - a good one always will, without treating it as a sign of incompetence
-✅ Use the vocabulary to ask specific, informed follow-up questions, not to evaluate technical work yourself
+Nadia, a former events coordinator in Leiden, built EventCheck with Bolt: a prototype AI tool that helps small event venues verify guest lists and manage check-in. In earlier calls with a freelancer she felt consistently lost. Before her first LaunchStudio scoping call, she reviewed a glossary of key terms.
 
-At **LaunchStudio**, we build founder conversations around exactly this vocabulary, translating technical findings into language a non-technical founder can genuinely follow. Shaped by Manifera's experience explaining enterprise-grade engineering decisions to non-technical stakeholders across 160+ delivered projects. 🛡️
+The difference was immediate:
+✔ When the engineer said EventCheck's authorisation was frontend-only, she understood what that meant.
+✔ She asked a direct, specific follow-up: was guest data affected?
+✔ She confirmed which features touched sensitive guest data and which didn't.
+✔ The engagement was scoped more accurately on the first call, without several extra rounds of clarifying questions.
 
-Her result: the sharper conversation let LaunchStudio scope EventCheck's engagement more accurately on the very first call, since Nadia could confirm exactly which features touched sensitive guest data. 🚀
+Launch Ready Package, guest data access hardening: 6 business days, €1,400.
 
-👉 Bring your prototype AI to a conversation you can actually follow: https://launchstudio.eu/en/blog/prototype-ai-founders-glossary-before-talking-engineer
+"I used to just nod through these calls hoping it would make sense eventually. Actually knowing what 'authorization' and 'backend' meant beforehand meant I could ask the one follow-up question that actually mattered instead of pretending I already understood." - Nadia Verschuur
+
+Which technical term would you like to understand before your next call?
+
+https://launchstudio.eu/en/blog/prototype-ai-founders-glossary-before-talking-engineer
 
 #AINativeFounder #LaunchStudio #Manifera #FounderGlossary #TechLiteracy

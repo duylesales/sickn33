@@ -1,21 +1,24 @@
-🚨 A trainer logged out on a shared gym tablet. Her session stayed fully valid on the server - indefinitely, with no expiration. The screen just looked logged out. 📱
+FitPlanner and the logout that didn't end anything, stage by stage.
 
-Client-side logout ≠ server-side logout. Most AI-generated apps only do the first. 🧠
+STAGE ONE: The setup
+Sven Kuipers, a former personal trainer in Amersfoort, built FitPlanner with Lovable: an AI tool that generates personalised workout programmes from client fitness assessments. Partner gyms used it on shared front-desk tablets, with trainers logging in and out all day to check different clients' programmes.
 
-❌ The frontend deletes the token from storage - that's not the same as the server invalidating it
-❌ A captured or leaked token stays valid indefinitely if there's no server-side check
-❌ No expiration configured = a captured token works forever, not just until next login
-❌ "It looks logged out" tells you nothing about what the server actually did
+STAGE TWO: The observation
+A trainer at one partner gym noticed a colleague still seemed to have access to client data on the shared tablet, even after logging out and another trainer logging in.
 
-✅ Test it directly: capture your token, log out, then replay the request against the API
-✅ If the request still succeeds, your logout never touched the server
-✅ Correct fix: server-side session store OR short-lived tokens with refresh
-✅ No noticeable slowdown for real users - the check is nearly instant
+STAGE THREE: The investigation
+Sven brought FitPlanner to LaunchStudio. The review confirmed the mechanism. Logout cleared the token from the tablet's browser storage, but on the server the token stayed valid indefinitely. No expiration. No server-side invalidation on logout. Any device that had ever captured the token, including via browser history or caching on a shared tablet, could in principle keep using it.
 
-At **LaunchStudio**, we verify session and token lifecycle as part of every auth review - not just whether the screen looks logged out. Backed by Manifera's cybersecurity-informed practices. 🛡️
+STAGE FOUR: The fix
+Server-side session invalidation on logout, plus a reasonable token expiration window. 4 business days, €1,250.
 
-His result: server-side invalidation implemented before it became a real problem on shared devices. 🚀
+STAGE FIVE: Shared tablets, safely
+Especially important for FitPlanner, where several trainers share devices across multiple partner gyms.
 
-👉 Find out if your logout actually logs anyone out: https://launchstudio.eu/en/blog/session-expiration-token-handling-silent-gap-ai-auth
+"Logout looked completely normal every single time - the screen changed, it asked for a password again. I had no idea that had nothing to do with whether the actual session was dead on the server side. On shared gym tablets, that gap was a real problem waiting to happen." - Sven Kuipers
+
+When a user logs out of your app, does the session actually die on the server?
+
+https://launchstudio.eu/en/blog/session-expiration-token-handling-silent-gap-ai-auth
 
 #AISecure #LaunchStudio #Manifera #VibeCoding #IndieHacker

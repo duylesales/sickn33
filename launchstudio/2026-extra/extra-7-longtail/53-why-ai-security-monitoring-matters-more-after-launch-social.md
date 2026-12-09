@@ -1,20 +1,24 @@
-🚨 Pieter Hendriks built ShiftLoop, a shift-scheduling tool for retail teams, with Bolt. Launch went smoothly - Pieter checked it thoroughly the first week and everything worked. Three weeks in, a dependency quietly auto-updated, the background job reconciling shift swaps started silently failing, and two employees showed up for the same shift with neither told to. 😳
+ShiftLoop: the job nobody was watching (dramatized, real facts)
 
-Silence isn't the same as safety - a quiet app isn't a safe app, just an unwatched one. 🧠
+STORE MANAGER: Pieter, two of my employees showed up for the same shift. Neither was told.
+PIETER: That's strange. The app launched cleanly. Shift assignments work, notifications go out, managers swap shifts in a few clicks. I checked it thoroughly in the first week.
+STORE MANAGER: Well, it happened.
 
-❌ The reconciliation job started failing intermittently after an unrelated dependency update changed how a data format was handled
-❌ No error page, no crash, no alert - the job simply stopped completing successfully some of the time
-❌ Swapped shifts occasionally reverted without anyone noticing, until a real scheduling conflict made it undeniable
-❌ A one-time pre-launch review only ever answers "was this secure on the day someone looked" - not a week later, after a dependency changes on its own
+Pieter Hendriks, a founder in Eindhoven, built ShiftLoop with Bolt: employee scheduling for small retail teams. After the second scheduling conflict in a week, he knew it wasn't a one-off. He brought ShiftLoop to LaunchStudio.
 
-✅ Set up error and exception tracking before you need it, not after the first confused customer email
-✅ Add uptime monitoring on core business endpoints, not just the homepage
-✅ Set a recurring review cadence for dependencies, since packages get patched on their own schedule regardless of your app
+PIETER: Was there an error I missed?
+ENGINEER: There was no error. No error page, no crash, no alert. A background job reconciles shift swaps, updating both employees' schedules when a swap is approved. About three weeks after launch it started failing intermittently.
+PIETER: Why then?
+ENGINEER: An unrelated dependency updated itself and changed how a data format was handled. Some of the time, the job just stopped completing, and swapped shifts reverted.
+PIETER: And nothing told me.
+ENGINEER: That's the real problem. We'll fix the reconciliation logic. Then error tracking, uptime monitoring on the core scheduling endpoints and dependency vulnerability alerts, so the next silent failure surfaces in minutes, not weeks.
+PIETER: How long?
+ENGINEER: 1.5 weeks. €2,300, under Launch & Grow.
 
-At **LaunchStudio**, setting up this kind of ongoing monitoring - not just a one-time fix - is part of what Manifera's 11+ years of production engineering brings to founders moving past their first launch. 🛡️
+"The app never told me anything was wrong. That was the actual problem - not the bug itself, but that nothing was watching for it." - Pieter Hendriks
 
-Pieter's result: the reconciliation bug fixed, plus error tracking, uptime monitoring, and dependency alerts now running - completed in 1.5 weeks. 🚀
+If a background job failed in your app tonight, who would know?
 
-👉 Nothing's crashed since launch - but is anything actually watching? Find out what to check: https://launchstudio.eu/en/blog/why-ai-security-monitoring-matters-more-after-launch
+https://launchstudio.eu/en/blog/why-ai-security-monitoring-matters-more-after-launch
 
 #AINativeFounder #LaunchStudio #Manifera #AIMonitoring #SaaSSecurity

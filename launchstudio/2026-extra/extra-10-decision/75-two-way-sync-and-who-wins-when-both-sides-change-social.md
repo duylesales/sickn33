@@ -1,21 +1,42 @@
-🚨 Bas Kuipers said yes to two-way sync without asking what the customer would actually edit where. Nine days later, the two systems exchanged roughly 90,000 requests in a single weekend. 😳
+Klantbeeld's two-way sync, in numbers.
 
-"Can it sync both ways?" sounds like twice as much of something you already do - it's a different, much harder problem: 🧠
+1 request
+A customer of Klantbeeld, Bas Kuipers's light CRM for regional installation companies built in Lovable, wanted contacts synced with their accounting package.
 
-❌ One contact edited on both sides at once triggered a write loop that ran unchecked all weekend
-❌ The accounting provider suspended the integration for abuse, and one contact's address had been overwritten 40 times
-❌ Contacts were matched by email on every sync, merging 11 records where two employees shared a company address
-❌ A deletion in the accounting package for an unrelated duplicate propagated straight into the CRM, wiping a customer's service history
+2 ways
+Implemented straightforwardly: on change, write to the other side.
 
-✅ Ask "where do you want to make changes?" before building - most "two-way" requests are one-way in disguise
-✅ Assign ownership per field: one system owns contact details, the other owns what only it should touch
-✅ Prevent loops by tagging sync-originated writes and comparing content before writing anything back
-✅ Never auto-propagate deletions - surface them for a human to confirm instead
+9 days
+Before the customer edited a contact in the accounting package while Klantbeeld was writing to the same record.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build sync that resolves conflicts predictably instead of discovering them in production. 🔄
+~90,000 requests
+Exchanged over one weekend, each write triggering the other side's change notification.
 
-His result: rebuilt as one-way sync for contacts with a persistent identity mapping, loop prevention, and a sync log the customer can actually see. 🚀
+1 suspension
+The accounting provider suspended the integration for abuse.
 
-👉 Find out if you really need two-way sync: https://launchstudio.eu/en/blog/two-way-sync-and-who-wins-when-both-sides-change
+40 overwrites
+Of one contact's address, ending on a value that had been correct three months earlier.
+
+11 records
+Where two employees sharing a company address had been merged into one by email matching, mixing two people's history.
+
+1 propagated deletion
+A duplicate deleted in the accounting package removed the Klantbeeld record holding all the service history.
+
+1 way
+The rebuilt direction for contact details, from the accounting package. Klantbeeld owns service history and appointments.
+
+4 safeguards
+A persistent identity mapping with customer review of ambiguous matches, loop prevention through origin tagging and content comparison, deletions surfaced for human confirmation, and a sync log the customer can see.
+
+5 business days
+Sync redesign and data reconciliation.
+
+"They asked for two-way sync and I said yes without asking what they would edit where. It turned out the answer was that they only ever edited one side." - Bas Kuipers
+
+Before building two-way sync, have you asked which side customers actually edit?
+
+https://launchstudio.eu/en/blog/two-way-sync-and-who-wins-when-both-sides-change
 
 #SaaS #Integrations #IndieHacker #DataSync #LaunchStudio #Manifera

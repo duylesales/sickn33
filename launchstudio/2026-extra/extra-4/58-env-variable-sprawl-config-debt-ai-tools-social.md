@@ -1,20 +1,22 @@
-🚨 One API key needed rotating, fast - a vendor had flagged unusual activity. Sophie Lammers spent an entire stressful afternoon grepping through files she hadn't opened in months, with no confidence she'd found every place the old key was referenced. 🔑
+One compromised key, no map of where it lived. FactuurKoppel, before and after.
 
-🧠 Nobody sets out to scatter API keys across a codebase - it happens one integration at a time, and AI coding tools optimize for solving the immediate task, not maintaining an inventory of every secret in play.
+Sophie Lammers, a founder in Meppel, built FactuurKoppel with Lovable: accounting integration SaaS. Over months of features (payment processing, bank feeds, email notifications, accounting software connectors), more than a dozen API keys and config values piled up across different files. Then a third-party vendor flagged unusual activity on one account, and Sophie suspected its API key had been exposed. Rotating one key took an entire afternoon of searching file by file under time pressure, with no confidence she'd found every instance.
 
-❌ More than a dozen credentials had accumulated across `.env` files, hardcoded integration functions, and deployment dashboards, with no central list
-❌ Each individual placement made sense in isolation - it was just the fastest path to a working feature that day
-❌ The debt stays invisible because scattered configuration doesn't break anything day-to-day - until a key gets exposed and rotation becomes urgent
-❌ If configuration is scattered with no single source of truth, rotating one key becomes a stressful manual search under time pressure
+BEFORE ➜ AFTER
 
-✅ Consolidate every secret into one centralized, properly-scoped configuration per environment
-✅ Remove anything hardcoded directly into application code, no exceptions
-✅ Rotate every key that ever touched git history, not just the one flagged as compromised
+Keys scattered across .env files and hardcoded in integration functions ➜ Every credential consolidated into one properly scoped configuration per deployment environment
+No central list of what existed or where ➜ A documented list of every key, its purpose and its issuing service
+Hardcoded keys in code ➜ All of them removed
+.env files at risk of being committed ➜ .env excluded from version control
+Only the flagged key rotated ➜ Every key that ever touched the git history rotated as a precaution
+A stressful afternoon per rotation ➜ A five-minute task
 
-At **LaunchStudio**, configuration audits like this are one of the more common "invisible" fixes we apply when hardening an AI-built product, backed by Manifera's 120+ engineers. 🛡️
+Full secrets audit, consolidation into centralised environment configuration and precautionary key rotation: 5 business days, €750.
 
-Her result: Sophie now has a single source of truth for every credential FactuurKoppel depends on - rotation is a five-minute task instead of a stressful afternoon. 🚀
+"Rotating that one key took me an entire afternoon of grepping through files I hadn't opened in months. I had no idea how scattered everything had become until I was forced to go find it all." - Sophie Lammers
 
-👉 Could you rotate a compromised key in five minutes today? Find out: https://launchstudio.eu/en/blog/env-variable-sprawl-config-debt-ai-tools
+If one of your keys leaked today, how long would it take to find every place it's used?
+
+https://launchstudio.eu/en/blog/env-variable-sprawl-config-debt-ai-tools
 
 #AINativeFounder #LaunchStudio #Manifera #IndieHacker #AppSecurity

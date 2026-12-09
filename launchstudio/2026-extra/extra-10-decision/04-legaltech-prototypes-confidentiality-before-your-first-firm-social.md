@@ -1,21 +1,21 @@
-🚨 Thijs's contract review tool had two happy firms trying it informally. Then a third firm sent a security questionnaire, and the honest answers to it were uncomfortable. 😳
+A good product, and a completely unreviewed one. Clausio, before and after.
 
-A good product and a reviewed product are not the same thing - here's what the questionnaire actually found: 🧠
+Thijs Pruisen built Clausio with Cursor, an AI-assisted contract review tool helping small and mid-sized law firms review NDAs and vendor agreements faster. Two firms had used it through personal trials. The third wanted to adopt it firm-wide, and sent a security questionnaire.
 
-❌ Contracts stored in a single Supabase bucket, readable by any authenticated firm user regardless of which matter they were staffed on
-❌ Contract text sent straight to a general-purpose AI API with no confirmation it excluded training on submitted data
-❌ "Delete" only set a hidden flag - the file and database row stayed intact indefinitely
-❌ "We follow standard GDPR practices" is not an answer to a firm asking whether a breach waives privilege
+BEFORE ➜ AFTER
 
-✅ Restructure storage around per-matter access policies, not one flat firm-wide permission
-✅ Switch to an API configuration with contractually confirmed no-training terms, documented for reuse
-✅ Implement genuine hard-deletion with a retention window that covers backups
-✅ Prepare EU hosting, encryption specifics and a sub-processor list before the questionnaire arrives, not during it
+Contracts in a single Supabase bucket, open to any authenticated firm user regardless of which matter they were staffed on ➜ Storage restructured around per-matter access policies
+Contract text sent straight to a general-purpose AI API without confirming its data-use terms excluded training ➜ An API configuration with contractually confirmed no-training terms, documented for future questionnaires
+"Delete" setting a hidden flag, with the file and database row kept indefinitely ➜ Genuine hard deletion, with a documented retention window covering backups
+Uncomfortable honest answers ➜ A full firm security review passed on resubmission
+Every questionnaire a new scramble ➜ The same documentation package, largely unchanged, passing the next two firm reviews with no extra engineering
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build the confidentiality controls a firm's 60-page questionnaire is actually testing for. ⚖️
+Launch & Grow Package, per-matter access control, AI data-flow remediation and hard-deletion workflow: live in 3 weeks, €7,100 plus €49/month managed monitoring.
 
-His result: Clausio passed its first full firm security review on resubmission, then reused the same documentation package to pass its next two firm reviews without extra engineering work. 🚀
+"I'd built a good product and a completely unreviewed one at the same time. The questionnaire wasn't the obstacle - it was the first honest audit anyone had ever done of what I'd shipped." - Thijs Pruisen
 
-👉 See what a law firm's security review will actually ask you: https://launchstudio.eu/en/blog/legaltech-prototypes-confidentiality-before-your-first-firm
+Does "delete" in your product actually delete anything?
+
+https://launchstudio.eu/en/blog/legaltech-prototypes-confidentiality-before-your-first-firm
 
 #LegalTech #DataSecurity #StartupFounders #GDPR #LaunchStudio #Manifera

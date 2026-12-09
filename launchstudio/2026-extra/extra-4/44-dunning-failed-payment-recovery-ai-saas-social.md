@@ -1,19 +1,28 @@
-🚨 Esther found active clinic accounts quietly showing up as "free tier" in her database - with zero cancellation events anywhere in her records. Turns out PlanPro had been silently downgrading customers for months, and nobody, including her, ever noticed. 💸
+CASE FILE: Revenue disappearing without a single cancellation
 
-🧠 A failed card charge isn't the same as a lost customer - but AI-generated billing logic treats it exactly the same way.
+SUBJECT: PlanPro, appointment scheduling SaaS for small clinics, built with Lovable by Esther van Loon, a founder in Katwijk. Subscription billing worked cleanly for every customer whose card kept working.
 
-❌ Every failed renewal - expired card, insufficient funds, a bank flagging an unfamiliar charge - triggered an immediate downgrade to free tier
-❌ No retry attempt, no customer email, no signal to clinic staff until they hit a paywall on a feature they'd been paying for
-❌ Roughly 9% of monthly recurring revenue was disappearing this way, every month, with zero attempt made to recover it
+DISCOVERY: A routine revenue review months after launch. Active clinic accounts were quietly showing as "free tier" in the database, with no cancellation event anywhere.
 
-✅ Retry failed charges on a schedule - days 1, 3, 5, and 7 - mirroring what Stripe's own Smart Retries logic does
-✅ Send an immediate email at first failure with a self-service card-update link
-✅ Keep the account fully active through a grace period, only downgrading after retries are exhausted
+EVIDENCE:
+- Every failed renewal (expired cards, insufficient funds, banks flagging an unfamiliar recurring charge) triggered an immediate downgrade to free tier.
+- No retry.
+- No customer email.
+- Clinic staff only noticed when a paid feature turned out to be gated.
+- Esther estimated roughly 9% of monthly recurring revenue disappearing this way every month, with no attempt to recover it.
 
-At **LaunchStudio**, dunning logic is one of the most common gaps we find auditing AI-built subscription products - invisible in a demo, expensive in production. Backed by Manifera's 160+ delivered enterprise projects. 🛡️
+REMEDY (LaunchStudio, dunning retry logic, customer notification emails and grace-period account handling, 5 business days, €950):
+- Automatic retries over a seven-day window via PlanPro's Stripe webhook handling.
+- An immediate email with a self-service card update link.
+- Accounts fully active during the grace period.
+- Downgrade only after retries are exhausted, giving customers four separate chances to fix a card issue they usually didn't know about.
 
-Her result: PlanPro recovered a substantial share of previously-lost renewals within the first month of the new dunning flow going live. 🚀
+VERDICT: A substantial share of previously lost renewals recovered in the first month.
 
-👉 Never calculated how much of your churn is silent card failure? See what a billing resilience review covers: https://launchstudio.eu/en/blog/dunning-failed-payment-recovery-ai-saas
+STATEMENT: "I genuinely thought those customers had just quietly churned. Finding out it was a billing bug, not a business problem, was the most expensive relief I've ever felt." - Esther van Loon
+
+Are your "churned" customers really gone, or did a card just fail?
+
+https://launchstudio.eu/en/blog/dunning-failed-payment-recovery-ai-saas
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSBilling #ChurnPrevention

@@ -1,21 +1,27 @@
-🚨 Casper's team had scoped a multi-week WebSocket rewrite and an Ably subscription for Fleetnest's "live" van dashboard. Nobody had asked what "live" needed to mean in seconds. 😳
+A letter to the founder who just scoped a WebSocket rewrite
 
-"We need real-time" sounds like one decision - it's actually three different problems wearing the same UI: 🧠
+Dear founder,
 
-❌ Dispatchers genuinely didn't need sub-second updates - a status change mattering within seconds got treated like a chat app
-❌ Nothing about the feature required data flowing back from the dashboard to the vans, ruling out the case WebSockets solve
-❌ WebSockets on serverless hosting don't hold connections the way a traditional server does - a gap that only surfaces live
-❌ Building a usage dashboard on WebSockets adds persistent-connection infrastructure for what a 10-second poll would match
+Before you build "live", ask how many seconds live really needs to be.
 
-✅ Write down the actual acceptable delay and whether data needs to flow both ways before picking a mechanism
-✅ Use Server-Sent Events for one-directional push - built into every browser, no new infrastructure, no new vendor
-✅ Reserve WebSockets for genuine bidirectional, sub-second cases like live cursors or chat
-✅ Confirm you've actually ruled out SSE before signing up for a managed real-time service
+Casper Vermeer runs Fleetnest, a SaaS tracking delivery van locations and statuses for small logistics companies, originally built with Bolt and now past its first fifty paying customers. His team had scoped a WebSocket rewrite of the "live van status" view, assuming live meant WebSockets by default. The rough estimate: several weeks of work, plus an ongoing Ably subscription.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we size your real-time requirement against real numbers before an architecture decision gets made by whichever library got imported. ⚡
+A closer look at the requirement changed everything:
+- dispatchers glancing at the dashboard didn't need sub-second updates,
+- a van going from "in transit" to "arrived" mattered within several seconds, not milliseconds,
+- nothing needed to flow from the dashboard back to the vans, which ruled out the bidirectional requirement that would justify WebSockets.
 
-His result: the feature shipped in under a week instead of the several weeks scoped for a WebSocket rewrite, with no new monthly infrastructure cost, and dispatchers say the dashboard feels instant. 🚀
+So the team implemented SSE instead: one persistent connection per dashboard session, updates pushed the moment a van's status changed server-side, running on the same server already handling the rest of the API. No new hosting infrastructure, no third-party real-time vendor.
 
-👉 Find out if your "real-time" feature actually needs WebSockets: https://launchstudio.eu/en/blog/real-time-features-do-you-actually-need-websockets
+It shipped in under a week instead of several, with no new monthly infrastructure cost. Dispatchers say the dashboard "feels instant", using a mechanism an order of magnitude simpler than planned. Launch & Grow engagement, real-time architecture review and SSE implementation: delivered in 6 business days.
+
+"We'd already budgeted for Ably before anyone asked what 'live' actually needed to mean in seconds. Turns out the answer was 'a few,' and that changes everything about what you build." - Casper Vermeer
+
+Ask the question first,
+The LaunchStudio team
+
+P.S. Does your "real-time" feature actually need data flowing both ways?
+
+https://launchstudio.eu/en/blog/real-time-features-do-you-actually-need-websockets
 
 #IndieHacker #SaaS #ProductionReady #ScaleUp #LaunchStudio #Manifera

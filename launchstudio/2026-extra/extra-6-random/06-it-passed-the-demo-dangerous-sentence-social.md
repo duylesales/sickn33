@@ -1,20 +1,20 @@
-🎟️ Bram Sanders built "TicketSnel," an event ticketing platform, using v0 - and tested it solo, dozens of times, every flow from browsing to checkout. It never once failed. He demoed it to friends, advisors, and early supporters with total confidence. 😳
+The last ticket, sold twice (dramatized, real facts)
 
-Then it failed the one time it actually mattered. 🧠
+BRAM: I tested TicketSnel's checkout dozens of times. Browse, select, pay. It never failed once. I demoed it to friends, advisors, early supporters.
+ENGINEER: Who was buying in those tests?
+BRAM: Me. One purchase at a time.
+ENGINEER: And what happened on event day?
+BRAM: The last ticket to a popular event. Two people bought it within the same second. Both checkouts completed. Both got confirmations.
+ENGINEER: Because nothing in the backend checked, at the moment of purchase, whether a simultaneous request had already claimed it.
+BRAM: So the bug only exists when two things happen at once.
+ENGINEER: Which a one-person demo can never show you. We'll add transaction locking around the purchase flow, so simultaneous requests for the same ticket are handled one after the other, and load tests that simulate concurrent purchases before the next live event.
 
-❌ The last ticket to a popular event got purchased by two different people within the same second
-❌ Both checkout flows completed successfully - both customers got a confirmation email
-❌ Nothing in the backend checked, at the moment of purchase, whether the ticket had already been claimed
-❌ A solo demo, one purchase at a time, could never have surfaced a bug that only exists when two things happen at once
+Bram Sanders, a founder in Almere, built TicketSnel with v0 and a custom backend: an event ticketing platform. LaunchStudio's concurrency fix and load testing implementation took 6 business days and cost €1,300. TicketSnel now handles simultaneous purchase attempts correctly, verified under simulated load matching real event-day traffic.
 
-✅ Implement proper transaction locking around the purchase flow
-✅ Handle simultaneous requests for the same item sequentially instead of letting both succeed
-✅ Add load testing that simulates concurrent purchases to catch this class of bug before it reaches a live event
+"I demoed that checkout flow probably fifty times. It never once occurred to me that the bug only shows up when two people click 'buy' in the same second." - Bram Sanders
 
-At **LaunchStudio**, Manifera's 120+ engineers - including a Ho Chi Minh City team specializing in stress-testing AI-generated backends - run the concurrency and load testing a solo demo structurally can't cover. 🛡️
+Has your checkout ever been tested with two buyers at the same second?
 
-His result: TicketSnel now handles simultaneous purchase attempts correctly, verified under simulated concurrent load matching real event-day traffic. 🚀
-
-👉 Only ever tested your app yourself? Talk to an engineer about what a real pre-launch test actually covers: https://launchstudio.eu/en/blog/it-passed-the-demo-dangerous-sentence
+https://launchstudio.eu/en/blog/it-passed-the-demo-dangerous-sentence
 
 #AINativeFounder #LaunchStudio #Manifera #RaceConditions #ProductionReady

@@ -1,21 +1,26 @@
-🚨 Niels's Vercel and Supabase bill crept past €600 a month, alongside repeated "too many connections" errors. His plan: a solo weekend migration to Hetzner to fix both at once. 😬
+A letter to the founder planning a weekend migration
 
-A rising bill is a lagging signal, not proof you've outgrown your platform: 💰
+Dear founder,
 
-❌ Managed platforms are priced for real engineering you'd otherwise do yourself
-❌ Connection limit errors get mistaken for proof the platform is the problem
-❌ A full database export-and-import loses any writes made during the copy
-❌ Decommissioning the old environment right after cutover removes your fallback when you need it
+Before you move platforms, check that the platform is the problem.
 
-✅ Check for real structural ceilings - connection limits, timeouts, cold starts - not just cost
-✅ A cheaper tier or a config change often solves what feels like an architecture problem
-✅ Replicate the database live rather than a one-time export before any traffic cutover
-✅ Keep the old environment running 48–72 hours after cutover as a genuine fallback
+Niels Kuiper runs Statushub, a status-page tool for small SaaS teams, on Vercel and Supabase. Past 400 accounts, he hit repeated "too many connections" errors, and his monthly bill had crept past €600. His plan: a solo weekend migration to a self-managed VPS on Hetzner, cutting costs and fixing the connection issue in one go.
 
-At **LaunchStudio**, backed by Manifera's enterprise-grade migration discipline, we run zero-downtime moves most solo founders only ever attempt once. 🧱
+A friend suggested a second opinion first. A conversation with a LaunchStudio engineer reframed the problem:
+- the connection errors were a connection-pooling gap, not proof he'd outgrown the platform, solvable with PgBouncer in front of the existing Supabase database in under a day,
+- the cost growth was driven largely by an inefficient, unindexed query running on every dashboard load, unrelated to the hosting platform at all.
 
-His result: connection pooling and one fixed query cut Niels's bill to roughly €180 and eliminated the errors entirely - no migration, no downtime risk, no lost weekend. 🚀
+Niels added connection pooling and fixed the query. His monthly bill dropped to roughly €180, and the connection errors disappeared entirely.
 
-👉 Send us your prototype link for free feedback on your hosting bill: https://launchstudio.eu/en/blog/outgrowing-managed-hosting-when-and-how-to-move
+No migration. No downtime risk. No lost weekend spent on a move that wouldn't have solved the problem.
+
+"I was about to spend a weekend migrating off a platform that wasn't actually the problem. The real fix took an afternoon once someone looked at what was actually happening." - Niels Kuiper
+
+Look before you move,
+The LaunchStudio team
+
+P.S. Which query runs on every dashboard load in your app, and is it indexed?
+
+https://launchstudio.eu/en/blog/outgrowing-managed-hosting-when-and-how-to-move
 
 #IndieHacker #SaaS #DevOps #Hosting #LaunchStudio #Manifera

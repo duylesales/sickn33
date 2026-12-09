@@ -1,31 +1,40 @@
-GROUP A: companies that uploaded their own materials price list in the first session.
-GROUP B: companies that didn't.
+🎬 "The Nine Events" (dramatized, built on real facts)
 
-Group A converted to paid at about four times the rate of Group B. 📈
+SCENE 1. Bram Willems looks at his analytics.
 
-That one insight took Offertemaker's trial-to-paid conversion from around 9% to 17%. But first, Bram Willems had to be able to see it.
+BRAM: Offertemaker gets steady sign-ups from LinkedIn. Installers and contractors make quotes with materials, labour and photos, and clients approve them digitally. But most trials never pay. Why?
+DASHBOARD: Here are thousands of events named after CSS classes.
+BRAM: Which companies are converting?
+DASHBOARD: I only know users.
 
-Bram built Offertemaker with Lovable and Supabase: installers and contractors create professional quotes with materials, labour and photos, then send them for digital approval. Sign-ups grew through LinkedIn, but most trial users never paid, and website page views couldn't tell him why.
+SCENE 2. A closer look at the setup Lovable added on request.
 
-Lovable had added PostHog with autocapture when he asked. The result:
-• Thousands of events named after CSS classes
-• No way to look at companies instead of individual users
-• Session replays showing clients' names, addresses and prices unmasked
-• No payment events, because payments happened in a Mollie webhook
-• The US cloud with cookie persistence, and no consent banner
+LAUNCHSTUDIO: Autocapture is on. Session replays show clients' names, addresses and prices unmasked. Payment events are missing, because they happen in a Mollie webhook. It's PostHog's US cloud with cookie persistence, and no consent banner.
+BRAM: So I have data, but no answers.
 
-What LaunchStudio set up (6 business days, €1,950):
-→ An event plan of nine events, with one activation definition: "first quote sent to a client"
-→ Autocapture off, explicit events in the frontend
-→ Payment and subscription events sent from the Mollie webhook handler
-→ Users identified by internal ID and grouped by company
-→ PostHog EU cloud with memory persistence
-→ Replays masking all inputs and skipping quote detail pages, plus inputs for the privacy policy
+SCENE 3. The whiteboard.
 
-Within a month, the Group A vs Group B pattern was obvious. Bram rebuilt onboarding around a price list import, and conversion nearly doubled over the next quarter.
+LAUNCHSTUDIO: Nine events. One activation definition: first quote sent to a client.
 
-"I had analytics, but I didn't have answers. Once we tracked the right nine things, the answer was obvious within weeks." - Bram Willems
+MONTAGE (6 business days, €1,950):
+• Autocapture off, explicit frontend events on
+• Payment and subscription events sent from the Mollie webhook handler
+• Users identified by internal ID and grouped by company
+• PostHog's EU cloud with memory persistence
+• Replays masking all inputs and skipping quote detail pages
+• Privacy policy inputs updated
 
-What does your Group A do differently? https://launchstudio.eu/en/blog/posthog-product-analytics-for-ai-built-saas
+SCENE 4. One month later.
+
+DASHBOARD: Companies that uploaded their own materials price list in the first session convert to paid at about four times the rate.
+BRAM: Then onboarding starts with a price list import.
+
+EPILOGUE: Trial-to-paid conversion rose from around 9% to 17% over the next quarter.
+
+BRAM: "I had analytics, but I didn't have answers. Once we tracked the right nine things, the answer was obvious within weeks."
+
+What's your activation event?
+
+https://launchstudio.eu/en/blog/posthog-product-analytics-for-ai-built-saas
 
 #PostHog #ProductAnalytics #SaaS #Growth #AIFounder #LaunchStudio #Manifera

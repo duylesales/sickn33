@@ -1,21 +1,21 @@
-🚨 Bram spent two weekends on YouTube "cloud architecture" tutorials before his first engineering call - then his engineer spent ten minutes on four words instead. 😅
+Bram Kuiper spent two weekends on cloud architecture tutorials before his first engineering call. He arrived more anxious than informed.
 
-Founders often think fluency means learning everything technical. It actually means learning twelve words. 🧠
+Bram's product, Fysioplan, is a booking tool for small physiotherapy practices. It needed a database migration to support multiple locations per practice. Nobody had explained to him what "migration" meant.
 
-❌ A 40-page tech glossary nobody finishes, written for engineers, not founders
-❌ Not knowing "rollback" meant asking "can you fix it fast" instead of "can we roll back while you fix it properly"
-❌ Treating a database migration with the same one-line approval as a button colour
-❌ Believing more jargon is what stops you from being overcharged - pricing transparency comes from a fixed scope, not vocabulary
+His LaunchStudio engineer spent the first ten minutes of the call not on the migration, but on four words. Environment. Staging. Migration. Rollback.
 
-✅ Learn just twelve words: environment, staging, deployment, rollback, migration, webhook, API key, repo, DNS, uptime, backup, bug vs. incident
-✅ Ask "is this going through staging first?" before every significant change
-✅ Skip frameworks, database internals, DevOps mechanics and testing taxonomy entirely - guilt-free
-✅ Run the twenty-minute test: lose the thread at "webhook" and that's real vocabulary; lose it at "sharded the writes" and it was never yours to know
+Once Bram understood the sentence "we'll run this on staging first, and we have a rollback plan if the migration causes issues in production", most of the anxiety dissolved. He wasn't being asked to evaluate the technical approach. Just to understand that a safety net existed, and to ask whether it had actually been tested.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we translate every update into the twelve words that actually matter, not the hundred that don't. 📚
+He never touched a line of code. He never learned which database engine Fysioplan ran on.
 
-His result: Bram's post-launch update calls dropped from thirty minutes of clarifying questions to under ten, and the multi-location migration shipped without incident. 🚀
+But from then on, before every significant change, he asked one question: "is this going through staging first?" A habit built entirely on one recognised word.
 
-👉 Get the only glossary you actually need: https://launchstudio.eu/en/blog/the-technical-vocabulary-worth-learning-and-what-to-skip
+The multi-location migration shipped without incident. His post-launch update calls dropped from thirty minutes of clarifying questions to under ten, because he now recognised the vocabulary. Launch & Grow Package, including the migration: live in 12 business days, €2,900.
+
+"I stopped trying to understand the how and started just tracking four or five words. It turns out that's what I actually needed the whole time." - Bram Kuiper
+
+Which four or five technical words would make your next engineering call easier?
+
+https://launchstudio.eu/en/blog/the-technical-vocabulary-worth-learning-and-what-to-skip
 
 #NonTechnicalFounder #SaaS #ProductDevelopment #FounderLife #LaunchStudio #Manifera

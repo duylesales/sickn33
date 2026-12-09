@@ -1,21 +1,27 @@
-🚨 Bram waited eight months for "more users" before touching security - and by the time he asked, 340 real patients' treatment notes sat exposed across six physiotherapy practices. 😳
+"I'll deal with the technical stuff once I have more users." Eight months of waiting, stage by stage.
 
-"I'll wait until I have more users" sounds sensible until "users" quietly becomes "people whose data is already at risk." Here's how to tell the difference: 🧠
+STAGE 1: The tool
+Bram Willemsen, a former clinic operations manager in Utrecht, built a booking and patient-notes tool for small physiotherapy practices using Lovable.
 
-❌ Row-level security on his patient-notes table was never enabled - any of six practice accounts could read every other's patient records
-❌ "I'll deal with the technical stuff later" kept sliding from smart sequencing into pure avoidance for eight straight months
-❌ The same flaw costs more to fix on a live database than an empty one - migration, backfill, and a maintenance window all become necessary
-❌ At 1,000+ users the identical gap turns into incident response with possible GDPR disclosure, not a hardening task
+STAGE 2: The plan
+Fix the technical stuff once more than a handful of practices signed up. Reasonable, at first.
 
-✅ Ask one question: does your product already hold one real person's data another user could see if a check failed?
-✅ Write down a concrete trigger - a signup count, a data type - instead of an open-ended "later"
-✅ Fix access control while the database is still small; it's close to a configuration change, not a migration project
-✅ Schedule the fix for a low-traffic window and backfill ownership fields before flipping the policy live
+STAGE 3: Eight months later
+Still only six practices. But the tool worked well enough that they used it for real, entering patient names, appointment histories and treatment notes for roughly 340 patients.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders tell sequencing from avoidance before the bill compounds. 🔐
+STAGE 4: The discovery
+During an unrelated feature request, an engineer surfaced the real state of things: row-level security on the patient notes table had never been enabled. Any of the six practice accounts could read every other practice's patient records just by changing an ID in the request. Nobody had exploited it. But it had been open the whole time, while the number of real, identifiable people at risk grew from zero to 340.
 
-Her result: the fix closed in 9 business days, toward the upper end of the €800–€3,500 Launch Ready range because of the live-data migration work - Bram now reviews access control before onboarding any new practice. 🚀
+STAGE 5: The fix
+Proper row-level policies scoped to each practice, a migration to backfill an ownership field missing from the original schema, and a maintenance window on a Tuesday evening when usage was lowest. The migration and downtime planning was work that simply wouldn't have existed against an empty database.
 
-👉 Find out what waiting is actually costing you: https://launchstudio.eu/en/blog/ill-wait-until-i-have-more-users-what-that-costs
+STAGE 6: The result
+Closed in 9 business days on the Launch Ready package, toward the upper end of its range because of the live-data migration. Bram now reviews access control before onboarding any new practice cohort, not after.
+
+"I thought I was being sensible by not spending money before I had real users. I just hadn't noticed I already had real users - I'd redefined the word to mean 'enough users that it's convenient to admit it.'" - Bram Willemsen
+
+How many real people's data are you holding while you wait for "more users"?
+
+https://launchstudio.eu/en/blog/ill-wait-until-i-have-more-users-what-that-costs
 
 #IndieHacker #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

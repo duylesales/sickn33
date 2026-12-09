@@ -1,20 +1,21 @@
-🚨 Roos Dijkman didn't find out her maintenance app had a hole in it from a bug report. She found out from a tenant who'd waited three weeks for a leaking tap to get fixed - and finally called her directly, furious, after PandBeheer told them the request was "submitted." 😳
+A leaking tap, three weeks of silence (dramatized, real facts)
 
-A silently unrouted request is worse than a crash, because it looks successful. The tenant sees a confirmation. The dashboard shows the request exists. Nobody has any signal it's stuck. 🧠
+TENANT: Roos, I submitted a maintenance request for a leaking tap three weeks ago. It says "submitted". Nobody has contacted me.
+ROOS: I'm so sorry. Let me look.
+ENGINEER: The request saved correctly. It's sitting right there in the database.
+ROOS: Then why did nothing happen?
+ENGINEER: Requests route automatically to the contractor assigned to that property. This property lost its contractor after the falling-out.
+ROOS: I was going to assign a replacement soon.
+ENGINEER: So the request went nowhere. No notification to the contractor, to you, or anyone else. And the tenant just saw "submitted".
+ROOS: The app never lied to me. It just never told me the truth.
+ENGINEER: Then two changes. A fallback rule: requests for a property without a contractor go straight to your inbox and dashboard as a flagged priority, labelled "unassigned - needs contractor". And a daily digest of any request untouched for more than 48 hours, whatever its routing status.
 
-❌ Lovable built the obvious flow - tenant submits, request routes to the assigned contractor - which only works if every property actually has one
-❌ Roos's property had recently lost its contractor after a falling-out, with a replacement planned "soon"
-❌ When a request came in for that property, it saved to the database correctly - but with nobody to route the notification to, nothing fired
-❌ No alert to the landlord, no escalation - just a fully valid record sitting invisible for three weeks
+Roos Dijkman, a founder in Arnhem, built PandBeheer with Lovable: a maintenance request tool for small landlords where tenants submit photos and descriptions of issues. Fallback routing rule, priority flagging and stale-request digest by LaunchStudio: 4 business days, €680. In the following month Roos caught two more unassigned-property requests before they became complaints, and both were resolved within a day.
 
-✅ Add a fallback routing rule: any request for a property without an assigned contractor routes directly to the landlord's inbox and dashboard as a flagged priority item
-✅ Replace the generic "submitted" status with a visible "unassigned - needs contractor" state
-✅ Add a daily digest that surfaces any request untouched for more than 48 hours, regardless of routing status
+"The app never lied to me exactly - it just never told me the truth either. The request was sitting right there in the database the whole time." - Roos Dijkman
 
-At **LaunchStudio**, this is precisely the kind of gap we look for before an app goes live with real tenants - not "does the happy path work," but what happens to every record that falls outside it. Backed by 160+ delivered projects. 🛡️
+Where does a request go in your app when nobody is assigned to receive it?
 
-Her result: Roos caught two more unassigned-property requests the following month before they became complaints, both resolved within a day. 🚀
-
-👉 Managing real tenants on an AI-built tool? See what a routing and notification audit involves: https://launchstudio.eu/en/blog/property-management-ai-tool-maintenance-request-routing
+https://launchstudio.eu/en/blog/property-management-ai-tool-maintenance-request-routing
 
 #AINativeFounder #LaunchStudio #Manifera #PropTech #AILandlordTools

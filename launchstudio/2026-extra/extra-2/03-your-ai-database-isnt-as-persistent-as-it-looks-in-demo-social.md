@@ -1,21 +1,26 @@
-🚨 His email costs spiked overnight. Tens of thousands of password reset emails triggered against a single account within hours - not a targeted attack, just a bot scanning for exactly this kind of unprotected endpoint. 📧
+CASE FILE: The password reset that never slept
 
-"Working" during your own careful testing and "working" under real, unpredictable traffic are two very different claims. 🧠
+SUBJECT: OnboardIQ, an AI-assisted employee onboarding platform built by Bram Willemsen, a former HR coordinator in Eindhoven, with Cursor. Launched to a handful of small businesses managing new-hire paperwork.
 
-❌ Rate limiting has zero visible effect during normal use - nothing about one legitimate request looks different with or without it
-❌ It only matters the moment someone sends that same request hundreds of times in a short window - which a demo never does
-❌ A missing rate limit doesn't announce itself with an error - it shows up as an unexplained hosting bill spike or a flood of junk records
-❌ Most AI coding assistants have no particular reason to add this unless specifically asked
+INCIDENT: A month in, Bram's email-sending costs spiked overnight.
 
-✅ Add rate limiting on sensitive endpoints - password resets, login attempts, anything scriptable at volume
-✅ Input validation rejecting malformed data before it reaches a query, plus monitoring that flags unusual patterns
-✅ Safeguards against concurrent write conflicts so near-simultaneous updates don't silently overwrite each other
-✅ A targeted, additive change - it doesn't touch your product's core logic or frontend
+EVIDENCE:
+- Logs showed tens of thousands of password reset emails triggered against a single account within hours.
+- Not a targeted attack: an automated bot scanning for exactly this kind of unprotected endpoint.
+- LaunchStudio's review confirmed the password reset endpoint had no rate limiting whatsoever.
 
-At **LaunchStudio**, this kind of database and endpoint hardening is standard in our production-readiness review. Backed by Manifera's 11+ years with PostgreSQL, Supabase, and Firebase-backed systems. 🛡️
+REMEDY (LaunchStudio, endpoint hardening and rate limiting, 4 business days, €1,150):
+- Rate limiting on the password reset endpoint.
+- Rate limiting on every other sensitive, unauthenticated route.
+- Basic abuse-pattern monitoring.
+- OnboardIQ's onboarding logic untouched.
 
-His result: rate limiting and abuse-pattern monitoring added across every sensitive route, without touching onboarding logic. 🚀
+VERDICT: Gap closed.
 
-👉 Calculate what your project costs: https://launchstudio.eu/en/blog/your-ai-database-isnt-as-persistent-as-it-looks-in-demo
+STATEMENT: "I didn't even know 'rate limiting' was a thing I needed until it cost me money overnight." - Bram Willemsen
+
+Which of your public endpoints could a bot hit ten thousand times tonight?
+
+https://launchstudio.eu/en/blog/your-ai-database-isnt-as-persistent-as-it-looks-in-demo
 
 #AINativeFounder #LaunchStudio #Manifera #AISecure #ProductionReady

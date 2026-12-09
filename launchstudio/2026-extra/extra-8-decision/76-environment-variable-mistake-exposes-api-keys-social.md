@@ -1,21 +1,26 @@
-🚨 "By the way, I can see your OpenAI key in the page source." A beta tester said it in passing. Three weeks of exposure had already cost $340 in unauthorized charges he didn't know about. 😳
+Built with Vite and calling a paid API? Tick what's true:
 
-Press F12. Search "sk_" or "key" across your loaded files. If you find a live credential, so can everyone else who's ever visited your site. 🧠
+☐ Your API key is in a variable starting with VITE_
+☐ You think VITE_ just means "this is a Vite project"
+☐ The frontend calls the AI provider directly
+☐ Other secrets (email API key, database password, webhook secret) use the same prefix
+☐ Nobody has checked the compiled JavaScript bundle for credentials
 
-❌ `NEXT_PUBLIC_` and `VITE_` prefixes bundle whatever they're attached to straight into the browser - visible to anyone
-❌ AI tools see a credential used in a frontend component and decide it needs to be public - technically consistent, catastrophically wrong
-❌ Stripe secret keys, OpenAI keys, database connection strings, email API keys all turn up exposed in AI-generated frontend bundles
-❌ Automated bots scan public repos and deployed apps continuously - a leaked key can be exploited within minutes to hours
+How many did you tick? Kasper van Dijk ticked all five, until a beta tester mentioned, in passing: "By the way, I can see your OpenAI key in the page source."
 
-✅ Sensitive API calls moved server-side, behind a Supabase Edge Function the frontend calls instead
-✅ The OpenAI key held only in server-only environment variables - never bundled, never visible
-✅ Full audit catching three more exposed credentials: a SendGrid key, a database admin password, a webhook signing secret
-✅ Fixed in 3 business days for less than the cost of the unauthorized charges themselves
+Kasper, an indie hacker in Leiden, built KenMerk with Cursor: a brand analysis tool using OpenAI's API to analyse website copy and generate positioning reports. His VITE_OPENAI_API_KEY was embedded in the compiled bundle, readable by any visitor. In the three weeks it was exposed, someone, or a bot, ran up $340 in unauthorised OpenAI charges. Kasper rotated the key immediately, but didn't know how to restructure the code so it wouldn't happen again.
 
-At **LaunchStudio**, backed by Manifera engineers who've found exposed keys in the majority of AI-generated codebases they've reviewed, the check takes minutes and the fix is fast. 🔍
+LaunchStudio:
+✔ Moved OpenAI calls behind a Supabase Edge Function that holds the key in server-only environment variables and proxies the request, so the frontend never sees it
+✔ Audited every other environment variable
+✔ Moved three more secrets (SendGrid API key, a database admin password and a webhook signing secret) from client-prefixed to server-only
 
-His result: $340 in OpenAI charges was the total cost of the lesson - zero credentials left exposed after the restructure. 🚀
+Launch Ready Package, environment variable audit and API route restructuring: live in 3 business days, €900. Zero credentials exposed in the frontend bundle.
 
-👉 Send us your repository and we'll tell you which credentials are visible right now: https://launchstudio.eu/en/blog/environment-variable-mistake-exposes-api-keys
+"I didn't know VITE_ meant 'visible to everyone.' I thought it meant 'this is a Vite project.' Three weeks of my API key being public cost me $340 and taught me a lesson I should have learned before deploying." - Kasper van Dijk
+
+What would a visitor find if they searched your page source for "key"?
+
+https://launchstudio.eu/en/blog/environment-variable-mistake-exposes-api-keys
 
 #LaunchStudio #Manifera #APIKeySecurity #VibeCoding #IndieHacker #MVPSecurity #CursorAI

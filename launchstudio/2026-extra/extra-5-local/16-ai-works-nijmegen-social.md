@@ -1,28 +1,27 @@
-🚀 T-minus 3 days to launch.
+ZorgConnect, three days before launch (dramatized, real facts)
 
-ZorgConnect is ready. Daan Peeters built it in Bolt in Nijmegen, close to the health-tech community around Radboudumc: a symptom-logging and appointment-reminder app for patients with chronic conditions. Physiotherapy practices tested it. A patient advisory group tested it. Everyone agreed: it works. The launch date is set.
+BETA TESTER: Daan, I have two chronic conditions. I logged symptoms for both in the same session.
+DAAN: And?
+BETA TESTER: The app merged them into one record. And it's incomplete.
+DAAN: Everyone who tested it said it worked. The physiotherapy practices, the patient advisory group...
+BETA TESTER: Did anyone test it with two conditions?
+DAAN: I only ever tested with one condition per test account.
 
-⏳ 3 DAYS OUT
-A beta tester living with two chronic conditions logs symptoms for both in one session. The app silently merges them into one incomplete record.
+Daan Peeters, based in Nijmegen and connected to the city's health-tech community around Radboudumc, built ZorgConnect with Bolt: symptom logging and appointment reminders for patients with chronic conditions. He had already set a launch date.
 
-Why nobody caught it: every test account had one condition. Real patients often don't.
+DAAN: Can we still launch on time?
+ENGINEER: Let's look. The data model only supports one active condition per user profile. That's why the entries merged.
+DAAN: So it's not a display bug.
+ENGINEER: It's the schema. We'll rebuild it to support multiple concurrent condition records with proper isolation, add validation to catch similar edge cases, and run regression tests.
+DAAN: How long?
+ENGINEER: 6 business days. €1,150.
 
-🔎 THE REVIEW
-LaunchStudio goes through the codebase. Root cause: the data model only allowed one active condition per user profile.
-
-🔧 THE FIX (6 business days, €1,150)
-• Schema rebuilt for multiple concurrent condition records, each properly isolated
-• Validation added to catch similar edge cases
-• Regression testing
-
-✅ LAUNCH DAY
-ZorgConnect launches on schedule.
-
-📈 SINCE THEN
-Accurate data for more than 300 patients managing multiple conditions at once.
+Epilogue: ZorgConnect launched on schedule. Since the fix, it has logged data accurately for more than 300 patients with multiple concurrent conditions.
 
 "Everyone who tested it told me it worked. Nobody tested it the way a real patient managing two conditions actually would. That's the gap LaunchStudio found in three days." - Daan Peeters
 
-"It works" depends on who's testing. Test your app the way your users actually live: https://launchstudio.eu/en/blog/ai-works-nijmegen
+Have you tested your app the way your most complicated real user would use it?
+
+https://launchstudio.eu/en/blog/ai-works-nijmegen
 
 #AINativeFounder #LaunchStudio #Manifera #HealthTech #Nijmegen

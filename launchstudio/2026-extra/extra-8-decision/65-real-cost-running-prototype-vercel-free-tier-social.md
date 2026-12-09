@@ -1,21 +1,38 @@
-🚨 480 students signed up in 72 hours after a WhatsApp share. On day four, the homepage still loaded fine - but every study plan request returned a 504. He spent 8 hours debugging his own code before finding the real cause. 😳
+StudiePlanner and the free tier that ran out of free, in numbers.
 
-Vercel's free tier deploys your Lovable app in 12 seconds. It's also a ticking clock with six invisible limits that all hit right when real users show up. 🧠
+30 beta students
+Bram Scholten, a former teacher in Arnhem, built StudiePlanner with Lovable: a study scheduling tool for Dutch university students, deployed on Vercel's Hobby plan. Fast, reliable, and free to run.
 
-❌ 100 GB-hours of serverless execution - a SaaS app with 200 daily users can burn through it in about two weeks
-❌ 10-second function timeout on Hobby - any slow query or AI call just gets killed mid-execution, no graceful error
-❌ Hitting a limit doesn't crash the site - static pages load fine while logins, forms, and payments silently fail
-❌ Hobby plan terms explicitly prohibit commercial use - running a paying SaaS on it is a ToS violation
+480 users in 72 hours
+After StudiePlanner was shared in a popular student WhatsApp group ahead of exam season.
 
-✅ Migration to a properly configured Vercel Pro account with optimized serverless settings
-✅ Supabase connection pooler cutting function execution time by 40%
-✅ Reduced cold starts through function bundling and proper caching headers
-✅ Total hosting cost landed at €22/month - sustainable for a student-priced SaaS
+Day 4
+The serverless function execution limit was exceeded. The homepage still loaded from the CDN, but generating personalised study schedules via the API returned 504 errors.
 
-At **LaunchStudio**, backed by Manifera engineers who've deployed across Vercel, AWS, DigitalOcean, and Railway, you get the hosting setup your app actually needs. 🔍
+8 hours
+Bram spent debugging what he assumed was a bug in his code. Students assumed the product was broken.
 
-His result: 1,200+ active users during exam season, zero limit-related outages, €22/month total hosting cost. 🚀
+100 GB-hours
+Vercel's limit, reached with 20 days still left in the billing cycle.
 
-👉 Tell us about your app and expected traffic: https://launchstudio.eu/en/blog/real-cost-running-prototype-vercel-free-tier
+3 changes from LaunchStudio
+1. Migration to a properly configured Vercel Pro account.
+2. Optimised serverless settings: fewer cold starts through function bundling, and proper caching headers to cut redundant API calls.
+3. A Supabase connection pooler that reduced function execution time per request by 40%.
+
+3 business days, €900
+Launch Ready Package, deployment migration, serverless optimisation and caching.
+
+€22/month
+Total hosting cost afterwards, well within a student-priced SaaS business model.
+
+1,200+ active users
+Handled during the next exam period, with zero serverless-limit outages.
+
+"I didn't realize 'free' had limits until 480 students couldn't generate their study plans during exam week. The fix wasn't expensive - it was €22/month. The damage of not knowing it was needed was a week of angry DMs." - Bram Scholten
+
+Do you know which free-tier limit your app will hit first?
+
+https://launchstudio.eu/en/blog/real-cost-running-prototype-vercel-free-tier
 
 #LaunchStudio #Manifera #VercelLimits #IndieHacker #VibeCoding #SaaSHosting #StartupTech

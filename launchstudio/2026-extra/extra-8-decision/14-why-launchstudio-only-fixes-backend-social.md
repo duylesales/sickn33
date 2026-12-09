@@ -1,21 +1,25 @@
-😤 A previous agency "improved" 3 of his core screens for "better usability" - without asking. Screens he'd spent months refining based on real feedback from users managing chronic health conditions.
+Freek Aalbers' last agency "improved" three of his screens without asking. This time, he wanted a boundary he could check.
 
-"Why wouldn't you also polish my UI while you're in there?" Founders assume more scope = better deal. It's usually the opposite:
+Freek, a founder in Arnhem, built MealMinder with Lovable: a meal-planning app for people managing chronic dietary conditions. He had spent months refining its core screens based on direct feedback from beta users managing real medical conditions.
 
-❌ Undefined scope quietly expands: "while we're in here" becomes a rebuild
-❌ Outside engineers redesigning screens they have zero user context on
-❌ "We'll improve everything" often means nobody's diagnosed the real problem yet
-❌ Vague quality promises you have no way to actually verify
+Then a freelance agency, mid-engagement, redesigned three of those screens "for better usability". Nobody asked them to. And they had no visibility into the feedback those screens were built on.
 
-✅ A hard boundary: backend only, frontend never touched - agreed upfront
-✅ Backend = auth, data isolation, secrets, payments, error handling, monitoring
-✅ The boundary is checkable: compare the UI screen-for-screen, check git history
-✅ A precisely scoped fix requires MORE diagnostic rigor, not less
+So when Freek needed proper authentication and secure handling of his users' health data before a wider public launch, he set one condition: an engineering partner who would commit, in writing, to touching only the backend.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of engineering experience, this boundary is structural - not a marketing line. 🔒
+He brought MealMinder to LaunchStudio. What was delivered:
+- server-side authentication,
+- Row Level Security for the sensitive health data MealMinder stores,
+- structured logging,
+- and the frontend verified unchanged, screen for screen, against the version his beta users had already validated.
 
-His result: server-side auth and data isolation added, frontend verified unchanged screen for screen against what his beta users already validated. ✅
+Launch Ready Package, authentication and data isolation: live in 11 business days, €2,400.
 
-👉 See exactly where the line is drawn (and why it matters): https://launchstudio.eu/en/blog/why-launchstudio-only-fixes-backend
+The screens that months of real feedback had shaped stayed exactly as his users knew them. The parts users never see got the hardening they needed.
+
+"The last agency 'improved' three screens I'd spent months getting right, without asking. This time I wanted a boundary I could actually check myself, not just a promise." - Freek Aalbers
+
+Does your engineering partner commit in writing to what they won't touch?
+
+https://launchstudio.eu/en/blog/why-launchstudio-only-fixes-backend
 
 #AINativeFounder #ProductionReady #NoFrontendRebuild #LaunchStudio #Manifera #StartupTips

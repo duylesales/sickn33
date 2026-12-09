@@ -1,20 +1,25 @@
-🚨 Thomas Bakker built "InvoicePilot," an invoicing tool for freelance consultants, using Bolt. It ran flawlessly through eleven paying customers over two weeks. Then on day twelve, a Monday morning rush hit several invoices at once - the app started throwing 500 errors, some invoices sent twice, one never sent at all, and a real payment got delayed nearly a week. 😳
+Myths about AI-built backends, from an invoicing tool that broke on a Monday morning.
 
-A prototype tested one action at a time proves nothing about what happens when several hit it together. 🧠
+Thomas Bakker, a founder in Rotterdam, built InvoicePilot in Bolt: invoicing automation for freelance consultants. He onboarded his first eleven paying customers over two weeks.
 
-❌ No rate limiting anywhere on the invoice-generation queue
-❌ No proper error handling for concurrent requests, only sequential single-user testing ever passed
-❌ The failure mode was invisible in every demo he'd run, because no demo produces real simultaneous load
-❌ Customers got duplicate invoices and confused emails from their own clients before Thomas even knew something was wrong
+MYTH: If it works in every test, it works.
+FACT: Locally and in every demo, InvoicePilot performed flawlessly. On day twelve, during a Monday morning rush, several customers generated invoices within the same few minutes. The app started throwing 500 errors and some invoices silently failed to send.
 
-✅ Added request queuing and proper error handling with retry logic
-✅ Load-tested the invoice pipeline against realistic concurrent traffic before redeploying
-✅ Verified the fix against the exact scenario that broke it - a dozen customers generating invoices in the same sixty seconds
+MYTH: A generated backend handles load out of the box.
+FACT: Bolt's backend had no rate limiting and no proper error handling around the invoice-generation queue. It was fine under light, sequential solo testing and buckled the moment several requests arrived close together.
 
-At **LaunchStudio**, we treat "it worked in every test" as a starting point, not a finish line - the same production rigor Manifera has applied across 11+ years of enterprise engineering work. 🛡️
+MYTH: A crash is just a technical hiccup.
+FACT: Three of Thomas's customers got emails from confused clients who had received invoices twice. One invoice never sent at all, delaying a real payment by nearly a week.
 
-Thomas's result: InvoicePilot now holds up under real concurrent traffic, with the exact failure mode that hit him gone. 🚀
+MYTH: It was a one-off glitch.
+FACT: Thomas realised it would keep recurring as he added customers, and brought InvoicePilot to LaunchStudio.
 
-👉 Wondering if your AI-built backend can survive real concurrent users: https://launchstudio.eu/en/blog/best-ai-for-coding-prototypes-that-still-need
+The fix, in 8 business days for €2,100: request queuing, proper error handling with retry logic, and a load test of the invoice pipeline against realistic concurrent traffic, simulating a dozen customers generating invoices within the same sixty-second window, before redeploying.
+
+"It worked every single time I tested it. I didn't realize 'every time I tested it' and 'every time real customers use it at once' were two completely different tests." - Thomas Bakker
+
+Have you ever tested your app with more than one user at the same moment?
+
+https://launchstudio.eu/en/blog/best-ai-for-coding-prototypes-that-still-need
 
 #AINativeFounder #LaunchStudio #Manifera #LoadTesting #BackendEngineering

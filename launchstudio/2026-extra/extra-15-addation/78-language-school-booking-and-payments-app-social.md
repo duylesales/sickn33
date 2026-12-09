@@ -1,38 +1,20 @@
-📚 LES 1: Business vocabulary for a language school app
+How a language school app learned to sell to companies, in four phases.
 
-Anna Kowalska, a Polish-born Dutch teacher in Eindhoven, teaches Dutch to international employees of Brainport technology companies. She built Taalklas with Bolt and Supabase: students choose a course by level, pay online and receive lesson links. For individual students, it worked well. But the school's growth came from companies, and the app didn't speak their language.
+PHASE ONE: Built for individuals
+Anna Kowalska, a Polish-born Dutch teacher in Eindhoven, teaches Dutch to international employees of technology companies in the Brainport region. She built Taalklas with Bolt and Supabase: students pick a course by level, pay online and receive lesson links. For individual students, it worked well.
 
-Today's words:
+PHASE TWO: The growth that didn't fit
+Growth came from companies, and the app couldn't serve them. Employers wanted to enrol groups, receive one invoice with a purchase order number and see attendance. Instead, employees paid by card and claimed expenses, which several companies refused. Group courses were sometimes overbooked because enrolment checked capacity in the browser. Online students in other time zones missed sessions because times had no time zone. And VAT was applied uniformly, though Anna's accountant had advised a different treatment for some course types.
 
-de werkgever (the employer)
-Wanted to enrol groups of employees. Instead, employees paid by card and claimed expenses, which several companies refused.
-➜ Now: company accounts with contact persons, invoice addresses and validated VAT numbers.
+PHASE THREE: The rebuild
+In 14 business days, for €5,600, LaunchStudio added company accounts with contact persons, invoice addresses, VAT number validation and purchase order references, so employers could enrol several employees and receive invoices with payment terms. Capacity and waiting lists moved into the database, with temporary holds during payment. Teachers recorded attendance per session, and employers got monthly attendance reports that students were told about at enrolment. Lesson times were stored with time zones and shown in each student's local time, VAT became configurable per course type as the accountant advised, and the interface and emails came in Dutch and English.
 
-het inkoopnummer (the purchase order number)
-Employers needed it on one invoice with payment terms.
-➜ Now: purchase order references on invoices with payment terms.
-
-vol (full)
-Group courses were sometimes overbooked, because capacity was checked in the browser.
-➜ Now: capacity and waiting lists enforced in the database, with temporary holds during payment.
-
-de aanwezigheid (attendance)
-Employers wanted to see it.
-➜ Now: teachers record attendance per session, and employers get monthly reports, which students are told about when they enrol.
-
-de tijdzone (the time zone)
-Lesson times showed without one, so students in other time zones missed sessions.
-➜ Now: times stored with time zones and shown in each student's local time.
-
-de btw (VAT)
-Applied the same to every course, though Anna's accountant advised a different treatment for some types.
-➜ Now: configurable per course type.
-
-Bonus: the interface and emails now come in Dutch and English.
-
-The work: 14 business days, €5,600. Within two months, three technology companies moved their Dutch training budgets to Taalklas, around 120 employee students. Overbooking and time zone mix-ups stopped.
+PHASE FOUR: Two months later
+Three technology companies moved their Dutch training budgets to Anna's school, bringing around 120 employee students. Overbooking stopped. Missed lessons from time confusion disappeared.
 
 "My students were individuals, but my customers were companies. Once the app could invoice them properly, the school grew faster than I could hire teachers." - Anna Kowalska
+
+Are your users and your paying customers the same people?
 
 https://launchstudio.eu/en/blog/language-school-booking-and-payments-app
 

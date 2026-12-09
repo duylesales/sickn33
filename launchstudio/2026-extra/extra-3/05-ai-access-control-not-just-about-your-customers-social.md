@@ -1,20 +1,22 @@
-🚨 Fenna brought on a part-time contractor to help with customer support at SollicitatieScan during a busy hiring season - sharing the single admin login the team had always used. When the contractor's engagement ended months later, Fenna realized the credential had never been rotated. The former contractor technically still had full access to every applicant's raw screening data. 😳
+Fenna Kloosterman hired a part-time contractor for a busy season. She handed over the only login the team had ever used.
 
-A shared login that feels completely harmless with one founder becomes a real liability the moment any team, however small, exists around it. 🧠
+It made sense at the time. Fenna, a former recruitment consultant in Utrecht, built SollicitatieScan with Lovable: an AI tool that screens and summarises job applications for small recruitment agencies. Originally she was the only person with access, so there was one admin login. During a busy hiring season, a contractor came on to help with customer support, and shared it.
 
-❌ A solo founder's full access isn't a decision - there's simply no internal access question to ask with one person in the building
-❌ Nothing about adding a second team member naturally prompts a founder to revisit access as a formal question
-❌ AI product prompts and outputs often contain far more candid, sensitive detail than a typical database record - raising the stakes of internal access specifically
-❌ A shared credential logs no per-person activity, so there's no way to confirm - or rule out - what a former contractor actually saw
+A few months later, the engagement ended. And Fenna realised the shared login had never been rotated.
 
-✅ Move to individual accounts so access can be granted, revoked, and audited per person, not shared as one all-or-nothing login
-✅ Scope access by role - a support contractor doesn't need the same raw prompt visibility an engineer genuinely does
-✅ Add a basic audit log recording who accessed what and when, so there's a real answer ready if it's ever asked
+The former contractor still technically had full access to every applicant's raw screening data and every customer's account. Had it been used inappropriately? There was no way to confirm it had. There was also no way to rule it out. The shared credential logged no per-person activity at all.
 
-At **LaunchStudio**, internal access control is a standard checkpoint the moment a founding team adds its second or third contributor - mirroring the same access-scoping discipline Manifera applies internally across its own global teams. 🛡️
+LaunchStudio:
+- implemented individual, role-scoped accounts with basic access logging,
+- rotated the old shared credential entirely,
+- gave Fenna a concrete, ongoing process for granting and revoking access as her team grows.
 
-Her result: individual, role-scoped accounts, full credential rotation, and an ongoing process for granting and revoking access - closing a gap that had existed invisibly since her very first hire. 🚀
+A gap that had existed invisibly since her very first hire, closed. Internal access control implementation and credential rotation: 4 business days, €900.
 
-👉 Get your internal access reviewed before your team outgrows the shared login: https://launchstudio.eu/en/blog/ai-access-control-not-just-about-your-customers
+"It never occurred to me that bringing on one part-time contractor for a few months meant that person had exactly the same access I did, to every applicant's data, indefinitely, with no record of what they'd actually looked at." - Fenna Kloosterman
+
+Who still has access to your app that shouldn't?
+
+https://launchstudio.eu/en/blog/ai-access-control-not-just-about-your-customers
 
 #AINativeFounder #LaunchStudio #Manifera #AccessControl #DataSecurity

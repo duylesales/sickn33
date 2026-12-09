@@ -1,21 +1,23 @@
-🚨 She hired a consultant to fix her "workflow bug." Two location leaks later, she found out it was never a workflow problem at all. 😳
+Iris Dekker paid someone to fix her workflows. The leak was two layers underneath them.
 
-"My app isn't ready" can mean two completely different things - and hiring the wrong helper first wastes both time and money: 🧠
+Iris, a former restaurant manager in Maastricht, built MenuMind with v0: a tool that auto-generates weekly menu plans for small restaurants from seasonal ingredients and dietary restrictions.
 
-❌ No-code consultants extend what the builder tool can do
-❌ Hardening fixes what the tool already got wrong underneath
-❌ The two get requested in nearly identical language
-❌ Fixing workflows on top of an insecure foundation just adds more to audit later
+Then beta restaurants reported something alarming. One location could occasionally see another location's supplier pricing data.
 
-✅ Ask "how do I make X work" (consultant) vs. "is this safe" (hardening)
-✅ Data isolation, auth, secrets - different skillset than platform configuration
-✅ Sometimes you need both, but sequence matters
-✅ A short scoping call sorts which one you actually have
+Iris assumed it was a workflow configuration problem, so she hired a no-code consultant to review MenuMind's automation logic. The consultant was skilled at exactly what they'd been hired for. They rebuilt several of MenuMind's Zapier-style integrations and confirmed the visible workflows ran cleanly.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we diagnose which job you actually need before touching anything. 🛡️
+The leak persisted.
 
-Her result: row-level security fixed the real leak - fourteen new locations onboarded with zero repeat incidents. 🚀
+It had never been a workflow problem. It was a missing data-isolation policy at the database layer, a category of issue the consultant had never been asked to look for and wasn't equipped to diagnose.
 
-👉 Describe what's actually not working: https://launchstudio.eu/en/blog/launchstudio-vs-no-code-consultant
+After the second reported incident, Iris brought MenuMind to LaunchStudio. The first review found the cause: MenuMind's database tables had no row-level security applied. Any authenticated restaurant account could query another restaurant's supplier data directly, regardless of what the interface displayed.
+
+LaunchStudio implemented row-level security across MenuMind's full multi-tenant schema, resolving the leak at its source. Launch Ready Package, row-level security and data isolation: live in 10 business days, €2,300. Iris then onboarded fourteen additional restaurant locations without a repeat incident.
+
+"I paid someone to fix my workflows when the real problem was two layers underneath them. I didn't know those were different jobs until I'd already paid for the wrong one." - Iris Dekker
+
+Is the expert you're hiring equipped to look where the problem actually is?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-no-code-consultant
 
 #NoCode #AIBuilders #LaunchStudio #Manifera #ProductionReady #SaaS

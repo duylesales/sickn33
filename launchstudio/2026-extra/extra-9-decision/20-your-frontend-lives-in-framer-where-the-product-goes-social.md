@@ -1,21 +1,23 @@
-🚨 "I'd convinced myself the answer was to throw away the site I loved." Iris spent five weeks forcing her coaching programme into a Framer members area. 😳
+Myths about building your product inside Framer or Webflow.
 
-A page-builder publishes; it doesn't keep secrets - the moment your product needs to, no plugin helps: 🧠
+Iris Hendriks, who runs a nutrition practice in Breda, built Voedingspad: a programme where clients follow a personalised meal plan, log daily entries and message their coach. Her marketing site was a genuinely beautiful Framer build she updated herself most weeks.
 
-❌ Clients needed to see only their own entries; the gating told members apart, nothing finer
-❌ Coaches needed their own clients and nobody else's - no membership feature writes that rule
-❌ She was considering rebuilding the marketing site too, losing a design she loved
-❌ Five weeks went into fighting a feature toward a job it was never built for
+MYTH: The right plugin will make the programme work inside the site.
+FACT: She spent five weeks trying. The blocker was structural. Clients needed to create entries and see only their own. Coaches needed to see all of their own clients and nobody else's. The site's gating could tell a member from a non-member, and nothing finer.
 
-✅ Same content for everyone means a page; depends who's asking means an app
-✅ A subdomain split lets site and product deploy separately, right tool each
-✅ Pull exact fonts, colours and buttons from the site so the join feels invisible
-✅ A shared login cookie stops paying customers being marketed to as strangers
+MYTH: The answer is to rebuild everything on another platform.
+FACT: She was considering exactly that, losing the design she was proud of and her ability to edit it. But the site was fine. It was just the wrong place to put the programme.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build only the application half. 🔗
+MYTH: A separate app will feel like a separate product.
+FACT: The Framer site stayed exactly as it was, at the main domain. The programme became a proper application at app.voedingspad.nl, with fonts, colours and buttons pulled from the Framer project, and a shared session so logged-in clients no longer see the trial banner.
 
-Her result: the programme became a real app with per-client isolation and Mollie subscriptions, while Iris kept editing her site herself. 🚀
+MYTH: The app part is just a members area.
+FACT: LaunchStudio built accounts, per-client data isolation enforced in the database, coach-to-client relationships with their own permission rules, daily logging, and Mollie subscriptions with cancellation handling. Launch & Grow: 12 business days, €3,300.
 
-👉 Book a 15-minute call and describe what a logged-in user should do: https://launchstudio.eu/en/blog/your-frontend-lives-in-framer-where-the-product-goes
+"I'd convinced myself the answer was to throw away the site I loved. Nobody had told me the site was fine and it was just the wrong place to put the programme. Two different jobs, two different tools - which sounds obvious now." - Iris Hendriks
+
+Is your site the right place for your product, or just for your marketing?
+
+https://launchstudio.eu/en/blog/your-frontend-lives-in-framer-where-the-product-goes
 
 #NoCode #AICoding #LaunchStudio #Manifera #ProductionReady #FounderLife

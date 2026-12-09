@@ -1,35 +1,22 @@
-🚨 THE LINEUP: three packages in an AI-built codebase
+The customer's IT department had one request before Inkoopscan went live: a review.
 
-Bart Scholten built Inkoopscan with Claude Code and Supabase: it reads supplier invoices from email, extracts lines and prices, and matches them with purchase orders for small wholesalers. Months of agent sessions left 214 direct and indirect dependencies. Before launch, a customer's IT department asked for a review, and LaunchStudio examined every package added in the last quarter.
+Inkoopscan, built by Bart Scholten with Claude Code and Supabase, reads supplier invoices from email for small wholesalers, extracts lines and prices, and matches them with purchase orders. It worked. After months of agent sessions it also carried 214 direct and indirect dependencies.
 
-Most were well known. Three stepped forward.
+So LaunchStudio examined every package added in the last quarter. Most were well known. Three were not.
 
-SUSPECT #1: "the Dutch invoice parser"
-A name that sounded exactly right. Published only weeks before it was added. One anonymous maintainer. No source repository. An install script that made a network request.
+The first had a name suggesting it parsed Dutch invoice formats. It had been published only weeks before it was added, with a single anonymous maintainer, no source repository and an install script that made a network request.
+The second was abandoned, last updated years earlier, with known vulnerabilities.
+The third duplicated an established library the project already used.
 
-SUSPECT #2: the abandoned one
-Last updated years ago, with known vulnerabilities.
+Worse: the lockfile wasn't committed, so every production build resolved versions freshly, and the CI environment where the agent ran had the production Supabase service role key.
 
-SUSPECT #3: the duplicate
-Did what an established library already in the project did.
+Over 7 business days, for €2,800, the story changed. The suspicious and abandoned packages went. The invoice parsing helper was rewritten with the library already present. 37 unused dependencies were removed. The lockfile was committed and builds became reproducible. Because that install script had run in CI, every secret there was rotated and logs were checked: no unusual access. Dependency files became a protected path needing human review, supply chain scanning ran on pull requests, CI got separate limited credentials, and Claude Code's project instructions listed approved libraries.
 
-ACCOMPLICES
-• No committed lockfile, so every production build resolved versions fresh
-• The production Supabase service role key available in the CI environment where the agent ran
-
-THE VERDICT (LaunchStudio, 7 business days, €2,800)
-✓ Suspicious and abandoned packages removed, and the parsing helper rewritten on the established library
-✓ 37 unused dependencies removed
-✓ Lockfile committed, reproducible builds
-✓ Because suspect #1's install script had run in CI, every secret there rotated, and logs checked for unusual access: none found
-✓ Dependency files made a protected path that needs human review
-✓ Supply chain scanning on pull requests, separate limited credentials for CI
-✓ Approved libraries for common tasks listed in Claude Code's project instructions
-
-SINCE THEN
-Inkoopscan passed the IT review with a documented dependency policy and a software bill of materials. The scanner has flagged two more unfamiliar packages suggested by the agent, both rejected before installation.
+The ending: Inkoopscan passed the IT review with a documented dependency policy and a software bill of materials. In the following months, the scanner flagged two more unfamiliar packages the agent suggested. Both were rejected before installation.
 
 "I trusted every line the agent wrote because the app worked. I never thought about who had written the packages it was quietly installing." - Bart Scholten
+
+Do you know who wrote the packages your agent installed last month?
 
 https://launchstudio.eu/en/blog/hallucinated-packages-slopsquatting-in-ai-generated-code
 

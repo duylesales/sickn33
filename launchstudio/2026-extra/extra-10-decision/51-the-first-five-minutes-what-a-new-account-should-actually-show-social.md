@@ -1,21 +1,30 @@
-🚨 Fleur Vermeulen had 63 trade-fair signups and almost nobody came back - her dashboard was silently showing "NaN" to every single one of them. 😳
+Every new customer saw "NaN". The founder never did. Voorraadje, stage by stage.
 
-Founders assume a "finished" product is empty-tested just because demos always work. Here's why that's dangerous: 🧠
+STAGE 1: The launch
+Fleur Vermeulen launched Voorraadje, a small-batch inventory tool for independent food producers, built in Lovable. A trade fair brought healthy signups: 63 in the first fortnight.
 
-❌ Her three headline cards divided by zero on empty accounts and literally rendered the text "NaN"
-❌ A "recent movements" table showed a permanent loading skeleton because the empty result was never treated as a completed state
-❌ Nobody had opened a genuinely new account since week one - every demo ran on four months of test stock
-❌ To a first-time visitor, "empty" and "broken" look identical, and they won't email to find out which
+STAGE 2: The silence
+Almost nobody came back for a second session.
 
-✅ Build real empty states for every card and table before you ever demo the product
-✅ Ship one primary "Add your first product" action instead of a grid of equally weighted feature cards
-✅ Use a four-step checklist that survives leaving and returning, not a one-time product tour
-✅ Test with a genuinely new email in a private window - never your own seeded account
+STAGE 3: The thirty-second discovery
+The cause was visible within thirty seconds of opening a genuinely new account, something nobody had done since the first week of building.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we test the account nobody ever looks at: the empty one. 👀
+STAGE 4: What new customers saw
+The dashboard's three headline cards averaged across the customer's stock items. With zero items, each divided by zero and showed the literal text NaN. Below them, a "recent movements" table showed a permanent loading skeleton, because an empty result was never treated as a finished state.
 
-Her result: a day's work fixed all three cards, added one primary action and a persistent checklist - second-session return rate went from 11% to 47% over the following month. 🚀
+STAGE 5: What Fleur saw
+Her account held four months of test stock. To her, the dashboard always looked perfect. To 63 new customers, it looked broken on arrival.
 
-👉 See what your new customers actually see: https://launchstudio.eu/en/blog/the-first-five-minutes-what-a-new-account-should-actually-show
+STAGE 6: The fix
+A day's work: proper empty states on all three cards, a single primary "Add your first product" action, and a four-step checklist that survives leaving and returning.
+
+STAGE 7: The result
+Second-session return rate over the next month rose from 11% to 47% on comparable traffic, with no change to the product's actual features. First-run experience review and fix: 2 business days.
+
+"I had shown that dashboard to maybe forty people in demos. Not one of them, including me, had ever seen what it looked like with nothing in it." - Fleur Vermeulen
+
+When did you last sign up for your own product as a brand-new user?
+
+https://launchstudio.eu/en/blog/the-first-five-minutes-what-a-new-account-should-actually-show
 
 #SaaS #Onboarding #ProductLed #IndieHacker #LaunchStudio #Manifera

@@ -1,21 +1,22 @@
-🚨 Lukas was six weeks into a €900,000 seed round when his lead investor asked, almost in passing, whether customer data was isolated at the database level. He didn't know - and that was the answer the investor needed. 😳
+One investor question, two answers. Before and after Lukas Bergström paused his round.
 
-"I'll fix it after I raise" sounds like patience. Often it's just handing your own hardening timeline to a diligence process instead: 🧠
+Lukas built a workflow-automation SaaS in Stockholm to roughly 60 paying customers on a self-assembled stack. Six weeks into conversations for a €900,000 seed round, his lead investor asked, almost in passing: is customer workflow data isolated per account at the database level, or filtered in application code?
 
-❌ Tenant isolation was handled in application-layer filtering, not enforced at the database level - one missed filter from one customer's data appearing in another's dashboard
-❌ API keys for two integrations sat in a committed configuration file instead of a secrets manager
-❌ Deferred work discovered mid-diligence gets fixed under time pressure, with reduced negotiating leverage, exactly when leverage matters most
-❌ A round gated on confidence in the product punishes exactly the founder who postponed building that confidence
+BEFORE ➜ AFTER
 
-✅ Pause the round, if needed, to go find the answer before the investor's advisor finds it for you
-✅ Fix and document the gap - "we found and fixed this in March, here's the writeup" reads entirely differently than silence
-✅ Move tenant isolation into the database layer, not application code that's one missed filter from a leak
-✅ Treat pre-raise hardening as raise preparation, in the same category as a clean cap table or data room
+No confident answer, which was itself the answer the investor needed ➜ A written summary of what was found and corrected
+Bluffing through the rest of diligence ➜ Pausing the round by two weeks to find out first
+Tenant isolation by application-layer filtering, one missed filter away from one customer's data in another's dashboard ➜ Multi-tenancy remediated
+API keys for two third-party integrations in a committed configuration file ➜ Secrets migrated out of the repo
+An open question hanging over the round ➜ The round closed three weeks later than planned, with no diligence-driven valuation adjustment
+A risk the investor might have found ➜ A pause that read, in the investor's words, as exactly the proactive catch they wanted to see from a team they were about to fund
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help scale-up founders answer the diligence question before an investor asks it. 💼
+Launch & Grow package, multi-tenancy remediation and secrets migration: live in 9 business days.
 
-His result: both issues were fixed and documented within 9 business days on the €2,500–€7,500 Launch & Grow package, and Lukas's round closed three weeks later than planned but with no diligence-driven valuation adjustment. 🚀
+"He asked one question I couldn't answer cleanly, and I realized the honest move wasn't to bluff through the rest of diligence - it was to go find out before he did." - Lukas Bergström
 
-👉 Find out what a technical reviewer would flag in your setup: https://launchstudio.eu/en/blog/ill-do-it-after-i-raise-why-thats-backwards
+Could you answer, cleanly, how your customers' data is isolated?
+
+https://launchstudio.eu/en/blog/ill-do-it-after-i-raise-why-thats-backwards
 
 #StartupFunding #ProductionReady #SaaS #FounderLife #LaunchStudio #Manifera

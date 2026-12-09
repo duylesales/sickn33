@@ -1,21 +1,32 @@
-🚨 It's 1:50am, ten days before launch, and Casper has just thought of something genuinely good. Fourteen "genuinely good" ideas later, he had a list instead of a delayed launch. 😅
+A letter to the founder with a new idea every night before launch
 
-Scope creep on a founder-led build almost always comes from the founder, not the client. Here's the filter that stops it: 🧠
+Dear founder,
 
-❌ Believing a day-and-a-half feature is small, when a day-and-a-half in week two of two isn't the same cost as week one
-❌ Chasing an idea because "no" feels like "forgotten," not "deferred"
-❌ Confusing a self-generated 2am idea with one a real paying customer actually asked for
-❌ Nearly treating a payment-retry bug (cancelling subscriptions on the 2nd failed attempt instead of the 4th) as a nice-to-have feature
+Write it down. Then don't build it yet.
 
-✅ Ask four questions in order: does it work without this, who asked for it, what does it cost this specific week, can it wait to week one
-✅ Keep a single "Post-Launch, Not Pre-Launch" list - every deferred idea gets a one-line reason, not a rejection
-✅ Review the list with real usage data in week one, not speculation
-✅ Treat genuine defects, not missing features, as launch blockers that skip the filter entirely
+Casper van Dijk, founder of Omzethelder, a subscription analytics tool for e-commerce brands, kept a running "Post-Launch, Not Pre-Launch" list through his final three weeks before launch. Fourteen ideas went on it:
+- a CSV export option,
+- three dashboard visualisation tweaks,
+- a Slack notification integration,
+- a referral programme,
+- eight smaller items.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our fixed-scope model gives founders a shared reference point for every new idea that shows up mid-build. 🗂️
+One was reclassified mid-list. A fix to failed-payment retries turned out to be a launch blocker, not a feature: testing showed subscriptions silently cancelled on the second failed attempt instead of the intended fourth.
 
-His result: Omzethelder launched on its original date with the payment-retry bug fixed and none of the fourteen deferred ideas included - the two ideas actually built in week one shipped faster because real usage replaced speculation. 🚀
+In his first week live, with three days of real usage data, Casper reviewed the thirteen genuine feature ideas:
+- two were built immediately, because customers were hitting the exact limitation they solved,
+- four were dropped entirely, because nobody used that part of the product enough,
+- seven stayed queued, unforced, for a roadmap session a month later.
 
-👉 Get the four-question filter for your own launch list: https://launchstudio.eu/en/blog/saying-no-to-your-own-feature-ideas-before-launch
+Omzethelder launched on its original date with the retry bug fixed and none of the deferred ideas, and the two built in week one went faster because real data replaced speculation. Launch & Grow Package: €4,900, live on the original date, 16 business days from kickoff.
+
+"Every single one of those fourteen ideas felt necessary the night I thought of it. A week after launch, actual usage told me which two were real and which twelve I'd invented out of anxiety. I would have delayed my own launch by a month chasing all fourteen." - Casper van Dijk
+
+Let real usage decide,
+The LaunchStudio team
+
+P.S. Which item on your pre-launch list is actually a blocker, and which are ideas?
+
+https://launchstudio.eu/en/blog/saying-no-to-your-own-feature-ideas-before-launch
 
 #SaaS #FounderLife #ProductLaunch #StartupTips #LaunchStudio #Manifera

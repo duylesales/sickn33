@@ -1,20 +1,30 @@
-🧩 Merlijn Wormer scaled TeamGrip from a solo Lovable prototype into a company with a five-person engineering team - and kept pushing AI-generated features straight to production the way he always had. 😳
+TeamGrip: one tool, two definitions, in numbers.
 
-The tool didn't change. What it means inside your company does. 🧠
+1 Lovable prototype
+Merlijn Wormer, a founder in Wormer, built TeamGrip as an internal ops tool that grew into a small SaaS product.
 
-❌ In the early days, "AI for software engineering" meant the tool that built everything end to end
-❌ By five engineers, it had quietly become the tool juniors use, reviewed by seniors before shipping
-❌ Nobody had planned, discussed, or written down that shift
-❌ Merlijn pushed a feature live and skipped the review his own team now expected
+5 engineers
+On staff by the time it had scaled into a company.
 
-✅ Recognize the phase your team is actually in by whether output ships reviewed or unreviewed
-✅ Write down the review workflow your engineers are already informally running
-✅ Make it an explicit, shared step that applies to the founder too
+2 meanings of "AI for software engineering"
+Early on: the tool that built TeamGrip end to end. Later, without anyone deciding it: the tool juniors used to clear boilerplate quickly, with seniors reviewing that output before it reached production. Nobody planned, discussed or wrote down that redefinition.
 
-At **LaunchStudio**, our engineers, backed by Manifera's 120+ engineers and 160+ delivered projects, help scaling teams formalize exactly this kind of review layer. 🛡️
+1 skipped review
+Merlijn, still on the original definition, pushed a Lovable-generated feature straight to production the way he always had. Afterwards his lead engineer flagged that the team's now-standard review step had been skipped.
 
-His result: TeamGrip's team now operates on one explicit, shared definition of what their AI tooling is for. 🚀
+0 breakages that time
+But it exposed that the founder and the team he'd built were quietly running two playbooks for the same tool.
 
-👉 Has your team quietly redefined its AI workflow without telling you? See our process: https://launchstudio.eu/en/blog/ai-for-software-engineering-teams-redefining
+1 documented step
+LaunchStudio worked with Merlijn to write down the review workflow his engineers were already informally running, turning an unspoken norm into a documented step in TeamGrip's deployment process, applying to everyone, founder included.
+
+6 business days, €1,400
+Workflow documentation and review process implementation. The team now operates on one explicit, shared definition of what their AI tooling is for.
+
+"The tool didn't change. What it meant inside my own company changed, and I was the last one to notice." - Merlijn Wormer
+
+Does everyone on your team use your AI tools by the same rules, including you?
+
+https://launchstudio.eu/en/blog/ai-for-software-engineering-teams-redefining
 
 #AINativeFounder #LaunchStudio #Manifera #EngineeringTeams #CodeReview

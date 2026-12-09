@@ -1,19 +1,27 @@
-🚨 Charlotte Mertens built "GroeiMetrics," an analytics dashboard for e-commerce sellers, starting in v0 - and had real traction, several hundred paying customers. Then a marketing push drove a traffic spike that took the dashboard offline for most of an afternoon, exactly when new signups were trying to explore it. 😅
+Is your infrastructure ready for the traffic you're working so hard to get? Tick what's true:
 
-A working MVP proves the product. It doesn't prove the hosting can survive people finding out about it. 🧠
+☐ You find out about outages from customer emails.
+☐ Sometimes hours after they started.
+☐ Your app runs on a single, low-tier instance.
+☐ There's no autoscaling.
+☐ Your next marketing push is designed to drive a spike.
 
-❌ No uptime monitoring at all - outages were discovered from customer emails, sometimes hours after they started
-❌ Hosting ran on a single, low-tier instance with no auto-scaling
-❌ A marketing-driven traffic spike knocked the dashboard offline during the exact window it most needed to hold up
+How many did you tick? Charlotte Mertens ticked all five, and it cost her an afternoon at the worst possible time.
 
-✅ Migrated hosting to a properly scaled, monitored setup
-✅ Added automated uptime alerts routed directly to Charlotte's phone
-✅ Configured autoscaling so the next traffic spike gets handled, not turned into an outage
+Charlotte, a founder in Rotterdam, built GroeiMetrics, an analytics dashboard for e-commerce sellers, starting with v0 for the interface and adding backend logic as it grew. Real traction: several hundred paying customers and word-of-mouth growth. Then a marketing push drove a sudden traffic spike, and the dashboard went offline for most of an afternoon, exactly while new signups were trying to explore the product.
 
-At **LaunchStudio**, scaling infrastructure without touching a product's working frontend is exactly our lane - Manifera brings the same enterprise-grade engineering behind projects for Vodafone and TNO down to founder scale, coordinated through the Singapore team. 🛡️
+What LaunchStudio did under Launch & Grow, in 3 weeks for €5,800 plus €49/month managed hosting:
+✔ Hosting migrated to a properly scaled, monitored setup
+✔ Automated uptime alerts routed straight to Charlotte's phone
+✔ Autoscaling, so a spike gets handled instead of becoming an outage
+✔ No change to the dashboard, charts or data connections her customers knew
 
-Charlotte's result: a second, comparable traffic spike a month later was absorbed without her intervening once - the uptime alerts stayed silent. 🚀
+About a month later, a second marketing push drove a comparable spike. Autoscaling handled it without Charlotte intervening, and the uptime alerts stayed silent. For infrastructure work, invisible success is the whole point.
 
-👉 Growing fast and not sure your hosting can take it? Read this before your next push: https://launchstudio.eu/en/blog/best-websites-for-ai-founders-who-need-to-go-live-this-month
+"I'd proven people wanted the product. What I hadn't proven was that my hosting could survive people actually finding out about it. That gap almost cost me the exact traffic spike I'd been working toward." - Charlotte Mertens
+
+What happens to your app on the day your marketing actually works?
+
+https://launchstudio.eu/en/blog/best-websites-for-ai-founders-who-need-to-go-live-this-month
 
 #AINativeFounder #LaunchStudio #Manifera #ScaleUp #SaaSGrowth

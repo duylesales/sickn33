@@ -1,21 +1,28 @@
-🚨 A fourth municipality asked Bram for a security assessment before signing. The review took 9 days and found a customer could see every other municipality's visitor records. 😳
+Myths about being ready for a big customer.
 
-Believing "nothing has broken yet" means it's ready is the trap this article exists to close. Here's what a real review found: 🧠
+Bram Kooij built Wachtrij, a queue-management tool for municipal service desks, in Lovable. It worked. Three municipalities had piloted it. A fourth, considerably larger, asked for a security assessment before signing.
 
-❌ Access rules were enforced only in the interface - any authenticated user could pull another municipality's data by changing an identifier
-❌ Backups covered the database but not the uploaded identity documents
-❌ There was no audit trail at all, which the assessment specifically required
-❌ One unindexed query made the largest pilot's dashboard take 19 seconds to load
+MYTH: If pilots haven't complained, the product is ready.
+FACT: None of the following had produced a complaint, because no pilot had been large or curious enough to find it.
 
-✅ Enforce access control at the database or endpoint level, and test it with two accounts changing identifiers
-✅ Restore a backup once, into a separate environment, including file storage - not just configure one
-✅ Add an append-only audit trail with before-and-after values on money, permissions, and deletion
-✅ Compute reporting boundaries in the customer's timezone, not UTC, and index what you filter and sort by
+MYTH: Access rules in the interface are access rules.
+FACT: They were enforced only in the interface. Any authenticated user could retrieve any municipality's visitor records by changing an identifier.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we take AI-generated prototypes through exactly this checklist before a customer's assessment does. ✅
+MYTH: Daily backups mean everything is backed up.
+FACT: Backups covered the database, but not the uploaded identity documents. And there was no audit trail, which the assessment required.
 
-His result: the assessment passed on the second submission and the contract signed six weeks later, at roughly nine times the value of the three pilots combined - delivered in 9 business days, fixed price agreed upfront. 🚀
+MYTH: Small inaccuracies don't matter.
+FACT: Reporting boundaries were computed in UTC, so daily visitor counts missed everyone between 23:00 and midnight. And one unindexed query made the largest pilot's dashboard take nineteen seconds.
 
-👉 Run your product through the full pre-launch checklist: https://launchstudio.eu/en/blog/the-complete-pre-launch-decision-checklist
+MYTH: Getting ready for enterprise takes months.
+FACT: Nine business days covered database-level access control, backup scope, an append-only audit trail, timezone-correct reporting, indexes and pagination, self-service export and a written data-flow document. Fixed price, agreed in advance.
+
+The assessment passed at the second submission. The contract signed six weeks later, worth roughly nine times the three pilots combined.
+
+"Nothing on that list was something a customer had complained about. Every single item was something that would have ended the contract if the assessment had found it and I had not." - Bram Kooij
+
+What would a security assessment find in your product that no pilot ever has?
+
+https://launchstudio.eu/en/blog/the-complete-pre-launch-decision-checklist
 
 #ProductionReady #SaaS #GovTech #FounderLife #LaunchStudio #Manifera

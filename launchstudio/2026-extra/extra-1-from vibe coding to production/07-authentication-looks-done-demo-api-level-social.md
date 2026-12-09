@@ -1,21 +1,24 @@
-🚨 His login screen worked PERFECTLY. Meanwhile, anyone could see anyone else's full financial data by changing one number in a request. 😱
+An open letter to every founder whose login screen works perfectly
 
-A working login screen and a secured API are two completely different claims. Here's the gap: 🧠
+Dear founder,
 
-❌ Frontend auth controls what's rendered - nothing else
-❌ Anyone with browser dev tools can read your API's network requests
-❌ If the API doesn't verify independently, your login is just a suggestion
-❌ This isn't sophisticated hacking - it's changing an ID in a request
+A working login screen tells you surprisingly little about whether the data underneath is protected.
 
-✅ Test role-based access DIRECTLY against the API, not through the UI
-✅ Confirm expired tokens are actually rejected server-side
-✅ Verify the API checks ownership on EVERY request, not just the first
-✅ A properly secured endpoint returns 403 - not the data
+Milan de Vries, a personal finance enthusiast in Zoetermeer, built BudgetMaatje: an AI tool that analyses uploaded bank statements to generate personalised budgeting insights, with the interface in v0 and backend logic added through Cursor. In every test he ran, each user only ever saw their own data. That's because the frontend always requested data using the logged-in user's own ID.
 
-At **LaunchStudio**, we verify authentication at exactly this level on every Launch Ready engagement - testing against the API directly. Backed by Manifera's cybersecurity-informed practices. 🛡️
+During a LaunchStudio security review, the team tested the API directly. Using one test account's valid session token, they requested another test account's financial data by changing the ID number in the request. The API returned the full financial data, without checking permission.
 
-His result: server-side ownership verification closed the highest-consequence gap of the entire review, before beta launch. 🚀
+That change can't be made through the interface under normal use. But anyone inspecting network requests with the tools built into every browser could make it, given only a guessable or sequential ID. With financial data involved, it was the highest-consequence finding of the whole review, and invisible to any amount of normal-use testing.
 
-👉 Get your API-level access control actually tested: https://launchstudio.eu/en/blog/authentication-looks-done-demo-api-level
+LaunchStudio implemented server-side ownership verification on every data request before the beta launch. 9 business days, €2,400.
+
+Milan's words: "My login screen worked perfectly. I had no idea that meant almost nothing about whether the actual data underneath was protected. Finding out before launch instead of after is the difference between a fix and a disaster." - Milan de Vries
+
+With respect for your users' data,
+The LaunchStudio team
+
+P.S. Have you ever requested another user's data directly from your own API?
+
+https://launchstudio.eu/en/blog/authentication-looks-done-demo-api-level
 
 #AISecure #IDOR #LaunchStudio #Manifera #IndieHacker #AppSecurity

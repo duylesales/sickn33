@@ -15,7 +15,7 @@ target_persona: "Commercial Director / CTO at a manufacturer"
   "description": "A practical guide to developing product configurators and configure-price-quote (CPQ) software for manufacturers and wholesalers: why spreadsheet configurators fail, modelling products and rules, constraint solving, pricing logic, quote generation and approvals, 3D and visual configuration, integration with ERP, CRM and PLM, B2B portals and dealer channels, performance, governance of product knowledge, build versus buy, a worked example and a phased roadmap.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-02",
+  "datePublished": "2027-03-01",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/product-configurator-cpq-development"},
   "about": [{"@type": "Thing", "name": "Configure price quote"}, {"@type": "Thing", "name": "Product configurator"}],

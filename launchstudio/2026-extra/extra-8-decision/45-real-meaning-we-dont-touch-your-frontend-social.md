@@ -1,21 +1,34 @@
-🎨 She'd spent weeks polishing a client's checkout flow. Before subcontracting the security work, she needed to know one thing: would it come back pixel-for-pixel identical, or would she be explaining changes nobody approved? 🤔
+PixelForge Studio and the "we don't touch your frontend" test, in numbers.
 
-For agencies and white-label partners, "we don't touch your frontend" isn't marketing. It's the entire question. 🧠
+1 design and branding agency
+Dominique Verhaeghe runs PixelForge Studio in Ghent. More and more clients arrive with an AI-generated MVP built in Lovable, wanting PixelForge to refine the interface and take it to launch. Backend security hardening sits well outside the agency's core skillset.
 
-❌ Any unexplained visual change means an awkward conversation with YOUR client
-❌ "We won't touch it" as a vague promise is hard to verify or trust
-❌ A subcontractor who "improves" the interface along the way breaks your delivery
-❌ One bad experience makes every future subcontracting decision a risk to re-evaluate
+1 carefully refined checkout flow
+For a subscription-box retailer client, approved after weeks of polishing by PixelForge. The payment infrastructure behind it needed hardening before launch.
 
-✅ Production hardening lives in the API layer, DB policies, secrets, hosting - not components
-✅ None of it requires opening a single frontend file
-✅ A client can approve your design and never know a third party was involved
-✅ Verified once, the boundary compounds trust for every project after it
+1 bad past experience
+A different freelancer, on an unrelated project, returned a "small backend fix" with restyled buttons nobody had asked for. Dominique wasn't willing to repeat that with a client this particular.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering experience, we work precisely at this boundary, project after project. 🛡️
+1 test project
+She brought it to LaunchStudio specifically to test the promise before making it part of her own process.
 
-Her result: checkout flow came back pixel-for-pixel identical - now routed through as standard practice. 🚀
+2 gaps closed
+1. Stripe webhook verification.
+2. Rate limiting on the checkout API.
 
-👉 See how the boundary actually holds: https://launchstudio.eu/en/blog/real-meaning-we-dont-touch-your-frontend
+0 pixels changed
+The interface PixelForge delivered came back pixel-for-pixel identical, because none of the work touched it.
+
+8 business days, €1,750
+Launch Ready Package, payment security hardening, white-label engagement.
+
+Every client project since
+Involving payments or user data now routes its backend hardening through LaunchStudio as a standard part of PixelForge's delivery, without ever needing to explain the arrangement to clients.
+
+"The first project was a test. I needed to know if 'we don't touch your frontend' was a real boundary or just a nice sentence. It turned out to be the reason I could keep doing this without ever having an awkward conversation with a client." - Dominique Verhaeghe
+
+Is your backend partner's boundary something you can verify, pixel for pixel?
+
+https://launchstudio.eu/en/blog/real-meaning-we-dont-touch-your-frontend
 
 #AgencyLife #WhiteLabel #LaunchStudio #Manifera #WebDesign #ProductionReady

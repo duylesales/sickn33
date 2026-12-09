@@ -1,21 +1,39 @@
-🚨 Sam hadn't updated a single dependency in two years - until a platform notice gave him six weeks before his product couldn't be redeployed at all. 😳
+Two years without a dependency update, in numbers.
 
-Ignoring updates feels harmless until the runtime forces your hand all at once. Here's what that backlog actually cost him: 🧠
+2 years
+Since Sam Verhagen launched Zaalplanner, a room-booking tool for community centres built in Lovable. Dependencies never updated. Lockfile never committed.
 
-❌ Moving one runtime version required updating six libraries, three with breaking changes across two major versions each
-❌ The lockfile had never been committed, so the exact versions running in production weren't even knowable
-❌ A date-handling utility used in 40 places had been abandoned 18 months earlier, with an unpatched advisory and no compatible successor
-❌ With no tests, verifying anything still worked meant clicking through every flow by hand, repeatedly
+6 weeks
+The notice: the runtime version would stop being supported, after which the app couldn't be redeployed.
 
-✅ Commit your lockfile immediately - it guarantees production runs exactly what you tested
-✅ Apply patch and minor updates in one routine monthly batch; handle major versions individually, one at a time
-✅ Replace small abandoned packages with your own code, or migrate to a maintained alternative
-✅ Build a test suite covering your critical flows so "did this break anything" has an actual answer
+1 runtime version forward
+Required updating the web framework.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we bring dependency backlogs current and put in place the monthly routine that prevents the next one. 📦
+6 other libraries
+Required by that framework update.
 
-His result: lockfile committed, runtime and framework brought current, the abandoned library replaced, an 8-flow test suite added, and a monthly update routine established - nine days of work that an hour a month would have avoided. 🚀
+3 of them
+Had breaking changes across two major versions each.
 
-👉 See what a healthy update routine actually looks like: https://launchstudio.eu/en/blog/keeping-dependencies-updated-without-breaking-everything
+0 certainty
+About which versions were running in production, because the lockfile wasn't committed. A rebuild produced a subtly different set.
+
+1 abandoned library
+A date utility with 40 usages in the code, abandoned 18 months earlier, with an unpatched advisory and no compatible maintained successor.
+
+0 tests
+So checking that anything still worked meant clicking through every flow by hand, repeatedly.
+
+8 critical flows
+Now covered by a test suite. The lockfile is committed, runtime and framework brought current one major upgrade at a time, the abandoned library replaced with the platform's own capabilities, and a monthly routine set up with grouped automated proposals.
+
+9 business days
+In total. Most of it on work a monthly hour would have avoided.
+
+"Two years of not updating anything cost me nine days and a deadline I did not choose. The individual updates would have taken about an hour a month." - Sam Verhagen
+
+When did you last update your dependencies, and is your lockfile committed?
+
+https://launchstudio.eu/en/blog/keeping-dependencies-updated-without-breaking-everything
 
 #SaaS #IndieHacker #DevOps #SoftwareMaintenance #LaunchStudio #Manifera

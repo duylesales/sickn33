@@ -1,21 +1,23 @@
-🚨 An agency told him his code "wasn't up to standard" and quoted €22,000 to rebuild his entire product from scratch. The real fix cost €1,200. 😳
+A €22,000 rebuild proposal vs three specific fixes. MaaltijdMatch, before and after.
 
-"We'd need to rebuild this" sounds like a technical verdict. Often it's just one engineer's preferred stack talking. Here's how to tell the difference: 🧠
+Daan Vermeer, a former bartender turned food-tech entrepreneur in Groningen, built MaaltijdMatch with Lovable: an AI tool that matches leftover restaurant ingredients with recipes and connects surplus food to local buyers. After two months of beta with four Groningen restaurants, it had genuine traction: 15-20 surplus items listed daily, and an average of eight buyer transactions per week.
 
-❌ A rebuild quote replaces a working, user-tested prototype with a requirements document - a lossy compression of thousands of small decisions that made it feel right
-❌ "I don't know how to work with this code" and "I'd rather use my preferred stack" get dressed up as "this needs to be rebuilt"
-❌ Hourly and time-and-materials billing structurally rewards bigger scopes - a twelve-week rebuild bills more than a six-week fix
-❌ The agency's rationale for Daan's rebuild: "the AI-generated code doesn't follow our quality standards" - no specific findings, just a feeling
+BEFORE ➜ AFTER
 
-✅ The question that cuts through it: can you show me the specific, named things that cannot be fixed in place?
-✅ Manifera's audit found three concrete gaps: missing input validation, no rate limiting, and an RLS policy exposing every restaurant's inventory
-✅ Fixed in 5 business days - same frontend, same database, same API structure Daan built in Lovable
-✅ €1,200 (Launch Ready Package, input validation + rate limiting + RLS hardening) vs. the €22,000 rebuild quote
+An agency's two-hour review: "the AI-generated code doesn't follow our quality standards" ➜ A LaunchStudio audit naming three specific production gaps
+Proposed: new React frontend, Python/Django API, new database schema ➜ The same frontend, database and API structure Daan built in Lovable
+Three months, €22,000 ➜ 5 business days, €1,200 (Launch Ready Package)
+Ingredient listing API accepting negative quantities or HTML in the description field ➜ Input validation
+Public API endpoints with no rate limiting ➜ Rate limiting
+RLS policies present, but letting any authenticated user read any restaurant's inventory ➜ RLS policies tightened
+A data privacy issue invisible to users ➜ Closed, with restaurants noticing no change in the UI
 
-**LaunchStudio** keeps what works and fixes what doesn't - Manifera engineers read your code before they quote it, not after, backed by 11+ years doing exactly that. 🔍
+A friend who'd used LaunchStudio suggested the second opinion. The frontend, the database schema and the core API logic were all functional and didn't need replacing.
 
-His result: MaaltijdMatch launched with the same frontend restaurants already knew, hardened against three named risks instead of rebuilt from zero. 🚀
+"They told me my code wasn't good enough. Turns out my code was fine - it just needed three things fixed. Those three things cost me €1,200, not €22,000." - Daan Vermeer
 
-👉 Get a second opinion before you sign a rebuild quote: https://launchstudio.eu/en/blog/launchstudio-vs-dev-shop-rebuild-everything
+Has anyone named the specific gaps before proposing your rebuild?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-dev-shop-rebuild-everything
 
 #LaunchStudio #Manifera #VibeCoding #DevShops #FixedPrice #StartupTech #ProductionReady

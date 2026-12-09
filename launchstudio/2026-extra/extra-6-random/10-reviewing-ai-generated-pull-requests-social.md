@@ -1,20 +1,21 @@
-🔍 Puck Willemsen built BuurtHulp, a community help-request app, using Lovable. Her PR note read: "Added the request-detail page and comment threads, should be ready to go live this week." The first pass found something on line 34 within 40 minutes. 😳
+The same unsafe pattern in twelve files. BuurtHulp, before and after.
 
-A first pass isn't about fixing the first thing you see - it's about noticing whether it's a one-off or a pattern. 🧠
+Puck Willemsen built BuurtHulp so neighbours in Haarlem could post and answer small help requests: moving furniture, watering plants while someone's away. She built the comment and request-detail features with Lovable and planned a public launch within the week. LaunchStudio's review found unescaped user input across twelve separate files, in comments, request descriptions and profile fields, each following the same unsafe rendering pattern Lovable had generated independently in different parts of the app.
 
-❌ User-submitted comment text was rendered directly into the page without being escaped first
-❌ A repo-wide search for the same unsafe pattern came back with twelve separate files
-❌ Comments, request descriptions, and profile fields all shared the same unescaped-input construction
-❌ Any user could have submitted a comment containing code that ran in another user's browser
+BEFORE ➜ AFTER
 
-✅ Built one shared, sanitized rendering utility instead of patching twelve spots individually
-✅ Routed every existing call site through the new utility
-✅ Confirmed the UI rendered identically - same layout, same styling, nothing visibly changed
+Any user could submit a comment containing code that would run in another user's browser ➜ A single shared sanitisation utility
+Twelve separate risky spots ➜ Every existing call site routed through that one utility
+One-off patches would have left the pattern in place ➜ Future text-rendering components inherit the safe pattern by default
+A serious risk for an app built on connecting strangers in the same neighbourhood ➜ The whole class of unescaped-input risk closed, not just the first instance noticed
+Puck's UI as Lovable built it ➜ Still exactly as Lovable built it
 
-At **LaunchStudio**, reviews like this typically run through Manifera's broader team of 120+ engineers out of our Amsterdam office at Herengracht 420. 🛡️
+Repo-wide input sanitisation review and fix: 4 business days, €1,050. BuurtHulp launched publicly on schedule.
 
-Her result: BuurtHulp launched publicly on schedule with the entire class of unescaped-input risk closed, not just the one instance that happened to get noticed first. 🚀
+"I had no idea the same mistake was sitting in twelve different places. I thought I was reviewing one feature. Turns out I was reviewing a pattern." - Puck Willemsen
 
-👉 Wondering if your AI-generated codebase has the same mistake sitting in twelve other files: https://launchstudio.eu/en/blog/reviewing-ai-generated-pull-requests
+Is the bug you fixed also sitting in eleven other places?
+
+https://launchstudio.eu/en/blog/reviewing-ai-generated-pull-requests
 
 #AINativeFounder #LaunchStudio #Manifera #PullRequestReview #ProductionReady

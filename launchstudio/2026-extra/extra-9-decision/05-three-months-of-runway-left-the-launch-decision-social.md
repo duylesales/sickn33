@@ -1,21 +1,26 @@
-🚨 It's 01:40 - a bank balance and a spreadsheet keep saying the same thing: a little under three months left. 😳
+Ilse Beekman had eleven weeks of runway and a €3,600 quote. Then she asked one question.
 
-The real question isn't whether the product is good - it's whether spending a fifth of what's left makes sense: 🧠
+Ilse, a founder in Zwolle, built Zorgrooster with Lovable: a scheduling tool for small home-care teams. A regional care provider said they'd take it for four teams, if it was "properly set up".
 
-❌ A €3,600 quote bundled payments, email automation and everything together
-❌ Spending 40%+ of runway on hardening shortens your selling window before earning anything
-❌ EU B2B terms mean a 30-day invoice sent in week four lands in week eight
-❌ Deciding isn't free - it costs a week of runway per week spent circling it
+So she asked what "properly set up" meant.
 
-✅ Ask your one interested customer what "properly set up" actually means first
-✅ A defensible ceiling is 20–25% of remaining runway on a single spend
-✅ EU B2B buyers on procurement terms almost always prefer an invoice - ask
-✅ Cut payments and email before you ever cut the boundary between users
+The answer was three things:
+- individual logins for their coordinators,
+- certainty that one team's client schedules weren't visible to another team,
+- an invoice she could send to their finance department.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we scope a fixed price that fits your calendar. ⏳
+Card payments, a large part of the original quote, weren't on the list. Their procurement department preferred an invoice on 30-day terms, and said so plainly.
 
-Her result: Zorgrooster launched in nine business days, the provider signed for four teams, and Ilse invoiced €2,400 with five weeks of runway left. 🚀
+The revised scope removed the payment integration and the automated email sequence entirely. Everything went into accounts, team-scoped authorisation enforced in the database rather than the interface, and deployment on Zorgrooster's own domain with SSL. Launch Ready Package: live in 9 business days, €1,750 instead of €3,600. Under 15% of her remaining cash, not a third of it.
 
-👉 Talk to an engineer who reads AI-generated code: https://launchstudio.eu/en/blog/three-months-of-runway-left-the-launch-decision
+The care provider signed for four teams in week three. Ilse invoiced €2,400 for the first quarter, and the money landed in week seven, with five weeks of runway still behind it.
+
+Four months later, she added Mollie payments, funded by revenue.
+
+"The quote wasn't wrong. It was for a product I couldn't afford yet. Asking my one customer what they actually needed turned out to be the cheapest thing I did that month." - Ilse Beekman
+
+Have you asked your first customer what "properly set up" means to them?
+
+https://launchstudio.eu/en/blog/three-months-of-runway-left-the-launch-decision
 
 #FounderLife #StartupGrowth #LaunchStudio #Manifera #AICoding #ProductionReady

@@ -15,7 +15,7 @@ target_persona: "Product Manager / Data Protection Officer"
   "description": "A guide to product analytics that respects privacy under the GDPR and ePrivacy rules: what product teams need to measure, legal basics around consent and cookies, privacy-friendly tool options such as Matomo, Plausible, Umami and self-hosted PostHog, server-side and first-party event collection, designing an event taxonomy, data minimisation, pseudonymisation and aggregation, consent management, retention, data location, analysis without individual tracking, governance, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-20",
+  "datePublished": "2027-03-13",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/privacy-friendly-product-analytics"},
   "about": [{"@type": "Thing", "name": "Product analytics"}, {"@type": "Legislation", "name": "General Data Protection Regulation"}],

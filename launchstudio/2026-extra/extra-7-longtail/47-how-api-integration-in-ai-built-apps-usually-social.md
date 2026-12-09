@@ -1,20 +1,24 @@
-🚨 Katarzyna Wójcik built "MagazynSync," an inventory sync tool connecting online stores to three marketplace APIs, in Cursor. It synced flawlessly in testing - one update at a time. The day she onboarded five real retailers at once, one marketplace's inventory counts silently froze. 😳
+An open letter to every founder whose app talks to more than one API
 
-Testing is sequential. Real usage is concurrent. That mismatch is where most API integrations quietly break. 🧠
+Dear founder,
 
-❌ No queue or backoff logic when multiple retailers triggered updates close together
-❌ That marketplace's API began silently rejecting requests past its rate limit
-❌ Nothing in the code logged a rejection differently from a success
-❌ Katarzyna found out from a confused client's email, not from her own system
+Testing one update at a time, spaced out, is the most natural thing in the world. It's also why this story happened.
 
-✅ Add a request queue with exponential backoff matched to the API's documented limits
-✅ Add alerting that flags Katarzyna directly if a sync starts failing repeatedly
-✅ Test for this with a simple concurrency check before real users ever hit it
+Katarzyna Wójcik, based in Warsaw, built MagazynSync with Cursor: inventory sync for small retailers, connecting their online store to three different marketplace APIs. In testing, everything synced cleanly. On the first day she onboarded five real retailer clients at once, two of them reported that inventory counts on one marketplace had frozen. The other two marketplaces synced fine.
 
-At **LaunchStudio**, API resilience is one of the first things we check in a technical audit - informed by Manifera shipping 160+ production projects before touching a founder's integration. 🛡️
+The cause was that marketplace's rate limit. MagazynSync sent updates as fast as products changed, with no queue and no backoff. Once several retailers triggered updates close together, the marketplace's API began silently rejecting requests over its per-second limit. And nothing in the code logged a rejection differently from a success, so the app had no idea the sync had failed. Katarzyna found out because a client emailed her, confused about their stock count.
 
-Her result: three marketplace syncs that now hold up under real, simultaneous retailer traffic. 🚀
+In 11 business days, for €2,300, LaunchStudio engineers:
+- added a request queue with exponential backoff matched to that marketplace's documented rate limits,
+- and added alerting that flags Katarzyna directly when a sync keeps failing, instead of letting it go stale in silence.
 
-👉 Only tested your API integration one request at a time? Here's what concurrency exposes: https://launchstudio.eu/en/blog/how-api-integration-in-ai-built-apps-usually
+"It worked perfectly every time I tested it alone. The moment five real retailers used it at once, one integration just quietly stopped - and I only found out because a client emailed me confused about their stock count." - Katarzyna Wójcik
+
+Respectfully, and at a sustainable request rate,
+The LaunchStudio team
+
+P.S. Does your code know the difference between "the API accepted it" and "the API ignored it"?
+
+https://launchstudio.eu/en/blog/how-api-integration-in-ai-built-apps-usually
 
 #AINativeFounder #LaunchStudio #Manifera #APIIntegration #EcommerceTech

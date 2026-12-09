@@ -1,21 +1,30 @@
-🚨 Milan Novak's booking widget worked perfectly on every site he tested. It failed for roughly a third of real visitors, and he had no way to know until salons started complaining. 😳
+The booking widget that worked everywhere except where real visitors were. Boekmoment, step by step.
 
-An embed running on someone else's website meets failure modes your own testing will never reproduce: 🧠
+STEP 1: The widget
+Milan Novak runs Boekmoment, a booking tool for salons and small clinics, built in Lovable. The widget was a script embed that inserted a form into the customer's page and used a cookie to remember half-finished bookings across page loads.
 
-❌ A cookie remembering partial bookings was a third-party cookie in that context - blocked outright in Safari and Firefox, a third of his market's mobile visitors
-❌ The script inserted elements directly into the page, and one salon's own CSS made the submit button invisible for six weeks before anyone reported it
-❌ Four customer sites had layout conflicts nobody caught during testing on just two WordPress sites
-❌ The public key had no domain restriction, so a copied snippet was creating bookings in an unrelated account
+STEP 2: The testing
+His own site, plus two customer sites. Both on WordPress, both in Chrome.
 
-✅ Use a small script that creates a sandboxed iframe - one-line install, dynamic sizing, isolated from the host page's CSS
-✅ Avoid depending on cookies entirely; keep state in the URL or in server-side sessions keyed by a token
-✅ Restrict every public key to the domains the customer registers, since the key is visible in page source
-✅ Version the loader URL and treat each version as permanent - you can't take back a snippet pasted on a thousand sites
+STEP 3: The complaints
+After launch, salons reported customers saying the form "forgot everything" when they navigated away and came back.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build embeds that behave on real customer websites, not just the one you tested on. 🧩
+STEP 4: The cause
+In that context, the cookie was a third-party cookie, blocked outright in Safari and Firefox: roughly a third of mobile visitors in his market.
 
-His result: a versioned iframe loader with domain-restricted keys and account-tagged error reporting, eliminating the CSS conflicts and the blocked-cookie failures entirely. 🚀
+STEP 5: The CSS problem
+The script inserted elements straight into the page. On four customer sites, the salon's own CSS made the form nearly unusable. On one, the submit button was invisible for six weeks before anyone reported it.
 
-👉 See what your embed actually does on someone else's site: https://launchstudio.eu/en/blog/embedding-your-product-somewhere-else-widgets-and-iframes
+STEP 6: The key problem
+Public keys had no domain restriction. A copy of one salon's snippet, pasted on an unrelated site, was creating bookings in their account.
+
+STEP 7: The rebuild
+A small versioned loader creating a sandboxed iframe with dynamic sizing, removing CSS conflicts entirely. State moved out of cookies into the URL and server-side sessions keyed by a token. Domain restrictions on public keys. Error reporting tagged by account and host page. Embed rebuild: 4 business days.
+
+"It worked on every site I tested and failed for a third of real visitors. I had no way to know, because the failure happened on someone else's website in a browser I was not using." - Milan Novak
+
+Have you tested your embed in Safari, on a site you don't control?
+
+https://launchstudio.eu/en/blog/embedding-your-product-somewhere-else-widgets-and-iframes
 
 #WebDev #SaaS #Embed #IndieHacker #LaunchStudio #Manifera

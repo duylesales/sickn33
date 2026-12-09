@@ -1,32 +1,30 @@
-🔴 INCIDENT REPORT: SensorForge
-Severity: High | Downtime: 6 hours | Status: Resolved
+SensorForge, in numbers.
 
-SUMMARY
-A routine update took SensorForge offline. SensorForge is an IoT fleet-monitoring dashboard that Delft founder Daan Smit built entirely in Cursor for engineering teams running distributed sensor networks.
+One product, born of frustration
+Daan Smit built SensorForge, a fleet-monitoring dashboard for engineering teams running distributed IoT sensor networks, after frustrations with existing tools during his time around TU Delft's robotics labs. Built entirely in Cursor. A handful of pilot customers, all small engineering teams in the Delft area.
 
-TIMELINE
-1. Daan pushes a change straight to production. No staging test.
-2. A database migration runs incorrectly.
-3. The dashboard goes dark during a pilot customer's active monitoring window.
-4. There is no rollback. Daan rebuilds the previous database state by hand from partial logs.
+Zero
+Staging tests before a routine update. Daan pushed the change straight to production.
 
-ROOT CAUSE
-Not the code. The process. Every deploy went from a laptop straight to production, with nothing in between.
+One bad migration
+It ran incorrectly and took the dashboard offline.
 
-CONTRIBUTING FACTOR
-Writing good code and running production infrastructure are different skills. Daan had the first one.
+Six hours
+Of downtime, during a pilot customer's active monitoring window. The worst possible moment for a monitoring tool to go dark.
 
-REMEDIATION (LaunchStudio, 8 business days, €2,100)
-✔ CI/CD pipeline with automated tests
-✔ Staging environment that mirrors production
-✔ One-command rollback
+Zero
+Rollback process. Daan had to reconstruct the previous database state by hand, from partial logs.
 
-OUTCOME
-Manual production deploys eliminated entirely.
+8 business days, €2,100
+LaunchStudio's fix: a CI/CD pipeline with automated testing, a staging environment that mirrors production, and a one-command rollback.
 
-FOUNDER STATEMENT
+Zero
+Manual production deploys since.
+
 "I could write the code. I had no idea how exposed I was every single time I hit deploy, until it actually cost a customer six hours of downtime." - Daan Smit
 
-Building AI products solo? Set up the pipeline before you have to write your own incident report: https://launchstudio.eu/en/blog/build-ai-delft
+How many steps stand between your next change and production?
+
+https://launchstudio.eu/en/blog/build-ai-delft
 
 #AINativeFounder #LaunchStudio #Manifera #BuildAI #Delft

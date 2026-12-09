@@ -1,21 +1,26 @@
-🚨 8 months, 150 customers, zero incidents. Felt like proof things were solid. It was actually proof of his CURRENT scale - the bug was still there, just hadn't rolled the dice enough times yet. 🎲
+CASE FILE: The bug that waited for growth
 
-"We haven't had a problem" is weaker evidence than it feels like, right at the moment it matters most. 🧠
+SUBJECT: VoorraadKoppel, built by Robin Aarts, a former retail operations manager in Enschede, with Lovable. An AI tool that synchronises inventory counts across multiple sales channels for small e-commerce businesses.
 
-❌ Risk scales with USERS, not just time - a race condition needs enough concurrent activity to trigger
-❌ At 10 users, the odds of a timing collision are low. At 200, the same unchanged code becomes likely
-❌ Security exposure compounds with data volume - same gap, higher stakes as you grow
-❌ Performance issues invisible at low scale become customer-facing the moment real growth arrives
+HISTORY: Steady growth from a handful of pilot customers to roughly 150 active businesses over eight months. No significant technical incidents in that whole period.
 
-✅ Many of these risks are threshold effects, not steady-state - they don't manifest until volume crosses a line
-✅ The right time to review: growth confirmed, more growth actively pursued - not before, not after an incident
-✅ You don't need the higher volume yet - model expected volume against known risk patterns
-✅ 8 incident-free months is real evidence about YOUR CURRENT scale - not proof at a different one
+TRIGGER: A partnership with a larger e-commerce platform that would meaningfully accelerate growth. Instead of treating eight clean months as proof, Robin commissioned a scale-readiness review.
 
-At **LaunchStudio**, we assess how your MVP's existing gaps will behave as growth continues. Backed by Manifera's experience scaling AI-native SaaS through exactly this transition. 🛡️
+FINDING:
+- A race condition in the inventory synchronisation logic.
+- Present since launch, but never triggered: simultaneous sales-channel updates across 150 customers were too rare.
+- Modelling the partnership's expected volume showed it would likely trigger regularly at the new scale.
+- The effect: incorrect inventory counts, and businesses overselling out-of-stock items.
 
-His result: a concurrency bug fixed before a partnership launch - a bug 8 incident-free months never surfaced. 🚀
+REMEDY (LaunchStudio, 9 business days, €2,300):
+- The concurrency issue fixed before the partnership launched.
 
-👉 Get reviewed for the growth you're actually pursuing: https://launchstudio.eu/en/blog/mvp-to-saas-production-gap-scale-up-founders-underestimate
+VERDICT: Eight incident-free months were proof of the current scale, not proof the bug didn't exist.
+
+STATEMENT: "Eight months with zero problems felt like real proof things were solid. It turned out that was proof of my current scale, not proof the underlying issue didn't exist. The partnership would have hit that exact bug within days, at a much worse moment than finding it proactively." - Robin Aarts
+
+Is your clean track record proof of quality, or just proof of your current scale?
+
+https://launchstudio.eu/en/blog/mvp-to-saas-production-gap-scale-up-founders-underestimate
 
 #SaaSFounder #LaunchStudio #Manifera #ScaleUp #VibeCoding

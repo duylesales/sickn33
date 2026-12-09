@@ -1,20 +1,28 @@
-🌱 Anniek Boskoop built "PlantRooster," an inventory tool for plant nurseries, with v0 - no maintenance plan at all, because the app just worked at launch. Six months in, a routine payment library update silently broke checkout for some transactions. No error, no alert - the app just quietly stopped completing orders. 😳
+Launched and moved straight on to selling? Tick what's true:
 
-Nothing was watching, so nobody knew until a customer did.
+☐ You have no maintenance plan for your app
+☐ Your app depends on libraries that update on their own schedule
+☐ Nothing monitors whether checkout actually completes
+☐ You'd only learn about a silent failure when a customer emails you
+☐ You couldn't say how many orders failed, or for how long
 
-❌ A dependency update changed how a parameter was passed, and checkout silently started failing
-❌ No monitoring existed on checkout completion at all
-❌ Anniek found out two weeks later, from a nursery owner emailing about stuck customers
-❌ By then, there was no way to know how many orders had actually been affected
+How many did you tick? Anniek Boskoop ticked all five.
 
-✅ Trace the break to the specific dependency update and patch the checkout flow to match
-✅ Set up a lightweight automated check that runs a test transaction daily
-✅ Get alerted the moment it fails, instead of waiting for a customer email
+Anniek, a founder in Boskoop, built PlantRooster with v0: an inventory tool for plant nurseries. It worked at launch, and she moved straight into selling it to nurseries in her region. Six months in, a routine update to a payment library changed how a specific parameter was passed. Checkout started silently failing for a subset of transactions. No error anywhere she could see. The app looked fine. It just quietly stopped completing some orders.
 
-At **LaunchStudio**, our Amsterdam-based team runs exactly this kind of maintenance pass for founders who built fast and never circled back - backed by Manifera's 120+ engineers. 🛠️
+Two weeks later, a nursery owner emailed: customers kept getting stuck on a spinner at checkout. By then there was no way to know how many orders had been affected, because nothing had been monitoring checkout completion.
 
-Her result: PlantRooster now has a daily automated checkout check and a monthly dependency review on the calendar, so the next break gets caught in hours, not weeks. 🚀
+LaunchStudio:
+✔ Traced the break to the specific dependency update
+✔ Patched the checkout flow to match the library's new behaviour, a fix that took under a day
+✔ Set up an automated check that runs a test transaction daily and alerts Anniek if it fails
 
-👉 Haven't written a maintenance plan for your AI-built tool yet? See what a maintenance pass would cost: https://launchstudio.eu/en/blog/ai-generated-tool-maintenance-plan
+Root-cause fix and automated checkout monitoring: 2 business days, €650. A monthly dependency review is now on her calendar, so the next break gets caught in hours, not weeks.
+
+"I thought 'it's done' the day it launched. I didn't know done and finished were different things." - Anniek Boskoop
+
+Would you know today if your checkout stopped completing?
+
+https://launchstudio.eu/en/blog/ai-generated-tool-maintenance-plan
 
 #AINativeFounder #LaunchStudio #Manifera #ProductMaintenance #AIBuiltApps

@@ -1,21 +1,34 @@
-🚨 A €1,600 "security assessment" rated his app Low Risk. Nineteen findings, seventeen npm CVEs, zero on authorisation. He tested it; it leaked every venue's rates. 😳
+CASE FILE: A "Low Risk" report for an app leaking wage data
 
-A real audit and a scanner dump look identical - until you check this: 🧠
+SUBJECT: ShiftLedger, a Cursor-assisted shift-scheduling tool for hospitality groups, built by Ruben Hoekstra, a solo developer in Groningen.
 
-❌ Findings list package names and CVE IDs with no file, route or line number
-❌ Nothing in the report has reproduction steps to copy and paste
-❌ Severity is copied from a CVE database instead of rated for your app
-❌ The summary says "moderate security posture" instead of naming top risks
+TRIGGER: A hotel chain's vendor questionnaire. Ruben bought a €1,600 "security assessment" to satisfy it.
 
-✅ Search the PDF for a "/" in code font - no paths, nobody read your code
-✅ Search for "curl" or "Authorization" - no requests, no verification happened
-✅ Check that one finding got dismissed as a false positive - real triage always does
-✅ Reproduce one finding against staging; ask the auditor to defend it if it fails
+FIRST REPORT:
+- Nineteen findings, seventeen of them npm dependency CVEs.
+- Overall rating: "Low Risk".
+- Ruben tried to reproduce two findings and couldn't: neither had reproduction steps.
+- Nothing at all about authorisation.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, our findings ship with file references and reproduction steps, not a green banner. 🔍
+RUBEN'S OWN TEST: He knew his /api/shifts route filtered by venue in the React Query hook, not on the server. With a second account, it returned every venue's shifts, including hourly rates.
 
-His result: a second review found eleven real findings, including a forged-webhook path and disabled RLS, and passed his hotel's vendor review with a reproducible report. 🚀
+SECOND REVIEW (given the repository, eleven findings with file references):
+- The shifts route.
+- A storage bucket set to public.
+- An unverified Mollie webhook that accepted a forged paid status.
+- RLS disabled on four tables.
 
-👉 Send us a report you've received, we'll grade it free: https://launchstudio.eu/en/blog/what-a-real-security-audit-report-looks-like
+REMEDY (€2,700, delivered in eight working days):
+- Authorisation moved server-side, with RLS enforced in the database.
+- The webhook signature-verified.
+- A real findings summary plus a retest page.
+
+VERDICT: Ruben passed the hotel chain's review.
+
+STATEMENT: "The first report gave me a Low Risk rating for an app where anyone with an account could read every hotel's wage data. The second one gave me eleven problems and a bad afternoon, which is what I'd actually paid for." - Ruben Hoekstra
+
+Does your security report include reproduction steps and file references?
+
+https://launchstudio.eu/en/blog/what-a-real-security-audit-report-looks-like
 
 #IndieHacker #CyberSecurity #LaunchStudio #Manifera #AICoding #InfoSec

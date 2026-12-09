@@ -15,7 +15,7 @@ target_persona: "Operations Director / HR Manager"
   "description": "A guide to building custom workforce scheduling and rostering software: when off-the-shelf tools fall short, modelling demand, skills and availability, hard and soft constraints, working time rules, optimisation with constraint solvers, fairness, shift swaps and self-service, integration with HR and payroll, calendar feeds, mobile access, privacy, architecture, a worked example and common mistakes.",
   "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
   "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
-  "datePublished": "2027-03-15",
+  "datePublished": "2027-03-10",
   "inLanguage": "en",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.manifera.com/blog/workforce-scheduling-software"},
   "about": [{"@type": "Thing", "name": "Workforce scheduling"}, {"@type": "Thing", "name": "Constraint programming"}],

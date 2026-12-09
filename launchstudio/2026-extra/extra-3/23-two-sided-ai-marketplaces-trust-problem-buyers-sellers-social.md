@@ -1,20 +1,25 @@
-🚨 Priya built VakwerkMatch's messaging to reveal both sides' full contact details the moment a match was made - smoother, more friction-free, she thought. Then contractors started reporting something else: clients were reaching out directly, outside the platform, to negotiate lower prices and skip VakwerkMatch's fee entirely. 😬
+CASE FILE: The marketplace that helped people skip its own fee
 
-A prompt asking for "let buyers and sellers message each other" gets you messaging. It doesn't get you a business model that survives contact. 🧠
+SUBJECT: VakwerkMatch, an AI marketplace run by Priya Ramautar, a founder in Rotterdam, built with Lovable. It matches small businesses that need specialised trade work with independent contractors.
 
-❌ Full contact details exposed immediately on match - no staged disclosure at all
-❌ Buyers and sellers used that early access to arrange deals off-platform, bypassing the transaction fee
-❌ AI coding tools have no natural instinct to build staged information disclosure into a marketplace prompt
-❌ Reputation and matching logic also need asymmetric, gaming-resistant visibility rules - not obvious defaults either
+DESIGN CHOICE: Messaging revealed both parties' full contact details as soon as a match was made, to make communication easier.
 
-✅ Keep direct contact details hidden behind the platform's own messaging until a transaction is confirmed
-✅ Preserve free communication through the platform while closing the off-platform circumvention path
-✅ Treat two-sided trust as its own architectural decision - distinct from standard authorization work
+EVIDENCE:
+- Several contractors reported that a meaningful share of matched clients contacted them directly, outside the platform.
+- The goal: negotiate a lower price without VakwerkMatch's service fee.
+- Direct contact details, available immediately on matching, made it easy.
+- This directly undermined the transaction fee the entire business model depended on.
 
-At **LaunchStudio**, we design and harden two-sided marketplace access control with this exact buyer-seller trust dynamic in mind. Backed by Manifera's experience building multi-party platforms where competing legitimate interests need deliberate balance. 🛡️
+REMEDY (LaunchStudio, marketplace disclosure and access-control redesign, 10 business days, €2,600):
+- Direct contact details hidden behind the platform's own messaging system until a transaction is confirmed.
+- Buyers and sellers can still communicate freely through the platform.
 
-Her result: a redesigned disclosure flow that keeps contact details protected until a deal is confirmed - fee protected, communication still frictionless. 🚀
+VERDICT: Off-platform circumvention path closed.
 
-👉 Running a marketplace? Let's check what your disclosure flow is quietly costing you: https://launchstudio.eu/en/blog/two-sided-ai-marketplaces-trust-problem-buyers-sellers
+STATEMENT: "I thought making contact information available immediately was just good, friction-free design. It took watching my own transaction fees quietly leak away to competitors' direct arrangements to realize I'd built exactly the mechanism that let people skip paying me." - Priya Ramautar
+
+Marketplace founders: at what moment do your users get each other's contact details?
+
+https://launchstudio.eu/en/blog/two-sided-ai-marketplaces-trust-problem-buyers-sellers
 
 #AINativeFounder #LaunchStudio #Manifera #Marketplace #TrustAndSafety

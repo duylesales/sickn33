@@ -1,20 +1,23 @@
-🗂️ Merel Brouwer built RegistratieHub, a municipal registration tool, using v0. It let residents submit and update registration forms - and worked exactly as intended from day one. Nothing had ever prompted a question about logging changes. So nothing logged them. 😳
+A resident said they never submitted the form. The records said they did. Nothing could settle it.
 
-Then a resident disputed having submitted a specific form. 🧠
+Merel Brouwer, a founder in Schagen, built RegistratieHub with v0: a municipal registration tool where residents submit and update registration forms. The workflow worked exactly as intended from day one. Nothing in the build process ever prompted a question about logging changes, so nothing logged them.
 
-❌ The municipality's records showed it as submitted under their account - but there was no record of who changed what and when
-❌ Nothing had ever logged a single state change, since nothing in the original build had asked for one
-❌ The municipality had no way to confirm or refute the claim, in anyone's favor
-❌ A genuinely awkward position for a tool meant to serve as an official record
+Then a resident disputed a specific form, claiming they never filled it out, while the municipality's records showed it submitted under their account.
 
-✅ Add a logging layer that records changes to key tables or actions, tied to the authenticated user and a timestamp
-✅ Decide which changes matter enough to record, and make every path that changes them write to the log consistently
-✅ Do it without altering how existing features behave for users, or touching the frontend
+There was no way to resolve it. No record anywhere of who changed what, or when. Not a single state change had ever been logged. The municipality couldn't confirm or refute the claim, and the dispute sat unresolved: a genuinely awkward position for a tool meant to serve as an official record.
 
-At **LaunchStudio**, our engineers based in Ho Chi Minh City, part of Manifera's broader engineering team, treat audit trail gaps as a standard check in every production-readiness review - precisely because they're so easy to miss and so consequential the one time they're needed. 🛡️
+Merel brought RegistratieHub to LaunchStudio to close the gap before it could happen again. Engineers added a comprehensive audit log:
+- covering every form submission and every edit,
+- tied to the authenticated account making the change,
+- with a precise timestamp,
+- viewable by administrators, exactly for this kind of dispute.
 
-Her result: RegistratieHub now maintains a complete, timestamped record of every submission and edit, giving the municipality a definitive answer the next time a similar dispute arises. 🚀
+Audit logging across all form actions: 4 business days, €780. RegistratieHub now keeps a complete, timestamped record of every submission and edit, so the municipality has a definitive answer the next time a dispute arises.
 
-👉 Does your app have any record of who changed what and when: https://launchstudio.eu/en/blog/ai-generated-application-no-audit-trail
+"We had no way to say yes or no to the resident's claim. The tool worked perfectly for submitting forms and had absolutely nothing to say about what happened after." - Merel Brouwer
+
+If a user disputed an action in your app today, could you prove what happened?
+
+https://launchstudio.eu/en/blog/ai-generated-application-no-audit-trail
 
 #AINativeFounder #LaunchStudio #Manifera #AuditTrail #ProductionReady

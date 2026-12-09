@@ -1,21 +1,27 @@
-🚨 11:40pm, a customer's Slack message: "do you have a public API?" It reads like flattery. Saying yes that night is how founders end up maintaining something they can never retire. 😬
+Three customers asked for "API access". Here's what Formhive shipped instead, stage by stage.
 
-A public API isn't a feature you ship once - it's a contract signed indefinitely: ⚙️
+STAGE 1: The requests
+Ruben Aalders built Formhive, a form-builder tool for small businesses, largely in Cursor. In one month, three separate customers asked for "API access to pull submission data".
 
-❌ The first endpoint takes an afternoon; everything after that is the real cost
-❌ Developer support tickets need real debugging, not a templated response
-❌ One integration depending on a response shape taxes every future change
-❌ A broken integration discovered Friday evening becomes your Friday evening, solo
+STAGE 2: The instinct
+A weekend project: a public, versioned REST API with API keys and self-serve documentation. It felt like the obviously scalable answer.
 
-✅ Check whether it's a real pattern across customers, not one user's edge case
-✅ A scoped webhook or export solves most "get my data out" requests, no obligation
-✅ Version from day one with a deprecation window if you build one
-✅ Rate limiting and key rotation aren't optional once strangers can call your API
+STAGE 3: The scoping conversation
+Before starting, they walked through what each of the three customers actually needed.
 
-At **LaunchStudio**, backed by Manifera's engineers who know which API shortcuts bite back, we scope the lightest version that solves the real need. 🛠️
+STAGE 4: What they really wanted
+Two wanted submission data pushed into their own CRM the moment a form was submitted. One wanted a nightly export into a spreadsheet for reporting. None of the three needed to query Formhive's API on demand. They needed data to arrive somewhere else automatically.
 
-His result: Ruben shipped a webhook and a scheduled export in four days combined, versus the two-to-three weeks a full API would've taken - no obligation, no solo support queue. 🚀
+STAGE 5: What shipped
+A single outbound webhook covering the two CRM cases, and a scheduled CSV export covering the third. Four days combined.
 
-👉 Talk to an engineer who reads AI-generated code about your API options: https://launchstudio.eu/en/blog/should-you-open-an-api-to-your-customers
+STAGE 6: What was avoided
+Two to three weeks building a full public API, plus an ongoing versioning obligation and a developer support queue to maintain solo.
+
+"I was about to build the impressive-sounding thing instead of the thing my customers actually needed. The webhook took an afternoon. The API I almost built would have owned my weekends for years." - Ruben Aalders
+
+When customers ask for an API, do they need to query data, or just receive it?
+
+https://launchstudio.eu/en/blog/should-you-open-an-api-to-your-customers
 
 #IndieHacker #SaaS #APIs #SoloFounder #LaunchStudio #Manifera

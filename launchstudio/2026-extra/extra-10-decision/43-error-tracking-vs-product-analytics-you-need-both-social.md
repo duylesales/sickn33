@@ -1,21 +1,29 @@
-🚨 Tomasz Nowicki's Sentry inbox had been clean for three straight weeks - zero unresolved issues. Meanwhile 34% of his trial users were silently vanishing at "connect your bank account." 😳
+Sentry says zero errors. The funnel says otherwise. (dramatized, real facts)
 
-A quiet error tracker feels like proof nothing's wrong. Here's why that's a trap: 🧠
+TOMASZ: Sentry's clean. Zero unresolved issues, three weeks straight.
+TOMASZ: (opening PostHog) Then why do 34% of trial users stop at "connect your bank account"? It was 12% a month ago.
+TOMASZ: I haven't changed any code there.
 
-❌ Clean Sentry only means no exception fired - it says nothing about a funnel quietly collapsing
-❌ A third-party bank-widget swallowed its own iOS Safari failure, so nothing ever reached the error tracker
-❌ Drop-off crept from 12% to 34% with zero code changes and zero errors logged
-❌ Two days of manual testing on Chrome found nothing - the break was device-specific and invisible without cross-referencing
+Tomasz Nowicki runs Ledgerly alone, a lightweight invoicing tool for freelance consultants, built mainly in Cursor.
 
-✅ Treat error tracking and product analytics as two different jobs, not overlapping coverage
-✅ Wrap third-party widgets in explicit error capture instead of trusting their internal handling
-✅ Tag both systems with the same user ID so a funnel drop links straight to a stack trace
-✅ Check whether your AI-generated frontend actually has client-side error capture wired in, not just installed
+(Two days of manual testing.)
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we pair error tracking with product analytics as standard when hardening an AI-generated codebase for launch. 🔍
+TOMASZ: Chrome. Works. Again. Works. Every time, on my machine.
 
-His result: the Safari-specific failure was fixed within a day of becoming visible, and bank-connection completion recovered from 66% to 91% the following week - diagnosed in 2 days. 🚀
+The review.
 
-👉 Find out what your Sentry setup still can't see: https://launchstudio.eu/en/blog/error-tracking-vs-product-analytics-you-need-both
+ENGINEER: Try iOS Safari.
+TOMASZ: ...The bank-connection widget isn't loading.
+ENGINEER: Safari rolled out a cookie-partitioning change. The third-party widget fails, and its own error handling swallows the failure silently.
+TOMASZ: So nothing ever reaches Sentry.
+ENGINEER: Sentry isn't blind. It was never told to look. We add explicit error capture around the widget's load and callback events, tagged by browser and the same user ID PostHog already uses.
+
+The failure appeared in Sentry immediately and was fixed within a day of being visible. Bank-connection completion recovered from 66% to 91% the following week. Diagnosis and instrumentation fix: 2 days, as part of a small hardening engagement.
+
+"I'd been treating Sentry as proof nothing was wrong. It took cross-referencing the funnel to realize Sentry wasn't blind to the bug - it had just never been told to look." - Tomasz Nowicki
+
+Do you cross-check your error tracker against your funnel?
+
+https://launchstudio.eu/en/blog/error-tracking-vs-product-analytics-you-need-both
 
 #ErrorTracking #ProductAnalytics #IndieHacker #DebuggingTools #LaunchStudio #Manifera

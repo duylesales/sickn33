@@ -1,20 +1,27 @@
-🚨 Camilla Nystrøm ran StockPilot, an inventory forecasting SaaS, out of Bergen - built with v0 and Bolt, thirty paying retailers within two months. Then three separate downtime incidents hit in one month, and she found out about each one from customer emails, not an alert. 😳
+Does your app tell you it's down, or do your customers? Tick what's true:
 
-The speed that gets you to market has almost nothing to do with the durability you need once you're actually scaling. 🧠
+☐ You have no monitoring or alerting.
+☐ You hear about outages from customer emails.
+☐ Usually thirty to ninety minutes after they start.
+☐ Your database is still sized for your beta group.
+☐ There's no connection pooling or automatic scaling.
+☐ Backups aren't automatic.
 
-❌ No monitoring existed at all - outages ran 30 to 90 minutes before Camilla even knew
-❌ The database, sized for beta testing, couldn't handle concurrent load from thirty active retail accounts
-❌ No automatic scaling or connection management to absorb the morning spike
-❌ Two customers cancelled outright, citing the unreliability directly in their notes
+How many did you tick? Camilla Nystrøm's StockPilot ticked all six, and it cost her customers.
 
-✅ Move to managed hosting sized for real concurrent traffic, not the beta trickle
-✅ Add real-time monitoring and alerting so issues get caught before customers notice
-✅ Add database connection pooling and automatic backups under ongoing management
+Camilla, a founder in Bergen, built StockPilot with v0 and Bolt: forecasting for retail accounts. Three outages in one month, all with the same root cause. The database, sized for her original beta testers, couldn't handle thirty active retail accounts checking forecasts each morning, with nothing to absorb the spike. After the second cancellation, the cost was no longer theoretical.
 
-At **LaunchStudio**, Manifera's 11+ years managing production infrastructure for enterprise clients from its Singapore hub means we size infrastructure for the traffic you actually have, not the traffic you had during beta. 🛡️
+What LaunchStudio did under Launch & Grow, in 3 weeks for €4,900 plus €49/month:
+✔ A move to properly sized managed hosting
+✔ Real-time monitoring and alerting
+✔ Database connection pooling
+✔ Automatic backups
+✔ Ongoing monthly management, so future issues are caught before customers notice
 
-Camilla's result: StockPilot now runs on properly monitored, pooled infrastructure with future issues caught before customers ever notice them. 🚀
+"I built StockPilot AI style because it was fast and it worked. I didn't realize 'it works' and 'it stays working' were two completely different budgets until I'd already lost customers finding out the hard way." - Camilla Nystrøm
 
-👉 Scaling past beta but your infrastructure hasn't caught up?: https://launchstudio.eu/en/blog/build-app-ai-style-where-prototype-speed-meets
+Who finds out first when your app goes down?
+
+https://launchstudio.eu/en/blog/build-app-ai-style-where-prototype-speed-meets
 
 #AINativeFounder #LaunchStudio #Manifera #SaaSScaling #ManagedHosting
