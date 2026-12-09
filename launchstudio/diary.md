@@ -5,6 +5,23 @@
 ### Tháng 12
 #### Ngày 09
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 02 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app.md)
+  - **Bài viết NL**: [`launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/02-how-to-add-stripe-payments-ai-app_dutch.md)
+  - **Tiêu đề EN**: *Adding Stripe Payments Securely Using AI To Code*
+  - **Tiêu đề NL**: *Veilig Stripe-Betalingen Toevoegen aan Uw AI-Gegenereerde SaaS-Applicatie*
+  - **Slug Full Title EN / NL**: `adding-stripe-payments-securely-using-ai-to-code` / `veilig-stripe-betalingen-toevoegen-aan-uw-ai-gegenereerde-saas-applicatie`
+  - **Yoast SEO Focus Keyphrase**: EN: `AI To Code` / NL: `AI To Code` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `02-how-to-add-stripe-payments-ai-app_pic.png` và tải lên thư viện media (Attachment ID: `2715`).
+    - **Đăng tải bản EN (Post ID: 2716)**: Trạng thái `publish`, danh mục `[2, 4]` (*Payment*, *Technical*), banner ID `2715`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2717)**: Trạng thái `publish`, danh mục `[51, 41]` (*Betaling*, *Technisch*), kế thừa banner ID `2715`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` vào cột `Posted` và `Posted - Dutch` cho Bài 02 (October 2026) trong [`launchstudio/content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/adding-stripe-payments-securely-using-ai-to-code/](https://launchstudio.eu/en/adding-stripe-payments-securely-using-ai-to-code/) (Post ID: `2716`)
+    - NL: [https://launchstudio.eu/veilig-stripe-betalingen-toevoegen-aan-uw-ai-gegenereerde-saas-applicatie/](https://launchstudio.eu/veilig-stripe-betalingen-toevoegen-aan-uw-ai-gegenereerde-saas-applicatie/) (Post ID: `2717`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 01 - Tháng October 2026) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide.md)
   - **Bài viết NL**: [`launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide_dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/01-ai-prototype-security-audit-guide_dutch.md)
