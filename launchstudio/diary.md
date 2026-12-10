@@ -3,8 +3,34 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 10
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 07 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between-dutch.md)
+  - **Tiêu đề EN**: *What AI and Software Development Actually Split Between Them Today*
+  - **Tiêu đề NL**: *Wat AI en softwareontwikkeling vandaag daadwerkelijk onderling verdelen*
+  - **Slug Full Title EN / NL**: `what-ai-and-software-development-actually-split-between-them-today` / `wat-ai-en-softwareontwikkeling-vandaag-daadwerkelijk-onderling-verdelen`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai and software development` / NL: `ai and software development` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `07-what-ai-and-software-development-actually-split-between_pic.png` và tải lên thư viện media (Attachment ID: `2761`).
+    - **Đăng tải bản EN (Post ID: 2762)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2761`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2763)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2761`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 07 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/what-ai-and-software-development-actually-split-between-them-today/](https://launchstudio.eu/en/what-ai-and-software-development-actually-split-between-them-today/) (Post ID: `2762`)
+    - NL: [https://launchstudio.eu/wat-ai-en-softwareontwikkeling-vandaag-daadwerkelijk-onderling-verdelen/](https://launchstudio.eu/wat-ai-en-softwareontwikkeling-vandaag-daadwerkelijk-onderling-verdelen/) (Post ID: `2763`)
+
 #### Ngày 09
 
+- **Viết lại 100 bài social EN (`-social.md`) cho cụm Extra 11 Lovable/Bolt/Replit, mỗi bài một phong cách khác nhau**:
+  - **Thư mục**: [`launchstudio/2026-extra/extra-11-lovable=bolt-replit/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-11-lovable=bolt-replit/) (100 file `NN-slug-social.md`).
+  - **9 phong cách luân phiên** giống các cụm trước (Timeline, Myth/Fact, Case File, Before ➜ After, Story, Script, Letter, Quiz, Numbers); mỗi phong cách chỉ lặp lại sau 5-10 bài (đã kiểm tra: min 5, max 10).
+  - **Đồng nhất dữ liệu**: Mọi con số, giá, thời gian, tên founder, thành phố và câu trích dẫn đều lấy nguyên văn từ phần Real example của bài chính; không thêm số liệu ngoài nguồn.
+  - **Giữ nguyên**: Link CTA và dòng hashtag của từng bài; không dùng em dash/en dash; độ dài 226-350 từ (trung bình 293).
+  - **Không đụng tới**: Bài chính EN, bản Dutch và social Dutch.
+  - **Trạng thái**: Chưa commit.
 - **Đăng tải bài viết song ngữ EN & NL (Bài 06 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/06-ai-software-development-for-founders-who-cant-read-dutch.md)
