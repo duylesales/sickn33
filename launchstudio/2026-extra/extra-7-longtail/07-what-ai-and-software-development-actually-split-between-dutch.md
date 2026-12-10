@@ -1,5 +1,6 @@
 ---
 Titel: "Wat AI en softwareontwikkeling vandaag daadwerkelijk onderling verdelen"
+Beschrijving: "Ontdek waar AI-code stopt en software-engineering begint: afgebakende taken vs systeemkeuzes, riskante naden tussen AI en handgeschreven code, en audits."
 Trefwoorden: ai and software development, ai software development, ai software engineering, ai saas platform, ai software developers
 Koperfase: Overweging
 Doelgroep: Technische Solo-oprichter / Indie Hacker
@@ -13,10 +14,11 @@ Doelgroep: Technische Solo-oprichter / Indie Hacker
   "@type": "Article",
   "headline": "Wat AI en softwareontwikkeling vandaag daadwerkelijk onderling verdelen",
   "description": "AI en softwareontwikkeling zijn geen concurrerende disciplines meer - ze verdelen het werk. Het echte project van één oprichter laat precies zien waar die lijn ligt.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/what-ai-and-software-development-actually-split-between" }
+  "inLanguage": "nl-NL",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/wat-ai-en-softwareontwikkeling-vandaag-daadwerkelijk-onderling-verdelen/" }
 }
 </script>
 
@@ -54,7 +56,7 @@ Deze oefening duurt een uur of twee voor de meeste codebases van solo-oprichters
 
 ## Wat dit betekent voor hoe u daadwerkelijk zou moeten werken
 
-De praktische conclusie is niet "vertrouw AI minder" of "schrijf alles met de hand." Het gaat erom weloverwogen te zijn over welke categorie elk onderdeel van uw systeem in valt, en de naden ertussen te behandelen als een specifiek beoordelingsdoel in plaats van een consistentie aan te nemen die nooit daadwerkelijk geverifieerd is. Als u een technische oprichter bent voorbij de prototypefase, is een gestructureerde beoordeling die specifiek op die naden gericht is - geen algemene codedoorlezing - een van de meest hoogwaardige dingen die u kunt doen voordat echte gebruikers edge cases raken die u nooit getest heeft. U kunt dat gesprek starten via [het proces van LaunchStudio](https://launchstudio.eu/nl/#process), en het soort enterprise-engineeringdiscipline zien waar het uit put in [Manifera's projectportfolio](https://www.manifera.com/portfolio/).
+De praktische conclusie is niet "vertrouw AI minder" of "schrijf alles met de hand." Het gaat erom weloverwogen te zijn over welke categorie elk onderdeel van uw systeem in valt, en de naden ertussen te behandelen als een specifiek beoordelingsdoel in plaats van een consistentie aan te nemen die nooit daadwerkelijk geverifieerd is. Als u een technische oprichter bent voorbij de prototypefase, is een gestructureerde beoordeling die specifiek op die naden gericht is - geen algemene codedoorlezing - een van de meest hoogwaardige dingen die u kunt doen voordat echte gebruikers edge cases raken die u nooit getest heeft. U kunt dat gesprek starten via [het proces van LaunchStudio](https://launchstudio.eu/#process), en het soort enterprise-engineeringdiscipline zien waar het uit put in [Manifera's projectportfolio](https://www.manifera.com/portfolio/).
 
 ## Echt voorbeeld
 
@@ -67,9 +69,9 @@ Hij bracht CodeCrate naar LaunchStudio voor een volledige beoordeling specifiek 
 > "Ik had beide stukken code afzonderlijk al tientallen keren beoordeeld. Er was iemand nodig die keek naar waar ze elkaar raakten om te zien wat ik niet kon."
 > - **Nikolai Petrov, oprichter, CodeCrate (Vilnius)**
 
-**Kosten en tijdlijn:** € 2.300 (naadaudit, transactionele rotatiefix en gelijktijdigheidstests) - voltooid in 12 werkdagen.
+**Kosten en tijdlijn:** € 2.300 [naadaudit, transactionele rotatiefix en gelijktijdigheidstests] - voltooid in 12 werkdagen.
 
-## Veelgestelde vragen
+## FAQs
 
 ### Vervangt AI traditionele softwareontwikkeling?
 
@@ -95,6 +97,7 @@ Zelden. Fixes richten zich doorgaans op de specifieke naden die tijdens de beoor
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl-NL",
   "mainEntity": [
     { "@type": "Question", "name": "Vervangt AI traditionele softwareontwikkeling?", "acceptedAnswer": { "@type": "Answer", "text": "Nee. AI handelt goed afgebakende, in zichzelf besloten taken efficiënt af, maar systeemniveau-beoordelingen en de naden tussen door AI gegenereerde en handgeschreven code vereisen nog steeds menselijke beoordeling." } },
     { "@type": "Question", "name": "Wat is het meest voorkomende risico bij het mengen van door AI gegenereerde en handgeschreven code?", "acceptedAnswer": { "@type": "Answer", "text": "Inconsistente aannames bij de naden waar de twee elkaar raken, wat bugs zoals race conditions kan veroorzaken, zelfs als elk stuk afzonderlijk correct werkt." } },

@@ -1,5 +1,6 @@
 ---
 Title: "What AI and Software Development Actually Split Between Them Today"
+Description: "See where AI coding ends and human software engineering begins: bounded tasks vs system tradeoffs, mixed-authorship seams, race conditions and audits."
 Keywords: ai and software development, ai software development, ai software engineering, ai saas platform, ai software developers
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -16,7 +17,8 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/what-ai-and-software-development-actually-split-between" }
+  "inLanguage": "en",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/what-ai-and-software-development-actually-split-between-them-today/" }
 }
 </script>
 
@@ -67,15 +69,15 @@ He brought CodeCrate to LaunchStudio for a full review specifically targeting th
 > "I'd reviewed both pieces of code separately a dozen times. It took someone looking at where they met to see what I couldn't."
 > - **Nikolai Petrov, Founder, CodeCrate (Vilnius)**
 
-**Cost & Timeline:** €2,300 (seam audit, transactional rotation fix, and concurrency testing) - completed in 12 business days.
+**Cost & Timeline:** €2,300 [seam audit, transactional rotation fix, and concurrency testing] - completed in 12 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is AI replacing traditional software development?
 
 No. AI handles well-scoped, self-contained tasks efficiently, but system-level judgment calls and the seams where AI-generated and hand-written code meet still require deliberate human review.
 
-### What's the most common risk when mixing AI-generated and hand-written code?
+### What is the most common risk when mixing AI-generated and hand-written code?
 
 Inconsistent assumptions at the seams where the two meet - each piece can work correctly in isolation while still creating bugs, like race conditions, when combined.
 
@@ -97,7 +99,7 @@ Rarely. Fixes are typically targeted at the specific seams identified during rev
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "Is AI replacing traditional software development?", "acceptedAnswer": { "@type": "Answer", "text": "No. AI handles well-scoped, self-contained tasks efficiently, but system-level judgment calls and the seams between AI-generated and hand-written code still require human review." } },
-    { "@type": "Question", "name": "What's the most common risk when mixing AI-generated and hand-written code?", "acceptedAnswer": { "@type": "Answer", "text": "Inconsistent assumptions at the seams where the two meet, which can create bugs like race conditions even when each piece works correctly on its own." } },
+    { "@type": "Question", "name": "What is the most common risk when mixing AI-generated and hand-written code?", "acceptedAnswer": { "@type": "Answer", "text": "Inconsistent assumptions at the seams where the two meet, which can create bugs like race conditions even when each piece works correctly on its own." } },
     { "@type": "Question", "name": "How do I know if my project has this kind of seam risk?", "acceptedAnswer": { "@type": "Answer", "text": "If the codebase has grown incrementally with contributions from different sources over time, especially around concurrency, a targeted review is worth doing rather than assuming consistency." } },
     { "@type": "Question", "name": "Can this kind of issue be caught by normal testing?", "acceptedAnswer": { "@type": "Answer", "text": "Often not. Seam-related bugs like race conditions frequently require tests that specifically simulate concurrent or timing-sensitive scenarios." } },
     { "@type": "Question", "name": "Does fixing this require rewriting the whole system?", "acceptedAnswer": { "@type": "Answer", "text": "Rarely. Fixes are typically targeted at the specific seams identified during review rather than a full rewrite." } }
