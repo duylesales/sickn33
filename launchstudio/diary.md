@@ -5,6 +5,29 @@
 ### Tháng 12
 #### Ngày 10
 
+- **Viết lại 100 bài social EN (`-social.md`) cho tháng 10/2026, mỗi bài một phong cách khác nhau**:
+  - **Thư mục**: [`launchstudio/2026/october-2026/`](file:///Users/duyle/sickn33/launchstudio/2026/october-2026/) (100 file `NN-slug-social.md`).
+  - **9 phong cách luân phiên** giống các cụm trước (Timeline, Myth/Fact, Case File, Before ➜ After, Story, Script, Letter, Quiz, Numbers); mỗi phong cách chỉ lặp lại sau 5-10 bài.
+  - **Đồng nhất dữ liệu**: Mọi con số, giá, thời gian, tên founder/agency và thành phố lấy từ phần "An AI-Native Founder in Action" của bài chính; bài 01-60 giữ nguyên văn câu trích dẫn (ghi tên riêng như trong nguồn), bài 61-100 nguồn không có trích dẫn nên không thêm; không thêm số liệu ngoài nguồn; bỏ dòng chung chung "since 2014 / 160+ projects" của bản cũ vì không thuộc case.
+  - **Giữ nguyên**: Link CTA và dòng hashtag của từng bài; không dùng em dash/en dash; độ dài 189-321 từ (trung bình 256, nguồn tháng 10 ngắn hơn các cụm extra).
+  - **Không đụng tới**: Bài chính EN, bản Dutch và social Dutch (`-social_dutch.md`).
+  - **Trạng thái**: Chưa commit.
+- **Đăng tải bài viết song ngữ EN & NL (Bài 08 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/08-what-it-really-means-to-code-with-ai.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/08-what-it-really-means-to-code-with-ai.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/08-what-it-really-means-to-code-with-ai-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/08-what-it-really-means-to-code-with-ai-dutch.md)
+  - **Tiêu đề EN**: *What It Really Means to Code With AI Once You Need Paying Customers*
+  - **Tiêu đề NL**: *Wat het echt betekent om met AI te coderen zodra u betalende klanten nodig heeft*
+  - **Slug Full Title EN / NL**: `what-it-really-means-to-code-with-ai-once-you-need-paying-customers` / `wat-het-echt-betekent-om-met-ai-te-coderen-zodra-u-betalende-klanten-nodig-heeft`
+  - **Yoast SEO Focus Keyphrase**: EN: `code with ai` / NL: `code with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `08-what-it-really-means-to-code-with-ai_pic.png` và tải lên thư viện media (Attachment ID: `2766`).
+    - **Đăng tải bản EN (Post ID: 2767)**: Trạng thái `publish`, danh mục `[4, 2]` (*Technical*, *Payment*), banner ID `2766`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2768)**: Trạng thái `publish`, danh mục `[41, 51]` (*Technisch*, *Betaling*), kế thừa banner ID `2766`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 08 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/what-it-really-means-to-code-with-ai-once-you-need-paying-customers/](https://launchstudio.eu/en/what-it-really-means-to-code-with-ai-once-you-need-paying-customers/) (Post ID: `2767`)
+    - NL: [https://launchstudio.eu/wat-het-echt-betekent-om-met-ai-te-coderen-zodra-u-betalende-klanten-nodig-heeft/](https://launchstudio.eu/wat-het-echt-betekent-om-met-ai-te-coderen-zodra-u-betalende-klanten-nodig-heeft/) (Post ID: `2768`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 07 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/07-what-ai-and-software-development-actually-split-between-dutch.md)
