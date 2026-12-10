@@ -1,19 +1,34 @@
-🔥 Elena built a prototype using **Cursor** - elena, a former hr manager at a mid-size recruitment agency in rotterdam, saw an opportunity to build a better employee feedback tool, but discovered critical architectural and security bottlenecks before going live. 🧠
+From three weekends in Cursor to a passed penetration test. Elena's path, step by step.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+STEP 1: The idea
+Elena, a former HR manager at a mid-size recruitment agency in Rotterdam, saw room for a better employee feedback tool.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+STEP 2: The build
+Over three weekends in Cursor she built a working web app: anonymous feedback forms, manager dashboards, and sentiment analysis through the OpenAI API. It looked professional and worked perfectly in local testing.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+STEP 3: The pilots
+She began onboarding two pilot companies.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STEP 4: The discovery
+A pilot user found they could see feedback submitted by employees at the other company. Elena's Supabase tables had no Row Level Security policies enabled, the default when AI generates a database schema. Her OpenAI API key was also hardcoded in the frontend JavaScript, visible to anyone who opened browser DevTools.
 
-Elena's application achieved production readiness: Both pilot companies are now live. Elena's app passed a third-party penetration test commissioned by one of the pilot clients. I had no idea my API key was visible in the browser. That alone could have killed the entire project. (€1,600 (Launch Ready package) - completed in 4 business days.). 🚀
+STEP 5: The audit
+LaunchStudio ran a 10-point security audit against the prototype. Six items failed.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-prototype-security-audit-guide
+STEP 6: The fix, not a rebuild
+- Supabase RLS policies, so each company sees only its own feedback.
+- Every API key moved to server-side environment variables.
+- Input validation added.
+- Proper authentication flows configured.
+€1,600 with the Launch Ready package, completed in 4 business days.
+
+STEP 7: The result
+Both pilot companies are live. Elena's app passed a third-party penetration test commissioned by one of the pilot clients.
+
+"I had no idea my API key was visible in the browser. That alone could have killed the entire project." - Elena
+
+Have you opened DevTools on your own app to see what's exposed?
+
+https://launchstudio.eu/en/blog/ai-prototype-security-audit-guide
 
 #LaunchStudio #Manifera #AISaaS #10PointAISecureProto #TechFounders

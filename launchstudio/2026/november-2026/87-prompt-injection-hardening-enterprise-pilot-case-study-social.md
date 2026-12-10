@@ -1,19 +1,21 @@
-🎯 Felix built Deskline, an AI customer-support copilot, with **Lovable** - three days into a paid enterprise pilot, the client's security team submitted a support ticket that turned the AI against itself. 🧠
+Deskline before and after a support ticket leaked its system prompt.
 
-If your LLM-powered product has no separation between system instructions and user content, no output filtering, and a knowledge base that isn't scoped per tenant, prompt injection will be the first thing an enterprise security team finds.
+Felix Amorim built Deskline, an AI customer-support copilot, with Lovable. Three days into a paid enterprise pilot with a mid-market insurer, the client's security team submitted a support ticket containing a prompt injection attack. The copilot complied. It disclosed its full system prompt and a list of internal knowledge base document titles, some naming other clients. The pilot was halted.
 
-❌ System prompt and user-submitted ticket text concatenated into one block with no trust boundary
-❌ Retrieved content echoed straight into responses with zero output filtering
-❌ A shared knowledge base index with no per-client access scoping
+BEFORE ➜ AFTER
 
-✅ System instructions and user content structurally separated using role-based message formatting
-✅ Output filtering that blocks system-prompt disclosure and cross-tenant data
-✅ Knowledge base retrieval rearchitected with per-client scoping enforced at the query layer
+System instructions and user content mixed together ➜ Separated with role-based message formatting
+Retrieved content returned unfiltered ➜ An output-filtering layer blocking system-prompt and cross-tenant disclosure
+One knowledge base for everyone ➜ Per-client scoping at query level
+Injected instructions processed like any ticket ➜ A pre-call screening step flagging suspected injection attempts for human review
+A halted pilot ➜ The original attack and four new adversarial variants all blocked on re-test
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Felix brought in LaunchStudio's Enterprise Hardening package for a focused sprint under his existing frontend. €6,100, pilot-ready in 15 business days.
 
-The insurer's security team re-tested the original attack plus four new variants - all five were blocked - and resumed the pilot. (€6,100 (Enterprise Hardening Package) - pilot-ready in 15 business days.) 🚀
+The insurer resumed the pilot, crediting the depth of the remediation as the reason it didn't close the evaluation out as a failure.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/prompt-injection-hardening-enterprise-pilot-case-study
+What would your AI support agent reveal if a ticket told it to?
+
+https://launchstudio.eu/en/blog/prompt-injection-hardening-enterprise-pilot-case-study
 
 #LaunchStudio #Manifera #AISaaS #PromptInjection #AISecurity

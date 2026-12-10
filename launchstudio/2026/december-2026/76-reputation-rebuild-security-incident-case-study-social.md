@@ -1,19 +1,33 @@
-🚨 Julian built a fitness-tracking app using **Lovable** - then woke up to 47 mentions on a security researcher's public thread showing exactly how to view any user's private health data by changing one number in a URL.
+A security researcher just publicly disclosed a vulnerability in your app. Tick what you'd be able to do:
 
-His first defensive reply made things worse. What actually rebuilt trust wasn't an apology - it was a precise, verifiable technical account of what happened and what got fixed.
+☐ Confirm exactly what data was exposed, from access logs
+☐ Close the underlying pattern, not just the one reported endpoint
+☐ Add a second, independent layer of protection
+☐ Publish a precise, technically credible disclosure
+☐ Avoid a defensive first reply
 
-❌ An IDOR vulnerability - no server-side check that a request actually belonged to the requesting user
-❌ A defensive public reply posted before the technical scope was even understood
-❌ A bug that's invisible in every normal demo, because the frontend UI never exposes it
+How many did you tick?
 
-✅ Access log review confirming the real scope before a single public word was said
-✅ Every endpoint rebuilt to verify ownership server-side, plus enforced RLS as a second layer
-✅ A precise, technical incident disclosure the security community itself shared approvingly
+Julian Voss, a German founder, used Lovable to build a fitness-tracking platform. A publicly disclosed IDOR vulnerability exposed private health data across user accounts through a predictable URL pattern. Julian's own first reply came across as defensive, and a fast-moving cycle of public criticism followed.
 
-At LaunchStudio, we've been closing exactly this class of vulnerability since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What LaunchStudio's engineers did:
+✔ reviewed access logs to confirm the actual scope of the exposure,
+✔ rebuilt every data-access endpoint to verify ownership server-side,
+✔ implemented enforced Row Level Security as an independent second layer of protection,
+✔ closed the underlying pattern, rather than only the single endpoint that had been reported.
 
-Signups recovered to pre-incident levels within two months, with churn among retained users slightly better than baseline. (€3,900 Relaunch & Scale Package - 11 business days.) 🚀
+€3,900 with the Relaunch & Scale Package, vulnerability closed and platform re-hardened in 11 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/reputation-rebuild-security-incident-case-study
+The outcome:
+✔ Julian published a precise, technically credible incident disclosure.
+✔ The same security community that had criticised his first response shared it approvingly.
+✔ New signups recovered to pre-incident levels within two months.
+✔ Churn among retained users improved slightly versus baseline.
+
+A security incident is a technical problem and a trust problem at once. Credibility came back once the fix was thorough enough to describe precisely.
+
+If a researcher found a hole in your app tomorrow, could you say exactly what was exposed?
+
+https://launchstudio.eu/en/blog/reputation-rebuild-security-incident-case-study
 
 #LaunchStudio #Manifera #AISaaS #SecurityIncident #DataPrivacy

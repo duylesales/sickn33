@@ -1,21 +1,27 @@
-🚨 Erik Vosmeijer's Huismeester handles maintenance requests for four housing associations and a property manager in Emmen - about 6,200 homes. The freelancer who built it became slowly unavailable, and Erik had no arrangement because the product was working. Then three things surfaced within a fortnight. 😳
+CASE FILE: Eleven months without an update
 
-A security update had been waiting eleven months. Here's what "nothing broke" can hide: 🧠
+SUBJECT: Huismeester, maintenance-request handling in Emmen run by Erik Vosmeijer, used by four housing associations and a property manager, covering about 6,200 homes. Built with Lovable, taken to production by a freelancer who then became slow to reply. No arrangement in place, because it was working.
 
-❌ A vulnerable image-processing dependency, unpatched for eleven months - on tenant photo uploads
-❌ An expired certificate contractors had been clicking past for nine days
-❌ A nightly summary email that stopped in spring - its absence looked like a quiet week
-❌ Large photo uploads failing silently for months
+FINDINGS (within one fortnight):
+- An image-processing dependency with a published security vulnerability, unpatched for eleven months, while tenants uploaded damage photos.
+- An expired certificate on the contractors' subdomain; contractors had been clicking past the browser warning for nine days.
+- The nightly summary email to each association had stopped in the spring. Its absence looked exactly like a quiet week.
 
-✅ Dependencies updated regularly, tested after each group
-✅ Automated certificate renewal with expiry alerts
-✅ Scheduled jobs that log every run and alert when one doesn't happen
-✅ Error tracking, a verified restore and a written runbook
+CATCH-UP (completed in 7 business days, €3,400):
+- 34 dependencies updated, including the vulnerable one, testing after each group.
+- Certificate management automated across all subdomains, with expiry alerts.
+- The summary job moved to a proper scheduler, with run logging and an alert when an expected run doesn't happen.
+- Monitoring and error tracking, which surfaced another silent failure: larger photo uploads had failed for months, explaining associations' complaints about missing evidence.
+- Backups verified, with a restore timed at 19 minutes, and a runbook written.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we keep the quiet failures from becoming customer complaints. 🔧
+ONGOING: Managed hosting at €49 a month, with a monthly summary.
 
-His result: seven business days and €3,400 of catch-up work, then €49/month managed hosting. The first three monthly summaries showed nine updates and two incidents resolved before any association noticed - and one association cited the arrangement in a contract renewal. 🚀
+VERDICT: The first three summaries showed nine dependency updates, two incidents resolved before any association noticed, and a verified restore. One association cited the arrangement in a contract renewal, having asked what would happen if Erik were unavailable.
 
-👉 What a retainer for a Lovable app actually covers: https://launchstudio.eu/en/blog/lovable-developer-retainer-what-ongoing-support-covers
+STATEMENT: "Nothing had broken, so I assumed nothing needed doing. Meanwhile a security update had been waiting eleven months and a nightly email had quietly stopped in April." - Erik Vosmeijer
+
+What has quietly stopped in your product that would look like a quiet week?
+
+https://launchstudio.eu/en/blog/lovable-developer-retainer-what-ongoing-support-covers
 
 #Maintenance #ManagedHosting #Lovable #PropTech #LaunchStudio #Manifera

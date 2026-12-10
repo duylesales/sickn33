@@ -1,19 +1,25 @@
-🔥 Sophia built a prototype using **Bolt** - sophia, a former teacher in utrecht, used **bolt, but discovered critical architectural and security bottlenecks before going live. 🧠
+Sophia's quiz generator before and after a proper deployment.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Sophia, a former teacher in Utrecht, used Bolt.new to generate a Next.js app: teachers upload a PDF syllabus and Anthropic's Claude API writes a multiple-choice quiz. It worked flawlessly in the Bolt sandbox. Eager to launch before the school year, she clicked the "Deploy to Vercel" integration.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+BEFORE ➜ AFTER
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+A build log full of red errors about "missing environment variables" and "unresolved dependencies" ➜ An app that compiled flawlessly on the first try
+Three days pasting errors into ChatGPT, each fix breaking something else ➜ A diagnosis: the sandbox hid background configuration that never exported with the raw code
+No version control ➜ A proper GitHub repository with a clean commit history
+Missing environment files ➜ .env.production and .env.preview configured, with Anthropic API keys injected as server-only variables
+Broken dependency versions in package.json ➜ Versions fixed and the code pushed to Vercel
+No real address ➜ Her custom domain, quizgen.nl, linked with DNS configured
+A closing launch window ➜ Live within 48 hours
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LaunchStudio's DevOps engineers did the work. €900 for rapid Vercel deployment and GitHub configuration, completed in 2 business days.
 
-Sophia's application achieved production readiness: The app compiled flawlessly on the first try. We linked her custom domain (`quizgen.nl`), configured the DNS records, and Sophia was live within 48 hours. She launched the app to her teacher network, securing 150 paid subscribers in the first week. I almost abandoned the project because I couldn't get it to launch. LaunchStudio handled the server nightmare so I could focus on selling. (€900 (Rapid Vercel Deployment & GitHub Configuration) - completed in 2 business days.). 🚀
+Sophia launched to her teacher network and gained 150 paid subscribers in the first week.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/nextjs-react-ai-app-hosting-vercel
+"I almost abandoned the project because I couldn't get it to launch. LaunchStudio handled the server nightmare so I could focus on selling." - Sophia
+
+How long have you been stuck between a working sandbox and a working deployment?
+
+https://launchstudio.eu/en/blog/nextjs-react-ai-app-hosting-vercel
 
 #LaunchStudio #Manifera #AISaaS #HowtoHostAppsAfterUs #TechFounders

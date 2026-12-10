@@ -1,19 +1,17 @@
-🏥 Owen built a teletherapy scheduling and session-notes platform with **Cursor** - but when a regional therapy network wanted to onboard 40 therapists, their compliance officer flagged that session notes had no encryption and no access audit trail. 🧠
+A regional therapy network wanted to put 40 therapists on Owen's platform. Its compliance officer said not yet.
 
-Healthtech AI prototypes almost never pass a GDPR compliance review on the first try - the tools that build them fast don't reason about special category health data at all.
+Owen had built a teletherapy booking and notes platform for independent therapists in Cursor: scheduling plus session notes. Those notes held sensitive mental health information. The compliance officer flagged two problems. The notes weren't encrypted at rest, and there was no trail of who had accessed them.
 
-❌ Sensitive session notes stored without field-level encryption at rest
-❌ No audit trail of who viewed or edited a patient's notes, or when
-❌ RLS too broad to limit access to only the assigned therapist and patient
+Owen engaged LaunchStudio for an Enterprise Hardening sprint aimed at the network's specific requirements.
 
-✅ Field-level encryption for all sensitive session and health data
-✅ Granular RLS limiting access to the assigned therapist and patient only
-✅ Full audit logging of every note view or edit, ready for compliance review
+The team implemented field-level encryption for session notes. They built granular RLS policies so only the assigned therapist and the patient can read a note. And they added audit logging for every note view or edit, so access can always be answered for. €5,800 with the Enterprise Hardening Package, compliance remediation completed in 10 business days.
 
-At **LaunchStudio**, we've been hardening AI-generated healthtech prototypes for compliance since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Owen resubmitted, and the platform passed the network's compliance review. All 40 therapists were onboarded within the month.
 
-Owen's platform passed the therapy network's compliance review on resubmission and onboarded all 40 therapists within the month, with a documented audit trail now serving as a standing credibility asset. (€5,800, Enterprise Hardening Package - compliance remediation completed in 10 business days.) 🚀
+The audit trail didn't just unlock one deal. It now stands as a credibility asset for every future network partnership Owen pursues.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/healthtech-gdpr-compliance-case-study
+If a compliance officer asked who read a sensitive record last week, could you answer?
+
+https://launchstudio.eu/en/blog/healthtech-gdpr-compliance-case-study
 
 #LaunchStudio #Manifera #AISaaS #HealthTech #GDPRCompliance

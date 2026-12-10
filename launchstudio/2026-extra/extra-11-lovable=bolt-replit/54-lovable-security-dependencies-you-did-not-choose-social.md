@@ -1,21 +1,29 @@
-🚨 Denise Kuiper ran Boekhoudmaat in Lovable: a lightweight bookkeeping helper for 150 freelancers across Utrecht and Amersfoort. A prospective customer's accountant asked whether third-party dependencies were audited for security vulnerabilities. When Denise ran `npm audit`, the terminal exploded with 4 high-severity CVEs in unpinned packages imported automatically by the AI builder. 😳
+CASE FILE: Two hundred alerts, four that mattered
 
-AI generators import dozens of third-party npm packages to fulfill prompts quickly. Here's how to manage unvetted supply chain risks: 🧠
+SUBJECT: Boekhoudmaat, a lightweight bookkeeping helper built in Lovable by Denise Kuiper, used by around 150 freelancers across Utrecht and Amersfoort.
 
-❌ AI builders pulling in bloated, abandoned npm libraries with known security vulnerabilities
-❌ Unpinned dependencies in `package.json` leading to non-reproducible builds and sudden breakage
-❌ Exposing applications to malicious supply-chain attacks through uninspected transitive dependencies
-❌ Failing enterprise vendor assessments due to unresolved critical CVE alerts in automated scans
+TRIGGER: A prospective customer's accountant asked whether she kept dependencies up to date. She ran an audit for the first time in fourteen months.
 
-✅ Audit the dependency tree and remove unused, redundant, or deprecated third-party libraries
-✅ Lock package versions strictly using `package-lock.json` to guarantee reproducible builds
-✅ Automate vulnerability scanning in CI pipelines using GitHub Dependabot or Snyk
-✅ Document a clear dependency review process to provide immediate confidence to enterprise auditors
+FIRST READING: Over two hundred issues. An evening reading about supply-chain attacks. A conclusion that the product was indefensible.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit and trim AI-generated dependency trees to protect your application from supply chain vulnerabilities. 📦
+TRIAGE (three hours):
+- Roughly three-quarters concerned build tooling that never reaches a user's browser or her server.
+- Another portion sat in code paths the app didn't use.
+- Four genuinely mattered: an outdated authentication helper with a documented flaw, two packages in the file-upload path, and an abandoned input-parsing library untouched for four years.
 
-Her result: Denise Kuiper completed the dependency audit and remediation in 4 business days for €1,450 (lockfile and reproducible builds, triage, four CVE remediations, update config, documentation). The accountant approved Boekhoudmaat immediately, and monthly dependency reviews now take under 15 minutes. 🚀
+REMEDY (completed in 4 business days, €1,450):
+- A lockfile committed; the project had none, so builds weren't reproducible.
+- The four material issues resolved, the abandoned library replaced by a maintained equivalent.
+- Thirty-one unused packages from deleted features removed.
+- Automated updates: security issues raised immediately, everything else batched monthly.
+- A one-page triage rule, so future audits take ten minutes to assess.
 
-👉 Audit and secure your AI app's third-party dependencies today: https://launchstudio.eu/en/blog/lovable-security-dependencies-you-did-not-choose
+VERDICT: The accountant's question was answered with a documented process. The monthly review now takes Denise under fifteen minutes, with two security items acted on in nine months.
+
+STATEMENT: "Two hundred alerts made me feel like my product was made of wet paper. Four of them were real, and I could not tell which four without someone showing me how to look." - Denise Kuiper
+
+When did you last run a dependency audit, and could you tell which alerts are real?
+
+https://launchstudio.eu/en/blog/lovable-security-dependencies-you-did-not-choose
 
 #Security #Dependencies #npm #Cybersecurity #LaunchStudio #Manifera

@@ -1,19 +1,20 @@
-🌐 Ines switched DNS herself to move her Bolt-built project management tool onto a custom domain - Google OAuth login broke for all 400 active users within 20 minutes.
+Ines's custom domain move before and after doing it properly.
 
-"It's just DNS" is the assumption that breaks logins, payments, and email deliverability all at once.
+Ines had grown her Bolt-built project management tool for creative agencies to roughly 400 active users on Bolt's default subdomain, with Stripe subscriptions live and working. Then she switched DNS to her new custom domain herself. Within twenty minutes, Google OAuth login broke, locking active users out mid-workday across several time zones. She brought in LaunchStudio to do the migration properly.
 
-❌ OAuth callback URLs still pointing at the old domain the moment DNS flips
-❌ Stripe webhooks updated too early - or too late - silently dropping payment confirmations
-❌ SPF/DKIM/DMARC records never configured, so password reset emails quietly bounce
+BEFORE ➜ AFTER
 
-✅ A staged migration with dual-domain support during the full DNS propagation window
-✅ Webhook and OAuth cutover only after each is verified working on the new domain
-✅ Old domain kept as a redirect, not deactivated, catching every lingering bookmark and link
+A do-it-yourself DNS switch ➜ A full pre-migration audit
+One domain at a time ➜ Dual-domain support for the propagation window
+OAuth callbacks broken by the switch ➜ OAuth callback updates staged, and applied only once verified
+Stripe webhooks at risk ➜ Webhook updates staged and verified the same way
+Finding out from locked-out users ➜ The transition monitored in real time
+Login failures within twenty minutes ➜ Zero reported login failures, zero missed payment webhooks, and no customer-visible downtime through the 48-hour DNS propagation window
 
-At **LaunchStudio**, we've been executing exactly this kind of zero-downtime migration since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€1,400 with the Launch Ready Package, audited, migrated and verified in 5 business days.
 
-Ines's migration completed with zero login failures, zero missed webhooks, and no customer-visible downtime. (€1,400 - Launch Ready Package, migrated and verified in 5 business days.) 🚀
+What breaks in your app the moment its domain changes?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/bolt-prototype-custom-domain-migration-case-study
+https://launchstudio.eu/en/blog/bolt-prototype-custom-domain-migration-case-study
 
 #LaunchStudio #Manifera #AISaaS #ZeroDowntime #Bolt

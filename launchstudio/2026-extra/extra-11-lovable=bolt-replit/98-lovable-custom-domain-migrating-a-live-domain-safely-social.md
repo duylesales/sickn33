@@ -1,21 +1,35 @@
-🚨 Vincent Bogaers's Taxatierapport produces property valuation reports for nineteen estate agents and four valuation firms around Bergen op Zoom and Roosendaal. He moved hosting and consolidated DNS on a Thursday afternoon. The site was up on the new host in twenty minutes. He considered it done. 😳
+A letter to the founder about to move their DNS
 
-For three days, every email to his domain was rejected - including the address printed on every valuation report. Here's what a domain move can silently break: 🧠
+Dear founder,
 
-❌ Mail exchange records never recreated
-❌ Login callbacks still naming the old hosting address - nobody could sign in
-❌ A payment webhook pointing at the old address: eleven days of subscription events lost
-❌ Hosting move and registrar transfer planned together
+The site coming back up doesn't mean the move is done. Inventory everything that uses the domain first.
 
-✅ MX, SPF, DKIM and DMARC restored and delivery tested against four major providers
-✅ Both addresses registered for login callbacks during the transition
-✅ The webhook repointed with signature verification and deduplication, and eleven days reconciled
-✅ Lower TTLs, a zone export, a full inventory of everything using the domain - and the registrar transfer done separately
+Vincent Bogaers built Taxatierapport with Lovable, property valuation reporting for nineteen estate agents and four valuation firms around Bergen op Zoom and Roosendaal. Reports are emailed to clients and lenders.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we migrate live domains without losing a single email. 🌐
+He moved hosting and consolidated DNS at the same provider. He recreated the site records, switched name servers on a Thursday afternoon, and the site came up in twenty minutes.
 
-His result: five business days and €2,800 later, the registrar transfer three weeks on was uneventful and the inventory now guides every DNS change. The rejected mail couldn't be recovered - he estimates it cost him one valuation firm's trust for most of a year. 🚀
+What hadn't come along:
+- the mail exchange records, so for three days every message to the domain was rejected, including the contact address printed on every report, and the address lenders replied to,
+- the authentication callback URLs, still naming the old address, so nobody could log in, and agents spent Friday thinking the system was "having a moment",
+- the subscription payment webhook, so eleven days of events went unrecorded, including two cancellations that kept access.
 
-👉 Migrating a live domain safely: https://launchstudio.eu/en/blog/lovable-custom-domain-migrating-a-live-domain-safely
+Five business days of work:
+- mail records restored with SPF, DKIM and DMARC, delivery tested against four providers and checked over the following week,
+- the rejected mail couldn't be recovered, so Vincent contacted every agent and the four lenders he could identify,
+- callbacks corrected, with both addresses registered during the transition,
+- the webhook repointed with signature verification and deduplication, and the eleven days reconciled,
+- lower TTLs, a documented zone export and a full inventory of everything using the domain,
+- the planned registrar transfer postponed and done separately three weeks later, uneventfully.
+
+€2,800. Vincent estimates the lost email cost him one valuation firm's trust for most of a year.
+
+"The site was up in twenty minutes and I thought I had done it. For three days every email to my company was rejected, including the address printed on every report I had ever sent." - Vincent Bogaers
+
+One change at a time,
+The LaunchStudio team
+
+P.S. Could you list everything that depends on your domain right now?
+
+https://launchstudio.eu/en/blog/lovable-custom-domain-migrating-a-live-domain-safely
 
 #DNS #Lovable #CustomDomain #EmailDeliverability #LaunchStudio #Manifera

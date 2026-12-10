@@ -1,21 +1,38 @@
-🚨 Erik Vlietstra ran Salarisplan in Lovable: a payroll-preparation tool for 11 accountancy practices around Zwolle holding employee salaries and IBAN details. When a client employee's mobile phone was stolen, Salarisplan lacked Two-Factor Authentication recovery flows and session revocation - forcing Erik into an emergency manual database intervention while fearing payroll data manipulation. 😳
+Salarisplan's account takeover, in numbers.
 
-Two-Factor Authentication is only half the battle. If your account recovery flow is weak, attackers bypass 2FA entirely: 🧠
+11 accountancy practices
+Use Erik Vlietstra's Salarisplan, a Lovable-built payroll-preparation tool around Zwolle, holding employee data and payment instructions.
 
-❌ Offering basic username/password logins without mandatory Two-Factor Authentication (2FA/MFA) for financial tools
-❌ Lacking cryptographic offline backup recovery codes for users who lose their authenticator app
-❌ No instant 'Sign out of all devices' session revocation mechanism when an employee leaves or loses a device
-❌ Weak account recovery flows (like simple email reset links) that completely bypass 2FA protections
+6 months
+Since two-factor authentication had been added. It worked.
 
-✅ Implement mandatory Time-based One-Time Password (TOTP) 2FA using Supabase Auth MFA
-✅ Generate cryptographically hashed, single-use backup recovery codes upon 2FA setup
-✅ Enforce immediate server-side session revocation across all active refresh tokens on password change
-✅ Build organization-level administrative override flows with mandatory dual-approval
+0 recovery design
+The enrolment screen showed codes but nothing insisted they be saved. When a user lost a phone, Erik disabled the second factor by hand after an email exchange.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we architect enterprise MFA and bulletproof account recovery systems that protect mission-critical business data. 🔐
+1 email in March
+Claiming to be a bookkeeper at one practice with a new phone and a deadline. It used the practice's real name and a publicly inferable payroll date, and applied pressure.
 
-His result: Erik Vlietstra completed the 2FA and account recovery overhaul in 6 business days for €2,700 (recovery codes, device management, re-authentication, security notifications, organisation enforcement). Zero financial loss occurred, all 11 practices remained on board, and two recovery requests since have been handled self-service without issue. 🚀
+1 helpful founder
+Erik disabled the second factor and sent a reset link. It wasn't her.
 
-👉 Implement enterprise Two-Factor Authentication and secure recovery in your app: https://launchstudio.eu/en/blog/ai-app-security-two-factor-and-account-recovery
+2 employee records
+With payment details altered.
+
+1 day
+Until the practice's own review caught the change, before any payment ran. No financial loss.
+
+7 fixes
+Proper recovery codes with mandatory acknowledgement and single use. Device management. Re-authentication to disable a factor, change an email or alter payment details. Security notifications for every such event. Organisation-level enforcement. Recovery moved to each practice's own administrator. A written evidence rule for cases that still reach support.
+
+2 recovery requests since
+Handled by practice administrators, without Erik.
+
+6 business days, €2,700
+
+"My authentication was fine. The way in was me, being helpful, on a Tuesday morning, to someone who sounded like they were having a bad day." - Erik Vlietstra
+
+What would you do if someone emailed tomorrow saying they'd lost their phone?
+
+https://launchstudio.eu/en/blog/ai-app-security-two-factor-and-account-recovery
 
 #Cybersecurity #MFA #TwoFactor #Supabase #LaunchStudio #Manifera

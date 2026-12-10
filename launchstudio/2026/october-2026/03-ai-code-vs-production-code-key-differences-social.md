@@ -1,19 +1,30 @@
-🔥 Priya built a prototype using **Lovable** - priya, a supply chain manager at a mid-size logistics company in singapore, built a fleet tracking dashboard using **lovable** over a single weekend, but discovered critical architectural and security bottlenecks before going live. 🧠
+CASE FILE: A fleet dashboard that showed every driver to everyone
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+SUBJECT: Priya, a supply chain manager at a mid-size logistics company in Singapore. Built a fleet tracking dashboard in Lovable over one weekend: GPS data from an API, vehicles on an interactive map, delivery time estimates. Her manager approved a pilot with 15 drivers.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+INCIDENT (day two of the pilot): The dashboard exposed every driver's live location to every other driver, including drivers from a competing logistics partner sharing the same API.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+EVIDENCE:
+- No Row Level Security on the Supabase database.
+- The Google Maps API key embedded in frontend JavaScript.
+- Within 48 hours, the company's API quota was exhausted by unauthorised external requests using the scraped key.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+REMEDY (LaunchStudio, seven production gaps closed):
+- Environment variables for every API key.
+- RLS policies isolating each company's fleet data.
+- httpOnly cookie-based authentication with short-lived tokens.
+- Rate limiting on API endpoints.
+- Error monitoring with Sentry.
+- Build optimisation that cut the JavaScript bundle by 72%.
+- Uptime monitoring with automated alerts.
+€3,200 with the Launch & Grow package plus €49 a month hosting, completed in 8 business days.
 
-Priya's application achieved production readiness: The pilot expanded to 45 drivers across three logistics partners. Each partner sees only their own fleet data. The dashboard has maintained 99.8% uptime over three months. The Lovable prototype got us the green light. LaunchStudio made it something we could actually trust with our operations. (€3,200 (Launch & Grow package) + €49/month hosting - completed in 8 business days.). 🚀
+OUTCOME: The pilot grew to 45 drivers across three logistics partners. Each partner sees only its own fleet. The dashboard has held 99.8% uptime over three months.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-code-vs-production-code-key-differences
+STATEMENT: "The Lovable prototype got us the green light. LaunchStudio made it something we could actually trust with our operations." - Priya
+
+If a stranger scraped your API key today, how long until your quota ran out?
+
+https://launchstudio.eu/en/blog/ai-code-vs-production-code-key-differences
 
 #LaunchStudio #Manifera #AISaaS #TransitioningAIToCod #TechFounders

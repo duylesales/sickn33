@@ -1,21 +1,36 @@
-🚨 Lotte Wijnands' Dienstrooster schedules shifts for three residential care organisations around Assen - about 280 care workers across eleven locations. Shifts were being changed without notice, and one weekend a location had one qualified person instead of three. The organisation asked who made the changes. The app had no idea. 😳
+A letter to the founder whose app stores only the current state
 
-It stored the current roster and nothing else. Here's what logging an AI-built app usually lacks: 🧠
+Dear founder,
 
-❌ No history of who changed what, or when
-❌ No record of logins, failed logins or role changes
-❌ No error tracking - so a broken background job fails silently for weeks
-❌ Logs that are themselves personal data, with no retention rules
+One day someone will ask who changed something. Make sure your app can answer.
 
-✅ An append-only audit trail: actor, time, origin, before and after values
-✅ Security events logged, not just business events
-✅ Error tracking with alerts - including for a job that stops running
-✅ Retention per category, and a change history visible in the interface
+Lotte Wijnands built Dienstrooster with Lovable, shift scheduling for three residential care organisations around Assen: about 280 care workers across eleven locations.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we put the records in place before somebody asks a question you cannot answer. 📜
+A team leader complained:
+- shifts changed without notice,
+- staff arriving for shifts that no longer existed,
+- one weekend, a location left with one qualified person instead of three,
+- at least nine weeks of it.
 
-Her result: seven business days and €3,600 later, error tracking immediately revealed a notification job that had failed for six weeks - explaining most of the complaint. Two later disputes were settled in minutes from the history, which became the feature team leaders mention most. 🚀
+The organisation wanted to know who had made the changes. The app stored the roster's current state and nothing else. No history, no change log, no login log. The only evidence was in people's memories and a WhatsApp group.
 
-👉 The logging and audit trails you will need: https://launchstudio.eu/en/blog/ai-app-security-logging-and-audit-trails-you-will-need
+Seven business days of work:
+- an append-only audit table recording actor, timestamp, origin and before-and-after values for every roster change, written in the same transaction and not writable by the app's ordinary account,
+- security events logged: logins, failed logins, role changes, bulk operations,
+- an error tracker, which immediately revealed a shift-notification job failing for six weeks, explaining much of the "no notice" complaint,
+- alerts on error spikes and on the notification job not running,
+- retention per category, with audit access limited to organisation administrators,
+- a change history in the interface, so team leaders can see who altered a shift.
+
+The original nine weeks couldn't be reconstructed, and the organisations were told so plainly. Two later disputes were settled in minutes from the history, which became the feature team leaders mention most. €3,600.
+
+"They asked who changed the roster and the honest answer was that my application had no idea. Not that it was hard to find out - it had never recorded it." - Lotte Wijnands
+
+Record it from the start,
+The LaunchStudio team
+
+P.S. If a customer asked who changed a record last Tuesday, could you tell them?
+
+https://launchstudio.eu/en/blog/ai-app-security-logging-and-audit-trails-you-will-need
 
 #AppSecurity #AuditTrail #Lovable #CareTech #LaunchStudio #Manifera

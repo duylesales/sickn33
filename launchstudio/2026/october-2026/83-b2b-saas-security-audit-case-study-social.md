@@ -1,19 +1,30 @@
-📋 Radu built his B2B tool in **Lovable** and had happy customers - until an enterprise lead sent a full SIG Lite security questionnaire, and his honest answers flagged gaps on nearly every question.
+CASE FILE: A security questionnaire that nearly stalled a $60,000 deal
 
-A B2B security review isn't a demo. It's a checklist, and gaps read as risk, not honesty.
+SUBJECT: Radu, founder of a B2B workflow automation tool built with Lovable over four months. Several happy mid-market customers.
 
-❌ Row Level Security present in the schema but missing from tables added later in development
-❌ Shared admin logins with zero individual access accountability
-❌ No audit logging, no incident response plan, no documented data retention policy
+TRIGGER: An inbound enterprise lead sent a full SIG Lite security questionnaire.
 
-✅ RLS audited and corrected across every table, tested against cross-tenant access attempts
-✅ Individual accounts, role-based access, and centralized audit logging of who touched what
-✅ Documented incident response, data retention policy, and dependency vulnerability scanning
+FINDINGS: Radu's honest first-pass answers flagged so many unresolved gaps that his champion inside the prospect warned him privately the deal would probably stall in procurement.
 
-At **LaunchStudio**, we've been closing exactly these gaps since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LESSON: Happy customers aren't evidence a security team can score. A questionnaire asks what you can prove, not what you intend.
 
-Radu resubmitted a questionnaire the prospect's security team approved, and the $60,000 ARR deal closed on schedule. (€3,200 - Launch & Grow Package, remediated and documented in 6 business days.) 🚀
+APPROACH: Instead of a broad rewrite, Radu brought in LaunchStudio for a sprint built around the questionnaire itself.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/b2b-saas-security-audit-case-study
+REMEDY (LaunchStudio, focused 6-day sprint, €3,200, Launch & Grow Package), aimed at exactly the controls the questionnaire scored:
+- consistent Row Level Security,
+- individual access accountability,
+- centralised audit logging,
+- documented incident response,
+- documented data retention policies.
+
+OUTCOME:
+- Radu resubmitted the questionnaire.
+- The prospect's security team approved it with only two minor follow-up questions.
+- The $60,000 ARR contract closed on the original timeline, with no extra procurement delay.
+- The controls stay in place for the next enterprise questionnaire.
+
+If an enterprise lead sent you a security questionnaire today, how many answers would be honest gaps?
+
+https://launchstudio.eu/en/blog/b2b-saas-security-audit-case-study
 
 #LaunchStudio #Manifera #AISaaS #B2BSecurity #EnterpriseSales

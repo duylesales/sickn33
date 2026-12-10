@@ -1,19 +1,34 @@
-🌍 Amara got three quotes to make her **Bolt**-built freight-tracking app production-ready - offshore, nearshore, and LaunchStudio - and only one of them didn't want to throw away her frontend. 🧠
+Three quotes, one question: will my UI survive? Amara's path, step by step.
 
-If your production-readiness quote starts with "let's rebuild it properly," you're not paying for a fix - you're paying to re-derive weeks of UX decisions your users already validated.
+STEP 1: The MVP
+Amara built a freight-tracking app for independent truckers in Bolt over three weeks.
 
-❌ Offshore shops (€6,000–€15,000) ask for Figma files, not your repo, and rebuild the UI from screenshots
-❌ Nearshore agencies (€20,000–€40,000) solve the time zone gap but still default to a full rebuild from a requirements doc
-❌ Both models treat RLS gaps, unsigned webhooks, and exposed API keys as reasons to start over instead of reasons to harden
+STEP 2: The quotes
+Before taking paying customers, she collected three quotes to make it production-ready:
+- an offshore team in Lahore: €7,500, asking for her Figma files to "rebuild the dashboard cleanly",
+- a nearshore agency in Bucharest: €24,000, wanting a full requirements document first,
+- LaunchStudio: asking for read access to her Bolt-exported GitHub repository.
 
-✅ Auditing the existing GitHub repository instead of requesting a design brief
-✅ Enforcing Row Level Security scoped to the authenticated carrier, not the whole fleet
-✅ Moving exposed API keys into secure server-side Edge Functions
+STEP 3: The question
+She asked all three whether her existing UI would survive. Offshore and nearshore both said they'd rebuild the frontend from scratch as part of "doing it properly".
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STEP 4: The audit
+LaunchStudio's engineers audited her existing Supabase schema instead, and found:
+- RLS disabled on the shipments table, so any authenticated driver could query any other carrier's load data,
+- no webhook listener on the Stripe integration,
+- the Mapbox API key exposed in client-side JavaScript.
 
-Amara's exact dashboard, map view, and driver onboarding flow shipped unchanged - RLS now scopes every shipment query to the authenticated carrier's own fleet. (€3,200 (Launch & Grow Package) - production-ready and deployed in 11 business days.) 🚀
+STEP 5: The fix
+- RLS now scopes every shipment query to the authenticated carrier's own fleet.
+- A signed webhook confirms every payment server-side.
+- The Mapbox key moved into a server-side Edge Function.
+€3,200 with the Launch & Grow Package.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/offshore-vs-nearshore-vs-launchstudio
+STEP 6: Shipped
+Production-ready and deployed in 11 business days. Amara's exact dashboard, map view and driver onboarding flow shipped unchanged.
+
+Before you accept a quote, have you asked whether your UI will survive it?
+
+https://launchstudio.eu/en/blog/offshore-vs-nearshore-vs-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #OffshoreVsNearshore #CustomSoftwareDevelopment

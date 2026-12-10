@@ -1,23 +1,23 @@
-🚨 She put off booking a call for a MONTH - not because of price, but because she didn't know what would happen next. Here's exactly what happens. 🔍
+Myths that keep founders from booking an intro call, tested by one who hesitated for weeks.
 
-Uncertainty about process stops more founders than price ever does. So here's the full 7-step walkthrough, no mystery: 📋
+Puck Willems, a children's activity coordinator in Culemborg, built SpeelAgenda with v0: AI suggestions for age-appropriate local activities and events, based on children's ages and interests. She put off booking LaunchStudio's introductory call because she didn't know what would actually happen.
 
-1️⃣ Free 15-min call - describe your product in plain language
-2️⃣ Codebase review against the 7-layer production stack
-3️⃣ Fixed, itemized quote - no vague ranges, zero obligation
-4️⃣ Development begins - your frontend stays the fixed starting point
-5️⃣ Regular progress updates - never radio silence
-6️⃣ Testing (including cross-account isolation checks) - you review it yourself
-7️⃣ Launch on YOUR domain, YOUR accounts, full code ownership
+MYTH: You'll be pressured into a big purchase.
+FACT: Her 15-minute call covered her prototype, her goal of launching before the new school year, and her worry about her design. A codebase review then identified the concrete gaps: no real authentication, no way to charge her planned small monthly fee, and no proper data isolation between parent accounts. She received a fixed quote of €2,250 with an 11-business-day timeline. No pressure, no upsell beyond what the project needed.
 
-🔎 Behind Step 2: each of the 7 layers gets its own pass/fail/partial verdict - never a vague "needs work" - which is exactly why the quote in Step 3 can be itemized instead of padded.
+MYTH: Once you approve, you lose sight of the work.
+FACT: Development came with weekly progress updates, given her school-year deadline.
 
-What never happens: surprise redesigns, hourly billing surprises, upsell pressure. 🛡️
+MYTH: Testing is something the agency does without you.
+FACT: Before delivery, Puck personally verified that two separate parent test accounts couldn't see each other's children's data.
 
-At **LaunchStudio**, backed by Manifera, this exact process is what removed her month of hesitation. 🚀
+MYTH: Your design will be changed.
+FACT: SpeelAgenda launched on her own domain, in her own accounts, with her original design completely unchanged, three days before her self-imposed school-year deadline. Every step unfolded exactly as described on the first call.
 
-Her result: launched 3 days before her deadline, exactly as described upfront - zero surprises.
+"I'd put off booking the call for a month because I didn't know what I was actually signing up for. Every step happened exactly like they described it upfront - no surprises, no pressure, no changes to my design I didn't agree to first." - Puck Willems, SpeelAgenda
 
-👉 Read the full transparent process: https://launchstudio.eu/en/blog/launchstudio-process-after-15-minute-call
+What's actually stopping you from booking the first conversation?
+
+https://launchstudio.eu/en/blog/launchstudio-process-after-15-minute-call
 
 #LaunchStudio #Manifera #AINativeFounder #SaaS #ProductLaunch #Transparency

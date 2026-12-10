@@ -1,19 +1,36 @@
-⚖️ Astrid was three weeks from launching her HR platform (built in **Lovable**) when a prospect's IT department asked for her Data Processing Agreement. She didn't have one - "delete my account" just flipped a status flag.
+Three weeks from launch, and asked for a DPA. Astrid's GDPR fix, in numbers.
 
-"I'll deal with GDPR later" is one of the most expensive decisions a founder can make.
+2 markets
+Dutch and German SMBs, the target for Astrid's HR onboarding platform built with Lovable.
 
-❌ "Deleted" accounts that just deactivate, never actually erasing the underlying records
-❌ Cookie banners that don't actually block tracking scripts before consent is given
-❌ Third-party integrations with zero documented Data Processing Agreements on file
+3 weeks
+From launch, when a prospective customer's IT department asked for her Data Processing Agreement and a description of her data deletion process.
 
-✅ Genuine data deletion across every table and every connected third-party processor
-✅ Real consent gating so tracking scripts only fire after explicit opt-in
-✅ Documented processor agreements and audit logging, ready for any vendor review
+0 of 2
+She had neither.
 
-At **LaunchStudio**, we've been building this compliance layer in since 2014 through Manifera, across 160+ delivered projects. 🛡️
+1 status flag
+What "deleting" a user actually did in her app.
 
-Astrid's prospect approved the vendor review on first submission - no stalled deal, no scramble. (€2,400 - Launch & Grow Package, remediated and documented in 9 business days.) 🚀
+3 integrations
+An email tool, an analytics platform and her AI provider, with no documented agreements on file.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/real-cost-ignoring-gdpr-eu-launch
+4 fixes from LaunchStudio
+- Genuine deletion that removes records across every connected table and sends deletion requests to third-party processors.
+- A data export function.
+- Cookie consent configured so tracking scripts fire only after explicit opt-in.
+- Processor agreements documented for all three integrations.
+
+9 business days
+Audited, remediated and documented. €2,400 with the Launch & Grow Package.
+
+1st submission
+The prospective customer's IT department approved the vendor review on the first try.
+
+Her app launched with a documented, defensible compliance posture instead of a liability waiting to surface.
+
+What actually happens in your database when a user asks to be deleted?
+
+https://launchstudio.eu/en/blog/real-cost-ignoring-gdpr-eu-launch
 
 #LaunchStudio #Manifera #AISaaS #GDPR #DataProtection

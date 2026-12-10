@@ -1,21 +1,32 @@
-🚨 Joris Veenstra made his Replit project public for one afternoon so a friend could help debug it. Then he forgot. Routeplan - a delivery-route tool for a courier and two caterers around Leiden - stayed public for four months, with three live credentials in its files. The signal: a mapping invoice nine times the usual amount, from three continents. 😳
+Public for an afternoon, forgotten for four months (dramatized, real facts)
 
-On Replit, the default posture is openness. Here's where keys actually leak: 🧠
+JORIS: (months ago) Can you look at this bug? I'll make the project public for an afternoon.
+FRIEND: Sure.
+(He forgets to switch it back.)
 
-❌ Credentials in project files, readable by anyone once the project is public
-❌ Forks that copy the code - and every secret written into it
-❌ Collaborators who keep access long after the work is done
-❌ Version history that still contains the key you thought you deleted
+Joris Veenstra built Routeplan on Replit, a delivery-route tool used by a courier company and two catering businesses around Leiden. The project files held a mapping API key, an email provider key and a database connection string, all added before he learned to use the secrets mechanism.
 
-✅ Revoke and reissue every credential that was ever exposed
-✅ Restrict keys by domain and set a hard monthly spending cap
-✅ Move third-party calls behind your own server-side endpoint with rate limits
-✅ Audit collaborators and history - then keep a deliberately empty public demo
+(Four months later.)
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit Replit projects before someone else's usage does it for you. 🔐
+JORIS: This mapping invoice is about nine times the usual.
+ENGINEER: Usage is coming from addresses on three continents.
+JORIS: My customers are in Leiden.
+ENGINEER: Your project's been public the whole time. With the keys in it.
 
-His result: four business days and €1,750 later, all keys were rotated and capped, six collaborators removed - four of whom Joris could not identify - and a fourth key found in the history. The provider credited part of the fraudulent usage, and costs returned to normal within a week. 🚀
+Four business days of work:
 
-👉 The Replit security audit you can run this afternoon: https://launchstudio.eu/en/blog/replit-security-forks-secrets-and-public-projects
+ENGINEER: All three credentials revoked and reissued. The mapping key restricted by domain, with a hard monthly cap. Mapping calls behind a server-side endpoint that authenticates and rate-limits per account.
+JORIS: And the rest?
+ENGINEER: The email key into secrets, with the sending domain verified. The database string replaced. Project private. Six collaborators removed.
+JORIS: Six? I only know two of them.
+ENGINEER: And version history shows a fourth credential from your second week. Rotated. Spending limits on every metered service.
+
+The provider credited part of the fraudulent usage once he showed the restriction and architectural change. Costs returned to normal within a week, and a deliberately empty public demo copy now exists for sharing. €1,750.
+
+"I made it public for an afternoon so a friend could help me, and forgot. Four months later I was paying for other people's map lookups on three continents." - Joris Veenstra
+
+Is any project of yours still public from the day you asked for help?
+
+https://launchstudio.eu/en/blog/replit-security-forks-secrets-and-public-projects
 
 #Replit #AppSecurity #APIKeys #VibeCoding #LaunchStudio #Manifera

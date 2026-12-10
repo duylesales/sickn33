@@ -1,21 +1,25 @@
-🚨 Ravi Mehta built Vintagehoek in Lovable: a marketplace for second-hand furniture in Haarlem. Sellers took photos at home and listed items. But an audit revealed uploaded images retained unstripped EXIF metadata - exposing sellers' private home GPS coordinates - while uncompressed 8MB smartphone photos exhausted cloud bandwidth and crashed mobile browsers. 😳
+Myths about photo uploads in a marketplace.
 
-File uploads are the single most dangerous vector for security breaches and storage cost spikes. Here is the production upload standard: 🧠
+Ravi Mehta built Vintagehoek in Lovable, a marketplace for second-hand furniture in and around Haarlem. Sellers photograph items at home and list them; buyers browse and arrange collection.
 
-❌ Uploading files directly to public storage buckets without stripping sensitive EXIF GPS location data
-❌ Allowing uncompressed 5–10MB phone images to overload mobile browsers and inflate CDN bandwidth bills
-❌ Accepting file extensions without inspecting true underlying file MIME magic bytes on the server
-❌ Generating public, permanent URLs for private documents instead of time-limited signed links
+MYTH: Storage costs just follow your listing count.
+FACT: Storage ran four times what the listing count suggested. Photos were stored and served at full camera resolution, and deleted listings never removed their images.
 
-✅ Strip all EXIF geolocation metadata automatically on upload before saving files to storage
-✅ Compress, resize, and convert images to WebP format via an automated serverless image pipeline
-✅ Verify file types using server-side magic-byte inspection to permanently block malicious payloads
-✅ Store private files in private storage buckets accessible only via cryptographically signed URLs
+MYTH: Nobody can find a file unless you share the link.
+FACT: Files were named from the upload, so addresses were guessable. And the bucket was public.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we engineer hardened, optimized file upload pipelines that protect privacy and slash storage overhead. 🖼️
+MYTH: A photo of a chair is just a photo of a chair.
+FACT: Originals kept their embedded capture coordinates. Anyone could download a listing image and read the seller's home location, even for listings deleted months earlier. The seller who reported it found her own address by opening her photo's details.
 
-His result: Ravi Mehta completed the file upload overhaul in 6 business days for €2,650 (upload validation, metadata stripping, image pipeline, signed access, existing file cleanup). Storage and bandwidth bills fell by 75%, mobile listing pages load in under 1 second, and the home coordinates privacy leak was completely eliminated. 🚀
+MYTH: Fixing it only protects new uploads.
+FACT: The fix covered both. Metadata stripped on upload. An image pipeline producing thumbnail, card and detail sizes, with originals discarded. A private bucket with signed URLs expiring after fifteen minutes, issued only after an authorisation check. Random file names per seller, deletion cascaded from listings to files, per-account quotas, and an orphan cleanup that removed roughly 40% of stored data.
 
-👉 Secure and optimize your web app's file upload pipeline today: https://launchstudio.eu/en/blog/file-uploads-done-properly-in-ai-built-apps
+Storage and bandwidth costs fell by roughly three-quarters, listing pages loaded in under a second on mobile, and the coordinate exposure was closed for new and existing photos. €2,650, completed in 6 business days.
+
+"A seller emailed me her own home address and asked how my website knew it. That was how I found out my app had been publishing it for nine months." - Ravi Mehta
+
+Do the photos your users upload still carry their location data?
+
+https://launchstudio.eu/en/blog/file-uploads-done-properly-in-ai-built-apps
 
 #FileUploads #Cybersecurity #Privacy #WebDevelopment #LaunchStudio #Manifera

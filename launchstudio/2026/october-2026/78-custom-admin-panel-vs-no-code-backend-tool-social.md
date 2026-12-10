@@ -1,19 +1,26 @@
-🧮 Jonas outgrew his Retool dashboard fast - jonas ekwall, founder of RoamFleet, a car-rental marketplace built with **Bolt**, watched per-seat costs climb past €700/month as his support team grew from 3 to 8 agents handling a workflow the tool was never built for. 🧠
+When a no-code admin tool outgrows its usefulness. RoamFleet, stage by stage.
 
-If your internal admin tool's cost scales with headcount and your workflows are getting too complex for drag-and-drop, that's the signal it's time to build, not add more seats.
+STAGE 1: The quick setup
+Jonas Ekwall built RoamFleet, a car-rental marketplace, with Bolt. For the first four months, his three-person support team handled booking disputes and refunds in a Retool dashboard, at roughly €270 a month in seats.
 
-❌ Per-user pricing that scales with headcount, not with actual usage
-❌ Default-broad database access requiring manual permission configuration
-❌ Multi-step business logic forced into a general-purpose tool's constraints
+STAGE 2: The growth
+The team grew to eight support agents, and disputes got more complex. Resolving one now meant checking vehicle condition reports, coordinating with hosts, and issuing partial refunds across two different payment rails.
 
-✅ Role-based permissions scoped exactly to what each support tier needs
-✅ Multi-step workflows built as native application logic, not an approximation
-✅ No per-seat licensing cost - the cost is the build, not the headcount
+STAGE 3: The strain
+Retool needed workarounds for logic it wasn't built to handle cleanly. Per-seat costs passed €700 a month.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STAGE 4: The build
+LaunchStudio built a custom admin panel directly against RoamFleet's existing Bolt-generated database and application logic:
+- role-based permissions scoped to exactly what each support tier needs to see and approve,
+- the multi-step dispute workflow built as native application logic, not a drag-and-drop approximation,
+- the per-seat licensing cost eliminated entirely.
+€3,100 with the Relaunch & Scale Package, built and deployed in 11 business days.
 
-Jonas's team got faster and cheaper at the same time: Jonas's support team resolved disputes 40% faster with the workflow built to match their actual process, and eliminated roughly €8,400 in annual per-seat licensing costs. (€3,100 (Relaunch & Scale Package) - custom panel built and deployed in 11 business days.). 🚀
+STAGE 5: The result
+The support team resolves disputes 40% faster, with a workflow that matches their actual process. Jonas eliminated roughly €8,400 in annual per-seat licensing costs.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/custom-admin-panel-vs-no-code-backend-tool
+Is your internal tooling shaped around your process, or around its own limits?
+
+https://launchstudio.eu/en/blog/custom-admin-panel-vs-no-code-backend-tool
 
 #LaunchStudio #Manifera #AISaaS #InternalTools #BuildVsBuy

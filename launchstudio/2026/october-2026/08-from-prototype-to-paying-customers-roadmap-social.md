@@ -1,19 +1,32 @@
-🔥 Luuk built a prototype using **Bolt** - luuk, a certified nutritionist based in amsterdam, saw how much time his peers spent creating weekly meal plans for clients, but discovered critical architectural and security bottlenecks before going live. 🧠
+You have a prototype and a waitlist. Tick what's still missing before anyone can pay:
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+☐ A Subscribe button that actually does something
+☐ A Stripe subscription flow with webhook verification
+☐ Premium features unlocked only after a confirmed payment
+☐ A billing portal customers can manage themselves
+☐ Database access locked down with RLS
+☐ A custom domain with SSL and monitoring
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+How many did you tick? Luuk had all six.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Luuk, a certified nutritionist in Amsterdam, built a Bolt app that automated weekly meal planning for dietitians: enter client macros, get a full week of grocery lists and recipes. His landing page collected 200 waitlist sign-ups from nutritionists ready to pay €29 a month.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+But the Subscribe button did nothing. He tried integrating Stripe from a YouTube tutorial, and couldn't work out how to gate premium features on a successful payment webhook.
 
-Luuk's application achieved production readiness: Luuk emailed his waitlist on a Tuesday. By Friday, 70 nutritionists had converted to paying customers. The Stripe webhooks fired perfectly, updating the Supabase database and granting access automatically. He hit €2,030 MRR in his first week. I had the product and the demand, but I was paralyzed by the technical gap between a prototype and a real business. LaunchStudio built the bridge. (€2,500 (Launch & Grow package) - completed in 10 business days.). 🚀
+What LaunchStudio built on his Bolt codebase:
+✔ The database locked down with RLS
+✔ A secure Stripe subscription flow with webhook verification
+✔ A customer billing portal
+✔ Deployment to a custom .nl domain with SSL and monitoring
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/from-prototype-to-paying-customers-roadmap
+€2,500 with the Launch & Grow package, completed in 10 business days.
+
+Luuk emailed his waitlist on a Tuesday. By Friday, 70 nutritionists were paying customers. The webhooks updated Supabase and granted access automatically. He reached €2,030 MRR in his first week.
+
+"I had the product and the demand, but I was paralyzed by the technical gap between a prototype and a real business. LaunchStudio built the bridge." - Luuk
+
+If you emailed your waitlist tomorrow, could anyone actually pay?
+
+https://launchstudio.eu/en/blog/from-prototype-to-paying-customers-roadmap
 
 #LaunchStudio #Manifera #AISaaS #14StepLaunchRoadmapf #TechFounders

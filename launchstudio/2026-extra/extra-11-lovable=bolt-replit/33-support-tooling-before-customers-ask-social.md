@@ -1,21 +1,30 @@
-🚨 Youssef Bakkali scaled Bijlesnet to 500 tutors and parents in Tilburg. But he was spending 15 hours a week manually answering support requests by directly editing production database rows in Supabase Studio - until a typo accidentally deleted a parent's entire booking history, leaving no audit log to recover it. 😳
+The founder who was the admin panel (dramatized, real facts)
 
-Editing raw production databases to help customers is a disaster waiting to happen. Here's the support stack you need: 🧠
+TUTOR: Why did a parent's phone number change on my booking?
+YOUSSEF: (opens the database, runs a query) It... changed. I can't see who changed it, or when.
 
-❌ Non-technical founders modifying production database tables directly to fix customer issues
-❌ Zero audit trails recording who changed what customer data and why
-❌ Lacking a safe impersonation tool to view the application exactly as a struggling user sees it
-❌ Manual SQL updates introducing data corruption and broken foreign key relationships
+Youssef Bakkali runs Bijlesnet, matching secondary school tutors with families across Tilburg and Breda, with about 400 active accounts. Around fifteen support questions a week, each answered by opening the database, running a query and reading the result.
 
-✅ Build a dedicated, role-restricted internal admin dashboard (e.g. using Retool or custom Edge routes)
-✅ Implement secure, time-limited user impersonation with mandatory session audit logging
-✅ Expose safe parameterized support actions (refund, reset, re-invite) rather than raw database edits
-✅ Automate customer self-service workflows to eliminate 80% of routine support requests
+(A school partnership questionnaire arrives.)
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build secure, audit-logged support tooling that frees founders from dangerous database edits. 🛠️
+QUESTIONNAIRE: Who at your company can access pupil data, and is that access logged?
+YOUSSEF: (honestly) Me. Everything. And nothing is recorded.
 
-His result: Youssef Bakkali implemented an internal admin dashboard and scoped impersonation in 6 business days for €2,850. Support resolution time dropped by 75%, and zero direct database edits are required. 🚀
+Six business days of work.
 
-👉 Build safe, audit-logged customer support tools for your SaaS: https://launchstudio.eu/en/blog/support-tooling-before-customers-ask
+ENGINEER: A read-only account lookup: status, bookings, payments, recent errors. Every lookup logged.
+YOUSSEF: And if I need to see what a user sees?
+ENGINEER: Read-only impersonation, expiring after fifteen minutes, with a persistent banner and a required reason.
+YOUSSEF: The changes I make regularly?
+ENGINEER: Three correction functions, plus an audit table recording admin reads and writes with actor, target and reason.
+ENGINEER: Self-service invoice history and data export for families and tutors. And a written access policy for that questionnaire.
+
+Support volume fell by roughly a third once invoices became self-service. The phone number question became answerable in under a minute. The school partnership was approved, with the access log cited in the assessment. €2,850.
+
+"I was the admin panel. Every question meant me reading a family's records with nobody, including me, keeping track of what I'd looked at." - Youssef Bakkali
+
+Who has looked at your customers' records this month, and could you prove it?
+
+https://launchstudio.eu/en/blog/support-tooling-before-customers-ask
 
 #CustomerSupport #AdminTools #SaaS #DevOps #LaunchStudio #Manifera

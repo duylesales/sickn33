@@ -1,19 +1,19 @@
-🧾 Yusuf built an event-ticketing platform using **Bolt** - a previous freelancer's hourly "backend improvements" invoice grew 60% past the original estimate before he pulled the plug.
+The last time Yusuf Demir hired help for "backend improvements," the invoice ran 60% past the verbal estimate.
 
-"Once we got into it, we found some additional work" is the sentence that turns manageable runway math into uncertain runway math. Fixed scope is designed to make that sentence impossible to say honestly.
+Yusuf, a Turkish founder, had used Bolt to build a ticketing platform for community and cultural events: small organisers sell tickets and manage attendee check-in. His previous freelancer had quoted an hourly rate with no cap. By the time Yusuf stopped the engagement, several deliverables were still incomplete, and there was no documentation of what had actually been fixed.
 
-❌ Hourly billing with no cap against a scope that was estimated, never verified
-❌ Vague "additional scope billed separately" clauses with no definition of what counts as extra
-❌ 50%+ upfront with no milestone tied to verifiable progress
+So when he approached LaunchStudio, he didn't start with his product. He started with the process. He asked the Amsterdam account team to walk him through exactly how fixed scope worked before he committed to anything.
 
-✅ A fixed quote issued only after a direct review of the actual codebase - no guessing
-✅ Itemized, checkable deliverables plus milestone-based payments tied to verified progress
-✅ A post-launch guarantee window covering the hardening work itself, at no extra cost
+Here's how it went. Engineers reviewed his actual Bolt-built codebase first. Then LaunchStudio issued a single fixed quote that itemised exactly which RLS policies, which Stripe webhook work and which deployment fixes were included. Payment was split across three milestones: a kickoff, a mid-project checkpoint, and final delivery.
 
-At LaunchStudio, we've been protecting founders from exactly this overrun risk since 2014 through Manifera, across 160+ delivered projects. 🛡️
+The platform was hardened and launched at exactly the quoted price. Before the final payment was released, every itemised deliverable was verified against the original document. And a guarantee window covered the RLS and webhook work afterwards, at no additional cost.
 
-Yusuf's platform launched at exactly the quoted price, with every deliverable verified before final payment released. (€2,200 Launch & Grow package - 9 business days, zero variance.) 🚀
+€2,200 with the Launch & Grow package, production-hardened and deployed in 9 business days, with zero variance from the original quote.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/refund-policy-fixed-scope-launchstudio
+For a founder who had been burned once, the deliverables mattered. But the certainty mattered just as much.
+
+Could you check every line of your last development invoice against a deliverables list?
+
+https://launchstudio.eu/en/blog/refund-policy-fixed-scope-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #FixedPriceDev #StartupFounders

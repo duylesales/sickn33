@@ -1,21 +1,26 @@
-🚨 Nienke Haverkamp's Praktijkruimte rents treatment rooms by the hour to physiotherapists, psychologists and dietitians - 40 rooms across Nijmegen, Arnhem and Wijchen. Her site had one marketing page: a headline, three icons, a paragraph and a button. It ranked for her company name and nothing else. 😳
+One page, three audiences, nobody converting (dramatized, real facts)
 
-It spoke to three audiences at once, so all three read a quarter of a page that wasn't about them - and left. Here's what a page that ranks and converts needs: 🧠
+NIENKE: My page says "flexible workspace". Three icons, a paragraph, a sign-up button.
+CONSULTANT: Who is it for?
+NIENKE: Therapists who need a room. Building owners with rooms to list. Practices with spare hours.
+CONSULTANT: All three, on one page.
+NIENKE: Yes.
+CONSULTANT: So each of them reads a quarter of a page that isn't about them, and leaves.
 
-❌ One page trying to serve every audience
-❌ Vague headlines and icons instead of concrete evidence
-❌ No published prices, no named reference, no company details
-❌ Only the home page ever indexed
+Nienke Haverkamp built Praktijkruimte with Lovable, renting treatment rooms by the hour to physiotherapists, psychologists and dietitians: 40 rooms across Nijmegen, Arnhem and Wijchen. The site ranked for her company name and nothing else. Nothing beyond the home page had ever been indexed.
 
-✅ One page per intent, written directly in Dutch
-✅ A headline that names the audience, plus screenshots of the real flow
-✅ Published prices, a named reference with a town, KvK and VAT in the footer, and where data is stored
-✅ An honest comparison page - including when the alternative is cheaper
+CONSULTANT: First, server-rendered public pages with their own metadata. Then five pages, one per intent, written in Dutch.
+NIENKE: Which five?
+CONSULTANT: Renting a room by the hour. Listing a room. Subletting spare hours. An honest comparison with a long-term lease, including when the lease is cheaper. And the question your customers actually search: insurance and hygiene requirements for a shared treatment room.
+NIENKE: And on each?
+CONSULTANT: A headline naming the audience, booking-flow screenshots, published hourly prices, a named reference with a town, KvK and VAT details, and a line saying data is stored in the EU.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build landing pages that rank and convert. 🎯
+After four months, the five pages brought around 1,400 search visitors a month, against roughly 90 before. The requirements page became the busiest page and the main source of therapist sign-ups. The honest lease comparison converted at more than twice the rate of the sign-up page. €3,100, completed in 10 business days.
 
-Her result: ten business days and €3,100 later, five pages bring around 1,400 search visitors a month, up from about 90. The insurance and hygiene requirements page drives most sign-ups - and the honest comparison with a long-term lease converts at more than twice the sign-up page. 🚀
+"My page talked to three audiences at once, so all three read a quarter of a page that was not about them and left." - Nienke Haverkamp
 
-👉 Landing pages that rank and convert: https://launchstudio.eu/en/blog/lovable-seo-landing-pages-that-rank-and-convert
+Does each of your audiences have a page that speaks only to them?
+
+https://launchstudio.eu/en/blog/lovable-seo-landing-pages-that-rank-and-convert
 
 #SEO #LandingPages #Lovable #Conversion #LaunchStudio #Manifera

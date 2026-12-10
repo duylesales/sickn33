@@ -1,19 +1,22 @@
-🔀 An emergency fallback you bolted on after one outage. A cost-saving swap you made for one feature. Congratulations, you now run three LLM integrations that share nothing.
+For eleven days, DocuSense's summarisation feature was broken, and nobody on the team knew.
 
-If each provider has its own error handling, retry logic, and token counting, you can't answer "what does it cost to serve one user" - and a silent failure in one integration can go undetected for days.
+Priya Nair had built DocuSense, a contract-analysis SaaS, with Lovable, on three AI providers. OpenAI handled document summarisation. Anthropic's API had been added as a fallback after an OpenAI outage six months earlier. Gemini ran the high-volume clause extraction, chosen for cost. Each integration had its own error handling, and nothing tied them together.
 
-❌ Three hand-rolled SDK integrations with inconsistent retry and error handling
-❌ Cost scattered across three billing dashboards with no unified visibility
-❌ A silent fallback failure that only surfaces when a customer complains
+Then Anthropic changed a response format. The fallback path broke silently. Summarisation requests failed, and there was no unified logging to show it. The failure surfaced only when a customer complained, eleven days later.
 
-✅ One router abstraction with provider-specific adapters and unified retry logic
-✅ Per-provider, per-task cost and latency tracking in a single dashboard
-✅ Incremental, feature-by-feature migration with zero frontend disruption
+Priya brought in LaunchStudio's Launch & Grow package for a focused sprint under her existing frontend:
+- a unified AI router with provider adapters and normalised error handling,
+- an incremental migration of every existing integration, with side-by-side verification,
+- a cost and latency dashboard broken down per provider.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€3,600, production-ready in 10 business days.
 
-One founder's silent fallback failure went undetected for 11 days - we built a unified router and the new cost dashboard revealed 30% of calls were hitting an unnecessarily expensive model, cutting monthly AI spend by 22%. (€3,600, Launch & Grow Package - 10 business days.) 🚀
+Health checks now make that kind of silent failure structurally impossible. And the new dashboard surfaced something nobody had been looking for: 30% of clause-extraction calls were going to a more expensive model than the task needed. Redirecting them cut monthly AI spend by 22%, with no change in output quality.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/llm-provider-consolidation-router-case-study
+One problem fixed, one discovered, both because the system could finally be seen as one system.
+
+If one of your AI providers failed tonight, how many days until you'd know?
+
+https://launchstudio.eu/en/blog/llm-provider-consolidation-router-case-study
 
 #LaunchStudio #Manifera #AISaaS #LLMRouter #TechFounders

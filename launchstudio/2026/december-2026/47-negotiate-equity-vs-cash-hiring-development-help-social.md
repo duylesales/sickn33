@@ -1,26 +1,26 @@
-🚨 A developer offered to "finish it up" for 15% equity. He did the math: that's €75,000. The actual cash job cost €3,000. 🤯
+A letter to the founder offered development work for equity
 
-"I'll do it for equity instead of cash" sounds friendly when you're broke. It's often one of the most expensive decisions a founder makes: 😱
+Dear founder,
 
-❌ €3,000 cash feels expensive TODAY
-❌ 10% equity feels FREE today - no invoice, no bank hit
-❌ But that 10% claims your ENTIRE future value, diluted at every future round
+"No cash needed" is the most expensive phrase in early-stage development. Do the math before you say yes.
 
-When equity actually makes sense: ✅
-✅ Genuine co-founder relationship (full risk, full commitment)
-✅ Zero cash available, no viable alternative
-✅ Genuinely unproven, exploratory work
+Timo Verweij, a personal finance blogger in Barendrecht, built BudgetBuddy in Lovable: AI-generated personalised savings plans from a user's spending data. Ready to launch, he was approached by a developer acquaintance offering to "finish it up" for 15% equity instead of cash, framed as a founder-friendly, low-risk arrangement.
 
-When it's a bad trade: ❌
-❌ Scoped, definable work with a knowable market price (like production launch)
-❌ The "co-founder" isn't actually behaving like one
+Before accepting, Timo ran rough numbers:
+- at a modest future valuation of €500,000, a reasonable, not especially ambitious outcome for a moderately successful consumer finance tool, 15% would be worth €75,000,
+- a comparable cash quote from LaunchStudio for exactly the same production gaps came to €3,000, for a scoped Launch Ready engagement.
 
-The framework: get a REAL cash quote first, then calculate what the equity % is worth at a future valuation. It's usually eye-opening. 🧠
+Timo declined the equity offer and paid LaunchStudio's fixed price from his savings. LaunchStudio completed authentication, database security and hosting within the scoped timeline. Live in 11 business days.
 
-⚠️ Hidden trap most founders miss: equity given informally is often FULLY VESTED on day one - no cliff, no clawback. Developer disappears next week? That equity is permanently theirs. Always demand vesting + a signed IP assignment.
+BudgetBuddy launched with Timo owning 100% of his company, not the 85% he would have kept under the equity deal. He credits doing the comparison, instead of accepting the emotionally appealing "no cash needed" framing, with avoiding what would likely have been a far costlier trade in hindsight.
 
-At **LaunchStudio**, fixed pricing from €800 means founders can compare real numbers before giving away their company. 🛡️🚀
+"15% sounded like a small, generous ask when he offered it. When I actually calculated what 15% might be worth someday against a real cash quote for the same work, it wasn't close. I paid cash and kept my company." - Timo Verweij, BudgetBuddy
 
-👉 Read the honest equity-vs-cash math: https://launchstudio.eu/en/blog/negotiate-equity-vs-cash-hiring-development-help
+Run the numbers first,
+The LaunchStudio team
+
+P.S. What would the equity you've been offered be worth at a modest valuation?
+
+https://launchstudio.eu/en/blog/negotiate-equity-vs-cash-hiring-development-help
 
 #Equity #LaunchStudio #Manifera #AINativeFounder #StartupFunding #SaaS

@@ -1,20 +1,41 @@
-🚨 A stranger found his OpenAI API key in the browser dev tools. €340 in unauthorized charges followed. Is your AI app exposed too? 😱
+A stranger found PatentScan's API key in the browser. The story in numbers.
 
-If you built with Lovable, Bolt, or Cursor, there's a good chance your ENTIRE app runs client-side - meaning your API keys are sitting in the browser, visible to anyone who opens dev tools. 🔓
+1 email
+From a beta user, two weeks after launch: "I found your OpenAI API key in the browser network tab. You should fix this." The sender was a friendly security researcher.
 
-The damage: 💸
-❌ Stolen API keys = thousands in unauthorized charges
-❌ Client-rendered pages = invisible to Google (zero SEO)
-❌ Heavy JS bundles = blank white screen on slow connections
+€340
+In unauthorised API charges Erik van der Berg, a patent attorney in Utrecht, then found on his OpenAI billing dashboard, from an unknown source.
 
-The fix is Server-Side Rendering - and it's the #1 security improvement our team makes: 🛡️
+Every user
+Who had opened PatentScan, his Lovable-built tool for checking patent applications against European filings for conflicts and prior art, could have seen the key.
 
-✅ API keys NEVER leave the server
-✅ Fully indexed, SEO-ready pages from request one
-✅ Time to First Paint drops from seconds to milliseconds
+Hours
+For LaunchStudio to assess the exposure after a colleague in his legal network recommended the service.
 
-At **LaunchStudio**, we migrate exposed client-side AI apps to secure Next.js SSR - usually in under a day. 🚀
+The rebuild
+- From a client-side SPA to Next.js App Router with Server Components.
+- All patent-analysis API calls moved to server-side routes.
+- API keys stored only in server environment variables.
+- Row Level Security isolating patent data between law-firm clients.
+- Stripe billing with per-scan pricing.
+- Vercel deployment with proper security headers.
 
-👉 Read why SSR is making a comeback for AI apps: https://launchstudio.eu/en/blog/server-side-rendering-ai-applications
+€3,100 and 11 business days
+Launch & Grow Package with SSR migration.
+
+0
+Client-side API exposure after relaunch. The unauthorised charges stopped immediately.
+
+3 law firms
+Signed enterprise contracts at €399/month within the first month.
+
+4.2 s ➜ 0.8 s
+Page load time, client-side SPA versus server-side rendering. Google began indexing PatentScan's content pages for the first time.
+
+"A stranger found my API key in the browser. That was the wake-up call. LaunchStudio moved my entire app to server-side rendering in under two weeks. No API keys in the browser, no security nightmares, and my Google ranking went from invisible to page two within a month." - Erik van der Berg, PatentScan
+
+Have you opened your own app's network tab and looked for your keys?
+
+https://launchstudio.eu/en/blog/server-side-rendering-ai-applications
 
 #SSR #NextJS #LaunchStudio #Manifera #AISecurity #AINativeFounder

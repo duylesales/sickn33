@@ -1,19 +1,31 @@
-🔥 Laura built a prototype using **Cursor** - laura, a former compliance officer in amsterdam, used **cursor ai** to build a dashboard that helped small financial firms track regulatory changes, but discovered critical architectural and security bottlenecks before going live. 🧠
+CASE FILE: A compliance dashboard that failed its own vendor audit
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+SUBJECT: Laura, a former compliance officer in Amsterdam. Built a dashboard in Cursor AI to help small financial firms track regulatory changes. The AI produced the complex data-visualisation charts she needed.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+OBSTACLE: Her buyers are strictly regulated financial firms. No client could sign before she passed a rigorous vendor security audit.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+AUDIT FINDINGS (instant fail):
+- A cheap shared server with a basic MongoDB setup.
+- Missing data encryption.
+- No automated backups.
+- Exposed API routes.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+CONSTRAINT: She needed enterprise-grade infrastructure but couldn't afford a €150,000-a-year CTO.
 
-Laura's application achieved production readiness: LaunchStudio provided Laura with the exact security documentation the auditors required. She passed the audit the following week and signed two major Dutch financial firms, securing €4,500 in MRR. I had the industry knowledge, and AI helped me build the UI. But LaunchStudio's enterprise engineers built the fortress I needed to actually sell to banks. (€4,500 (Enterprise Infrastructure Hardening package) - completed in 14 business days.). 🚀
+REMEDY (LaunchStudio, €4,500, Enterprise Infrastructure Hardening package, completed in 14 business days):
+- Laura's frontend kept, the backend infrastructure rebuilt.
+- Migration to a secure AWS environment.
+- AES-256 encryption for database storage.
+- API endpoints secured with strict JWT validation.
+- Automated hourly backups with off-site replication.
+- Written documentation for procurement teams: a data flow diagram, a backup and recovery policy, and plain-language answers to the security questionnaire's toughest questions, so she wasn't scrambling on the follow-up audit call.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-manifera-enterprise-grade-ai
+OUTCOME: Laura passed the audit the following week and signed two major Dutch financial firms, worth €4,500 in MRR.
+
+STATEMENT: "I had the industry knowledge, and AI helped me build the UI. But LaunchStudio's enterprise engineers built the fortress I needed to actually sell to banks." - Laura
+
+Could you hand a regulated buyer your data flow diagram today?
+
+https://launchstudio.eu/en/blog/launchstudio-manifera-enterprise-grade-ai
 
 #LaunchStudio #Manifera #AISaaS #WhyPrototypesNeedEnt #TechFounders

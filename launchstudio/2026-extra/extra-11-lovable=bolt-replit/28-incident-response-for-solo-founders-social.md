@@ -1,21 +1,30 @@
-🚨 Thijs Marsman ran Werkbon, a job-sheet and invoicing tool for 70 installation firms across Noord-Holland. A Wednesday evening deployment introduced a bug that completely broke the job-sheet view. Without automated rollbacks or telemetry, Thijs found out 90 minutes later from a customer's WhatsApp message - and spent five stressful hours untangling the codebase to restore service. 😳
+If your app broke tonight, tick what you'd have:
 
-When an outage hits at 10 PM, panic is not a strategy. Every founder needs a 3-step incident response playbook: 🧠
+☐ A one-command rollback
+☐ Error tracking that alerts your phone
+☐ An external uptime check
+☐ A restore you've actually rehearsed
+☐ A pre-drafted message for customers
 
-❌ Deploying code without an instant, automated one-click rollback mechanism in place
-❌ Relying on angry customer phone calls and WhatsApp messages as your primary uptime monitoring
-❌ No off-site status page or automated incident communication channels
-❌ Attempting live hot-fixes directly on the production database while under severe stress
+How many did you tick? For his first outage, Thijs Marsman had none.
 
-✅ Configure automated CI/CD deployment pipelines with verified, one-click atomic rollbacks
-✅ Set up independent third-party uptime monitoring pinging endpoints every 60 seconds with SMS alerts
-✅ Deploy an external status page (e.g. Instatus) decoupled from your primary cloud infrastructure
-✅ Document a simple 3-step incident triage checklist: roll back first, communicate second, investigate third
+Thijs runs Werkbon, a job-sheet and invoicing tool used by around seventy installation firms across Noord-Holland. On a Wednesday evening, a deployment broke the job-sheet screen. He found out from a customer's WhatsApp message ninety minutes in, then spent five hours in the editor hunting the bug while the app stayed down.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we equip solo founders with automated rollback rails and calm, structured incident runbooks. 🚨
+Afterwards, three business days built every box on the list:
+✔ A deployment pipeline with staging and one-command rollback
+✔ Error tracking wired to his phone
+✔ An external uptime check alerting within two minutes
+✔ A rehearsed restore, timed at 35 minutes
+✔ A one-page runbook with a pre-drafted customer message
 
-His result: Thijs Marsman completed the deployment pipeline and incident response overhaul in 3 business days for €1,700 (pipeline with rollback, monitoring/alerting, rehearsed restore, runbook). During the next provider glitch, service was restored in 20 minutes with zero panic, and a single email satisfied all 70 client firms. 🚀
+Four months later, a dependency update broke invoice generation. The uptime check didn't catch it, because the site was up. The error tracker did, eleven minutes after the deploy. He rolled back in under a minute, sent the pre-drafted message with two sentences changed, and diagnosed the cause the next morning with nothing at stake.
 
-👉 Build your calm incident response playbook before your next production outage: https://launchstudio.eu/en/blog/incident-response-for-solo-founders
+Twenty minutes of degraded service. One email. No complaints. He calls it "having a procedure instead of an adrenaline response". Pipeline with rollback, monitoring and alerting, rehearsed restore and runbook: €1,700.
+
+"The first time, I spent five hours fixing something while it was broken for everyone. The second time, I spent one minute putting it back and fixed it properly the next day." - Thijs Marsman
+
+How many of those five boxes could you tick today?
+
+https://launchstudio.eu/en/blog/incident-response-for-solo-founders
 
 #DevOps #IncidentResponse #Monitoring #Startups #LaunchStudio #Manifera

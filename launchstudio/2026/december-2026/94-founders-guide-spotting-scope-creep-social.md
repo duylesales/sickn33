@@ -1,19 +1,24 @@
-🚧 Ahmed signed a "get it production-ready" contract for his **Lovable**-built HR platform - two weeks later he'd been hit with three separate "discovery fees" and no checklist to check them against. 🧠
+Within two weeks, Ahmed's previous agency had billed three separate "discovery fees."
 
-Scope creep rarely shows up as an obvious red flag on day one - it shows up as a stream of individually reasonable-sounding surprise charges once you're already locked in.
+Ahmed was building an HR onboarding platform with Lovable. He had signed with that agency on a vague brief: "get it production-ready." Each discovery fee was for an issue he felt should have surfaced in an initial audit. And there was no itemised document he could check any of the claims against. He terminated the contract.
 
-❌ A vague scope description instead of an itemized checklist
-❌ "Critical discoveries" appearing right after a cheap initial quote
-❌ No written definition of what "done" actually means
+When he brought the project to LaunchStudio, he asked for one thing before any commitment: an itemised scope.
 
-✅ An itemized scope document you can tick off item by item
-✅ A defined process for approving anything discovered mid-engagement
-✅ Written, testable acceptance criteria for every deliverable
+LaunchStudio's audit produced a written checklist:
+- Row Level Security not enforced on employee records,
+- no signed webhook on the subscription billing flow,
+- no error monitoring on the document-upload feature.
 
-At LaunchStudio, every engagement starts with an audit that becomes the itemized scope itself - no gap between what's found and what's priced. 🛡️
+Ahmed reviewed and approved the list. Only then was a fixed price quoted. The team worked directly against that checklist. Mid-engagement, they found one more minor issue, an unindexed query slowing the onboarding dashboard, and flagged it for Ahmed's sign-off before including it at no extra charge, since it fell within the spirit of the original security-and-reliability audit.
 
-Ahmed's engagement closed with zero disputed invoices and every checklist item verified against a staging environment he tested himself. 🚀
+€2,600 with the Launch & Grow Package, 10 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/founders-guide-spotting-scope-creep
+The engagement closed with zero disputed invoices. Every item on the original checklist was verified complete against a staging environment Ahmed tested himself.
+
+Scope creep rarely starts with a big change. It starts with a scope too vague to hold anyone to.
+
+Could you check your current development scope against an itemised list?
+
+https://launchstudio.eu/en/blog/founders-guide-spotting-scope-creep
 
 #LaunchStudio #Manifera #AISaaS #ScopeCreep #FounderTips

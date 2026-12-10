@@ -1,21 +1,28 @@
-🚨 Joris Nieuwenhuis built LesMatch in Lovable in three weeks to pair private tutors with families around Eindhoven. Everything worked beautifully. But when an Eindhoven school partnership ran a data check, they found 4 out of 11 tables had Row Level Security disabled - allowing any tutor to view other tutors' contracts, hourly rates, and notes. 😳
+CASE FILE: The marketplace where every tutor could read every contract
 
-Lovable spins up Supabase automatically, but default settings are built for rapid prototyping, not enterprise compliance: 🧠
+SUBJECT: LesMatch, a marketplace pairing private tutors with families around Eindhoven, built in Lovable in three weeks by Joris Nieuwenhuis. It stored contact details, hourly rates and session notes.
 
-❌ Tables created without Row Level Security (RLS) enabled - readable by anyone with the public anon key
-❌ RLS policies written with permissive `true` expressions, granting unrestricted data access
-❌ Database defaulted to a US cloud region, directly violating EU GDPR data residency requirements
-❌ Backups running on a free schedule without Point-in-Time Recovery or restore verification
+SURFACE: Everything worked.
 
-✅ Enforce RLS across 100% of tables with strict tenant-isolation policies
-✅ Replace prototype bypass policies with authenticated role-based access rules
-✅ Migrate the Supabase project to Frankfurt or Amsterdam for GDPR data sovereignty
-✅ Establish automated daily backups with verified restore procedures and Point-in-Time Recovery
+EVIDENCE:
+- Four of the eleven tables had row level security disabled, including the one holding booking agreements.
+- Two more had a policy letting any authenticated user select any row.
+- Anyone could register as a tutor in under a minute.
+- So anyone could read every family's address, every competing tutor's rate and every session note ever written.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we turn permissive Supabase prototype setups into locked-down, enterprise-compliant data architectures. 🛡️
+REMEDY (Launch Ready Package, completed in 6 business days, €2,750):
+- Row level security enabled across all tables.
+- Policies rewritten so tutors see only their own bookings, and families only their own children's sessions.
+- Session notes behind a stricter policy.
+- The project migrated from a US region to an EU one, with a verified restore.
+- A test suite that logs in as two different users and asserts neither can read the other's rows.
 
-His result: Joris Nieuwenhuis completed the Launch Ready Package in 6 business days for €2,750 (access policies, region migration, and verification tests). LesMatch passed the Eindhoven school partnership's data review three weeks later, securing a contract worth far more than the engagement cost. 🚀
+VERDICT: Three weeks later, LesMatch passed a data-protection review from a school partnership in Eindhoven, the blocker on a contract worth more than the engagement cost.
 
-👉 Audit your Supabase project defaults before real customer data arrives: https://launchstudio.eu/en/blog/lovable-supabase-default-project-what-you-get
+STATEMENT: "I genuinely believed 'the database is connected' meant 'the database is protected'. Nobody tells you those are two different jobs." - Joris Nieuwenhuis
+
+How many of your tables have row level security switched on?
+
+https://launchstudio.eu/en/blog/lovable-supabase-default-project-what-you-get
 
 #Supabase #Lovable #RLS #DataSecurity #LaunchStudio #Manifera

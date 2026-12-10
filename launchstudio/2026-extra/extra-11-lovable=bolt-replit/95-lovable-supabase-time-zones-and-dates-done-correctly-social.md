@@ -1,21 +1,42 @@
-🚨 Noortje Haan's Trainingsschema schedules online coaching for fourteen personal trainers and physiotherapists in Utrecht and Amersfoort - about a third of their clients live abroad. A client in Portugal turned up an hour late every week for four months, and blamed herself. 😳
+One hour early, every week. Trainingsschema's time zone fix, in numbers.
 
-The product had simply printed a number with no idea what it meant. Here's how dates go wrong: 🧠
+14 trainers
+Personal trainers and physiotherapists in Utrecht and Amersfoort using Noortje Haan's Lovable product for online coaching sessions.
 
-❌ Timestamps stored with no time zone
-❌ Times shown exactly as stored, with no zone label
-❌ Weekly sessions created by adding seven days - so the March clock change moved every one by an hour
-❌ A Monday summary computed in UTC, pushing late-Sunday sessions into the wrong week's revenue
+About a third
+Of their clients living outside the Netherlands, expatriates who moved away and kept their coach.
 
-✅ Columns converted to carry zones, with the interpretation of historical values confirmed and documented
-✅ Recurring sessions stored as local time plus zone, computed per occurrence
-✅ Times shown in the viewer's zone with a clear label and a preference for clients who travel
-✅ Reports defined on Dutch local days, idempotent scheduled jobs, and tests for both clock-change weekends
+0 time zones
+Stored on sessions. Timestamps were plain, displayed exactly as stored, with no label.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we get dates and time zones right so your customers turn up on time. ⏰
++7 days
+How recurring weekly sessions were created: store the first one, keep adding seven days.
 
-Her result: eight business days and €3,800 later, the next March and October transitions passed without a single time complaint or manual correction - a first. The Portuguese client, told what had happened, stayed. 🚀
+4 months
+A client in Portugal turned up an hour late every week, assuming she was misremembering.
 
-👉 Time zones and dates done correctly: https://launchstudio.eu/en/blog/lovable-supabase-time-zones-and-dates-done-correctly
+1 clock change
+After March, every recurring session shifted an hour against the trainer's calendar.
+
+A fortnight
+Fourteen trainers spent correcting appointments by hand. One lost two clients over missed sessions.
+
+UTC
+The basis of Monday's weekly summary, so late-Sunday sessions fell into the next week's report and revenue figures disagreed with trainers' own records for months.
+
+8 business days
+Columns converted to carry zones, with existing values read as Dutch local time after confirming with trainers, and that assumption documented. Recurring sessions stored as local time plus zone, the instant computed per occurrence. Times shown in the viewer's zone with a label and a travel preference. The weekly summary defined on Dutch local days. Jobs made idempotent and moved off the transition hour, with runs logged. Tests for both clock-change weekends.
+
+2 transitions
+The following March and October passed with no time complaints and no manual correction, for the first time.
+
+€3,800
+The cost. The Portuguese client, told what had happened, stayed.
+
+"A client in Portugal turned up an hour late every single week for four months and blamed herself. My product had simply printed a number with no idea what it meant." - Noortje Haan
+
+Does every time in your product know which zone it's in?
+
+https://launchstudio.eu/en/blog/lovable-supabase-time-zones-and-dates-done-correctly
 
 #Supabase #Lovable #TimeZones #SaaS #LaunchStudio #Manifera

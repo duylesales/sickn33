@@ -1,19 +1,20 @@
-📈 Elena's **Lovable**-built recipe app went viral on Pinterest - 15,000 visitors in under four hours. Her Supabase database, never configured with connection pooling, started timing out for new visitors and her loyal community alike. 🧠
+Elena's recipe app before and after a viral Pinterest post.
 
-Most AI-generated apps have never been load-tested against a real traffic spike, because the tools that build them optimize for "does it demo well," not "does it survive ten thousand concurrent connections."
+Elena built a recipe-sharing community app with Lovable. One recipe post went unexpectedly viral on Pinterest and sent 15,000 visitors to the app in under four hours. Her Supabase database began timing out, for new visitors and for her existing community of home cooks trying to save recipes. She contacted LaunchStudio mid-spike.
 
-❌ No connection pooling - a spike exhausts the database's hard connection limit in seconds
-❌ Missing indexes turn millisecond queries into multi-second table scans under load
-❌ Unbatched writes with no retry logic abort signups the moment a connection blips
+BEFORE ➜ AFTER
 
-✅ Connection pooling deployed live, absorbing the surge without new connections per request
-✅ Non-blocking index creation - the database stays fully readable and writable throughout
-✅ Read replicas and resilient write logic, all without touching the existing frontend
+No connection pooling ➜ Connection pooling deployed during the surge
+All reads on one database ➜ Read replicas absorbing the flood of recipe-browsing traffic
+Unindexed, high-concurrency reads ➜ Non-blocking indexes on the most-queried recipe and comment tables
+Timeouts for visitors and regulars alike ➜ The full 15,000-visitor spike absorbed with zero downtime
+A fix that might mean going offline ➜ Everything done without taking the app offline
+Viral attention slipping away ➜ A meaningful share of that traffic turned into registered users who stayed active long after the post stopped trending
 
-At **LaunchStudio**, we've been scaling PostgreSQL under real viral load since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€2,900 with the Relaunch & Scale Package: stabilised live within 4 hours, with follow-up hardening completed in 6 business days.
 
-Elena's app absorbed the full 15,000-visitor spike with zero downtime, converting a meaningful share of that traffic into new registered users who stayed active well after the post stopped trending. (€2,900, Relaunch & Scale Package - stabilized live within 4 hours, follow-up hardening completed in 6 business days.) 🚀
+If one of your posts went viral tonight, would your database hold?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/postgresql-viral-launch-scaling-case-study
+https://launchstudio.eu/en/blog/postgresql-viral-launch-scaling-case-study
 
 #LaunchStudio #Manifera #AISaaS #PostgreSQL #ViralLaunch

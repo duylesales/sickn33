@@ -1,21 +1,27 @@
-🚨 Lieke Verbeek's app, Kruidenbox, sold monthly herb-growing subscriptions in Utrecht via Lovable and Mollie. Month one was smooth with 140 subscribers. But in month two, 19 subscriptions quietly lapsed due to expired cards without a dunning flow, and 4 customers were billed twice because webhooks were processed without idempotency or reconciliation. 😳
+CASE FILE: Nineteen customers nobody was charging
 
-Adding a 'Pay Now' button is easy. Building subscription logic, dunning, and VAT reconciliation is where production engineering begins: 🧠
+SUBJECT: Kruidenbox, monthly herb-growing subscriptions for home gardeners, built in Lovable with Mollie by Lieke Verbeek. Month one: 140 subscribers, money arriving, boxes shipped.
 
-❌ Payment webhooks processed without idempotency keys, causing double-charges on network retries
-❌ Database subscriptions updated immediately on checkout instead of listening for verified webhook events
-❌ No automated dunning flows or graceful downgrades when credit cards expire or fail
-❌ Zero automated daily reconciliation between payment processor settlement logs and database revenue
+TRIGGER: In month three, her accountant asked why revenue hadn't grown while subscriber numbers had.
 
-✅ Build idempotent webhook listeners with cryptographic signature verification
-✅ Implement asynchronous subscription entitlement state machines decoupled from checkout sessions
-✅ Automate multi-step dunning emails and payment method update flows
-✅ Set up nightly automated reconciliation scripts matching bank payouts to internal orders
+EVIDENCE: The first-ever reconciliation found three separate faults:
+- Nineteen subscriptions had failed to renew (expired cards, a changed bank account). With no webhook handling for failed renewals, those customers kept full access and kept receiving boxes for two months without paying.
+- Four cancelled customers were still being charged, because cancellation updated her database but never told Mollie.
+- Two payments were recorded twice, because the webhook endpoint had no idempotency check and Mollie had retried.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we engineer ironclad payment and subscription lifecycles that protect your revenue and accounting. 💳
+REMEDY (Launch & Grow scope, completed in 7 business days, €3,300):
+- Webhook handling rebuilt with signature verification and idempotency.
+- Entitlement derived from live payment state, not a one-time flag.
+- A dunning flow emailing customers on failed renewal, suspending after two attempts.
+- Cancellation wired through to the provider.
+- A weekly reconciliation report in her inbox.
 
-Her result: Lieke Verbeek completed the Launch & Grow payment scope in 7 business days for €3,300 (webhooks, entitlement model, dunning, reconciliation). All 19 lapsed subscribers were contacted (11 reinstated), the 4 overcharged customers were refunded before chargebacks, and monthly revenue has matched bank settlements exactly ever since. 🚀
+VERDICT: The nineteen lapsed subscribers were contacted and eleven reinstated. The four over-charged customers were refunded before any chargeback. From the next cycle, monthly revenue matched provider settlements exactly.
 
-👉 Bulletproof your Mollie and Stripe integration before launching subscriptions: https://launchstudio.eu/en/blog/lovable-payments-what-breaks-after-checkout
+STATEMENT: "I thought the payment integration was the part I had finished. It turned out to be the part I had started." - Lieke Verbeek
+
+When did you last reconcile your subscriptions against your payment provider?
+
+https://launchstudio.eu/en/blog/lovable-payments-what-breaks-after-checkout
 
 #Mollie #Stripe #Fintech #Subscriptions #LaunchStudio #Manifera

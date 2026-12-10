@@ -1,21 +1,23 @@
-🚨 Ivo Schaminée built Servicecontract with Lovable - maintenance contract administration for eleven installation firms around Oss and Uden - and used Cursor for the parts the builder handled badly. One Thursday he consolidated the renewal calculation locally. On Friday a customer asked for a two-word label change. 😳
+Myths about using Cursor and Lovable on the same project.
 
-He made it in the builder, which regenerated the file holding the renewal logic - and his whole Thursday was gone. Here's how two tools collide on one codebase: 🧠
+Ivo Schaminée built Servicecontract with Lovable, maintenance contract administration for eleven installation firms around Oss and Uden. He started using Cursor for the parts the builder handled badly, and for two months it worked.
 
-❌ Business logic living inside a screen the builder feels free to rewrite
-❌ Local work not yet pushed while the builder pushes its own version
-❌ No tests to catch a broken date rule
-❌ Two tools editing the same area with no agreement on who owns what
+MYTH: Two tools can edit the same files safely if you're careful.
+FACT: On a Thursday, Ivo consolidated the renewal calculation, implemented three times with three different treatments of mid-month contracts. The work was local, not yet pushed. On Friday, a customer asked for a wording change. He made it in the builder, which regenerated the file holding two of the three calculations. The builder's version was pushed, and his Thursday was gone.
 
-✅ The renewal calculation extracted into its own module, with the mid-month rule confirmed by three firms
-✅ Tests around the boundary cases
-✅ The repository as source of truth, one shared formatter, committed lockfile and rules files for both tools
-✅ A simple working agreement: pull before starting, push when finishing, one tool per area at a time
+MYTH: If something breaks, you'll see it straight away.
+FACT: The third calculation had been touched too, so mid-month renewal dates were now wrong in a fourth new way. Nobody noticed for eleven days. By then, 34 renewal reminders had gone out with wrong dates, two to customers who'd already renewed.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we set up Lovable and Cursor to work together instead of against each other. 🔀
+MYTH: The fix is better tool configuration.
+FACT: Configuration helped: the repository as source of truth, one formatter in both tools, a committed lockfile, rules files naming hand-written and protected files, and a working agreement to pull first, push when done, one tool per area at a time. But the real fix was extracting the renewal calculation into its own module the builder has no reason to touch, with the mid-month rule confirmed with three firms and covered by tests.
 
-His result: 34 reminders had gone out with wrong dates before anyone noticed. Seven business days and €3,300 later they were corrected - and there have been no collisions in the nine months since. 🚀
+MYTH: Errors like this cost customer trust for good.
+FACT: The 34 reminders were corrected, with an apology from Ivo. Nine months on, no further collisions. €3,300, completed in 7 business days.
 
-👉 Cursor and Lovable together - a workflow that fits: https://launchstudio.eu/en/blog/cursor-and-lovable-together-a-workflow-that-fits
+"A two-word label change on a Friday morning deleted a full day of careful work, because the thing I had carefully fixed was living inside a screen the builder felt free to rewrite." - Ivo Schaminée
+
+Is your most important logic living inside a screen your builder can regenerate?
+
+https://launchstudio.eu/en/blog/cursor-and-lovable-together-a-workflow-that-fits
 
 #Cursor #Lovable #Workflow #GitHub #LaunchStudio #Manifera

@@ -1,21 +1,22 @@
-🚨 Thomas de Wit built Factuurly in Cursor with 180 paying freelancers across Utrecht. During a pre-scaling performance review, an audit revealed his Supabase `service_role` key was bundled directly into client-side JavaScript - giving every visitor master admin power to bypass RLS and read or delete all invoices. 😳
+Three midnight lines of code vs a build that refuses admin keys. Factuurly, before and after.
 
-The `service_role` key bypasses all database rules. If it's in your frontend bundle, your entire database is wide open: 🧠
+Thomas de Wit built Factuurly, a lightweight invoicing tool for Dutch freelancers, largely in Cursor with a Supabase backend. At about 180 paying users he asked for a pre-scaling review, mainly for database performance advice. Performance was fine.
 
-❌ `service_role` secret placed in client-side environment variables (`NEXT_PUBLIC_` or `VITE_`)
-❌ Frontend making administrative database calls directly instead of routing through secure backend functions
-❌ Hardcoded admin secrets committed to public GitHub repositories
-❌ Zero automated build-time linting to block privileged keys from shipping to browsers
+BEFORE ➜ AFTER
 
-✅ Audit all frontend bundles and environment files for privileged keys
-✅ Immediately rotate exposed `service_role` credentials in Supabase
-✅ Move administrative database queries into authenticated server-side Edge Functions
-✅ Add CI/CD secret scanning rules to permanently block privileged keys in client builds
+A client-side dashboard widget using the service role key, added months earlier to make a permissions error go away ➜ The widget rebuilt as an Edge Function that verifies the caller's session and aggregates only their own data
+All 180 users served a key with full read and write access to other freelancers' client names, addresses and unpaid invoice amounts ➜ Key rotated immediately
+The key in repository history, which had briefly been public ➜ Git history cleaned, secrets moved into managed storage
+Missing access policies ➜ Row level security written and tested across all invoice tables
+Nothing to stop it happening again ➜ A test that fails the build if a service_role token appears in any client bundle
+Guessing about notification duties ➜ Legal advice taken, because logs couldn't tell legitimate server calls from possible misuse
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit secret boundaries to keep your admin credentials safely on the server. 🔐
+No evidence of misuse was found. The exposure was closed inside a week, and the build check has since caught one more attempt to reintroduce a privileged key during a feature sprint. Security remediation: €1,900, completed in 5 business days.
 
-His result: Thomas de Wit completed the security remediation in 5 business days for €1,900 (key rotation, Edge Function rebuild, policy authoring, and CI checks). Factuurly closed the leak within a week, and build-time checks have since caught regressions before reaching users. 🚀
+"It was three lines of code I wrote at midnight to make a red error go away. It sat in production for seven months handing out admin access to everyone who loaded my dashboard." - Thomas de Wit
 
-👉 Check your frontend bundle right now for exposed admin keys: https://launchstudio.eu/en/blog/supabase-service-role-key-exposure-risk
+Is any privileged key reachable from your app's browser code?
+
+https://launchstudio.eu/en/blog/supabase-service-role-key-exposure-risk
 
 #Supabase #Security #VibeCoding #DevOps #LaunchStudio #Manifera

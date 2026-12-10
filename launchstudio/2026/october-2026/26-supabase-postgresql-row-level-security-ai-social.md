@@ -1,19 +1,39 @@
-🔥 David built a prototype using **Supabase** - david, a solo technical founder in amsterdam, built an ai legal assistant using next, but discovered critical architectural and security bottlenecks before going live. 🧠
+One console query, 4,000 contracts. David's legal AI assistant, in numbers.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+1 solo founder
+David, in Amsterdam, built an AI legal assistant on Next.js and Supabase. Lawyers uploaded sensitive contract PDFs, turned into pgvector embeddings for the AI to query.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+0 RLS policies
+To move fast, he queried Supabase straight from the React frontend, with basic authentication and RLS off, trusting hidden UI URLs.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+1 week
+After the beta launch, a big spike in OpenAI costs.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+4,000+ contracts
+Accessed by one user account, belonging to other law firms.
 
-David's application achieved production readiness: David relaunched the app 5 days later. The platform is now cryptographically secure at the database level. He recently passed a strict security audit from a major Dutch law firm, securing a €3,000 MRR enterprise contract. I built a great AI tool, but I built a terrible database. LaunchStudio secured my backend and saved my company from a massive lawsuit. (€2,800 (Launch Ready database hardening package) - completed in 5 business days.). 🚀
+1 line
+supabase.from('contracts').select('*'), typed into the browser console, downloading confidential documents from competing firms.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/supabase-postgresql-row-level-security-ai
+1 decision
+Facing a catastrophic GDPR breach, David took the app offline immediately and called LaunchStudio.
+
+4 operations
+SELECT, INSERT, UPDATE and DELETE, covered by RLS on every table once LaunchStudio's database engineers stepped in, including the separate pgvector embeddings table the original migration had missed. Policies required auth.uid() to match the contract's tenant_id before anything happened.
+
+2 more fixes
+OpenAI calls moved into secure Supabase Edge Functions, and every use of the service_role key audited to confirm none was reachable from the frontend.
+
+5 days
+Until David relaunched. €2,800 with the Launch Ready database hardening package.
+
+€3,000 MRR
+An enterprise contract, won after passing a strict security audit by a major Dutch law firm.
+
+"I built a great AI tool, but I built a terrible database. LaunchStudio secured my backend and saved my company from a massive lawsuit." - David
+
+What would one console query return from your database?
+
+https://launchstudio.eu/en/blog/supabase-postgresql-row-level-security-ai
 
 #LaunchStudio #Manifera #AISaaS #WhySupabaseRowLevelS #TechFounders

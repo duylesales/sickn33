@@ -1,21 +1,40 @@
-🚨 Tessa Blom built Planbaar to schedule home-care visits for healthcare teams in Deventer. Two care teams loved it informally. But when a larger regional care provider prepared to sign, their DPO sent a 19-question privacy assessment - and Tessa discovered her database was sitting in a US data center, lacked deletion workflows, and had zero access logging. 😳
+Planbaar's privacy assessment, in numbers.
 
-Dutch enterprise and healthcare buyers take GDPR compliance seriously. Here are the questions that will block your sale: 🧠
+3 care organisations
+Tessa Blom's Planbaar schedules home-care visits for small care organisations around Deventer. Two used it informally. The third, larger, sent a privacy assessment before signing.
 
-❌ Storing sensitive personal or health data in US cloud regions without European data sovereignty
-❌ No automated 'Right to be Forgotten' workflows to wipe customer data upon request
-❌ Zero read-access logging to answer 'who inspected which patient record and when'
-❌ Using sub-processors (analytics, email, AI) without valid Data Processing Agreements (Verwerkersovereenkomsten)
+19 questions
+In that assessment.
 
-✅ Migrate databases and file storage strictly to EU regions (Amsterdam or Frankfurt)
-✅ Implement automated GDPR deletion and data export endpoints
-✅ Add immutable access audit logging for all sensitive personal records
-✅ Draft comprehensive Data Processing Agreements and sub-processor registries for enterprise review
+5 core failures
+- The Supabase project was in a US region.
+- No sub-processor list existed, and client notes were flowing to an error-tracking service and a marketing email tool, neither with an agreement.
+- Nothing was ever deleted.
+- No access logging, so "how would you detect a breach?" had no answer.
+- No export.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we prepare your software to breeze through demanding Dutch enterprise and healthcare privacy audits. 📋
+7 fixes
+- Migration to an EU region with a tested restore.
+- The marketing tool removed from the data path, replaced by a transactional provider covered by an agreement.
+- Error tracking set to scrub personal data before sending.
+- Retention periods per data type, with automatic deletion.
+- Read-access logging on care-note tables.
+- A customer-level export.
+- A two-page documentation pack.
 
-Her result: Tessa Blom completed the Launch Ready Package in 12 business days for €4,200 (region migration, data path cleanup, retention/deletion, access logging, export). Planbaar passed the 19-question assessment six weeks later, closed the enterprise contract, and upgraded an existing client. 🚀
+12 business days, €4,200
+Launch Ready Package.
 
-👉 Prepare your AI SaaS for the 7 privacy questions every Dutch buyer asks: https://launchstudio.eu/en/blog/privacy-questions-dutch-customers-ask-ai-apps
+6 weeks
+Until Planbaar passed the reassessment.
+
+1 upgrade
+The two smaller organisations, who had never asked, got the documentation pack too. One of them upgraded its contract.
+
+"I kept thinking privacy was a document I needed to write. It turned out to be six things my app didn't do." - Tessa Blom
+
+Could you send a two-page privacy documentation pack with your next proposal?
+
+https://launchstudio.eu/en/blog/privacy-questions-dutch-customers-ask-ai-apps
 
 #GDPR #AVG #Privacy #HealthTech #LaunchStudio #Manifera

@@ -1,21 +1,41 @@
-🚨 Femke Ravensbergen's Keuringsrapport handles inspection reports for eleven technical inspection firms around Middelburg. A regional hospital wanted it - a contract worth about four times her largest customer. The demo went well. Then the questionnaire arrived: 41 questions, a data processing agreement and a two-week deadline. She could answer eleven. 😳
+Keuringsrapport and the hospital questionnaire, in numbers.
 
-An honest one-day assessment found five real gaps. Here's what procurement teams actually check: 🧠
+11 customers
+Technical inspection firms around Middelburg and Vlissingen use Femke Ravensbergen's Keuringsrapport, built with Lovable, for lifting equipment, fire systems and electrical installations.
 
-❌ Customer separation done in application code instead of database policies
-❌ No audit trail on reports - close to fatal for equipment certification
-❌ Backups that had never been restored
-❌ No subprocessor list - and two forgotten services receiving data
+~4x
+The value of a regional hospital's contract, compared with her largest existing customer.
 
-✅ Tenant isolation in database policies, tested from several customer accounts
-✅ An append-only audit trail with actor and timestamp on every change
-✅ A restore performed, timed and scheduled quarterly
-✅ One security document that answers every question - with open gaps named alongside dates
+41 questions
+In the hospital's security questionnaire, plus a data processing agreement, with a two-week deadline.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we get you ready before the spreadsheet arrives. 📋
+11
+The questions she could answer.
 
-Her result: eleven business days and €5,200 later, the contract was signed. The reviewer said the audit trail and her willingness to name unfinished items moved the file forward. She has since sent the same document to four prospects - two skipped the questionnaire entirely. 🚀
+5 real gaps
+Customer separation by application filtering, not database policies. No audit trail on inspection reports. Backups never restored. No subprocessor list, and compiling it revealed a translation service and an analytics tool she'd forgotten were receiving data. No two-factor authentication for anyone.
 
-👉 How to answer a security questionnaire honestly: https://launchstudio.eu/en/blog/ai-app-security-answering-a-security-questionnaire
+3 inspection firms
+Accounts used to test tenant isolation once it moved into database policies.
+
+1 append-only audit trail
+On reports, recording every change with actor and timestamp. The hospital later cited it as the deciding feature.
+
+22 minutes
+The timed restore, now scheduled quarterly. Two-factor for all users, enforced for admins. The analytics tool removed, and the translation service replaced with one offering an EU region and a DPA. Retention and erasure implemented.
+
+6 pages
+The security document covering all 41 questions, naming three open gaps with dates.
+
+11 business days, €5,200
+
+6 weeks
+Until the contract was signed. Since then, the same document has gone to four prospects unchanged. Two skipped the questionnaire entirely.
+
+"Forty-one questions arrived and I could answer eleven. The document I wrote to fix that has since won me two contracts I never had to fill in a spreadsheet for." - Femke Ravensbergen
+
+How many questions on a hospital-grade questionnaire could you answer today?
+
+https://launchstudio.eu/en/blog/ai-app-security-answering-a-security-questionnaire
 
 #AppSecurity #Procurement #B2BSales #Lovable #LaunchStudio #Manifera

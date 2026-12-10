@@ -1,22 +1,31 @@
-🚨 Users abandoned her translation tool after 6-8 seconds of nothing. The AI model wasn't slow. Her SERVER was in the wrong country. 🌍
+A letter to the founder who thinks the AI model is just slow
 
-You're not competing with other AI tools. You're competing with your user's attention span - and it shrinks with every extra second. ⏱️
+Dear founder,
 
-Why AI apps feel painfully slow: 😱
-❌ Multiple chained operations: database query + LLM call + sometimes a second AI call
-❌ US-hosted servers serving European customers = transatlantic latency on EVERY request
-❌ No streaming = users stare at a blank screen until the FULL response is ready
+Before you blame the model, check where your server is, and whether you're streaming anything.
 
-The fix isn't complicated: ⚡
-✅ Stream responses token-by-token instead of waiting for completion
-✅ Cache repeated queries instead of re-hitting the LLM
-✅ Deploy on EU-based edge infrastructure for EU customers
-✅ Position database replicas near your actual users
+Sophie de Vries ran a translation agency in Apeldoorn and built VertaalSnel, an AI document-translation tool for Dutch small businesses, with Lovable. It worked well in testing. Then real customers uploaded documents and waited 6-8 seconds before seeing any output. Some closed the tab before the translation appeared.
 
-At **LaunchStudio**, backed by Manifera's offices in Amsterdam, Singapore & Ho Chi Minh City, we fix this exact gap. Her load time: 8 seconds → under 1 second. 🛡️🚀
+Three issues were compounding each other:
+- the backend ran on a US server while serving only Dutch customers,
+- the AI call waited for the full translation before returning anything to the browser,
+- nothing was cached, not even common standard documents like recurring invoice templates.
 
-⏱️ Latency compounds, it doesn't add: 3 chained AI calls at 800ms each doesn't feel like 800ms - it feels like 2.4 seconds of dead air unless you show progress.
+After a beta customer complained specifically about "how long it takes," Sophie found LaunchStudio through a Google search. What LaunchStudio did:
+- moved hosting to an EU-based edge deployment,
+- implemented response streaming, so translated text appears progressively as it's generated,
+- added caching for frequently translated document templates.
+€2,400 with the Launch Ready Package with edge deployment configuration, live in 8 business days.
 
-👉 Read why latency is your biggest competitor: https://launchstudio.eu/en/blog/edge-computing-ai-latency-competitor
+Perceived load time dropped from 6-8 seconds to under 1 second for the first visible output, with full translations finishing in 2-3 seconds on average. The share of uploads ending in a finished, viewed translation rose from 61% to 94%.
+
+"I thought my AI model was just slow. It turned out my server was in the wrong country and I wasn't streaming anything. LaunchStudio fixed both in a week, and now it feels instant." - Sophie de Vries, VertaalSnel
+
+Measure before you blame the model,
+The LaunchStudio team
+
+P.S. Which country is your backend actually running in?
+
+https://launchstudio.eu/en/blog/edge-computing-ai-latency-competitor
 
 #EdgeComputing #LaunchStudio #Manifera #AINativeFounder #Performance #SaaS

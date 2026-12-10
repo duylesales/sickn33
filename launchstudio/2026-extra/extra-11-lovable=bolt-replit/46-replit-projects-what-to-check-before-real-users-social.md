@@ -1,21 +1,21 @@
-🚨 Selma Bouhali built Leerpunt on Replit for 11 corporate training cohorts across Nijmegen. When an enterprise financial institution agreed to train 200 managers, their IT audit revealed the app ran on an ephemeral Replit container with shared resources, public environment variables, and zero verified database backup restores - threatening to kill the contract. 😳
+Selma Bouhali's platform lost two weeks of student assignments. No error appeared anywhere.
 
-Replit containers are built for rapid coding, not enterprise SLA compliance. Here's what you must harden before real users arrive: 🧠
+Selma built Leerpunt on Replit, a platform where independent trainers around Nijmegen publish short courses and learners upload assignments. It ran for four months with about 200 learners.
 
-❌ Running live customer traffic on ephemeral development containers with cold-start latency spikes
-❌ Storing sensitive API keys and database credentials in unencrypted `.env` files within shared containers
-❌ Zero automated database Point-in-Time Recovery or off-site backup snapshots
-❌ Lacking a dedicated staging environment, forcing untested bug fixes directly onto live learners
+Assignment files were written to the filesystem, right beside the application. In testing, and for the first three months, that worked flawlessly.
 
-✅ Migrate application code to a dedicated GitHub repository with automated CI/CD pipelines
-✅ Move relational data to a dedicated PostgreSQL database in Frankfurt or Amsterdam with daily verified backups
-✅ Enforce secret rotation and environment isolation via secure secret management vaults
-✅ Configure dedicated staging environments and real-time uptime monitoring with SMS alerts
+Then a redeploy rebuilt the environment. Roughly two weeks of uploaded assignments, the ones not yet marked, were gone. The files simply weren't there.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we transition Replit MVPs into dedicated, enterprise-grade cloud environments that satisfy corporate procurement teams. 🚀
+The review that followed found three more problems. The platform-managed database had no row-level rules, so any trainer could read any other trainer's learner list. A model API key for automatic feedback sat in client-side code. And two collaborators from the first month still had project access.
 
-Her result: Selma Bouhali completed the migration and infrastructure hardening in 7 business days for €3,100 (storage migration, database move with backups, access rules, secrets, deployment path). The bank's security team approved the platform within a week, securing Leerpunt's largest corporate contract. 🚀
+Seven business days of work fixed it. File storage moved to an external object store with per-owner paths and signed access. The database migrated to a managed EU-region Postgres, with daily backups and a tested restore. Access rules were written and verified across every table. The model call moved server-side, with rate limits and a spending cap. Keys were rotated, collaborator access removed, and deployment given a staging path, so redeploys are tested before they reach learners. €3,100.
 
-👉 Audit your Replit project before launching to paying enterprise customers: https://launchstudio.eu/en/blog/replit-projects-what-to-check-before-real-users
+The lost assignments couldn't be recovered. Selma told the eleven affected learners, with an apology and an extension. No data has been lost in the fourteen months since.
+
+"The files were sitting next to my code. It never occurred to me that redeploying was the same as throwing them away, because for three months it wasn't." - Selma Bouhali
+
+Where do your users' uploaded files actually live, and do they survive a redeploy?
+
+https://launchstudio.eu/en/blog/replit-projects-what-to-check-before-real-users
 
 #Replit #CloudMigration #EnterpriseSaaS #DevOps #LaunchStudio #Manifera

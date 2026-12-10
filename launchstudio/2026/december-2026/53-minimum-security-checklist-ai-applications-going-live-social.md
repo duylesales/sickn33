@@ -1,27 +1,22 @@
-🚨 200 real beekeeping association members were about to join. A pre-launch checklist found 4 real security gaps his beekeeper friends never triggered. 🐝
+Before the 200-member launch (dramatized, real facts)
 
-Not every AI app needs enterprise security on day 1. But there's a REAL, non-negotiable minimum - same for 10 customers or 10,000: 🧠
+CASPER: ImkerAssist goes to the regional beekeeping association next. Over 200 members. So far only a handful of beekeeper friends have used it.
+CASPER (running a 10-item minimum security checklist): API keys... in client-side code. Rate limiting on login... none. Backups... not configured. Error messages... sometimes showing raw database errors to users.
+CASPER: Four out of ten failed. And nothing bad has happened yet.
 
-The 10-item minimum: ✅
-1️⃣ No secrets in client-side code
-2️⃣ Passwords never in plain text
-3️⃣ Tenant/user data isolation, TESTED not assumed
-4️⃣ HTTPS everywhere, no exceptions
-5️⃣ Basic input validation
-6️⃣ Session tokens that actually expire
-7️⃣ Backups that exist AND have been tested
-8️⃣ Rate limiting on login endpoints
-9️⃣ Error messages that don't leak internals
-🔟 A basic incident response plan
+Casper Bruins, a beekeeping-equipment supplier in Hardenberg, had built ImkerAssist with Bolt: AI that helps hobbyist beekeepers diagnose hive health from described symptoms and photos. Nothing had gone wrong, precisely because almost nobody had used it.
 
-🧪 Don't just assume - TEST it: try 20 wrong passwords in a row. If nothing locks you out, item 8 already failed.
+CASPER (to LaunchStudio): I need all four closed before the bigger rollout. Without touching the diagnostic interface.
+LAUNCHSTUDIO: API calls move to secure server routes. Rate limiting on authentication. Automated, tested backups. And error handling cleaned up so nothing internal leaks to users.
+CASPER: Cost?
+LAUNCHSTUDIO: €1,500 for the minimum security remediation. Completed in 6 business days.
 
-AI-generated prototypes routinely fail several of these by default - invisibly, until exploited. 😱
+ImkerAssist launched to the full association of 200+ members with all ten items verified. Any of those gaps would have done far more damage at that scale than among a small group of friends.
 
-At **LaunchStudio**, informed directly by Herre Roelevink's cybersecurity background (CFLW, TNO), this minimum is standard on every deployment. 🛡️
+"With just my beekeeper friends testing it, nothing bad had happened yet - but 200 real members is a different level of exposure. LaunchStudio found four real gaps I didn't know existed and closed all of them before the bigger launch, not after." - Casper Bruins, ImkerAssist
 
-His fix: 4 gaps closed before 200 real members joined. 🚀
+Is "nothing bad has happened yet" just because nobody has used it yet?
 
-👉 Get the full minimum security checklist: https://launchstudio.eu/en/blog/minimum-security-checklist-ai-applications-going-live
+https://launchstudio.eu/en/blog/minimum-security-checklist-ai-applications-going-live
 
 #AISecurity #LaunchStudio #Manifera #AINativeFounder #Cybersecurity #SaaS

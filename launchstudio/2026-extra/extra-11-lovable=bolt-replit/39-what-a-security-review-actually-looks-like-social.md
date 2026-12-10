@@ -1,21 +1,23 @@
-🚨 Anne-Fleur Sluiter had Bewaarplan live for five months: a document-retention tool used by 11 accountancy practices in Apeldoorn holding financial records. When a practice's external IT adviser asked for evidence of an independent security review before renewing, Anne-Fleur discovered 11 major vulnerabilities including unencrypted files, permissive RLS, and exposed API endpoints. 😳
+Fourteen findings sounds like a disaster. For Anne-Fleur Sluiter, three of them mattered.
 
-A security review isn't an automated scanner report. Here's what an enterprise technical review actually audits: 🧠
+Anne-Fleur's Bewaarplan had been live for five months: a document-retention tool for eleven small accountancy practices around Apeldoorn, holding client financial documents. Before renewing, one practice's IT adviser asked for evidence of a security review.
 
-❌ Confusing an automated vulnerability scan report with a real architectural security audit
-❌ Failing to review Row Level Security policies, leaving cross-tenant data readable
-❌ Storing sensitive customer uploads in unencrypted, publicly accessible storage buckets
-❌ Lacking documented incident recovery procedures and third-party supplier registries
+The review took three days.
 
-✅ Audit authorization logic across 100% of database tables, endpoints, and storage buckets
-✅ Review secret storage, token issuance, and session expiration lifecycles
-✅ Test infrastructure against OWASP Top 10 vulnerabilities and API abuse vectors
-✅ Produce a verified, signed Security Review Report to provide directly to enterprise prospects
+Three findings were serious. The storage bucket for client documents was public, with predictable file names, so anyone who guessed an address could retrieve any document. A staff role field was writable by the account holder, so any user could grant themselves admin access. And document access wasn't logged, so "who opened this client file?" had no answer.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we conduct comprehensive security reviews that give founders the evidence needed to close enterprise contracts. 🛡️
+Six were moderate. No rate limiting. Long-lived sessions that survived password changes. Unvalidated uploads. No monitoring. Backups never restored. Outdated dependency versions.
 
-Her result: Anne-Fleur Sluiter completed the security review and remediation of 11 findings in 11 business days for €4,100. The accountancy practice renewed immediately, and Anne-Fleur now sends the security report upfront to prospects, cutting sales cycles in half. 🚀
+Five were minor, or didn't apply. The report said so, plainly.
 
-👉 See what a comprehensive security review covers before your clients demand one: https://launchstudio.eu/en/blog/what-a-security-review-actually-looks-like
+Remediation took eight business days, in order of impact. Each fix was verified by reproducing the original finding and confirming it now failed. The report and the remediation record were handed over together. Review plus remediation of eleven findings, with verification and documentation: €4,100, completed in 11 business days.
+
+The practice renewed. Since then, Anne-Fleur has sent the same document to two prospective customers before they asked, and says it shortened both conversations considerably.
+
+"Fourteen findings sounds like a disaster. Three of them mattered, and the report told me which three, which is the entire reason it was worth paying for." - Anne-Fleur Sluiter
+
+Could you hand a prospect a security review today, before they ask?
+
+https://launchstudio.eu/en/blog/what-a-security-review-actually-looks-like
 
 #Cybersecurity #SecurityAudit #Compliance #EnterpriseSaaS #LaunchStudio #Manifera

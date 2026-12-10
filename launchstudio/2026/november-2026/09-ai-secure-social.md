@@ -1,18 +1,43 @@
-🔒 45% of AI-generated code contains exploitable security vulnerabilities. 
+One URL change from a GDPR breach. PhysioTrack, in numbers.
 
-Is your new SaaS prototype leaking data right now? 
+1 physiotherapist
+Dr. Luuk Mertens in Maastricht built a patient progress dashboard in Lovable: treatment sessions logged, recovery metrics tracked, progress reports shared with referring physicians.
 
-AI coding tools like Bolt and Cursor are incredible for speed, but they train on the most common code patterns - not the most secure ones. 
+/patient/12 ➜ /patient/13
+The URL change a colleague tried in testing. Any logged-in therapist could view any patient's treatment records.
 
-The 5 most common AI security flaws:
-🔴 Exposed API Keys in the frontend (stealing your OpenAI credits)
-🔴 Missing Row Level Security (users seeing other users' data)
-🔴 Client-Side-Only Validation (a hacker's playground)
-🔴 No Rate Limiting (hello, brute-force attacks)
-🔴 Insecure Session Management
+0 RLS policies
+Row Level Security wasn't configured. The Supabase anon key sat in the frontend, and names, diagnoses and treatment histories travelled in plaintext.
 
-You wouldn't drive a car without brakes. Don't launch an AI app without security hardening. 🛡️
+€20 million or 4%
+Of annual revenue: the GDPR fine ceiling he was exposed to, alongside Dutch data protection law.
 
-Here is the 8-step AI Secure Checklist every founder needs before going live: https://launchstudio.eu/en/blog/ai-secure
+1 decision
+He took the prototype offline immediately and contacted LaunchStudio.
+
+14 vulnerabilities
+Found in an emergency security audit.
+
+5 fixes
+- Row Level Security with therapist-patient ownership policies.
+- All sensitive API calls moved server-side.
+- Patient data encrypted at rest.
+- Audit logging for every data access event.
+- Proper authentication with session expiry.
+
+8 business days
+To complete it. €5,800 with the Launch & Grow Package with enhanced security.
+
+12 practices
+Across Limburg now use PhysioTrack, each paying €199 a month.
+
+0 incidents
+Since launch.
+
+"Lovable gave me a perfect-looking app. LaunchStudio showed me it was a GDPR liability. The security hardening they did in eight days would have taken me months to even understand, let alone implement. For healthcare data, there are no shortcuts." - Dr. Luuk Mertens
+
+What happens when you add 1 to the ID in your app's URL?
+
+https://launchstudio.eu/en/blog/ai-secure
 
 #CyberSecurity #AIDevelopment #TechFounders #AppSecurity #DataBreach #LaunchStudio #SaaS

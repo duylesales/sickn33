@@ -1,19 +1,19 @@
-🔥 Lucas built a prototype using **Supabase** - lucas, a technical solo founder in utrecht, built an ai-powered crm for local dental clinics using next, but discovered critical architectural and security bottlenecks before going live. 🧠
+A dentist called Lucas in a panic. They'd clicked a patient profile and seen records from a different clinic across town.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Lucas, a technical solo founder in Utrecht, had built an AI-powered CRM for local dental clinics on Next.js and Supabase. The AI read patient emails and scheduled appointments automatically. He'd set up Supabase Auth with email and password, and hidden the dashboard behind a frontend redirect for anyone not logged in. That felt secure enough for a beta with three clinics.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+It wasn't. There was no Row Level Security. The frontend queried every patient with supabase.from('patients').select('*') and filtered the results in React. A minor bug in React state broke that filter, and highly sensitive medical data spilled across clinics, a massive GDPR and HIPAA-equivalent violation.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Facing a possible lawsuit, Lucas took the app offline and called LaunchStudio.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+The backend engineers audited his Supabase project and enforced strict RLS on every table and every operation: the database now returns, writes or deletes a patient record only when the logged-in user's auth.uid() matches the clinic_id tied to it. The email-parsing AI moved into secure, rate-limited Supabase Edge Functions. Session invalidation forced every token issued before the fix to re-authenticate. €2,500 with the Launch Ready Supabase Hardening package, completed in 6 business days.
 
-Lucas's application achieved production readiness: The app was re-launched safely in 6 days. Because the security was now enforced at the database level, it was physically impossible for a frontend bug to leak cross-clinic data. Lucas passed a strict data-privacy audit and scaled to 15 clinics, hitting €3,000 MRR. I thought Supabase Auth meant my app was secure. LaunchStudio showed me that the login screen is just the beginning. They saved me from a career-ending data breach. (€2,500 (Launch Ready Supabase Hardening package) - completed in 6 business days.). 🚀
+The app relaunched safely in 6 days. With security enforced in the database, a frontend bug can no longer leak cross-clinic data. Lucas passed a strict data-privacy audit and grew to 15 clinics and €3,000 MRR.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/secure-auth-for-ai-supabase
+"I thought Supabase Auth meant my app was secure. LaunchStudio showed me that the login screen is just the beginning. They saved me from a career-ending data breach." - Lucas
+
+If your frontend filter failed tomorrow, what would your database hand over?
+
+https://launchstudio.eu/en/blog/secure-auth-for-ai-supabase
 
 #LaunchStudio #Manifera #AISaaS #SecureAuthentication #TechFounders

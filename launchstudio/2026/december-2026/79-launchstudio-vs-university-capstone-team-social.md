@@ -1,19 +1,34 @@
-🎓 Sofia built a campus marketplace app using **Lovable** - a university capstone team added a payment feature for free over one semester. The demo worked. The semester ended before error-handling, refunds, or a security review ever happened.
+A letter to the founder offered "free" development by a university capstone team
 
-"Free" development isn't free once real money or real customer data is involved. No accelerated deadline, no continuity after graduation, no liability behind the work.
+Dear founder,
 
-❌ A fixed academic calendar that can't flex around a real business deadline
-❌ The team graduates, taking all institutional knowledge of the code with them
-❌ Unclear IP ownership and zero liability backing if something built by students fails
+Student projects end when the semester does. Your product doesn't.
 
-✅ A fixed-price engagement completing in 1-3 weeks, not a semester
-✅ Clear IP ownership transferring to the founder upon final payment, in writing
-✅ A professionally accountable team whose business depends on production-grade work
+Sofia Marchetti, an Italian founder, used Lovable to build a campus marketplace where students buy and sell secondhand textbooks and furniture. She partnered with a local university's capstone programme to add a payment and escrow feature over one semester.
 
-At LaunchStudio, we've been finishing exactly this kind of unfinished student-built work since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What the capstone delivered:
+- a working demo by the final presentation.
 
-Sofia launched a fully hardened payment flow to her campus community, avoiding the silent failures the unfinished build would have carried into real use. (€2,600 Launch & Grow Package - 8 business days.) 🚀
+What it didn't:
+- payment error handling,
+- refund logic,
+- any meaningful security review.
+The semester ended first, and the team graduated two weeks later.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-vs-university-capstone-team
+With real students about to use the app for actual money, Sofia brought in LaunchStudio to review and complete the work. What LaunchStudio did:
+- audited the payment flow,
+- replaced an unverified client-side transaction confirmation with a signed Stripe webhook,
+- implemented Row Level Security across the escrow and transaction tables,
+- added monitoring to catch failed transactions before students noticed.
+€2,600 with the Launch & Grow Package, production-hardened and deployed in 8 business days.
+
+Sofia launched the payment feature to her campus community with a production-grade transaction flow, without the silent payment failures and data-exposure risk the unfinished build would have carried into real use.
+
+Finish what handles money,
+The LaunchStudio team
+
+P.S. Who is responsible for your payment code after the people who wrote it have moved on?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-university-capstone-team
 
 #LaunchStudio #Manifera #AISaaS #StartupFounders #ProductionReady

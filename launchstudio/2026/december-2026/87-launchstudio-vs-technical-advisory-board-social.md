@@ -1,19 +1,25 @@
-🧑‍🏫 Ingrid gave two advisors equity for guidance. Two months later, her app still had unenabled security and no verified payment flow. 🧠
+ClassBridge, before and after giving each resource the job it was suited for.
 
-A technical advisory board is genuinely valuable - for strategic direction. It's structurally the wrong tool for an urgent, defined, hands-on implementation gap.
+Ingrid, a former school administrator in Leiden, built ClassBridge with Bolt: AI-generated parent-teacher communication summaries for primary schools. On a mentor's advice, she recruited two experienced engineers onto an informal advisory board, each with a small equity stake in exchange for periodic guidance.
 
-❌ Part-time, periodic guidance when you actually need dedicated execution
-❌ One advisor's expertise stretched across security, payments, infrastructure, and architecture
-❌ Equity given away for input that never touches the actual code
+For two months, the advice was genuinely useful: thinking through data governance for children's information, and evaluating a potential integration partnership. But neither advisor did hands-on implementation, and Ingrid's own attempts to close the gap between check-ins kept stalling.
 
-✅ A dedicated team working full-time against a defined, committed deadline
-✅ Advisory relationships kept for what they're actually built to solve
-✅ Hands-on implementation with a real "done" state, not periodic check-ins
+BEFORE ➜ AFTER
 
-At **LaunchStudio**, we've been closing exactly this execution gap since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Advisors asked to solve strategy and implementation ➜ Advisors kept for strategy, LaunchStudio brought in for implementation
+Row Level Security not enabled, with children's data involved ➜ Properly scoped RLS policies for the sensitive student data
+No server-side payment verification ➜ A signed payment webhook
+No production hosting ➜ Hosting setup completed
+Two months of good advice, zero progress on the gap ➜ Production-ready in 11 business days
 
-Ingrid kept her advisors for strategic guidance and brought LaunchStudio in for the urgent hardening work: €2,500 (Launch & Grow Package), production-ready in 11 business days. 🚀
+€2,500 with the Launch & Grow Package.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-vs-technical-advisory-board
+ClassBridge launched securely, and the advisory board kept providing valuable long-term guidance on data governance and partnerships. Each resource was finally applied to the problem it was suited to solve.
+
+Advice tells you what to build. Someone still has to build it.
+
+Who in your circle actually writes the code that closes your security gaps?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-technical-advisory-board
 
 #LaunchStudio #Manifera #AISaaS #StartupAdvisors #NonTechnicalFounder

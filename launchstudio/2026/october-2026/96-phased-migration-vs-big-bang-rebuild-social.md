@@ -1,19 +1,31 @@
-⚙️ Nadia's **Cursor**-built meal-planning app hit 2,200 paying subscribers on a schema full of a year's worth of accumulated data inconsistencies. Her instinct: schedule a weekend rebuild and cut over all at once. Risky call. 🧠
+A schema change touching almost every table, with 2,200 subscribers live. Nadia's migration, stage by stage.
 
-A big-bang cutover concentrates every migration bug and data edge case into one high-stakes event - with real, paying users depending on the app working the whole time.
+STAGE 1: The situation
+Nadia built a subscription meal-planning app with Cursor and grew it to 2,200 paying subscribers. A year of feature additions had left inconsistent recipe and dietary-preference data in the schema.
 
-❌ A single all-at-once cutover with no graceful partial rollback
-❌ Data inconsistencies from a year of real usage, undiscovered until go-live
-❌ No safe maintenance window for an always-on subscription product
+STAGE 2: The plan
+Redesigning her recommendation engine needed a schema change touching nearly every core table. Her instinct: a weekend rebuild and a single cutover.
 
-✅ A phased migration: new schema added, writes dual-routed, reads switched in stages
-✅ Each stage independently testable and independently reversible
-✅ Data inconsistencies caught in validation, before they ever reach subscribers
+STAGE 3: The second look
+LaunchStudio reviewed her data and usage patterns, and recommended a phased migration instead.
 
-At **LaunchStudio**, we've been planning migrations around real usage risk, not just timelines, since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STAGE 4: Side by side
+The new schema was added alongside the old one.
 
-Nadia's migration completed with zero subscriber-facing downtime and zero data loss, catching two data inconsistencies during validation that would have broken recommendations under a big-bang cutover. (€3,900, Relaunch & Scale Package - phased migration completed across 12 business days.) 🚀
+STAGE 5: Dual writes
+Writes were routed to both during a two-week transition window.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/phased-migration-vs-big-bang-rebuild
+STAGE 6: Backfill and validation
+Historical data was backfilled and validated in stages, and the validation caught two data inconsistencies that would have broken recommendations for existing subscribers in a big-bang cutover.
+
+STAGE 7: Switching reads
+Reads moved over only after each stage confirmed consistent.
+
+STAGE 8: The result
+Zero subscriber-facing downtime and zero data loss. €3,900 with the Relaunch & Scale Package, completed across 12 business days.
+
+Is your next big schema change a weekend gamble or a staged migration?
+
+https://launchstudio.eu/en/blog/phased-migration-vs-big-bang-rebuild
 
 #LaunchStudio #Manifera #AISaaS #DatabaseMigration #TechFounders

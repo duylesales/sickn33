@@ -1,21 +1,30 @@
-🚨 Gijs Wagenaar built Kweekplan with Lovable - cultivation planning for six greenhouse growers around Naaldwijk and Honselersdijk - almost entirely with agent sessions. Two growers were paying. Then a larger grower from a cooperative asked three questions before signing. He had no answer to any of them. 😳
+Four agent sessions, four reasonable decisions, one product a cooperative couldn't buy. Kweekplan, stage by stage.
 
-Across four sessions, four reasonable decisions had been made that nobody had chosen. Here's what an AI agent won't decide for you: 🧠
+STAGE 1: The product
+Gijs Wagenaar built Kweekplan with Lovable, cultivation planning for greenhouse growers, used by six horticultural businesses around Naaldwijk and Honselersdijk. Planting schedules, labour forecasts, yield tracking. Built almost entirely with agent sessions, and going well. Two growers were paying.
 
-❌ Per-user access only - so growers shared logins to see shared plans
-❌ A rounding choice that made historical yield figures disagree with growers' own records
-❌ Deletion that removed the plan but left the photos behind
-❌ A "fix" for a slow dashboard that removed a filter - one grower's planting density showed up in another's comparison view
+STAGE 2: The questions
+A larger grower, part of a cooperative, asked three things before signing. Could their agronomist get read-only access without seeing labour costs? Where was data stored? What happened to their yield history if they left? None had an answer.
 
-✅ An organisation and role model: owners, colleagues and external agronomists, with labour cost restricted to owners
-✅ Individual accounts instead of shared logins
-✅ Every aggregate audited for the same filter fault
-✅ Complete deletion, documented data location and retention, and a written access model he can send
+STAGE 3: What investigating found
+- Per-user access, so colleagues couldn't see shared plans, worked around by sharing logins.
+- Yield figures stored with rounding that made two growers' history disagree with their own records.
+- Deletion removing plans but leaving attached photos.
+- A session asked to fix a slow dashboard had removed a filter, so one grower's planting density appeared in another's comparison view.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make the decisions an agent session quietly makes for you. 🧭
+STAGE 4: The verdict
+Each decision was defensible alone. Together, unsellable to a cooperative.
 
-His result: ten business days and €4,800 later, the cooperative grower signed - and brought two further members. Gijs still builds with agents, but now states the access rule in the prompt and reads what changed. 🚀
+STAGE 5: The fix
+An organisation and role model for growers, colleagues and external agronomists, with labour cost for owners only. Shared logins split. The filter restored, and every aggregate audited. Rounding corrected and history recalculated, explained to both growers. Complete deletion. Data location and retention documented, plus a written access model. €4,800, completed in 10 business days.
 
-👉 Lovable developer or AI agent - what still needs a person: https://launchstudio.eu/en/blog/lovable-developer-or-ai-agent-what-still-needs-a-person
+STAGE 6: The result
+The cooperative grower signed and brought two more members. Gijs still builds with agents, but now states the access rule in the prompt and reads what changed.
+
+"Four sessions made four sensible decisions and produced a product I could not sell. Not one of them was a mistake on its own." - Gijs Wagenaar
+
+Which decisions in your product did an agent make that you never chose?
+
+https://launchstudio.eu/en/blog/lovable-developer-or-ai-agent-what-still-needs-a-person
 
 #AIAgents #Lovable #AccessControl #AgTech #LaunchStudio #Manifera

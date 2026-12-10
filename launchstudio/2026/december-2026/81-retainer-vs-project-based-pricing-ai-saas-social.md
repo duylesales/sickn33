@@ -1,19 +1,28 @@
-💰 Kwame paid €7,200 into a monthly retainer - and still had no secure payment flow after three months. 🧠
+Three months on a retainer (dramatized, real facts)
 
-If your development pricing model rewards time spent instead of outcomes delivered, "ongoing progress" can quietly mean the hardest, most important work keeps getting deprioritized.
+KWAME: I've signed a monthly retainer with a local agency. Flexibility feels reassuring.
+KWAME (three months and roughly €7,200 later): Is server-side payment verification done?
+AGENCY: Not yet. We've been working through your other requests.
+KWAME: And the database security?
+AGENCY: That's next. It keeps getting pushed back.
+KWAME: When is it done?
+AGENCY: ...
 
-❌ Retainers that bill hours with no defined "done" state for the work that actually matters
-❌ Recurring vendor spend that keeps drawing down runway long after it stopped earning its keep
-❌ Fuzzy scope that makes it impossible to compare what you're paying against what you're getting
+Kwame, a logistics coordinator in Rotterdam, had built RouteFlex with Bolt: AI route optimisation for independent delivery contractors. The agency's hours had gone to smaller, less consequential requests he made along the way. The hard foundational work was always deprioritised. There was never a defined "done."
 
-✅ Fixed-price, project-based engagements with a clear scope and a real "done"
-✅ Incentives aligned toward efficient delivery, since the price doesn't move if it takes longer
-✅ A natural stopping point - spending ends automatically once the defined scope ships
+KWAME (to LaunchStudio): Same scope. But as a fixed-price project.
+LAUNCHSTUDIO: Row Level Security policies, a signed Stripe webhook, production hosting. Quoted upfront, before any work begins.
+KWAME: And done means done?
+LAUNCHSTUDIO: Contractually defined.
 
-At **LaunchStudio**, we've been delivering fixed-price, outcome-defined engagements since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€2,600 with the Launch & Grow Package, delivered in 10 business days, at a fixed price roughly equal to what Kwame had already spent on two months of a retainer that never reached that outcome.
 
-Kwame switched from an open-ended retainer to a fixed-price scope and got the same production-ready result the retainer never delivered: production-ready and delivered in 10 business days for €2,600 (Launch & Grow Package). 🚀
+RouteFlex reached a genuinely production-ready state for the first time, with a clear "done" the retainer had never produced despite months of payments.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/retainer-vs-project-based-pricing-ai-saas
+A retainer buys time. A fixed-scope project buys an outcome. For foundational work that keeps getting pushed back, the outcome is what you actually need.
+
+What does "done" mean in your current development agreement?
+
+https://launchstudio.eu/en/blog/retainer-vs-project-based-pricing-ai-saas
 
 #LaunchStudio #Manifera #AISaaS #StartupPricing #FounderFinance

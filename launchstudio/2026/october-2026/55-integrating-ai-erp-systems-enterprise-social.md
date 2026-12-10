@@ -1,19 +1,38 @@
-🔥 Marcus (owner of a digital agency in Frankfurt) built a prototype using **AI builders** - marcus runs a highly successful digital agency in frankfurt, but discovered critical architectural and security bottlenecks before going live. 🧠
+An AI copilot, a 12-year-old ERP, and an IT department that said no. In numbers.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+€200k
+The contract Marcus's digital agency in Frankfurt pitched to a large German automotive parts manufacturer: an AI Procurement Copilot analysing global metal prices to suggest the best times to buy raw materials.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+12 years
+The age of the manufacturer's heavily customised Microsoft Dynamics NAV system, running the whole supply chain on local servers.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+0 access
+Granted by IT to an agency of Next.js and React experts who didn't know how to extract procurement data safely without risking the live supply chain. The contract stalled.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+1 partner
+LaunchStudio, brought in as "Enterprise Architecture Partners", joining the technical meetings with the client's IT team.
 
-Marcus (owner of a digital agency in Frankfurt)'s project achieved production readiness: The IT department approved the architecture within a single follow-up review, because the audit trail and write-back restrictions answered their concerns before they had to ask twice. Marcus's agency deployed the AI Copilot successfully, securing the €200k contract while retaining a substantial margin on our white-label engineering fees. We are a creative tech agency, not SAP mechanics. LaunchStudio built the bridge to the client's ERP so we could actually deliver the AI we promised. (€35,000 (White-Label ERP Middleware Integration & Security Auditing) - completed in 40 business days.). 🚀
+0 lines
+Of core Dynamics code touched.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/integrating-ai-erp-systems-enterprise
+1 middleware layer
+Custom Node.js, reading through the existing SOAP web services on a scheduled poll, turning daily procurement data into clean JSON, logging every query against a dedicated service account for the client's audit team, and passing sanitised data to the cloud copilot.
+
+0 orders
+The AI can write back into Dynamics on its own. It suggests purchases with a confidence score and reasoning; writing an order needs a human procurement manager's approval in a separate step.
+
+1 follow-up review
+All IT needed to approve, because the audit trail and write-back block answered its concerns before it asked twice.
+
+40 business days
+For the white-label ERP middleware integration and security auditing, at €35,000.
+
+The agency deployed the copilot and won the €200k contract, keeping a substantial margin on the white-label fees.
+
+"We are a creative tech agency, not SAP mechanics. LaunchStudio built the bridge to the client's ERP so we could actually deliver the AI we promised." - Marcus
+
+What would your client's IT team need to see before saying yes?
+
+https://launchstudio.eu/en/blog/integrating-ai-erp-systems-enterprise
 
 #LaunchStudio #Manifera #AISaaS #IntegratingERPSystem #TechFounders

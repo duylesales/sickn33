@@ -1,25 +1,19 @@
-🚨 She scheduled the audit "just out of caution." Turns out she'd been overpaying for AI costs for MONTHS without knowing better options existed. 💸
+Ilse van Dam scheduled a year-end audit mostly out of caution. Nothing seemed wrong.
 
-Year-end isn't just for resolutions - it's the natural checkpoint for your tech stack too. Here's what quietly drifts over 12 months: 🧠
+Ilse, a small-business bookkeeper in Uden, had built FactuurFlow in Lovable: AI that automatically categorises and reconciles small-business invoices and receipts. LaunchStudio had launched it at the start of the year, and over twelve months it grew steadily to 45 paying bookkeeping clients. No obvious problems. The audit was due diligence.
 
-❌ New features added all year may have created security gaps nobody caught
-❌ Your cost structure has shifted since launch - margins erode silently
-❌ Technical debt piles up invisibly, week by week, until everything's slower
-❌ Your AI model/architecture choice may already be outdated
-❌ Documentation drifts out of sync with what the code actually does
+LaunchStudio's audit found a real issue anyway. Over the year, her AI provider had released several new, more cost-efficient model options. FactuurFlow had adopted none of them. It was still running its original launch-time model configuration. As the business grew to 45 active clients, that turned into meaningful overspend, accumulating invisibly month after month on an increasingly outdated cost structure.
 
-✅ Security posture review - confirm, don't assume
-✅ Cost efficiency review - compare actual vs. pricing model
-✅ Technical debt assessment - are simple requests taking longer?
-✅ Model & architecture currency check - better options may exist now
-✅ Compliance currency check - EU regulation keeps evolving
+The audit also flagged two minor technical-debt items: inconsistent invoice-parsing logic added at different points in the year. Worth fixing, not urgent. Ilse scheduled them for a future sprint instead of treating them as a crisis.
 
-📊 Turn findings into action with a 2-axis score (impact 1-3 × effort 1-3): fix high-impact/low-effort items immediately, batch the small stuff, and schedule big projects properly instead of drowning in an undifferentiated list.
+€1,600 for the year-end technical audit, completed in 6 business days.
 
-At **LaunchStudio**, we run this exact structured audit across security, cost, debt, and compliance - powered by Manifera's engineering experience. 🛡️
+Moving to the more cost-efficient model configuration cut FactuurFlow's AI API costs by roughly 35%, with no change to output quality or user experience. The saving had been quietly available for months. Nobody had looked.
 
-Her result: migrating to a newer model config cut AI API costs by ~35% - zero quality tradeoff. 🚀
+"I scheduled the audit mostly out of caution, not because anything seemed wrong. It turned out I'd been overpaying for AI costs for months without knowing better options existed. That one finding alone paid for the audit many times over." - Ilse van Dam, FactuurFlow
 
-👉 Book your year-end audit before 2027: https://launchstudio.eu/en/blog/year-end-tech-stack-audit-ai-application-ready-2027
+Is your app still running on the AI model configuration you launched with?
+
+https://launchstudio.eu/en/blog/year-end-tech-stack-audit-ai-application-ready-2027
 
 #TechStack #YearEndAudit #LaunchStudio #Manifera #AINativeFounder #SaaS

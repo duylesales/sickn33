@@ -1,21 +1,30 @@
-🚨 Wouter Stam runs a two-person studio in Amersfoort building tools for logistics companies. During a procurement review, a client asked for a list of everyone who could access their system. The honest answer was seven people - one of whom had stopped working for him four months earlier. 😳
+"Who can access our data?" Seven people, one of them gone since March. Stam Digitaal, stage by stage.
 
-Four client projects lived in one shared Replit workspace, all connected straight to production. Here's where team access leaks: 🧠
+STAGE 1: The setup
+Wouter Stam runs a two-person studio in Amersfoort building operational tools for logistics companies. Four client projects lived in one shared Replit workspace, with a contractor added during a busy period and two client staff added to view their own project.
 
-❌ Several clients' projects in one workspace, visible to people who were never on that job
-❌ Contractors and client staff who keep access after the work is done
-❌ Every session working against live production data - including drivers' personal details
-❌ No version control owned by the client, and no handover document
+STAGE 2: The question
+During procurement, a client asked for a list of everyone who could access their system. Wouter couldn't give one confidently.
 
-✅ One workspace per client, with access only for the people on that engagement
-✅ Development environments with anonymised copies of production data
-✅ A same-day offboarding routine, with every credential they saw rotated
-✅ Per-client version control owned by the client, plus a one-page runbook
+STAGE 3: The answer
+Seven accounts. The contractor had finished four months earlier. And with all four projects in one workspace, several people had at least nominal visibility into clients who didn't know the others existed.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we get projects ready for more than one person before a client asks the awkward question. 👥
+STAGE 4: The technical version
+Every project connected straight to production. Any session, including with the contractor present, worked on live records, drivers' personal details included.
 
-His result: eight business days and €4,100 later, the procurement review closed with a named access list. Wouter now sends the same one-page document at the start of every engagement - and says it has noticeably shortened two sales conversations. 🚀
+STAGE 5: The separation
+Per-client workspaces, with access only for people on that engagement. Development environments with anonymised production copies. Production credentials narrowed to Wouter and his colleague, and rotated.
 
-👉 Collaboration on Replit without leaking access: https://launchstudio.eu/en/blog/replit-for-teams-collaboration-without-leaking-access
+STAGE 6: The cleanup
+The contractor and two former client staff removed, every credential they could have seen rotated, and same-day offboarding written into the engagement template. Code moved into per-client version control owned by each client, plus a one-page runbook per project.
+
+STAGE 7: The result
+Procurement completed with a named access list. Wouter now sends that one-page document at the start of every engagement, which has shortened two sales conversations noticeably. €4,100, completed in 8 business days.
+
+"A client asked who could see their data and I realised the honest answer was seven people, one of whom had stopped working for me in March." - Wouter Stam
+
+Could you name everyone who can access each client's system today?
+
+https://launchstudio.eu/en/blog/replit-for-teams-collaboration-without-leaking-access
 
 #Replit #AccessControl #Agency #ClientWork #LaunchStudio #Manifera

@@ -1,19 +1,20 @@
-🚛 Bartek built a freight booking platform using **Windsurf** - a logistics contact found any user could pull up any other company's shipment records and rates just by changing an ID in the URL, and Bartek was quoted €38,000 and eleven weeks for a full rebuild.
+Bartek's freight platform before and after a second opinion.
 
-Before an AI-built app has a genuine architecture problem, most "critical" security findings are actually one narrow layer - RLS, webhooks, secrets, hosting - not the whole app.
+Bartek, a logistics operations manager turned founder, built a freight booking platform in Windsurf matching independent truckers with shippers. Before launch, a logistics-industry contact ran an informal security check and found that any authenticated user could see any other company's shipments, including negotiated rates and delivery addresses, just by changing an ID in the URL.
 
-❌ Assuming any security finding means scrapping months of working frontend and UI
-❌ Missing Row Level Security (RLS) policies letting any account query any other account's rows
-❌ Booking/payment flows trusting a client-side status flag instead of server-verified state
+BEFORE ➜ AFTER
 
-✅ Auditing exactly which layer is broken before quoting a rebuild
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies scoped to auth.uid()
-✅ Replacing client-trust flows with signed, server-verified confirmation logic
+Assuming the app had to be scrapped ➜ A second opinion from LaunchStudio confirming the frontend, matching logic and booking flow were all sound
+A rebuild quote of €38,000 and eleven weeks ➜ €3,100 with the Relaunch & Scale Package, in 9 business days
+Shipment records open by ID ➜ RLS policies on the three Supabase tables that had none
+A booking confirmation trusting a client-side status flag ➜ A server-verified state
+Fear of losing his UI ➜ Not a line of Bartek's UI touched
+An informal check that found the hole ➜ A follow-up penetration test with a clean report
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Bartek launched on schedule with zero cross-company data exposure.
 
-Bartek launched on schedule with zero cross-company data exposure, confirmed by a clean follow-up penetration test - for a fraction of the €38,000 rebuild quote he almost paid. (€3,100 (Relaunch & Scale Package) - hardened and verified in 9 business days.) 🚀
+Before you pay for a rebuild, has anyone told you exactly which lines are wrong?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/full-rebuild-vs-security-hardening-sprint
+https://launchstudio.eu/en/blog/full-rebuild-vs-security-hardening-sprint
 
 #LaunchStudio #Manifera #AISaaS #SecurityHardening #NoCodeRebuild

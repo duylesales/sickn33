@@ -1,14 +1,36 @@
-❌ The era of the "10x Syntax Master" is over. AI tools have commoditized coding.
+Same feature, two approaches. RouteLogistics, in numbers.
 
-So, if AI is writing the syntax, what exactly are your Software Developers supposed to do?
+2 developers
+Simon Visser, CTO of RouteLogistics in Rotterdam, gave two developers separate modules for a new warehouse routing feature. A highly paid senior refused AI tools and wrote everything by hand. A junior fully embraced Cursor and GitHub Copilot.
 
-They must become Systems Thinkers. Elite developers now focus on three critical areas that AI cannot solve autonomously:
-1️⃣ Architectural Scaffolding (Defining macro-boundaries & microservices).
-2️⃣ State & Side-Effect Management (Protecting the database from AI logic errors).
-3️⃣ Agentic Orchestration (Defining guardrails for autonomous agents).
+3 weeks
+The senior spent on class structures and hand-typed pathfinding algorithms.
 
-Stop measuring developers by "Lines of Code." Measure them by System Stability and Business Impact.
+3 days
+The junior spent. She asked the AI to implement an A* search, then put her time into the system around it: a Redis cache, Docker containers, and load-testing scripts.
 
-Learn how LaunchStudio empowers the new 10x Systems Developer: https://launchstudio.eu/en/blog/ai-software-developers-architectural-skills
+90%
+Of her time went on system architecture rather than syntax.
+
+1 locked database
+The hand-written module was syntactically beautiful, but without a caching layer it failed in production. Hers ran flawlessly.
+
+30 days
+Of technical partnership with LaunchStudio, training the remaining engineering team in agentic orchestration, DSPy prompt compilation and CI/CD evaluation pipelines.
+
+€14,000
+The Launch & Grow Package with AI Engineering Training & Architecture Add-on.
+
+3x
+The team's output afterwards, without hiring a single new developer.
+
+400%
+The holiday traffic increase the startup then handled, with zero downtime.
+
+"I used to think my best developers were the ones who could write code the fastest. LaunchStudio showed me that the best developers are the ones who know how to manage the AI that writes the code. They helped my team transition from being bricklayers to being architects." - Simon Visser
+
+Is your team's time going into syntax or into architecture?
+
+https://launchstudio.eu/en/blog/ai-software-developers-architectural-skills
 
 #SoftwareEngineering #AIEngineering #DeveloperProductivity #SystemsThinking #TechLeadership #LaunchStudio

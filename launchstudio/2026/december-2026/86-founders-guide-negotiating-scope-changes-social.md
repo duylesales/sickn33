@@ -1,19 +1,27 @@
-📝 Five "small" requests, each feeling minor on its own, can quietly eat a quarter of your project timeline. 🧠
+Trading scope instead of adding to it. VetQueue, step by step.
 
-Scope changes aren't the problem - genuine discovery during development is normal. The problem is when nobody names the change out loud before the work happens.
+STEP 1: The engagement
+Lars, a former veterinary technician in Apeldoorn, built VetQueue with Lovable: AI appointments and triage for small veterinary clinics. He was partway through a Launch & Grow engagement with LaunchStudio.
 
-❌ New requests folded in through casual conversation, no written update
-❌ A partner who never pushes back, quietly absorbing unpaid work or cutting corners
-❌ A founder who can't clearly list what's changed since the original agreement
+STEP 2: The discovery
+A conversation with a beta-testing clinic revealed something new. Multi-location support, letting one clinic account manage several physical locations, mattered far more to his target customers than the standalone reporting dashboard originally scoped as a priority.
 
-✅ Every scope change named explicitly, with cost and timeline impact in writing
-✅ Trade-offs considered, not just additions - swap a lower priority for a higher one
-✅ Fixed-price structure that makes any addition visible by default
+STEP 3: The choice
+Lars could have simply asked for the addition and hoped it would be absorbed. Instead, he raised it directly as a scope change.
 
-At **LaunchStudio**, we've been running transparent, fixed-price engagements since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STEP 4: The honest answer
+LaunchStudio confirmed that multi-location support was a genuine addition beyond the original scope.
 
-Lars traded a lower-priority feature for the multi-location support his beta clinics actually wanted - same budget, same timeline: €2,900 (Launch & Grow Package), delivered in 13 business days. 🚀
+STEP 5: The trade
+LaunchStudio proposed swapping it for the reporting dashboard, now the lower priority given what Lars had just learned. Timeline and price stayed the same. No extra payment.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/founders-guide-negotiating-scope-changes
+STEP 6: Launch
+VetQueue launched with the multi-location support beta clinics had asked for, on the original 13-business-day timeline and the original €2,900 budget.
+
+Scope changes during a project aren't a failure. New information is supposed to change priorities. What matters is handling the change explicitly, as a trade, rather than informally hoping it fits.
+
+When you learn something new mid-project, do you add scope or trade it?
+
+https://launchstudio.eu/en/blog/founders-guide-negotiating-scope-changes
 
 #LaunchStudio #Manifera #AISaaS #ScopeCreep #FounderTips

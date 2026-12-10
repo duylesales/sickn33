@@ -1,19 +1,31 @@
-🚨 "My clients think I learned backend development." She didn't. She found a white-label partner who works invisibly under her own brand. 🎨
+CASE FILE: A design studio that launches products without hiring developers
 
-Offshore development has a reputation problem - missed deadlines, communication chaos, quality roulette. Here's what 11 years of doing it right actually looks like: 🧠
+SUBJECT: Tessa van Dijk, founder of Studio Tessa, a small freelance UX design studio in Middelburg working with early-stage founders on their AI-generated prototypes.
 
-❌ The failure pattern: no spec, no accountable contact, 24-hour delays for simple questions, hourly billing that rewards slowness
-✅ The fix: a 3-office structure - Amsterdam (client-facing), Singapore (hub), Ho Chi Minh City (120+ permanent engineers, not rotating subcontractors)
+RECURRING PROBLEM: After the design work, clients kept asking whether she could also make the prototype "actually work": production-ready, secure, launchable. That was outside her expertise and her capacity.
 
-At **LaunchStudio**, freelancers and agencies get access to this exact structure as a white-label partner: 🛡️
-✅ NDA-protected, invisible to your clients
-✅ You stay the only client-facing relationship
-✅ Fixed pricing from €800 per project
+OPTIONS SHE DIDN'T TAKE:
+- Turning the request away.
+- Hiring her own development team.
 
-Before you sign with ANY offshore partner, ask one gut-check question: will the same core people who start my project also finish it - or is that "team" quietly a revolving door? 🔍
+DECISION: She contacted LaunchStudio about its partner programme, "Freelancer of bureau? Wij werken ook als jouw stille productiepartner."
 
-She completed 3 white-label launches in 4 months - without hiring a single developer. 🚀
+ARRANGEMENT:
+- LaunchStudio handles the technical production work under NDA, invisibly to her clients.
+- Tessa stays the only client-facing relationship.
+- She keeps billing her clients under her own studio brand.
 
-👉 Read the full offshore-done-right playbook: https://launchstudio.eu/en/blog/offshore-development-done-right-11-years
+FIRST PROJECT: A nutrition-coaching app for a client in Zeeland. Tessa's design was preserved exactly. LaunchStudio's engineering team handled authentication, database security and Mollie billing behind the scenes, delivered in 12 business days. Per-project pricing for the white-label partnership starts at €800.
+
+OUTCOME:
+- Three white-label production launches through LaunchStudio within four months.
+- Her studio's services expanded without hiring a single developer.
+- Her clients experienced one seamless relationship with her studio throughout.
+
+STATEMENT: "My clients think I somehow learned backend development. I didn't - I found a production partner who works invisibly under my brand. It's turned my design studio into a full launch service without me touching a line of code." - Tessa van Dijk, Studio Tessa
+
+What do your clients ask for that you currently have to turn away?
+
+https://launchstudio.eu/en/blog/offshore-development-done-right-11-years
 
 #WhiteLabel #LaunchStudio #Manifera #OffshoreDevelopment #FreelanceAgency #SaaS

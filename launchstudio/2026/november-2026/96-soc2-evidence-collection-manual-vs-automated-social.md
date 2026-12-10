@@ -1,19 +1,35 @@
-📋 Six weeks into your SOC 2 audit, tracking evidence in a spreadsheet, and the auditor just rejected your third batch of access-review screenshots in a row.
+How a shared spreadsheet almost cost an enterprise deal. ClauseGuard's SOC 2 Type II audit, phase by phase.
 
-If evidence is gathered whenever someone remembers to grab a screenshot instead of automatically when a control actually runs, gaps and rejections will push your close date out by weeks - right when a signed enterprise deal is waiting on the report.
+PHASE 1: The audit begins
+Anika Verhoeven built ClauseGuard with Lovable. An enterprise deal depended on getting a SOC 2 Type II report, so the audit started.
 
-❌ Screenshots with no visible date, filtered log exports, incomplete access reviews
-❌ 80-150 hours of founder time spent chasing evidence instead of running the company
-❌ Every audit cycle getting harder, not easier, as systems grow more complex
+PHASE 2: Evidence by hand
+Six weeks in, evidence was still tracked in a shared spreadsheet, filled in manually.
 
-✅ Evidence generated automatically as a byproduct of normal system operation
-✅ Timestamped, attributable, auditor-formatted logs by construction, not by discipline
-✅ A one-to-two-week setup that then runs at near-zero ongoing cost, every cycle
+PHASE 3: The rejections
+The auditor rejected the third batch of access-review evidence in a row. Each time, the reason was the same: missing approver timestamps.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+PHASE 4: The delay
+The audit close date was pushed back a month, with the enterprise deal still contingent on the report.
 
-One founder had three straight batches of access-review evidence rejected, threatening a signed enterprise deal - we automated the trail and the audit closed 9 days ahead of the revised deadline. (€3,200, Launch & Grow Package - 9 business days.) 🚀
+PHASE 5: The fix
+Anika brought in LaunchStudio's Launch & Grow package to build automated evidence collection, connected across:
+- her identity provider,
+- her deployment pipeline,
+- her security scanning tools.
+Instead of hand-filled spreadsheet rows, every piece of evidence now came out as timestamped logs, formatted the way the auditor expected.
+€3,200, production-ready in 9 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/soc2-evidence-collection-manual-vs-automated
+PHASE 6: Resubmission
+Every previously rejected evidence category passed.
+
+PHASE 7: The close
+The audit closed 9 days ahead of the revised deadline, and the enterprise deal closed on schedule.
+
+The controls were never the issue. The proof was. An auditor can only accept what can be shown, with the right timestamp on it.
+
+Could your audit evidence survive an auditor checking every timestamp?
+
+https://launchstudio.eu/en/blog/soc2-evidence-collection-manual-vs-automated
 
 #LaunchStudio #Manifera #AISaaS #SOC2Compliance #TechFounders

@@ -1,19 +1,40 @@
-🚨 Anders built Fielda, a field-service scheduling platform, with **Lovable** - 3,200 paying users and a €2.8M Series A term sheet, until a technical advisor asked one routine question about his deploy process. 🧠
+"Walk me through your deploy process." Fielda's answer, in numbers.
 
-If your only deploy process is a founder running a script from their laptop, Series A technical due diligence will find it - and it will slow down or reprice your round.
+3,200
+Paying users of Fielda, Anders Kofoed's field-service scheduling platform built with Lovable.
 
-❌ No staging environment, no automated tests, no documented rollback procedure
-❌ Deploy knowledge that lives in one founder's head instead of a repeatable pipeline
-❌ Discovering the gap mid-diligence, with the term sheet's validity window ticking down
+€2.8M
+The Series A term sheet on the table.
 
-✅ A GitHub Actions pipeline running the full test suite on every pull request
-✅ A staging environment mirroring production, with automated deploys to Vercel on every merge
-✅ One-click rollback to the last known-good build, with a full visible deploy history
+1 question
+From the lead investor's technical adviser, during routine diligence.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+1 laptop
+Where the deploy happened: a shell script run by the founder.
 
-Anders cleared the risk flag before the extended deadline, and the round closed nine days later at the original valuation. (€1,600 (Launch & Grow Package) - production-ready and deployed in 7 business days.) 🚀
+0 staging environments, 0 automated tests
+And no rollback beyond redeploying an older commit by hand and hoping nothing had changed.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/real-cost-skipping-cicd-series-a
+1 risk flag
+Raised by the adviser. The close date slipped, with the term sheet's validity window counting down.
+
+2 weeks
+Left to fix it. Anders brought in LaunchStudio.
+
+The fixes
+- A GitHub Actions pipeline running the test suite on every pull request.
+- A staging environment mirroring production.
+- Automated deployment to Vercel on every merge to main.
+- One-click rollback to the last known-good build.
+
+7 business days
+To deliver it. €1,600 with the Launch & Grow Package, with the scheduling interface untouched.
+
+9 days
+After Anders sent the adviser a documented pipeline with a visible deploy history, the €2.8M round closed, at the original valuation.
+
+If an investor asked how you deploy, would the honest answer be a laptop?
+
+https://launchstudio.eu/en/blog/real-cost-skipping-cicd-series-a
 
 #LaunchStudio #Manifera #AISaaS #CICD #SeriesA

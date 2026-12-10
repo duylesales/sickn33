@@ -1,19 +1,30 @@
-📊 Anders paid €14,400 for six months of mostly quiet weeks - anders lindqvist, founder of StockPath, a warehouse-inventory tool built with **Lovable**, signed a maintenance retainer expecting steady demand, then found his real engineering needs came in three distinct bursts. 🧠
+A letter to the founder paying a retainer for quiet weeks
 
-If your engineering needs come in waves instead of a steady drip, a monthly retainer means paying full price for every quiet week in between.
+Dear founder,
 
-❌ Retainer hours priced for average monthly demand, unused during quiet stretches
-❌ Six-month minimum commitments locking in cost regardless of actual workload
-❌ Pressure to "use" paid-for hours pulling low-priority work forward unnecessarily
+Before renewing a monthly retainer, look at when the work actually happened.
 
-✅ Fixed-scope sprints triggered by real, accumulated need - not a calendar date
-✅ Paying only for the work that actually happens, nothing during quiet periods
-✅ A specialized team that re-onboards to AI-builder codebases in hours, not days
+Anders Lindqvist built StockPath, a warehouse-inventory tool, with Lovable. The month after launch, he signed a €2,400-a-month maintenance retainer with a development shop, expecting a steady flow of bug fixes and feature requests.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What six months of usage showed:
+- the work had clustered into three bursts: post-launch bug fixing, a feature push for a new warehouse client's onboarding, and performance work after a traffic spike,
+- long quiet stretches in between, where the retainer's hours went largely unused,
+- €14,400 paid across the full commitment period.
 
-Anders switched models and the math changed fast: Anders cleared his full backlog in one sprint at roughly a fifth of what six more months of the retainer would have cost. (€2,300 (Launch & Grow Package) - sprint scoped and delivered in 10 business days.). 🚀
+What he did next:
+- switched to a sprint-based model with LaunchStudio,
+- scoped a single two-week sprint for his accumulated backlog: three feature requests, a database performance issue, and an outdated dependency with a known vulnerability,
+- priced against that specific scope, not a recurring monthly fee.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/two-week-sprint-vs-retainer-contract-maintenance
+€2,300 with the Launch & Grow Package, scoped and delivered in 10 business days.
+
+Anders cleared his whole backlog in one sprint, at roughly a fifth of what six more months of retainer would have cost. Now he books a new sprint only when a real need builds up.
+
+Pay for work, not for waiting,
+The LaunchStudio team
+
+P.S. How many of last month's retainer hours actually went into your product?
+
+https://launchstudio.eu/en/blog/two-week-sprint-vs-retainer-contract-maintenance
 
 #LaunchStudio #Manifera #AISaaS #EngineeringOps #StartupCosts

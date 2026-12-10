@@ -1,19 +1,34 @@
-🔥 Stefan built a prototype using **Lovable** - stefan, a gym owner in antwerp (belgium), built a membership management app using **lovable**, but discovered critical architectural and security bottlenecks before going live. 🧠
+The rewrite that cost €8,500 (dramatized, real facts)
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+STEFAN: My Lovable app runs member registrations, class schedules and payment tracking for my gym in Antwerp. Can you make it production-ready?
+FREELANCER (two weeks later): I can't follow this React structure. I'll rewrite it in Laravel and Vue.
+STEFAN: ...Okay.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+THREE MONTHS LATER
+STEFAN: It looks nothing like my design. Where's the booking flow my members loved?
+FREELANCER: Replaced with a standard form.
+STEFAN: And I can't keep building features with my AI tools on this code.
+FREELANCER: No.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Total spent: €8,500.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Stefan had one thing going for him. He'd backed up his original Lovable prototype in a separate GitHub branch.
 
-Stefan's application achieved production readiness: Stefan's gym now runs on his original AI-designed app. Member satisfaction is higher than with the freelancer's rewrite. He continues to add features using Lovable. The freelancer spent three months building something worse than what I built in two evenings. LaunchStudio understood that my prototype was the product. (€1,400 (Launch Ready package) - completed in 5 business days. Stefan's total cost with the freelancer had been €8,500 for a worse result.). 🚀
+STEFAN: Can you work with the original?
+LAUNCHSTUDIO: That is the product. We'll keep the UI and the booking flow exactly as they are.
+STEFAN: And underneath?
+LAUNCHSTUDIO: Supabase authentication with member-specific logins, Row Level Security, Mollie for Dutch and Belgian payments, and deployment to your custom domain with SSL and monitoring.
+STEFAN: How long?
+LAUNCHSTUDIO: Five days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/why-freelancers-cant-fix-ai-generated-code
+€1,400 with the Launch Ready package, completed in 5 business days.
+
+Stefan's gym now runs on the app he designed himself. Member satisfaction is higher than with the freelancer's rewrite, and he still adds features with Lovable.
+
+"The freelancer spent three months building something worse than what I built in two evenings. LaunchStudio understood that my prototype was the product." - Stefan
+
+Is the developer you're hiring planning to fix your prototype, or replace it?
+
+https://launchstudio.eu/en/blog/why-freelancers-cant-fix-ai-generated-code
 
 #LaunchStudio #Manifera #AISaaS #WhyFreelancersFailto #TechFounders

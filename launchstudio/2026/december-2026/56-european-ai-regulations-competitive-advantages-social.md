@@ -1,23 +1,28 @@
-🚨 She was pitching against a cheaper US competitor. The deal-breaker wasn't price, features, or the demo. It was ONE question about data storage. 🔒
+Selling to a European company against a cheaper US competitor? Tick what you could answer on the spot:
 
-"EU regulation just slows Europeans down" - one of the most repeated (and incomplete) takes in AI-native founder circles. Here's what that framing misses: 🧠
+☐ Where exactly your customers' data is stored
+☐ Whether that data ever leaves the EU
+☐ What happens to the data when someone requests deletion
+☐ Whether your AI provider has a proper data processing agreement
 
-❌ AVG/GDPR feels like pure friction - processing agreements, transparency rules, risk assessments
-❌ US-first competitors skip all of it and "move faster"
-❌ Founders assume compliance is a tax with zero upside
-❌ Retrofitting compliance later is treated as a someday-problem
+How many did you tick?
 
-✅ Real EU compliance built-in = a trust signal competitors can't fake
-✅ B2B buyers now ask pointed data-processing questions during procurement
-✅ Enterprise & public-sector clients often REQUIRE compliance-readiness
-✅ "Move fast, comply later" is almost always the more expensive path
+Hanna Groenewold, a workplace wellness consultant in Oldenzaal, built WelzijnScan with Bolt: AI that analyses anonymised employee survey responses to produce organisational wellbeing insights for small and mid-sized companies. She was pitching a mid-sized Dutch manufacturer for a company-wide contract, against a well-funded US competitor offering a similar tool at a lower price.
 
-🎯 Most AI-native founders assume a stricter EU AI Act tier applies than actually does. Reality check: typical SaaS tools (scheduling, content gen, recommendations) usually sit in "limited risk" - meaning the core obligation is just transparency, not a heavy compliance program.
+The manufacturer's HR director asked both vendors exactly those four questions.
 
-At **LaunchStudio**, GDPR-aware architecture is standard on every production deployment - not a special request. Informed by Herre Roelevink's cybersecurity background and Manifera's work with compliance-heavy clients like TNO. 🛡️
+✔ Hanna had built WelzijnScan's production infrastructure with LaunchStudio, with GDPR-aware architecture from the start. €2,850 with the Launch & Grow Package, live in 12 business days.
+✔ She answered every question specifically and confidently, in the meeting.
+✔ The US competitor's team took the questions away for follow-up, and never gave satisfactory answers about EU data residency.
 
-Her result: won a mid-sized manufacturing contract specifically because she could answer every data question instantly - the US competitor never gave a straight answer. 🚀
+Hanna won the contract. The HR director later told her directly that data-handling clarity was the deciding factor between two otherwise comparably priced and featured products.
 
-👉 Read how EU regulation becomes a competitive edge: https://launchstudio.eu/en/blog/european-ai-regulations-competitive-advantages
+Compliance readiness isn't only a cost of selling in Europe. In a close deal, it can be the reason you win.
+
+"We were competing against a cheaper, more established competitor. The thing that won it wasn't a feature - it was that I could answer every single data question immediately and specifically, and they couldn't. LaunchStudio built that readiness in from day one." - Hanna Groenewold, WelzijnScan
+
+Could you answer an HR director's data questions in the meeting, not after it?
+
+https://launchstudio.eu/en/blog/european-ai-regulations-competitive-advantages
 
 #GDPR #AICompliance #LaunchStudio #Manifera #AINativeFounder #EUTech

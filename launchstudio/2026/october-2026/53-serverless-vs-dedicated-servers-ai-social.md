@@ -1,19 +1,29 @@
-🔥 She built a prototype using **AI builders** - sarah is the founder of a fast-growing b2b saas that transcribes and summarizes hour-long zoom meetings for sales teams, but discovered critical architectural and security bottlenecks before going live. 🧠
+The $8,500 hosting bill that didn't fix anything (dramatized, real facts)
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+SARAH: Our app transcribes and summarises hour-long Zoom meetings for sales teams. 5,000 active users.
+LAUNCHSTUDIO: What's breaking?
+SARAH: A 60-minute file takes 45 seconds. Vercel's functions time out at 60. Anything longer than an hour crashes, and so does anything during a burst of uploads.
+LAUNCHSTUDIO: What did you try?
+SARAH: Vercel's Enterprise tier, for higher timeouts and memory. The bill jumped to $8,500 a month.
+LAUNCHSTUDIO: And the limit?
+SARAH: Still 60-minute meetings. My margins are gone.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+Sarah built her MVP on Next.js hosted on Vercel, with serverless functions sending audio to OpenAI's Whisper API.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+LAUNCHSTUDIO: We'd do a hybrid migration. Your Next.js frontend stays on Vercel.
+SARAH: And the processing?
+LAUNCHSTUDIO: Extracted into a Python Docker container, running on dedicated DigitalOcean Droplets behind a Redis-backed BullMQ queue. Each upload becomes a job. Workers pull jobs, call Whisper with automatic retries, and write results to Supabase. The frontend polls until it's done.
+SARAH: So nothing holds a request open?
+LAUNCHSTUDIO: Exactly. And the queue absorbs bursts.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€14,000 for DevOps audit, Docker containerisation and dedicated server migration, completed in 25 business days.
 
-She's application achieved production readiness: When a user uploaded an audio file, the serverless frontend instantly passed the job to the dedicated backend queue instead of holding a request thread open. The dedicated servers could process 3-hour-long meetings without any timeout restrictions, and the queue absorbed traffic bursts that would previously have triggered concurrency throttling. Sarah's total infrastructure cost dropped from $8,500/month to a flat $800/month, instantly restoring profitability to her startup. LaunchStudio took my app from a fragile MVP to enterprise-grade infrastructure. They saved me $90,000 a year in server costs. (€14,000 (DevOps Audit, Docker Containerization, & Dedicated Server Migration) - completed in 25 business days.). 🚀
+Her Vercel bill fell back to $150 a month once the heavy functions were gone. The dedicated servers process 3-hour meetings without timeouts. Total infrastructure dropped from $8,500 a month to a flat $800, restoring profitability.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/serverless-vs-dedicated-servers-ai
+"LaunchStudio took my app from a fragile MVP to enterprise-grade infrastructure. They saved me $90,000 a year in server costs." - Sarah
+
+Are you paying for a bigger serverless plan to do work serverless was never built for?
+
+https://launchstudio.eu/en/blog/serverless-vs-dedicated-servers-ai
 
 #LaunchStudio #Manifera #AISaaS #ServerlessTaxandCost #TechFounders

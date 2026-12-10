@@ -1,22 +1,26 @@
-🚨 Launch day isn't the finish line. It's the starting gun. And day 15 is when things get real. 🔫
+You've just launched your SaaS. Tick what you've planned for the next 90 days:
 
-Here's what nobody tells you about the first 90 days: 😱
+☐ Error monitoring that tells you about a bug before your users do
+☐ Someone on call to fix that bug within hours, not days
+☐ A way to hear which feature your users actually want next
+☐ A plan for the users who churn over a missing integration
+☐ A growth channel beyond the launch-day post
 
-Day 1-7: DEAD SILENCE. 50-200 visitors, then 5-15/day. This is NORMAL, not failure.
-Day 8-30: The feedback avalanche. Users ignore what you built, request what you didn't.
-Day 31-60: The retention test. Do they come back, or vanish quietly?
-Day 61-90: The growth foundation - SEO, referrals, content.
+How many did you tick?
 
-The founders who survive this chaos? Their infrastructure was BUILT for it. 🛡️
+Anneke Jansen, a former tax advisor in Nijmegen, launched TaxFlowAI, an AI tool that helps Dutch ZZP freelancers prepare quarterly VAT returns, on October 1st, 2026. She built it in Lovable and launched production with LaunchStudio. Her first 90 days:
 
-At **LaunchStudio**, every launch includes what you actually need for the first 90 days:
-✅ Error tracking (Sentry) - catch bugs before users report them
-✅ Uptime monitoring & automated backups
-✅ Payment webhook handling that never breaks silently
-✅ €49/month managed support through the chaos
+✔ Days 1-7: LinkedIn and three freelancer Facebook groups brought 187 visitors and 34 trial signups. On day 3, Sentry flagged the AI miscalculating BTW on mixed-rate invoices. LaunchStudio's 48-hour post-launch support fixed it within 4 hours.
+✔ Days 8-30: Users wanted automatic expense categorisation, so Anneke added it with Cursor in a weekend. 12 users upgraded to €19/month. Three churned, wanting Exact Online integration.
+✔ Days 31-60: She built the Exact Online integration with LaunchStudio's managed support tier. Retention stabilised at 68%, and two churned users came back.
+✔ Days 61-90: Four blog posts on Dutch VAT for freelancers started organic traffic, and a referral programme launched. By day 90: 89 paying subscribers, €1,691/month in MRR.
 
-Launch day is exciting. Day 15 is when you find out if you're ready. 🚀
+€1,900 with the Launch Ready Package, production-ready in 7 business days, plus managed support at €49/month through the 90 days.
 
-👉 Read the full 90-day survival guide: https://launchstudio.eu/en/blog/first-90-days-saas-launch
+"Everyone talks about launch day like it's the big moment. It's not. Day 3, when Sentry caught that VAT bug before my users did - that's what saved my reputation. Day 42, when I finally added the feature my users actually wanted - that's what saved my business." - Anneke Jansen, TaxFlowAI
+
+What's your plan for day 3, when the first real bug shows up?
+
+https://launchstudio.eu/en/blog/first-90-days-saas-launch
 
 #SaaSLaunch #LaunchStudio #Manifera #AINativeFounder #StartupJourney #ProductLaunch

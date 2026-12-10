@@ -1,21 +1,41 @@
-🚨 Ruben Elsinga built Kassabon, a receipt-scanning expense tool for Dutch small businesses in Nijmegen, almost entirely in Cursor. Nine days from idea to his first three paying customers. But when a prospective client asked where receipts were stored, how access was isolated, and how VAT was calculated, Ruben realized his receipts sat in a public bucket, the database was in the US, and VAT rounding had a 1-cent discrepancy. 😳
+Kassabon: built in nine days, stopped on purpose, in numbers.
 
-'Vibe coding' lets you generate working software in days, but shipping to paying customers requires real engineering underneath: 🧠
+9 days
+From idea to something Ruben Elsinga's first three customers were using. Kassabon, a receipt-scanning expense tool for small Dutch businesses, built almost entirely in Cursor.
 
-❌ Vibe coding tools generate functional interfaces while ignoring data residency and security
-❌ Financial logic (like Dutch 21% VAT rounding) implemented with floating-point errors
-❌ Unrestricted public file storage holding sensitive customer receipts and invoices
-❌ Founders stopping development when the happy path works, leaving edge cases unhandled
+2 questions
+A customer asked whether receipts were stored in Europe, and who else could see them. Ruben couldn't answer either with confidence.
 
-✅ Pair AI rapid prototyping with experienced production engineers for backend validation
-✅ Implement precise integer-based financial calculations and currency rounding rules
-✅ Migrate storage to private, EU-compliant cloud buckets with signed download links
-✅ Run structured test suites covering concurrency, failure recovery, and boundary cases
+1 deliberate stop
+He recognised that prompting for the answer would give him something that sounded right, not something he could defend.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we love vibe coding - and we provide the engineering rigor that turns AI MVPs into durable, profitable businesses. 💡
+1 public storage bucket
+With predictable file names.
 
-His result: Ruben Elsinga completed the Launch Ready Package in 6 business days for €2,150 (storage hardening, logic consolidation, region migration). Kassabon answered its first corporate procurement questionnaire without outside help, and the VAT discrepancy was resolved before any customer filed a tax return. 🚀
+3 places
+Where VAT calculation logic was duplicated, producing a discrepancy under one rounding condition.
 
-👉 Learn how to take your vibe coding project from prototype to enterprise-ready: https://launchstudio.eu/en/blog/what-a-vibe-coding-developer-actually-does
+0 rate limits
+On the upload endpoint.
+
+1 US storage region
+
+3 things not worth touching
+The interface, the scanning flow and the data model. Genuinely good.
+
+6 business days, €2,150
+Launch Ready Package: storage hardening, logic consolidation, region migration. The codebase left conventional and documented, so Ruben could carry on in Cursor.
+
+2 features
+Shipped by Ruben himself the following week.
+
+1 procurement questionnaire
+Answered without outside help. And the VAT discrepancy was found before any customer filed a return with it.
+
+"I can build a product in a week. What I couldn't do was prove it was safe, and I noticed that prompting harder was just going to make me more confident, not more correct." - Ruben Elsinga
+
+Could you defend your answer if a customer asked where their data is stored?
+
+https://launchstudio.eu/en/blog/what-a-vibe-coding-developer-actually-does
 
 #VibeCoding #Cursor #AIApps #SoftwareEngineering #LaunchStudio #Manifera

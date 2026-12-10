@@ -1,21 +1,23 @@
-🚨 Rik Doornbos ran Vakwerk, a niche job board for skilled trades in Gelderland built in Lovable. It carried a generic copied consent banner, a legacy analytics snippet, an abandoned heatmap script, and a forgotten ad pixel. The trackers bloated page load times and raised red flags during partnership talks with an employment agency. 😳
+Myths about cookie banners and analytics.
 
-Cookie banners kill conversion and introduce major GDPR liabilities. Here's how to drop the banner legally: 🧠
+Rik Doornbos runs Vakwerk, a niche job board for skilled trades in Gelderland, built in Lovable. It carried a copied consent banner, a commercial analytics snippet, a heatmap tool installed during a redesign and forgotten, and an advertising pixel from a campaign that ended in March.
 
-❌ Installing Google Analytics and Meta pixels that drop tracking cookies before user consent is granted
-❌ Obtrusive cookie banners that degrade user experience and drop signup conversions by up to 20%
-❌ Exporting European visitor IP addresses and browsing habits to US ad networks without legal basis
-❌ Accumulating abandoned third-party tracking scripts that slow mobile performance
+MYTH: You know what's running on your own site.
+FACT: A recruitment agency doing due diligence before a partnership asked which third-party scripts ran on pages showing their vacancies. Rik didn't know. Finding out took an afternoon of reading his own page source.
 
-✅ Replace surveillance analytics with privacy-friendly, cookieless alternatives (Plausible or Umami)
-✅ Remove heavy tracking scripts and intrusive cookie consent banners completely
-✅ Keep all analytical data hosted within the European Union under strict GDPR compliance
-✅ Improve page load speed and Core Web Vitals while retaining 100% of actionable traffic metrics
+MYTH: A banner fixes compliance.
+FACT: His banner asked permission for three tools he wasn't using, and one he'd forgotten about.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders ditch ugly cookie banners while gaining cleaner, GDPR-compliant traffic analytics. 🍪
+MYTH: Measuring your site requires a consent banner.
+FACT: Commercial analytics was replaced with a privacy-focused tool that stores no identifier on the visitor's device, which removed the consent requirement for measurement. The heatmap tool and dormant pixel were removed entirely. With only strictly necessary cookies left, the banner was deleted rather than fixed.
 
-His result: Rik Doornbos completed the privacy and tracker audit in 3 business days for €980 (tracker audit, analytics replacement, banner removal, privacy statement). Mobile page speed doubled, the employment agency partnership closed, and Vakwerk tracks 100% of visits cleanly without cookies. 🚀
+MYTH: Removing tracking means losing the numbers you need.
+FACT: Rik says the numbers he actually uses (visits, sources, vacancy views, applications) are unchanged. The privacy statement now describes the four things the site collects. Page weight dropped noticeably, improving mobile load time, and the agency partnership went ahead. Tracker audit, analytics replacement, banner removal and privacy statement: €980, completed in 3 business days.
 
-👉 Learn how to remove your cookie banner completely while maintaining full analytics: https://launchstudio.eu/en/blog/analytics-and-consent-in-ai-built-apps
+"I had a consent banner asking permission for three tools I wasn't using and one I'd forgotten about. Deleting them was easier than explaining them." - Rik Doornbos
+
+Which scripts on your site would you have to explain to a partner?
+
+https://launchstudio.eu/en/blog/analytics-and-consent-in-ai-built-apps
 
 #Analytics #Privacy #GDPR #WebDesign #LaunchStudio #Manifera

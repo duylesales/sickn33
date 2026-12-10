@@ -1,19 +1,17 @@
-🧑‍💻 Tobias spent three months and a recruiting agency fee interviewing candidates for a full-time DevOps hire for his **Bolt**-built fitness marketplace - before he'd even made an offer, or gotten his actual security gaps fixed. 🧠
+Tobias spent three months interviewing for a DevOps hire he didn't yet need.
 
-Platform and infrastructure work genuinely isn't a full-time job at early-stage usage levels. A full-time hire often means paying for 40 hours of capacity to fill 15-20 hours of real specialized demand.
+Tobias runs a fitness coaching marketplace built with Bolt. Rising infrastructure costs and a near-miss security issue convinced him he needed dedicated in-house expertise, so he went looking for a full-time platform engineer.
 
-❌ A multi-month, costly recruiting process before any actual work gets done
-❌ A four-to-eight-week ramp-up period, paying full salary at partial output
-❌ All your infrastructure knowledge concentrated in one person, one point of failure
+The search alone took significant founder time and a recruiting agency fee, and he hadn't even made an offer. The role he was recruiting for carried an estimated first-year fully loaded cost of more than €75,000.
 
-✅ A scoped, project-based engagement priced against actual work needed
-✅ A team with no ramp-up cost - patterns from dozens of engagements, day one
-✅ Specialized expertise on retainer for periodic needs, no full-time salary risk
+Then he paused, and looked at the actual work. It came down to three things: a security audit, database connection pooling, and a review of infrastructure costs. He took that scope to LaunchStudio instead.
 
-At **LaunchStudio**, we've delivered this exact scope of work as project-based engagements since 2014 through Manifera, across 160+ delivered projects. 🛡️
+The full engagement was delivered in 9 business days, closing his security and infrastructure gaps within two weeks. €4,100 with the Relaunch & Scale Package, a fraction of the projected first-year cost of the hire.
 
-Tobias's security and infrastructure gaps were closed within two weeks, and he redirected his recruiting budget toward product development, keeping LaunchStudio on retainer instead of carrying a full-time salary his usage didn't yet justify. (€4,100, Relaunch & Scale Package - delivered in 9 business days, versus an estimated €75,000+ first-year cost for the hire.) 🚀
+Tobias moved the recruiting budget into product development. And instead of carrying a full-time platform salary his usage didn't yet justify, he kept LaunchStudio on retainer for periodic reviews.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-vs-internal-platform-team-cost
+Is the hire you're planning sized to the work you actually have?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-internal-platform-team-cost
 
 #LaunchStudio #Manifera #AISaaS #StartupHiring #PlatformEngineering

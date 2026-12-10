@@ -1,21 +1,24 @@
-🚨 Maud Sanders built Bezorgd (bakery delivery scheduling in Zwolle) in Lovable, while Pieter van Loon built Verzuim (hospitality absence tracking in Bolt). Both had gorgeous MVPs. But when evaluating their distance to production, Maud discovered missing RLS policies, while Pieter discovered Bolt left the backend, database provisioning, and hosting entirely unbuilt. 😳
+Lovable vs Bolt: two founders, nearly identical invoices. Before and after.
 
-Bolt and Lovable approach development differently, creating very different technical hurdles on the path to production: 🧠
+In the same month, two products came in for review. Maud Sanders had built Bezorgd, a delivery scheduling tool for local bakeries in Zwolle, in Lovable. Pieter van Loon had built Verzuim, a small absence-tracking tool for hospitality teams, in Bolt.
 
-❌ Assuming a full-stack in-browser container in Bolt provides a hosted, scalable production backend
-❌ Assuming Lovable's automatic Supabase integration includes production security and GDPR compliance
-❌ Failing to plan for database migrations when updating live user data models
-❌ Zero automated backup restores, monitoring, or secret segregation on either platform
+BEFORE ➜ AFTER
 
-✅ Audit the architecture: Bolt projects need backend provisioning; Lovable projects need database hardening
-✅ Implement strict Row Level Security policies and authentication session scoping
-✅ Set up dedicated CI/CD pipelines with staging environments and migration scripts
-✅ Establish enterprise monitoring and daily verified automated backups before launch
+Maud: a complete Supabase backend, working auth, eleven tables, with seven of them lacking access policies ➜ Access policies added and verified
+Maud: any registered user able to read every bakery's order volumes and customer addresses ➜ Data visible only to its owner
+Maud: keys handled correctly, sound data model, genuinely good frontend ➜ Kept as it was
+Pieter: no persistent backend; data held in the browser, which is why nothing was exposed ➜ A real database built
+Pieter: authentication sketched but not connected ➜ Authentication connected
+Pieter: tidier frontend code, but a bigger gap ➜ Deployed
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we turn prototypes from Bolt, Lovable, and Cursor into secure, scalable production software. ⚡
+Maud's work was mostly securing and verifying what existed. Pieter's was mostly building what didn't. Lovable project: €2,900 in 6 business days. Bolt project: €3,150 in 9 business days.
 
-Their result: Maud Sanders hardened Bezorgd for €2,900 in 6 business days (access policies, verification, deployment), while Pieter van Loon productionized Verzuim for €3,150 in 9 business days (backend, auth, deployment). Both launched within three weeks and continued editing their products in their original tools. 🚀
+Both launched within three weeks of the review. Both kept editing their own products in their original tool afterwards, which had been a written condition of each engagement.
 
-👉 Compare the production readiness of Bolt vs Lovable for your project: https://launchstudio.eu/en/blog/bolt-or-lovable-which-prototype-is-closer-to-production
+"I assumed I was further along because my app remembered things. It turned out remembering things badly is its own problem." - Maud Sanders
+
+Is your prototype's gap in securing what exists, or in building what doesn't?
+
+https://launchstudio.eu/en/blog/bolt-or-lovable-which-prototype-is-closer-to-production
 
 #Bolt #Lovable #VibeCoding #DevOps #LaunchStudio #Manifera

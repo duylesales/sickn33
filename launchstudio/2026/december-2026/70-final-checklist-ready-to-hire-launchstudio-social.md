@@ -1,19 +1,25 @@
-✅ Naledi built a volunteer-coordination platform using **Lovable** - she ran through this exact 10-point checklist and recognized herself in four items.
+Myths that keep founders debugging alone, tested on a volunteer-coordination platform.
 
-Research eventually has to turn into a decision. If you're only ever testing your own app with your own account, or a freelancer has "fixed" the same bug twice without it going away, that's diagnostic information, not just nerves.
+Naledi Mokoena, a South African founder who relocated to Rotterdam, built a volunteer-coordination platform in Lovable, helping nonprofits schedule and track volunteer shifts across multiple locations. Working through a readiness checklist, she recognised herself in four items.
 
-❌ Never tested your app with a second real account - the most common blind spot in AI-generated backends
-❌ A recurring bug a freelancer keeps patching without ever eliminating it
-❌ No idea who currently has access to your production database
+MYTH: If it works with your account, it works.
+FACT: She had only ever tested the app with her own account.
 
-✅ A hard launch date or investor call converts "eventually" into "now"
-✅ A direct codebase review turns a vague sense of risk into a specific, itemized scope
-✅ Fixed 1-to-3-week engagements, priced before any work begins
+MYTH: A deadline six weeks away is plenty of time.
+FACT: Her launch was set for a regional nonprofit conference six weeks out, with problems still unresolved.
 
-At LaunchStudio, we've been turning "something feels off" into a fixed plan since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: A bug that's been fixed twice is fixed.
+FACT: A previous freelancer had fixed "a login weirdness" twice, and it never fully went away. A codebase review by LaunchStudio's Amsterdam team traced it to an RLS policy gap that allowed session collisions between volunteer accounts under specific conditions.
 
-Naledi's recurring login bug traced to an RLS gap and a stale credential - both fixed before her conference deadline. (€1,700 Launch Ready package - 8 business days.) 🚀
+MYTH: Old contractors lose access when the work ends.
+FACT: She didn't know whether an old contractor still had access to her Supabase project. The review found an unrotated API credential from the previous freelancer still live.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/final-checklist-ready-to-hire-launchstudio
+What LaunchStudio did: RLS properly scoped and tested, all stale credentials rotated and access-controlled. €1,700 with the Launch Ready package, production-hardened and deployed in 8 business days, well ahead of the conference.
+
+The platform launched at the conference with zero login issues reported across the multi-day event's peak usage.
+
+Who besides you still has access to your production database?
+
+https://launchstudio.eu/en/blog/final-checklist-ready-to-hire-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #ProductionReady #StartupFounders

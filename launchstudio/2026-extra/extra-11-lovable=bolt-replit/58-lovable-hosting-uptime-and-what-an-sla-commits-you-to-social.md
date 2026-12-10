@@ -1,21 +1,22 @@
-🚨 Ruud Bosman ran Inspectiepunt, a building-inspection reporting tool in Lovable for 7 inspection firms in Deventer. A major regional housing corporation agreed to adopt the tool across all properties, but their enterprise contract demanded a 99.9% uptime Service Level Agreement with severe financial penalties for unannounced downtime - while Ruud had no automated uptime tracking, failover, or disaster recovery SLA. 😳
+99.9% unmeasured vs 99.5% with a method. Inspectiepunt, before and after.
 
-Promising 'three nines' (99.9%) allows only 43 minutes of downtime per month. Don't sign an SLA you cannot measure or support: 🧠
+Ruud Bosman runs Inspectiepunt, a building-inspection reporting tool built in Lovable and used by seven inspection firms around Deventer. His largest customer, a housing corporation, put 99.9% availability into a two-year contract. He signed it.
 
-❌ Committing to 99.9% uptime SLAs in customer contracts without understanding that 99.9% allows only 43 minutes of downtime monthly
-❌ Relying on preview platform hosting without multi-region failover or guaranteed recovery timeframes
-❌ Having no third-party uptime monitoring to objectively prove availability during contract dispute periods
-❌ Agreeing to aggressive financial penalty clauses without excluding scheduled maintenance windows
+BEFORE ➜ AFTER
 
-✅ Negotiate realistic SLAs: offer 99.5% (under 3.6 hours of monthly downtime) with clear scheduled maintenance exclusions
-✅ Instrument independent third-party availability monitoring (e.g. Better Uptime) with public status reporting
-✅ Deploy on high-availability cloud infrastructure with automated health checks and instant failover
-✅ Establish a tested disaster recovery protocol with a verified Maximum Tolerable Downtime under 30 minutes
+Four months later, asked for a quarterly uptime report, with no monitoring at all ➜ External uptime checks every minute, alerting his phone
+Reconstructing outages from error tracking and support messages ➜ Error tracking in place
+At least two known outages, a failed ninety-minute deploy and a weekend database connection problem, already over the quarter's allowance ➜ A deployment pipeline with staging and rollback, so deploys stopped being the main cause of outages
+No idea how long recovery took ➜ A backup restore timed at 26 minutes
+A number nobody measured ➜ A one-page document listing his providers' availability commitments next to his measured figures
+A conversation he'd been avoiding ➜ A proposed amendment: 99.5%, measured externally with a defined method, plus a response commitment and a maintenance window, with an honest explanation of why 99.9% wasn't achievable on a single-region, one-person setup
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders define, measure, and honor enterprise SLAs that win corporate accounts without legal exposure. 📜
+The corporation accepted the amendment without difficulty, and told him afterwards the measured 99.5% with a method was more reassuring than the unmeasured 99.9% had been. €1,900, completed in 4 business days.
 
-His result: Ruud Bosman completed the availability architecture and SLA documentation in 4 business days for €1,900 (monitoring, deployment pipeline with rollback, restore measurement, availability documentation). The housing corporation accepted a measured 99.5% SLA with verified runbooks, noting that an honest 99.5% with evidence was far more reassuring than an unverified 99.9%. 🚀
+"I signed a number because it looked normal in a contract. I could not have told you whether I had met it, missed it, or missed it by a factor of ten." - Ruud Bosman
 
-👉 Learn how to structure and fulfill production uptime SLAs for your web app: https://launchstudio.eu/en/blog/lovable-hosting-uptime-and-what-an-sla-commits-you-to
+Could you produce your uptime report for last quarter?
+
+https://launchstudio.eu/en/blog/lovable-hosting-uptime-and-what-an-sla-commits-you-to
 
 #SLA #Uptime #EnterpriseContracts #DevOps #LaunchStudio #Manifera

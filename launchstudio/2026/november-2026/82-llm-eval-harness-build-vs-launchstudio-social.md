@@ -1,19 +1,31 @@
-🧪 "Why did it say that?" If you can't answer that in 5 minutes, you don't have an eval harness - you have a guess.
+Building your own LLM eval harness on nights and weekends? Tick what's true:
 
-Priya spent two months of nights and weekends building her own LLM eval harness for BriefWell after a summary fabricated a decision nobody made. Her judge model rated obviously fake summaries as "acceptable" a third of the time - and her product roadmap ate the rest of her hours before she could fix it.
+☐ A customer caught your AI inventing something
+☐ You've collected real test cases, but they're not wired into anything
+☐ Your LLM judge passes outputs you know are wrong
+☐ Prompt changes still ship without an eval run
+☐ Your roadmap keeps eating the hours you planned for it
 
-❌ Prompt changes shipped based on eyeballing 5 examples, not systematic testing
-❌ No CI gate - regressions get discovered by customers, not caught pre-deploy
-❌ A half-built eval harness sitting wired into nothing while roadmap work wins the time fight
+How many did you tick? Priya Nair ticked all five.
 
-✅ A calibrated LLM-as-judge, validated against real human-graded examples until agreement exceeds 90%
-✅ A test suite wired directly into CI - no prompt change ships without passing eval
-✅ A documented, extensible harness the team actually owns going forward
+Priya built BriefWell, an AI meeting-summary tool, with Lovable, using GPT-4 to produce action items and decision logs from transcripts. After a customer complained a summary had invented a decision nobody made, she spent two months of nights and weekends on an eval harness.
 
-At LaunchStudio, we've been building production eval infrastructure since 2014 through Manifera, across 160+ delivered projects. 🛠️
+What she ended up with:
+✔ A test set of 40 real transcripts
+✔ An LLM-as-judge prompt that rated obviously fabricated summaries acceptable about a third of the time
+✔ A half-finished harness, wired into nothing, while prompt changes kept shipping
 
-We finished what Priya's two months of nights and weekends couldn't: BriefWell's new eval suite caught a fabrication-prone prompt variant in week two - before a single customer saw it. (€2,400 - Launch & Grow Package, 9 business days.) 🚀
+What LaunchStudio did:
+✔ Restructured her 40 cases to cover routine summaries and adversarial edge cases: ambiguous pronouns, overlapping speakers, contradictory statements
+✔ Rebuilt the judge prompt and validated it against 60 manually graded examples until it agreed with Priya's own judgment more than 90% of the time
+✔ Wired the suite into GitHub Actions, so no prompt change can merge without a passing eval
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/llm-eval-harness-build-vs-launchstudio
+€2,400 with the Launch & Grow Package, production-ready in 9 business days.
+
+In its second week, the suite caught a fabrication-prone prompt variant before it reached a single customer. Priya's engineering time went back to product features.
+
+Can you trust the judge that grades your AI's output?
+
+https://launchstudio.eu/en/blog/llm-eval-harness-build-vs-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #LLMEval #AIQuality

@@ -1,19 +1,28 @@
-💸 Connor's fintech compliance dashboard was built with **Cursor** - then a San Francisco dev shop's quote nearly stalled his launch.
+The 6pm standup (dramatized, real facts)
 
-$25,000, an 8-week timeline, and daily standups at 9am PST (6pm CET) that got missed, rescheduled, or rushed almost every week. For a European founder, a US dev shop's price and time zone add up to real, invisible cost.
+SAN FRANCISCO STUDIO: $25,000 and 8 weeks to harden your backend for production.
+CONNOR: Let's go.
 
-❌ Uncapped hourly rates of $150-$250/hour, or fixed fees of $30,000-$80,000 - often €27,500-€74,000 converted
-❌ Only 1-2 overlapping working hours per day with US Pacific/Eastern teams
-❌ A single feedback round can take 48-72 hours to resolve due to sleep-cycle lag
+Connor Walsh, an Irish founder, had used Cursor to build a fintech compliance dashboard helping small lenders track regulatory reporting requirements.
 
-✅ Fixed EUR pricing from €800-€7,500 - a fifth to a tenth of typical US shop costs
-✅ Amsterdam account management running full CET/CEST overlap with European founders
-✅ Ho Chi Minh City engineering hours ahead of CET, not behind - near round-the-clock coverage
+STUDIO (9am PST, 6pm CET): Sorry, our morning ran long. Can we do five minutes?
+CONNOR (evening): Here's my feedback on today's build.
+CONNOR (next morning): Their reply arrived after I'd gone to bed.
+NARRATOR: Standups missed, rescheduled or rushed. Same-day fixes turned into a recurring 3-day lag. Unplanned "clarification calls" stretched the budget.
+CONNOR (week six): The timeline is slipping. I'm cancelling.
 
-At LaunchStudio, we've been closing exactly this cost-and-timezone gap since 2014 through Manifera, across 160+ delivered projects. 🛡️
+He contacted LaunchStudio.
 
-Connor's compliance dashboard shipped fully hardened with zero missed standups across the entire engagement. (€3,200 Launch & Grow package - 10 business days.) 🚀
+LAUNCHSTUDIO: Your account team is in Amsterdam, with full time-zone overlap. Engineering in our Ho Chi Minh City centre gives near round-the-clock coverage.
+CONNOR: And the work itself?
+LAUNCHSTUDIO: RLS-secured multi-tenant data. A signed Stripe webhook for subscription billing. Monitoring in place.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/us-dev-shops-vs-launchstudio-comparison
+€3,200 with the Launch & Grow package, production-hardened and deployed in 10 business days, with zero missed standups across the entire engagement.
+
+Time zones sound like a scheduling detail. For a founder sending feedback in the evening and waiting days for answers, they became the timeline.
+
+How many days pass between your feedback and your developer's fix?
+
+https://launchstudio.eu/en/blog/us-dev-shops-vs-launchstudio-comparison
 
 #LaunchStudio #Manifera #AISaaS #EuropeanFounders #FixedPriceDev

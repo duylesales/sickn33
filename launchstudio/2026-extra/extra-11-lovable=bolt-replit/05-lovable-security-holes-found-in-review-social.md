@@ -1,21 +1,25 @@
-🚨 Ilse Kramer built ScheldeScan in Lovable for independent car-damage assessors around Dordrecht. Assessors photographed vehicle damage and insurers received report links. But an audit revealed damage photos were stored in public buckets with sequential URLs, claim endpoints lacked rate limiting, and anyone could scrape confidential vehicle reports. 😳
+Ilse Kramer's app had been sending insurers links to photos anyone could find. Nothing had gone wrong yet.
 
-AI code generators optimize for working features, not threat models. Here's what they routinely miss: 🧠
+Ilse built ScheldeScan in Lovable for a network of independent car-damage assessors around Dordrecht. Assessors photograph vehicle damage, the app stores the images with a claim reference, and insurers get a report link.
 
-❌ Unrestricted file upload endpoints accepting executable scripts and malware directly into storage
-❌ Damage photos and claim records stored in public storage buckets with guessable URLs
-❌ Client-side role checks (`isAdmin = true`) that anyone can alter in DevTools
-❌ Public API endpoints without rate limiting, open to automated data scraping
+The review found four separate holes.
 
-✅ Implement server-side MIME-type and magic-byte verification on all file uploads
-✅ Switch storage buckets to private access with time-limited signed URLs
-✅ Enforce database-level authorization via verified server-side JWT claims
-✅ Deploy Cloudflare Turnstile and strict API rate limiting across all public forms
+Claim pages loaded by reference number with no ownership check. Any assessor could open any other assessor's claims.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we conduct rigorous code and architecture audits that uncover and fix vulnerabilities before attackers find them. 🛡️
+Photo uploads accepted any file type, at any size, stored under predictable names in a publicly readable bucket. The images, including registration plates and in several cases visible house numbers, could be retrieved by anyone who guessed an address.
 
-Her result: Ilse Kramer completed the Launch Ready Package in 7 business days for €3,200 (access control, upload hardening, rate limiting). ScheldeScan passed its insurer's supplier security questionnaire five weeks later after having previously postponed it twice. 🚀
+The report link never expired.
 
-👉 Discover the 5 most common security flaws in AI-generated web applications: https://launchstudio.eu/en/blog/lovable-security-holes-found-in-review
+And the login form told you whether an email was unknown or the password was wrong.
+
+Seven business days closed all of it. Ownership checks enforced at database level for every claim record. Uploads restricted by type and size, with randomised names and per-account bucket policies. Report links reissued as signed URLs with an expiry. Rate limiting on login and report generation. Uniform login responses.
+
+Five weeks later, ScheldeScan passed its first insurer's supplier security questionnaire, which it had postponed twice because nobody could answer the access-control question. Launch Ready Package: €3,200.
+
+"We had been sending insurers links to photos of their customers' cars that anyone with a browser could have found. Nothing had gone wrong yet. That was luck, not design." - Ilse Kramer
+
+Could someone guess the address of a file in your storage bucket?
+
+https://launchstudio.eu/en/blog/lovable-security-holes-found-in-review
 
 #Cybersecurity #Lovable #VibeCoding #AppSecurity #LaunchStudio #Manifera

@@ -1,19 +1,35 @@
-📋 Felix got a term sheet for his **Cursor**-built recruitment platform - then ten business days' notice before a technical due diligence call he wasn't sure his codebase would survive. 🧠
+Two weeks' notice before a technical review. Camille's freight marketplace, stage by stage.
 
-A prototype that demos beautifully can fail every real due diligence check, because none of them are visible from clicking through the UI.
+STAGE 1: The interest
+Camille, building a B2B freight marketplace with Lovable, secured verbal investor interest.
 
-❌ Row Level Security present in the schema but not actually enabled on two core tables
-❌ An OpenAI API key exposed in client-side JavaScript
-❌ No payment webhook - subscription status set manually from the Stripe dashboard
+STAGE 2: The notice
+She had two weeks before a scheduled technical review.
 
-✅ RLS enabled and tested across all tables with cross-account verification
-✅ API key moved into a secure server-side Edge Function
-✅ A signed Stripe webhook with idempotency, plus monitoring and backups
+STAGE 3: The exposure
+- A shipping-rate calculation API key hardcoded in client-side code.
+- No error monitoring of any kind on the booking flow, which had crashed silently for some users in the preceding weeks without her knowing.
+- Shipper and carrier accounts separated only by frontend filtering.
 
-At LaunchStudio, we prioritize fixes by what a technical reviewer actually checks first - not by what's easiest to fix. 🛡️
+STAGE 4: The engagement
+Camille brought in LaunchStudio to prepare specifically for the review.
 
-Felix's due diligence call closed with no material technical concerns flagged by the investor's advisor. 🚀
+STAGE 5: The fixes
+- The exposed API key moved into a secure server-side function.
+- Sentry monitoring installed across the booking flow.
+- Row Level Security enabled across shipper and carrier accounts.
+€3,400 with the Relaunch & Scale Package, 10 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/due-diligence-prep-10-days-case-study
+STAGE 6: The review
+The technical review closed with no material findings.
+
+STAGE 7: The comment
+The investor's team specifically noted the quality of her data-isolation architecture during the call.
+
+Two weeks is enough to fix specific, known gaps. It isn't enough to discover them during the review itself. Knowing what an investor's technical team will look at, and fixing that first, is what turns diligence into a positive.
+
+Would your booking flow tell you if it crashed for some users?
+
+https://launchstudio.eu/en/blog/due-diligence-prep-10-days-case-study
 
 #LaunchStudio #Manifera #AISaaS #DueDiligence #Fundraising

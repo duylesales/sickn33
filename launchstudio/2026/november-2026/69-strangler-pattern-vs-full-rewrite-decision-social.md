@@ -1,19 +1,15 @@
-🌿 Jonas built InvoiceLoop, an invoice-reconciliation SaaS, with **Lovable** - and grew it to 60 paying customers before an agency told him it needed a full rewrite: new stack, four months, €55,000.
+An agency told Jonas Petrauskas his app needed a €55,000 rewrite. A second opinion said it needed two fixes.
 
-If a partner recommends a rebuild before reviewing your actual codebase, that's a business-model answer, not a technical one - and it usually costs you months of runway you didn't need to spend.
+Jonas had grown InvoiceLoop, an invoice-reconciliation SaaS built with Lovable, to 60 paying customers over a year. Then a large development agency reviewed the code and recommended starting over: a new stack, four months, €55,000. The AI-generated codebase, they said, was "not built to scale".
 
-❌ An agency quoted €55,000 and four months, arguing the AI-generated codebase "wasn't built to scale"
-❌ The real problem was narrow: an unscoped database and one blocking reconciliation job
-❌ A full rewrite would have discarded genuinely solid, already-validated logic and UI
+He nearly agreed. Then LaunchStudio's engineers looked, and found the opposite. The core reconciliation logic and the UI were genuinely well structured. The real problems were narrow. The Supabase database was unscoped, so any authenticated user could query other customers' invoices. And a synchronous reconciliation job froze the interface on large uploads.
 
-✅ Row Level Security implemented across every customer-facing table - UI untouched
-✅ The blocking reconciliation job moved to an async background process with a progress indicator
-✅ A strangler-pattern fix: replace exactly what's broken, leave everything that works alone
+So instead of a rewrite, LaunchStudio proposed a strangler-pattern engagement. Row Level Security scoped to auth.uid() went onto every customer-facing table, without touching the reconciliation UI. Large-file reconciliation moved into an asynchronous background job with a progress indicator. The interface his customers knew stayed exactly the same, while the two real bottlenecks were replaced underneath it. €2,900 with the Launch & Grow Package, modernised and deployed in 9 business days.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Data isolation was fully closed. Large reconciliation jobs that used to freeze the browser for up to 90 seconds now run in the background without blocking. And Jonas kept his whole product, spending a fraction of the €55,000 rebuild budget.
 
-InvoiceLoop's data isolation was fully closed, large-file jobs that once froze the browser for 90 seconds now run in the background, and Jonas kept his entire product while spending a fraction of the €55,000 rebuild budget. (€2,900 (Launch & Grow Package) - modernized and deployed in 9 business days.) 🚀
+Before you approve a rewrite, has someone told you exactly which parts are broken?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/strangler-pattern-vs-full-rewrite-decision
+https://launchstudio.eu/en/blog/strangler-pattern-vs-full-rewrite-decision
 
 #LaunchStudio #Manifera #AISaaS #StranglerPattern #TechFounders

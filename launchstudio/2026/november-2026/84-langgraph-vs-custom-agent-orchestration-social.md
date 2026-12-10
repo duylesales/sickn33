@@ -1,19 +1,15 @@
-🕸️ Priya built Casewise, a legal-document review assistant, with **Cursor** - three chained LLM agents with no shared state layer, until any timeout silently dropped a user's entire review. 🧠
+Within a week of real usage, Priya Nair's support inbox filled with tickets about "disappearing" reviews.
 
-If your multi-agent workflow has no state persistence between steps, no way to resume after a failure, and no visibility into which agent actually broke, adding more agents will only make it worse.
+Priya had built Casewise, a legal-document review assistant, in Cursor. It chained three LLM calls: a document classifier, a clause-extraction agent and a summary agent. They were plain sequential function calls, with no shared state between them. In every demo, it worked.
 
-❌ Sequential function calls standing in for real orchestration, with zero shared state layer
-❌ A failed step silently dropping the whole request instead of resuming from where it broke
-❌ Picking LangGraph or a custom layer based on hype instead of your actual agent topology
+Then real users uploaded longer contracts. Any timeout or failure in the clause-extraction step silently dropped the whole request. Users had to start the entire review again, with no sign of what had gone wrong.
 
-✅ A lean custom orchestration layer scoped exactly to a fixed 3-4 agent sequence, when that's all the topology needs
-✅ Per-step state persistence with automatic retry on the step that actually fails
-✅ LangGraph adopted properly - with correct checkpointing - when the workflow genuinely has branching or cycles
+She brought in LaunchStudio to fix the reliability without ripping out her working agent logic. The team reviewed the actual workflow: three agents, no branching, no human approval step, but a real need to resume a failed run instead of restarting it. Their conclusion was that full LangGraph adoption would be overkill for that shape. Instead they built a lean custom orchestration layer, with state saved after each step and automatic retry on the clause-extraction step, all underneath Priya's existing interface. €2,200 with the Launch & Grow Package, production-ready in 9 business days.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Reviews now resume automatically from the last completed step after any failure. In the four weeks after the fix, tickets about lost reviews dropped to zero.
 
-Casewise's document reviews now resume automatically from the last completed step, and support tickets about lost reviews dropped to zero. (€2,200 (Launch & Grow Package) - production-ready and deployed in 9 business days.) 🚀
+If step two of your AI chain fails, does your user start over?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/langgraph-vs-custom-agent-orchestration
+https://launchstudio.eu/en/blog/langgraph-vs-custom-agent-orchestration
 
 #LaunchStudio #Manifera #AISaaS #LangGraph #AgentOrchestration

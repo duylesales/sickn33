@@ -1,19 +1,34 @@
-📋 Malik's compliance dashboard flagged 34 problems - malik osei, founder of ShiftAnchor, a workforce-scheduling SaaS built with **Lovable**, signed up for a compliance platform after an enterprise prospect asked for SOC 2, and got a wall of red "not met" controls with no way to fix them. 🧠
+From 34 unmet controls to a passed SOC 2 audit. ShiftAnchor, in numbers.
 
-If you think a compliance platform makes you SOC 2 ready, read the fine print: it tracks controls, it doesn't build them.
+1 condition
+Malik Osei's largest prospective enterprise customer wanted a SOC 2 report before signing for ShiftAnchor, his workforce-scheduling SaaS built with Lovable.
 
-❌ Compliance platforms track controls but don't implement access logging or encryption
-❌ Audit firms examine controls but are required to stay independent from building them
-❌ Skipping the engineering step means a scramble weeks before your audit is scheduled
+6 weeks
+Spent tracking controls in a compliance automation platform.
 
-✅ Engineering hardening first: real access controls, audit logging, incident response docs
-✅ Compliance platform second: tracking and evidencing controls that now actually exist
-✅ Audit firm last: examining controls instead of controls-in-progress
+34 of 61
+Required controls still "not met": no centralised access logging, Row Level Security in the schema but not enabled across half his tables, and no documented incident response process.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+0 engineers
+The platform surfaced the gaps clearly, exactly as designed. It couldn't close them, and Malik had no engineering team to do it.
 
-Malik's dashboard turned around fast: Malik's compliance dashboard cleared to 58 of 61 controls "met" within three weeks, and his SOC 2 Type I audit passed on the first attempt. (€6,200 (Enterprise Hardening Package) - controls implemented and verified in 14 business days.). 🚀
+4 workstreams from LaunchStudio
+- Audit logging across the database and application layer.
+- RLS enabled and correctly scoped on every remaining table.
+- Encryption at rest and in transit, configured to the standard the platform's controls required.
+- Incident response documentation his team can operate from.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-soc2-readiness-first-enterprise-deal
+14 business days
+To implement and verify the controls. €6,200 with the Enterprise Hardening Package.
+
+58 of 61
+Controls "met" within three weeks.
+
+1st attempt
+His SOC 2 Type I audit, scheduled afterwards with an independent firm, passed.
+
+If your compliance dashboard shows the gaps, who's going to close them?
+
+https://launchstudio.eu/en/blog/choosing-partner-soc2-readiness-first-enterprise-deal
 
 #LaunchStudio #Manifera #AISaaS #SOC2 #EnterpriseReady

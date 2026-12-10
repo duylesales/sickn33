@@ -1,19 +1,23 @@
-📋 140 questions. A 4-week deadline. A deal your board is counting on this quarter. And you've never written an incident response plan in your life.
+The first thirty questions took Rasmus Olander a full week. There were 140.
 
-If your compliance controls don't exist yet - no sub-processor list, no data retention policy, no documented incident response - you'll burn weeks discovering what "acceptable" looks like one rejected answer at a time.
+Rasmus had built FleetPulse, a vehicle-maintenance platform, with Bolt. A prospect sent a 140-question vendor security questionnaire with a four-week deadline, on a deal his board needed closed that quarter.
 
-❌ Building an incident response plan and sub-processor list from a blank page under deal pressure
-❌ Several rounds of "this isn't quite what we need" feedback, each costing days
-❌ 6-10 weeks of founder time diverted from the deal and the product roadmap
+Working through it, he kept running into the same wall. There was no incident response plan. There was no sub-processor list. There was no data retention policy, only informal practice. Each of those questions needed a real document, and in some cases a real control, before he could honestly answer it. At the pace of the first week, the deadline was out of reach.
 
-✅ Templates refined across dozens of prior enterprise security reviews
-✅ Follow-up questions anticipated before a reviewer even asks them
-✅ A complete questionnaire response built for your actual infrastructure
+He brought in LaunchStudio's Enterprise Hardening package. The work covered both sides of the problem:
+- an incident response plan written to match FleetPulse's actual infrastructure,
+- a formatted sub-processor list,
+- a data retention and deletion policy, documented and actually implemented, not just written down,
+- the full questionnaire drafted in the format the prospect's security team expected.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€6,200, production-ready in 15 business days.
 
-One founder had a 140-question vendor review with a 4-week deadline and no compliance documentation in place - we built the full package and it passed on the first submission, closing the deal on schedule. (€6,200, Enterprise Hardening Package - 15 business days.) 🚀
+The questionnaire passed on first submission, with no follow-up rounds. The deal closed within the quarter, as the board needed.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/enterprise-vendor-onboarding-security-review-vs-package
+What changed was not how fast anyone typed. It was that the answers became true, so each one could be written once and stand up to review.
+
+If a 140-question security questionnaire landed today, how many answers would be true?
+
+https://launchstudio.eu/en/blog/enterprise-vendor-onboarding-security-review-vs-package
 
 #LaunchStudio #Manifera #AISaaS #EnterpriseCompliance #TechFounders

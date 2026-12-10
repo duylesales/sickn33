@@ -1,19 +1,33 @@
-📝 Kwame built a micro-lending platform using **Bolt** - his previous dev partner's "security review" turned out not to include payment infrastructure at all. It was written into the SOW. He'd just never read it closely.
+How a micro-lending founder read his Statement of Work, phase by phase.
 
-A Statement of Work, not the sales call, is the actual commitment. Anything discussed verbally that isn't written down isn't part of the engagement.
+PHASE 1: The lesson
+Kwame Mensah, a UK-based founder, used Bolt to build a micro-lending platform connecting small community lenders with individual borrowers. With a previous provider, he had signed a Statement of Work based on a verbal summary. Mid-engagement, he found out "security review" hadn't included payment infrastructure at all. The exclusion was written in the document. He had never read it.
 
-❌ Vague deliverables like "harden the backend" that can't be checked off as done or not done
-❌ Untestable acceptance criteria with no shared definition of what "finished" means
-❌ Ambiguous payment triggers and IP ownership left unclear until after signing
+PHASE 2: The new SOW
+When LaunchStudio sent him a Statement of Work for a Launch Ready engagement, he reviewed it section by section.
 
-✅ Deliverables naming specific, verifiable work - RLS policies, signed webhooks, named exclusions
-✅ Testable acceptance criteria both sides agree on before work begins
-✅ IP ownership transferring in full to the founder upon final payment, stated explicitly
+PHASE 3: Deliverables
+Did each one name specific technical work?
 
-At LaunchStudio, we've been writing exactly this kind of clear, checkable SOW since 2014 through Manifera, across 160+ delivered projects. 🛡️
+PHASE 4: Acceptance criteria
+Were they testable?
 
-Kwame signed with full clarity, hit zero scope surprises, and owned his hardened codebase the day final payment cleared. (€1,400 Launch Ready Package - 5 business days.) 🚀
+PHASE 5: Payment milestones
+Were they tied to verified delivery?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/founders-guide-reading-statement-of-work
+PHASE 6: IP ownership
+Did it transfer to him on final payment?
+
+PHASE 7: Signature and delivery
+Kwame signed with full clarity on exactly what would be delivered, and had no scope surprises mid-engagement. €1,400 with the Launch Ready Package, production-ready and delivered in 5 business days.
+
+PHASE 8: Ownership
+He received full ownership of the hardened codebase the same day final payment cleared.
+
+A Statement of Work is where "security review" either includes your payment infrastructure or doesn't. The only way to know is to read it, line by line, before you sign.
+
+Have you read every exclusion in the last contract you signed with a developer?
+
+https://launchstudio.eu/en/blog/founders-guide-reading-statement-of-work
 
 #LaunchStudio #Manifera #AISaaS #FounderTips #FixedPriceDev

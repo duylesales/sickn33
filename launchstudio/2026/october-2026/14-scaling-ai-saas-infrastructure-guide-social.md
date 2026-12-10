@@ -1,19 +1,19 @@
-🔥 Jeroen built a prototype using **Cursor** - jeroen, a marketing consultant in amsterdam, used **cursor** to build an ai saas that generated seo-optimized blog outlines based on competitor urls, but discovered critical architectural and security bottlenecks before going live. 🧠
+Jeroen had five paying users and twenty hours a week of manual work keeping them.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Jeroen, a marketing consultant in Amsterdam, used Cursor to build an AI SaaS that generated SEO-optimised blog outlines from competitor URLs. He launched the MVP and quickly found his first 5 paying customers.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+Then growth stalled, because everything underneath was fragile. Payments ran through manual Stripe links. When a card failed, Jeroen logged into the database himself and set the user to "inactive". The database sat on a free tier and crashed twice on a busy Tuesday, and users lost the outlines they'd generated. He had no idea which of his 40+ OpenAI API calls were failing until a user complained. Twenty hours a week went on support and manual database work.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+He brought it to LaunchStudio, which audited the setup and moved him to the Launch & Grow package.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+In ten days the team built a full Stripe billing portal with automated webhooks and dunning emails for failed payments. The database moved to a managed, scalable Supabase instance with daily backups and connection pooling. UptimeRobot and Sentry error tracking went onto his API endpoints. His React frontend stayed completely untouched. €2,800 plus €49 a month, completed in 10 business days.
 
-Jeroen's application achieved production readiness: Jeroen's platform can now handle hundreds of concurrent users without any manual intervention. With his time freed from infrastructure maintenance, he focused heavily on marketing and scaled his AI SaaS to €1,200 MRR within two months. I was drowning in manual backend tasks. LaunchStudio gave me the infrastructure I needed to actually run a business, not just a prototype. (€2,800 (Launch & Grow package) + €49/month - completed in 10 business days.). 🚀
+The platform now handles hundreds of concurrent users with no manual intervention. With those twenty hours back, Jeroen put his time into marketing, and grew to €1,200 MRR within two months.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/scaling-ai-saas-infrastructure-guide
+"I was drowning in manual backend tasks. LaunchStudio gave me the infrastructure I needed to actually run a business, not just a prototype." - Jeroen
+
+How many hours a week does your product's backend take from your growth?
+
+https://launchstudio.eu/en/blog/scaling-ai-saas-infrastructure-guide
 
 #LaunchStudio #Manifera #AISaaS #ScalingYourAISaaSfro #TechFounders

@@ -1,19 +1,24 @@
-🤖 Farid built a logistics AI agent on **Cursor** that could rebook shipments and contact carriers - then a freight broker's security team asked: "What stops it from cancelling a shipment it isn't authorized to touch?" He didn't have a real answer. 😬
+CASE FILE: What stops your AI agent from cancelling the wrong shipment?
 
-Enterprise buyers now ask specific questions about AI agent tool-calling permissions - and "the AI decides what it needs" fails every security review.
+SUBJECT: Farid, founder of a logistics booking assistant built with Cursor. His AI agent could rebook shipments, cancel orders and contact carriers on a customer's behalf.
 
-❌ One shared database credential across every tool the agent could call
-❌ Refund and cancellation limits only "suggested" in the system prompt, not enforced
-❌ No per-call audit log - impossible to reconstruct what the agent actually did
+TRIGGER: An enterprise freight broker evaluating the product asked for a written explanation of what prevented the agent from cancelling or rebooking a shipment it wasn't authorised to touch.
 
-✅ Scoped credentials per tool, each limited to exactly what it needs
-✅ Hard limits enforced at the database layer, immune to prompt manipulation
-✅ Human approval on high-value actions, plus full per-call audit logging
+EXPOSURE: Without a clear answer, the account was stuck in security review. An agent that can act on a customer's behalf needs limits a customer can read, not just good intentions in a prompt.
 
-At LaunchStudio, we've hardened AI agent authorization layers for teams heading straight into enterprise security review - without touching the agent's core conversation logic. 🔒
+REMEDY (LaunchStudio, €4,200, Enterprise Hardening Package, 12 business days):
+- Each tool scoped to its own narrow database credential.
+- A human-approval step for any cancellation above a configurable shipment value.
+- Full per-call audit logging, tracing every agent action to its exact tool, arguments and outcome.
 
-Farid's freight broker account moved from stalled security review to signed contract in 3 weeks. (€4,200 (Enterprise Hardening Package) - 12 business days.) 🚀
+EVIDENCE DELIVERED: A documented permissions model and sample audit logs, handed to the freight broker's security team.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-agent-tool-calling-permissions-case-study
+WHY IT WORKED: Each safeguard answers a different question. What can this tool touch? When must a human say yes? What exactly happened, and when?
+
+OUTCOME: The account moved from stalled security review to signed contract within three weeks.
+
+If a customer asked what your AI agent is not allowed to do, could you show them in writing?
+
+https://launchstudio.eu/en/blog/ai-agent-tool-calling-permissions-case-study
 
 #LaunchStudio #Manifera #AISaaS #AIAgents #EnterpriseSecurity

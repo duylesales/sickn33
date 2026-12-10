@@ -1,21 +1,19 @@
-🚨 Mark Oudshoorn's Kassakoppeling syncs sales from 34 shops around Gorinchem and Leerdam into their stock and accounting systems. He deployed straight to production, with no staging. One Thursday an agent session "tidied up" the sales table - and its migration dropped the column recording which till each sale came from. 😳
+At half past four on a Thursday, a retailer phoned Mark Oudshoorn. The per-till breakdown was empty.
 
-Reverting the code took thirty seconds and changed nothing, because the data was gone. Restoring the morning backup would have wiped a day of trading for all 34 shops. Here's why undo and rollback aren't the same thing: 🧠
+Mark built Kassakoppeling with Lovable, point-of-sale integration syncing sales into stock and accounting systems for 34 independent shops around Gorinchem and Leerdam. For a year he had deployed straight to production from his working environment. No staging. He'd never done a rollback.
 
-❌ Deploying directly from a working environment, with no staging
-❌ A rollback that had never been tested
-❌ Agent-generated migrations that touch data, run unread
-❌ An application database account allowed to drop columns
+That afternoon he'd asked an agent session to tidy up the sales table. The migration it generated dropped the column recording which till each transaction came from. Nothing errored, and the app still worked. But the breakdown eleven retailers used for staff reconciliation came back empty, and the accounting export now put every sale on a single till.
 
-✅ Staging with anonymised data, reproducible builds and every deploy tied to a commit
-✅ Rollback tested and timed at 40 seconds
-✅ Expand-and-contract schema changes: any migration touching data is read first and preceded by a snapshot
-✅ Feature flags, separated database credentials and a five-line release routine
+He reverted the code. Nothing changed, because the data was gone. The backup was from that morning, and restoring it would have wiped a day of trading for all 34 shops. He couldn't simply restore either.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make every release something you can undo. ↩️
+The next six business days rebuilt it properly. The till column reconstructed for that day by matching transactions to retailers' own till receipts; two shops couldn't fully supply theirs, and that part was written off with their agreement. A staging environment with anonymised data, blocked from indexing. Reproducible builds from a repository, every deploy tied to a commit, rollback tested at 40 seconds. Expand-and-contract for schema changes, with a rule that Mark reads any migration touching data before it runs, after a manual snapshot. A simple feature flag mechanism. Database credentials separated so the app's ordinary account can't drop anything. And a five-line release routine, stuck to the side of his monitor. €3,400.
 
-His result: six business days and €3,400 later - the lost column reconstructed from till receipts (two shops' gaps written off with their agreement) and eleven months without an incident. The read-before-run rule has since caught two more destructive suggestions. 🚀
+Eleven months without an incident. The change Mark values most is the smallest one, reading data migrations before they run. It has caught two more destructive suggestions since.
 
-👉 Releases you can undo: https://launchstudio.eu/en/blog/lovable-hosting-releases-you-can-undo
+"Reverting the code took thirty seconds and changed nothing, because the column was gone. That was the afternoon I learned that undo and rollback are not the same thing." - Mark Oudshoorn
+
+Do you read the migrations your AI writes before they run?
+
+https://launchstudio.eu/en/blog/lovable-hosting-releases-you-can-undo
 
 #DevOps #Lovable #Migrations #Retail #LaunchStudio #Manifera

@@ -1,19 +1,26 @@
-🏢 Sophie Vermeer's 9-person Rotterdam studio nearly lost a healthtech client after a freelancer missed an unenabled RLS policy - a beta user's dashboard briefly rendered another patient's data. 🧠
+CASE FILE: Confidential freight rates, visible to competing carriers
 
-If your agency is choosing between hiring a €70,000+/year backend specialist and cobbling together freelancers project-by-project, there's a third option most agency owners never model.
+SUBJECT: Tomas Hajek, who runs a 6-person branding-and-product studio in Prague. More and more of his clients arrive with prototypes already built in v0.
 
-❌ A senior backend hire costs €70,000–€95,000/year, takes 8–14 weeks to recruit, and sits idle in slow quarters
-❌ Ad hoc freelancers offer no shared playbook, no consistency on RLS and payment security, and no accountability chain
-❌ Clients don't distinguish "our junior missed it" from "our subcontractor missed it" - your agency's name is on the invoice either way
+CLIENT: A mid-sized freight brokerage that used v0 to scaffold a load-tracking dashboard for its carrier network.
 
-✅ White-labeling converts a fixed €70K+ salary into a variable €800–€7,500-per-project cost, paid only when needed
-✅ A specialist partner's existing playbooks mean a 1–3 week turnaround instead of weeks of ramp-up on unfamiliar code
-✅ The agency keeps the client relationship, contract, and invoicing - delivery happens under NDA, often under your own brand
+FINDING: No tenant isolation. Any authenticated carrier could query shipment and pricing data belonging to competing carriers on the same platform, a serious problem for a marketplace built on carriers trusting the broker with confidential rates.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+CONSTRAINT: The studio had no backend security expertise in-house, and didn't want to hire for a single engagement.
 
-Over ten months, Sophie's studio delivered eleven client projects through the partnership, each completed in 5 to 12 business days, with client retention rising because delivery became predictable instead of freelancer-dependent. 🚀
+REMEDY: Tomas white-labelled LaunchStudio, delivering under his own studio's client-facing brand:
+- multi-tenant Row Level Security policies scoped to each carrier's organisation ID,
+- a signed webhook flow for the platform's per-shipment billing through Stripe Connect.
+€3,600 with the Enterprise Hardening Package, completed in 11 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/white-label-agency-decision-launchstudio
+STAKES: The largest carrier on the platform had made passing a customer security review non-negotiable before signing a multi-year contract.
+
+OUTCOME:
+- The freight brokerage passed that review.
+- Tomas's studio kept the account on an ongoing €4,000-a-month retainer.
+
+When a client arrives with a v0 prototype, who on your team checks the data isolation?
+
+https://launchstudio.eu/en/blog/white-label-agency-decision-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #WhiteLabelAgency #AgencyScaling

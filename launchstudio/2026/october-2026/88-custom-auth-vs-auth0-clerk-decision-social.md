@@ -1,19 +1,30 @@
-🔐 Femke was about to sign a €400/month Clerk contract for her wellness platform (built in **Lovable**), assuming her AI-generated auth was too risky to trust. An audit found the real issue wasn't the provider - it was configuration.
+CASE FILE: The auth provider that didn't need replacing
 
-Custom auth vs. Auth0/Clerk isn't "buy is safer, build is cheaper." It's whether anyone's actually audited what your AI builder wired together.
+SUBJECT: Femke, founder of an employee wellness platform built with Lovable on Supabase.
 
-❌ Session tokens with no expiry, quietly staying valid indefinitely
-❌ Row Level Security policies not correctly scoped to the authenticated user
-❌ OAuth callbacks that never verify the token signature
+PLAN: Sign a Clerk contract, quoted at roughly €400 a month at her expected user count, on the assumption that her AI-generated auth was too risky to trust.
 
-✅ A correctly configured Supabase Auth setup that's genuinely production-safe
-✅ RLS enforcing permissions at the database layer, not just the frontend
-✅ No recurring per-user fee for a problem a proper audit fixes once
+CONCERN: AI-generated authentication she didn't fully understand, protecting the data of every employee on the platform.
 
-At **LaunchStudio**, we've been auditing exactly this build-vs-buy decision since 2014 through Manifera, across 160+ delivered projects. 🛡️
+DECISION: Before committing, she asked LaunchStudio to audit the existing implementation instead of migrating straight away.
 
-Femke's auth passed a follow-up security review with zero findings - and she skipped the recurring Clerk cost entirely. (€1,300 - Launch Ready Package, audited and hardened in 6 business days.) 🚀
+FINDINGS: The problem wasn't the provider. It was configuration.
+- Session tokens with no expiry set.
+- Several Row Level Security policies not correctly scoped to auth.uid().
+- Google OAuth callbacks not verifying the token signature.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/custom-auth-vs-auth0-clerk-decision
+REMEDY (€1,300, Launch Ready Package, audited and hardened in 6 business days):
+- Each issue fixed directly inside the existing Supabase Auth setup.
+- No provider migration.
+
+OUTCOME:
+- A follow-up security review returned zero findings.
+- The recurring Clerk subscription avoided entirely.
+- Monthly infrastructure spend unchanged.
+- An auth setup she now understands, instead of one she was planning to replace out of fear.
+
+Before you pay to replace your auth, has anyone checked how it's configured?
+
+https://launchstudio.eu/en/blog/custom-auth-vs-auth0-clerk-decision
 
 #LaunchStudio #Manifera #AISaaS #Authentication #BuildVsBuy

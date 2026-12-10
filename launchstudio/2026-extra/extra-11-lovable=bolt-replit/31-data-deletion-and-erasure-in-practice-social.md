@@ -1,21 +1,30 @@
-🚨 Hanneke Doorn ran Buurtkracht, a neighborhood community platform in Zwolle. Two members submitted formal GDPR Article 17 deletion requests. Hanneke deleted their records in `auth.users`, but foreign key constraints failed silently - leaving names, mobile numbers, and home addresses scattered across 8 relational tables and external email lists. 😳
+The delete button that deleted almost nothing. Buurtkracht, stage by stage.
 
-Deleting a row in your user table is not GDPR erasure. Dutch privacy laws require complete, verifiable data removal: 🧠
+STAGE 1: The platform
+Hanneke Doorn runs Buurtkracht, a neighbourhood volunteering platform used by several municipalities' community organisations around Zwolle. Members offer and request help, and some conversations are sensitive.
 
-❌ Deleting an auth user while leaving sensitive personal data orphaned in child database tables
-❌ Failing to purge user backups, logs, and external SaaS sub-processors (Stripe, Resend, analytics)
-❌ No automated data retention policies, keeping sensitive customer data indefinitely
-❌ Lacking an audit trail to prove to privacy officers that deletion was permanently executed
+STAGE 2: The button
+"Delete" removed the user row. Everything else stayed: the person's name on every request they'd posted, their photos in storage at guessable addresses, their email in the transactional email provider, and their identifier in the error tracker.
 
-✅ Implement database-level cascading soft-deletes and automated hard-purge background workers
-✅ Build automated webhook workflows that trigger deletion across all integrated third-party APIs
-✅ Establish strict TTL (time-to-live) retention policies for application logs and uploaded documents
-✅ Generate cryptographically signed Certificates of Erasure to satisfy GDPR compliance requests
+STAGE 3: The members who noticed
+One kept receiving weekly digest emails six weeks after deleting her account. Another found her name still attached to a request about a personal situation.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we build compliant data retention and erasure workflows that protect your startup from GDPR fines. ⚖️
+STAGE 4: The map
+A decision map across fourteen data types, marking each as delete, anonymise or retain, with a basis.
 
-Her result: Hanneke Doorn completed the GDPR erasure and retention overhaul in 7 business days for €3,400 (deletion map, schema rules, third-party integration, self-service flow, retention automation). Buurtkracht passed a municipal privacy review with zero orphaned records. 🚀
+STAGE 5: The rebuild
+Schema constraints rewritten so deletion can never orphan a record. Requests and offers anonymised, not removed, so neighbourhood history stays intact. Files deleted from storage, with the routine verified. The email provider and error tracker wired into deletion through their APIs.
 
-👉 Build bulletproof GDPR data retention and erasure workflows in your app: https://launchstudio.eu/en/blog/data-deletion-and-erasure-in-practice
+STAGE 6: The routine
+Self-service deletion with a fourteen-day grace period. Automatic removal of inactive accounts after a stated period. A deletion log recording what ran and what was kept.
+
+STAGE 7: The outcome
+Both members got a written explanation of exactly what was removed and what was anonymised. Four months later, a municipality's data-protection review cited deletion as a strength. €3,400, completed in 7 business days.
+
+"I had written in my own privacy statement that people could have their data deleted. I had built a button that hid their account and left everything else exactly where it was." - Hanneke Doorn
+
+When a user deletes their account, which of your other tools still hold their data?
+
+https://launchstudio.eu/en/blog/data-deletion-and-erasure-in-practice
 
 #GDPR #AVG #Privacy #DataCompliance #LaunchStudio #Manifera

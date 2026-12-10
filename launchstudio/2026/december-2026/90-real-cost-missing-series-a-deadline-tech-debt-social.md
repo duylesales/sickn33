@@ -1,19 +1,21 @@
-📉 One question from an investor's technical partner - "how is customer data isolated?" - stalled Oskar's nearly-closed Series A round. 🧠
+Myths about technical debt and fundraising, tested on a Series A that nearly stalled.
 
-Technical due diligence surfaces exactly the gaps that never mattered at small scale. A strong product and real revenue don't automatically make a codebase diligence-ready.
+Oskar, a former energy-sector analyst in Delft, built GridSignal with Lovable: AI that predicts maintenance needs for small solar-installation companies. It had a strong early customer base and genuine revenue traction.
 
-❌ Row Level Security present in the schema but inconsistently scoped
-❌ Thin documentation that raises separate red flags once investors dig in
-❌ A reactive scramble that eats directly into runway and negotiating leverage
+MYTH: Strong traction carries you through diligence.
+FACT: With the term sheet nearly finalised, the lead investor's technical partner asked one direct question on a diligence call: how is customer data isolated between installation-company clients at the database level? Oskar had no confident, specific answer. It was flagged as an open item, and a round that had been moving smoothly stalled.
 
-✅ Data isolation verified and documented before diligence ever starts
-✅ Scalability, secret management, and monitoring proactively closed
-✅ A pre-fundraising technical assessment, not a mid-round emergency
+MYTH: Technical debt is a problem for later.
+FACT: Under real urgency, Oskar brought GridSignal to LaunchStudio for an expedited review of the diligence-relevant gaps. RLS policies were present in the schema but inconsistently scoped across several tables, and the documentation was thin enough to raise separate concerns if the investor dug further.
 
-At **LaunchStudio**, we've been closing exactly this class of diligence-relevant gap since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: There's no time to fix it properly mid-deal.
+FACT: LaunchStudio implemented properly scoped RLS policies, verified for exactly the multi-tenant scenario the investor had asked about, plus clear documentation the technical partner could review directly. €5,400 with the Relaunch & Scale Package, diligence-ready in 8 business days.
 
-Oskar returned to his investor with a verified answer and documentation in days, and the round closed roughly three weeks later than planned - a contained delay instead of a lost deal: €5,400 (Relaunch & Scale Package), 8 business days. 🚀
+MYTH: A delay always kills the round.
+FACT: Oskar returned with a specific, verified answer within eight business days. The round closed roughly three weeks later than targeted: a real but contained delay, compared with the risk of the deal falling through entirely.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/real-cost-missing-series-a-deadline-tech-debt
+How is your customer data isolated at the database level, in one sentence?
+
+https://launchstudio.eu/en/blog/real-cost-missing-series-a-deadline-tech-debt
 
 #LaunchStudio #Manifera #AISaaS #SeriesA #TechnicalDueDiligence

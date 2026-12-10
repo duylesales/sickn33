@@ -1,19 +1,26 @@
-📅 A flat monthly retainer sized to cover your heaviest quarter overcharges you for every lighter one. 🧠
+A letter to the founder about to sign a flat monthly retainer for next year
 
-Planning a full 2027 roadmap means picking a billing structure that actually matches how uneven your real phases are - not defaulting to whichever sounds simplest.
+Dear founder,
 
-❌ A flat retainer that assumes even effort across a year that's rarely even
-❌ Vague milestones ("improve reporting") that reintroduce scope disputes
-❌ Annual planning locked in before you've learned anything from Q1
+Before you choose a billing model, map what next year's work actually looks like. It's rarely flat.
 
-✅ Milestone billing priced to each phase's real, defined scope
-✅ Later milestones scoped closer to when they actually begin
-✅ A hybrid: flat retainer for baseline work, milestones for the big phases
+Rutger, a former hospital logistics coordinator in Groningen, built CareRoute with Lovable: AI staff scheduling and route optimisation for home-care agencies. Planning his 2027 roadmap, he first asked LaunchStudio for a flat monthly retainer quote, assuming it would be simplest.
 
-At **LaunchStudio**, we've been structuring fixed-price and phased engagements since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Mapping the year's real phases in the planning conversation showed a very uneven shape:
+- a major Q1 infrastructure migration to support multi-region compliance,
+- then comparatively lighter feature refinement for the rest of the year.
 
-Rutger restructured his flat retainer into milestone billing once planning revealed a heavy Q1 - spend now tracks his roadmap's real shape: €4,800 (Q1 migration milestone, Relaunch & Scale Package), delivered in 16 business days. 🚀
+A flat retainer sized for Q1's heavy load would have substantially overcharged him for the other three quarters. So Rutger restructured the engagement as milestone billing:
+- a larger fixed price for the Q1 migration: €4,800 with the Relaunch & Scale Package, delivered in 16 business days,
+- three smaller, separately scoped milestones for the following quarters, each defined and priced closer to when it would actually start.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/fixed-price-retainer-vs-milestone-billing-2027
+His total 2027 development spend tracked the roadmap's real, uneven shape. And each quarterly milestone gave him a natural checkpoint to confirm the previous phase's work before committing to the next one's scope and price.
+
+Match the billing to the work,
+The LaunchStudio team
+
+P.S. Is your heaviest development quarter next year the first one, or the last?
+
+https://launchstudio.eu/en/blog/fixed-price-retainer-vs-milestone-billing-2027
 
 #LaunchStudio #Manifera #AISaaS #2027Roadmap #StartupBudgeting

@@ -1,19 +1,24 @@
-💥 Tomasz got Product Hunt-featured - and crashed - tomasz wieczorek, founder of InvoiceNest, a freelance-invoicing tool built with **Cursor**, deployed his app on a €6/month shared hosting plan to save money, and watched it die repeatedly the moment real traffic arrived. 🧠
+MenuLoop before and after leaving a €12 hosting plan.
 
-If your AI-built app is running on hosting bought for a WordPress blog, there's no "scale up" button waiting for you when traffic spikes - the plan simply kills your process.
+Ines Duarte built MenuLoop, a recipe-planning app, in Cursor, and hosted it on the €12-a-month reseller plan she'd used for her personal blog for years. Then a mid-sized food newsletter mentioned MenuLoop to its 18,000 subscribers. Within twenty minutes, the app was returning intermittent 500 errors as the shared server hit its process limits.
 
-❌ Shared hosting process limits killing the Node app mid-transaction under real load
-❌ No process manager, so crashes meant repeated downtime during peak traffic
-❌ Hardcoded secrets on the server because the plan offered no proper env variable system
+It was exactly the attention a young product hopes for, arriving on infrastructure built for a personal blog. She contacted LaunchStudio the same afternoon.
 
-✅ Dedicated infrastructure sized for the actual workload, with autoscaling
-✅ A process manager that survives crashes without corrupting in-flight data
-✅ A managed database with real connection pooling, plus monitoring that alerts instantly
+BEFORE ➜ AFTER
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+A shared reseller plan with process limits ➜ A properly sized cloud hosting environment
+No headroom for spikes ➜ Autoscaling configured for traffic surges
+A SQLite database silently limiting concurrent writes ➜ A managed PostgreSQL instance
+No visibility ➜ Monitoring set up before the cutover
+A risky DNS switch ➜ A cutover with a pre-lowered TTL to minimise propagation delay
+500 errors twenty minutes after a newsletter ➜ No downtime through a second, larger wave of 26,000 visits two days later, after a follow-up social post
 
-Tomasz's app came back stronger than before: load tests confirmed the new environment could handle sustained concurrent load well above the original Product Hunt spike, with zero process kills. 🚀
+€1,600 with the Launch Ready Package, migrated and verified in 4 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/cursor-prototype-shared-hosting-migration-case-study
+The cutover was planned so that the next wave of attention would be an opportunity instead of an outage.
+
+Could your hosting survive your next newsletter mention?
+
+https://launchstudio.eu/en/blog/cursor-prototype-shared-hosting-migration-case-study
 
 #LaunchStudio #Manifera #AISaaS #ProductHunt #Hosting

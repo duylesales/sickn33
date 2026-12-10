@@ -1,20 +1,40 @@
-🚨 Runners kept telling him "I'd definitely pay for this." 4 months, zero revenue. The problem wasn't his pricing. He'd never built a way to pay AT ALL. 🤦
+"I'd definitely pay for this." LoopCoach, in numbers.
 
-"Everyone loves it. Nobody pays." One of the most confusing moments for AI-native founders. Here are the 4 REAL causes: 🧠
+1 founder
+Fabian de Ridder, a running coach in Nunspeet, who built LoopCoach in Lovable: AI training plans for recreational runners, based on race goals and current fitness.
 
-1️⃣ You never actually built a payment mechanism (more common than you'd think)
-2️⃣ Your free tier already delivers "enough" - no pressure to upgrade
-3️⃣ Price doesn't match perceived value (needs testing, not guessing)
-4️⃣ Wrong buyer - the user loves it, but they don't control the budget
+Dozens of runners
+In his local running club used it enthusiastically.
 
-The diagnostic question that matters most: "Is there ACTUALLY a way to pay right now?" If no, that's your whole answer. 🎯
+Several
+Told him outright: "I'd definitely pay for this."
 
-🧪 Before building full billing, test cheaply first: a "fake door" Upgrade button, manual bank-transfer invoicing for your top 3 fans, or a price-anchored waitlist ("€15/month, starting next month - in?"). Real signal, zero engineering.
+€0
+Revenue after four months of active, praised use.
 
-At **LaunchStudio**, we close cause #1 as standard in every Launch & Grow package. 🛡️
+1 diagnostic question
+From LaunchStudio, when Fabian described the situation: "Is there actually a way to pay right now?"
 
-His result: added Mollie billing, 23 of ~60 users converted within 2 WEEKS - ~40%. The gap was never pricing. It was a missing button. 🚀
+No
+The answer. LoopCoach had never had payment processing at all. Fabian had been so focused on AI feature quality that he never built the "charge money" step. "Nobody pays" reflected a missing mechanism, not rejected pricing.
 
-👉 Read how to diagnose your monetization gap: https://launchstudio.eu/en/blog/ai-prototype-works-nobody-pays-monetization-gap
+1 spreadsheet
+Where he'd been managing user access by hand.
+
+The build
+- Mollie billing for a straightforward €15/month subscription.
+- Proper user accounts replacing the informal, spreadsheet-managed access.
+
+€1,750 and 8 business days
+Launch Ready Package for payment infrastructure.
+
+23 of roughly 60
+Active users converted to the paid tier within two weeks of payments going live: nearly 40% conversion.
+
+"I kept thinking something was wrong with my pricing or my pitch. The actual problem was I'd never built a way to actually pay me. The moment that existed, nearly 40% of my users paid within two weeks." - Fabian de Ridder, LoopCoach
+
+Can your most enthusiastic users actually pay you today?
+
+https://launchstudio.eu/en/blog/ai-prototype-works-nobody-pays-monetization-gap
 
 #Monetization #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupRevenue

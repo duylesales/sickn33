@@ -1,21 +1,23 @@
-🚨 Marijn Kuipers built DierZorg in Lovable as a shared platform for 11 independent veterinary clinics around Apeldoorn. Prior to an institutional review, a security audit revealed that an authenticated staff member at Clinic A could access medical records, patient files, and billing data for Clinic B simply by altering a query parameter in the browser URL. 😳
+Any user on Marijn Kuipers's platform could have made themselves an administrator. For four months, nobody tried.
 
-Authentication proves who a user is; authorization determines what they can touch. Don't mix them up: 🧠
+Marijn built DierZorg in Lovable: a shared platform where independent veterinary practices around Apeldoorn manage appointments and patient records. Eleven clinics had signed up before the first security review.
 
-❌ Relying on a simple `is_admin` boolean flag stored in user-editable profiles
-❌ Failing to enforce multi-tenant organization boundaries at the database row level
-❌ Storing sensitive session claims client-side where users can manipulate them in browser storage
-❌ Missing server-side token revocation when user permissions change or staff are offboarded
+Two findings mattered.
 
-✅ Implement strict multi-tenant Row Level Security policies checking organization memberships
-✅ Store role hierarchies and permissions in verified database tables, never in client metadata
-✅ Use custom JWT claims minted securely by server-side Edge Functions
-✅ Build automated permission testing into your CI pipeline to catch privilege leaks before release
+The user profile table held a role field, with a policy letting users update their own row. Add one field to a settings request, and you were an admin.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we architect enterprise multi-tenant authorization systems that guarantee strict data separation. 🔒
+And every data policy checked only that the requester was authenticated and owned the record. Nothing checked which clinic the record belonged to. A vet at one practice could open another practice's patient records by changing a number in the address.
 
-His result: Marijn Kuipers completed the Launch Ready Package in 9 business days for €3,700 (role model, tenancy isolation, session hardening, permission tests). Six weeks later, a 9-practice veterinary group signed on following a spotless security review, and DierZorg runs permission tests on every deploy. 🚀
+The second finding was the commercial one. DierZorg was mid-procurement with a nine-practice group, and their questionnaire asked exactly this.
 
-👉 Verify your Supabase RBAC and session security before adding multi-tenant clients: https://launchstudio.eu/en/blog/sessions-roles-and-admin-flags-in-ai-built-apps
+Nine business days of work followed. Roles moved into a server-managed table, read-only for users, with every privileged operation verified server-side. An organisation condition went into every policy and every query, with the clinic identifier taken from the session, not the request. Sessions are invalidated on password change and on removal from a practice. And a test suite logs in as two users from different clinics and asserts neither can read the other's data.
+
+Six weeks later, after a clean security review, the nine-practice group signed. The permission tests now run on every deploy. Launch Ready Package: €3,700.
+
+"Any of my users could have promoted themselves to admin from the settings page. It had been live for four months and the only reason nothing happened is that nobody tried." - Marijn Kuipers
+
+Can your users edit their own role through a settings request?
+
+https://launchstudio.eu/en/blog/sessions-roles-and-admin-flags-in-ai-built-apps
 
 #Supabase #Auth #Security #MultiTenancy #LaunchStudio #Manifera

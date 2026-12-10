@@ -1,19 +1,38 @@
-🚨 Veterinary supplies. Wedding vendors. Poultry compliance. Fishing charters. 10 completely different founders. ONE shared pattern. 🎯
+Nine days before the conference. WijngaardAdvies in numbers.
 
-Two weeks sounds aggressive - until you see it happen 10 times across industries that have nothing in common except the same gap: AI prototype, zero production infrastructure, real deadline. 📊
+1 founder
+Ivo Bakker, a viticulture hobbyist who turned a small vineyard-consulting side business in Wageningen into his full-time work, and built WijngaardAdvies in Lovable: AI that analyses soil sensor data and weather patterns to recommend irrigation and treatments for small Dutch vineyards.
 
-✅ Sam (Ede) - vet supply ordering, live in 9 days
-✅ Loes (Veenendaal) - elderly care meal planning, live in 11 days
-✅ Anouk (Hoorn) - wedding vendor matching, live in 13 days
-✅ Bart (Barneveld) - poultry compliance reporting, live in 14 days
-...and 6 more, every one production-ready in under 2 weeks.
+1 immovable deadline
+The annual Dutch Wine Growers conference, where he had a demo slot in front of exactly his target customers: independent vineyard owners.
 
-📊 The real driver of timeline? Not industry, not the AI tool used (Lovable/Bolt/v0/Cursor showed ZERO correlation) - it's data sensitivity + business logic. Healthcare-adjacent data alone added 2-3 days across the board.
+6 weeks
+Out when he got the slot. He spent them on marketing preparation, and realised the technical gap late.
 
-Bonus: Ivo had just 9 DAYS before a make-or-break wine conference demo. LaunchStudio scoped ruthlessly - only what the demo needed - and shipped 5 days ahead. He signed 14 vineyard owners live, on the spot. 🍷
+The gaps
+- No real user accounts: every vineyard's data mixed in one shared view.
+- No way to charge for the planned seasonal subscription.
+- No public hosting: it ran only from his laptop.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers and 160+ delivered projects, the process is industry-agnostic - it's the infrastructure layer that's consistent, not your business domain. 🛡️🚀
+9 days
+Before the conference when Ivo called LaunchStudio.
 
-👉 Read all 10 (plus Ivo's full story): https://launchstudio.eu/en/blog/case-study-compilation-10-ai-founders-launched-2-weeks
+The priorities
+LaunchStudio prioritised ruthlessly against the deadline: per-vineyard data isolation, secure hosting on a real domain, and a simplified Mollie payment flow for the seasonal subscription. Lower-priority polish was deliberately deferred until after the conference.
+
+€2,900 and 5 business days
+Launch & Grow Package with conference-deadline priority.
+
+4 days
+Before the conference, WijngaardAdvies went live, giving Ivo time to test it himself before the demo.
+
+14 vineyard owners
+Signed to paid seasonal subscriptions at the conference, each creating an account and seeing their own data live during his demo.
+
+"Nine days felt impossible when I called. LaunchStudio didn't try to do everything - they asked me exactly what the conference demo actually needed to prove, and built precisely that, in time, with room to spare for me to test it myself first." - Ivo Bakker, WijngaardAdvies
+
+What does your next demo actually need to prove?
+
+https://launchstudio.eu/en/blog/case-study-compilation-10-ai-founders-launched-2-weeks
 
 #CaseStudy #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupLaunch

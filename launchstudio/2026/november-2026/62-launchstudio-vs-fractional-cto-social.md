@@ -1,19 +1,33 @@
-💼 Tobias built FleetLog, a logistics scheduling SaaS, with **Bolt** - and hired a fractional CTO hoping it would answer one question: is this safe to scale?
+A letter to the founder whose fractional CTO is writing roadmaps
 
-If you confuse strategic leadership with hands-on security remediation, you'll burn months and thousands of euros before anyone actually touches the RLS gap sitting in your schema.
+Dear founder,
 
-❌ €6,000 and six weeks into a fractional CTO retainer, security remediation was still explicitly out of scope
-❌ Row Level Security disabled and a Stripe webhook with no signature verification, unchanged since day one
-❌ A hardcoded Google Maps API key sitting in the client bundle
+Strategy is valuable. But a roadmap doesn't switch on Row Level Security.
 
-✅ RLS policies enabled and scoped to `auth.uid()` across every fleet and customer table
-✅ Stripe webhook rebuilt with signature verification and idempotency handling
-✅ API keys moved server-side - all without touching the dashboard customers already relied on
+Tobias Lindqvist built FleetLog, a logistics scheduling SaaS, with Bolt. After his first six paying customers, he brought on a fractional CTO two days a week, hoping to learn whether FleetLog was safe to scale.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Six weeks and roughly €6,000 later:
+- he had a solid technical roadmap and a hiring plan for a future engineering team, genuinely useful work,
+- but hands-on security remediation had been explicitly scoped out of the engagement,
+- so FleetLog's Supabase tables still had RLS disabled,
+- and its Stripe webhook still had no signature verification, exactly as on day one.
 
-FleetLog passed a due-diligence security review from its largest prospective customer's IT team two weeks later, freeing the fractional CTO to focus on hiring and roadmap instead of an open-ended security cleanup. (€1,900 (Launch & Grow Package) - production-ready and deployed in 9 business days.) 🚀
+What LaunchStudio did to close that gap:
+- reviewed the existing Bolt-built codebase,
+- enabled RLS policies scoped to auth.uid() across every fleet and customer table,
+- rebuilt the Stripe webhook with signature verification and idempotency handling,
+- moved a hardcoded Google Maps API key into a server-side environment variable,
+- all without changing the dispatcher dashboard customers relied on every day.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-vs-fractional-cto
+€1,900 with the Launch & Grow Package, production-ready in 9 business days.
+
+Two weeks later, FleetLog passed a due-diligence security review by its largest prospect's IT team. Tobias kept the fractional CTO for what the role suits best: planning the next hire and the product roadmap.
+
+Plans from one, fixes from another,
+The LaunchStudio team
+
+P.S. Is anyone actually being paid to fix your security, or only to advise on it?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-fractional-cto
 
 #LaunchStudio #Manifera #AISaaS #FractionalCTO #TechFounders

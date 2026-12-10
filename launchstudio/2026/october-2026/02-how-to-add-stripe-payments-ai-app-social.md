@@ -1,19 +1,25 @@
-🔥 Daan built a prototype using **Bolt** - daan ran a small event planning business in utrecht and saw an opportunity to digitize his ticket sales, but discovered critical architectural and security bottlenecks before going live. 🧠
+Myths about adding Stripe with an AI coding tool, and what happened to Daan.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Daan ran a small event planning business in Utrecht. In four evenings with Bolt he generated a complete ticketing platform: event pages, seat selection, and a Stripe-powered checkout.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+MYTH: If test payments work, live payments will too.
+FACT: Friends "bought" tickets with Stripe's test card, and everything worked. When Daan switched to live mode for his first real event, a 200-person networking meetup, payments failed immediately. Bolt had put the Stripe call in client-side JavaScript, with the test key.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+MYTH: A checkout screen is a payment system.
+FACT: There was no webhook endpoint, no server-side session creation, and no way for the app to confirm whether a ticket had actually been paid.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: European cards behave like test cards.
+FACT: Several attendees had European debit cards that required the SCA verification step Bolt's checkout had never been built to trigger.
 
-Daan's application achieved production readiness: Daan's networking meetup sold out - 200 tickets at €25 each, processed flawlessly through live Stripe. He has since hosted four more events using the same platform. I spent four nights building the frontend. LaunchStudio spent six days building the engine that actually processes money. I couldn't have done that part myself. (€2,200 (Launch & Grow package) + €49/month managed hosting - completed in 6 business days.). 🚀
+MYTH: Fixing payments means rebuilding the app.
+FACT: LaunchStudio kept Daan's Bolt frontend and built the payment backend behind it: server-side checkout sessions with SCA-compliant Payment Element rendering, a webhook with signature verification, idempotent event processing so a retried webhook could never double-charge or double-issue a ticket, automatic email confirmations, and an admin dashboard showing ticket sales in real time. €2,200 with the Launch & Grow package plus €49 a month managed hosting, in 6 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/how-to-add-stripe-payments-ai-app
+The meetup sold out: 200 tickets at €25 each, all through live Stripe. Daan has since run four more events on the platform.
+
+"I spent four nights building the frontend. LaunchStudio spent six days building the engine that actually processes money. I couldn't have done that part myself." - Daan
+
+Has your checkout ever processed a real card from a real customer?
+
+https://launchstudio.eu/en/blog/how-to-add-stripe-payments-ai-app
 
 #LaunchStudio #Manifera #AISaaS #AddingStripePayments #TechFounders

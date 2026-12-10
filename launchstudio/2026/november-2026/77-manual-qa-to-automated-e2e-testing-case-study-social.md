@@ -1,19 +1,23 @@
-📝 Wouter's 5-person team had a 47-step manual QA checklist for their **Lovable**-built project management tool. Three hours per release, batched to save time - and a bulk-task-assignment bug still slipped through for 4 days. 😩
+Wouter's team before and after automating a 47-step QA checklist.
 
-Manual QA that works fine at low release frequency becomes the bottleneck the moment a team ships more than once a week.
+Wouter led a five-person engineering team building a project management tool for creative agencies, first scaffolded with Lovable. Manual QA had become a real scheduling bottleneck: the team was batching changes into infrequent releases just to spread the cost of each checklist run.
 
-❌ 3 hours of manual click-testing before every release
-❌ A stale checklist testing dead flows nobody used anymore
-❌ Batched, infrequent releases just to amortize QA time
+BEFORE ➜ AFTER
 
-✅ Critical-path audit that cut 47 steps down to 24 that actually mattered
-✅ Incremental automation - one flow automated, one manual step retired, repeat
-✅ Flake-proofed suite wired into CI as a required, trusted check
+A 47-step manual checklist ➜ Flows audited against usage data and automated in priority order
+Three hours of QA per release ➜ Eight minutes
+Manual steps kept "just in case" ➜ Each manual equivalent retired as soon as its flow was automated
+Tests nobody trusted ➜ The finished suite stress-tested for flakiness before it went live
+QA as a separate step ➜ The suite wired into GitHub Actions as a required check
+About two batched releases a week ➜ A daily release cadence within a month
+A bug class that went unnoticed for four days ➜ The same class caught before reaching production
 
-At LaunchStudio, we migrate teams off manual QA without ever leaving them without coverage mid-transition. 🧪
+The team engaged LaunchStudio for an incremental migration to automated testing. €2,900 with the Launch & Grow Package, in 14 business days.
 
-Wouter's team cut QA time from 3 hours to 8 minutes and moved to a daily release cadence within a month. (€2,900 (Launch & Grow Package) - 14 business days.) 🚀
+The point wasn't more tests. It was making releases cheap enough to do every day.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/manual-qa-to-automated-e2e-testing-case-study
+How much of your release schedule is shaped around the cost of manual QA?
+
+https://launchstudio.eu/en/blog/manual-qa-to-automated-e2e-testing-case-study
 
 #LaunchStudio #Manifera #AISaaS #E2ETesting #EngineeringTeams

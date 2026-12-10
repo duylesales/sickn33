@@ -1,19 +1,33 @@
-📊 Priya built an adaptive learning platform using **Lovable** - then got a €45,000, 12-week agency quote to make it launch-ready.
+A letter to the founder holding a €45,000 agency quote
 
-She's one of five AI-native founders who shopped a traditional agency first, got a quote built for a full rebuild, and walked away. The pattern repeats: agencies price discovery phases and retainers for products that don't need to be built from scratch.
+Dear founder,
 
-❌ Multi-week "discovery phases" for products that already exist and already work
-❌ Rigid retainers priced for greenfield builds, not targeted hardening
-❌ Change-order clauses that turn a big quote into an open-ended one
+Some quotes are expensive because of the work. Others are expensive because of the process wrapped around it.
 
-✅ A direct codebase review instead of a lengthy discovery phase
-✅ A fixed quote before any work begins - no change-order surprises
-✅ The existing frontend stays completely untouched, only the backend gets hardened
+Priya Nair, an EdTech founder from India, built an adaptive-learning platform prototype with Lovable: practice-question difficulty that adjusts in real time to each student's performance. She had already tested and refined the interface with real students and teachers.
 
-At LaunchStudio, we've been closing exactly this agency-fit gap since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Before contacting LaunchStudio, she got a quote from a traditional Amsterdam agency:
+- 12 weeks and €45,000,
+- a lengthy discovery phase upfront,
+- change-order fees built into the contract for anything discovered after that phase closed.
 
-Priya's platform launched production-ready with her original Lovable UI unchanged - at roughly 6% of the agency's quoted cost. (€2,900 Launch & Grow package - 12 business days.) 🚀
+For a solo founder trying to land paying school partnerships before the next academic term, neither the cost nor the timeline worked.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/five-founders-chose-launchstudio-case-study
+What LaunchStudio did instead, under the Launch & Grow package:
+- reviewed her codebase directly instead of running a multi-week discovery process,
+- implemented Row Level Security policies scoped to student and teacher roles,
+- wired a secure Stripe billing flow for school-licence payments,
+- hardened the deployment configuration,
+- kept her Lovable frontend entirely intact.
+A fixed quote before any work began, and no change-order clause hanging over the engagement. €2,900, deployed in 12 business days, versus the agency's quoted 12 weeks.
+
+The platform launched production-ready and secure, with the same interface her students and teachers had already tested, at roughly 6% of the agency's quoted cost.
+
+Pay for the work you need,
+The LaunchStudio team
+
+P.S. How much of the quote on your desk is discovery for a product you've already validated?
+
+https://launchstudio.eu/en/blog/five-founders-chose-launchstudio-case-study
 
 #LaunchStudio #Manifera #AISaaS #FixedPriceDev #StartupFounders

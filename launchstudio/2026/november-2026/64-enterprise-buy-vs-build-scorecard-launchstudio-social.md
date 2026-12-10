@@ -1,19 +1,31 @@
-📊 Miriam built DocketFlow, a legal document automation SaaS, with **Lovable** - and spent six weeks and €8,000 recruiting a security engineer before running the numbers on buy vs build.
+CASE FILE: The hire that never closed
 
-If you default to "hire someone full-time, it'll pay for itself" without running the scorecard, you'll burn months of runway before a single security gap gets fixed.
+SUBJECT: Miriam Kowalczyk, founder of DocketFlow, a legal document automation SaaS built with Lovable.
 
-❌ Two rounds of interviews, zero qualified offers, €8,000 in recruiting fees already spent
-❌ A pilot deadline five weeks out with no engineer in place to even start the work
-❌ RLS enabled on client-facing tables but missing entirely on a guessable-URL admin panel
+SITUATION: Six weeks into recruiting a senior backend engineer to harden the platform before a major law firm's enterprise pilot.
 
-✅ Existing Lovable codebase reviewed and gaps identified within two days
-✅ RLS closed, a hardcoded service-role key removed, audit logging added for document access
-✅ A fixed, bounded engagement instead of an open-ended hiring search
+THE NUMBERS SHE RAN:
+- Two rounds of interviews, no qualified offer.
+- €8,000 already spent on the recruiting fee.
+- Five weeks to the pilot decision, with nobody in place to start the security work.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+DECISION: Pause the search and bring in LaunchStudio.
 
-DocketFlow's security gaps were fully remediated three weeks before the pilot deadline, and the law firm approved the pilot after reviewing the completed remediation report. (€3,600 (Enterprise Hardening Package) - production-ready and deployed in 11 business days.) 🚀
+FINDINGS (codebase reviewed within two days):
+- RLS enabled on client-facing tables, but missing entirely on an internal admin panel reachable by a guessable URL.
+- A service-role key hardcoded in a client-side config file.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/enterprise-buy-vs-build-scorecard-launchstudio
+REMEDY (fixed engagement, €3,600, Enterprise Hardening Package, 11 business days):
+- Both gaps closed.
+- Audit logging for document access added, the exact control the law firm's procurement team had listed as a requirement.
+
+OUTCOME:
+- Fully remediated three weeks before the pilot deadline.
+- The law firm approved the pilot after reviewing the completed remediation report.
+- Miriam resumed her engineering search without a security deadline hanging over it.
+
+Is your security deadline waiting on a hire you haven't made yet?
+
+https://launchstudio.eu/en/blog/enterprise-buy-vs-build-scorecard-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #BuyVsBuild #TechFounders

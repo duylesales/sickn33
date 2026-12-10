@@ -1,19 +1,29 @@
-🛡️ "Can you walk us through your threat model?" - the question that stops most AI-native founders cold the first time an enterprise security team asks it.
+The questionnaire item no answer could get past (dramatized, real facts)
 
-If your Lovable, Bolt, or Cursor-built platform has never been threat modeled, you don't know what prompt injection, RAG poisoning, or agentic tool-call risks are already sitting inside it.
+LAW FIRM QUESTIONNAIRE: Please provide a documented threat model covering data handling, model input and output boundaries, and third-party API exposure.
+TOBIAS: I'll answer it item by item.
+TOBIAS (later): I can't even describe my trust boundaries.
 
-❌ Applying a generic web-app security checklist and calling it a threat model
-❌ Waiting until a security questionnaire forces the question, under a two-week deadline
-❌ Getting a list of findings with no remediation, leaving the engineering work to you
+Tobias Reinholt had built ClauseCheck, an AI contract-review tool, with Bolt. A mid-sized law firm was ready to pilot it, as long as that one questionnaire item got a real answer.
 
-✅ AI-specific methodology covering prompt injection, RAG poisoning, and agentic boundaries
-✅ A structured, reusable document you can hand to every future security review
-✅ Remediation of the highest-priority findings built into the same engagement
+He brought in LaunchStudio's Enterprise Hardening package for a fixed-scope threat-modeling engagement.
 
-At **LaunchStudio**, we've threat-modeled and hardened AI-native platforms built on Lovable, Bolt, and Cursor since 2014 through Manifera, across 160+ delivered projects. 🔍
+LAUNCHSTUDIO: First finding. Uploaded contract text goes straight to the LLM, unsanitised.
+TOBIAS: Meaning?
+LAUNCHSTUDIO: A crafted contract document could carry a prompt injection.
+TOBIAS: And the second?
+LAUNCHSTUDIO: Your OpenAI API key has no rate limiting. That's a runaway-cost risk.
+TOBIAS: Fix both?
+LAUNCHSTUDIO: An input-sanitisation layer in front of the LLM, and the API moved behind a rate-limited server-side proxy. Then a threat model document that describes controls you actually have.
 
-One founder's law firm pilot nearly stalled on an unanswered security questionnaire - until a fixed-scope threat model found and fixed a live prompt-injection path and an unthrottled API key. Result: pilot approved with zero follow-up questions. (€3,200, Enterprise Hardening Package - 9 business days.) 🚀
+€3,200, production-ready in 9 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-threat-modeling-ai-platform
+Tobias submitted the threat model along with the remediated controls. The law firm approved the pilot with no follow-up questions.
+
+The difference was not a better-written answer. It was a system where the answer was already true, so the document only had to describe it.
+
+If a buyer asked you to draw your trust boundaries today, could you?
+
+https://launchstudio.eu/en/blog/choosing-partner-threat-modeling-ai-platform
 
 #LaunchStudio #Manifera #AISaaS #ThreatModeling #AppSec

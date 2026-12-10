@@ -1,16 +1,34 @@
-❌ Building a prototype in Lovable takes 3 hours. Getting it production-ready takes 3 months.
-✅ Unless you let professional engineers bridge the gap.
+From a laptop-bound Lovable app to 12 paying trainers. FitTrack Pro, step by step.
 
-If you are an AI-Native Founder who just generated their first SaaS, here is what your AI missed:
-1️⃣ Row Level Security (RLS) - Your database is wide open.
-2️⃣ Payment Webhooks - Stripe charges go through, but your database never updates.
-3️⃣ Environment Variables - Your API keys are sitting in public client code.
+STEP 1: The build
+Thomas van der Berg, a personal trainer in Rotterdam, spent three weeks prompting Lovable into a client management dashboard: workouts, nutrition plans, client progress. A polished React app with a professional UI, a Supabase connection and basic authentication.
 
-Your AI gave you an interface. It didn't give you infrastructure. 
-Don't throw your design away to an agency that quotes €20,000 to rebuild it from scratch. 
+STEP 2: The first paying client
+That's when it fell apart.
+- Stripe only worked in test mode.
+- Client data wasn't isolated: trainer A could see trainer B's clients by changing the URL.
+- Every time Thomas closed his laptop, the development server stopped and the app went offline.
 
-LaunchStudio (by Manifera) keeps your AI frontend, hardens your backend security, implements payment webhooks, and deploys you to production in just 8 days. From €800.
+STEP 3: The quotes
+Two freelancers each quoted over €8,000 and wanted to rebuild the frontend in another framework. A local Amsterdam agency quoted €35,000.
 
-Stop showing demos. Start onboarding paying users: https://launchstudio.eu/en/blog/ai-coding
+STEP 4: The recommendation
+Thomas found LaunchStudio through a BNI network recommendation.
+
+STEP 5: The work
+LaunchStudio's engineers, working from the Ho Chi Minh City development centre, kept his entire Lovable frontend intact and:
+- implemented Row Level Security in Supabase,
+- configured Stripe webhooks with proper subscription management, plus Mollie as a secondary provider for Dutch clients,
+- deployed the app to Vercel on a custom domain.
+€2,100 with the Launch Ready Package, production-ready in 8 business days.
+
+STEP 6: The launch
+12 paying trainers within the first two weeks. FitTrack Pro now brings in €2,400 a month in recurring revenue.
+
+"I spent three months trying to make my Lovable app work for real users. LaunchStudio did it in eight days. They didn't touch my design - they just made everything actually work." - Thomas van der Berg
+
+What happens to your app when you close your laptop?
+
+https://launchstudio.eu/en/blog/ai-coding
 
 #AICoding #Lovable #Cursor #Founders #SaaS #BuildInPublic #LaunchStudio #Manifera

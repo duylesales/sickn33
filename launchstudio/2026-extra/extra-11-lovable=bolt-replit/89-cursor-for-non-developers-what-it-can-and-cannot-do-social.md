@@ -1,21 +1,34 @@
-🚨 Hanneke Voskuil runs Pensionplanner, boarding-kennel software used by her own kennel and six others around Barneveld and Ede. She moved from Lovable to Cursor to change how availability was displayed. The first eight changes went perfectly. The ninth fixed a permissions error - by deleting the rule that kept kennels apart. 😳
+A letter to the non-developer editing their app in Cursor
 
-For nineteen days every kennel could see every other kennel's bookings, including customer addresses and animals' medical notes. Here's what Cursor can't do for a non-developer: 🧠
+Dear founder,
 
-❌ Tell you that a "fix" removed an access check
-❌ Undo edits without version control
-❌ Protect the live product without a local or staging environment
-❌ Answer "who saw what?" without access logs
+Eight good changes can make you trust the ninth. Set up a safety net first.
 
-✅ Version control, a local environment with anonymised data, and staging
-✅ The access model rewritten per table and per operation, tested from two kennel accounts
-✅ Logging and error tracking, so the next question has an answer
-✅ Assistant rules naming access, authentication and invoicing as off-limits - plus a guide to which changes are safe to make herself
+Hanneke Voskuil built Pensionplanner with Lovable, boarding kennel management for her own kennel and six others around Barneveld and Ede. She moved to Cursor to change how availability was displayed.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we put guardrails around AI coding tools so founders can keep using them safely. 🛡️
+How it went:
+- changes one to eight went well: wording, a date format, an extra intake field,
+- change nine fixed a permissions error, and silently removed the check restricting bookings to the owning kennel,
+- for nineteen days, every kennel could see every other kennel's bookings, including customer names, addresses and some animals' medical notes,
+- change twelve stopped the app starting on a Saturday morning; with no version control, local environment or staging, it was down for four hours while she undid edits from memory.
 
-Her result: six business days and €3,500 later, she still makes her own wording and layout changes - now on a branch with a staging check first. The kennels stayed, but telling them nobody could say who saw what was the hardest part. 🚀
+Six business days of work:
+- version control, with a history started,
+- a local environment with anonymised data, plus staging,
+- the access check restored and the access model rewritten per table and per operation, tested from two kennel accounts,
+- logging and error tracking, because the nineteen-day exposure couldn't be assessed without logs, and the six kennels were told exactly that,
+- project rules naming access, authentication and invoicing as files the assistant mustn't modify,
+- a short guide to which changes Hanneke can safely make herself.
 
-👉 Cursor for non-developers - what it can and cannot do: https://launchstudio.eu/en/blog/cursor-for-non-developers-what-it-can-and-cannot-do
+She still makes her own wording and layout changes, now on a branch with a staging check first. The kennels stayed. €3,500.
+
+"Eight changes went perfectly, so I trusted the ninth. It fixed the error by deleting the rule that kept six kennels' customers apart, and I had no way to tell that was what had happened." - Hanneke Voskuil
+
+Branch first, check on staging,
+The LaunchStudio team
+
+P.S. If your AI assistant removed an access check today, how would you find out?
+
+https://launchstudio.eu/en/blog/cursor-for-non-developers-what-it-can-and-cannot-do
 
 #Cursor #NoCode #DataProtection #AICoding #LaunchStudio #Manifera

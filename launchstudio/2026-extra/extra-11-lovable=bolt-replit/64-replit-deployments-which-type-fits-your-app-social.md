@@ -1,21 +1,30 @@
-🚨 Sanne Kuipers' booking tool Bezetting, used by two shared workspaces and a physiotherapy practice in Deventer, sent members the same reminder three times. A few weeks later the reminders stopped completely - for eleven days. Nobody noticed until a member missed a booking and phoned to complain. 😳
+CASE FILE: Reminders that went out three times, then not at all
 
-Both problems had one cause: a scheduled job living inside a web app. Here's how the deployment shape decides what works: 🧠
+SUBJECT: Bezetting, a room-booking and occupancy tool on Replit by Sanne Kuipers, used by two shared workspaces and a physiotherapy practice in Deventer. Members book rooms; a reminder goes out the evening before.
 
-❌ A timer inside the app fires once per running copy - three copies, three emails
-❌ When the app scales to zero, that same timer never fires at all
-❌ Payment webhooks arriving at an endpoint that is asleep
-❌ Treating the preview URL as if it were a deployment
+INCIDENT 1: Some members got the same reminder three times. It looked careless in front of paying customers.
 
-✅ Scheduled work in its own scheduled deployment, with every run logged
-✅ An alert when no run has been recorded by a given hour
-✅ Webhooks on a reliably reachable endpoint, with signature checks and deduplication
-✅ Static pages served as static files - the cheapest correct answer
+INCIDENT 2: A month later, reminders stopped for eleven days. Nobody noticed until a member missed a booking and phoned to complain.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we choose the deployment shape that fits how your app actually behaves. ⚙️
+CAUSE (both): The reminder was a timer inside the web application.
+- When the deployment ran multiple copies during busy periods, every copy fired it: three emails.
+- When traffic was quiet and the app scaled down, the timer never ran: eleven silent days.
 
-Her result: five business days and €2,400 later, reminders run once nightly with monitoring and two stale memberships were reconciled. No duplicates and no missed nights in nine months - and the workspace that complained renewed its contract. 🚀
+INCIDENT 3: Payment provider cancellation notices reached an endpoint that was asleep, so two cancelled memberships kept active access.
 
-👉 Which Replit deployment type fits your app: https://launchstudio.eu/en/blog/replit-deployments-which-type-fits-your-app
+REMEDY (completed in 5 business days, €2,400):
+- Reminders moved to a scheduled deployment running once nightly, every run recorded, with an alert if none is logged by a set hour.
+- The booking app left scaling to zero, which suits its office-hours traffic.
+- The payment webhook moved to a reliably reachable endpoint with signature verification and event deduplication, tested by replaying stored events.
+- Public information pages split out as static files.
+- The two stale memberships reconciled against the provider.
+
+VERDICT: Nine months with no duplicate reminders and no missed nights. The workspace that had complained renewed.
+
+STATEMENT: "The same reminder went out three times, then it stopped for eleven days, and both were the same mistake: I had put a scheduled job inside a website." - Sanne Kuipers
+
+Is any scheduled job of yours running inside your web app?
+
+https://launchstudio.eu/en/blog/replit-deployments-which-type-fits-your-app
 
 #Replit #Deployment #Webhooks #SaaS #LaunchStudio #Manifera

@@ -1,19 +1,37 @@
-🔥 Thomas built a prototype using **Lovable** - thomas, a real estate agent in rotterdam, had a brilliant idea for a property valuation calculator, but discovered critical architectural and security bottlenecks before going live. 🧠
+From a broken domain to live updates in 30 seconds. Thomas's path, step by step.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+STEP 1: The idea
+Thomas, a real estate agent in Rotterdam, wanted a property valuation calculator. With no coding experience, he built the interface with the Lovable AI app builder. It was beautiful, fast, and exactly what he wanted.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+STEP 2: The domain
+He bought snelwaarderen.nl.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+STEP 3: The Saturday
+He spent it trying to connect his Lovable preview to the new domain. Tutorials, DNS changes at his registrar, and eventually broken routing. The site showed a frightening "Not Secure - Connection Refused" error. He was stuck.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STEP 4: Version control
+LaunchStudio exported his Lovable code to a private GitHub repository.
 
-Thomas's application achieved production readiness: Within 48 hours, Thomas's app was live at `https://snelwaarderen.nl`. Furthermore, because we set up a continuous deployment pipeline, Thomas was able to use Lovable a week later to add a new Contact Agent button. As soon as he clicked save in Lovable, the button magically appeared on his live custom domain 30 seconds later. I was pulling my hair out over DNS records. LaunchStudio made my app real in two days, and now I just focus on my business. (€900 (Basic Launch Ready package for frontend deployment) - completed in 2 business days.). 🚀
+STEP 5: Deployment
+The app went onto Vercel, for fast load times across the Netherlands.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/lovable-ai-app-builder-custom-domain
+STEP 6: DNS, fixed properly
+- A and CNAME records pointed correctly.
+- A clean redirect from www to the apex domain.
+- An SSL certificate provisioned automatically.
+- His Lovable UI left completely untouched.
+€900 with the Basic Launch Ready package for frontend deployment, completed in 2 business days.
+
+STEP 7: Live
+Within 48 hours, the app was live at https://snelwaarderen.nl.
+
+STEP 8: The payoff
+Because a continuous deployment pipeline was in place, Thomas used Lovable a week later to add a "Contact Agent" button. He clicked save, and 30 seconds later it appeared on his live domain.
+
+"I was pulling my hair out over DNS records. LaunchStudio made my app real in two days, and now I just focus on my business." - Thomas
+
+When you save a change in your builder, does it reach your real domain?
+
+https://launchstudio.eu/en/blog/lovable-ai-app-builder-custom-domain
 
 #LaunchStudio #Manifera #AISaaS #UsingAIToCodefromSan #TechFounders

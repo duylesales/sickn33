@@ -1,22 +1,31 @@
-🚨 His AI provider gave him 60 days notice before killing the model his entire product depended on. He nearly had to shut down. 😱
+Your AI provider just announced your model's deprecation. Tick what's true:
 
-Every AI model gets deprecated eventually. It's not IF, it's WHEN. Most AI-generated apps aren't built to survive it: 📉
+☐ Your code calls the model from more than one place
+☐ Each call has its own prompt formatting
+☐ Your response parsing depends on that model's quirks
+☐ You have no regression tests on real historical inputs
+☐ Your countdown has already started
 
-❌ One model called directly from a dozen different places in the code
-❌ Prompts and parsing logic tangled around one model's exact quirks
-❌ "Switching models" secretly means rewriting half the app
+How many did you tick? Kees Visser ticked all five.
 
-The fix is a proven engineering pattern - the abstraction layer: 🧠
-✅ Centralize ALL AI calls through one service layer
-✅ Version your prompts alongside your code
-✅ Update routing in ONE place when a model dies, not your whole codebase
+Kees ran an independent insurance brokerage in Amersfoort and built PolisCheck with Cursor: an AI tool that analyses insurance policy documents and flags coverage gaps for small business clients. It served 30 insurance brokers across the Netherlands as a paid add-on, with steady monthly revenue.
 
-⚠️ Even with a perfect abstraction layer, models still shift silently: context windows, instruction-following, output length, latency, refusal behavior. That's why we diff old vs. new model against 20-50 REAL production inputs before every cutover, not eyeball a handful and hope.
+Then the deprecation notice arrived, with a 60-day countdown. Kees discovered his codebase called that model directly from more than a dozen places, each with slightly different prompt formatting and parsing built around that model's quirks. A simple swap wasn't simple at all.
 
-At **LaunchStudio**, backed by Manifera's 160+ delivered projects, we build this in from the start - so a deprecation notice becomes a non-event instead of an emergency. 🛡️
+He contacted LaunchStudio with 45 days left. LaunchStudio:
+✔ built a centralised AI service layer, consolidating the dozen scattered calls into one testable interface,
+✔ standardised the prompt templates,
+✔ migrated PolisCheck to the newer model version,
+✔ ran full regression tests against real historical policy documents to confirm output quality held.
 
-His migration: zero downtime, 5 days ahead of the deadline. 🚀
+€3,200 with the Launch & Grow Package as an architecture refactor, completed in 16 business days.
 
-👉 Read how to architect for model change: https://launchstudio.eu/en/blog/ai-product-survives-model-deprecation
+PolisCheck migrated with zero service interruption, five days before the deadline. And the next model transition, whenever it comes, will take days instead of weeks.
+
+"I genuinely thought I might have to shut down and rebuild from scratch. LaunchStudio restructured the whole thing so it wasn't tied to one model anymore. Next time this happens, and it will, it won't be a crisis." - Kees Visser, PolisCheck
+
+How many files would you need to edit to swap your AI model today?
+
+https://launchstudio.eu/en/blog/ai-product-survives-model-deprecation
 
 #AIArchitecture #LaunchStudio #Manifera #AINativeFounder #SaaS #TechDebt

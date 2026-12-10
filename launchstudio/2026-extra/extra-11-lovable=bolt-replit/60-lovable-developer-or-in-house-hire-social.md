@@ -1,21 +1,23 @@
-🚨 Marloes Timmerman ran Praktijkbeheer in Lovable for 28 healthcare practices across Gelderland. Her investors urged her to immediately hire a full-time senior engineer for €85,000/year plus taxes. She hesitated - discovering that hiring in-house too early would burn 90% of her early runway on fixed overhead before new clinical modules were even validated. 😳
+Myths about when to hire your first developer.
 
-Hiring a full-time senior engineer before achieving scalable retention is a top startup killer. Here's how to pace engineering talent: 🧠
+Marloes Timmerman runs Praktijkbeheer, a practice-management tool built in Lovable and used by twenty-eight small healthcare practices across Gelderland. After her third engagement in eight months, she started recruiting a full-time developer. The invoices now looked like a salary.
 
-❌ Burning early runway on €85k+ fixed annual salaries before achieving repeatable unit economics
-❌ Hiring an engineer who spends months untangling undocumented AI prototype code without clear specs
-❌ Founders becoming full-time IT managers instead of focusing on customer acquisition and distribution
-❌ Relying on low-accountability marketplace freelancers who disappear when production bugs occur
+MYTH: When outside invoices resemble a salary, it's time to hire.
+FACT: Before advertising, Marloes spent an evening listing eight months of technical work, week by week. Three concentrated bursts, about nine weeks in total. Nineteen weeks where the only need was that nothing broke.
 
-✅ Stage 1 (€0–€15k MRR): Partner with fractional specialists like LaunchStudio for high-leverage hardening
-✅ Stage 2 (€15k–€40k MRR): Refactor code, automate CI/CD, and establish comprehensive operational runbooks
-✅ Stage 3 (€40k+ MRR): Hire your first full-time engineer into a pristine, documented, enterprise-ready codebase
-✅ Preserve valuable cash flow to invest aggressively in sales, distribution, and product validation
+MYTH: A full-time hire will always have enough to do.
+FACT: They'd have been idle most of the year, and she'd have invented work to fill it.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we act as your high-leverage fractional CTO and engineering team until hiring in-house makes financial sense. 👥
+MYTH: The only alternative is doing it all yourself.
+FACT: She arranged a managed hosting and monitoring plan for the operational half, a modest retainer with the team that knew the product for small changes, and a fractional technical adviser one day a month, which addressed her real worry: making architectural choices alone. €49/month managed hosting plus a retainer, for fourteen months.
 
-Her result: Marloes Timmerman scaled Praktijkbeheer with LaunchStudio on €49/month managed hosting plus flexible engineering retainers for 14 months. When she finally hired in-house, the new engineer shipped their first feature in week one into a clean, documented codebase - saving over €50,000 in early overhead. 🚀
+MYTH: Waiting to hire makes onboarding harder.
+FACT: Fourteen months later, the volume genuinely changed: two large customers, a required integration, a roadmap she could describe for a year. She hired then, into a product with documented state, working deployment and ownership in her own name. The new engineer shipped their first feature in week one, and the year of retainer cost less than the salary she nearly committed to.
 
-👉 Decide whether your startup needs a fractional partner or a full-time in-house hire: https://launchstudio.eu/en/blog/lovable-developer-or-in-house-hire
+"I was about to hire someone to sit and wait for me to think of things. Writing down what had actually happened week by week took an hour and saved me a year of paying for idleness." - Marloes Timmerman
+
+What did your technical work actually look like, week by week, over the last eight months?
+
+https://launchstudio.eu/en/blog/lovable-developer-or-in-house-hire
 
 #FractionalCTO #TechHiring #StartupRunway #SaaSGrowth #LaunchStudio #Manifera

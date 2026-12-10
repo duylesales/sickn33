@@ -1,24 +1,27 @@
-🚨 His "MVP" looked 100% finished. It had ZERO real infrastructure underneath. Here's why that distinction almost cost him 3 dental clients. 🦷
+Myths about what counts as an MVP, tested on a dental recall tool.
 
-The old MVP rule: strip features to save developer time.
-The new MVP rule: features are free now. Infrastructure is what makes it real. 🧠
+Wouter Jansen, a dental hygienist in Arnhem, used v0 and Cursor to build TandAgenda, a patient-recall and appointment-reminder tool for small dental practices. Three weeks of evenings produced a full practice dashboard, patient records view, appointment calendar and reminder templates.
 
-A beautiful AI-generated interface with no working backend is NOT an MVP. It's a convincing demo: 😱
+MYTH: If it looks finished, it's an MVP.
+FACT: When one clinic tried to adopt it with real patient data and monthly billing, Wouter found data reset on every deployment, no patient-data isolation between practices, and no billing system. In engineering terms, it was a very good static demo.
 
-❌ No real database persistence (data resets on deploy)
-❌ No patient/customer data isolation
-❌ Zero billing system despite looking "done"
+MYTH: Enthusiastic demo feedback means you're ready.
+FACT: His own practice and two neighbouring clinics loved it. Enthusiasm didn't give it a database.
 
-The new MVP checklist: ✅
-✅ Real authentication with isolated user data
-✅ Real payments that actually charge money
-✅ Real hosting on a live domain
-✅ Real security, not just a polished UI
+MYTH: Making it viable means redesigning it.
+FACT: Wouter found LaunchStudio by searching "how to make AI prototype production ready." LaunchStudio kept his entire dashboard and patient-record interface untouched, and added:
+- a proper PostgreSQL database with practice-level data isolation, critical for healthcare data compliance,
+- Mollie monthly subscription billing,
+- secure hosting with automated backups, given the sensitivity of patient information.
+€3,400 with the Launch & Grow Package with a healthcare data compliance add-on, live in 15 business days.
 
-At **LaunchStudio**, we close this exact gap - without touching a single button you designed. Backed by Manifera's 120+ engineers, 11+ years. 🛡️🚀
+MYTH: Users will notice the difference.
+FACT: Three dental practices went live in the first month at €39/month each. His interface required zero changes. Only the invisible layer beneath it was rebuilt.
 
-🧪 5-second gut check: hard-refresh mid-session. Data vanish or get logged out? That's not a bug - that's your "MVP" telling you it has no real database.
+"I thought I had an MVP because it looked done. LaunchStudio showed me the difference between looking done and being viable - and then closed that gap without touching a single button I'd designed." - Wouter Jansen, TandAgenda
 
-👉 Read how AI redefined "viable": https://launchstudio.eu/en/blog/ai-changing-definition-of-mvp
+What happens to your prototype's data on the next deployment?
+
+https://launchstudio.eu/en/blog/ai-changing-definition-of-mvp
 
 #MVP #AINativeFounder #LaunchStudio #Manifera #SaaS #StartupBuilding

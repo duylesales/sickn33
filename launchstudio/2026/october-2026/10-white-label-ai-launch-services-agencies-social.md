@@ -1,19 +1,23 @@
-🔥 Digital Bloom built a prototype using **AI builders** - digital bloom is a mid-sized digital agency in utrecht specializing in ux design and frontend development for e-commerce brands, but discovered critical architectural and security bottlenecks before going live. 🧠
+Three AI prototypes in one month: Digital Bloom before and after a white-label partner.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Digital Bloom is a mid-sized digital agency in Utrecht, specialising in UX design and frontend development for e-commerce brands. In a single month, three clients arrived with AI-generated prototypes, two from Lovable and one from Bolt, all wanting live SaaS products.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+BEFORE ➜ AFTER
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+A technical director realising there was no in-house backend capacity for three projects at once ➜ LaunchStudio under a strict white-label agreement, handling backend hardening for all three in parallel
+€45,000 of combined project value at risk of being turned away ➜ Every project delivered on time and securely deployed
+Clients wanting to launch fast ➜ Digital Bloom running client communication and refining UI designs while engineering happened in the background
+No answer for RLS, subscriptions or pipelines ➜ Supabase RLS, Mollie subscriptions with webhook verification, and Vercel CI/CD pipelines
+Dreading AI code ➜ Its most profitable service line
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+€6,200 combined at the wholesale agency rate, all three projects completed within 3 weeks.
 
-Digital Bloom's application achieved production readiness: All three projects were delivered on time and securely deployed. Digital Bloom retained the clients, expanded their service offerings, and earned a €12,000 net margin across the three projects without utilizing a single hour of their own backend developers' time. We used to dread when clients brought in AI code. Now it's our most profitable service line. LaunchStudio handles the heavy lifting, and we get the credit. (€6,200 combined cost (wholesale agency rate) - all three projects completed within 3 weeks.). 🚀
+Digital Bloom kept its clients, broadened what it offers, and earned a €12,000 net margin across the three projects without using a single hour of its own backend developers' time.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/white-label-ai-launch-services-agencies
+"We used to dread when clients brought in AI code. Now it's our most profitable service line. LaunchStudio handles the heavy lifting, and we get the credit." - Digital Bloom
+
+How many AI prototype projects has your agency turned away this year?
+
+https://launchstudio.eu/en/blog/white-label-ai-launch-services-agencies
 
 #LaunchStudio #Manifera #AISaaS #WhiteLabelAgencyServ #TechFounders

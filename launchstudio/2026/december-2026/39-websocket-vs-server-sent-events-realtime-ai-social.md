@@ -1,24 +1,17 @@
-🚨 Bolt built her feedback tool with WebSocket. She didn't know a simpler option existed. Her hosting bill dropped 40% once she found out. 💸
+Charlotte Peters assumed WebSocket was the only way to stream text. Her hosting bill was paying for that assumption.
 
-Streaming AI text has become the expected UX standard. But AI tools often pick the WRONG real-time technology by default: 🧠
+Charlotte, a language tutor in Capelle aan den IJssel, had built TaalCoach with Bolt: an AI writing-feedback tool that streams grammar and style suggestions as users type their practice essays. Bolt had implemented the streaming with WebSocket. It worked, but it needed a hosting configuration that supported persistent connections, at meaningfully higher cost than simpler serverless options.
 
-WebSocket = persistent, bidirectional, needed for voice AI or live collaboration
-SSE = one-way stream, simpler, cheaper, perfect for "AI generates, browser displays"
+As TaalCoach grew to a few hundred active users, Charlotte noticed hosting costs rising faster than her user growth seemed to justify. A support ticket with her host explained why: the WebSocket connections were consuming disproportionate server resources for what was actually a one-directional flow. The server streamed feedback to the browser. The browser never needed to send anything back mid-stream.
 
-❌ Her app only needed one-way streaming (server → browser)
-❌ Bolt built it with WebSocket anyway - more complex, more expensive
-❌ Server resources consumed disproportionately for a data flow that never needed bidirectional capability
+She asked LaunchStudio to review the architecture. The team confirmed the interaction pattern was purely one-directional streaming, exactly what Server-Sent Events are for. LaunchStudio migrated the feedback streaming from WebSocket to SSE, which also allowed a move to a simpler, cheaper serverless hosting setup. €1,600 for the real-time architecture migration, completed in 6 business days.
 
-The simple decision framework: ✅
-1️⃣ Browser needs to send data continuously? → WebSocket
-2️⃣ Purely "server sends, browser displays"? → SSE
+Hosting costs dropped by roughly 40%. Users noticed nothing: the feedback still appeared just as instantly, because the data flow had never needed WebSocket's two-way capability in the first place.
 
-⚠️ Bonus gotcha: AI-generated WebSocket code frequently skips reconnection logic entirely - works fine in testing, fails silently for real users on flaky connections
+"I didn't even know there was a simpler option - Bolt just built it with WebSocket and I assumed that was the only way to stream text. LaunchStudio explained the difference and my hosting bill dropped by almost half." - Charlotte Peters, TaalCoach
 
-At **LaunchStudio**, backed by Manifera's full-stack experience, we match the right tech to your actual interaction pattern - before scaling makes the wrong choice expensive to unwind. 🛡️
+Does your real-time feature actually need two-way communication?
 
-Her result: -40% hosting cost, zero change to the user experience. 🚀
-
-👉 Read WebSocket vs SSE for AI apps: https://launchstudio.eu/en/blog/websocket-vs-server-sent-events-realtime-ai
+https://launchstudio.eu/en/blog/websocket-vs-server-sent-events-realtime-ai
 
 #RealTimeAI #LaunchStudio #Manifera #AINativeFounder #SaaS #WebDev

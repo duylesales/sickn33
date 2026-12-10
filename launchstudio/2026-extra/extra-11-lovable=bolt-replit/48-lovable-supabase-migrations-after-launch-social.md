@@ -1,21 +1,30 @@
-🚨 Joost Brand ran Ruimteplan in Lovable: a room-booking tool for 11 community centres in Almere with 9,000 bookings. Joost renamed a database column from `space_id` to `venue_id` directly in Supabase Studio on a live database. The instant update broke the frontend queries immediately, crashing booking screens for 4 hours while users tried to check into evening events. 😳
+Changing your schema on a live app? Tick what you'd do:
 
-Modifying database schemas directly in production is Russian roulette with live customer data. Here's how to manage zero-downtime migrations: 🧠
+☐ Rename the column in the database dashboard
+☐ Deploy the matching code straight afterwards
+☐ Do it on a weekday afternoon
+☐ Skip staging, because it's a small change
+☐ Assume a failed deploy can just be retried
 
-❌ Renaming or dropping columns directly in live production databases without backwards compatibility
-❌ Applying schema updates through point-and-click studio dashboards without version-controlled migration files
-❌ Running locking schema alterations that block live read and write queries during peak traffic
-❌ Having no dry-run testing pipeline to verify migrations against anonymized production datasets
+How many did you tick? Joost Brand did all five.
 
-✅ Capture all database changes as version-controlled SQL migration scripts stored in Git
-✅ Use the 'Expand and Contract' pattern: add new columns, dual-write, migrate data, then safely deprecate old fields
-✅ Test migrations automatically against an isolated staging environment before applying to production
-✅ Run database operations with non-blocking constraints (`ADD COLUMN ... DEFAULT NULL`, `CREATE INDEX CONCURRENTLY`)
+Joost runs Ruimteplan, a room-booking tool built in Lovable and used by eleven community centres around Almere, with around 9,000 bookings. He needed to split one contact field into a name and a phone number.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we manage zero-downtime database migrations so your product evolves safely without interrupting live users. 🔄
+What happened:
+✔ On a Tuesday afternoon he renamed the column in Supabase and added two new ones
+✔ The deployment failed on a build error
+✔ For forty minutes, the live app queried a column that no longer existed, and every booking page errored
+✔ Three centres phoned within ten minutes
+✔ Restoring the old column name brought the app back, but bookings created in that window had been partially written
 
-His result: Joost Brand implemented a professional schema migration pipeline in 6 business days for €2,450 (schema captured as migrations, staging with anonymized data, expand-and-contract field split, backup restore test). The field split completed with zero downtime, and four subsequent schema changes have rolled out completely unnoticed by users. 🚀
+Six business days rebuilt the process: the existing schema captured as migration files, a staging environment with an anonymised copy of production, and the split redone with expand and contract. New columns added, code writing to both, a batched backfill of 9,000 rows verified by count and sample, reads switched, the old column kept two weeks before removal. Backups tested, with a restore timed at 22 minutes, plus a one-line deployment log. €2,450.
 
-👉 Learn how to execute zero-downtime Supabase migrations after launch: https://launchstudio.eu/en/blog/lovable-supabase-migrations-after-launch
+The split then completed with no downtime. The four schema changes since each took two deployments and went unnoticed by the centres.
+
+"I renamed a column. It felt like editing a spreadsheet. It took the booking system down for three community centres in the middle of the afternoon." - Joost Brand
+
+Is your next schema change one step, or two?
+
+https://launchstudio.eu/en/blog/lovable-supabase-migrations-after-launch
 
 #Supabase #DatabaseMigrations #PostgreSQL #DevOps #LaunchStudio #Manifera

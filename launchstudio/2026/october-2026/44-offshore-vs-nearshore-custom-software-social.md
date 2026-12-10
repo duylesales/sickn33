@@ -1,19 +1,34 @@
-🔥 Jan built a prototype using **AI builders** - jan, a technical founder in rotterdam, built an ai recruitment tool that scanned linkedin profiles and matched them to corporate job descriptions, but discovered critical architectural and security bottlenecks before going live. 🧠
+CASE FILE: The €8,000 offshore rebuild that failed a bank audit
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+SUBJECT: Jan, a technical founder in Rotterdam. Built an AI recruitment tool that matches LinkedIn profiles to corporate job descriptions, and landed a pilot with a major Dutch bank.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+REQUIREMENT: To pass the bank's security audit, the whole backend needed rebuilding.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+QUOTES:
+- A local Dutch agency: €60,000.
+- A nearshore agency in Poland: €35,000.
+- A freelance team in India on Upwork: €8,000.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+DECISION: The offshore freelancers, to save money.
 
-Jan's application achieved production readiness: Jan received a secure, European-compliant backend for a fraction of the Nearshore cost. Because his contract was with our Dutch entity, the bank was satisfied with the legal accountability. The hybrid model saved my startup. I got the pricing of an offshore team, but with the security and communication of a local Dutch agency. (€12,000 (Hybrid Enterprise Backend Rebuild) - completed in 20 business days.). 🚀
+FAILURE:
+- Bug fixes took 48 hours because of the time zone gap.
+- The freelancers didn't understand European GDPR law.
+- The bank's applicant data sat in an unencrypted, US-based database with no Standard Contractual Clauses in place.
+- The bank audited the new backend, failed it immediately, and threatened to cancel the pilot.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/offshore-vs-nearshore-custom-software
+REMEDY: LaunchStudio's hybrid model.
+- Jan worked directly with a Dutch project manager in his own time zone, who quickly drafted an architecture meeting the bank's strict encryption requirements.
+- A vetted offshore engineering team in Southeast Asia built the code overnight.
+- The Amsterdam-based PM reviewed each day's progress every morning before it reached Jan.
+€12,000 for the hybrid enterprise backend rebuild, completed in 20 business days.
+
+OUTCOME: A secure, European-compliant backend for a fraction of the nearshore quote. Because Jan's contract was with a Dutch entity, the bank was satisfied with the legal accountability.
+
+STATEMENT: "The hybrid model saved my startup. I got the pricing of an offshore team, but with the security and communication of a local Dutch agency." - Jan
+
+Who's legally accountable for your backend if a customer's auditor asks?
+
+https://launchstudio.eu/en/blog/offshore-vs-nearshore-custom-software
 
 #LaunchStudio #Manifera #AISaaS #OffshorevsNearshoreC #TechFounders

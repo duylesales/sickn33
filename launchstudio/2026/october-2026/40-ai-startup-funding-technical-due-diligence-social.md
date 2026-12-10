@@ -1,19 +1,23 @@
-🔥 Alex built a prototype using **AI builders** - alex, a solo developer in frankfurt, built an ai platform that helped cfos forecast runway based on messy excel exports, but discovered critical architectural and security bottlenecks before going live. 🧠
+Myths about technical due diligence for AI-built startups, tested against Alex's seed round.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Alex, a solo developer in Frankfurt, built an AI platform that helps CFOs forecast runway from messy Excel exports. It reached €20,000 MRR in four months. A tier-one German VC offered a €2 million seed round, pending technical due diligence. The audit was 14 days away.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+MYTH: Traction speaks for itself.
+FACT: Alex's backend was Python scripts on a single DigitalOcean droplet with no backups, behind a React frontend generated entirely by v0. No staging environment. No database backups. Sensitive financial data sent straight to the OpenAI API with no anonymisation. If the auditor saw it, the deal was dead.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+MYTH: Two weeks is too short to fix infrastructure.
+FACT: LaunchStudio's enterprise architects worked around the clock with Alex. The backend moved to a secure AWS environment with automated daily backups and a separate staging server. A custom PII-masking middleware stripped company names from financial data before it reached the LLMs. A strict Git branching strategy, a clean dependency SBOM, and a 20-page Technical Architecture Document covering the data flow end to end. €9,500 for emergency infrastructure hardening and documentation, completed in 10 business days.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: Auditors only look for problems.
+FACT: The VC's technical auditor spent three days in the code and explicitly praised the PII-masking middleware and the strict AWS security groups.
 
-Alex's application achieved production readiness: The VC's technical auditor spent three days reviewing the code. The auditor explicitly praised the PII-masking middleware and the strict AWS security groups. Alex passed the audit without a single red flag, the €2 Million hit his bank account, and the VC noted that his infrastructure was unusually mature for a solo founder. LaunchStudio literally saved my funding round. They turned my weekend hackathon project into an investable tech company. (€9,500 (Emergency Infrastructure Hardening & Documentation) - completed in 10 business days.). 🚀
+MYTH: Investors expect a solo founder's infrastructure to be rough.
+FACT: Alex passed without a single red flag. The €2 million arrived, and the VC called his infrastructure "unusually mature for a solo founder."
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-startup-funding-technical-due-diligence
+"LaunchStudio literally saved my funding round. They turned my weekend hackathon project into an investable tech company." - Alex
+
+If due diligence started in 14 days, what would the auditor see first?
+
+https://launchstudio.eu/en/blog/ai-startup-funding-technical-due-diligence
 
 #LaunchStudio #Manifera #AISaaS #PassingTechnicalDueD #TechFounders

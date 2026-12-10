@@ -1,21 +1,23 @@
-🚨 Daan Coppens had a launch date for Voorraadje, a stock-tracking tool for 11 retail stores in Maastricht and Heerlen. With 48 hours to go-live, a pre-flight audit revealed his Stripe webhooks were unverified, email DNS lacked SPF/DKIM, and no backup restore had ever been tested - putting his entire launch at immediate risk. 😳
+Launch on Monday as planned vs launch on Friday, safely. Voorraadje, before and after.
 
-Seven days before go-live is when unseen technical omissions surface. Here is your mandatory pre-flight launch checklist: 🧠
+Daan Coppens had a launch date for Voorraadje, a stock-tracking tool for small independent retailers in Maastricht and Heerlen. Eleven shops had agreed to start on the same Monday. He'd spent the fortnight before on features, then, at a friend's suggestion, ran a five-day pre-launch check the week before.
 
-❌ Launching on a preview platform domain instead of a verified, SSL-secured custom domain
-❌ Payment webhooks unverified, risking missing revenue states and duplicate fulfillment
-❌ Transactional emails failing spam filters because SPF, DKIM, and DMARC were never verified
-❌ Zero automated error tracking, leaving founders oblivious when real users encounter bugs
+BEFORE ➜ AFTER
 
-✅ Complete an end-to-end payment audit verifying webhooks, refund flows, and idempotency
-✅ Audit domain DNS records for email deliverability (SPF/DKIM/DMARC) and SSL coverage
-✅ Rehearse a complete database restore drill in an isolated staging environment
-✅ Instrument Sentry or PostHog to receive instant mobile alerts on unhandled frontend errors
+Monday's finding: four tables with no access rules, so any shop could read every other shop's stock levels, supplier prices and margins, for eleven businesses that in several cases competed ➜ Access rules fixed and verified
+Tuesday's finding: a customer closing the tab after paying never got access ➜ Payment webhook implemented
+Wednesday's finding: password resets landing in spam at two of three mail systems ➜ Email authentication fixed in an afternoon
+No idea how long a restore took ➜ Thursday's rehearsal: 38 minutes, a number he has since quoted twice to customers asking about reliability
+A Monday launch ➜ Postponed by four days
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we execute comprehensive pre-launch audits that guarantee a calm, incident-free go-live. 🚀
+Access control remediation, payment webhook, email authentication and recovery rehearsal: €3,050, completed in 4 business days before launch.
 
-His result: Daan Coppens completed the emergency pre-launch hardening in 4 business days for €3,050 (access control remediation, payment webhook, email authentication, recovery rehearsal). All 11 shops launched smoothly on schedule with zero cross-store data leakage. 🚀
+Eleven shops started on the Friday. One issue surfaced in the first week, a slow report page. No shop ever saw another's data.
 
-👉 Download the definitive 7-day pre-launch checklist for AI-built web applications: https://launchstudio.eu/en/blog/the-week-before-you-go-live-checklist
+"I nearly launched a product that showed eleven competing shops each other's margins. I found it on a Monday afternoon with a test I could have run at any point in the previous three months." - Daan Coppens
+
+What would a five-day check find in your app the week before launch?
+
+https://launchstudio.eu/en/blog/the-week-before-you-go-live-checklist
 
 #GoLive #Checklist #Startups #DevOps #LaunchStudio #Manifera

@@ -1,21 +1,39 @@
-🚨 Ruben Daalder's Offerteklaar - a quoting tool for small construction firms around Alkmaar - had forty paying customers at €29 a month. One month the bills across all providers came to nearly €1,900. The product lost money every time someone used it well. 😳
+Offerteklaar's €1,900 month, in numbers.
 
-The platform plan was modest. The surprise lived in the meters nobody capped: 🧠
+40 customers
+Paying €29 a month for Ruben Daalder's Offerteklaar, a Replit-built quoting tool for small construction and installation firms around Alkmaar.
 
-❌ An AI drafting feature reachable without logging in, used by strangers as a free writing tool
-❌ No rate limit and no input length cap on the model call
-❌ A retry loop that retried five times on errors that would never succeed
-❌ Always-on capacity for traffic that only exists on weekday office hours
+~€1,900
+The month's total across all providers. The product lost money every time someone used it well.
 
-✅ Put paid AI features behind authentication with a per-account allowance
-✅ Move model calls server-side, rotate the exposed key, set a hard cap and an alert at half
-✅ Retry only recoverable errors - twice, with a delay
-✅ Write a cost model: fixed cost, cost per customer, cost per development week
+1 open page
+The AI quotation drafter was reachable without logging in, and strangers used it as a free writing tool. No rate limit, no input length cap.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make variable costs predictable before you set your price. 💶
+5 retries
+On any error, including ones that would never succeed, from a loop an agent session had added.
 
-His result: four business days and €2,600 later, the following month came to €310 with forty-three customers. Per-customer cost dropped so far that Ruben raised his plan limits instead of his price. 🚀
+1 key in the frontend
+Anyone could read it and call the provider directly.
 
-👉 What actually scales on Replit - and what surprises you: https://launchstudio.eu/en/blog/replit-costs-at-real-usage-what-scales-and-what-surprises
+Always-on capacity
+Reserved for an app used almost entirely between eight and six on weekdays.
+
+Full-size photos
+Uploaded with each quotation, served uncompressed on every page view.
+
+6 fixes
+Drafting behind authentication with a monthly allowance and input cap. The model call moved server-side, key rotated, hard spending cap with alerts at half. Retries limited to recoverable errors, twice, with a delay. Deployment scaling to zero, with the reminder job separated. Images resized on upload. A written cost model: fixed cost, cost per customer, cost per development week.
+
+€310
+The following month, with 43 customers.
+
+4 business days, €2,600
+Ruben raised his plan limits rather than his price.
+
+"I was paying about fifty euros a month for strangers to write quotations with my key, and charging my actual customers twenty-nine." - Ruben Daalder
+
+Can someone who isn't a customer use your AI feature right now?
+
+https://launchstudio.eu/en/blog/replit-costs-at-real-usage-what-scales-and-what-surprises
 
 #Replit #CloudCosts #AIFeatures #SaaSPricing #LaunchStudio #Manifera

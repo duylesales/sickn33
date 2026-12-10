@@ -1,19 +1,30 @@
-🚨 Daniel woke up to "Suspended" instead of revenue - daniel achterberg, founder of ClauseCheck, a document-automation tool built with **Cursor**, watched Stripe freeze every payout 14 days after launch, right as 180 new subscribers hit checkout. 🧠
+CASE FILE: A Stripe review triggered by a default template
 
-If your checkout has no idempotency handling, a slow connection and a double-click can trigger duplicate charges - and Stripe's risk systems will freeze your whole account before you notice.
+SUBJECT: Farida El-Amin, founder of PantryLoop, a curated subscription-box platform built with Lovable.
 
-❌ No idempotency key on checkout, letting double-clicks create duplicate charges
-❌ Client-side-only payment confirmation with no server-side webhook verification
-❌ A generic support ticket that sat unanswered for 36 hours while signups piled up
+INCIDENT: Three weeks after launch, Stripe flagged her account for review. Not for disputes, but for a business description mismatch.
 
-✅ Rebuilding checkout with per-session idempotency keys and a disabled-state button
-✅ Proactively refunding double-charged customers before disputes escalated
-✅ A structured, evidence-backed appeal documenting the exact fix for Stripe's reviewers
+EVIDENCE:
+- The account was registered under a generic "e-commerce" category, taken from the AI builder's default onboarding template.
+- Her actual charges recurred monthly.
+- The statement descriptor didn't match her registered business name.
+- Stripe's automated systems associate that pattern with potential subscription fraud.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+ROOT CAUSE: Not fraud, and not chargebacks. Configuration that nobody had looked at since an onboarding template filled it in.
 
-Daniel's account came back fast: Stripe lifted the suspension, restored payout access, and confirmed the account would remain under a temporary rolling reserve while it rebuilt a clean processing history. (Recovered and reinstated in 4 business days.) 🚀
+RISK: The flag escalating into a full suspension, and payouts frozen weeks after launch.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/suspended-stripe-account-recovery-case-study
+REMEDY (LaunchStudio, €1,400, Launch Ready Package, resolved and verified in 4 business days):
+- The business category and statement descriptor corrected to reflect PantryLoop's recurring subscription model.
+- Stripe's recommended pre-dispute alerts implemented, catching billing confusion before it becomes a chargeback.
+- The fix documented for Stripe's review team, with specifics on the corrected configuration.
+
+OUTCOME:
+- The account cleared review without ever entering a full payout suspension.
+- Her dispute rate stayed under 0.3% through the next two billing cycles.
+
+Does your Stripe account describe the business you actually run?
+
+https://launchstudio.eu/en/blog/suspended-stripe-account-recovery-case-study
 
 #LaunchStudio #Manifera #AISaaS #Stripe #PaymentInfrastructure

@@ -1,19 +1,26 @@
-🔍 Six months of "close, but not quite what I was looking for" support tickets. Embedding costs growing 3x faster than your user base. Two model swaps that changed nothing.
+A letter to the founder who keeps swapping embedding models
 
-If your AI search results feel "almost right" without a clear diagnosis, the problem probably isn't the model you keep swapping - it's a chunking or retrieval architecture issue nobody on your team has debugged before.
+Dear founder,
 
-❌ Guessing at fixes without ever benchmarking precision and recall against real queries
-❌ Swapping embedding models when the real bottleneck is chunking strategy
-❌ Watching vector search costs outpace user growth with no clear cause
+When search results are "close but not quite," the model is the obvious suspect. It isn't always the guilty one.
 
-✅ A precision-and-recall benchmark against your actual documents and query logs
-✅ A targeted fix - retuned chunking, better-matched model, or a reranking step
-✅ Retrieval quality and cost validated against the same benchmark, not "does it feel better"
+Marisol Cabrera built KnowledgeDock, an internal documentation-search tool, in Cursor, on a RAG pipeline. For six months, users complained that results were close but not quite right. Embedding costs were growing three times faster than her user base. She swapped embedding models twice. Neither swap helped.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+So LaunchStudio ran a fixed-scope benchmark: precision and recall measured against her real documentation and real query logs. The data pointed somewhere else entirely. Her chunking strategy was splitting technical documents mid-procedure, so the retrieved chunks were missing the context that made them useful.
 
-One founder's search felt "off" for 6 months and embedding costs outpaced users 3x - we found the real bottleneck was chunking, not the model, and precision improved 41%. (€2,900, Launch & Grow Package - 8 business days.) 🚀
+The fix:
+- chunk size and overlap retuned to respect the structure of her documents,
+- a lightweight reranking step added.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/model-architecture-embedding-strategy-specialists
+€2,900 with the Launch & Grow Package, production-ready in 8 business days.
+
+Retrieval precision rose 41%. Within a month, "not quite right" support tickets dropped to near zero, and embedding costs came back in line with user growth.
+
+Measure before you swap,
+The LaunchStudio team
+
+P.S. Have you ever measured your retrieval precision on your own documents and real queries, or only on a demo set?
+
+https://launchstudio.eu/en/blog/model-architecture-embedding-strategy-specialists
 
 #LaunchStudio #Manifera #AISaaS #RAGArchitecture #TechFounders

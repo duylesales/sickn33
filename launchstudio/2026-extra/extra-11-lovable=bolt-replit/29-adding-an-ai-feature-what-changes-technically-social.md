@@ -1,21 +1,26 @@
-🚨 Sanne Koopmans built Sollicitatiescan in Lovable: an AI CV-screening tool for 40 employers around Amersfoort. Within two weeks of launch, users bypassed prompt instructions to generate unvetted responses, and someone uploaded a 40-page PDF that consumed €180 in OpenAI tokens in a single call with zero output validation. 😳
+CASE FILE: The CV screener that could be talked into anything
 
-Adding LLM features without prompt hardening and schema validation is an invitation to costly abuse and hallucinations: 🧠
+SUBJECT: Sollicitatiescan, built in Lovable by Sanne Koopmans. Small employers upload applicant CVs and receive a structured summary with a suitability score. Around forty employers in and around Amersfoort.
 
-❌ Sending raw, unvalidated user uploads directly into LLM system prompts without sanitization
-❌ Vulnerability to prompt injection attacks that trick the model into revealing instructions or sensitive data
-❌ Consuming expensive token quotas on multi-megabyte document uploads without preprocessing limits
-❌ Displaying raw AI text responses directly in the UI without strict JSON schema validation
+FINDING 1: The model call ran from the browser with the API key included. Anyone could use her provider account directly, and someone had, accounting for a noticeable share of the previous month's cost.
 
-✅ Sanitize and isolate user inputs into distinct XML-tagged blocks away from system prompts
-✅ Implement strict server-side document chunking, token budgets, and input length limits
-✅ Enforce structured JSON output validation using Zod schemas before persisting AI results
-✅ Log all LLM interactions with automated anomaly detection to spot prompt injection attempts
+FINDING 2 (the serious one): CV text went straight into the prompt. A test CV with a line telling the model to report the candidate as exceptionally qualified got exactly that: a high score and confident reasoning. Employers were shortlisting on output any applicant could influence with one sentence in their own document.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden AI features with input sanitization and schema contracts that ensure secure, reliable outputs. 🤖
+REMEDY (completed in 6 business days, €2,900):
+- The model call moved into a server-side function with authentication, per-account rate limits and input truncation.
+- A hard spending cap and usage alerting at the provider.
+- CV content separated from instructions in the request structure.
+- Output validated against a strict schema, the score constrained to a range, and extracted evidence required to quote source text.
+- A visible caution that output is a summary to check, not an assessment.
+- A data processing agreement, and the provider added to the sub-processor list.
+- Logging reduced to metadata, with content kept only on failures for seven days.
 
-Her result: Sanne Koopmans completed the AI security hardening in 6 business days for €2,900 (server-side endpoints, token limits/caps, injection hardening, Zod validation, privacy docs). AI provider costs fell to a fifth (20%) of the peak month, and injection tests now fail safely without data leakage. 🚀
+VERDICT: Provider costs fell to roughly a fifth of the peak month, the injection test now fails safely, and two employers who asked where CV data was processed got a documented answer.
 
-👉 Protect your AI features from prompt injection and runaway token consumption: https://launchstudio.eu/en/blog/adding-an-ai-feature-what-changes-technically
+STATEMENT: "An applicant could write one sentence in white text at the bottom of their CV and my product would recommend them. I had built a screening tool that screened for whoever knew that trick." - Sanne Koopmans
+
+What could one sentence inside an uploaded document make your AI feature say?
+
+https://launchstudio.eu/en/blog/adding-an-ai-feature-what-changes-technically
 
 #ArtificialIntelligence #PromptEngineering #Cybersecurity #LLMOps #LaunchStudio #Manifera

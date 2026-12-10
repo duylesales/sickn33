@@ -1,19 +1,23 @@
-📄 Ingrid runs a B2B workflow automation platform built with **Cursor** - her GDPR review passed cleanly a year ago, but two new integrations and a new AI feature since then were never assessed against it.
+A B2B workflow platform's GDPR renewal, before and after starting with a change inventory.
 
-A compliance renewal isn't "the same audit, one year later." Your product isn't the same product - and a partner who just re-runs last year's checklist misses exactly what changed.
+Ingrid Solberg, a Norwegian founder, used Cursor to build a workflow-automation platform for mid-sized B2B service companies. Her first GDPR compliance review, done a year earlier with a generalist consultant, passed cleanly. But in the twelve months since, she had added two new third-party integrations and an AI document-summarisation feature, which introduced a new category of data processing nobody had reviewed.
 
-❌ Data Processing Agreements that don't reflect new sub-processors or integrations
-❌ A GDPR data map quietly out of date the moment a new feature adds a new data type
-❌ SOC 2 Type I renewed as if the bar hasn't shifted toward Type II's continuous-evidence standard
+Ahead of her 2027 renewal, she brought in LaunchStudio, specifically because the team started with a change inventory instead of re-running last year's checklist.
 
-✅ A change inventory - what's actually different in the product - before re-verifying controls
-✅ Updated DPAs, sub-processor lists, and retention documentation matching the real system
-✅ Continuous monitoring and logging in place well before the next deadline, not retrofitted
+BEFORE ➜ AFTER
 
-At LaunchStudio, we've been running exactly this kind of renewal rigor since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Re-run last year's checklist ➜ Start from what changed in twelve months
+Two new integrations, undocumented ➜ Reflected in her Data Processing Agreement and sub-processor list
+A new AI feature, never assessed ➜ Its data handling assessed against her existing retention policy
+Documentation describing last year's product ➜ Renewal documentation reflecting the product's actual current state
+Gaps waiting for the next enterprise procurement review ➜ Gaps closed during a controlled renewal cycle
 
-Ingrid's renewal closed gaps that would otherwise have surfaced mid-procurement with her next enterprise customer. (€5,800 Enterprise Hardening Package - 14 business days.) 🚀
+€5,800 with the Enterprise Hardening Package, renewal review and documentation completed in 14 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-soc2-gdpr-renewal-2027
+Last year's clean result described last year's product. Every integration and AI feature added since then is new data processing, and a renewal that doesn't start from those changes just confirms what was already true.
+
+What has your product started doing with data since your last compliance review?
+
+https://launchstudio.eu/en/blog/choosing-partner-soc2-gdpr-renewal-2027
 
 #LaunchStudio #Manifera #AISaaS #GDPR #SOC2

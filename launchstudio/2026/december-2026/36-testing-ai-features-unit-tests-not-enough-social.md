@@ -1,21 +1,35 @@
-🚨 He wrote a test that verified his AI's exact output. It failed randomly - even when the feature worked perfectly. Here's why. 🤯
+Testing AI like normal code didn't work. VastgoedTekst in numbers.
 
-Traditional testing assumes: same input = same output. AI breaks that assumption completely. Testing it "like normal code" just doesn't work: 😱
+1 founder with a CS background
+Sven Bakker, a real estate photographer in Naarden, who built VastgoedTekst with Cursor: AI-generated property-listing descriptions from uploaded photos and basic property details, for small real estate agencies.
 
-❌ Exact-output tests fail constantly, not because the AI is broken, but because the approach is wrong
-❌ Frustrated, he gave up testing entirely - relying only on manual spot-checks
-❌ A bug slipped through: property square footage silently omitted in some listings
+Every run
+Produced slightly different phrasing, so his traditional unit tests failed unpredictably even when the feature worked correctly.
 
-What to test instead: ✅
-✅ Structural validity (right fields, valid format, length bounds)
-✅ Edge cases (empty input, weird languages, adversarial input)
-✅ Reference-based scoring against known-good examples
-✅ Cost & latency regression checks
-✅ Periodic human review for tone/nuance
-✅ A "golden dataset" of real inputs/past bugs - prompts versioned like code, tested before every merge
+0 automated tests
+On the AI feature, once he gave up. Only manual spot-checks before each deployment.
 
-At **LaunchStudio**, backed by Manifera's QA discipline across 160+ projects, we build this layered strategy in. His result: caught 2 real bugs before customers ever saw them. 🛡️🚀
+1 bug in production
+A specific combination of property type and photo count made the AI occasionally omit the square footage, a critical field for Dutch property listings. Sven found out when an agency complained.
 
-👉 Read why unit tests aren't enough for AI: https://launchstudio.eu/en/blog/testing-ai-features-unit-tests-not-enough
+1 request
+To LaunchStudio: a testing approach that actually works for AI's non-deterministic nature.
+
+The new suite
+- Reference-based tests checking structural requirements: square footage present, required fields populated, output length within listing-platform limits.
+- A curated set of property type and photo combinations.
+- Edge cases for unusual inputs, like very few photos or missing property details.
+
+€1,850 and 8 business days
+For the AI feature testing framework.
+
+2 real bugs
+Caught in the following two months before they reached any agency, including a variant of the original square-footage bug that resurfaced after an unrelated prompt tweak.
+
+"I tried to test it like normal code and it just didn't work - the tests failed even when everything was fine. LaunchStudio showed me you test AI features completely differently, and now I actually catch real bugs instead of chasing false alarms." - Sven Bakker, VastgoedTekst
+
+Do your AI tests check structure, or exact wording?
+
+https://launchstudio.eu/en/blog/testing-ai-features-unit-tests-not-enough
 
 #AITesting #LaunchStudio #Manifera #AINativeFounder #SaaS #QA

@@ -1,21 +1,29 @@
-🚨 Nadia el Amrani built Taalmaatje in Lovable for 340 language learners in Eindhoven. Someone registered an account in 15 seconds, extracted the request format, and hammered her AI model endpoint 60,000 times over nine days as a free translation proxy - with zero rate limiting or spending caps in place. 😳
+Got an AI endpoint behind a login? Tick what's true:
 
-Public AI endpoints without abuse guards are blank checks written to strangers. Here's how to protect your budget: 🧠
+☐ Creating an account takes seconds
+☐ There's no email verification
+☐ There's no limit on requests per account
+☐ No spending cap is set at the model provider
+☐ No alert fires on unusual usage
 
-❌ Unauthenticated API endpoints directly invoking expensive LLM models without rate caps
-❌ Relying on client-side button disables that scrapers easily bypass with automated curl requests
-❌ No per-user token quotas or monthly consumption ceilings in backend logic
-❌ Missing bot-detection headers and IP-based throttling on public endpoints
+How many did you tick? Nadia el Amrani's app ticked all five.
 
-✅ Implement server-side rate limiting via Redis or Edge Function middleware (e.g. Upstash)
-✅ Require authenticated session tokens and enforce strict per-user daily usage quotas
-✅ Set hard spending limits and instant anomaly alert webhooks in LLM provider dashboards
-✅ Protect sensitive public forms with Cloudflare Turnstile or invisible bot mitigation
+Nadia built Taalmaatje in Lovable, a conversation-practice app for people learning Dutch, using a commercial language model for exercises and corrections. 340 users, mostly around Eindhoven, on a modest subscription. She reasonably assumed a required login was protection.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we install enterprise rate-limiting shields that keep your AI features fast and your bills predictable. 🛡️
+What happened:
+✔ Someone registered and extracted the request format
+✔ They used the endpoint as a free translation service
+✔ Roughly 60,000 calls over nine days, from a handful of scripted accounts
+✔ The model provider's invoice arrived before any alert did
 
-Her result: Nadia el Amrani secured Taalmaatje in 4 business days for €1,750 (rate limiting, verification, bot protection, spending caps, and alerts). AI model costs dropped back to roughly 4% of the peak month and have scaled predictably with subscriber growth. 🚀
+Four business days fixed it: per-account rate limits scaled to subscription tier, email verification before the endpoint becomes available, provider-level bot protection, a hard monthly spending cap at the model provider, progressive delays on repeated signups from one address, and an alert when usage passes twice the daily average.
 
-👉 Protect your AI application from expensive automated abuse and bot scraping: https://launchstudio.eu/en/blog/rate-limiting-and-abuse-protection-for-ai-apps
+Model costs fell to roughly 4% of the peak month and have tracked subscriber numbers since. The alert has fired twice, both for legitimate exam-season spikes, which Nadia calls reassuring rather than annoying. Rate limiting, verification, bot protection, spending caps and alerting: €1,750.
+
+"I thought requiring a login was the limit. It turned out the login took fifteen seconds to get and nothing happened after that." - Nadia el Amrani
+
+How many requests can one fresh account make to your AI endpoint today?
+
+https://launchstudio.eu/en/blog/rate-limiting-and-abuse-protection-for-ai-apps
 
 #Cybersecurity #RateLimiting #AIAppSecurity #CloudCosts #LaunchStudio #Manifera

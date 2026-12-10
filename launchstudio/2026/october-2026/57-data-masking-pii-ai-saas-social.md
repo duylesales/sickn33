@@ -1,19 +1,34 @@
-🔥 Tom (owner of a legal-tech agency in London) built a prototype using **AI builders** - tom runs a digital agency that builds custom software for european law firms, but discovered critical architectural and security bottlenecks before going live. 🧠
+A letter to the agency whose client can't send data to OpenAI
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Dear agency founder,
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+When a client's insurer blocks raw data from reaching an LLM, the answer is architecture: let the model see tokens, not secrets.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Tom runs a digital agency building custom software for European law firms. A large corporate law firm in London wanted an "AI Deposition Summarizer": lawyers upload 500-page transcripts, and the AI highlights the key arguments. Tom's team built a beautiful MVP in a week.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What killed it at the final pitch:
+- the transcripts held confidential testimony, financial secrets and the names of minors,
+- the firm's insurance policy legally barred sending that raw data to a third-party cloud provider like OpenAI without safeguards the insurer had approved,
+- the Managing Partner stopped the project, and the agency lacked the backend expertise to fix it.
 
-Tom (owner of a legal-tech agency in London)'s project achieved production readiness: The LLM provider (OpenAI) only ever saw a document filled with blank tokens; the confidential data never left the EU server in readable form. The law firm's insurer approved the architecture after reviewing the audit logs, and the firm signed a €140,000 contract with Tom's agency. LaunchStudio gave us the enterprise security credentials we needed. They built the firewall, and we won the biggest contract in our agency's history. (€22,000 (White-Label Data Masking Pipeline & EU Server Architecture) - completed in 25 business days.). 🚀
+What LaunchStudio built as white-label engineering partner:
+- a localised Python data-masking pipeline on a highly secure EU-based AWS server,
+- a custom-tuned NER model trained on legal document structure, scrubbing every name, address, company name and financial figure,
+- each one replaced by an encrypted token in a per-session mapping table,
+- the scrubbed document sent for summarisation, then decrypted locally with real names reinserted,
+- the entire flow logged for the insurer to review.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/data-masking-pii-ai-saas
+€22,000 for the white-label data-masking pipeline and EU server architecture, completed in 25 business days.
+
+OpenAI only ever saw blank tokens; the confidential data never left the EU server readable. The insurer approved after reviewing the audit logs, and the firm signed a €140,000 contract, the biggest in the agency's history.
+
+"LaunchStudio gave us the enterprise security credentials we needed. They built the firewall, and we won the biggest contract in our agency's history." - Tom
+
+Tokens out, secrets in,
+The LaunchStudio team
+
+P.S. What would your client's insurer say about your current data flow?
+
+https://launchstudio.eu/en/blog/data-masking-pii-ai-saas
 
 #LaunchStudio #Manifera #AISaaS #WhyYourAgencyNeedsPI #TechFounders

@@ -1,19 +1,19 @@
-🔥 David built a prototype using **AI builders** - david built an ai tutor for university students, but discovered critical architectural and security bottlenecks before going live. 🧠
+The night before their exams, 12,000 students were staring at a loading screen.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+David had built an AI tutor for university students: upload your lecture slides, and the AI quizzes you on them. It ran on Next.js hosted on Vercel, with one standard Supabase PostgreSQL instance for both user data and vector embeddings.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+During midterms, it went viral. Daily active users climbed from 500 to 12,000 in three days. On the fourth day, Vercel spun up thousands of serverless functions to handle the traffic, Supabase hit its connection limit, and the database locked up completely.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+David upgraded his database server. It made no difference, because the problem was architectural, not raw compute. Desperate, he called LaunchStudio.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+The database engineers stepped in. They put Supavisor, Supabase's connection pooler, in front of the database to queue the flood of serverless requests safely. Then they analysed his queries and found sequential scans across 5 million vector embeddings. HNSW indexing went onto the vector tables, and a read replica took the heavy search queries off the primary database. €5,500 for emergency database optimisation, pooling and read replica setup, completed in 3 business days.
 
-David's application achieved production readiness: Within 24 hours, the app was back online. Despite handling 15,000 concurrent users the next day, CPU usage stabilized at 30%, and search latency dropped from 4 seconds to 120 milliseconds. LaunchStudio diagnosed a database collapse that I didn't even understand. They scaled my backend just in time to save my startup's reputation. (€5,500 (Emergency Database Optimization, Pooling, & Read Replica Setup) - completed in 3 business days.). 🚀
+Within 24 hours the app was back online. The next day it handled 15,000 concurrent users with CPU steady at 30%, and search latency fell from 4 seconds to 120 milliseconds.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/scaling-postgresql-ai-saas
+"LaunchStudio diagnosed a database collapse that I didn't even understand. They scaled my backend just in time to save my startup's reputation." - David
+
+If your daily users jumped from 500 to 12,000 in three days, what would break first?
+
+https://launchstudio.eu/en/blog/scaling-postgresql-ai-saas
 
 #LaunchStudio #Manifera #AISaaS #BreakingUnderPressur #TechFounders

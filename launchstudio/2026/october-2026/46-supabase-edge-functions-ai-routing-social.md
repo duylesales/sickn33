@@ -1,19 +1,19 @@
-🔥 Jonas built a prototype using **AI builders** - jonas, a developer in berlin, built an ai translation app for local clinics, but discovered critical architectural and security bottlenecks before going live. 🧠
+A medical student found Jonas's API key in the network tab, and used it to translate 40 textbooks over a weekend.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Jonas, a developer in Berlin, had built an AI translation app for local clinics. Doctors paste German medical notes, and the Anthropic API produces patient-friendly summaries in Turkish and Arabic. To move fast, he called Anthropic straight from his React frontend.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+In his first month, a tech-savvy medical student spotted the key in the browser's network tab, copied it, and ran 40 massive textbooks through it. Jonas woke up to a $2,200 API bill.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Then he realised something worse. He was sending patient names directly to Anthropic, a massive HIPAA/GDPR violation. He took the app offline immediately and brought in LaunchStudio.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+The team rebuilt the routing layer on Supabase Edge Functions. Every Anthropic key came out of the frontend and went into the Supabase vault. A new Edge Function intercepts each doctor's request, verifies an active subscription through Stripe, and uses a regex and lightweight named-entity pass to redact patient names and dates of birth before the text reaches Anthropic. When the summary comes back, the real names are put back in. €3,500 for Edge Function routing and PII sanitisation, completed in 8 business days.
 
-Jonas's application achieved production readiness: Jonas re-launched the app one week later. His API keys were completely invisible to the frontend. Because the Edge Function stripped the PII before the text hit the LLM, he passed a strict data-privacy audit from a major Berlin hospital network and secured a €40,000 enterprise contract. LaunchStudio's Edge Function architecture saved my business. Without their middleman logic, I was bankrupt and legally exposed. (€3,500 (Edge Function Routing & PII Sanitization) - completed in 8 business days.). 🚀
+Jonas relaunched one week later, with his API keys invisible to the frontend. Because personal data was stripped before it reached the LLM, he passed a strict data-privacy audit from a major Berlin hospital network and won a €40,000 enterprise contract.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/supabase-edge-functions-ai-routing
+"LaunchStudio's Edge Function architecture saved my business. Without their middleman logic, I was bankrupt and legally exposed." - Jonas
+
+What can someone see in your app's network tab right now?
+
+https://launchstudio.eu/en/blog/supabase-edge-functions-ai-routing
 
 #LaunchStudio #Manifera #AISaaS #HowtoBuildAppWithAIa #TechFounders

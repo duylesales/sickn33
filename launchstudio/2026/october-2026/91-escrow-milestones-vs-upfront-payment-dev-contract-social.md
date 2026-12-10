@@ -1,19 +1,29 @@
-💸 Daniel got a €6,200 upfront-payment demand from a cold-outreach agency - for a rebuild his **Bolt** prototype didn't even need. Before wiring a cent, he asked LaunchStudio to review the contract terms. 🧠
+A €6,200 upfront request from a stranger (dramatized, real facts)
 
-If your dev contract asks for full payment before any verified work, you're absorbing 100% of the delivery risk yourself - with almost no recourse if the vendor underdelivers or disappears.
+DEV SHOP (cold email): We'll rebuild your backend. €6,200, paid upfront.
+DANIEL: I've never worked with you before.
+DEV SHOP: Standard terms.
 
-❌ Full payment wired before a single verifiable deliverable exists
-❌ Vague "progress checkpoints" instead of testable milestones
-❌ No kill clause - you're locked in even if the vendor stops performing
+Daniel, founder of a freight-booking startup, had built his prototype with Bolt. Uneasy about wiring the full amount to an unknown vendor, he asked LaunchStudio for a second opinion on the contract terms alone.
 
-✅ Escrow-style milestones tied to testable deliverables (audit, staging, production)
-✅ A defined review window before each payment tranche releases
-✅ A kill clause so either side can exit cleanly after any milestone
+LAUNCHSTUDIO: We've looked at your Bolt frontend. It doesn't need a rebuild.
+DANIEL: Then what does it need?
+LAUNCHSTUDIO: A scoped Relaunch & Scale engagement, in four milestones you can verify yourself.
+DANIEL: Which are?
+LAUNCHSTUDIO: One, environment audit and kickoff. Two, database and authentication hardening. Three, payment gateway integration in staging. Four, verified production deployment.
+DANIEL: And payment?
+LAUNCHSTUDIO: Released only after each stage passes your own review.
 
-At **LaunchStudio**, we've structured every hardening engagement around fixed-scope, milestone-based contracts since 2014 through Manifera, across 160+ delivered projects. 🛡️
+AT MILESTONE TWO
+DANIEL: This scope doesn't match what I need.
+LAUNCHSTUDIO: Good catch. We'll correct it now, before anything else is built on it.
 
-Daniel avoided a €6,200 upfront commitment to an unverified vendor, paid in four tranches tied to tested deliverables instead, and caught a scoping error at milestone two - before it became a change order on a fully-paid contract. (€3,400, Relaunch & Scale Package - delivered across four milestones in 11 business days.) 🚀
+€3,400 with the Relaunch & Scale Package, delivered across four milestones in 11 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/escrow-milestones-vs-upfront-payment-dev-contract
+Daniel avoided a €6,200 upfront commitment to an unverified vendor and paid in four tranches tied to tested deliverables. The scoping error he caught at milestone two never became a change order on a fully paid contract.
+
+Is your next dev contract paid against deliverables you can check?
+
+https://launchstudio.eu/en/blog/escrow-milestones-vs-upfront-payment-dev-contract
 
 #LaunchStudio #Manifera #AISaaS #DevContracts #StartupFounders

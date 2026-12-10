@@ -1,19 +1,30 @@
-⏳ That model deprecation email with a 90-day countdown? Most founders file it under "later" - and "later" is exactly how a routine model swap becomes a two-week fire drill.
+Got a model deprecation notice in your inbox? Tick what's true:
 
-If your prompts, output parsing, and error handling were quietly tuned to one specific model's behavior, no deprecation is ever "just swap the string."
+☐ The sunset date is on a calendar, but no migration is scheduled
+☐ You'd find out about quality changes from your customers
+☐ You don't know what the replacement model costs per request on your traffic
+☐ Swapping models means editing code in many places
+☐ Your plan is to switch everyone over on the same day
 
-❌ Ignoring the sunset date until 2-3 weeks are left on the clock
-❌ Cutting over 100% of traffic at once with no side-by-side testing
-❌ Rebuilding the same abstraction-free architecture that made this migration painful in the first place
+How many did you tick?
 
-✅ Running the new model against real production data weeks before the deadline
-✅ Re-tuning prompts and validating cost/latency before a single user sees the change
-✅ Building a model-abstraction layer so the NEXT deprecation is a config change, not a crisis
+Fatima Al-Rashid built BriefWise, a legal-research summarisation tool, with Lovable. Her model provider sent a deprecation notice with a 90-day sunset window. She didn't revisit it until 31 days remained. Testing the replacement model then showed two problems:
+✔ Noticeably worse output on complex multi-document summaries
+✔ Cost per request up nearly 40% under the new pricing
 
-At **LaunchStudio**, we've migrated AI SaaS platforms off deprecated models since 2014 through Manifera, across 160+ delivered projects. 🔧
+With three weeks left, she brought in LaunchStudio:
+✔ A side-by-side evaluation of both models on her real production queries
+✔ Prompts re-tuned for the replacement model
+✔ The most pricing-sensitive requests restructured
+✔ A lightweight model-abstraction layer, so the next deprecation is a config change instead of a code change
+✔ A gradual rollout starting at 10% of traffic, with monitoring at every step
 
-One founder opened her deprecation notice with 31 days left, found a 40% cost spike and degraded output - we fixed both and shipped 6 days ahead of sunset. (€3,400, Launch & Grow Package - 13 business days.) 🚀
+€3,400 with the Launch & Grow Package, production-ready in 13 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/model-deprecation-migration-now-vs-later
+The migration finished six days before the sunset deadline. Output quality was back to its original baseline, and the cost increase was held under 12%.
+
+When your current model is retired, will switching be a config change or a crisis?
+
+https://launchstudio.eu/en/blog/model-deprecation-migration-now-vs-later
 
 #LaunchStudio #Manifera #AISaaS #LLMMigration #TechnicalDebt

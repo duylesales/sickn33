@@ -1,21 +1,42 @@
-🚨 Pim Haverkamp built Urenboek in Lovable for freelance consultants around Zoetermeer. Users logged billable hours and emailed invoices directly to corporate clients. But over a third of customer invoices landed in spam or bounced without notification because Urenboek sent emails without verified SPF, DKIM, or DMARC DNS records. 😳
+Urenboek's invisible invoices, in numbers.
 
-If your domain lacks authenticated email records, Gmail and Outlook will silently discard your transactional messages. Here's how to ensure 99% deliverability: 🧠
+1 invoicing tool
+Pim Haverkamp built Urenboek in Lovable for freelance consultants around Zoetermeer. Users log hours; the app generates and emails invoices to their clients.
 
-❌ Sending invoices and password resets from unauthenticated shared platform email addresses
-❌ Missing SPF, DKIM, and DMARC DNS records causing immediate quarantine by corporate mail filters
-❌ No automated webhook processing for bounces, spam complaints, or undelivered messages
-❌ Failing to separate transactional notification sending from bulk promotional email domains
+4 months
+Apparently working fine.
 
-✅ Provision a dedicated transactional email provider (Postmark or Resend) on a sub-domain
-✅ Configure and cryptographically verify SPF, DKIM (2048-bit), and strict DMARC policies
-✅ Implement real-time delivery and bounce webhook handlers updating user dashboards
-✅ Audit email HTML templates for spam-trigger keywords and broken image links
+3 invoices
+A user's client had never received them. All marked as sent.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we configure enterprise email infrastructure so your invoices and alerts always reach the primary inbox. ✉️
+0 authentication records
+The app sent straight from its hosting infrastructure, with no SPF, DKIM or DMARC on the domain and no bounce handling.
 
-His result: Pim Haverkamp completed the transactional email overhaul in 4 business days for €1,450 (provider setup, authentication records, template rebuild, bounce handling). Measured invoice delivery to corporate inboxes jumped from ~66% to over 98%, and Urenboek now alerts users instantly if an email address bounces. 🚀
+Every invoice
+Went to a company, and business mail systems, stricter than consumer ones, were quarantining or rejecting a substantial share.
 
-👉 Secure your transactional email deliverability before launching invoices: https://launchstudio.eu/en/blog/transactional-email-that-actually-arrives
+0 complaints earlier
+The failure was invisible on both sides. Senders saw "sent". Recipients saw nothing.
+
+1 dedicated subdomain
+With a transactional provider, SPF, DKIM and DMARC published and verified, DMARC in reporting mode.
+
+4 mail systems
+Delivery verified across them, including two business platforms. Templates rebuilt with plain-text alternatives and a monitored reply-to.
+
+~2/3 ➜ 98%+
+Measured delivery to business recipients, before and after.
+
+1 honest status
+The app now shows users when an invoice bounced, instead of silently claiming success.
+
+4 business days, €1,450
+Provider setup, authentication records, template rebuild, bounce handling and verification.
+
+"My app told everyone their invoices had been sent. It was telling the truth and it was completely useless, because sent and delivered turned out to be different words." - Pim Haverkamp
+
+Does your app know the difference between sent and delivered?
+
+https://launchstudio.eu/en/blog/transactional-email-that-actually-arrives
 
 #Email #Deliverability #DNS #Lovable #LaunchStudio #Manifera

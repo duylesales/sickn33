@@ -1,21 +1,25 @@
-🚨 Sanne Bakker launched Shiftly, a shift-matching tool for hospitality staff in Amsterdam, on her custom domain in a single afternoon. Over the next fortnight, one-third (33%) of new users never completed registration - confirmation emails landed straight in spam without SPF/DKIM, and the payment callback still pointed to the old preview URL, causing users to abandon checkout. 😳
+Myths about putting your app on a custom domain.
 
-Pointing an A-record is only ten percent of going live on a custom domain. Here's what founders forget: 🧠
+Sanne Bakker launched Shiftly, a shift-matching tool for hospitality staff built in Lovable, on her own domain in one afternoon. On a Thursday, she posted the link to two Amsterdam hospitality groups.
 
-❌ Transactional emails sent without verified SPF, DKIM, and DMARC DNS records - dumped into spam folders
-❌ OAuth callbacks and magic links still configured with temporary platform preview addresses
-❌ Apex and www versions competing for traffic without canonical 301 redirects
-❌ SSL certificate working on the root domain but failing silently on API and auth subdomains
+MYTH: If the site loads and the padlock is green, the domain is done.
+FACT: Signups came in. Logins didn't. Over the next fortnight, about a third of new users never completed registration.
 
-✅ Configure verified DNS authentication (SPF, DKIM, DMARC) for reliable transactional email delivery
-✅ Update all Supabase Auth redirect URLs and site URLs to the canonical production domain
-✅ Implement strict apex-to-www canonical redirects and HSTS preloading
-✅ Automate SSL provisioning across all production and staging subdomains
+MYTH: Low completion means a confusing onboarding flow.
+FACT: That's what Sanne assumed. In fact, confirmation emails went through a transactional provider whose authentication records had never been added to the domain, so a large share landed in spam.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we audit your complete domain plumbing so your launch day isn't sabotaged by invisible DNS traps. 🌐
+MYTH: Payment redirects follow you to the new domain automatically.
+FACT: Her payment provider's callback URL still pointed at the original preview address. The few users who did subscribe were redirected to a URL that wasn't her brand, and two abandoned the flow.
 
-Her result: Sanne Bakker completed the domain, email authentication, and callback sweep in 3 business days for €1,150. Completed registrations for Shiftly rose from roughly 66% to over 90% in the following three weeks with zero changes to product code. 🚀
+MYTH: Fixing it means changing the product.
+FACT: Three business days, no product changes: authentication records added and verified, the sending domain configured properly, every callback and email template link repointed, apex-to-www redirects standardised, and a test matrix run across Gmail, Outlook and two mobile clients before calling it done. Domain, email authentication, callback sweep and verification: €1,150.
 
-👉 Make sure your custom domain setup doesn't lose your first customers: https://launchstudio.eu/en/blog/lovable-custom-domain-dns-ssl-pitfalls
+Completed registrations rose from roughly two-thirds to over ninety percent of signups in the following three weeks.
+
+"Nothing was broken. That was the worst part - the app worked perfectly and a third of my users just quietly disappeared into a spam folder." - Sanne Bakker
+
+Do your callback URLs still point at your preview address?
+
+https://launchstudio.eu/en/blog/lovable-custom-domain-dns-ssl-pitfalls
 
 #Lovable #CustomDomain #DNS #EmailDeliverability #LaunchStudio #Manifera

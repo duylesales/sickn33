@@ -1,19 +1,30 @@
-🔓 Priya almost launched her **Bolt**-built invoicing tool without a security audit - "I'll fix things if they come up." A mentor talked her into an audit 3 days before her conference launch. Good thing. 🧠
+Launching at a conference next week? Tick what you're planning:
 
-Skipping a pre-launch security audit doesn't remove the risk - it just moves the cost from a small, planned line item to an unbounded bill paid in front of your first real customers.
+☐ Skip a formal security review
+☐ Fix anything that comes up "on the fly"
+☐ Assume your RLS policies are scoped correctly
+☐ Leave your AI key where the frontend can reach it
+☐ Trust the Stripe webhook without checking its signing
 
-❌ Row Level Security present in the schema but never actually enabled or scoped
-❌ API keys hardcoded in client-side JavaScript, scrapable by any bot within hours
-❌ Payment flows with no server-side webhook confirming a charge actually settled
+How many did you tick? Priya planned to do all five.
 
-✅ Manual RLS review against every table and access pattern, not just a URL scan
-✅ Secrets and keys moved server-side, verified before launch, not after a breach
-✅ Signed payment webhooks and rate-limited auth endpoints, checked pre-launch
+Priya built a freelancer invoicing platform in Bolt and wanted it live before a relevant industry conference. A mentor convinced her to get a pre-launch audit through LaunchStudio first, three days before her planned launch.
 
-At **LaunchStudio**, we've been catching exactly this class of AI-generated vulnerability since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What the audit found:
+✔ Supabase RLS policies scoped incorrectly, so any authenticated freelancer could query other accounts' invoices and client contacts
+✔ The OpenAI key used to auto-generate invoice descriptions, exposed in the client bundle
 
-Priya's audit found her RLS policies let any freelancer query other accounts' invoice data, and her OpenAI key was exposed in the client bundle. Both fixed before launch: Priya launched on schedule at the conference with zero incidents. (€1,200, Launch Ready Package - audit and fixes completed in 3 business days.) 🚀
+What LaunchStudio did before the launch date:
+✔ Fixed both issues
+✔ Added rate limiting to her auth endpoints
+✔ Verified her Stripe webhook signing
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/real-price-skipping-pre-launch-security-audit
+€1,200 with the Launch Ready Package, audit and fixes completed in 3 business days.
+
+Priya launched on schedule at the conference with zero incidents. The exposed key, which any attendee who opened dev tools could have found, was secured before a single user saw the app live.
+
+What could a conference attendee find in your dev tools?
+
+https://launchstudio.eu/en/blog/real-price-skipping-pre-launch-security-audit
 
 #LaunchStudio #Manifera #AISaaS #SecurityAudit #StartupSecurity

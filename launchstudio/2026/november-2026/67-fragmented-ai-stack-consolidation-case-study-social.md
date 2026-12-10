@@ -1,19 +1,22 @@
-🧩 Rashid built LedgerPilot, a bookkeeping automation platform, across FOUR separate tools - **Lovable**, **v0**, **Bolt**, and **Cursor** - and a €1.2M acquisition offer stalled the moment due diligence asked for an architecture diagram that didn't exist.
+LedgerPilot before and after consolidating four AI-built tools.
 
-If your AI-native product grew tool-by-tool without anyone mapping the real architecture, that gap surfaces exactly when the stakes are highest.
+Rashid Nabizada, founder of LedgerPilot, a bookkeeping automation platform for small accounting firms, built it over eighteen months across four AI builders: a Lovable client dashboard, a v0 marketing site, a Bolt internal admin tool, and a Cursor expense-categorisation service, each with its own database or authentication. Then a €1.2M acquisition offer stalled in technical due diligence.
 
-❌ An unauthenticated internal API carrying real financial data, callable by anyone who found the URL
-❌ A shared, unscoped database credential connecting a public marketing site to the customer database
-❌ Three separate user databases with no single source of truth for who a customer actually was
+BEFORE ➜ AFTER
 
-✅ A full architecture audit mapping every data flow and trust boundary across all four tools
-✅ One authoritative data layer, with the admin tool's database migrated and reconciled into it
-✅ Signed service-to-service tokens and consistent Row Level Security - no frontend rebuilds required
+No architecture diagram at all ➜ Every data flow and trust boundary mapped across all four tools
+Separate databases ➜ The original Supabase project as the single source of truth, with the admin tool's database migrated in and reconciled
+An unauthenticated internal API carrying financial data ➜ The expense-categorisation endpoint rebuilt behind signed service-to-service tokens
+A shared, unscoped credential linking the marketing site to the customer database ➜ Consistent Row Level Security across the unified database
+Three independent authentication systems ➜ One unified authentication layer
+Four frontends at risk ➜ All four interfaces left unchanged
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LaunchStudio's Enterprise Hardening package covered the full audit and consolidation. €5,900, consolidated and verified in 17 business days, four days ahead of the term sheet deadline.
 
-LedgerPilot's resubmitted architecture passed the acquirer's independent verification with no further findings, and the €1.2M acquisition closed six weeks later. (€5,900 (Enterprise Hardening Package) - consolidated and verified in 17 business days.) 🚀
+The resubmitted documentation showed one authoritative data layer with fully enforced boundaries between all four applications. It passed the acquirer's independent verification with no further findings, and the €1.2M acquisition closed six weeks later.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/fragmented-ai-stack-consolidation-case-study
+Could you draw your product's architecture for an acquirer today?
+
+https://launchstudio.eu/en/blog/fragmented-ai-stack-consolidation-case-study
 
 #LaunchStudio #Manifera #AISaaS #StackConsolidation #TechFounders

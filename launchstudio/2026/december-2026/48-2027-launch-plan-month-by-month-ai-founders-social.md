@@ -1,19 +1,25 @@
-🚨 She had this idea for OVER A YEAR. A structured 3-month plan is what finally got it live - with paying customers from day one. 📅
+Planning to launch an AI product this year? Tick what's already on your plan:
 
-An idea without a plan stays an idea. Here's the concrete month-by-month path to a live product in 2027: 🧠
+☐ Talk to potential customers before building anything
+☐ Build a narrow prototype focused on the core feature
+☐ Show it to the same people again and refine from their feedback
+☐ Get a concrete production quote once the prototype is validated
+☐ Launch to your warm contacts before any public marketing
 
-📆 MONTH 1: Talk to 10-15 potential customers BEFORE building. Then build the smallest working prototype.
-📆 MONTH 2: Get real feedback (watch behavior, not opinions). Get a concrete production quote.
-📆 MONTH 3: Production engineering (auth, security, payments). Launch to your WARM audience first, not cold traffic.
+How many did you tick? Anke Meijer did all five, one month at a time.
 
-The #1 way founders sabotage this plan: skipping Month 1 validation because building feels more exciting than talking. 😱
+Anke, a former hotel operations manager in Oosterhout, decided at the start of 2027 to finally pursue an idea she'd discussed for over a year: AI room pricing for small independent hotels, based on local events, weather and historical bookings.
 
-💰 Real quarter budget: €1,000-€8,000 total, heavily weighted to Month 3. Months 1-2 cost mostly TIME, not cash - budget 30-40 outreach attempts to land 10-15 real conversations.
+✔ Month 1: She talked to 14 independent hotel owners in her regional network. Pricing optimisation was a genuine, urgent pain for smaller hotels without the revenue-management tools big chains have. In the second half of the month, she built her first PrijsSlim prototype in Bolt, focused narrowly on pricing recommendations.
+✔ Month 2: She showed it to the same 14 owners plus 8 new prospects, and refined how pricing confidence levels were displayed based on their feedback. At month's end, she got a concrete quote from LaunchStudio.
+✔ Month 3: LaunchStudio completed authentication, multi-property data isolation and Mollie billing. €2,950 with the Launch & Grow Package, live in 13 business days. Anke launched first to her 22 warm contacts.
 
-Her result: launched to 22 warm contacts she'd been building relationships with since Month 1 - 9 paying hotel customers in the first 2 weeks. 🎯
+In the first two weeks after launch, 9 hotels became paying customers, people she had been building a relationship with since month one, not cold prospects.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, Month 3 executes in 1-3 weeks once you're ready. 🛡️🚀
+"I'd had this idea for over a year and never structured it into actual steps. Following a real month-by-month plan, with a defined production phase at the end instead of an open-ended 'figure it out,' is what actually got PrijsSlim live with real paying customers." - Anke Meijer, PrijsSlim
 
-👉 Read the full month-by-month launch plan: https://launchstudio.eu/en/blog/2027-launch-plan-month-by-month-ai-founders
+Does your launch plan have a defined production phase, or an open-ended "figure it out"?
+
+https://launchstudio.eu/en/blog/2027-launch-plan-month-by-month-ai-founders
 
 #LaunchPlan #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupStrategy

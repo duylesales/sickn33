@@ -1,19 +1,21 @@
-🚨 Jasper's customer support platform (built in **Lovable**) went down mid-deploy on Vercel when a bundled database migration partially failed - his own recovery attempts made it progressively worse over 3 hours.
+Myths about recovering from a failed deployment, tested against Jasper's outage.
 
-A routine feature deploy shouldn't be able to take down your entire platform. Here's why it did, and how it got fixed in 48 hours.
+Jasper built a customer support automation platform with Lovable and grew it to roughly 1,200 active users across several paying accounts. Then a routine feature deploy on Vercel bundled a database migration that partly failed. The whole platform went down, with the schema left in an inconsistent state.
 
-❌ Redeploying old code while the database schema had already partially changed
-❌ Running manual SQL fixes under panic, diverging the schema further from any known-good state
-❌ No staging environment, no rollback checkpoint - migration and code shipped as one irreversible event
+MYTH: The fastest fix is to keep trying things.
+FACT: Jasper's own recovery attempts made things progressively worse over several hours. He reached LaunchStudio roughly three hours into the outage, and the first step was to halt further changes.
 
-✅ Full state audit before touching production again - no guessing from error messages alone
-✅ Recovery steps tested against an isolated copy, then staged fixes applied and verified
-✅ Migrations restructured with rollback checkpoints so this failure mode can't repeat
+MYTH: You can repair production directly.
+FACT: The team fully audited the actual database state, tested recovery steps against an isolated copy, then applied staged, verified schema fixes.
 
-At **LaunchStudio**, we've been recovering platforms from exactly this failure mode since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: Once it's back up, you're done.
+FACT: Data integrity was confirmed before redeploying, then the deployment pipeline was restructured so migrations can never again run directly and irreversibly against production. €3,400 with the Relaunch & Scale Package, diagnosed, recovered and process-hardened in 48 hours.
 
-Jasper's platform was fully recovered with verified data integrity, and the next deploy of the same feature ran without incident. (€3,400 - Relaunch & Scale Package, recovered and process-hardened in 48 hours.) 🚀
+MYTH: The feature that broke everything is cursed.
+FACT: Jasper's platform was fully recovered, with data integrity verified across every customer account. The same ticket categorisation feature was later deployed again through the new staged migration process, without incident.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/failed-vercel-deployment-recovery-case-study
+Can a deploy of yours run a migration straight against production?
+
+https://launchstudio.eu/en/blog/failed-vercel-deployment-recovery-case-study
 
 #LaunchStudio #Manifera #AISaaS #IncidentResponse #Vercel

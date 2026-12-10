@@ -1,19 +1,31 @@
-🔥 Jun Wei built a prototype using **Cursor** - jun wei, a former teacher based in singapore, identified a gap in how local tutoring centers matched students with specialized tutors, but discovered critical architectural and security bottlenecks before going live. 🧠
+A letter to the founder running a closed beta on Supabase
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Dear founder,
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+Turn on Row Level Security before your beta testers upload real data, and index what they'll search.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Jun Wei, a former teacher in Singapore, saw a gap in how tutoring centres matched students with specialised tutors. With Cursor he built a tutor-matching platform: detailed tutor profiles, student performance tracking and scheduling, all on Supabase. Three tutoring centres joined a closed beta.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What happened:
+- on day two, a tutor could see performance reviews of students at completely different centres,
+- the AI-generated tables had no RLS enabled,
+- as the centres uploaded thousands of historical records, dashboard load time went from 1 second to over 12, because no foreign keys or search fields were indexed.
 
-Jun Wei's application achieved production readiness: The beta concluded successfully without any further data leaks or performance issues. Jun Wei's platform is now actively used by 12 tutoring centers across Singapore, handling over 5,000 student records securely. Cursor helped me build the vision, but I didn't know what I didn't know about database security. LaunchStudio bulletproofed the backend just in time. (€1,900 (Launch Ready package) - completed in 6 business days.). 🚀
+What LaunchStudio did:
+- enabled RLS across all 15 tables, with policies so tutors see only their assigned students and centre managers only their own centre,
+- analysed the slow queries and added targeted PostgreSQL indexes, bringing the dashboard back under 1 second,
+- moved the app from direct database connections to Supabase's pooled connection string,
+- moved the sensitive tutor-payment calculation from the frontend into a secure Supabase Edge Function.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-database-setup-supabase-founders
+€1,900 with the Launch Ready package, in 6 business days. The beta finished with no further leaks or performance problems. The platform now serves 12 tutoring centres across Singapore and over 5,000 student records.
+
+"Cursor helped me build the vision, but I didn't know what I didn't know about database security. LaunchStudio bulletproofed the backend just in time." - Jun Wei
+
+Policies first, testers second,
+The LaunchStudio team
+
+P.S. How many of your tables have RLS switched on right now?
+
+https://launchstudio.eu/en/blog/ai-database-setup-supabase-founders
 
 #LaunchStudio #Manifera #AISaaS #SupabaseSecuritySetu #TechFounders

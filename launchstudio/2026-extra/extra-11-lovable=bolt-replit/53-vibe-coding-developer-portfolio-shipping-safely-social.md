@@ -1,21 +1,32 @@
-🚨 Tim Roorda freelanced around Groningen building applications in Lovable and Cursor. His portfolio showcased 11 projects - all gorgeous UI screenshots. But he was consistently losing enterprise contracts to established agencies because corporate clients saw only prototype concepts with zero proof of production security, database pooling, or GDPR compliance. 😳
+Beautiful screenshots, lost deals (dramatized, real facts)
 
-Pretty UI screenshots prove you can prompt. A production portfolio proves you can ship software that survives the real world: 🧠
+PROSPECT: Your portfolio's lovely. Eleven projects.
+TIM: Thank you.
+PROSPECT: We went with someone cheaper.
+TIM: (to himself) Again. My work is better on any visual comparison.
 
-❌ Showcasing shallow screenshot galleries with zero technical explanation of underlying architecture
-❌ Failing to demonstrate how production concerns (security, backups, auth, performance) were engineered
-❌ Leaving client logos unreferenced without verifiable case study outcomes or quantitative metrics
-❌ Positioning as a cheap prompt-operator rather than a high-leverage production software engineer
+Tim Roorda freelances around Groningen, building applications in Lovable and Cursor. His portfolio was all screenshots, all beautiful, and nothing in it addressed risk. Every prospect was choosing between candidates who appeared to offer the same thing, so they chose on price.
 
-✅ Structure portfolio case studies around concrete business challenges, technical risks, and measured outcomes
-✅ Highlight architectural decisions: Row Level Security, transactional integrity, and database pooling
-✅ Include verified client quotes, delivery timelines, and quantitative metrics (speed gains, cost reductions)
-✅ Position yourself as a production hardening partner who takes AI prototypes safely across the finish line
+(One weekend.)
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help developers and agencies build enterprise-grade technical credibility that wins premium client contracts. 💼
+TIM: Eleven projects down to four.
+TIM: Six lines each: what I built, what already existed, what I did about access control and deployment, something that broke, and what the client could do afterwards.
+TIM: Four sentences on my security method.
+TIM: One paragraph: I build with AI tooling, and I do the production work deliberately.
+TIM: And one entry I actually operate, not just deliver.
 
-His result: Tim Roorda spent two weekends rewriting his portfolio around production engineering and launched one small product properly. His conversion from first conversation to paid client engagement roughly doubled over the next quarter, with two enterprise clients citing his security case studies as the exact reason they hired him. 🚀
+(Two weeks launching a small tool of his own properly: domain, monitoring, tested restore.)
 
-👉 Upgrade your developer portfolio to showcase production engineering over AI screenshots: https://launchstudio.eu/en/blog/vibe-coding-developer-portfolio-shipping-safely
+The next quarter.
+
+PROSPECT: We chose you because of the security paragraph.
+
+His conversion from first conversation to engagement roughly doubled, and he moved from competing on prototype price to quoting production work. Two clients told him the security paragraph was the reason.
+
+"I was showing people beautiful screenshots and losing to people with worse screenshots and lower prices. Nobody was buying screenshots. They were buying the absence of a disaster." - Tim Roorda
+
+Does your portfolio show what you did to keep clients safe?
+
+https://launchstudio.eu/en/blog/vibe-coding-developer-portfolio-shipping-safely
 
 #Portfolio #Freelancing #VibeCoding #CareerGrowth #LaunchStudio #Manifera

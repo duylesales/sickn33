@@ -1,19 +1,32 @@
-📋 Priya built an HR compliance tool using **Bolt** - then a logistics company sent her an 18-page vendor security questionnaire with a 3-week deadline standing between her and a signed Q1 deal.
+A letter to the solo founder holding an eighteen-page security questionnaire
 
-A great demo doesn't pass enterprise procurement. A procurement review runs on a completely different track - encryption, data isolation, incident response, backups - evaluated on paper, not in a sales call.
+Dear founder,
 
-❌ Row Level Security existed in the schema but wasn't enforced across every table
-❌ No documented incident response plan, no tested backup recovery process
-❌ No Data Processing Agreement to send a prospective enterprise customer
+An enterprise letter of intent is exciting. The paperwork that follows it is where solo founders lose deals.
 
-✅ RLS enforced and scoped to auth.uid() across all employee report data
-✅ Tested automated backups, audit logging, and a written incident response plan
-✅ A scoped Data Processing Agreement matching her product's real data flows
+Priya Nair, a solo founder, used Bolt to build an anonymous workplace-reporting and HR-compliance tool. A mid-market logistics company signed a letter of intent. Then came an eighteen-page vendor security questionnaire with a three-week deadline. She had no documented answers for:
+- encryption,
+- data isolation,
+- incident response,
+- backups.
 
-At LaunchStudio, we've been closing exactly this procurement gap since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What LaunchStudio's Enterprise Hardening team did:
+- enforced Row Level Security across every table holding employee report data,
+- implemented tested automated backups with documented recovery procedures,
+- added audit logging,
+- helped assemble a written incident response plan and a scoped Data Processing Agreement,
+- left her Bolt-built interface untouched.
+€6,200 with the Enterprise Hardening Package, production-ready and documentation-complete in 12 business days.
 
-Priya resubmitted the questionnaire with 3 days to spare and closed a contract larger than her entire existing customer base. (€6,200 Enterprise Hardening Package - 12 business days.) 🚀
+Priya resubmitted a fully answered questionnaire with three days to spare. She closed the enterprise deal within the Q1 window, at an annual contract value larger than her entire prior customer base combined.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/solo-founder-enterprise-procurement-q1-case-study
+The questionnaire didn't ask her to be a large company. It asked her to show that the controls existed. Once they did, the answers were simple to write.
+
+Make the answers real,
+The LaunchStudio team
+
+P.S. If an eighteen-page security questionnaire arrived tomorrow, which section would you dread most?
+
+https://launchstudio.eu/en/blog/solo-founder-enterprise-procurement-q1-case-study
 
 #LaunchStudio #Manifera #AISaaS #EnterpriseSales #SOC2

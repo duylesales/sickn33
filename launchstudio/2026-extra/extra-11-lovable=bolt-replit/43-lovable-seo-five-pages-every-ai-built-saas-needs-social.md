@@ -1,21 +1,25 @@
-🚨 Femke Roelofs ran Planbaas, a shift-scheduling tool in Lovable for 22 hospitality businesses in Deventer and Zwolle. The app was clean and functional, but the entire website was a single homepage saying 'smarter scheduling for modern teams'. As a result, search engines ignored it, and organic customer inquiries stagnated at just one per month. 😳
+Four pages from her own inbox (dramatized, real facts)
 
-A single landing page cannot capture organic search intent. Every SaaS needs these 5 programmatic pages to win customers: 🧠
+FEMKE: My site works. It's fast, it renders properly. "Smarter scheduling for modern teams."
+FEMKE: So why does every enquiry come from word of mouth?
 
-❌ Building a single-page marketing site that tries to rank for every keyword on one URL
-❌ Missing dedicated competitor alternative and comparison pages capturing high-intent searchers
-❌ No industry-specific landing pages speaking directly to distinct target customer segments
-❌ Leaving pricing, feature documentation, and integration pages unindexed by search engines
+Femke Roelofs runs Planbaas, a shift-scheduling tool built in Lovable and used by twenty-two hospitality and retail businesses around Deventer and Zwolle. One homepage. Almost no search traffic.
 
-✅ Build dedicated competitor comparison pages (e.g. 'Alternative to X') targeting evaluators
-✅ Create industry-focused landing pages (e.g. 'Scheduling for Hospitality in Netherlands')
-✅ Implement static pre-rendering and clean semantic HTML hierarchy for all public routes
-✅ Add structured JSON-LD SoftwareApplication schema markup across all product pages
+CONSULTANT: What do your customers write to you about before they buy?
+FEMKE: (opening her inbox) Building rosters in spreadsheets. Comparing us with two other systems. Hospitality questions. Retail questions. Price.
+CONSULTANT: Then that's four pages, plus pricing.
+FEMKE: An alternatives page that names competitors? And says what they do better?
+CONSULTANT: That's the one people search for.
+FEMKE: (reluctantly) Fine.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we transform single-page AI prototypes into search-engine authority machines that drive steady organic pipeline. 📈
+Over two weeks she wrote them: a problem page about spreadsheet rosters, an honest alternatives page comparing her tool with the two systems prospects mentioned most, use-case pages for hospitality and retail, and a pricing page. Each got its own address, title and description, pre-rendering, a sitemap entry, and organisation and service structured data.
 
-Her result: Femke Roelofs deployed the 5-page SEO architecture in 5 business days for €2,300 (page structure, pre-rendering, metadata, schema, sitemap). Ten weeks later, indexed pages grew from 3 to 11, and organic inquiries jumped from 1 to 9 per month - with the alternatives page generating over half of all leads. 🚀
+After ten weeks, indexed pages rose from three to eleven. Search enquiries went from roughly one a month to nine. The alternatives page alone produced more enquiries than the other four combined, including two customers who arrived searching for a competitor's pricing. Page structure, pre-rendering, metadata, structured data, sitemap and Search Console setup: €2,300, completed in 5 business days, alongside two weeks of her own writing.
 
-👉 Build the 5 essential SEO pages that every AI-generated SaaS needs: https://launchstudio.eu/en/blog/lovable-seo-five-pages-every-ai-built-saas-needs
+"I spent three months making the product better for people who could not find it. Four pages written from my own inbox changed that more than anything I built." - Femke Roelofs
+
+What do your customers ask about before they buy, and is there a page for it?
+
+https://launchstudio.eu/en/blog/lovable-seo-five-pages-every-ai-built-saas-needs
 
 #SEO #SaaSGrowth #Lovable #ContentMarketing #LaunchStudio #Manifera

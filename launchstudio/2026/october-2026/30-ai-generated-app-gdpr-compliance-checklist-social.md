@@ -1,19 +1,28 @@
-🔥 Dr. Visser built a prototype using **Bolt** - dr, but discovered critical architectural and security bottlenecks before going live. 🧠
+Myths about GDPR and AI-built healthcare apps, tested against Dr. Visser's transcription prototype.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Dr. Visser, a physician in The Hague, used Bolt.new to prototype a medical transcription app. Doctors record consultations, OpenAI's Whisper API transcribes them, and the app formats a medical chart. A local Dutch hospital network loved the UI, and its IT director asked for a GDPR and NEN 7510 compliance audit.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+MYTH: A great UI gets you through the door.
+FACT: The app failed the audit immediately, and the hospital rejected the proposal.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+MYTH: Where your database lives doesn't matter.
+FACT: It was hosted in the US, in Virginia.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: Any OpenAI plan is fine for patient data.
+FACT: He was on the standard consumer tier, so patient audio could potentially be used for training.
 
-Dr. Visser's application achieved production readiness: With the new LaunchStudio infrastructure, Dr. Visser reapplied for the hospital audit. He passed with flying colors. He secured a €6,000 MRR contract with the hospital network. I had a great medical idea, but zero knowledge of European data law. LaunchStudio built the compliant backend that turned my prototype into a legal business. (€4,500 (Enterprise Compliance Hardening package) - completed in 15 business days.). 🚀
+MYTH: Deletion and logging can come later.
+FACT: There was no right-to-be-forgotten implementation and no access logging at all, so he couldn't have met a 72-hour breach notification even if he'd wanted to.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-generated-app-gdpr-compliance-checklist
+MYTH: Compliance means starting again.
+FACT: LaunchStudio refactored the backend. The database moved to an encrypted AWS Frankfurt region. API calls were routed through a secure Node.js backend, with OpenAI upgraded to a zero-retention enterprise tier. Row Level Security limited doctors to their own patients' files. A cascading deletion route handled patient data removal, and structured audit logging on every record access meant a future incident could be investigated and reported within the legal window. €4,500 with the Enterprise Compliance Hardening package, completed in 15 business days.
+
+Dr. Visser reapplied, passed with flying colours, and signed a €6,000 MRR contract with the hospital network.
+
+"I had a great medical idea, but zero knowledge of European data law. LaunchStudio built the compliant backend that turned my prototype into a legal business." - Dr. Visser
+
+Could your app report a data breach within 72 hours?
+
+https://launchstudio.eu/en/blog/ai-generated-app-gdpr-compliance-checklist
 
 #LaunchStudio #Manifera #AISaaS #GDPRComplianceCheckl #TechFounders

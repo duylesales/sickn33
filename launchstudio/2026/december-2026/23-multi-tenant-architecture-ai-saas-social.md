@@ -1,22 +1,31 @@
-🚨 One bookkeeper could theoretically see another bookkeeper's client receipts - just by tweaking a URL. Nobody had been affected... yet. 😱
+CASE FILE: Checking isolation before customer two
 
-Every SaaS with more than one customer is "multi-tenant," whether you designed for it or not. AI tools are great at features, TERRIBLE at enforcing consistent isolation across your whole codebase: 🧠
+SUBJECT: Roos Willemsen, accountant with a small bookkeeping practice in Hilversum.
 
-❌ One missing filter on ONE query = a real data leak
-❌ New features added later often skip tenant filtering entirely
-❌ The bug produces zero visible errors - it just silently returns data it shouldn't
+PRODUCT: BoekhoudHub, built with Bolt. Client document collaboration and expense tracking for other small independent bookkeepers.
 
-The 5-point self-audit: ✅
-1️⃣ Does every table have a tenant identifier?
-2️⃣ Does EVERY query filter by it, no exceptions?
-3️⃣ Is RLS actually enabled AND tested, not just configured?
-4️⃣ Can you access another account's data via URL manipulation?
-5️⃣ Are file uploads isolated too, not just database records?
+DECISION: Having read about data-isolation failures at other AI-native startups, Roos deliberately paused before onboarding her second bookkeeping client and had the architecture reviewed.
 
-🔁 A one-time audit isn't enough - AI tools ship new features fast, and every new endpoint is a fresh chance to forget a tenant filter. That's why isolation tests need to run in CI on EVERY pull request, not just before big releases.
+EVIDENCE:
+- Bolt had generated reasonable tenant-identifier columns in most tables.
+- Two newer features, an expense-receipt upload and a client-notes feature, had been built without proper tenant filtering.
+- Any bookkeeper could, in theory, reach another bookkeeper's uploaded client receipts by adjusting a URL parameter.
+- No incident yet, because Roos had been the only real user.
 
-At **LaunchStudio**, backed by Manifera's 160+ enterprise projects, we make this a standard part of every deployment - not an afterthought. 🛡️🚀
+REMEDY (LaunchStudio, Launch Ready Package for a multi-tenant architecture audit, €2,100, 9 business days):
+- Consistent row-level isolation across all tables.
+- Supabase RLS policies configured correctly on the features that had been missed.
+- Automated tests that verify tenant isolation on every future code change.
 
-👉 Read the full multi-tenant architecture guide: https://launchstudio.eu/en/blog/multi-tenant-architecture-ai-saas
+OUTCOME:
+- BoekhoudHub launched to 14 independent bookkeepers within two months.
+- Zero data-isolation incidents.
+- Future isolation gaps now get caught by tests before they reach production.
+
+STATEMENT: "I'd read horror stories about data leaks at other AI startups and didn't want to learn that lesson the hard way. LaunchStudio found two real gaps before a single client was affected." - Roos Willemsen, BoekhoudHub
+
+When did you last check that your newest features filter by tenant?
+
+https://launchstudio.eu/en/blog/multi-tenant-architecture-ai-saas
 
 #MultiTenant #LaunchStudio #Manifera #DataSecurity #AINativeFounder #SaaS

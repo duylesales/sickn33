@@ -1,21 +1,22 @@
-🚨 Stefan Rombouts built Bezorgroute in Cursor: a delivery route optimizer for small catering firms around Tilburg. The app called a commercial mapping API for routing. Because the API key was stored in a prefixed environment variable, it was compiled directly into the client-side JavaScript bundle - where scrapers found it and racked up €1,800 in unmetered billing. 😳
+A key in the frontend bundle vs a key behind a server. Bezorgroute, before and after.
 
-If an API key is in your frontend code, it is public to the entire world. Here's how secrets get leaked: 🧠
+Stefan Rombouts built Bezorgroute in Cursor, a delivery route optimiser for small catering companies around Tilburg. It called a commercial mapping API, with the key in a prefixed environment variable published into the frontend bundle at build time.
 
-❌ Prefixing private API secrets with `VITE_` or `NEXT_PUBLIC_`, embedding them in browser bundles
-❌ Allowing frontends to make third-party API requests directly without a backend proxy
-❌ Committing unencrypted `.env` files with production database credentials to GitHub
-❌ Missing billing quotas and anomaly spending alerts in third-party API dashboards
+BEFORE ➜ AFTER
 
-✅ Move all external API calls behind authenticated server-side proxy Edge Functions
-✅ Store secrets exclusively in server environment configurations or dedicated secret vaults
-✅ Enforce secret rotation policies and automated CI scanners (e.g. GitGuardian)
-✅ Set hard spending caps and anomaly webhook alerts across all third-party provider dashboards
+Month two's invoice forty times larger than month one ➜ Mapping costs proportional to subscriber count, for fourteen months since
+Requests from addresses across three continents ➜ Key revoked and reissued with domain restrictions and a hard monthly spending cap
+Mapping calls straight from the browser ➜ All calls behind a server-side function that authenticates the caller, checks for an active subscription, and rate-limits per account
+Two more credentials committed eight months earlier, an email provider key and a database connection string ➜ Both found in a git history audit and rotated
+Nothing stopping it from happening again ➜ A build-time check that fails deployment if a credential pattern appears in the client bundle
+No evidence to show the provider ➜ Part of the fraudulent usage credited, after Stefan showed the key was restricted and the architecture changed
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we lock down API secret boundaries to protect your credentials and your bank account. 🔑
+The build check has since blocked one more attempt to expose a key during a rushed feature release. Credential audit, key rotation, server-side proxy and pipeline check: €1,650, completed in 4 business days.
 
-His result: Stefan Rombouts completed the credential audit and proxy rebuild in 4 business days for €1,650 (key rotation, server-side proxy with rate limiting, pipeline checks). Mapping expenses returned to normal and have scaled predictably with subscribers for 14 months, with zero further exposures. 🚀
+"I was paying for someone else's product. The key was in my own website, visible to anyone who pressed the right button in their browser." - Stefan Rombouts
 
-👉 Audit your API secret architecture before unexpected bills arrive: https://launchstudio.eu/en/blog/where-secrets-belong-in-an-ai-built-app
+Which of your API keys could someone find with your browser's developer tools?
+
+https://launchstudio.eu/en/blog/where-secrets-belong-in-an-ai-built-app
 
 #Cybersecurity #APISecrets #Cursor #WebDevelopment #LaunchStudio #Manifera

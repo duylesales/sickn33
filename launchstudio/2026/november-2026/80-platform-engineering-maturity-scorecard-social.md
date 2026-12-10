@@ -1,19 +1,21 @@
-📊 Nadia ran a 10-dimension platform maturity scorecard on her **Lovable**-built subscription box platform ahead of her Series A. Score: 6/20. Zeros on observability, disaster recovery, and API stability - and RLS that looked enabled but wasn't actually enforced on two sensitive tables. 😬
+Myths about being "ready to scale", tested against Nadia's Series A.
 
-"It works right now" and "ready to scale" are different claims. The gap between them is invisible until an investor, an enterprise buyer, or a traffic spike finds it for you.
+Nadia built a subscription box curation platform with Lovable. Ahead of a Series A fundraise, she scored her team honestly on a platform engineering maturity scorecard: 6 out of 20.
 
-❌ Deploy confidence riding on one person remembering to check things manually
-❌ RLS scaffolded in the schema, never actually verified table by table
-❌ Zero disaster recovery testing - "we have backups" standing in for a real plan
+MYTH: Good deployments and clean code mean you're ready.
+FACT: She scored well on deployment confidence and codebase structure, but zero on observability, disaster recovery and API stability.
 
-✅ Ten dimensions scored against verified evidence, not recollection
-✅ Gaps closed in priority order - security and observability first
-✅ A rescored, evidence-backed maturity picture ready for due diligence
+MYTH: If RLS is in the schema, it's protecting you.
+FACT: She scored 1 on database access control after finding RLS scaffolded but not enforced on two sensitive tables.
 
-At LaunchStudio, we don't just harden AI-built products - we give founders an honest, evidence-based picture of exactly where the platform stands. 🎯
+MYTH: You can sort this out after the round.
+FACT: Nadia brought in LaunchStudio before due diligence began. Engineers enabled and properly scoped RLS across every table, set up Sentry-based observability with real alerting, ran a tested failover drill that established a documented recovery time, and put a basic versioning strategy in place for her partner-facing API. €4,800 with the Enterprise Hardening Package, in 15 business days.
 
-Nadia's maturity score went from 6 to 16 out of 20 before Series A diligence began - her lead investor's engineering advisor called it the difference between "risky" and "fundable." (€4,800 (Enterprise Hardening Package) - 15 business days.) 🚀
+MYTH: Investors only look at growth.
+FACT: Her rescored assessment reached 16 out of 20 before technical due diligence started. Her lead investor's engineering adviser specifically named the RLS and observability fixes as the difference between "promising but risky" and "fundable".
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/platform-engineering-maturity-scorecard
+How would you honestly score your platform before an investor's engineers do?
+
+https://launchstudio.eu/en/blog/platform-engineering-maturity-scorecard
 
 #LaunchStudio #Manifera #AISaaS #PlatformEngineering #Fundraising

@@ -1,19 +1,33 @@
-🔥 Sarah built a prototype using **Lovable** - sarah, an e-commerce consultant based in rotterdam, used **lovable** to build a custom inventory forecasting tool for shopify store owners, but discovered critical architectural and security bottlenecks before going live. 🧠
+The hidden cost of an AI-built app is the last mile. Sarah's path, stage by stage.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+STAGE 1: The prototype
+Sarah, an e-commerce consultant in Rotterdam, used Lovable to build an inventory forecasting tool for Shopify store owners. It looked fantastic, and the forecasting logic, powered by the OpenAI API, worked perfectly in local testing.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+STAGE 2: The demand
+She showed it to three consulting clients. All three immediately asked to pay €49 a month.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+STAGE 3: The wall
+She didn't know how to add user accounts, connect a production database, or build a secure Stripe checkout that actually activates an account on payment.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STAGE 4: The freelancer
+She hired one, who charged €2,000 upfront and gave up after a week, calling the Lovable React code "too messy" to integrate with a custom Node.js backend.
 
-Sarah's application achieved production readiness: Sarah successfully onboarded her first three clients the following week. She now has a scalable, secure SaaS generating recurring revenue, without ever having to learn how to code a backend herself. The AI got me 80% there, but LaunchStudio carried me over the finish line when I was completely stuck. (€1,800 (Launch Ready package) - completed in 8 business days.). 🚀
+STAGE 5: The review
+LaunchStudio reviewed her Lovable output and quickly identified the missing pieces. Nothing needed rebuilding.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/hidden-costs-build-app-with-ai-lovable
+STAGE 6: Eight days of work
+- The frontend connected to a secure Supabase backend with proper Row Level Security.
+- Stripe subscriptions integrated, with working webhooks.
+- The app deployed to Sarah's custom domain with automated SSL.
+€1,800 with the Launch Ready package, completed in 8 business days.
+
+STAGE 7: Live
+Sarah onboarded her first three clients the following week. She now runs a secure, scalable SaaS with recurring revenue, without ever learning to code a backend herself.
+
+"The AI got me 80% there, but LaunchStudio carried me over the finish line when I was completely stuck." - Sarah
+
+What's in your last 20%, and who's going to build it?
+
+https://launchstudio.eu/en/blog/hidden-costs-build-app-with-ai-lovable
 
 #LaunchStudio #Manifera #AISaaS #HiddenCostsWhenYouBu #TechFounders

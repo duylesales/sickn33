@@ -1,17 +1,19 @@
-🚨 A Dutch founder beat two San Francisco startups with $12M in VC funding - using LaunchStudio and €2,900. Here's the math. 📊
+Two San Francisco startups had tried to solve it first. Both charged $5,000 a month, and both required US cloud hosting that European chemical companies refused.
 
-Silicon Valley AI startup burn rate: $50,000-$100,000/month, pre-revenue 💸
-Dutch founder building the same product: €5,000-€15,000/month 💶
+Sander van Dijk, a former supply chain analyst in Tilburg, saw the problem up close. European chemical distributors still handled safety data sheets by hand: downloading PDFs, cross-referencing regulations, filing compliance reports manually. And GDPR data residency rules kept the American tools out.
 
-Why? Three structural advantages: 🧠
-✅ 5-10x lower operating costs than the Bay Area
-✅ GDPR compliance = a competitive moat US competitors can't touch
-✅ Hybrid engineering: European management + world-class offshore talent
+So Sander built his own in three weeks with Cursor. ChemSafe extracted chemical data from uploaded PDFs, cross-referenced it against REACH and CLP regulations, and generated compliance reports automatically, with all data in European-hosted Supabase instances.
 
-At **LaunchStudio**, powered by Manifera's 120+ engineers (11 years, 160+ enterprise projects), we deliver production-ready AI products for €800-€7,500 - what a SF agency charges $20,000-$50,000 for. 🛡️
+Three distributors were impressed. None would sign. There was no user authentication, no audit logging (which chemical compliance requires), and no payment system.
 
-Your prototype + our engineering = a European founder who can outcompete a $12M-funded startup. 🚀
+After hearing about LaunchStudio at a BNI meeting in Eindhoven, he got in touch. LaunchStudio built enterprise SSO authentication and a comprehensive audit logging system for regulatory compliance, configured Mollie billing with annual contract support, and deployed to European-hosted infrastructure with full GDPR compliance documentation. €2,900 with the Launch & Grow Package with compliance features, production-ready in 13 business days.
 
-👉 Read why European founders are winning: https://launchstudio.eu/en/blog/european-founders-ai-startups-faster
+ChemSafe launched with 4 distributors at €899/month. Within two months, 7 more signed up, and MRR grew from €3,596 to €9,891.
+
+"The Americans had $12 million in VC funding. I had LaunchStudio and €2,900. And I'm winning the European market because they can't solve GDPR and I built it from day one. Dutch efficiency at its finest." - Sander van Dijk, ChemSafe
+
+Is there a European requirement your well-funded competitors keep failing to meet?
+
+https://launchstudio.eu/en/blog/european-founders-ai-startups-faster
 
 #EuropeanStartups #LaunchStudio #Manifera #GDPR #AINativeFounder #SaaS #Amsterdam

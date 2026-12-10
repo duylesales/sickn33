@@ -1,21 +1,30 @@
-🚨 Nienke Hulst had a working Lovable prototype for Klusmaat, a job-matching tool for independent tradespeople in Zwolle. She asked five different parties what it would cost to launch. The quotes ranged from €1,200 from a marketplace freelancer to €28,000 from a regional software agency - leaving her completely paralyzed by conflicting scopes and unexplained price tags. 😳
+Five quotes from €2,800 to €31,000. Klusmaat, step by step.
 
-Hourly rates mean nothing without a clearly defined scope of production deliverables. Here's what hiring Lovable talent actually costs in the Netherlands: 🧠
+STEP 1: The prototype
+Nienke Hulst had a Lovable prototype for Klusmaat, a job-matching tool for independent tradespeople around Zwolle. She asked five parties what it would cost to launch.
 
-❌ Paying cheap hourly rates to junior freelancers who leave critical security, backups, and RLS unbuilt
-❌ Hiring traditional agencies who quote €25k+ to throw away your AI prototype and rebuild from scratch
-❌ Vague scope definitions that result in continuous surprise invoices and endless scope creep
-❌ Paying for code volume rather than measurable production deliverables (payments, auth, compliance)
+STEP 2: The answers
+€2,800 to €31,000.
 
-✅ Demand fixed-scope deliverables: security audit, database migration, payments, and deployment pipeline
-✅ Expect Dutch market rates: €85–€130/hr for verified senior engineers, or €2k–€5k for structured launch packages
-✅ Verify that the developer preserves your frontend so you can continue editing in Lovable or Cursor
-✅ Tie payments directly to verified production milestones: staging sign-off, backup tests, and go-live
+STEP 3: The scope
+Instead of choosing, she wrote a nine-line scope: access rules on all tables, tested by trying to bypass them. Keys moved server-side. Payments completing, including abandoned checkouts. Deployment on her domain with staging and rollback. Backups with a tested restore. Monitoring. Everything editable in Lovable afterwards.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we offer transparent, fixed-price launch packages that take you from prototype to production with zero pricing surprises. 💶
+STEP 4: The re-quotes
+The €31,000 quote included a full rebuild in a different framework, which the supplier confirmed when asked what couldn't be kept. The €2,800 quote left out payments and backups entirely.
 
-Her result: Nienke Hulst completed the production launch with LaunchStudio in 12 business days for a fixed €4,300 (access control, payments, hosting with staging, backups and monitoring). Klusmaat launched 19 business days later, on time and on budget. 🚀
+STEP 5: The real comparison
+Two of the remaining three landed within €900 of each other. The third declined to quote a fixed price, which was itself informative.
 
-👉 Understand realistic developer rates in the Netherlands before spending your budget: https://launchstudio.eu/en/blog/lovable-developer-rates-in-the-netherlands
+STEP 6: The choice
+She picked one of the two. The engagement finished within the estimate: €4,300, completed in 12 business days.
+
+STEP 7: Launch
+Klusmaat launched nineteen business days later. Writing the scope had taken thirty minutes, the most useful thirty minutes of the whole process.
+
+"I thought I was comparing prices. I was comparing five completely different projects that all called themselves the same thing." - Nienke Hulst
+
+Are the quotes you're comparing for the same nine lines of scope?
+
+https://launchstudio.eu/en/blog/lovable-developer-rates-in-the-netherlands
 
 #Pricing #Hiring #Startups #SoftwareDevelopment #LaunchStudio #Manifera

@@ -1,19 +1,37 @@
-🧭 Sofia built ShelfSignal, an e-commerce analytics SaaS, with **v0 (Vercel)** - and got three wildly different quotes when she went looking for a partner to make it production-ready.
+Three quotes for the same v0 app. ShelfSignal, in numbers.
 
-If you pick a "partner" without a framework, you'll default to whichever option feels safest - the biggest agency name, or the cheapest freelance quote - not the one built around your actual problem.
+340
+Retailers on the waitlist for ShelfSignal, Sofia Martins's e-commerce analytics SaaS for small retailers, built entirely with v0: clean dashboards, working charts, a functioning Stripe checkout.
 
-❌ A large agency quoted a €40,000, four-month full rebuild after one call, without reviewing the actual repository
-❌ A freelance marketplace hire couldn't produce a concrete security plan or fixed timeline, only an hourly rate
-❌ Neither partner could name a single AI-builder-specific failure pattern unprompted
+3 quotes
+Collected before letting real customers in with real payment data.
 
-✅ Reviewing the actual v0/Vercel repository before quoting anything
-✅ A fixed-scope hardening sprint targeting the exact gaps found - no rewrite, no new stack
-✅ Naming known failure patterns (RLS gaps, unvalidated server actions) before ever seeing your code
+€40,000 and 4 months
+The large agency's quote, after a single call: a full rebuild "to do it properly", with a new stack and new conventions.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+0 plans
+From the freelance marketplace hire. Cheap, but asked to scope the security of her data layer and Stripe webhooks, he offered only an hourly rate and a promise to "look into it".
 
-ShelfSignal launched to its full 340-person waitlist within two weeks, converting 22% of waitlisted retailers into paid trial signups in the first month - saving roughly €38,550 versus the agency's rebuild quote. (€1,450 (Launch Ready Package) - production-ready and deployed in 8 business days.) 🚀
+2 issues
+Found by LaunchStudio after reviewing her actual repository before quoting: a server action trusting client-submitted subscription-tier data, and a Stripe webhook with no signature verification.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-ai-code-tool-partner-framework
+0 rewrites
+A fixed-scope hardening sprint on her existing frontend. No new stack, no framework migration.
+
+€1,450
+The Launch Ready package. 8 business days to production.
+
+2 weeks
+From the start of the engagement to launching to the full waitlist.
+
+22%
+Of waitlisted retailers converted into paid trial signups in the first month, with a secured payment flow and no data leakage between accounts.
+
+Roughly €38,550
+Saved against the agency quote, while keeping the frontend her waitlist had already seen and trusted.
+
+Did the people quoting you actually look at your repository first?
+
+https://launchstudio.eu/en/blog/choosing-ai-code-tool-partner-framework
 
 #LaunchStudio #Manifera #AISaaS #AIBuilders #ProductionHardening

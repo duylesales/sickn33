@@ -1,19 +1,31 @@
-📋 Renata built Fiscora, a financial-reporting AI platform, with **Cursor** - wrote a polished governance policy claiming encrypted backups and logged access, then a security team asked for evidence. 🧠
+A letter to the founder whose governance policy describes a system that doesn't exist
 
-If your governance policy describes controls that don't actually exist in your system, that's worse than having no policy at all - it turns an engineering gap into a documented misrepresentation.
+Dear founder,
 
-❌ A policy claiming "data is encrypted at rest" while backups sit unencrypted
-❌ A policy claiming "access is logged and reviewed" while no audit logging system exists
-❌ An entire team sharing one admin database credential, despite a policy describing role-based access
+A policy document is a promise. Enterprise buyers will ask you to prove it.
 
-✅ All data stores and backups encrypted with AES-256
-✅ Automated audit logging for every access to sensitive financial data
-✅ Individually scoped, role-based accounts replacing the shared admin credential
+Renata Costa built Fiscora, a financial-reporting AI platform, in Cursor. When a board member asked about compliance before a funding conversation, she wrote a thorough data governance policy: customer data encrypted at rest, access logged and reviewed monthly, role-based access limiting staff to the data their role needed.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What an enterprise prospect's due diligence found when it asked for evidence:
+- Supabase backups unencrypted,
+- no audit logging system at all,
+- every member of her three-person team sharing one admin database credential.
 
-Renata's follow-up call included a live audit log demo instead of a defensive explanation, and the client advanced to contract review the same week. (€3,400 (Relaunch & Scale Package) - production-ready and deployed in 10 business days.) 🚀
+What LaunchStudio did before the security team's follow-up call:
+- encrypted all data stores and backups with AES-256,
+- implemented automated audit logging for every access to sensitive financial data,
+- replaced the shared admin credential with individually scoped, role-based accounts,
+- left the reporting dashboard her clients use every day unchanged.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/governance-framework-internal-policy-vs-launchstudio
+€3,400 with the Relaunch & Scale Package, production-ready in 10 business days.
+
+The follow-up call included a live audit-log demonstration and verified encryption settings instead of a defensive explanation. The enterprise client moved Fiscora to contract review that same week.
+
+Make the policy true,
+The LaunchStudio team
+
+P.S. If a prospect asked for evidence of every line in your security policy, how many could you show?
+
+https://launchstudio.eu/en/blog/governance-framework-internal-policy-vs-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #AIGovernance #DataCompliance

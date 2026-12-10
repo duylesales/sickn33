@@ -1,22 +1,26 @@
-🚨 One agency quoted €65,000 to "properly rebuild" what 11 subcontractors already loved. LaunchStudio quoted €3,400 for what he actually needed. 💸
+Comparing development quotes? Tick what's true:
 
-"Why does one company charge €800 and another €80,000 for 'the same thing'?" Here's the real answer - it's not a scam, it's a different SCOPE: 🧠
+☐ The quotes are wildly far apart
+☐ One proposes to redesign an interface you've already validated
+☐ One has a vague scope and no fixed timeline
+☐ You can't tell what each quote actually covers
+☐ You're tempted to pick the middle one
 
-€80,000+ traditional agency = starts from ZERO: discovery, UX design, frontend build, backend, everything
-€800-€7,500 LaunchStudio = starts from your ALREADY-BUILT AI prototype, last-mile only
+How many did you tick?
 
-The comparison table: 📊
-✅ Product discovery - Agency: 2-6 weeks | LaunchStudio: already done (you did it)
-✅ Frontend - Agency: rebuilt from scratch | LaunchStudio: preserved exactly
-✅ Security, payments, hosting - BOTH include this
-✅ Timeline - Agency: 3-12 months | LaunchStudio: 1-3 weeks
+Lars Bosman, a construction project manager in Den Bosch, built BouwPlanner in Lovable: AI scheduling that helps small construction subcontractors coordinate multi-trade timelines. Eleven subcontractors had already tested the interface and loved it. He asked for three quotes:
+✔ A large Amsterdam agency: €65,000 and four months, to "properly rebuild" it with a dedicated UX research phase.
+✔ A freelance developer: €12,000, vague scope, no fixed timeline.
+✔ LaunchStudio: €3,400 for the Launch & Grow Package, scoped around what BouwPlanner had versus what it still needed: authentication, database security, Mollie billing and hosting.
 
-There's also a real middle tier (€15K-€40K) for prototypes that aren't quite last-mile-ready - the 1-hour test: could an engineer look at your build today and name exactly what's broken? If not, you're not in the €800-€7,500 tier yet. 🔍
+The gap confused him until a call with LaunchStudio walked through what each quote actually included. The agency's covered work Lars had already done himself through Lovable prototyping and subcontractor feedback. LaunchStudio's covered only the remaining, genuinely necessary infrastructure.
 
-Same quality. Same Manifera engineering standard trusted by Vodafone and TNO. Just a fraction of the scope - and the price. 🛡️
+BouwPlanner launched in three weeks, live in 14 business days, at roughly 5% of the agency's quote, with the exact interface his testers had approved, fully production-ready with security and billing intact.
 
-His result: launched at 5% of the agency quote, zero redesign. 🚀
+"Once someone explained that the €65,000 quote included redesigning something I'd already built and tested, the price difference made complete sense. I wasn't buying a cheaper version of the same thing - I was buying only what I actually still needed." - Lars Bosman, BouwPlanner
 
-👉 Read the real difference explained: https://launchstudio.eu/en/blog/real-difference-800-vs-80000-software-development
+Is the quote in front of you charging for work you've already done?
+
+https://launchstudio.eu/en/blog/real-difference-800-vs-80000-software-development
 
 #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupCosts #SoftwareDevelopment

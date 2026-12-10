@@ -1,21 +1,30 @@
-🚨 Sander Vos ran Leerlijn, an exam preparation course platform for 600 secondary school students in Arnhem, entirely on Replit for eight months. When an educational partnership offered a major contract, their school privacy officer demanded SOC2/GDPR compliance, dedicated EU hosting, and strict access controls that Replit's shared container environment couldn't provide. 😳
+One procurement question moved a platform off Replit. Leerlijn, phase by phase.
 
-Replit is incredible for prototyping and learning, but scaling a business demands dedicated cloud infrastructure: 🧠
+PHASE 1: The platform
+Sander Vos ran Leerlijn, selling exam preparation courses to secondary school students, built and hosted entirely on Replit. About 600 paying students, eight months without incident.
 
-❌ Shared runtime environments with unpredictable container cold starts and noisy-neighbor throttling
-❌ Database instances without automated Point-in-Time Recovery or enterprise backup guarantees
-❌ Non-EU data residency creating compliance blockers for Dutch institutions and schools
-❌ High platform lock-in making deployment pipelines and custom staging workflows impossible
+PHASE 2: The question
+A school in Arnhem wanted licences for a whole year group, and asked: where is student data stored, and who has access to it? Sander couldn't answer either in a form the school's privacy officer would accept.
 
-✅ Migrate application code to dedicated Git repositories with automated CI/CD pipelines
-✅ Move relational data to a dedicated PostgreSQL database hosted in Frankfurt or Amsterdam
-✅ Implement strict secret rotation, environment segregation, and staging environments
-✅ Establish real-time uptime monitoring, error alerting, and verified disaster recovery runbooks
+PHASE 3: The environment
+Made explicit with a container definition and a build pipeline.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we execute seamless, zero-downtime infrastructure migrations from Replit to modern cloud stacks. 🚀
+PHASE 4: The database
+Exported and restored into a managed EU-region PostgreSQL instance, with daily backups and a tested restore.
 
-His result: Sander Vos completed the migration in 11 business days for €3,600 (database move to EU region, secrets rotation, deployment pipeline). The school's privacy officer approved the platform two weeks later, unlocking an institutional contract worth over four times the migration cost. 🚀
+PHASE 5: The secrets
+Seventeen environment variables rebuilt in proper secret storage. Three turned out to be credentials shared in a workspace with a former contractor. They were rotated.
 
-👉 Plan your smooth migration from Replit to your own reliable cloud stack: https://launchstudio.eu/en/blog/moving-a-replit-app-to-your-own-infrastructure
+PHASE 6: The deploys
+A repository-driven pipeline with staging and one-command rollback. The old environment stayed live and read-only for a week.
+
+PHASE 7: The answer
+Two weeks later, the school's privacy officer approved the platform. Leerlijn signed its first institutional contract, worth more than four times the migration cost. Migration, EU database move, secrets rotation and deployment pipeline: €3,600, completed in 11 business days.
+
+"Nothing was broken. I just couldn't answer a question that any serious customer was eventually going to ask me." - Sander Vos
+
+Could you tell a school, in writing, where your users' data lives and who can reach it?
+
+https://launchstudio.eu/en/blog/moving-a-replit-app-to-your-own-infrastructure
 
 #Replit #CloudMigration #DevOps #Infrastructure #LaunchStudio #Manifera

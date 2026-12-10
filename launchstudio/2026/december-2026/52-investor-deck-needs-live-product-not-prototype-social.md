@@ -1,25 +1,17 @@
-🚨 3 angel investors said "come back once you have traction." Same founder, same idea, live product instead of a demo. Result: funded. 💰
+Three angel investors watched Marit Scholten's demo. All three said, politely, "come back once you have some traction."
 
-Investors have seen HUNDREDS of impressive AI demos. Polished prototypes are table stakes now, not a differentiator: 😱
+Marit, a supply chain analyst in Winterswijk, had built VoorraadVoorspel in Lovable: AI that predicts inventory needs for small e-commerce sellers from historical sales and seasonal patterns. The demo was polished. It wasn't convincing.
 
-❌ "It works in the demo" doesn't impress anyone anymore
-❌ A beautiful Lovable interface says NOTHING about real customer demand
-❌ Demo quality has completely decoupled from business viability
+She had a choice. Keep refining the demo for the next round of conversations, or put the product in front of real customers before then. She chose the second, and brought in LaunchStudio to get VoorraadVoorspel production-ready before her next investor meetings. Within two weeks, LaunchStudio completed authentication, secure data isolation between sellers, and Mollie billing. €3,300 with the Launch & Grow Package with fundraise-timeline priority, live in 13 business days. Marit launched to 15 e-commerce sellers from her own network.
 
-What actually signals fundability: ✅
-✅ Even 10-20 real paying customers > any number of demo walkthroughs
-✅ Retention data that simply doesn't exist for an unlaunched prototype
-✅ Proof your infrastructure survives real concurrent usage
-✅ You've navigated real operational challenges, not hypotheticals
+Six weeks later she went back to the same three investors. This time she had 15 paying customers, a 93% month-two retention rate, and usage data showing sellers checking their inventory predictions several times a week. The conversation changed completely. Investors were no longer evaluating a hypothetical vision. They were evaluating demonstrated traction.
 
-🔍 Once you have their attention, technical due diligence gets specific: data isolation proof (not just a claim), vendor lock-in exposure, and cost structure at 10x scale. Founders who launched first answer these confidently - founders still on a prototype answer hypothetically.
+Within a month of that second pitch, one of the three original investors, plus a new investor introduced through the same network, committed a combined seed round.
 
-The fastest path to investor-ready evidence isn't more deck polish - it's actually launching. 🎯
+"The first pitch had a beautiful demo and got polite 'not yet' responses. The second pitch had real customers and real retention numbers, and it landed completely differently. LaunchStudio getting me live in two weeks is what made that second pitch possible." - Marit Scholten, VoorraadVoorspel
 
-At **LaunchStudio**, 1-3 week production timelines mean you can gather real data before your next pitch. Backed by Manifera - trusted by Vodafone, TNO, CFLW. 🛡️
+What would your next investor conversation look like with six weeks of real customers?
 
-Her result: pitch #1 got polite "not yet." Pitch #2 (with real customers) got funded. 🚀
-
-👉 Read why live beats polished: https://launchstudio.eu/en/blog/investor-deck-needs-live-product-not-prototype
+https://launchstudio.eu/en/blog/investor-deck-needs-live-product-not-prototype
 
 #Fundraising #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupFunding

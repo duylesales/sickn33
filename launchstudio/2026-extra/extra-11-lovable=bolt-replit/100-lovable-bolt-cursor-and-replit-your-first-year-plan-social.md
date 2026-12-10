@@ -1,21 +1,25 @@
-🚨 Lianne de Ruiter built Bezoekregistratie with Lovable - visitor sign-in for offices and factories - as a prototype in nine days. A year later she had eleven customers. Her one regret: four months of visitor photos lost before anyone told her files don't survive a redeploy. 😳
+Myths about your first year with an AI-built product, tested against Lianne de Ruiter's.
 
-Every piece of work she paid for became urgent about a week before she did it. Here's what skipping the order costs: 🧠
+Lianne built Bezoekregistratie with Lovable, visitor registration for offices and factories: reception sign-in, host notification, evacuation lists, contractor checks. The prototype took nine days in February, and two of four facility managers said they'd pay.
 
-❌ Charging customers before access rules are tested - any signed-in user could read every visitor record
-❌ Files stored in the project directory, wiped by redeploys
-❌ Waiting for the first procurement questionnaire to think about audit trails and 2FA
-❌ Letting a colleague join with no version control, staging or rollback
+MYTH: Production work can wait until you have traction.
+FACT: Her first paying customer in April, a logistics company in Veenendaal at €180 a month, triggered a production readiness week. Testing from a second account found any signed-in user could read every visitor record. Visitor photographs moved to object storage, the database to an EU region. Four months of them had already been lost to redeploys. €2,400, six days.
 
-✅ First paying customer → production readiness: access rules, EU database, object storage, custom domain, error tracking (€2,400, 6 days)
-✅ First business contract → tenant isolation, audit trail, 2FA, subprocessor list and a security document (€4,900, 11 days)
-✅ First colleague → version control, staging and tested rollback (€1,800, 4 days)
-✅ First scale → pooling, indexes, pre-computed dashboards and background exports (€2,100, 5 days), then €49/month managed hosting
+MYTH: Enterprise customers buy on features.
+FACT: In July a manufacturer arrived with a procurement process and 41 questions. Tenant isolation in database policies, two-factor authentication, a subprocessor list, retention and erasure, a five-page security document. Its safety officer called the new audit trail on visitor records the deciding feature, because evacuation lists must be defensible. €4,900, eleven days. Signed six weeks later at €1,100 a month.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we pace the engineering to the moments your business actually reaches. 🗓️
+MYTH: A second person on the code changes nothing.
+FACT: When a colleague joined in October, notification logic was overwritten by a layout change. Version control, anonymised staging, tested rollback and separate accounts followed. €1,800, four days.
 
-Her result: eleven customers by the anniversary, €4,300 in monthly recurring revenue, and €11,200 in total engineering spend across the year. The manufacturer's safety officer called the audit trail the deciding feature in a €1,100/month contract. 🚀
+MYTH: Scale arrives slowly.
+FACT: By January the manufacturer opened two more sites, and a contractor audit produced 900 sign-ins in a morning. Pooling, indexes, a pre-computed dashboard, background exports. €2,100, five days. Then managed hosting at €49 a month.
 
-👉 Lovable, Bolt, Cursor and Replit - your first-year plan: https://launchstudio.eu/en/blog/lovable-bolt-cursor-and-replit-your-first-year-plan
+The anniversary tally: eleven customers, €4,300 monthly recurring revenue, €11,200 of engineering across the year.
+
+"Every piece of work I paid for became urgent about a week before I did it. The only one I regret is the four months of visitor photographs I lost before anyone told me files do not survive a redeploy." - Lianne de Ruiter
+
+Which of these is a week away from becoming urgent for you?
+
+https://launchstudio.eu/en/blog/lovable-bolt-cursor-and-replit-your-first-year-plan
 
 #Startup #Lovable #Bolt #Cursor #LaunchStudio #Manifera

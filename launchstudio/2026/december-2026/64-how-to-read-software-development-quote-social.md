@@ -1,19 +1,25 @@
-📄 Sofia's local-services marketplace was built with **Lovable** - then a freelance agency's quote arrived as two vague paragraphs and an uncapped hourly rate.
+CASE FILE: Two paragraphs and an hourly rate
 
-Most founders skim a quote for the total number and sign. That habit is expensive: the document tells you almost everything about how the engagement will actually go, if you know what red flags to look for.
+SUBJECT: Sofia Alvarez, a Spanish founder, who used Lovable to build a local-services marketplace connecting homeowners with vetted tradespeople.
 
-❌ Vague scope language like "up to 40 hours" or "including but not limited to"
-❌ An open-ended "additional scope billed separately" clause with no cap
-❌ Zero mention of Row Level Security, webhook verification, or secret management
+REQUEST: A quote from a freelance development agency to prepare the marketplace for public launch. She expected a straightforward, itemised proposal.
 
-✅ A closed, itemized deliverables list you can use as a QA checklist
-✅ A single fixed total price for a fixed, named scope - no uncapped hourly clock
-✅ Security, payments, and infrastructure hardening named explicitly as line items
+EVIDENCE (what arrived):
+- Two paragraphs of narrative description.
+- An hourly rate with no ceiling.
+- One sentence near the bottom: "additional scope will be billed at €85/hour," with no definition of what counted as additional.
+- No mention of Row Level Security, webhook verification or secret management, for a marketplace handling user payment details and tradespeople's personal contact information.
 
-At LaunchStudio, we've been writing exactly this kind of trustworthy quote since 2014 through Manifera, across 160+ delivered projects. 🛡️
+COMPARISON: Sofia printed the quote and read it line by line against a fixed-price quote she had separately requested from LaunchStudio, which itemised the exact RLS, payment and hosting work at a single fixed total.
 
-Sofia chose the quote she could actually verify - no open-ended clauses, no missing security items. (€1,400 Launch Ready package - 6 business days, zero change-order surprises.) 🚀
+DECISION: LaunchStudio, because scope and price were both locked before work began. No open-ended hourly clause. No missing security line items. A deliverables list she could check off against the finished product.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/how-to-read-software-development-quote
+OUTCOME: €1,400 with the Launch Ready package, production-hardened and deployed in 6 business days, on budget, with zero change-order surprises.
+
+FINDING: The most important lines in a development quote are often the ones that aren't there. A marketplace quote that never mentions how payment data is protected hasn't priced that work. It has deferred it, at an hourly rate.
+
+Which security work is missing from the quote you're about to sign?
+
+https://launchstudio.eu/en/blog/how-to-read-software-development-quote
 
 #LaunchStudio #Manifera #AISaaS #FixedPriceDev #StartupFounders

@@ -1,19 +1,19 @@
-🎤 "If I created ten more accounts right now, what would happen?" - the question a YC partner asked Sanne, live, four minutes into her interview. 🧠
+In the middle of Sanne's Y Combinator interview, a partner created a second test account on her product and asked what would happen with ten simultaneous new accounts.
 
-Investor interviews increasingly involve partners actually testing the live product, not just listening to a pitch. A polished demo doesn't survive unscripted scrutiny - a hardened one does.
+Sanne, a former contracts manager in Enschede, had built ClauseCheck with Lovable: an AI tool that flags risky clauses in supplier contracts for small manufacturers. Eleven days before the interview, she had brought the prototype to LaunchStudio for a compressed hardening sprint aimed specifically at what could happen in a live demo:
+- data isolation between multiple accounts,
+- rate limiting on signup,
+- real-time monitoring.
+€3,100 with the Launch & Grow Package, hardened and interview-ready in 9 business days.
 
-❌ Row Level Security present in the schema but not properly scoped for a second live account
-❌ No rate limiting on signup, risking an unhandled crash mid-interview
-❌ Zero monitoring, meaning no way to explain a live failure in real time
+So when the partner went off script and tested the product live, Sanne didn't have to improvise. The relevant security and reliability work had already been verified. She answered concretely, and used the live monitoring dashboard to show the partner exactly what was happening in real time.
 
-✅ Multi-account data isolation verified specifically for live-demo scenarios
-✅ Rate limiting and input validation on public-facing flows
-✅ Real-time monitoring so any issue can be explained, not just endured
+She advanced past the interview stage. And she credits the technical hardening, not just her pitch, with giving her the verified confidence to handle an unscripted live product test.
 
-At **LaunchStudio**, we've been hardening exactly this class of production risk since 2014 through Manifera, across 160+ delivered projects. 🛡️
+A pretty prototype survives a scripted demo. An investor's unscripted test is different: they will try the thing you didn't plan for, in front of you, and watch what happens.
 
-Sanne advanced past the interview stage, crediting verified technical confidence - not just her pitch - for the outcome: €3,100 (Launch & Grow Package), hardened and interview-ready in 9 business days. 🚀
+If an investor created a second account in your app during the meeting, what would they see?
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/yc-interview-hardened-prototype-case-study
+https://launchstudio.eu/en/blog/yc-interview-hardened-prototype-case-study
 
 #LaunchStudio #Manifera #AISaaS #YCombinator #StartupFunding

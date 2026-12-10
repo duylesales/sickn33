@@ -1,19 +1,26 @@
-🚦 Ines built Routewise, a logistics route-optimization SaaS, with **Bolt** - a routine Friday deploy took the platform offline for 47 minutes during her biggest customer's peak dispatch window. 🧠
+Myths about routine deploys, tested against Routewise's 47-minute outage.
 
-If your deploy process is a direct push to production with instant cutover, no staging environment, and no gradual rollout, a breaking database migration will eventually take everyone down at once.
+Ines Almeida built Routewise, a logistics route-optimisation SaaS, with Bolt. A routine feature deploy took the platform offline for 47 minutes, during her largest customer's peak dispatch window.
 
-❌ A database migration adding a required column with no default, breaking every existing row
-❌ Instant cutover replacing the entire running app at once - no way to catch a problem before it hits 100% of users
-❌ Manual rollback with no confidence the app code and database schema still matched
+MYTH: A small migration is a safe migration.
+FACT: It added a required column with no default value, and that collided with an instant-cutover deploy.
 
-✅ A staging environment mirroring production data, catching migration issues before real users see them
-✅ Gradual rollout with automatic error-rate monitoring, expanding only if things stay healthy
-✅ A two-phase migration pattern (nullable, backfill, enforce) plus one-click rollback with schema compatibility checks
+MYTH: If something goes wrong, you just roll back.
+FACT: There was no staging environment, no gradual rollout and no reliable rollback path.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: Zero downtime is only for big teams.
+FACT: Ines brought in LaunchStudio's Relaunch & Scale package for a focused sprint under her existing frontend:
+- a staging environment mirroring production data,
+- gradual rollouts with automatic error-rate monitoring instead of instant cutover,
+- migrations rebuilt around a two-phase pattern: add nullable first, then enforce,
+- one-click rollback with automatic schema-compatibility checks.
+€3,100, production-ready in 12 business days.
 
-The next comparable deploy shipped with zero customer-visible downtime, catching an unrelated bug within 90 seconds. (€3,100 (Relaunch & Scale Package) - production-ready and deployed in 12 business days.) 🚀
+MYTH: The next risky deploy will go the same way.
+FACT: The next comparable deploy, a new required field on a different table, shipped with zero customer-visible downtime. The gradual rollout also caught an unrelated minor bug affecting 2% of traffic within ninety seconds, before it reached the rest of Routewise's users.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/fragile-deploy-pipeline-rebuild-case-study
+Does your next migration go to everyone at once?
+
+https://launchstudio.eu/en/blog/fragile-deploy-pipeline-rebuild-case-study
 
 #LaunchStudio #Manifera #AISaaS #DeployPipeline #ZeroDowntime

@@ -1,22 +1,23 @@
-🚨 Quoted "15-20 hours." Billed for 41. Still not done. He'd already spent MORE than a full fixed-price launch would have cost - for unfinished work. 😱
+FitCoach, before and after switching from hourly billing to a fixed price.
 
-"You only pay for hours worked" sounds fair. In practice, hourly billing dumps ALL the risk on you: 🧠
+Wessel Kramer, a personal trainer with a small studio in Bodegraven, built FitCoach with Bolt: AI-generated workout adjustments based on client progress logs. He hired a freelance developer by the hour to add authentication and payments. The informal estimate: "probably 15-20 hours" at €65/hour, roughly €1,000-1,300.
 
-❌ More hours worked = more revenue for THEM, regardless of efficiency
-❌ "Just a couple more hours" adds up with no moment you agreed to it
-❌ You discover the budget's gone 3 weeks in, project 60% done
+BEFORE ➜ AFTER
 
-Fixed pricing flips the incentive: ✅
-✅ Developer's profit depends on delivering EFFICIENTLY
-✅ You know the exact cost before work begins
-✅ Forces clear scoping upfront - no ambiguity to exploit
+"Probably 15-20 hours" ➜ A fixed quote for the remaining scope
+41 hours billed after six weeks (€2,665) ➜ €1,600, fixed
+Work still incomplete ➜ A complete, working implementation
+"Just a few more hours," request after request ➜ A defined 9-business-day timeline
+No moment where Wessel agreed to more than double the estimate ➜ A price agreed before work started
 
-🔍 Red flag to spot BEFORE signing: a suspiciously low fixed quote usually means a thinner scope breakdown or a vague change-order process - quietly recreating hourly's uncapped risk under a "fixed" label. Always compare itemized breakdowns, not just the bottom line.
+The freelancer had hit unexpected complexity in the payment integration and kept asking for more hours. Each request sounded reasonable and necessary on its own. Wessel paused the engagement and asked LaunchStudio for a fixed quote on what remained: the Launch Ready Package, covering the remaining authentication hardening and the complete payment integration.
 
-At **LaunchStudio**, fixed pricing from €800-€7,500, backed by Manifera's 11+ years of accurate scope estimation across 160+ projects. 🛡️
+LaunchStudio delivered within the quoted 9 days at the quoted €1,600. Wessel's total for a working launch (€2,665 already spent plus €1,600) still came to more than a single fixed-price engagement from the start would have cost. That's the lesson he now shares with other founders considering hourly arrangements.
 
-His fixed-price rescue: €1,600, delivered in 9 days - after €2,665 already burned on hourly billing that went nowhere. 🚀
+"I kept saying yes to 'just a few more hours' because each individual ask sounded small. By the time I stopped and got a fixed quote instead, I'd already spent more than double my original estimate for work that still wasn't done." - Wessel Kramer, FitCoach
 
-👉 Read why fixed pricing wins: https://launchstudio.eu/en/blog/fixed-pricing-beats-hourly-rates-ai-startup-development
+Does your development budget have a ceiling, or just an hourly rate?
+
+https://launchstudio.eu/en/blog/fixed-pricing-beats-hourly-rates-ai-startup-development
 
 #FixedPricing #LaunchStudio #Manifera #AINativeFounder #SaaS #StartupCosts

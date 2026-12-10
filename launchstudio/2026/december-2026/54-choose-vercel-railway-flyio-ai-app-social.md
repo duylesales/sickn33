@@ -1,23 +1,30 @@
-🚨 Her nightly AI job kept failing on Vercel. She thought she had to migrate her ENTIRE app. She only needed to move ONE piece. 🧩
+CASE FILE: One nightly job that didn't fit its platform
 
-Every hosting platform has fans who swear it's the only right choice. Reality: it depends on your architecture, not what's trending: 🧠
+SUBJECT: Liv Dijkema, wildlife photography tour operator in Drachten.
 
-⚡ VERCEL - best for standard Next.js apps, edge-ready, but watch serverless time limits for heavy processing
-🚂 RAILWAY - best for background jobs, persistent databases, Heroku-like simplicity
-✈️ FLY.IO - best for global low-latency needs, more control, more complexity (often overkill for a first launch)
+PRODUCT: NatuurGids, built in Lovable. AI-personalised wildlife-spotting recommendations by location, season and time of day. Deployed on Vercel by default, because that's what Lovable's deployment flow suggested.
 
-The decision framework: ✅
-1️⃣ Standard Next.js app? → Vercel
-2️⃣ Background jobs that don't fit serverless? → Railway
-3️⃣ Proven global latency needs? → Fly.io
-4️⃣ Unsure? → Start with Vercel
+SYMPTOM: A nightly background job that processes and cross-references large wildlife-sighting datasets kept hitting Vercel's serverless execution time limits, and failed intermittently for weeks.
 
-🗄️ Hidden decision #2: none of these 3 platforms are database products. Wrong compute+database pairing (e.g. serverless functions with no connection pooler) can max out your database's connection limit under real load - pick a proven pairing (Vercel+Supabase, Railway+Railway Postgres, Fly.io+Fly Postgres).
+PRIOR ATTEMPTS: Several workarounds tried by Liv herself. None worked.
 
-At **LaunchStudio**, backed by Manifera's DevOps experience across 160+ projects, we match the platform to YOUR architecture - including hybrid setups. 🛡️
+DIAGNOSIS (LaunchStudio):
+- The frontend and typical request patterns fit Vercel well.
+- The nightly background processing fundamentally didn't fit a serverless model with strict time limits.
 
-Her fix: kept the frontend on Vercel, moved just the nightly job to Railway. Zero disruption, problem solved. 🚀
+REMEDY (hosting architecture remediation, €1,850, 7 business days):
+- No full platform move.
+- A hybrid setup: frontend and typical API routes stay on Vercel.
+- Only the background processing job migrates to Railway, where it runs without those execution time constraints.
 
-👉 Read the full hosting decision guide: https://launchstudio.eu/en/blog/choose-vercel-railway-flyio-ai-app
+OUTCOME:
+- The nightly job, after weeks of intermittent failure, ran reliably every night after the migration.
+- Zero disruption to the user-facing frontend, which stayed on its original Vercel deployment throughout.
+
+STATEMENT: "I assumed I had to move everything to a different platform. LaunchStudio explained I only needed to move the one piece that didn't fit - the nightly job - and leave everything else exactly where it was working fine." - Liv Dijkema, NatuurGids
+
+Which part of your app is fighting its hosting platform?
+
+https://launchstudio.eu/en/blog/choose-vercel-railway-flyio-ai-app
 
 #Vercel #Railway #LaunchStudio #Manifera #AINativeFounder #DevOps

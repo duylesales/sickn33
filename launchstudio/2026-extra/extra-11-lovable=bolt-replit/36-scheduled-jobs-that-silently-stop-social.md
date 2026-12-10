@@ -1,21 +1,41 @@
-🚨 Steven Bogaerts built Huurmaat in Lovable to manage short-term equipment rentals for 90 businesses across Gelderland. A nightly background cron job sent return reminders and reconciled billing. When an API credential expired, the background job failed silently for five weeks - resulting in €6,000 in uncollected late fees before anyone noticed. 😳
+Huurmaat's silent scheduled jobs, in numbers.
 
-Frontend features show errors immediately; background jobs fail in complete silence. Here's how to monitor them: 🧠
+~90 businesses
+Use Steven Bogaerts's Huurmaat, built in Lovable, to manage short-term equipment rentals across Gelderland.
 
-❌ Relying on scheduled cron jobs without external heartbeat monitoring to detect silent failures
-❌ Failing to handle job timeouts when background workloads exceed serverless execution limits
-❌ Missing concurrency locks, causing duplicate reminder emails and multiple billings
-❌ No dead-letter queues to inspect and replay failed tasks after external provider outages
+2 key jobs
+A nightly job sending return reminders the day before equipment was due, and a weekly job reconciling payments with the provider.
 
-✅ Integrate external heartbeat monitors (e.g. Better Uptime or Cronitor) that alert if jobs miss a run
-✅ Break large batch operations into chunked, asynchronous queues with automatic retries
-✅ Enforce database advisory locks to ensure jobs run strictly once per schedule
-✅ Implement dead-letter queues capturing failed records with detailed error payloads for instant replay
+1 deploy
+On a Tuesday in March, it renamed the function both jobs pointed at. Both stopped.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden asynchronous queues and background workers so critical tasks never fail unnoticed. ⏱️
+5 weeks
+Before anyone noticed. The app itself worked perfectly.
 
-His result: Steven Bogaerts implemented job inventory and heartbeat monitoring in 5 business days for €2,400 (job inventory, heartbeat monitoring, idempotency/locking, batching, manual triggers). Two subsequent provider outages were detected within one hour instead of weeks, and late returns normalized immediately. 🚀
+2 double charges
+Missed, because the reconciliation job that would have caught them wasn't running. Late returns climbed, because nobody was reminded. A complaint about a late fee was the first hint.
 
-👉 Prevent silent background job failures from sabotaging your SaaS: https://launchstudio.eu/en/blog/scheduled-jobs-that-silently-stop
+7 jobs
+Found in the inventory. Three nobody remembered existed. One had never run successfully.
+
+7 heartbeat monitors
+Alerting when a successful run is overdue. Plus idempotency, so a repeated run can't duplicate reminders or charges, locking against overlap, batching and resumability for the reconciliation job, which had outgrown its execution window, and a manual trigger for each job.
+
+1 clock change
+Had caused an earlier double-send. Scheduling now runs on a fixed reference time.
+
+Within an hour
+How fast two later failures, a credential rotation and a provider timeout, were detected. Not weeks.
+
+A fortnight
+Until late returns fell back to their previous level.
+
+5 business days, €2,400
+
+"My app was up the whole time. It just quietly stopped doing three of the things it was for, and nothing anywhere was capable of telling me." - Steven Bogaerts
+
+Would you know if one of your scheduled jobs stopped running tonight?
+
+https://launchstudio.eu/en/blog/scheduled-jobs-that-silently-stop
 
 #BackgroundJobs #CronJobs #DevOps #Monitoring #LaunchStudio #Manifera

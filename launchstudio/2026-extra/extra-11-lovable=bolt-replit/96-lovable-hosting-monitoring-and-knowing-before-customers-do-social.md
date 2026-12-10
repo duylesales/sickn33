@@ -1,21 +1,31 @@
-🚨 Bram Kooistra's Sleutelkluis sends door codes for about 400 holiday rentals around Zandvoort and Haarlem. Guests get their code by email the day before arrival. For nine days, not one was delivered - and the app recorded every email as sent. 😳
+Nine days of door codes that never arrived. Sleutelkluis, phase by phase.
 
-Nothing was down. Nothing errored. Guests were standing outside locked houses. Here's what "the site is up" doesn't tell you: 🧠
+PHASE 1: Everything looks fine
+Bram Kooistra built Sleutelkluis with Lovable, key-box and access code management for property managers with about 400 apartments and beach houses around Zandvoort and Haarlem. Guests get their door code by email the day before arrival. There was no monitoring of any kind. The site was up.
 
-❌ No monitoring of any kind
-❌ Email authentication records that no longer met the provider's tightened rules
-❌ "Sent" treated as "delivered"
-❌ Property managers absorbing the problem by phone, assuming guests weren't checking their inbox
+PHASE 2: The silent change
+The email provider tightened its authentication requirements, and the sending domain's records no longer met them. Code emails were rejected at the receiving end, not visibly bounced. The application recorded them as sent.
 
-✅ Error tracking across frontend and server - which immediately surfaced two more failures
-✅ Email authentication fixed and tested against four major providers, with delivery status fed back per booking
-✅ Uptime checks against a page that hits the database, plus run logging and a 06:00 alert for the nightly code job
-✅ A business-level check: codes sent versus arrivals expected, routed to Bram's phone
+PHASE 3: Nine days
+Arriving guests got nothing. Property managers handled growing volumes of calls, assuming guests weren't checking their inboxes. Then one manager cross-checked with three guests: nothing had arrived, not even in spam.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we set up monitoring so you know before your customers do. 🔔
+PHASE 4: The fix, six business days
+- Error tracking across frontend and server, sensitive fields scrubbed, immediately surfacing two unrelated failures, including large photo uploads failing since spring.
+- Email authentication records corrected, delivery tested against four major providers.
+- Delivery status fed back into the app, so a failed send is recorded against the booking, with an alert above a failure threshold.
+- External uptime checks against a page that exercises the database.
+- The nightly code-preparation job logged, with an alert if no run is recorded by 06:00.
+- A business-level check comparing codes sent against expected arrivals, the signal that would have caught this in a day.
+- Urgent alerts routed to Bram's phone, and a weekly review routine written down.
+€2,900.
 
-His result: six business days and €2,900 later, the business-level check has fired twice - a provider outage and a stopped booking import - both caught within hours instead of days. Two property managers cited the change when extending their contracts. 🚀
+PHASE 5: Since
+The business-level check has fired twice, once for a provider outage and once for a stopped booking import, both caught within hours. Two property managers cited the change when extending contracts.
 
-👉 Monitoring - knowing before customers do: https://launchstudio.eu/en/blog/lovable-hosting-monitoring-and-knowing-before-customers-do
+"For nine days my product told me it had sent four hundred emails, and not one of them had been delivered. Nothing was down. Nothing errored. Guests were standing outside locked houses." - Bram Kooistra
+
+Would you know today if your most important email stopped arriving?
+
+https://launchstudio.eu/en/blog/lovable-hosting-monitoring-and-knowing-before-customers-do
 
 #Monitoring #Lovable #EmailDeliverability #Hospitality #LaunchStudio #Manifera

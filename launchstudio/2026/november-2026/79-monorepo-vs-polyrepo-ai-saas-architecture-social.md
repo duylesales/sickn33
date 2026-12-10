@@ -1,19 +1,31 @@
-🗂️ Karim's field service dispatch tool sprawled across 7 repos in 18 months - a **Lovable** web app, a mobile app, a marketing site, an optimization backend, 3 admin tools - each scaffolded independently. His team lost half a day per sprint just coordinating shared type changes. 😵
+A letter to the founder whose team loses half a day per sprint to repo coordination
 
-Nobody chooses polyrepo sprawl on purpose - it's just what happens when every new service gets its own repo by default.
+Dear founder,
 
-❌ Shared type changes requiring coordinated PRs across 3+ separate repos
-❌ CI and tooling configuration quietly drifting between every repository
-❌ New hires spending weeks learning which of five configs is the "correct" one
+If one API change means three pull requests in three repositories, the problem isn't your team. It's the layout.
 
-✅ A single, properly tooled monorepo with git history fully preserved
-✅ Build-graph-aware CI (Turborepo) that only rebuilds what actually changed
-✅ Shared packages engineers import directly - no copy-paste, no version drift
+Karim, founder of a field service dispatch tool, had grown his AI-native product across seven separate repositories over eighteen months: a Lovable-built web app, a mobile app, a marketing site, a dispatch-optimisation backend, and three internal admin tools, each scaffolded on its own.
 
-At LaunchStudio, we don't just merge folders - we impose the package boundaries that make consolidation actually reduce coordination cost. 🧩
+What it cost:
+- six engineers regularly losing half a day per sprint,
+- spent coordinating shared type changes across three of those repos,
+- every time the dispatch API contract changed.
 
-Karim's team cut a change touching both API contract and frontend from ~2 days of coordination to a single same-day PR. (€3,300 (Relaunch & Scale Package) - 11 business days.) 🚀
+What LaunchStudio did:
+- merged the six actively developed repos into one properly tooled monorepo,
+- used a history-preserving git migration,
+- configured Turborepo so CI builds only the packages that changed,
+- extracted shared types and UI components into internal packages the whole team can import.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/monorepo-vs-polyrepo-ai-saas-architecture
+€3,300 with the Relaunch & Scale Package, in 11 business days.
+
+The cross-repo coordination overhead disappeared. A change touching both the API contract and the frontend went from roughly two days of coordination to a single same-day pull request.
+
+One repo, one pull request,
+The LaunchStudio team
+
+P.S. How many repositories does your next API change have to touch?
+
+https://launchstudio.eu/en/blog/monorepo-vs-polyrepo-ai-saas-architecture
 
 #LaunchStudio #Manifera #AISaaS #Monorepo #EngineeringArchitecture

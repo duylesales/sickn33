@@ -1,19 +1,28 @@
-📋 Dario built a contract manager for freelancers using **Lovable** - then scored his own prototype and landed at 52 out of 100.
+Score your own prototype before you talk to a development partner. Tick what's true:
 
-Most founders don't act on a single moment of clarity - they act after a slow buildup of nagging doubts. Turn that vague unease into a real number with an 8-category decision matrix.
+☐ Your Stripe checkout runs entirely client-side
+☐ Row Level Security exists in your schema but has never been tested with a second account
+☐ You'd describe the problem as "something might be off"
+☐ You expect a partner to spend weeks on discovery
+☐ You don't know how your payment flow behaves in a traffic spike
 
-❌ RLS "present in the schema" but never tested against a second account (worth 0-5 of 15 points)
-❌ A Stripe checkout that's entirely client-side, with no backend webhook confirming payment
-❌ "I'd feel mostly comfortable" isn't the same as being able to prove it
+How many did you tick?
 
-✅ Score RLS, payments, secrets, monitoring, deployment, load, compliance, and founder confidence out of 100
-✅ Your total maps directly to a package tier - Launch Ready, Launch & Grow, or Relaunch & Scale
-✅ A specific score turns vague unease into a precise, itemized scope
+Dario Conti, an Italian founder, built a contract-management tool for freelance creatives in Lovable: drafting, sending and tracking e-signatures on client contracts. Before contacting anyone, he ran his prototype through a scoring matrix. Result: 52 points.
+✔ Respectable on deployment and monitoring.
+✔ 0 on payment-flow verification: his Stripe checkout was entirely client-side.
+✔ Only 5 on RLS: present in the schema, never tested against a second account.
 
-At LaunchStudio, we've been scoring and fixing exactly these gaps since 2014 through Manifera, across 160+ delivered projects. 🛡️
+That itemised score gave him a precise opening with LaunchStudio's Amsterdam account team. No broad discovery process. The engagement went straight to the two weak categories:
+✔ RLS policies scoped to auth.uid(), implemented and tested across every contract and client table,
+✔ the client-side Stripe flow replaced with a signed, idempotent webhook that confirms payment before granting access.
 
-Dario's two weakest categories got fixed and he re-scored at 93/100 - zero data-exposure risk, zero dropped transactions. (€1,900 Launch Ready package - 7 business days.) 🚀
+€1,900 with the Launch Ready package, production-hardened and deployed in 7 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/decision-matrix-score-ai-prototype-need-launchstudio
+After hardening, the contract manager re-scored at 93 points on the same matrix. Zero data-exposure risk between freelance accounts. And when a newsletter feature later sent a traffic spike, the payment flow handled it with no dropped transactions.
+
+Which category of your prototype would score zero today?
+
+https://launchstudio.eu/en/blog/decision-matrix-score-ai-prototype-need-launchstudio
 
 #LaunchStudio #Manifera #AISaaS #ProductionReady #StartupFounders

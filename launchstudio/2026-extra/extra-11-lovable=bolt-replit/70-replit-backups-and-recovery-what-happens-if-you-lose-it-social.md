@@ -1,21 +1,25 @@
-🚨 Daan Poelman's Voorraadje tracks stock for six specialist shops around Venlo. An agent session asked to tidy the schema removed a column it judged unused. It held the purchase price of roughly 90,000 stock movements - fourteen months of values. Daan found out nine days later. His backups kept seven days. 😳
+Myths about backups and agent-generated migrations.
 
-What saved him was a forgotten export on his own laptop. Here's what a backup strategy actually needs: 🧠
+Daan Poelman built Voorraadje on Replit, a stock-tracking tool for six specialist shops around Venlo: a bicycle dealer, two bookshops, a lighting retailer and two hardware stores.
 
-❌ Automated backups with a retention window shorter than the time it takes to notice
-❌ No point-in-time recovery enabled
-❌ An agent session holding credentials that can drop columns
-❌ A restore that has never been rehearsed - so it is a hypothesis, not a plan
+MYTH: An agent tidying your schema only removes what's unused.
+FACT: A session asked to tidy the schema dropped a column it judged unused. It held the purchase price for each stock movement, shown on no screen but used by the annual valuation report. Fourteen months of values, across roughly 90,000 movements.
 
-✅ Point-in-time recovery, plus a weekly automated export to a second provider
-✅ Soft deletion and an audit trail on the tables that matter
-✅ Separate credentials for destructive changes - and a manual snapshot before every data migration
-✅ A restore rehearsed end to end, and timed
+MYTH: Automated backups have you covered.
+FACT: Daan found out nine days later, when a shop's valuation report came back as zeros. Backups kept seven days. Point-in-time recovery wasn't enabled on his tier.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we make recovery a known quantity before you need it. 💾
+MYTH: If it's gone from the backups, it's gone.
+FACT: A manual export he'd taken three months earlier and left on his laptop saved three months of prices. Six weeks were rebuilt from supplier invoices for four shops, and written off for the other two after a hard conversation.
 
-His result: seven business days and €3,800 later, three months of data were reconstructed and a restore now takes 34 minutes, rehearsed twice since. Two shops lost six weeks of valuation history and stayed - though Daan calls it the worst conversation of his working life. 🚀
+MYTH: The fix is just better backups.
+FACT: The fix was also about permissions and process. Point-in-time recovery enabled. A weekly export to a second provider. Versioned file storage. Soft deletion and an audit trail on stock tables. App credentials separated from a set holding destructive rights, so no agent session can drop anything. Data-touching migrations read by Daan and preceded by a manual snapshot. A restore rehearsed, timed at 34 minutes. €3,800, completed in 7 business days.
 
-👉 What happens if you lose your Replit data: https://launchstudio.eu/en/blog/replit-backups-and-recovery-what-happens-if-you-lose-it
+Both shops stayed. Nothing has been lost since, and the restore has been rehearsed twice more.
+
+"My backups were seven days old and the mistake was nine days old. Two days. The only reason I recovered anything was a file I had forgotten about on my own laptop." - Daan Poelman
+
+How long would it take you to notice a missing column, and is that inside your backup window?
+
+https://launchstudio.eu/en/blog/replit-backups-and-recovery-what-happens-if-you-lose-it
 
 #Replit #Backups #DisasterRecovery #DataLoss #LaunchStudio #Manifera

@@ -1,19 +1,23 @@
-🔥 Elena built a prototype using **AI builders** - elena founded a legaltech saas that allowed law firms to upload thousands of past contracts and "chat" with their archives, but discovered critical architectural and security bottlenecks before going live. 🧠
+Elena's legal AI before and after consolidating her data stack.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Elena founded a LegalTech SaaS that lets law firms upload thousands of past contracts and chat with their archives. Her MVP ran on Bubble, with user accounts in Airtable and document embeddings in a managed Pinecone index. Then a massive London law firm uploaded 2 million legal documents in a week.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+BEFORE ➜ AFTER
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Accounts in Airtable, vectors in Pinecone ➜ Everything, including 15 million vectors, migrated into one high-performance Supabase PostgreSQL instance with pgvector
+Vectors loosely tied to documents ➜ Foreign-key cascades linking every vector to its source document
+Slow similarity search ➜ HNSW indexing
+Permissions checked by a query to Airtable before every search ➜ Row Level Security enforced by the database, so lawyers can only retrieve their own firm's documents, with no filter an engineer has to remember on each new query
+6 seconds per question: Airtable, then Pinecone, then OpenAI ➜ 300 milliseconds
+A €4,000 Pinecone bill for the month ➜ €450 a month in database hosting
+Losing money on the enterprise contract ➜ Passing the strict security audits of three more London law firms
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LaunchStudio's database architects carried out the consolidation. €12,500 for vector migration, pgvector implementation and indexing, completed in 25 business days.
 
-Elena's application achieved production readiness: By consolidating the architecture, the 6-second query latency dropped to 300 milliseconds. Elena's database hosting costs plummeted from €4,000/month to €450/month. Because the data was now unified and secured by enterprise-grade RLS, she easily passed the strict security audits of three more London law firms. LaunchStudio rebuilt my engine mid-flight. They turned a fragile MVP data structure into an enterprise powerhouse. (€12,500 (Vector Migration, pgvector Implementation & Indexing) - completed in 25 business days.). 🚀
+"LaunchStudio rebuilt my engine mid-flight. They turned a fragile MVP data structure into an enterprise powerhouse." - Elena
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-vector-database-scale-up
+How many systems does one question in your AI product travel through?
+
+https://launchstudio.eu/en/blog/ai-vector-database-scale-up
 
 #LaunchStudio #Manifera #AISaaS #ScalingVectorDatabas #TechFounders

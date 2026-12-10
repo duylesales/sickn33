@@ -1,22 +1,25 @@
-🚨 1 in 12 checkout visitors actually paid. Turns out her Dutch customers just didn't want to pull out a credit card. 💳
+"The normal way" (dramatized, real facts)
 
-Ask a Dutch customer how they want to pay. The answer is almost always: iDEAL. If your SaaS only takes cards, you're quietly excluding a huge chunk of the market: 🧠
+AMBER: People love SchoonPlan in demos. But only about 1 in 12 who reach checkout actually pay.
+FRIEND IN E-COMMERCE: Where do they drop off?
+AMBER: At the payment step itself.
+PROSPECT (in a follow-up conversation): I didn't want to enter a credit card. I'd have paid the normal way.
+AMBER: The normal way?
+PROSPECT: iDEAL. Like I pay for everything else online.
 
-❌ Stripe checkout, generic and card-only = 8% completion rate
-❌ Prospective customers literally said "I'd rather pay the normal way"
+Amber Smeets ran a small cleaning-services coordination business in Vlissingen. She'd built SchoonPlan, scheduling and invoicing for independent cleaning professionals, with Bolt, using the default Stripe checkout Bolt generated. The pricing and the pitch weren't the problem. The payment method was.
 
-The switch to Mollie: ✅
-✅ Native iDEAL support - the payment method Dutch customers already trust
-✅ Recurring mandate system for subscriptions
-✅ Correct Dutch/EU VAT handling
-✅ Idempotent webhook handling (same rigor as Stripe)
+AMBER (to LaunchStudio): Can we move billing from Stripe to Mollie?
+LAUNCHSTUDIO: Yes. Mollie's recurring payment mandates for your monthly subscriptions. The iDEAL redirect flow built correctly. And Dutch VAT handling suited to your small-business customers.
+AMBER: Cost?
+LAUNCHSTUDIO: €2,150 for the Mollie migration and integration, completed in 9 business days.
 
-Bonus gotcha: iDEAL mandate failures don't behave like declined cards - "retry in 3 days" copied from card dunning logic often just fails again. You need re-authorization emails instead. 🔍
+In the first month after the migration, checkout completion rose from roughly 8% to 19%, more than doubling conversion from the exact same top-of-funnel interest.
 
-At **LaunchStudio**, backed by Manifera's Amsterdam-based team's direct familiarity with the Dutch payment landscape, we implement this correctly, not just a checkout button. 🛡️
+"I thought my pricing or my pitch was the problem. It was neither - it was that people didn't want to pull out a credit card. The moment iDEAL was an option, twice as many people who reached checkout actually finished it." - Amber Smeets, SchoonPlan
 
-Her result: checkout conversion MORE THAN DOUBLED - 8% → 19%, same traffic. 🚀
+Does your checkout offer the way your customers actually pay?
 
-👉 Read the complete Mollie integration guide: https://launchstudio.eu/en/blog/complete-mollie-integration-guide-dutch-saas
+https://launchstudio.eu/en/blog/complete-mollie-integration-guide-dutch-saas
 
 #Mollie #iDEAL #LaunchStudio #Manifera #DutchSaaS #AINativeFounder

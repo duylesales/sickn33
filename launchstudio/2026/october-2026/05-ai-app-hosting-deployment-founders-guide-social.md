@@ -1,19 +1,19 @@
-🔥 Thijs built a prototype using **Bolt** - thijs, a freelance marketing consultant in eindhoven, built a content calendar tool using **bolt** for his agency clients, but discovered critical architectural and security bottlenecks before going live. 🧠
+One of Thijs's pilot clients asked a simple question: "What's the real URL, so I can bookmark it?"
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Thijs, a freelance marketing consultant in Eindhoven, had built a content calendar tool with Bolt for his agency clients. Clients could plan social posts, approve content, and see a monthly overview of their publishing schedule. He'd shared the Bolt preview URL with two pilot clients, and they loved it.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+But he had no idea how to move the app from a preview link to his own domain, contentplanner.thijs.nl.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+So he tried deploying to Vercel himself. He got stuck on DNS records, environment variables and SSL. Three days of frustration and YouTube tutorials later, the app finally deployed, and showed a blank page. The environment variables were missing, a mistake that's nearly invisible to anyone who has never read a build log.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LaunchStudio took the Bolt code and handled the whole deployment. Custom domain connected, DNS configured, SSL installed. Environment variables set correctly across staging and production. The build optimised, taking load time from 4.2 seconds to 0.8. Uptime monitoring configured, and one-click rollback, so a future update could never take the app fully offline. €1,100 with the Launch Ready package, completed in 3 business days.
 
-Thijs's application achieved production readiness: Both pilot clients now use the tool daily. Thijs has since onboarded five more agency clients at €79/month each, generating €395/month recurring revenue from a tool that cost him nothing to prototype. I spent three days trying to deploy it myself and failed. LaunchStudio did it in an afternoon. (€1,100 (Launch Ready package) - completed in 3 business days.). 🚀
+Both pilot clients now use the tool daily. Thijs has since onboarded five more agency clients at €79 a month each: €395 a month in recurring revenue from a tool that cost him nothing to prototype.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-app-hosting-deployment-founders-guide
+"I spent three days trying to deploy it myself and failed. LaunchStudio did it in an afternoon." - Thijs
+
+Is your product still living on a preview link?
+
+https://launchstudio.eu/en/blog/ai-app-hosting-deployment-founders-guide
 
 #LaunchStudio #Manifera #AISaaS #AppHostingandDeploym #TechFounders

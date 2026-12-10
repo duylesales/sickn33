@@ -1,19 +1,33 @@
-😳 Sofia's technical co-founder left abruptly - leaving her sole owner of a **Cursor**-built booking platform she had no way to verify was even safe to keep running. 🧠
+CASE FILE: Code inherited from a departed co-founder
 
-Inheriting a codebase means inheriting every shortcut someone else took, with no one left to explain which ones were deliberate and which were oversights.
+SUBJECT: Sofia, who became sole owner of a wellness-studio booking platform after her technical co-founder left abruptly.
 
-❌ Stripe account credentials still tied to the departed co-founder's personal login
-❌ Row Level Security unenabled across every booking table
-❌ A third-party API key hardcoded in a public repository
+SITUATION:
+- The backend was built with Cursor.
+- Her co-founder took with him the only detailed knowledge of how it worked.
+- Studios were already using the platform.
+- Sofia didn't know whether it was safe to keep running, let alone to grow.
 
-✅ A written, itemized audit before any fix work started
-✅ Payment credentials migrated to Sofia's own verified business account
-✅ RLS policies enabled and tested across all tables, exposed key rotated
+APPROACH: Before any further decision, a full audit by LaunchStudio, with a written, itemised report delivered first.
 
-At LaunchStudio, we treat missing context as a finding worth reporting, not a gap to quietly paper over. 🛡️
+EVIDENCE:
+- Stripe account credentials still tied to the departed co-founder's personal login.
+- Row Level Security not enabled on any booking table.
+- A third-party calendar API key hardcoded in a public repository.
 
-Sofia regained full, verified ownership of every critical account and closed three unknown security gaps before any client was affected. 🚀
+REMEDY (after Sofia decided to proceed; Relaunch & Scale Package, €3,200, 11 business days):
+- Payment credentials migrated to Sofia's own business account.
+- RLS policies enabled and tested across all tables.
+- The exposed API key rotated and secured.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-audit-inherited-cofounder-code
+OUTCOME:
+- Sofia regained full, verified ownership of every critical account.
+- Three previously unknown security gaps closed before any studio client was affected.
+
+FINDING: When a technical co-founder leaves, the code is only part of what you inherit. The accounts, the credentials and the shortcuts nobody wrote down come too. An audit first, and decisions second, is the order that keeps you in control.
+
+Whose personal login are your production accounts still tied to?
+
+https://launchstudio.eu/en/blog/choosing-partner-audit-inherited-cofounder-code
 
 #LaunchStudio #Manifera #AISaaS #CodeAudit #StartupFounders

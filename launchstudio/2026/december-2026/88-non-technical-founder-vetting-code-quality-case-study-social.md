@@ -1,19 +1,31 @@
-🔍 Mei couldn't read code. So she built a 4-step process to vet a development partner anyway - before spending a single euro on the full engagement. 🧠
+CASE FILE: A non-technical founder vets her development partner
 
-A polished sales call doesn't tell a non-technical founder anything about whether the delivered code will actually be secure and maintainable.
+SUBJECT: Mei, a former retail buyer in Zwolle, who built StockSense with Cursor: AI reorder timing for independent boutiques.
 
-❌ Trusting a confident pitch with no evidence, process, or trial to point to
-❌ Committing full budget before seeing a single piece of real delivered work
-❌ No independent, technically informed second opinion before signing
+BACKGROUND: A bruising earlier experience with a different agency.
 
-✅ Anonymized sample code with a plain-language explanation of the reasoning
-✅ A small, paid trial scope before the full engagement begins
-✅ An independent review of the trial work before expanding commitment
+HER VETTING PROCESS (self-designed, before committing):
+- Request anonymised sample code, with a plain-language explanation.
+- Ask pointed questions about how mistakes get caught.
+- Start with a small paid trial scope.
+- Have a technically experienced friend independently review the trial work.
 
-At **LaunchStudio**, we welcome exactly this kind of scrutiny - we've been standing behind our process since 2014 through Manifera, across 160+ delivered projects. 🛡️
+TRIAL RESULT:
+- Correctly scoped Row Level Security.
+- Clearly commented code.
+- LaunchStudio proactively flagged an unrelated minor gap outside the trial's scope.
 
-Mei's trial scope came back clean, and the team proactively flagged an unrelated gap outside it. Full engagement delivered: €3,000 (Launch & Grow Package), 12 business days. 🚀
+DECISION: Confident in the process, not just the pitch, Mei went ahead with the full engagement.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/non-technical-founder-vetting-code-quality-case-study
+OUTCOME:
+- StockSense launched with production-grade security and payment infrastructure.
+- Her technical friend's final review confirmed the same quality held across the complete engagement.
+- €3,000 with the Launch & Grow Package, production-ready and deployed in 12 business days, including the initial trial scope.
+
+FINDING: You don't need to read code to judge a development partner. You need a process that lets someone who can read it check the work, on a small scope, before you commit to the full one.
+
+How would you check a development partner's quality before signing the full contract?
+
+https://launchstudio.eu/en/blog/non-technical-founder-vetting-code-quality-case-study
 
 #LaunchStudio #Manifera #AISaaS #NonTechnicalFounder #DueDiligence

@@ -1,21 +1,33 @@
-🚨 Fenna Hoekman built Kookstudio in Zwolle to manage workshop bookings and recipe libraries. Everything flew during local demos. But when 80 participants loaded upcoming dates and recipes simultaneously, pages took 9 seconds to load - because unindexed queries, sequential joins, and uncompressed 4MB food photos drove database CPU to 85%. 😳
+The recipe page that got slower every week (dramatized, real facts)
 
-Prototypes run on 10 rows of mock data. Production runs on thousands. Here's why AI-built databases slow to a crawl under real data: 🧠
+USER: The browse page takes forever now.
+ANOTHER USER: Five seconds. Sometimes nine.
+FENNA: Maybe I need a bigger database plan.
 
-❌ Missing B-tree indexes on foreign keys and filter columns, forcing full table scans on every request
-❌ Frontend fetching entire database records (`SELECT *`) instead of lightweight paginated subsets
-❌ Massive uncompressed images loaded directly from storage without responsive thumbnail resizing
-❌ N+1 query cascades running in loops across nested client-side React components
+Fenna Hoekman's Kookstudio hosts recipes and meal plans for a community of home cooks around Zwolle. It launched fast and grew steadily. By month five, her most active users were complaining.
 
-✅ Audit database slow queries and add composite indexes on frequently filtered columns
-✅ Implement keyset pagination and server-side query projections for all public feeds
-✅ Integrate an automated CDN image transformation pipeline with WebP compression
-✅ Refactor data fetching into optimized PostgreSQL database views and joined Edge RPCs
+One hour of measuring.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we optimize database queries and asset delivery so your app stays fast as your user base scales. ⚡
+ENGINEER: Your browse page makes one query for recipes. Then one per recipe for its author. Then one per recipe for its tags.
+FENNA: How many in total?
+ENGINEER: 121 requests for a page of forty recipes.
+FENNA: Oh.
+ENGINEER: The recipes table has no index on category, so every filtered view reads all 4,300 rows. And photos are served at full upload resolution: 3.8 megabytes each on average, forty per page.
+FENNA: So, not a bigger plan.
+ENGINEER: Four indexes and smaller photos.
 
-Her result: Fenna Hoekman completed the performance overhaul in 5 business days for €2,200 (query optimization, indexes, image pipeline, bundle splitting). Mobile page load dropped from 9 seconds to under 800ms, and database CPU fell from 85% to under 12% during peak holiday bookings. 🚀
+Five business days:
+- three queries collapsed into one nested select,
+- four indexes on the columns actually used for filtering and sorting,
+- an upload pipeline generating thumbnail, card and full sizes in a modern format,
+- the bundle split, so the browse page no longer downloads the recipe editor's dependencies.
 
-👉 Learn how to optimize your Lovable and Supabase app for real production data: https://launchstudio.eu/en/blog/where-time-goes-when-ai-built-apps-get-slow
+The browse page went from five-to-nine seconds to under one second on a mid-range phone over mobile data. The monthly storage and bandwidth bill fell by roughly two-thirds as a side effect. €2,200.
+
+"I had been reading about upgrading my database plan. The actual problem was four missing indexes and photographs the size of posters." - Fenna Hoekman
+
+How many requests does your slowest page actually make?
+
+https://launchstudio.eu/en/blog/where-time-goes-when-ai-built-apps-get-slow
 
 #Performance #Supabase #Lovable #DatabaseOptimization #LaunchStudio #Manifera

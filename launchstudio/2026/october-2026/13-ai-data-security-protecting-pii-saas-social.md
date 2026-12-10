@@ -1,19 +1,29 @@
-🔥 Thomas built a prototype using **Bolt** - thomas, a developer based in utrecht, used **bolt** to build a lightweight compliance management saas for small dental clinics, but discovered critical architectural and security bottlenecks before going live. 🧠
+CASE FILE: Dental clinic documents, one changed ID away
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+SUBJECT: Thomas, a developer in Utrecht. Built a compliance management SaaS for small dental clinics in Bolt: clinic managers upload staff certifications and patient consent logs. A Next.js interface on Supabase, built in two weeks.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+DISCOVERY: A week before launch, Thomas ran a basic penetration test himself.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+EVIDENCE:
+- Changing a user ID in the browser's local storage exposed other clinics' uploaded PDF documents.
+- The AI had connected the database but implemented none of the RLS policies needed to isolate tenants.
+- API routes returned full patient consent records, including names and treatment notes, to any authenticated session, whatever clinic it belonged to.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+RISK: Without the advanced SQL to write multi-tenant policies safely, Thomas was looking at a potential GDPR violation involving patient health data.
 
-Thomas's application achieved production readiness: Thomas launched his SaaS securely to his first five dental clinics. He bypassed a potentially catastrophic GDPR violation involving patient health data that would have ended his business, and he retains full ownership of the secure, documented codebase. I knew how to prompt the UI, but I didn't know what I didn't know about database security. LaunchStudio saved me from a massive liability. (€2,500 (Launch & Grow package) - completed in 5 business days.). 🚀
+REMEDY (LaunchStudio, completed in 5 business days, €2,500, Launch & Grow package):
+- The Supabase instance audited.
+- The Next.js frontend preserved entirely.
+- Strict Row Level Security scoped to clinic_id.
+- API routes rewritten to select only the fields each view needs.
+- Secure, time-limited signed URLs for PDF uploads, blocking unauthorised direct access.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-data-security-protecting-pii-saas
+OUTCOME: Thomas launched securely to his first five dental clinics, avoided a violation that could have ended the business, and keeps full ownership of a secure, documented codebase.
+
+STATEMENT: "I knew how to prompt the UI, but I didn't know what I didn't know about database security. LaunchStudio saved me from a massive liability." - Thomas
+
+Have you tried changing an ID in your own app's browser storage?
+
+https://launchstudio.eu/en/blog/ai-data-security-protecting-pii-saas
 
 #LaunchStudio #Manifera #AISaaS #EssentialAIDataSecur #TechFounders

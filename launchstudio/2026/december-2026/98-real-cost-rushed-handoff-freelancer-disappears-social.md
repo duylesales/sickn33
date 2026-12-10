@@ -1,19 +1,28 @@
-👻 Lars hired a freelancer to add payments and permissions to his **Lovable**-built maintenance app - six weeks later, invoices said "Stripe integration complete" and "permissions system done," and then the freelancer went silent. 🧠
+A letter to the founder whose freelancer stopped answering
 
-When a solo freelancer disappears, the damage is rarely just the lost deposit - it's the undocumented knowledge that walked out the door with them.
+Dear founder,
 
-❌ "Complete" Stripe integration that was actually a client-side flag anyone could manipulate
-❌ A "permissions system" that only hid buttons, with no real data restriction underneath
-❌ No documentation of why any decision was made, and no one left to ask
+An invoice that says "complete" is a claim. Before you rely on it, have someone verify it.
 
-✅ An honest, structured audit before any rebuild decision
-✅ Server-side payment confirmation replacing the manipulable client-side flag
-✅ Enforced permission boundaries at the database layer, not just the UI
+Lars, building a property-maintenance request app with Lovable, hired a freelancer to add payment processing and user permissions on top of the AI-generated frontend. After six weeks, the freelancer went unresponsive. The invoices said "Stripe integration complete" and "permissions system done." Lars couldn't verify either without technical help.
 
-At LaunchStudio, we regularly pick up projects exactly like this - audited first, fixed second, no panic rebuild required. 🛡️
+So he brought the project to LaunchStudio for an honest assessment. What the audit found:
+- the Stripe integration had no server-side webhook at all. Payments were tracked entirely through a client-side flag that any user with browser dev tools could manipulate,
+- the "permissions system" had no Row Level Security behind it, only conditional UI rendering that hid buttons without restricting access to the underlying data.
 
-Lars kept his entire existing frontend and launched with verified payments and enforced permissions. 🚀
+What happened next:
+- Lars kept his entire existing frontend,
+- no full rebuild was needed,
+- he launched with verified server-side payment confirmation and permission boundaries enforced at the database layer.
+€2,500 with the Launch & Grow Package, 9 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/real-cost-rushed-handoff-freelancer-disappears
+Hidden buttons look like permissions in a demo. Only the database layer decides who can actually read the data.
+
+Verify before you trust,
+The LaunchStudio team
+
+P.S. If your developer disappeared tomorrow, could you verify what their last invoice says they built?
+
+https://launchstudio.eu/en/blog/real-cost-rushed-handoff-freelancer-disappears
 
 #LaunchStudio #Manifera #AISaaS #FreelancerRisk #FounderTips

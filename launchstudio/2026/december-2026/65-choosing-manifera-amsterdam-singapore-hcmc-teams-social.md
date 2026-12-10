@@ -1,19 +1,36 @@
-🌍 Freya built a cross-border payroll tool using **Cursor** - then almost ruled out LaunchStudio because the engineering team is based in Ho Chi Minh City.
+A Norwegian founder, EU payroll rules, and an engineering centre in Ho Chi Minh City. In numbers.
 
-Founders researching LaunchStudio often stumble on the same question: three offices, Amsterdam, Singapore, Ho Chi Minh City - which one actually works on my project?
+1 founder
+Freya Bakke, from Norway, who used Cursor to build a prototype helping small companies run payroll for remote employees across multiple EU countries.
 
-❌ Assuming a single-city agency means faster, simpler communication
-❌ Worrying that an overseas engineering center means losing time-zone overlap
-❌ Not realizing account management and engineering execution can run on different clocks - on purpose
+1 assumption
+That a project this specific to European payroll regulation needed a purely European team. She nearly ruled out LaunchStudio when she saw Ho Chi Minh City listed as its primary engineering centre.
 
-✅ Amsterdam handles scoping and account management on full CET overlap with European founders
-✅ Ho Chi Minh City's senior engineering team works hours ahead of CET, not behind - work keeps moving overnight
-✅ Every engagement draws on all three offices automatically, matched to what your project needs
+1 quick call
+With LaunchStudio's Amsterdam-based account management, which explained the structure.
 
-At LaunchStudio, we've been running this exact three-city structure since 2014 through Manifera, across 160+ delivered projects. 🛡️
+Amsterdam
+Where her scoping conversation, requirements and compliance context stayed, entirely within CET working hours.
 
-Freya woke up most mornings to a build that had already progressed overnight - every feedback round resolved same-day. (€3,100 Launch & Grow package - 11 business days.) 🚀
+Ho Chi Minh City
+Where senior engineers did the RLS policy work, Stripe Connect payout wiring and deployment hardening, overnight relative to her schedule. Most mornings she woke up to a build that had already moved forward.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-manifera-amsterdam-singapore-hcmc-teams
+Singapore
+Not involved. Her client base was entirely European, so the structure routed work only to the offices her case actually needed.
+
+Same day
+How every feedback round was resolved, thanks to the Amsterdam/Ho Chi Minh City handoff.
+
+€3,100 and 11 business days
+Launch & Grow package, production-hardened and deployed.
+
+The result
+A payroll tool launched with full RLS-scoped multi-tenant data isolation and a secure, tested Stripe Connect payout flow.
+
+Where engineers sit matters less than where the context lives and how the handoff works. Freya's compliance context never left her time zone. Only the build work travelled.
+
+Is your next development decision based on a location, or on how the work actually flows?
+
+https://launchstudio.eu/en/blog/choosing-manifera-amsterdam-singapore-hcmc-teams
 
 #LaunchStudio #Manifera #AISaaS #GlobalEngineering #StartupFounders

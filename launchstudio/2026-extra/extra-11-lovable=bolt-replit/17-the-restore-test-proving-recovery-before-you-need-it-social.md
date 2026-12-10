@@ -1,21 +1,35 @@
-🚨 Bas Oosterhuis ran Sportief, a gym membership platform in Almere. When a developer accidentally executed a destructive database migration without a WHERE clause, Bas assumed his daily automated backups had him covered. But when he tried to recover, the restore had never been rehearsed - leaving gyms unable to check in members for 18 hours. 😳
+A letter to the founder who has daily backups and has never restored one
 
-An unverified backup is an unverified hypothesis. You don't have backups until you have tested the restore: 🧠
+Dear founder,
 
-❌ Relying on platform-managed backup toggles without ever running an actual recovery drill
-❌ Point-in-Time Recovery (PITR) disabled on default tiers, losing hours of live transactions during an outage
-❌ Database backups taken without associated storage bucket snapshots, breaking image and file associations
-❌ No documented Recovery Time Objective (RTO) or step-by-step restoration runbook
+Rehearse the restore before the morning you need it.
 
-✅ Automate scheduled restore rehearsals into an isolated staging environment
-✅ Enable Point-in-Time Recovery to allow surgical rollbacks to the second before an incident
-✅ Synchronize database dumps with object storage bucket snapshots for referential integrity
-✅ Document and test a verified disaster recovery runbook with guaranteed RTO under 30 minutes
+Bas Oosterhuis runs Sportief, a membership and scheduling platform used by six amateur sports clubs around Almere. On a Tuesday evening, a migration meant to normalise membership types was generated, reviewed and run against production. It transformed the wrong column, overwriting eleven days of renewals with default values.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we design disaster recovery protocols that turn catastrophic outages into routine 20-minute rollbacks. 🛡️
+On Wednesday morning, treasurers from two clubs reported members showing as unpaid. Bas had daily backups. He had never restored one.
 
-His result: Bas Oosterhuis completed the recovery overhaul in 5 business days for €1,850 (recovery configuration, file backup, rehearsed restore, staging environment). Sportief now has an automated recovery procedure verified at 18 minutes with zero data loss, giving gym owners total peace of mind. 🚀
+Recovery took nine hours, not the one he expected:
+- the latest backup restored cleanly into a scratch project,
+- but the schema had changed since, so the data couldn't be pushed back directly,
+- renewals the payment provider recorded after the backup had to be reconciled with the restored rows by hand,
+- uploaded logos and member photos, stored separately, were unaffected, which he confirmed only after two hours of worry, having never checked what was in scope.
 
-👉 Learn why your backups are useless until you test the restore process: https://launchstudio.eu/en/blog/the-restore-test-proving-recovery-before-you-need-it
+Afterwards:
+- point-in-time recovery enabled,
+- file storage backed up on its own schedule,
+- a written restore procedure, rehearsed and timed at 40 minutes,
+- a staging environment, so migrations never run first against production,
+- alerts on backup failure.
+
+Four months later, another migration error was resolved in 50 minutes using the written procedure, with no customer noticing. Recovery configuration, file backup, rehearsed restore and staging: €1,850, completed in 5 business days.
+
+"I had backups. What I didn't have was any idea what restoring one involved, and I found out on the morning I could least afford to." - Bas Oosterhuis
+
+Time your restore,
+The LaunchStudio team
+
+P.S. Do you know what your backups don't include?
+
+https://launchstudio.eu/en/blog/the-restore-test-proving-recovery-before-you-need-it
 
 #DevOps #Backups #DisasterRecovery #Database #LaunchStudio #Manifera

@@ -1,19 +1,39 @@
-🔍 Priya Nataraj tested her **Windsurf**-built freelance marketplace flawlessly for five weeks - as the only user. She never saw what happened once freelancers and clients were both live at once. 🧠
+A marketplace that only worked with one user. Priya's launch, in numbers.
 
-Cursor and Bolt aren't bad at security because the models are careless - they're optimized to pass a smoke test, not to survive a second real user.
+5 weeks
+Priya Nataraj spent in Windsurf building a freelance marketplace connecting boutique video editors with small e-commerce brands: escrow-style payments, portfolio uploads, and a matching algorithm she tuned herself.
 
-❌ RLS scaffolded in the schema but every `projects` and `payouts` table readable by any authenticated user
-❌ Escrow release logic running entirely client-side, with no server-side check before funds moved
-❌ A demo that works perfectly, because in a demo, only you are logged in
+1 user
+Every test she ran worked beautifully, with her as the only user. She hadn't considered both sides of every transaction being live at once, each expecting files and payment details to stay private.
 
-✅ RLS policies scoped to both client and freelancer roles, verified with adversarial testing
-✅ Escrow release rebuilt as a signed backend function triggered only by verified Stripe events
-✅ Sentry monitoring across both payment paths, catching what a smoke test never would
+2 weeks
+Before her planned launch, she brought in LaunchStudio.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+2 tables
+projects and payouts. Windsurf had scaffolded RLS in the schema, but left both readable by any authenticated user.
 
-Priya launched on schedule with 340 freelancers onboarded in month one and zero cross-account data exposure incidents. (€3,100 (Launch & Grow Package) - production-ready and deployed in 9 business days.) 🚀
+0 server checks
+The escrow release ran entirely client-side, with nothing confirming a client had approved final delivery before funds moved.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/cursor-vs-bolt-vs-launchstudio-finish-saas
+3 fixes
+- RLS policies scoped to both client and freelancer roles.
+- Escrow release rebuilt as a signed backend function, triggered only by verified Stripe events.
+- Sentry monitoring across both payment paths.
+
+9 business days
+Production-ready and deployed. €3,100 with the Launch & Grow Package.
+
+On schedule
+Priya launched when she'd planned to.
+
+340
+Freelancers onboarded in the first month.
+
+0
+Cross-account data exposure incidents, including in a coordinated beta test where she deliberately tried to open another account's project files and was blocked at the database layer.
+
+Have you tested your app with two users who shouldn't see each other's data?
+
+https://launchstudio.eu/en/blog/cursor-vs-bolt-vs-launchstudio-finish-saas
 
 #LaunchStudio #Manifera #AISaaS #CursorAI #BoltAI

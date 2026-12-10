@@ -1,19 +1,31 @@
-⚡ Marcus built Transcriptly, an AI meeting-transcription platform, with **Bolt** - committed to a year of reserved GPU capacity to cut API costs, then watched utilization sit at 28% while latency got worse. 🧠
+CASE FILE: Reserved GPUs running at 28%
 
-If your reserved GPU cluster isn't tuned with proper batching, calibrated autoscaling, and real monitoring, you're paying for capacity that never delivers the savings the reservation promised.
+SUBJECT: Marcus Ohene, founder of Transcriptly, an AI meeting-transcription platform built with Bolt on a fine-tuned Whisper model.
 
-❌ A serving layer that isn't batching requests efficiently, leaving expensive GPU capacity mostly idle
-❌ Reactive autoscaling that lags demand exactly when users need capacity most
-❌ No real monitoring to catch degraded performance before users notice
+DECISION: As usage passed 40,000 minutes a day, he committed to a one-year reserved GPU package to escape rising per-minute API transcription costs.
 
-✅ A properly tuned serving stack with request batching and dynamic quantization
-✅ Predictive autoscaling calibrated to the product's actual daily traffic curve
-✅ Real monitoring with alerting on utilization and latency thresholds
+SYMPTOMS (three months in):
+- The cloud bill dropped as expected.
+- Peak-hour transcription latency got worse, not better.
+- His home-made dashboard showed GPU utilisation around 28% most of the day.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+DIAGNOSIS:
+- The serving layer wasn't batching requests efficiently.
+- Autoscaling was reactive, not predictive, so capacity lagged demand exactly when users needed it most.
 
-GPU utilization rose to 74% during peak hours and transcription latency dropped by more than half. (€4,200 (Relaunch & Scale Package) - production-ready and deployed in 11 business days.) 🚀
+REMEDY (LaunchStudio, without changing the reserved capacity commitment, €4,200, Relaunch & Scale Package, 11 business days):
+- The serving stack reconfigured with proper request batching and dynamic quantisation.
+- Predictive scaling calibrated to Transcriptly's actual daily traffic curve.
+- Real monitoring, with alerts on utilisation and latency thresholds.
+- The transcription interface untouched.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/gpu-infrastructure-reserved-instances-vs-managed
+OUTCOME:
+- Peak-hour GPU utilisation up to 74%.
+- Peak-time latency cut by more than half.
+- The reserved capacity now delivers the savings it was bought for.
+
+Is the infrastructure you've paid for actually busy when your users are?
+
+https://launchstudio.eu/en/blog/gpu-infrastructure-reserved-instances-vs-managed
 
 #LaunchStudio #Manifera #AISaaS #GPUInfrastructure #AIInference

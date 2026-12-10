@@ -1,21 +1,23 @@
-🚨 Sem Bruggeman, a freelance vibe coding developer in Groningen, billed €55 an hour. For one driving-school founder he spent eleven hours fixing access rules, removing a service key from the frontend, testing a restore and securing the payment webhook. He invoiced €605 - and, after a discount nobody asked for, collected €340. 😳
+Sem Bruggeman's eleven hours won his client a contract with eleven driving schools. He collected €340.
 
-Six weeks later he learned those fixed access rules had won his client a contract with eleven driving schools. Here's why hourly billing punishes good work: 🧠
+Sem works as a freelance vibe coding developer in Groningen, taking Lovable and Bolt projects to production for founders and small agencies. In his first year he billed €55 an hour.
 
-❌ The faster and better you work, the less you earn
-❌ Discounting before the client even asks
-❌ Prospects negotiating hours instead of outcomes
-❌ Scope that grows without anyone writing it down
+The engagement that changed everything was a booking product for driving schools. Eleven hours of work. Access rules that had let any logged-in user read every booking. A service key removed from the frontend. Backups configured, and a restore tested. Signature verification on the payment webhook.
 
-✅ Price the outcome, not the effort
-✅ A paid assessment, credited against any engagement that follows
-✅ Named packages with fixed prices, delivery times and written exclusions
-✅ Maintenance offered separately - and every change quoted in writing first
+He invoiced €605. Then, without being asked, he offered a discount, and collected €340.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we also work white-label with freelance developers who want production-grade delivery behind their own name. 🤝
+Six weeks later, the founder told him the fixed access rules had been the deciding item in a contract with a chain of eleven driving schools.
 
-His result: one weekend restructuring into fixed packages (€250 assessment, €2,200 production readiness, €5,500 scale-up, €65/month maintenance). Over eight months: fourteen engagements averaging €2,400 in under four days each, nine maintenance clients, and revenue roughly tripled on slightly fewer hours. 🚀
+He spent a weekend restructuring. Hourly billing became three named packages. A paid assessment at €250, credited against any engagement that followed. A production readiness package at €2,200: access rules, secrets, backups with a tested restore, monitoring and a written handover, in five working days. A scale-up package at €5,500 for multi-tenancy, integrations and API work. Maintenance at €65 a month. Exclusions written down. Changes quoted in writing before starting.
 
-👉 Pricing fixed-scope vibe coding work: https://launchstudio.eu/en/blog/vibe-coding-developer-rates-pricing-fixed-scope-work
+The first three prospects after the change accepted without negotiating price. Two asked for the assessment first, and both went ahead.
+
+Over the next eight months, Sem delivered fourteen fixed-price engagements averaging €2,400, in just under four working days on average, and took on nine maintenance clients. His revenue roughly tripled, on slightly fewer hours.
+
+"I invoiced three hundred and forty euros for the eleven hours that won my client a contract with eleven driving schools. The work was not the problem. The pricing was." - Sem Bruggeman
+
+Are you pricing your hours, or what they're worth to your client?
+
+https://launchstudio.eu/en/blog/vibe-coding-developer-rates-pricing-fixed-scope-work
 
 #Freelancing #Pricing #VibeCoding #FixedPrice #LaunchStudio #Manifera

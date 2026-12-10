@@ -1,22 +1,25 @@
-🚨 She'd heard the horror story: an agency "improved" someone's design into something unrecognizable and worse. She was terrified of the same fate. 😰
+"Will you change my design?" (dramatized, real facts)
 
-"We keep your frontend" is easy to SAY. Here's exactly how we make it technically true: 🧠
+YARA: Before anything else. I've heard about an agency that "improved" another founder's interface into something unrecognisable and worse.
+LAUNCHSTUDIO: Then let's start there. Here are the specific files and components that stay completely untouched.
+YARA: All of them?
+LAUNCHSTUDIO: Everything visual. We work in the layers underneath.
 
-✅ Your design is treated as a FIXED constraint, not a starting point to redesign
-✅ API contracts preserved or extended, never broken
-✅ Authentication added AROUND your UI, not through it
-✅ CSS and components stay untouched by default
+Yara Claassen, a hospitality consultant in Terneuzen, had built GastVrij with v0: AI-generated personalised welcome guides for small bed-and-breakfast owners. She had spent weeks refining its warm, distinctive visual design with feedback from six B&B owners testing it.
 
-🔧 Under the hood: an adapter layer translates your frontend's existing calls to the real backend - so the frontend LITERALLY never learns anything changed. Plus branch diffs + visual regression screenshots verify zero unintended drift before anything ships.
+YARA: And what do you add?
+LAUNCHSTUDIO: Authentication, Mollie billing, secure hosting. In rounds. After each one, you check that the visual experience hasn't changed.
 
-The only exceptions? Narrowly-scoped functional fixes (like a loading state) - always communicated first, never a surprise redesign. 🛡️
+Three rounds of infrastructure additions followed. Yara reviewed each one. €2,050 with the Launch Ready Package, live in 10 business days.
 
-She went through 3 rounds of infrastructure additions (auth, Mollie billing, hosting) and checked side-by-side screenshots each time. 📸
+YARA (comparing side-by-side screenshots): Not a single element has shifted.
 
-Result: **zero pixels moved.** Her validated design - tested with 6 real B&B owners - stayed exactly hers. 🚀
+GastVrij launched with the exact design her six B&B owners had already validated and loved, now backed by real authentication, secure storage for guest information, and monthly billing.
 
-Backed by Manifera's engineering culture: respecting validated design beats an engineer's personal taste, every time.
+"I'd heard the horror story about an agency 'improving' someone's design into something worse. LaunchStudio showed me exactly what would change before touching anything, and when it was done, I genuinely couldn't find a single pixel that moved." - Yara Claassen, GastVrij
 
-👉 Read our technical frontend-preservation approach: https://launchstudio.eu/en/blog/how-launchstudio-keeps-frontend-intact-technical-approach
+Has your development partner shown you exactly which files they will and won't touch?
+
+https://launchstudio.eu/en/blog/how-launchstudio-keeps-frontend-intact-technical-approach
 
 #LaunchStudio #Manifera #AINativeFounder #SaaS #ProductDesign

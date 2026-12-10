@@ -1,21 +1,23 @@
-🚨 Lotte Gerritsen spent five months trying to build Klantboek, a client-record tool for 14 therapists around Utrecht. She bounced between Bolt, Cursor, and Replit based on social media hype - restarting her codebase three times from scratch without ever launching or validating her product with a single paying customer. 😳
+After five months and three tools, Lotte Gerritsen believed she wasn't capable of building software. She was wrong about the reason.
 
-Tool-hopping is the most common form of founder procrastination. Here's which AI tool actually fits your technical profile: 🧠
+Lotte wanted to build Klantboek, a simple client-record tool for independent therapists around Utrecht. She started in Replit, because a friend recommended it. She moved to Cursor, after reading that serious developers used it. She gave up on Cursor, because she couldn't tell whether the code it produced was correct. Then she moved to Bolt.
 
-❌ Abandoning functional codebases every time a new AI development tool trends on social media
-❌ Non-technical founders getting overwhelmed by raw Git conflicts and environment configurations in Cursor
-❌ Technical founders getting frustrated by visual builder constraints and hidden abstractions in Lovable
-❌ Failing to recognize that every AI builder requires the exact same production hardening layers to launch
+Three regenerations. None finished.
 
-✅ Non-technical founders: Choose Lovable or Bolt for rapid visual iteration, UI prototyping, and prompt-driven layout
-✅ Technical founders: Choose Cursor for complete codebase control, custom dependencies, and local Git workflows
-✅ Solo educators & learners: Choose Replit for instant container sandboxes and multi-file interactive prototypes
-✅ Commit to ONE tool for the MVP, then partner with LaunchStudio to engineer the production hardening layer
+Then someone asked her a question instead of giving advice. Could she read code well enough to spot a mistake?
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden software built in Bolt, Cursor, Lovable, or Replit - taking any AI prototype to production without rewrites. 🧭
+No. Clearly not. Which meant Cursor had never been a sensible choice for her, and the two weeks lost there said nothing about her ability.
 
-Her result: Lotte Gerritsen committed to a single stack and completed production hardening with LaunchStudio in 8 business days for €3,200 (access rules, data classification, hosting, backups, monitoring). Klantboek launched with 14 therapists 11 weeks later, and Lotte has comfortably added four new features herself in Lovable since. 🚀
+She rebuilt once more, in Lovable, which matched how she described the product: a list of clients, a session form, a notes screen, a simple report. In nine days she had a working version. The backend came wired, exactly what she needed and exactly what she couldn't have assembled herself.
 
-👉 Discover which AI tool matches your technical background and product goals: https://launchstudio.eu/en/blog/bolt-cursor-or-replit-which-fits-which-founder
+Then she stopped iterating, and had the production work done. Access rules so therapists couldn't see each other's clients. Session notes classified and encrypted. Hosting on her own domain. Backups tested. Monitoring. €3,200, completed in 8 business days.
+
+Klantboek launched with fourteen therapists, eleven weeks after she first started. Lotte has added four features herself in Lovable since.
+
+"I thought I was bad at this. I had just spent two months using a tool that assumes you can read the code it writes, which I cannot, and nobody had asked me that question." - Lotte Gerritsen
+
+Does the tool you're building with assume skills you actually have?
+
+https://launchstudio.eu/en/blog/bolt-cursor-or-replit-which-fits-which-founder
 
 #Bolt #Cursor #Replit #Lovable #LaunchStudio #Manifera

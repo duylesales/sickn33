@@ -1,19 +1,30 @@
-🔥 Dr. Aris built a prototype using **AI builders** - dr, but discovered critical architectural and security bottlenecks before going live. 🧠
+Are your AI tests testing the right thing? Tick what's true:
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+☐ Your tests check the exact text the model returns
+☐ A model update can fail most of your suite overnight
+☐ Flaky tests block your CI/CD pipeline
+☐ You can't tell a real regression from a harmless phrasing change
+☐ Nothing checks the model's output against a safety rubric
+☐ Nothing re-runs known cases against the live API
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+How many did you tick? Dr. Aris ticked all six the week before a hospital pitch.
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+Dr. Aris founded a HealthTech SaaS helping nurses triage patient symptoms. A self-taught Python developer, he wrote over 200 PyTest unit tests checking the triage category. Then Anthropic updated the Claude API, the model changed slightly, and 140 tests failed. The advice was still correct; it now said "This is an Emergency" instead of the exact string "Emergency".
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What LaunchStudio's QA engineers rebuilt:
+✔ Structured Outputs, forcing Claude to return strict JSON with a constrained category enum
+✔ A PyTest suite validating the schema and enum, not the exact text
+✔ An LLM-as-a-Judge test, using a cheap, fast model to score triage advice against medical safety guidelines and flag anything below threshold for human review
+✔ A golden dataset of 300 anonymised triage cases with clinician-verified categories, re-run nightly against the live API, so a silent model update shows up as a dashboard alert
 
-Dr. Aris's application achieved production readiness: Aris's testing suite went from permanently broken to 100% reliable. The CI/CD pipeline flowed perfectly, regardless of minor phrasing changes from the AI, and the golden-dataset job gave him an early warning system for future model updates. He passed the hospital's technical audit with flying colors, securing a €180,000 pilot program. LaunchStudio taught me that you can't test AI like a calculator. They built a testing pipeline that actually understands context. (€12,500 (Automated QA Pipeline Rebuild, JSON Schema Enforcement, LLM-as-a-Judge Setup) - completed in 18 business days.). 🚀
+€12,500 for the automated QA pipeline rebuild, JSON schema enforcement and LLM-as-a-Judge setup, completed in 18 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/testing-non-deterministic-ai-models
+The suite went from permanently broken to 100% reliable, with early warning for future model updates. Aris passed the hospital's technical audit and won a €180,000 pilot programme.
+
+"LaunchStudio taught me that you can't test AI like a calculator. They built a testing pipeline that actually understands context." - Dr. Aris
+
+What happens to your test suite the next time your model changes?
+
+https://launchstudio.eu/en/blog/testing-non-deterministic-ai-models
 
 #LaunchStudio #Manifera #AISaaS #TestingNonDeterminis #TechFounders

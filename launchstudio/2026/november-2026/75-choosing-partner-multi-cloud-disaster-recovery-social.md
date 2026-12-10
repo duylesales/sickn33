@@ -1,19 +1,36 @@
-🏥 Oskar signed his first hospital-network customer on his **Lovable**-built scheduling platform - and the contract required a documented disaster recovery plan with a 4-hour RTO. His entire infrastructure ran on one Supabase project with zero tested failover. 30 days on the clock. ⏱️
+A 4-hour recovery promise, tested live. Oskar's platform, in numbers.
 
-A disaster recovery "plan" nobody has actually tested is a hypothesis, not a plan - and the day you find out it doesn't work is the worst possible day to learn that.
+1 hospital network
+Oskar's first customer for his clinical scheduling platform, built with Lovable.
 
-❌ Single-region, single-provider infrastructure with no failover path
-❌ A DR plan that exists only as a document, never executed end-to-end
-❌ Discovering missing secrets and untested DNS cutover mid-incident
+4 hours
+The maximum recovery time objective in the contract, which required a documented disaster recovery plan.
 
-✅ Cross-region data replication with a defined, tested RPO/RTO
-✅ A documented, automatable failover runbook - not tribal knowledge
-✅ A real live failover drill, with actual recovery time measured
+1 Supabase project
+His entire infrastructure, with no tested failover.
 
-At LaunchStudio, we don't just design disaster recovery architecture - we run the drill and hand over the proof it actually works. 🌍
+30 days
+To give the customer's compliance team evidence of a working plan.
 
-Oskar's live failover drill completed in 2h 40m, comfortably inside his hospital customer's 4-hour requirement. (€5,400 (Enterprise Hardening Package) - 14 business days.) 🚀
+3 pieces of work from LaunchStudio, which designed and implemented the failover architecture
+- Cross-region database replication with continuous sync.
+- An automatable failover runbook covering DNS cutover and secret provisioning.
+- A full live failover drill, timed against the contractual target.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-multi-cloud-disaster-recovery
+14 business days
+To design, build and test it. €5,400 with the Enterprise Hardening Package.
+
+2 hours 40 minutes
+The actual recovery time in the live drill, comfortably inside the 4-hour requirement.
+
+0 guesses
+The recovery time was no longer an estimate in a contract. It was a measured number from a real drill.
+
+1 document
+The drill write-up, submitted directly to satisfy the hospital's compliance review.
+
+If your only database went down tonight, how long until you're back, and have you ever measured it?
+
+https://launchstudio.eu/en/blog/choosing-partner-multi-cloud-disaster-recovery
 
 #LaunchStudio #Manifera #AISaaS #DisasterRecovery #CloudInfrastructure

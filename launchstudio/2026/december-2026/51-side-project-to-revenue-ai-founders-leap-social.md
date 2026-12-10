@@ -1,21 +1,31 @@
-🚨 He sat on a tool people already LOVED for 2 years, unpaid - because "turning it into a business" felt like a huge undertaking. It was a login system + a payment button. 💡
+A two-year side project's first euro. OntwerpBieb, step by step.
 
-Thousands of AI-native founders have exactly this: a working side project, zero revenue. The gap feels huge. It isn't: 🧠
+STEP 1: The hobby
+Job Timmermans, a graphic designer in Tiel, built OntwerpBieb with Bolt: AI-generated brand style-guide suggestions from a business's logo and existing materials. For over two years he quietly maintained it as a side project and shared it informally with fellow designers.
 
-❌ "I need to build a real business" - vague, intimidating, unhelpful
-✅ "I need payment infrastructure, real accounts, stable hosting" - concrete, scoped, doable
+STEP 2: The signals
+Dozens of designers used it regularly. Several asked outright: "Is there a paid version with more features?" Job had never charged a cent. He treated it as a hobby, not a business.
 
-The 3 real steps: ✅
-1️⃣ Confirm real demand - ask "would you pay €X/month?" directly
-2️⃣ Add the infrastructure that makes charging possible (1-3 weeks, not a transformation)
-3️⃣ Convert EXISTING users first - your warmest, easiest audience
+STEP 3: The decision
+He finally decided to test whether it could earn money, with a deliberately modest goal: "I just need to be able to charge people, nothing more ambitious than that for now."
 
-💸 The mistake that quietly kills margin: charging €15/month flat while your heaviest users cost €20/month in AI API calls alone. A 5-minute cost-per-user check before pricing prevents this.
+STEP 4: The scope
+LaunchStudio scoped exactly that:
+- real user accounts replacing the informal shared access,
+- Mollie billing for a simple monthly subscription,
+- stable hosting replacing the personal server he'd been running it on.
+€1,900 with the Launch Ready Package, live in 9 business days.
 
-At **LaunchStudio**, backed by Manifera's 11+ years, we handle exactly Step 2 - fast and affordable. 🛡️
+STEP 5: The paid tier
+OntwerpBieb launched its paid tier to the roughly 40 designers already using the free version.
 
-His result: 11 of his ~40 existing users paid within 2 weeks. First-ever revenue from a 2-year unpaid hobby. 🚀
+STEP 6: Two weeks later
+Eleven had converted to the €25/month tier. Job's first-ever revenue from a project he'd run unpaid for over two years, almost entirely from users who were already engaged, with no new marketing.
 
-👉 Read how to make the leap: https://launchstudio.eu/en/blog/side-project-to-revenue-ai-founders-leap
+"I'd been sitting on something people already loved for two years, telling myself 'turning this into a business' was some huge undertaking I wasn't ready for. It turned out to be adding a login system and a payment button. Eleven people paid me in the first two weeks." - Job Timmermans, OntwerpBieb
+
+Are your users already asking whether there's a paid version?
+
+https://launchstudio.eu/en/blog/side-project-to-revenue-ai-founders-leap
 
 #SideProject #LaunchStudio #Manifera #AINativeFounder #SaaS #IndieHacker

@@ -1,21 +1,19 @@
-🚨 Stijn Groenewoud's Aanmelder handles event registration for fourteen organisations around Zwolle - about 60,000 registrations a year, including dietary and accessibility needs. A freelance coordinator borrowed a laptop, typed the first letters of the site, and the admin path appeared from browser history. The session was still valid. 😳
+Stijn Groenewoud's admin page was protected by one thing: nobody knew the address. Then a browser remembered it.
 
-She was looking at fourteen organisations' registration lists - and called Stijn immediately. Here's how admin access really gets reached: 🧠
+Stijn built Aanmelder with Lovable, event registration for fourteen organisations around Zwolle: conference organisers, two municipalities and several trade associations. Around 60,000 registrations a year, including dietary needs, accessibility requirements and sometimes employer details.
 
-❌ An admin page protected only by an "unguessable" address
-❌ Admin rights in a profile column instead of a protected role table
-❌ One shared login, no two-factor, and dormant accounts from former developers
-❌ A one-click export of every customer's data in a single spreadsheet
+The admin page sat at a path he considered unguessable. Access came from an is_admin column on the profile table. No two-factor authentication. One set of credentials shared between Stijn and a part-time colleague. And a button exporting every registration across all organisations as a spreadsheet, added once for a client who wanted their own data.
 
-✅ Server-side authorisation on every admin endpoint, not hidden menu items
-✅ Two-factor enforced, individual accounts, short sessions and re-authentication for sensitive actions
-✅ Per-organisation exports that are logged and attributable
-✅ Purpose-built support views instead of a panel that can do everything
+A freelance event coordinator borrowed a laptop the colleague had used. She typed the first letters of the site, and the admin path appeared from browser history. The session was still valid. She was looking at fourteen organisations' registration lists, recognised competitors' events, and called Stijn immediately.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we lock down the most valuable target in your product. 🔐
+Eight business days of work followed. Admin rights moved to a role users can't write, checked server-side on every admin endpoint. Two-factor enforced on admin accounts. The shared login split into three individual accounts, and two dormant ones removed, one belonging to a developer who'd left the year before. Shorter admin sessions, with re-authentication for sensitive actions. The global export replaced by a logged per-organisation export. Impersonation rebuilt as read-only, with a banner and a full record. An audit trail for every admin action. And four purpose-built support views covering what the panel was really used for. €3,900.
 
-His result: eight business days and €3,900 later, impersonation became read-only with a visible banner and every admin action is in an audit trail. The near-miss was disclosed in writing to all fourteen organisations - and all of them stayed. 🚀
+It was handled as a near-miss, with a written note to all fourteen organisations. All stayed.
 
-👉 Admin panels and the access nobody audits: https://launchstudio.eu/en/blog/ai-app-security-admin-panels-and-the-access-nobody-audits
+"My admin page was protected by the fact that nobody knew the address. Then somebody's browser remembered it." - Stijn Groenewoud
+
+Is your admin panel protected by a role, or by a secret address?
+
+https://launchstudio.eu/en/blog/ai-app-security-admin-panels-and-the-access-nobody-audits
 
 #AppSecurity #AdminAccess #Lovable #TwoFactor #LaunchStudio #Manifera

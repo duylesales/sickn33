@@ -1,21 +1,23 @@
-🚨 Wouter Claassen launched Zaalplanner on `app.zaalplanner.nl` for community halls and sports centres around Tilburg. A month later, search engines indexed an unprotected staging domain (`staging.zaalplanner.nl`), and auth cookies configured on the root domain bled across environments - causing live user sessions to corrupt and staging test accounts to overwrite production data. 😳
+Myths about domains, subdomains and staging.
 
-Managing multi-domain SaaS architecture requires precise subdomain routing, cookie scoping, and canonical redirects: 🧠
+Wouter Claassen runs Zaalplanner, a venue-booking tool built in Lovable for community centres and sports halls around Tilburg. The marketing site and the app both sat on the root domain. A staging copy had been set up months earlier at an address nobody had thought about since.
 
-❌ Allowing search engines to crawl and index private staging environments due to missing headers
-❌ Scoping authentication cookies to the root domain (`.domain.com`), allowing session leakage across staging and production
-❌ Missing canonical 301 redirects between `www` and root apex domains, splitting SEO authority
-❌ Misconfigured CORS policies rejecting valid API requests from brand subdomains
+MYTH: Nobody will find your staging site.
+FACT: A prospect searching for the product found staging first, full of test bookings with real-looking names, because nothing stopped it being indexed. It's now behind a password, excluded from indexing, and the indexed pages were removed through Search Console. They disappeared from search within three weeks.
 
-✅ Protect all staging and development subdomains behind HTTP Basic Auth or VPN IP whitelisting
-✅ Scope authentication cookies strictly to fully qualified hostnames (`app.domain.com`)
-✅ Implement strict 301 canonical redirects and HSTS preloading at the DNS and edge layer
-✅ Configure dedicated email sending subdomains (`mail.domain.com`) isolated from web routing
+MYTH: Moving part of the app to a subdomain is just a DNS change.
+FACT: A venue manager found that logging into the app signed her out of the booking calendar. Cookie configuration hadn't been adjusted. The app now sits deliberately on app., with sessions scoped to the parent domain so both halves share a login.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we configure pristine DNS, subdomain, and routing architectures that eliminate cross-environment security risks. 🌐
+MYTH: Once certificates work on your laptop, they work.
+FACT: Certificates were verified across all four hostnames, on a phone over mobile data, with the canonical form fixed by permanent redirects and the original preview address redirected.
 
-His result: Wouter Claassen completed the domain structure overhaul in 3 business days for €1,600 (domain structure, staging protection, session scoping, certificates, redirects, sending subdomain). Staging pages disappeared from search within three weeks, session corruption ended, and Zaalplanner has a rock-solid domain foundation. 🚀
+MYTH: Domain structure is a one-off fix.
+FACT: Wouter now has a written structure. When he added a documentation site two months later, he applied it without thinking. A sending subdomain with authentication records also improved email deliverability. €1,600, completed in 3 business days.
 
-👉 Master subdomain routing, cookie scoping, and redirects for your web application: https://launchstudio.eu/en/blog/lovable-custom-domain-subdomains-and-redirects
+"A prospect found my test environment before they found my product, and it was full of fake bookings with real-sounding names. That was a memorable morning." - Wouter Claassen
+
+Can Google find your staging environment?
+
+https://launchstudio.eu/en/blog/lovable-custom-domain-subdomains-and-redirects
 
 #DNS #CustomDomain #DevOps #WebSecurity #LaunchStudio #Manifera

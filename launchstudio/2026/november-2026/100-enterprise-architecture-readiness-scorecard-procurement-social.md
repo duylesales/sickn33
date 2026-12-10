@@ -1,19 +1,31 @@
-✅❌ RLS in the schema but never enabled. An API key sitting in client-side JS. No incident response plan. No sub-processor list. Four failed categories, three weeks before a procurement deadline.
+Myths about enterprise readiness, checked against PermitTrack's self-assessment.
 
-The sales conversation shifts from "does this solve our problem" to "can your architecture survive our procurement process" - and most AI-builder products were never evaluated against that checklist during development.
+Ingrid Solberg built PermitTrack, a construction-compliance platform, with Lovable. Three weeks before a major contractor's procurement deadline, she self-assessed against an enterprise architecture readiness scorecard. PermitTrack failed four of six categories.
 
-❌ Row Level Security present but not actually enabled or policy-scoped
-❌ Frontend-only payment flows with no server-side webhook confirmation
-❌ No documented incident response plan or sub-processor list procurement will ask for
+MYTH: If RLS is in the schema, the data is protected.
+FACT: Row Level Security was defined in the schema but not enabled.
 
-✅ Data isolation enforced at the database layer, not just assumed
-✅ Signed backend webhooks, secure secret management, active error tracking
-✅ Compliance documentation ready before a procurement team asks for it
+MYTH: An API key in the frontend is fine if the app works.
+FACT: The OpenAI API key sat in client-side code.
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+MYTH: Policies can wait until a customer asks.
+FACT: There was no incident response plan and no sub-processor list, and the procurement deadline was three weeks away.
 
-One founder failed four of six scorecard categories three weeks before a procurement deadline - we closed every gap and the review passed on the first submission, closing the deal on time. (€5,400, Enterprise Hardening Package - 13 business days.) 🚀
+MYTH: Three weeks is too short to fix it.
+FACT: Ingrid brought in LaunchStudio's Enterprise Hardening package:
+- RLS enabled and scoped to auth.uid(), then tested,
+- the OpenAI key moved into a server-side Supabase Edge Function,
+- an incident response plan written,
+- a complete sub-processor list compiled.
+€5,400, production-ready in 13 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/enterprise-architecture-readiness-scorecard-procurement
+MYTH: Procurement reviewers only check boxes.
+FACT: PermitTrack passed the procurement review on first submission, and the reviewer specifically praised the completeness of the sub-processor documentation. The deal closed within the procurement window.
+
+Running an honest self-assessment early was what made the fix possible in time.
+
+How many of six readiness categories would your platform pass today?
+
+https://launchstudio.eu/en/blog/enterprise-architecture-readiness-scorecard-procurement
 
 #LaunchStudio #Manifera #AISaaS #EnterpriseReadiness #TechFounders

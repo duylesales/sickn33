@@ -1,21 +1,29 @@
-🚨 Marit Sluijter ran Vakwijzer, a training-administration tool built in Lovable for 14 training providers around Apeldoorn. When potential clients asked ChatGPT, Perplexity, or Google about Vakwijzer, AI answer engines returned outdated details from a defunct competitor - because the app completely lacked structured JSON-LD schema markup and machine-readable entity metadata. 😳
+Search for your own product name. Tick what you see:
 
-Traditional SEO targets keywords; AI Answer Engine Optimization (AEO) targets structured knowledge entities. Here's how to feed answer engines: 🧠
+☐ Other companies rank above you
+☐ Your organisation name appears in different forms across your pages
+☐ Your homepage never says plainly what the product is and where it works
+☐ Your site has no structured data at all
+☐ AI assistants name your competitors, but not you
 
-❌ Single Page Apps serving empty HTML wrappers that AI crawlers and LLM search agents cannot extract data from
-❌ Missing structured `JSON-LD` schemas (`SoftwareApplication`, `FAQPage`, `Organization`)
-❌ Inconsistent brand name, pricing, and entity references across public marketing pages
-❌ No clear machine-readable feature matrices or canonical knowledge graphs
+How many did you tick? Marit Sluijter ticked all five.
 
-✅ Implement pre-rendered HTML containing complete structured `JSON-LD` entity graphs
-✅ Add valid `SoftwareApplication` schema with explicit pricing, operating system, and feature nodes
-✅ Structure FAQs with `FAQPage` schema to win Google Rich Snippets and direct LLM citations
-✅ Validate entity graphs against Schema.org and test live indexing in Google Search Console
+Marit runs Vakwijzer, a training-administration tool built in Lovable and used by fourteen small training providers around Apeldoorn. Her product name returned a Belgian magazine, then a course directory, and her site on the second page.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we optimize your software architecture for both Google SEO and modern AI Answer Engines like Perplexity and ChatGPT. 🤖
+The diagnosis took an afternoon:
+✔ No structured data of any kind
+✔ Her organisation name written three different ways across four pages
+✔ A homepage headline, "training administration, simplified", that never said what or where
+✔ All content rendered in the browser, so the served HTML held almost nothing
 
-Her result: Marit Sluijter completed the structured data and AEO architecture in 6 business days for €2,400 (pre-rendering, structured data across page types, entity consistency, validation). Within 7 weeks, Vakwijzer ranked first for its product name on Google and Perplexity, and landed two new enterprise customers through AI search citations. 🚀
+Six business days of work: pre-rendering for every public page; Organization markup with a consistent legal name, address, Chamber of Commerce number and contact point, site-wide; SoftwareApplication and offer markup on pricing; FAQPage markup on the two pages with genuine questions; breadcrumbs; consistent naming in every page and title; and one identical sentence describing the product everywhere. €2,400.
 
-👉 Optimize your Lovable app for Google Rich Results and AI Answer Engines: https://launchstudio.eu/en/blog/lovable-seo-structured-data-and-answer-engines
+Within seven weeks, the product name returned her site first, with brand details displayed correctly. Two customers said they'd found Vakwijzer through an assistant that named it, which had never happened before.
+
+"I had spent a year making the product good and had never once told a machine what it was. It turned out nobody could tell, including the ones answering questions about my market." - Marit Sluijter
+
+What comes up first when someone searches your product's name?
+
+https://launchstudio.eu/en/blog/lovable-seo-structured-data-and-answer-engines
 
 #SEO #AEO #JSONLD #Schema #LaunchStudio #Manifera

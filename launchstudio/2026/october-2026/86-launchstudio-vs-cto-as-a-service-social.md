@@ -1,19 +1,31 @@
-🎯 Willem paid €4,000/month for a fractional CTO retainer, hoping for hands-on help launching his legal-tech tool built in **Bolt**. Two months in: great strategic guidance, but his Stripe integration was still frontend-only and his database still had no RLS.
+Good advice, but nobody to do the work. Willem's launch, step by step.
 
-A CTO-as-a-Service and a launch-hardening engagement solve two different problems.
+STEP 1: The founder
+Willem, a first-time, non-technical founder, was building a legal document automation tool with Bolt.
 
-❌ Paying a monthly retainer for strategic leadership when what you need is code fixed
-❌ Assuming a "CTO" title means someone is personally rewriting your payment integration
-❌ A recurring cost that compounds for months before the actual production risks close
+STEP 2: The retainer
+Three months before his planned launch, he signed a €4,000-a-month fractional CTO retainer, hoping for hands-on help getting production-ready.
 
-✅ A fixed-scope engagement with a defined cost and a hardened, deployed application
-✅ Specialists who personally fix payments, database security, and infrastructure gaps
-✅ No retainer, no equity conversation - just the specific, dangerous gaps closed
+STEP 3: Two months in
+He'd received valuable architectural guidance, and a hiring roadmap for engineers he wasn't ready to hire yet. But his Stripe integration was still frontend-only, and his database still had no Row Level Security. The fractional CTO's engagement wasn't set up for personally doing that hands-on work.
 
-At **LaunchStudio**, we've been solving exactly this bounded engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+STEP 4: The pause
+Willem paused the retainer and brought in LaunchStudio for a focused engagement on the specific, bounded gaps between his app and a safe launch.
 
-Willem launched four weeks later than planned but with a verified-secure app, saving the retainer for a stage he's not at yet. (€2,600 - Launch & Grow Package, hardened and deployed in 10 business days.) 🚀
+STEP 5: The work
+- The payment flow rebuilt around a signed backend webhook.
+- Row Level Security implemented and tested across every table.
+- Secure hosting configured.
+€2,600 with the Launch & Grow Package, hardened and deployed in 10 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/launchstudio-vs-cto-as-a-service
+STEP 6: The launch
+Willem launched four weeks later than first planned, with a verified-secure application.
+
+STEP 7: The saving
+He's keeping the retainer cost for a later stage, when he actually has an engineering team to lead.
+
+Are you paying for strategy when what you need right now is execution?
+
+https://launchstudio.eu/en/blog/launchstudio-vs-cto-as-a-service
 
 #LaunchStudio #Manifera #AISaaS #FractionalCTO #TechFounders

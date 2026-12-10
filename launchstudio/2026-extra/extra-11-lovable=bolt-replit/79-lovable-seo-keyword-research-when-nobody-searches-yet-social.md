@@ -1,21 +1,36 @@
-🚨 Sophie Wierda's Toolboxx records toolbox meetings - the short safety briefings construction crews hold before work - for nineteen contractors around Hoorn and Alkmaar. She optimised for "toolbox meeting software". Three pages, four months, eleven visitors. 😳
+A letter to the founder optimising for their own wording
 
-Her customers were typing a completely different sentence. Here's how to research keywords when nobody searches your category yet: 🧠
+Dear founder,
 
-❌ Optimising for the phrase you use, instead of the one your customers use
-❌ Trusting volume tools that report nothing for real questions
-❌ Translating English keywords instead of listening to how Dutch buyers ask
-❌ Pages rendered in the browser that Google never properly indexed
+Your customers may be searching for a sentence you've never said out loud.
 
-✅ Find real phrases in customer conversations and industry forums
-✅ One page per question, answered completely, citing the actual rules by name
-✅ Write directly in Dutch - and include an honest comparison page
-✅ Fix the technical foundation first: static HTML, canonical address, sitemap, structured data
+Sophie Wierda built Toolboxx with Lovable, an app for recording toolbox meetings, the short safety briefings construction crews hold before work. Nineteen contracting firms around Hoorn and Alkmaar use it.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we find the questions your buyers actually ask - and make the answers findable. 🔎
+She'd optimised for "toolbox meeting software". It had almost no Dutch search volume. Three pages, eleven visitors in four months.
 
-Her result: nine business days and €3,300 later, eleven Dutch pages bring around 900 visitors a month and 27 trials from search, nine of which converted. The best page answers whether a WhatsApp photo counts as proof - a question no volume tool reported. 🚀
+Two afternoons of research, mostly talking to customers and reading a regional contractors' forum, showed what site managers actually searched, in Dutch:
+- how to record a toolbox meeting,
+- whether a WhatsApp photo counts as proof,
+- what an inspector asks to see,
+- how often briefings are required for particular work,
+- what to do when a subcontractor's crew wasn't present.
 
-👉 Keyword research when nobody searches yet: https://launchstudio.eu/en/blog/lovable-seo-keyword-research-when-nobody-searches-yet
+Nine business days of work:
+- public pages and existing articles moved to static HTML with distinct titles and descriptions, since none had been properly indexed,
+- a canonical address with redirects, a sitemap and structured data,
+- eleven new Dutch pages, each answering one question completely, naming the actual rules and saying where requirements depend on circumstances,
+- two comparison pages, including an honest one on when a spreadsheet is enough,
+- a plan with fourteen more phrases, ordered by intent.
+
+After five months, the eleven pages brought around 900 visitors a month and 27 trials, nine of which converted. The best page answered whether a photo counts as proof, a question no volume tool reported at all. The spreadsheet comparison became her second-best converter. €3,300.
+
+"I had written three pages for the phrase I use, and my customers were typing a completely different sentence that I had never once said out loud." - Sophie Wierda
+
+Ask your customers what they type,
+The LaunchStudio team
+
+P.S. Which question do your customers ask that no keyword tool shows?
+
+https://launchstudio.eu/en/blog/lovable-seo-keyword-research-when-nobody-searches-yet
 
 #SEO #KeywordResearch #Lovable #Bouw #LaunchStudio #Manifera

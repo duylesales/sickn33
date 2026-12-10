@@ -1,21 +1,30 @@
-🚨 Ilse Brandsma's Proefles books trial lessons for four music schools and two dance studios around Breda. A friend who helped her early registered the domain on his own account and card. Eighteen months later he had moved abroad and stopped replying - with the renewal coming up and his card expired. 😳
+Who owns your domain? Tick what's true:
 
-It took eleven days and a registrar dispute to get back a name her customers had typed for a year. Here's what going live on your own address really involves: 🧠
+☐ Someone else registered it for you
+☐ It's paid on someone else's card
+☐ You don't have the registrar login
+☐ You've never added email authentication records
+☐ Customers find your emails "in the junk"
 
-❌ A domain registered in someone else's name
-❌ Two working addresses (with and without www) instead of one canonical one
-❌ No email authentication - so confirmations land in spam for a year
-❌ Sending from no-reply instead of a mailbox someone reads
+How many did you tick? Ilse Brandsma ticked all five.
 
-✅ Register the domain in your company's own name, with auto-renewal and two admins
-✅ Pick one canonical address and redirect every other variant to it
-✅ Configure SPF, DKIM and DMARC, then test delivery with the big providers
-✅ Align canonical tags and sitemap, and document the DNS setup
+Ilse built Proefles on Replit, a trial-lesson booking tool for four music schools and two dance studios around Breda. A friend who helped at the start registered the domain on his own account and card.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we put your domain, email and certificates on a footing you actually own. 🌐
+Eighteen months later:
+✔ The friend had moved abroad and stopped replying
+✔ Renewal was approaching, and the card on file had expired
+✔ She couldn't add email authentication records, so confirmations had been landing in spam for a year
+✔ She found out when a music school said confirmations "usually turn up eventually, in the junk"
+✔ Recovery took eleven days through the registrar's dispute process, and worked only because the friend finally answered a registrar notice
 
-Her result: three business days and €900 after access was recovered, confirmations reach the inbox - one dance studio saw no-shows for trial lessons fall noticeably - and a hosting change three months later needed a single DNS edit. 🚀
+Then, three business days of work: the domain transferred to her company's account with auto-renewal and two administrators, a canonical form with redirects from every variant, certificates verified, SPF, DKIM and DMARC configured and tested across four major providers, a monitored mailbox instead of no-reply, canonical tags and sitemap aligned, and the DNS documented. €900.
 
-👉 Going live on your own address, done once and properly: https://launchstudio.eu/en/blog/replit-custom-domain-going-live-on-your-own-address
+Confirmations now reach inboxes. One dance studio saw trial-lesson no-shows fall noticeably over the next two months. A later hosting change needed a single DNS edit.
+
+"My domain belonged to someone who had moved to New Zealand and stopped reading his email. It took eleven days and a dispute process to get back a name my customers had been typing for a year." - Ilse Brandsma
+
+Is your domain registered in your own company's name?
+
+https://launchstudio.eu/en/blog/replit-custom-domain-going-live-on-your-own-address
 
 #Replit #CustomDomain #EmailDeliverability #DNS #LaunchStudio #Manifera

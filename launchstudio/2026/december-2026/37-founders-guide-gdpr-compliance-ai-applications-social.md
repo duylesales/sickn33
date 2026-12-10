@@ -1,24 +1,32 @@
-🚨 "I didn't even know what a DPA was until this deal was on the line." Her biggest client almost walked over one procurement questionnaire. 📋
+A letter to the founder about to receive a data processing questionnaire
 
-Every time your app sends a prompt with customer data to OpenAI/Anthropic, that data leaves YOUR infrastructure. GDPR has clear rules for this - most AI-native founders haven't mapped it out: 😱
+Dear founder,
 
-❌ No confirmed Data Processing Agreement with your AI provider
-❌ Generic privacy policy that never mentions AI processing at all
-❌ No real end-to-end deletion process when a user asks to be forgotten
-❌ No Data Protection Impact Assessment - legally required (Art. 35) for AI screening, scoring, or eligibility tools, even small ones
+The first larger client usually arrives with paperwork. The paperwork asks questions your prototype never had to answer.
 
-Using OpenAI or Anthropic does NOT automatically make you compliant. You still have to configure it yourself. 🧠
+Vera Hendriks, an HR consultant in Zoetermeer, built PersoneelScreen with Bolt: AI that turns raw interviewer notes into structured interview feedback and screening summaries. It served a handful of small businesses well. Then a mid-sized company showed interest, and its procurement team sent a data processing questionnaire before signing, including specific questions on GDPR compliance for AI-processed candidate data.
 
-The fix: ✅
-✅ Confirmed, properly configured DPA
-✅ Privacy policy that actually discloses AI processing in plain language
-✅ Genuine deletion process, tested not assumed
-✅ EU data residency where it matters
+Several she couldn't confidently answer:
+- whether her AI provider's DPA had actually been accepted,
+- why her privacy policy, a generic template, never mentioned AI processing,
+- how a candidate's deletion request would reach beyond her own database.
 
-At **LaunchStudio**, backed by Herre Roelevink's cybersecurity background and Manifera's TNO-level compliance experience, we build this in from day one. 🛡️
+What LaunchStudio did:
+- confirmed and properly configured the AI provider's DPA,
+- rewrote the privacy policy to disclose AI data processing accurately and clearly,
+- implemented a genuine end-to-end deletion process,
+- documented PersoneelScreen's full data flow for Vera to present to the procurement team.
+€2,400 for a GDPR compliance review and remediation, completed in 10 business days.
 
-Her result: passed the review, signed her biggest client. 🚀
+Vera passed the review and signed the company as PersoneelScreen's largest client to date. Without confident, accurate answers, the deal would very likely have been lost.
 
-👉 Read the founder's GDPR guide: https://launchstudio.eu/en/blog/founders-guide-gdpr-compliance-ai-applications
+"I didn't even know what a DPA was until this deal was on the line. LaunchStudio didn't just answer the questionnaire - they made sure the actual answers were true, not just good-sounding." - Vera Hendriks, PersoneelScreen
+
+Make the answers true,
+The LaunchStudio team
+
+P.S. Does your privacy policy mention that an AI processes your customers' data?
+
+https://launchstudio.eu/en/blog/founders-guide-gdpr-compliance-ai-applications
 
 #GDPR #LaunchStudio #Manifera #AINativeFounder #DataPrivacy #SaaS

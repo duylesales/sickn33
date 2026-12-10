@@ -1,19 +1,34 @@
-🚦 Priya built a recurring-billing engine on **Lovable** - and sat on it for 6 weeks. Every deploy meant "everyone sees it at once," and she couldn't risk breaking invoices for 900 paying customers. 😰
+A letter to the founder afraid to ship a big change to every customer at once
 
-Feature flag platforms solve this, but they charge by monthly active users and lock your codebase into their SDK forever. Most early-stage products need 5-15 flags - not enterprise targeting infrastructure.
+Dear founder,
 
-❌ All-or-nothing deploys with no way to test risky changes on a small slice of traffic
-❌ No kill switch - a broken feature stays live until a full redeploy finishes
-❌ Paying platform fees that scale with users, for a handful of flags you actually need
+Your only options aren't "everyone at once" or "never". You can release to a few customers first.
 
-✅ A flag table living in your existing database - zero new infrastructure
-✅ Deterministic percentage rollout, so users stay in the same bucket every session
-✅ A simple internal dashboard so YOU can toggle flags, no engineer on standby
+Priya, founder of a freelancer invoicing tool built with Lovable, needed to roll out a redesigned recurring-billing engine to 900 paying customers.
 
-At LaunchStudio, we've been building rollout systems sized to where founders actually are - not where a vendor's pricing tier assumes they'll be. 🛠️
+What was holding her back:
+- the only way to release was a full deploy to everyone at once,
+- one bug could hit every customer's invoices at the same moment,
+- so she'd delayed the release for six weeks.
 
-Priya rolled out to 5% first, caught a multi-currency edge case before it spread, then hit 100% of customers in 9 days with zero support tickets. (€1,900 (Launch & Grow Package) - 7 business days.) 🚀
+What LaunchStudio built:
+- a flag table in her existing Supabase database,
+- deterministic percentage-based rollout logic keyed to account ID,
+- a simple internal dashboard, so Priya can run the release herself without an engineer on call.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/feature-flag-platform-vs-custom-rollout
+€1,900 with the Launch & Grow Package, in 7 business days.
+
+How the rollout went:
+- 5% of accounts first,
+- an edge case in multi-currency invoices caught and fixed before it reached anyone else,
+- 100% of customers over nine days,
+- zero support tickets.
+
+Five percent before a hundred,
+The LaunchStudio team
+
+P.S. Which change have you been putting off because it would hit every customer at once?
+
+https://launchstudio.eu/en/blog/feature-flag-platform-vs-custom-rollout
 
 #LaunchStudio #Manifera #AISaaS #FeatureFlags #ProductEngineering

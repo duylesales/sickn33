@@ -1,21 +1,28 @@
-🚨 Stripe sent the same webhook event twice. His app charged 6 customers twice. He didn't know his "plumbing" was leaking. 💸
+Two identical charges (dramatized, real facts)
 
-Stripe's "accept a payment" quickstart: 15 minutes. A REAL production billing system: a whole different story. AI tools nail the checkout button. They miss everything else: 😱
+SUBSCRIBER (by email): Why do I see two identical charges on my card for the same billing period?
+DANIEL: That shouldn't be possible. Checkout works.
 
-❌ Non-idempotent webhooks = duplicate charges when Stripe redelivers events
-❌ No subscription lifecycle handling = upgrades/downgrades/cancels break silently
-❌ No grace period for failed payments = churning customers over a temporary card issue
-❌ No usage-based billing = eating AI costs that should be passed to heavy users
+Daniel Smit, a freelance graphic designer in Gouda, had built OntwerpFlow in Lovable: a proposal and invoicing tool for freelance designers, with a Stripe checkout for the monthly tier. Signups were charged correctly. Three weeks after launch, he started digging.
 
-At **LaunchStudio**, backed by Manifera's 160+ delivered projects integrating payment systems, we build the invisible plumbing:
-✅ Idempotent webhook handling, tested
-✅ Stripe AND Mollie (iDEAL for Dutch customers)
-✅ Grace periods, proper subscription state sync
+DANIEL: My webhook handler processes "invoice.paid" by creating a new subscription record every time.
+DEVELOPER FORUM: Stripe sometimes delivers the same event more than once. By design, for reliability.
+DANIEL: So when it arrives twice, the charge-confirmation logic runs twice.
 
-🔄 Even a perfect webhook handler drifts from Stripe over time - dashboard edits, race conditions, retries that time out. The fix: a daily reconciliation job that treats Stripe (not your database) as the source of truth.
+He found LaunchStudio through that forum thread on Stripe webhook idempotency in AI-generated apps.
 
-He refunded all 6 customers in 24 hours. Zero billing incidents since. 🛡️🚀
+LAUNCHSTUDIO: We rebuild the handler to be idempotent. It checks whether an event was already processed before acting.
+DANIEL: And the customers already affected?
+LAUNCHSTUDIO: We reconcile and refund the double charges. Then we add subscription state synchronisation, so Stripe's records and your database can't drift apart again.
 
-👉 Read the complete Stripe billing guide: https://launchstudio.eu/en/blog/guide-stripe-billing-ai-products
+€1,650 for the billing system audit and remediation, resolved in 6 business days.
+
+All six affected customers were refunded within 24 hours of Daniel identifying the issue, with a personal apology email. Unexpectedly, it improved retention: customers noticed the fast, transparent response. Zero billing incidents in the four months after the fix.
+
+"I built the 'happy path' checkout flow fine. It was the invisible stuff - webhooks firing twice - that actually charged people money incorrectly. LaunchStudio fixed the plumbing I didn't know was leaking." - Daniel Smit, OntwerpFlow
+
+What does your webhook handler do when the same event arrives twice?
+
+https://launchstudio.eu/en/blog/guide-stripe-billing-ai-products
 
 #Stripe #LaunchStudio #Manifera #AINativeFounder #SaaS #Billing

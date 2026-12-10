@@ -1,23 +1,32 @@
-🚨 100 customers × €99/month = €118,800/year. No investors. No growth targets. No unicorn dreams needed. 💰
+CASE FILE: 87 customers, profitable, no investors
 
-Micro-SaaS used to be impossible to justify - building software cost six figures, so you NEEDED thousands of customers. AI just broke that math. 🧠
+SUBJECT: Iris Vermeer, former physiotherapy clinic manager in Zwolle.
 
-The new micro-SaaS reality: 📊
-✅ Target: 50-500 customers (not 10,000+)
-✅ Dev cost: €800-€7,500 (not €100,000+)
-✅ Time to launch: 1-3 weeks (not 6-18 months)
-✅ Team: just you
+INSIGHT: Most physiotherapy practice software was built for large multi-location clinics and wildly overpriced for solo practitioners.
 
-But here's the trap: small customer base ≠ lower engineering standards. A niche SaaS for lawyers or clinics often needs STRICTER compliance than a consumer app with millions of users. 😱
+PRODUCT: FysioPlanner, built in Lovable. Scheduling and exercise plans for independent physiotherapists, with workflows generic tools don't offer, like treatment-protocol tracking and insurance-code management for Dutch healthcare billing.
 
-At **LaunchStudio**, backed by Manifera's 120+ engineers, you get enterprise-grade security priced for a 100-customer business, not a 100,000-customer one:
-✅ Fixed pricing, compliant architecture
-✅ €49/month managed hosting - no part-time DevOps job required
+AMBITION: Deliberately small. Not thousands of customers. 100 loyal, well-served independent physiotherapists paying a fair monthly price.
 
-You don't need a unicorn. You need 100 happy customers. 🛡️🚀
+GAPS:
+- No secure way to store patient treatment data, a legal requirement under Dutch healthcare data rules.
+- No recurring billing.
 
-💡 Pricing math: €80k/year ÷ 100 customers = ~€67/month per customer (before churn). Not the €15-20 your consumer-app instincts scream at you.
+WHY LAUNCHSTUDIO: Iris chose LaunchStudio specifically because the team understood the micro-SaaS goal. She didn't want hypergrowth infrastructure. She wanted solid, compliant, reliable engineering sized to her actual ambition.
 
-👉 Read the full micro-SaaS math: https://launchstudio.eu/en/blog/micro-saas-ai-100-customers
+REMEDY:
+- Healthcare-compliant data storage.
+- Mollie recurring billing.
+- A managed hosting plan appropriate for her scale.
+- No over-engineering for growth she didn't want.
+€2,900 with the Launch & Grow Package, live in 12 business days.
+
+OUTCOME: 87 paying independent physiotherapists within five months at €79/month, roughly €82,500 in annual recurring revenue. A full-time income for Iris, with no employees and no outside investment.
+
+STATEMENT: "I didn't want to build the next unicorn. I wanted 100 happy customers and a sustainable business. LaunchStudio built exactly that - nothing more, nothing less, and it was priced like it too." - Iris Vermeer, FysioPlanner
+
+How many customers does your business actually need to be the one you want?
+
+https://launchstudio.eu/en/blog/micro-saas-ai-100-customers
 
 #MicroSaaS #LaunchStudio #Manifera #AINativeFounder #SaaS #Bootstrapped

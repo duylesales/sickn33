@@ -1,21 +1,23 @@
-🚨 Emma Zwart's app, Vakvraag, matched small construction firms with independent inspectors across Gelderland (300 active firms). When an enterprise customer required custom Single Sign-On and enterprise Git compliance, consultants told Emma she had to discard her Lovable app entirely and budget €20,000 for a total rebuild. 😳
+"Move to a real codebase" vs keep the builder and add a pipeline. Vakvraag, before and after.
 
-You don't always need to discard your builder. Knowing how and when to export to your own Git repo preserves your speed: 🧠
+Emma Zwart's Vakvraag matches small construction firms with independent inspectors across Gelderland. Built in Lovable, live for seven months, roughly 300 active firms. Twice she'd been told she had to leave the tool behind, and she'd budgeted for a rebuild.
 
-❌ Assuming you must throw away your Lovable prototype and spend €20k+ on a ground-up rewrite
-❌ Hitting builder platform limitations around custom background jobs, complex binaries, or enterprise SSO
-❌ Lacking a clean Git sync workflow to manage code in GitHub while retaining builder iteration
-❌ Consultants pushing proprietary frameworks that lock you out of future no-code visual edits
+BEFORE ➜ AFTER
 
-✅ Sync your Lovable project bidirectionally with a private GitHub repository
-✅ Eject cleanly into a standard Next.js or Vite codebase deployed on independent infrastructure
-✅ Keep visual UI editing active in Lovable while moving complex business logic into external services
-✅ Retain 100% intellectual property, deployment control, and codebase portability
+A large customer requiring EU-region hosting and a documented deployment process, neither of which she could produce ➜ Database migrated to an EU region with tested restores, and a deployment pipeline with staging and one-command rollback
+A second developer joining, with conventions visibly diverging ➜ Written conventions agreed between the two contributors
+No repository she fully controlled ➜ Repository ownership with full history, and explicit build configuration
+A planned rebuild ➜ A transition: the codebase left fully editable in Lovable
+Two people saying the tool had to go ➜ Emma building interface work by prompting, her colleague in a code editor, both deploying through the same pipeline
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we help founders transition from visual builders to enterprise repos without losing visual agility. 🚀
+The assessment found two warning signs present, the blocking requirement and the diverging conventions, and two absent: the domain fitted the generated structure well, and her time went into real product problems, not fighting the tool.
 
-Her result: Emma Zwart completed the repository ownership and pipeline migration in 8 business days for €3,150 (repository ownership, build config, staging pipeline, region migration). She closed the enterprise contract 5 weeks later, and 14 months on, she still comfortably edits UI features in Lovable. 🚀
+The customer requirement was met and the contract signed five weeks later. Fourteen months on, interface changes still happen in Lovable. Repository ownership, build configuration, pipeline and region migration: €3,150, completed in 8 business days.
 
-👉 Learn the 4 signs it's time to export from Lovable to your own codebase: https://launchstudio.eu/en/blog/four-signals-your-app-outgrew-the-builder
+"Two people told me I had to leave the tool behind. What I actually needed was a deploy pipeline and a hosting region, and I got to keep working the way I like." - Emma Zwart
+
+Do you need a rebuild, or a pipeline and a hosting region?
+
+https://launchstudio.eu/en/blog/four-signals-your-app-outgrew-the-builder
 
 #Lovable #Git #SoftwareArchitecture #Nextjs #LaunchStudio #Manifera

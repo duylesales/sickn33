@@ -1,21 +1,30 @@
-🚨 Ilja Verweij built Baanplanner in Lovable for 6 tennis and padel clubs around Amersfoort. Members signed in with Google, which worked in testing. But when clubs launched to 900 users, users logging in via magic links or Apple generated duplicate, fragmented accounts, and four typo email signups booked courts that could never be confirmed. 😳
+Three weeks of perfect testing, then sign-in failed for everyone. Baanplanner, step by step.
 
-Social login and passwordless auth look simple in AI builders, but identity linking and callback edge cases break easily: 🧠
+STEP 1: The app
+Ilja Verweij built Baanplanner in Lovable, a court-booking tool for six tennis and padel clubs around Amersfoort. Members signed in with Google, which worked perfectly for three weeks of testing.
 
-❌ OAuth callbacks hardcoded to preview subdomains, stranding mobile users on dead links
-❌ Social providers creating separate duplicate accounts for the same user without identity linking
-❌ Magic link emails failing deliverability and getting throttled under launch-day login spikes
-❌ Missing redirect URL whitelists in Supabase, allowing open redirect vulnerabilities
+STEP 2: Launch morning
+The clubs sent the link to roughly 1,400 members. Google sign-in failed for everyone, with a provider error page nobody could interpret.
 
-✅ Configure automatic identity linking across Google, Apple, and email accounts on primary email
-✅ Enforce strict canonical redirect URL whitelists in Supabase Auth configurations
-✅ Implement rate-limited, branded magic link dispatching via high-reputation transactional mail
-✅ Add email confirmation and typo verification checks before activating customer accounts
+STEP 3: The cause
+The provider's redirect configuration still listed the preview URL. The app now lived on the club's own domain.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden authentication flows so your users can sign in reliably across every provider. 🔐
+STEP 4: The second problem
+Email confirmation was disabled. The accounts created in the first hour sat on unverified addresses, including four obvious typos that would never receive a booking confirmation.
 
-His result: Ilja Verweij completed the auth architecture overhaul in 4 business days for €2,150 (auth config, redirect alignment, confirmation flows, rate limiting). The relaunch processed 900 sign-ins on the first evening with zero errors, and typo accounts were caught immediately. 🚀
+STEP 5: The third problem
+The fallback magic link stayed valid for a day and could be used repeatedly.
 
-👉 Make sure your Supabase social login and magic links don't break at launch: https://launchstudio.eu/en/blog/lovable-supabase-auth-social-login-and-magic-links
+STEP 6: The repair
+Redirect addresses corrected across every provider and environment, and the site URL aligned. Email confirmation enabled, with the post-signup flow reworked so members didn't land on a blank screen. Magic links limited to fifteen minutes and single use. Rate limiting on login and reset. Account merging defined for members whose Google address matched an existing account.
+
+STEP 7: The relaunch
+Four days later, 900 sign-ins went through on the first evening without incident. The four typo accounts were found and corrected before anyone booked a court they couldn't be told about. Authentication configuration and fixes: €2,150, completed in 4 business days.
+
+"It worked for three weeks and failed for everyone at once, because the thing that broke was a setting in a dashboard I had never opened." - Ilja Verweij
+
+Do your login provider's redirect URLs match your live domain?
+
+https://launchstudio.eu/en/blog/lovable-supabase-auth-social-login-and-magic-links
 
 #Supabase #Auth #Lovable #OAuth #LaunchStudio #Manifera

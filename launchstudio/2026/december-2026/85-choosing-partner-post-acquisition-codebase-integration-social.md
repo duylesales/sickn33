@@ -1,19 +1,35 @@
-🤝 Getting acquired isn't the finish line - it's when your deferred technical debt bill finally arrives. 🧠
+An acquisition offer that depended on one question: will it integrate? PalletPilot in numbers.
 
-A codebase that ran fine independently can still be a genuinely hard integration target once it needs to plug into a buyer's existing systems, identity provider, and data warehouse.
+1 founder
+Noor, a former supply-chain analyst in Nijmegen, who built PalletPilot with Cursor: AI inventory forecasting for small warehouses.
 
-❌ Authentication systems bolted together with a fragile translation layer instead of a real migration
-❌ Security gaps that were tolerable at small scale, urgent at buyer scale
-❌ Founder's undocumented knowledge lost the moment their involvement ends
+18 months
+To grow it to a modest but profitable customer base.
 
-✅ A structured due-diligence pass categorizing what's compatible, adaptable, or replaceable
-✅ Early, deliberate capture of the founder's tacit knowledge before it disappears
-✅ Verification against the buyer's real production environment, not just the original one
+1 offer
+From a mid-sized logistics software company, contingent on PalletPilot integrating cleanly into its platform within a defined post-close window.
 
-At **LaunchStudio**, we've been auditing and hardening exactly this class of AI-generated codebase since 2014 through Manifera, across 160+ delivered projects. 🛡️
+1 timing decision
+Noor brought in LaunchStudio during due diligence, before the deal closed, to produce an honest integration assessment the buyer's team could rely on.
 
-Noor's categorized assessment gave both sides a concrete integration plan, completed within the acquisition's post-close window: €4,200 (Relaunch & Scale Package), 15 business days. 🚀
+The assessment
+- Forecasting engine and UI: largely compatible as-is.
+- Supabase authentication: needs adapting to the buyer's existing identity system.
+- Row Level Security: a gap that posed limited risk at PalletPilot's original scale, but needed fixing before operating inside the buyer's larger user base.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/choosing-partner-post-acquisition-codebase-integration
+1 shared basis
+The categorised assessment gave both Noor and the acquirer a concrete, common starting point for the integration timeline.
+
+€4,200 and 15 business days
+Relaunch & Scale Package, covering the due-diligence assessment and remediation.
+
+Within the window
+The remediation was completed within the post-close period the acquisition agreement required.
+
+An acquisition contingent on integration is really asking: what will we find once we look inside? Answering that honestly before closing turns an unknown into a plan both sides can agree on.
+
+If a buyer looked inside your codebase tomorrow, would you already know what they'd find?
+
+https://launchstudio.eu/en/blog/choosing-partner-post-acquisition-codebase-integration
 
 #LaunchStudio #Manifera #AISaaS #Acquisitions #TechDueDiligence

@@ -1,21 +1,32 @@
-🚨 Marijke Doornbos hired a freelancer to take Planbord - production planning for seven manufacturers around Leeuwarden - to production. Terms agreed on a video call, confirmed in a four-sentence email. Two months in, he took a full-time job and replies slowed to weekly. 😳
+Hiring a freelance developer? Tick what your agreement leaves out:
 
-He wasn't acting badly. He had just registered her domain on his own account because it was faster. Here's what four sentences don't cover: 🧠
+☐ Who owns the code
+☐ Whose account the domain is registered in
+☐ Whose workspace the hosting and database live in
+☐ Whose account holds the repository
+☐ What "finished" actually means
 
-❌ Ownership of the code, never assigned
-❌ Domain, hosting and database sitting in the developer's personal accounts
-❌ A repository private to him
-❌ "Finished" meaning different things to each side
+How many did you tick? Marijke Doornbos's four-sentence email confirmation left out all five.
 
-✅ An accounts clause first: everything registered in your company's name from day one
-✅ Scope as a list of deliverables, not a vision
-✅ Payment against milestones, with a defined handover
-✅ Clear terms on warranty, liability and access to your customers' data
+Marijke built Planbord with Lovable, production planning for small manufacturers, with seven customers around Leeuwarden and Drachten. She agreed terms with a freelancer on a video call. Two months went well. Then he took a full-time job, replies slowed to weekly, and the last third stalled.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, every account we touch is in your name from the first day. 📄
+What she found:
+✔ Code ownership had never been assigned
+✔ He'd registered the domain on his own account, because it was quicker
+✔ Hosting and database sat in his personal workspace
+✔ The repository was private to him
+✔ He and Marijke described "finished" differently when asked separately
 
-Her result: recovery took five weeks and two lawyers' letters, then six business days and €4,200 to move everything into her name and finish the work. Planbord went live eleven weeks late. Her estimate of the recovery cost alone: about €7,000 - against a contract that would have taken an afternoon. 🚀
+He wasn't acting badly. He was busy, and nothing obliged him to prioritise a project he'd effectively left. Recovery took five weeks and two lawyers' letters, and worked mainly because he eventually cooperated.
 
-👉 Scope, IP and payment terms for a Lovable developer: https://launchstudio.eu/en/blog/lovable-developer-contract-scope-ip-and-payment-terms
+Then six business days: code moved into her company's repository, the domain transferred with auto-renewal and two administrators, a new EU-region database with data migrated, every credential rotated, and the unfinished scope completed. That was access rules and the payment webhook, also the parts nobody had verified. Plus a handover document, and a proper agreement for her next engagement, accounts clause first. €4,200.
+
+Planbord went live eleven weeks late. Marijke puts the direct cost of the recovery, delay aside, at roughly €7,000.
+
+"He had done nothing wrong. He had just registered my domain on his own account because it was faster, and then he got a job." - Marijke Doornbos
+
+Whose name is on your domain, repository and database accounts?
+
+https://launchstudio.eu/en/blog/lovable-developer-contract-scope-ip-and-payment-terms
 
 #Freelance #Contracts #IP #Lovable #LaunchStudio #Manifera

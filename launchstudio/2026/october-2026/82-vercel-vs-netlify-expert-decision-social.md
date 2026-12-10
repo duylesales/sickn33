@@ -1,19 +1,27 @@
-⚡ Sanne deployed her AI recipe app (built in **Lovable**) to Netlify by default - its function timeout was silently cutting off 15% of her longer AI-generated recipes mid-stream.
+Your AI responses sometimes come back broken. Tick what's true:
 
-Vercel vs. Netlify isn't a coin flip once an LLM call sits on your critical path.
+☐ You deployed to the first hosting platform you recognised
+☐ Every generation makes a server-side AI call
+☐ Longer outputs cut off mid-stream
+☐ You assumed the problem was your prompt
+☐ Nobody has checked your platform's function timeout
 
-❌ Deploying on default serverless timeouts never tuned for a streaming AI response
-❌ No connection pooling, so a traffic spike exhausts your database instantly
-❌ Usage-based billing that spikes unnoticed until the invoice lands
+How many did you tick? Sanne ticked all five.
 
-✅ Function timeout and concurrency limits configured around your actual AI call pattern
-✅ Connection pooling that survives serverless functions spinning up and down under load
-✅ Usage alerts that catch cost spikes before they become a surprise bill
+Sanne built an AI recipe personalisation app with Lovable and deployed it to Netlify by default. Each recipe generation made a server-side OpenAI call, and Netlify's default function timeout was cutting off roughly 15% of longer, multi-ingredient generations mid-stream. The broken output looked like a bug in her prompt, not a platform limit.
 
-At **LaunchStudio**, we've been making exactly this kind of infrastructure call since 2014 through Manifera, across 160+ delivered projects. 🛡️
+What LaunchStudio did:
+✔ Traced the truncated responses to the function timeout
+✔ Migrated the app to Vercel, with an extended execution window configured for her streaming AI calls
+✔ Added connection pooling to her Supabase database for concurrent function instances
+✔ Set up usage alerts to catch cost spikes before they turn into a surprise invoice
 
-Truncated AI responses dropped from 15% to effectively zero, and Sanne's app handled a 6,000-visitor spike without a single timeout. (€1,600 - Launch & Grow Package, migrated and deployed in 7 business days.) 🚀
+€1,600 with the Launch & Grow Package, diagnosed, migrated and deployed in 7 business days.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/vercel-vs-netlify-expert-decision
+Truncated responses fell from 15% to effectively zero. When a food blogger mentioned the app, it handled a 6,000-visitor spike without a single timeout error.
+
+Is your AI output wrong, or is your platform cutting it off?
+
+https://launchstudio.eu/en/blog/vercel-vs-netlify-expert-decision
 
 #LaunchStudio #Manifera #AISaaS #Vercel #Netlify

@@ -1,13 +1,27 @@
-🐛 Traditional software bugs crash your app. AI bugs lie to your users.
+CASE FILE: The regulation that didn't exist
 
-When moving an AI app to production, fixing bugs stops being about reading stack traces and starts being about architectural constraints.
+SUBJECT: Kevin de Boer, a compliance officer in Amsterdam. Built ComplianceCheck in Cursor: fintech startups upload marketing copy, and the AI flags statements that break Dutch AFM financial markets rules.
 
-Are your users seeing random "JSON.parse" errors? That's an AI bug (the silent breaker).
-Did your AI assistant just invent a fake law? That's an AI bug (the hallucination).
-Did a user convince your bot to give a 100% discount? That's a prompt injection (the hijacker).
+INCIDENT: Two weeks into a beta with three local fintechs, a furious email. The AI had flagged a legitimate sentence and cited "AFM Directive 2025/14 on Retail Investment". The user's legal team spent three hours looking for it before realising it didn't exist. The AI had invented a highly specific, plausible-sounding law.
 
-You cannot fix hallucinations with a "magic prompt." You fix them with architecture. 
+FAILED FIX: Kevin added "DO NOT MAKE UP LAWS" to the system prompt. The hallucinations kept coming, intermittently.
 
-Here is exactly how to engineer observability, validator models, and fallback routing into your AI application: https://launchstudio.eu/en/blog/ai-bugs
+DIAGNOSIS: In a deep-dive session, LaunchStudio explained that prompting alone can't solve hallucination. It needs architectural constraints.
+
+REMEDY (14 business days, €5,500, Launch & Grow Package with AI Pipeline Hardening):
+- A robust RAG pipeline connected to a verified database of actual AFM and EU regulations.
+- A Validator Pipeline: before any feedback reaches the user, a second, faster LLM checks each flagged issue against the retrieved documents.
+- Any claim the validator can't find in the source text is silently dropped.
+
+OUTCOME:
+- The hallucinations stopped completely, and accuracy rose sharply.
+- Kevin sold the software to a mid-sized accounting firm in Rotterdam.
+- ComplianceCheck now generates €3,200 MRR.
+
+STATEMENT: "I thought fixing an AI bug meant writing a better prompt. LaunchStudio taught me that fixing an AI bug means building a better architecture. They gave me a system that actually catches the AI when it lies." - Kevin de Boer
+
+What in your product catches the AI when it makes something up?
+
+https://launchstudio.eu/en/blog/ai-bugs
 
 #AIBugs #SoftwareEngineering #TechFounders #PromptInjection #LLM #LaunchStudio

@@ -1,21 +1,30 @@
-🚨 Bram Verhoeven launched CourtSlot for 900 padel players across three clubs in Rotterdam with a Lovable preview link. By Monday morning, 60 tried to book in the same 20-minute window: the frontend held, but the unpooled database crashed from user 31 onwards, the booking API key was visible in page source, and Supabase was running in a US region. 😳
+Sunday's launch email. Monday's busy twenty minutes. CourtSlot, stage by stage.
 
-A prototype preview link is not a production host. Here's what breaks when real customer traffic hits default AI hosting: 🧠
+STAGE 1: The launch
+Bram Verhoeven's app, CourtSlot, served three padel clubs around Rotterdam. On a Sunday evening he sent the Lovable preview link to the clubs' member mailing lists, roughly 900 people.
 
-❌ Database connections opened per session with zero pooling - crashing on user 31 with an unhandled timeout
-❌ Zero error tracking or telemetry, leaving the founder completely blind while padel club managers called in complaints
-❌ Supabase project silently running in a US cloud region with no verified automated backups
-❌ Private booking API keys exposed in plain text within client-side HTML and JavaScript bundles
+STAGE 2: Monday morning
+About sixty of them tried to book a court in the same twenty-minute window.
 
-✅ Implement Supabase connection pooling and query optimization to absorb concurrency spikes
-✅ Move sensitive API credentials into authenticated server-side Edge Functions
-✅ Migrate data to an EU cloud region with automated, verified daily backup restores
-✅ Deploy on a dedicated production pipeline with staging, custom SSL, and real-time uptime alerts to mobile
+STAGE 3: What broke
+The frontend held. The database didn't: connections were opened per session and never pooled, so member thirty-one onwards saw a blank screen with no explanation.
 
-At **LaunchStudio**, backed by Manifera's 11+ years of production engineering, we harden your Lovable frontend with an enterprise-grade production layer underneath - without touching the UI you built. 🎾
+STAGE 4: The phone chain
+Two members called the club. The club called Bram. Bram had no logs to look at, because error tracking had never been set up.
 
-His result: Bram Verhoeven got CourtSlot production-ready in 8 business days for €2,400 via the Launch Ready Package (plus €49/month managed hosting). Six weeks later, CourtSlot handled a 400-member release from a fourth club without a single hitch. 🚀
+STAGE 5: What else turned up
+The Supabase project was running in a US region, and his booking API key was readable in the page source.
 
-👉 See where your Lovable app actually runs and what it needs before launch: https://launchstudio.eu/en/blog/where-lovable-apps-run-hosting-explained
+STAGE 6: The fix
+Connection pooling and query fixes. The API key moved into a server-side function. The database migrated to an EU region, with a tested restore. Hosting moved to a proper deploy pipeline with a staging environment. Uptime and error monitoring wired to his phone. The Lovable frontend wasn't modified at all.
+
+STAGE 7: Six weeks later
+A 400-member release from a fourth club went through without incident. The one outage that did happen, a four-minute provider issue, reached Bram on his phone, not through a club manager. Launch Ready Package: live in 8 business days, €2,400, plus managed hosting at €49/month.
+
+"I thought hosting was a box you tick. It turned out to be the difference between people booking a court and people phoning the club to complain about me." - Bram Verhoeven
+
+What happens to your database when sixty people log in at once?
+
+https://launchstudio.eu/en/blog/where-lovable-apps-run-hosting-explained
 
 #Lovable #VibeCoding #WebHosting #Supabase #LaunchStudio #Manifera

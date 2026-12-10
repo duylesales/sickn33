@@ -1,19 +1,23 @@
-🔥 Tom built a prototype using **AI builders** - tom created a saas that generated instagram ad creatives for shopify store owners, but discovered critical architectural and security bottlenecks before going live. 🧠
+Tom's ad generator before and after credit-based billing.
 
-If your AI prototype lacks server-side input sanitization, database Row Level Security (RLS), or proper deployment configuration, real traffic will trigger crashes and security risks.
+Tom built a SaaS on Bubble that generates Instagram ad creatives for Shopify store owners, using OpenAI's DALL-E 3 API, at a flat $29 a month for "Unlimited Ad Variations". 200 users signed up in the first week. By week two, perfectionist store owners were burning through his margin: one generated 400 variations of a single shoe ad in an afternoon, chasing the right lighting.
 
-❌ Hardcoded API credentials exposed in client-side JavaScript or un-encrypted `.env` files
-❌ Missing Row Level Security (RLS) policies on vector and relational database tables
-❌ Unhandled API errors, race conditions, or unmetered billing loops under live concurrent load
+BEFORE ➜ AFTER
 
-✅ Moving secret keys to server-side Edge Function vaults with JWT authentication middleware
-✅ Enforcing PostgreSQL Row Level Security (RLS) policies for complete multi-tenant data isolation
-✅ Hardening payment webhooks, rate limiting, and deployment infrastructure for high uptime
+DALL-E 3 API keys in the Bubble frontend ➜ Keys removed, behind a custom Node.js backend with Supabase
+$29 a month for unlimited variations ➜ $19 a month for 100 Generation Credits
+No way to charge heavy users more ➜ Top-Up Packs of 500 credits for $30, through Stripe Metered Billing
+Every prompt sent to the API ➜ An image caching system serving an existing image for similar prompts, like "minimalist white background", 30% of the time at $0.00
+A $4,500 OpenAI bill in 14 days ➜ Costs tied to what users actually generate
+Losing $10 on every user ➜ Highly lucrative within 30 days
+Users generating 400 images a day as the biggest liability ➜ The same users as the most profitable customers
 
-At **LaunchStudio**, we've been fixing exactly this class of production engineering problem since 2014 through Manifera, across 160+ delivered projects. 🛡️
+LaunchStudio built it. €8,500 for credit-based billing architecture and image caching integration, completed in 15 business days.
 
-Tom's application achieved production readiness: Within 30 days, Tom's SaaS went from deeply unprofitable to highly lucrative. His new credit system meant users who generated 400 images a day were now his most profitable customers, rather than his biggest liability. LaunchStudio rebuilt the economics of my startup. They gave me the backend control to actually make money off visual AI. (€8,500 (Credit-Based Billing Architecture & Image Caching Integration) - completed in 15 business days.). 🚀
+"LaunchStudio rebuilt the economics of my startup. They gave me the backend control to actually make money off visual AI." - Tom
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/ai-image-generation-api-costs
+What does your most perfectionist user cost you per month?
+
+https://launchstudio.eu/en/blog/ai-image-generation-api-costs
 
 #LaunchStudio #Manifera #AISaaS #SurvivingHiddenCosts #TechFounders

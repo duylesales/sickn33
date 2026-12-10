@@ -1,19 +1,31 @@
-🔄 Marieke runs a subscription box logistics platform built with **Lovable** - her year one dev partner's hourly invoice crept up 40% while her actual needs quietly shifted from "add features" to "harden security."
+CASE FILE: Renew the year-one agency, or switch?
 
-An auto-renewal clause turns founder inertia into automatic revenue for the vendor. Before that notice window closes, the decision deserves evidence, not default.
+SUBJECT: Marieke de Groot, a Dutch founder, who used Lovable to build a routing and inventory tool for a subscription-box logistics business.
 
-❌ Hourly billing with no fixed scope and a rising invoice, with no matching increase in delivered work
-❌ A generalist agency with no track record hardening AI-builder-generated codebases
-❌ Row Level Security unenforced across warehouse and customer-order tables
+YEAR ONE: A small generalist agency shipped features reliably, billed hourly, with no fixed scope.
 
-✅ An independent codebase review before the renewal deadline, not after
-✅ A fixed-scope engagement replacing the creeping hourly invoice
-✅ RLS enforced, a signed payment webhook, and a properly isolated multi-tenant database
+WARNING SIGNS (by month eleven):
+- Invoices up 40% with no matching increase in delivered work.
+- A growing customer base that now needed real security hardening, not more features.
+- A renewal deadline approaching.
 
-At LaunchStudio, we've been giving founders exactly this kind of independent read since 2014 through Manifera, across 160+ delivered projects. 🛡️
+DECISION POINT: Before deciding, Marieke asked LaunchStudio for an independent codebase review.
 
-Marieke switched for year two with a fixed price and a hardened database instead of another year of uncertainty. (€2,900 Launch & Grow Package - 9 business days.) 🚀
+EVIDENCE:
+- Row Level Security unenforced across her warehouse and customer-order tables.
+- A payment flow with no server-side webhook.
+- Gaps her year-one agency had never been asked to address.
 
-👉 See how we fixed it: https://launchstudio.eu/en/blog/contract-renewal-vs-switching-dev-partners
+REMEDY (Launch & Grow Package, €2,900, 9 business days):
+- Production hardening, with a properly isolated multi-tenant database.
+- A defined price replacing the creeping hourly invoice.
+
+OUTCOME: Marieke switched for year two. Fixed scope replaced open-ended billing, and the platform was hardened for the customer base it actually had.
+
+FINDING: The year-one partner wasn't failing at what it was asked to do. It was never asked about security. A renewal is the natural moment to get an outside view of the codebase, before signing another year of the same.
+
+Has anyone outside your current development partner reviewed your codebase this year?
+
+https://launchstudio.eu/en/blog/contract-renewal-vs-switching-dev-partners
 
 #LaunchStudio #Manifera #AISaaS #VendorReview #StartupFounders

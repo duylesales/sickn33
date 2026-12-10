@@ -1,25 +1,17 @@
-🚨 Changing one number in the URL let a stranger see a competitor's private freight data. Supabase's biggest security setting was just... off. 😱
+Three weeks after real shipping companies started using VrachtBundel, one of them changed a number in the page URL and saw another company's pending freight.
 
-You didn't choose your database. Your AI tool did - defaulting to whatever's easiest to scaffold. But the real risk isn't the database choice. It's the CONFIGURATION: 🧠
+Milan de Boer ran a small logistics consultancy in Zaandam. He'd built VrachtBundel, a freight-consolidation tool matching small shippers with available truck capacity, in Lovable with its default Supabase integration. With his own test accounts, it worked well.
 
-❌ Row Level Security left disabled in Supabase
-❌ Firestore rules wide open
-❌ Missing indexes causing performance collapse as data grows
+But Supabase's Row Level Security had never been properly enabled. Every "protected" query could be read by any authenticated user who knew, or guessed, another user's record ID. In testing, with only Milan's accounts, there was nothing to leak. With real customers, there was.
 
-Quick comparison: 📊
-✅ Supabase - best default for most AI-native SaaS
-✅ Firebase - great for real-time, weak for complex relations
-✅ PlanetScale - built for scale you probably don't need yet
+After the incident, Milan searched for "Supabase security audit" and found LaunchStudio. LaunchStudio audited every RLS policy, found and fixed the missing isolation policies across all of VrachtBundel's tables, and added database-level tests to confirm cross-tenant leakage was fully closed. Additional indexing came along too, and improved query performance as a side benefit. €1,800 with the Launch Ready Package for a security audit, resolved in 4 business days.
 
-At **LaunchStudio**, backed by Manifera's deep experience across PostgreSQL, MongoDB, MySQL, Supabase & Firebase, we audit and fix this exact gap: 🛡️
-✅ Full RLS policy audit
-✅ Cross-tenant leak testing
-✅ Fixed in days, not weeks
+The exposure was fully closed within 48 hours of Milan's first contact. VrachtBundel resumed onboarding shipping companies, now with a documented security audit to show any prospect who asked about data protection. A near-crisis became a trust signal.
 
-💸 Hidden cost most founders miss: PlanetScale killed its free tier entirely, and neither Supabase nor Firebase defaults to an EU region - your AI tool may have silently provisioned US hosting for your GDPR-bound data. A 5-minute region check now beats a compliance surprise later.
+"I had no idea Row Level Security was even a setting I needed to check. LaunchStudio didn't just fix it - they showed me exactly what had been exposed and made sure it could never happen again." - Milan de Boer, VrachtBundel
 
-His data exposure: closed in 48 hours. 🚀
+Have you logged in as one customer and tried to open another customer's record?
 
-👉 Read the full database comparison: https://launchstudio.eu/en/blog/supabase-vs-firebase-vs-planetscale-2027
+https://launchstudio.eu/en/blog/supabase-vs-firebase-vs-planetscale-2027
 
 #Supabase #Firebase #LaunchStudio #Manifera #DatabaseSecurity #AINativeFounder
