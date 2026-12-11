@@ -1,5 +1,6 @@
 ---
 Title: "Everything Nobody Tells You Before You Build an App With AI"
+Description: "Before you build an app with AI and launch solo, here is an honest comparison of what comes next: DIY, freelancer, agency, or a last-mile team."
 Keywords: build an app with ai, build app with ai, ai development, dev ai, build ai app
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -12,17 +13,18 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Everything Nobody Tells You Before You Build an App With AI",
-  "description": "Before you build an app with AI and try to launch it solo, here's an honest comparison of what happens next: DIY, freelancer, agency, or a dedicated last-mile team.",
+  "description": "Before you build an app with AI and launch solo, here is an honest comparison of what comes next: DIY, freelancer, agency, or a last-mile team.",
+  "inLanguage": "en",
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-09",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/everything-nobody-tells-you-before-you-build-an-app-with-ai" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/everything-nobody-tells-you-before-you-build-an-app-with-ai/" }
 }
 </script>
 
 "We see a shift in what software needs," Herre Roelevink, CEO of LaunchStudio and Managing Director of Manifera, put it recently. "The challenge is no longer turning good ideas into software. It's the architecture and the security needed to bring those products to maturity. We've spent eleven years on exactly that." He wasn't talking about a hypothetical future problem. He was describing the exact wall that every indie hacker hits roughly one week after they build an app with AI and start looking for how to actually ship it.
 
-If you're technical enough to have gotten real mileage out of Cursor - writing your own logic, editing generated code, understanding roughly what's happening under the hood - you're in a strange middle zone. You're not helpless the way a fully non-technical founder is, but you're also not a backend or security specialist, and pretending otherwise before launch is how the 45% security vulnerability rate in AI-generated code becomes your problem specifically. Nobody warns you about this part, because the tools themselves are genuinely good at the part they're good at. What follows is a plain comparison of your actual options once you hit that wall.
+If you're technical enough to have gotten real mileage out of Cursor - writing your own logic, editing generated code, understanding roughly what is happening under the hood - you're in a strange middle zone. You're not helpless the way a fully non-technical founder is, but you're also not a backend or security specialist, and pretending otherwise before launch is how the 45% security vulnerability rate in AI-generated code becomes your problem specifically. Nobody warns you about this part, because the tools themselves are genuinely good at the part they're good at. What follows is a plain comparison of your actual options once you hit that wall.
 
 ## Option One: Finish It Yourself
 
@@ -38,7 +40,7 @@ Before comparing the four options on price alone, it helps to answer a few quest
 
 **Does your app handle money or sensitive personal data?** The more your product touches payments or private user information, the more the cost of getting security wrong outweighs the cost of paying someone who does this daily.
 
-**How much of your own logic is actually load-bearing?** If most of what's valuable about your product lives in business logic you wrote yourself, you want a path that touches that logic as little as possible - which rules out most traditional agencies by default.
+**How much of your own logic is actually load-bearing?** If most of what is valuable about your product lives in business logic you wrote yourself, you want a path that touches that logic as little as possible - which rules out most traditional agencies by default.
 
 **Can you actually verify a freelancer's claim that AI-generated code is "no problem" for them?** Ask specifically what they'd check first on an authorization review. A vague answer is a signal, not a technicality.
 
@@ -52,7 +54,7 @@ Agencies solve the expertise problem but create a new one: most want to rebuild 
 
 ## Option Four: A Dedicated Last-Mile Team
 
-This is the category LaunchStudio occupies specifically because the first three options all fail a large share of founders in a predictable way. The frontend you built in Cursor stays exactly as it is - nobody rebuilds what already works. The engagement is scoped narrowly to what's actually missing: security hardening, payment logic, authentication that's actually enforced server-side, deployment, and monitoring. Pricing runs €800 to €7,500 depending on scope, fixed after a short intro call, with delivery in one to three weeks rather than months. You're not choosing between "cheap and risky" and "expensive and slow" - this lane exists precisely because that used to be the whole choice.
+This is the category LaunchStudio occupies specifically because the first three options all fail a large share of founders in a predictable way. The frontend you built in Cursor stays exactly as it is - nobody rebuilds what already works. The engagement is scoped narrowly to what is actually missing: security hardening, payment logic, authentication that's actually enforced server-side, deployment, and monitoring. Pricing runs €800 to €7,500 depending on scope, fixed after a short intro call, with delivery in one to three weeks rather than months. You're not choosing between "cheap and risky" and "expensive and slow" - this lane exists precisely because that used to be the whole choice.
 
 ## What This Comparison Actually Comes Down To
 
@@ -77,9 +79,9 @@ Looking back at the two freelancer quotes afterward, Nina said the most useful t
 > *"I'd already priced out the alternatives. One wanted three weeks just to read my code. The other wanted to throw it all away and start over. Neither made sense for something that already worked."*
 > - **Nina Callens, Founder, RouteMate (Antwerp)**
 
-**Cost & Timeline:** €3,200 (session security, rate limiting, payment integration) - completed in 9 business days.
+**Cost & Timeline:** €3,200 [session security, rate limiting, payment integration] - completed in 9 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is it actually better to hire a specialist than to build an app with AI and finish it myself?
 
@@ -105,6 +107,7 @@ It varies by project, but commonly covers security hardening, payment integratio
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "en",
   "mainEntity": [
     { "@type": "Question", "name": "Is it actually better to hire a specialist than to build an app with AI and finish it myself?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on your time and comfort with backend work, but if finishing it yourself has stalled for weeks, a scoped specialist engagement is usually faster and cheaper." } },
     { "@type": "Question", "name": "Why do freelancers charge more to fix AI-generated code than to build from scratch?", "acceptedAnswer": { "@type": "Answer", "text": "They first have to understand code they didn't write, which eats billable hours before any fixing starts. A team that reviews AI-generated code regularly skips that overhead." } },
