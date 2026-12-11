@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 11
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 11 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and-dutch.md)
+  - **Tiêu đề EN**: *How to Build an App With AI and Still Launch Something Secure*
+  - **Tiêu đề NL**: *Hoe u een app bouwt met AI en toch iets veiligs lanceert*
+  - **Slug Full Title EN / NL**: `how-to-build-an-app-with-ai-and-still-launch-something-secure` / `hoe-u-een-app-bouwt-met-ai-en-toch-iets-veiligs-lanceert`
+  - **Yoast SEO Focus Keyphrase**: EN: `build app with ai` / NL: `build app with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `11-how-to-build-an-app-with-ai-and_pic.png` và tải lên thư viện media (Attachment ID: `2781`).
+    - **Đăng tải bản EN (Post ID: 2782)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2781`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2783)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2781`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 11 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-to-build-an-app-with-ai-and-still-launch-something-secure/](https://launchstudio.eu/en/how-to-build-an-app-with-ai-and-still-launch-something-secure/) (Post ID: `2782`)
+    - NL: [https://launchstudio.eu/hoe-u-een-app-bouwt-met-ai-en-toch-iets-veiligs-lanceert/](https://launchstudio.eu/hoe-u-een-app-bouwt-met-ai-en-toch-iets-veiligs-lanceert/) (Post ID: `2783`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 10 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line-dutch.md)
@@ -3902,4 +3918,8 @@
 - **17:19**: Add automatically generated social media posts and scripts for launchstudio and manifera (commit: `8714084`)
 - **10:46**: Add launchstudio directory with marketing assets and articles (commit: `5659836`)
 
-
+## 11/12/2026 - LaunchStudio: Xoá 2 bài có lỗi kỹ thuật (mức thấp)
+- Sau đợt đánh giá chất lượng LaunchStudio, xoá theo yêu cầu 2 bài có lỗi kỹ thuật phát hiện khi đọc mẫu (cả EN, NL, social EN/NL, ảnh):
+  - `2026-extra/extra-1-from vibe coding to production/57-server-side-rendering-api-routes-where-secrets-belong-nextjs` (nói biến env không có `NEXT_PUBLIC_` làm build lỗi; thực tế là `undefined` khi chạy).
+  - `2026/november-2026/53-software-for-ai` (nói LLM Gateway "đảm bảo uptime 99,999%").
+- Cả hai chưa đăng WP. Inventory đánh dấu [ĐÃ XOÁ]. Chưa commit.
