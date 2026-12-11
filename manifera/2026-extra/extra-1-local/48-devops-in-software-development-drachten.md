@@ -45,16 +45,15 @@ For a Drachten-based platform serving precision manufacturing clients - an indus
 
 This is Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool, applied to making sure your team always knows before your customers do. Learn more on our [tech stack page](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Logistics Platform That Stopped Learning About Outages From Twitter
 
-Marbella Fleet Systems, a fleet-logistics software company based in Barcelona, Spain, had no centralized monitoring beyond a basic uptime checker, and had twice learned about production incidents from customer complaints on social media before their own team noticed anything was wrong. A three-hour outage during a client's peak delivery window went undetected internally for the first ninety minutes.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A fleet-logistics software company based in Barcelona, Spain had no centralized monitoring beyond a basic uptime checker, and had twice learned about production incidents from customer complaints on social media before their own team noticed anything was wrong. A three-hour outage during a client's peak delivery window went undetected internally for the first ninety minutes.
 
 Manifera's Autonomous Pod built a full Prometheus and Grafana observability stack over six weeks, instrumenting every core service with meaningful metrics and structured logging, and configuring alert routing tied to real SLA thresholds. In the following quarter, mean time to detection for incidents dropped from over ninety minutes to under three minutes, and every incident since has been caught and communicated to clients before a single customer complaint arrived.
-
-> *"Finding out about our own outages from a customer's tweet was the moment we knew something was fundamentally broken - not in our code, but in how blind we were to our own systems."*
-> - **VP of Engineering, Marbella Fleet Systems, Barcelona**
 
 ## Blind Spots vs. Manifera Observability
 

@@ -45,16 +45,15 @@ For a scale-up in Assen serving logistics and manufacturing clients across Drent
 
 This is Manifera's model in practice: Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub that executes at a pace no single in-house team in Drenthe can match on its own. See how we structure delivery on our [web app development services page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Logistics Platform That Stopped Fearing Fridays
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A mid-sized freight-forwarding software company based in Bremen, Germany, ran its booking platform on a deployment process nearly identical to the scenario above: no staging, manual database migrations, and a single senior engineer who was the only person trusted to push to production. When that engineer took two weeks of parental leave, the company froze all releases rather than risk a deploy going wrong without him.
 
 Manifera's Autonomous Pod rebuilt their deployment pipeline in six weeks: a Kubernetes-based staging environment mirroring production, GitHub Actions running full regression suites on every merge, and a blue-green rollout strategy with automated health-check rollback. Within two months, the company went from roughly one release per week to daily deploys, with zero unplanned production incidents in the following quarter.
-
-> *"We used to schedule our roadmap around one engineer's vacation calendar. Now deploys are the least stressful part of my week - the pipeline catches what used to reach our customers."*
-> - **VP of Engineering, freight-tech platform, Bremen**
 
 ## Cowboy Deploys vs. Manifera Pipeline
 

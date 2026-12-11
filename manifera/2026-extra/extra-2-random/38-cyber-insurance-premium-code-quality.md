@@ -43,16 +43,15 @@ The financial mandate for a CFO is to treat security posture documentation as a 
 
 This is Dutch Management × Vietnamese Mastery - governance rigor that turns a security questionnaire from a liability into evidence of a well-run engineering function. See how governance is embedded on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Healthtech Company's Premium Shock
 
-Van Damme Health Systems, a Brussels-based healthtech company, received a cyber-insurance renewal quote 52% higher than the prior year, with the broker specifically citing weak answers on the security questionnaire's software development and access control sections. The engineering team had grown quickly through informal contractor arrangements with no consistent access control policy or documented code review process.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Brussels-based healthtech company received a cyber-insurance renewal quote 52% higher than the prior year, with the broker specifically citing weak answers on the security questionnaire's software development and access control sections. The engineering team had grown quickly through informal contractor arrangements with no consistent access control policy or documented code review process.
 
 Manifera was engaged to formalize the development governance layer: individual-accountable access controls, mandatory code review with an audit trail, and automated dependency vulnerability scanning integrated into the pipeline. The Amsterdam team produced the documentation package the broker needed to resubmit the questionnaire, and the subsequent re-quote came in 18% below the original renewal figure - a swing of 34 percentage points directly attributable to the governance changes.
-
-> *"I didn't expect our engineering practices to be something our insurance broker cared about, but once I saw the questionnaire, it was obvious we'd been underwriting our own bad habits for years."*
-> - **CFO, Van Damme Health Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

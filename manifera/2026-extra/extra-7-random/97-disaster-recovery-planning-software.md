@@ -47,16 +47,15 @@ A VP of Engineering evaluating DR readiness should ask one question that cuts th
 
 This is Dutch Management × Vietnamese Mastery: governance that sets the right recovery targets for each system, paired with execution capacity that actually tests the plan before a real incident does. Learn more about [Manifera's software maintenance and support](https://www.manifera.com/services/custom-software-development/) and how a tested DR and backup strategy turns a documented hope into a proven capability.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Fintech's Untested Failover
 
-Continuità Digitale Milano SpA, a Milan-based fintech processing platform, had a disaster recovery document specifying a four-hour RTO for its core transaction system, but the plan had never been executed as a real failover exercise in the three years since it was written.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Milan-based fintech processing platform had a disaster recovery document specifying a four-hour RTO for its core transaction system, but the plan had never been executed as a real failover exercise in the three years since it was written.
 
 Manifera ran a scheduled, full failover test and found the actual recovery took over eleven hours - the documented runbook was outdated, a required credential rotation step was missing, and the backup restoration process itself had never been validated at the platform's current data volume. Manifera rebuilt the runbook, automated the credential and restoration steps, and re-tested to confirm a genuine 3.5-hour recovery time before certifying the plan.
-
-> *"We'd been quoting a four-hour recovery time to our board and our biggest clients for three years. The real number, tested for the first time, was almost three times that. We're grateful we found out in a drill and not during an actual outage."*
-> - **VP of Engineering, Continuità Digitale Milano SpA, Italy**
 
 ## Documented-Only DR Plans vs. Manifera's Tested Business Continuity
 

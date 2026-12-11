@@ -60,16 +60,15 @@ Blank's framework reframes what "the idea" actually is in a way directly relevan
 
 This is Dutch Management × Vietnamese Mastery applied to the idea-to-product gap itself: governance that turns an idea into a realistic, scoped plan, paired with execution that makes a founder's own decisiveness count for as much as it should. Explore how Manifera works with founders on [custom software development](https://www.manifera.com/services/custom-software-development/) from the first conversation.
 
-## Case Study: A Braga Founder's Reframed First Six Months
+## Illustrative Scenario: A Braga Founder's Reframed First Six Months
 
-A first-time founder at Braga-based startup Cávado Connect spent nearly four months refining his marketplace app idea in isolation before approaching any vendor, believing the idea itself needed to be fully polished before it was ready to build. When he finally began vendor conversations, he learned the specific idea he'd protected so carefully was already being pursued, independently, by two other founders in adjacent European markets - and that the actual determining factor in who would succeed wasn't which of the three had the "better" original idea, but who executed and iterated fastest with real users.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A first-time founder at a Braga-based startup spent nearly four months refining his marketplace app idea in isolation before approaching any vendor, believing the idea itself needed to be fully polished before it was ready to build. When he finally began vendor conversations, he learned the specific idea he'd protected so carefully was already being pursued, independently, by two other founders in adjacent European markets - and that the actual determining factor in who would succeed wasn't which of the three had the "better" original idea, but who executed and iterated fastest with real users.
 
 Manifera's Amsterdam team helped him scope a genuinely minimal first version within two weeks of the first real conversation, deliberately smaller than his original vision, specifically to get it in front of real users faster. He shipped a working first version within ten weeks of that scoping conversation - faster than his four months of pre-vendor idea refinement alone had taken.
 
-> *"I'd treated the idea like the precious, fragile part. It turned out the idea was the easy part - showing up decisively every week during the actual build was the part that mattered."*
-> - **Founder, Cávado Connect**
-
-Cávado Connect's founder now tells other first-time founders explicitly to start real scoping conversations far earlier than feels comfortable, since the idea rarely benefits as much from additional solo refinement as founders instinctively assume it will - a lesson he now describes directly in Blank's terms, treating his own original concept as the first of several hypotheses rather than a finished plan he'd simply failed to execute quickly enough.
+The company's founder now tells other first-time founders explicitly to start real scoping conversations far earlier than feels comfortable, since the idea rarely benefits as much from additional solo refinement as founders instinctively assume it will - a lesson he now describes directly in Blank's terms, treating his own original concept as the first of several hypotheses rather than a finished plan he'd simply failed to execute quickly enough.
 
 ## Idea-Focused vs. Execution-Focused Founder Behavior
 

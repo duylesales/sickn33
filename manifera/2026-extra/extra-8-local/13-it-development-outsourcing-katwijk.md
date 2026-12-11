@@ -67,16 +67,15 @@ Contractual protections round out the risk-adjustment: an explicit IP transfer c
 
 This is Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool, structured specifically to prevent a repeat of whatever went wrong last time. See how we scope a risk-adjusted discovery phase on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Kraków Manufacturer That Rebuilt Trust in Outsourcing After a Failed First Attempt
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A precision-parts manufacturer near Kraków, Poland, had a failed ERP-integration project behind them: a fixed-price contract with no milestone structure that ran eight months over schedule before the client terminated it and rebuilt the integration internally, at nearly double the original quote. Two years later, the CIO needed a new production-scheduling module and was, understandably, deeply skeptical of outsourcing again.
 
 Manifera proposed a two-week paid discovery phase before any commercial commitment, producing a fixed specification and a five-milestone payment structure tied to tested, demonstrable functionality. The client's own IT lead sat in on weekly architecture reviews as independent oversight. The module shipped on the fourth of five milestones, two weeks ahead of the original estimate, with zero requirements disputes.
-
-> *"Our first outsourcing experience cost us almost a year and a rebuild. What was different this time wasn't luck - it was that we knew exactly what 'done' meant before a single line of code was written, and I could see the architecture decisions as they happened, not after."*
-> - **CIO, Precision Manufacturing Firm, Poland**
 
 ## Unstructured Outsourcing vs. Manifera's Risk-Adjusted Model
 

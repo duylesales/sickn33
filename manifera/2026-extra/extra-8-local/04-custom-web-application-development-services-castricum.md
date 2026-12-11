@@ -60,16 +60,15 @@ Castricum sits in the dune belt between the North Sea coast and the Alkmaar regi
 
 This is a bridge between European business standards and APAC development velocity - the structural answer to most of the myths above. See examples of how this plays out on our [web app development services page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The UK Logistics Firm That Rebuilt Only What Was Actually Broken
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A regional logistics operator based in Leeds, UK had a custom web application for route planning and delivery tracking that a previous agency had built as a single-file monolith with no test coverage. The company assumed a full rebuild - quoted locally at roughly £110,000 - was the only path forward, until Manifera's Amsterdam-based architects ran a two-week audit and found the core routing logic was sound; only the front end and the integration layer with the company's telematics provider needed rebuilding.
 
 A three-person Autonomous Pod rebuilt the front end in React and re-architected the telematics integration with proper automated testing, while preserving the routing engine that had taken the original team over a year to tune. The company launched the updated platform in ten weeks, at roughly 45% of the cost the full-rebuild quote had projected.
-
-> *"We were about to pay for a full rebuild of a system that was already 70% right. Manifera found the 30% that was actually broken and fixed that - nothing more, nothing less."*
-> - **Operations Director, Regional Logistics Operator, United Kingdom**
 
 ## Local Freelancer/Agency vs. Manifera Pod
 

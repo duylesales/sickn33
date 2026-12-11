@@ -43,16 +43,15 @@ Rework cost specifically deserves board-level visibility because it's the catego
 
 This is Dutch Management × Vietnamese Mastery - a structure that prices continuity in from day one instead of billing the client for its absence later. Learn how pod continuity is contracted on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Manufacturing-Tech Firm's Rotation Reckoning
 
-Bergveld Systems, an Eindhoven-based industrial IoT company, had run a staff-augmentation contract with a regional outsourcing vendor for two years. When the CFO finally commissioned a spend reconciliation against delivered features, the analysis showed 34% of total spend over the period had gone to rework and re-onboarding triggered by eleven separate contractor substitutions - none of which had been flagged as change orders.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based industrial IoT company had run a staff-augmentation contract with a regional outsourcing vendor for two years. When the CFO finally commissioned a spend reconciliation against delivered features, the analysis showed 34% of total spend over the period had gone to rework and re-onboarding triggered by eleven separate contractor substitutions - none of which had been flagged as change orders.
 
 Manifera restructured the engagement as a named dedicated pod with a contractual continuity clause: the assigned engineers stayed assigned for the duration, with Manifera bearing any replacement ramp cost rather than passing it to Bergveld. The Amsterdam governance layer instituted a documentation-as-sprint-deliverable requirement so no single engineer held undocumented context. Over the following year, rework as a percentage of total spend dropped from 34% to under 6%.
-
-> *"We weren't paying for engineers, we were paying to keep re-teaching the same codebase to new people every few months. Once that stopped, our actual delivered output nearly doubled on the same budget."*
-> - **CFO, Bergveld Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

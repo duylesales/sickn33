@@ -59,16 +59,15 @@ A specific, practical reassurance worth naming directly for a founder weighing t
 
 This is Dutch Management × Vietnamese Mastery applied to embedded finance product development itself: governance that scopes architecture around genuine provider risk management, paired with execution capable of building portable, provider-agnostic integration infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for embedded finance and fintech platforms.
 
-## Case Study: A Jyväskylä Fintech's Architecture Correction
+## Illustrative Scenario: A Jyväskylä Fintech's Architecture Correction
 
-Rahapalvelut Jyväskylä, a Jyväskylä-based fintech offering embedded card issuance for small business platforms, had built its core product logic tightly coupled directly to its original BaaS provider's specific API structure. When that provider announced a significant business model change affecting the specific product terms Rahapalvelut Jyväskylä depended on, the company faced a considerably more disruptive migration than a genuinely abstracted architecture would have required, since core product logic throughout the platform needed direct rework, not just a contained integration layer update.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Jyväskylä-based fintech offering embedded card issuance for small business platforms had built its core product logic tightly coupled directly to its original BaaS provider's specific API structure. When that provider announced a significant business model change affecting the specific product terms the company depended on, the company faced a considerably more disruptive migration than a genuinely abstracted architecture would have required, since core product logic throughout the platform needed direct rework, not just a contained integration layer update.
 
 Manifera's Amsterdam team, engaged for the migration and subsequent rebuild, restructured the platform's core architecture around an internal abstraction layer, completing the immediate provider migration and ensuring the company would face a considerably more contained effort if a similar transition were ever needed again.
 
-> *"We'd built fast and directly against our first provider's API because it felt like the pragmatic choice at the time. When we actually needed to migrate, we found out how much of our core product logic had quietly become entangled with decisions that were really about that one provider, not about our actual business."*
-> - **CTO, Rahapalvelut Jyväskylä**
-
-Rahapalvelut Jyväskylä completed its provider migration with the rebuilt abstraction layer in place, and the company now evaluates any new BaaS provider relationship explicitly against how well it fits the existing abstraction layer, rather than building new direct dependencies.
+The company completed its provider migration with the rebuilt abstraction layer in place, and the company now evaluates any new BaaS provider relationship explicitly against how well it fits the existing abstraction layer, rather than building new direct dependencies.
 
 ## Tightly Coupled Architecture vs. Provider-Portable Architecture
 

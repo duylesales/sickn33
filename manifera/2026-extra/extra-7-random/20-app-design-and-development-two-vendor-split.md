@@ -45,16 +45,15 @@ The alternative - a single team with both design and development capability work
 
 This is Dutch Management × Vietnamese Mastery: European coordination ensuring design and development inform each other continuously, paired with execution capacity that builds what was actually designed, feasibly. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and how integrated design and development prevents the handoff dispute a split engagement risks.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Krakow Fintech's Design-Development Standoff
 
-FinTech Kraków S.A., a Krakow-based fintech, had hired a design agency to produce a polished app concept and a separate development vendor to build it, and three weeks into development, the developer flagged that several of the design's core interactions - a complex animated onboarding flow, a layout that assumed data density the real backend couldn't reliably support - weren't feasible as designed, triggering a dispute between the two vendors over who was responsible for the gap while the CMO tried to mediate.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Krakow-based fintech had hired a design agency to produce a polished app concept and a separate development vendor to build it, and three weeks into development, the developer flagged that several of the design's core interactions - a complex animated onboarding flow, a layout that assumed data density the real backend couldn't reliably support - weren't feasible as designed, triggering a dispute between the two vendors over who was responsible for the gap while the CMO tried to mediate.
 
 Manifera took over both design and development as a single integrated engagement, redesigning the problematic interactions collaboratively with technical feasibility built into the design process from the start. The rebuilt app shipped within six weeks with zero design-development conflicts, because every design decision had already been validated against real technical constraints before being finalized.
-
-> *"We had two vendors, each with a reasonable case for why the gap wasn't their fault, and a launch date slipping while they argued. One team designing and building together never had that argument to have in the first place."*
-> - **CMO, FinTech Kraków S.A., Poland**
 
 ## Split Design-Development Vendors vs. Manifera's Integrated Team
 

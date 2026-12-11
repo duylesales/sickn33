@@ -43,16 +43,15 @@ There's also a strategic dimension a CFO should weigh alongside the pure cost ma
 
 This is Dutch Management × Vietnamese Mastery - a headcount alternative with European-grade governance and Southeast Asian delivery economics. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) to see how the pod model is structured against a standard FTE comparison.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Insurtech's Hiring Freeze
 
-Delacroix Assurance Digital, a Brussels-based insurtech scale-up, hit a hiring freeze from the board after two consecutive quarters of missed growth targets, right as the engineering backlog for a mandatory regulatory compliance rebuild was growing unmanageable. The CTO had requested four new FTEs; finance couldn't approve the fixed headcount cost during a freeze, and the compliance deadline didn't move.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Brussels-based insurtech scale-up hit a hiring freeze from the board after two consecutive quarters of missed growth targets, right as the engineering backlog for a mandatory regulatory compliance rebuild was growing unmanageable. The CTO had requested four new FTEs; finance couldn't approve the fixed headcount cost during a freeze, and the compliance deadline didn't move.
 
 Manifera proposed a dedicated pod as a headcount alternative, with the Amsterdam team building the cost comparison finance needed to get board approval outside the frozen headcount budget line. The Vietnam pod delivered the compliance rebuild in four months at roughly 45% of the fully-loaded cost the four FTE hires would have required, and the engagement scaled down to a smaller maintenance pod once the deadline was met - a flexibility a permanent hire never would have offered.
-
-> *"The freeze was on headcount, not on outcomes. The pod let us hit a regulatory deadline the board thought was impossible without new hires."*
-> - **CFO, Delacroix Assurance Digital**
 
 ## FTE Hiring vs. Manifera Pod
 
@@ -80,7 +79,7 @@ No, if the engagement is structured correctly. A dedicated pod can be retained l
 
 ### (Scenario: CFO managing a hiring freeze while facing a deadline) Can a pod be approved outside a frozen headcount budget?
 
-Often yes, because a pod engagement is typically structured as an operating or project expense rather than a permanent headcount line, which can fall outside a board-mandated hiring freeze. This is exactly the structure that let Delacroix Assurance Digital hit a compliance deadline during a freeze.
+Often yes, because a pod engagement is typically structured as an operating or project expense rather than a permanent headcount line, which can fall outside a board-mandated hiring freeze. This is exactly the structure that let the company hit a compliance deadline during a freeze.
 
 ### (Scenario: CFO deciding how much of engineering should be pods versus in-house) What's the right mix of in-house FTEs versus dedicated pods?
 

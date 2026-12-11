@@ -50,16 +50,15 @@ Time zone friction is visible and self-correcting - a team notices when overlap 
 
 This is Dutch Management × Vietnamese Mastery applied to cross-cultural communication itself: governance that actively translates between directness norms, paired with execution supported by a process structured to surface concerns regardless of communication style. Explore Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) model and how it bridges this specific gap.
 
-## Case Study: A Espoo Founder's Missed Signal, Recognized in Time
+## Illustrative Scenario: A Espoo Founder's Missed Signal, Recognized in Time
 
-A founder at Espoo-based startup Suomenoja Tech had, with a previous offshore arrangement managed without a dedicated bridge role, repeatedly asked the engineering team directly whether a specific deadline was achievable and received consistent, hedged affirmative responses that the founder read as confident agreement - until the deadline was missed by several weeks, with the team's own internal notes later revealing the concern had actually existed for most of the project.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A founder at a Espoo-based startup had, with a previous offshore arrangement managed without a dedicated bridge role, repeatedly asked the engineering team directly whether a specific deadline was achievable and received consistent, hedged affirmative responses that the founder read as confident agreement - until the deadline was missed by several weeks, with the team's own internal notes later revealing the concern had actually existed for most of the project.
 
 With Manifera, the same founder's team included an Amsterdam-based project lead specifically trained to recognize hedged language as a potential signal worth probing further, rather than taking it at face value. When a similar hedge appeared during a subsequent project, the project lead followed up with a structured, specific risk question rather than accepting the initial soft response, surfacing a genuine timeline concern three weeks before it would otherwise have become visible only once the deadline was already missed.
 
-> *"I'd asked the same direct question both times and gotten what sounded like the same answer. The difference was having someone who actually knew how to hear what was underneath the answer."*
-> - **Founder, Suomenoja Tech**
-
-Suomenoja Tech's founder now explicitly asks, in every status update, a structured "what's the biggest risk right now" question specifically designed to create space for a concern to surface, rather than relying on a spontaneous direct challenge that may not arrive in the form he's listening for - a small structural change that put the burden of active listening on his own side of the relationship rather than asking the engineering team to communicate in an unfamiliar register under pressure.
+The company's founder now explicitly asks, in every status update, a structured "what's the biggest risk right now" question specifically designed to create space for a concern to surface, rather than relying on a spontaneous direct challenge that may not arrive in the form he's listening for - a small structural change that put the burden of active listening on his own side of the relationship rather than asking the engineering team to communicate in an unfamiliar register under pressure.
 
 ## Recognizing Communication Style Gaps
 

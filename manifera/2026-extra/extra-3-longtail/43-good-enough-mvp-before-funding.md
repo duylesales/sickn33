@@ -44,7 +44,7 @@ Psychologists Joseph Luft and Harrington Ingham introduced the Johari Window in 
 
 A founder building a product has direct, detailed knowledge of what's in the "known to self" quadrants - the features they've built, the shortcuts they consciously took, the parts of the system they'd describe as unfinished if asked directly. What a technical reviewer specifically adds is visibility into the founder's blind-spot quadrant: technical issues genuinely visible to an outside reviewer examining the codebase but invisible to the founder, who's been too close to the day-to-day building to notice them - an unaddressed security gap nobody flagged because nobody looked at it from an attacker's perspective, an architectural assumption baked in early that nobody revisited as the product grew. The far more dangerous quadrant, unknown unknowns, is exactly what a rushed, once-only diligence process right before a term sheet risks leaving unexamined, simply because there hasn't been time or structure to look for problems nobody yet has any reason to suspect exist.
 
-This is precisely why building toward diligence readiness continuously, from the first sprint, works better than treating it as a one-time pre-round exercise: it systematically shrinks the blind-spot and unknown-unknown quadrants over the life of the project, through ongoing documentation, code review, and testing discipline, rather than attempting to shrink them all at once in a compressed pre-round scramble where an outside reviewer has limited time to find what a founder has had months or years to accidentally build in unnoticed. Fjällklint's smooth diligence pass, described below, reflects quadrants that had already been shrinking continuously for the life of the project, not a heroic last-minute cleanup effort.
+This is precisely why building toward diligence readiness continuously, from the first sprint, works better than treating it as a one-time pre-round exercise: it systematically shrinks the blind-spot and unknown-unknown quadrants over the life of the project, through ongoing documentation, code review, and testing discipline, rather than attempting to shrink them all at once in a compressed pre-round scramble where an outside reviewer has limited time to find what a founder has had months or years to accidentally build in unnoticed. The company's smooth diligence pass, described below, reflects quadrants that had already been shrinking continuously for the life of the project, not a heroic last-minute cleanup effort.
 
 ## Manifera's Approach: Building MVPs That Are Diligence-Ready by Default
 
@@ -53,16 +53,15 @@ This is precisely why building toward diligence readiness continuously, from the
 
 This is Dutch Management × Vietnamese Mastery applied to fundraising readiness itself: governance that documents decisions as they happen, paired with execution quality that holds up under scrutiny without a pre-round scramble. Founders preparing for an active round can request a lightweight internal diligence pass ahead of the investor's own review, surfacing anything worth addressing on the founder's own timeline rather than discovering it live during a deal-critical conversation with a term sheet on the table. Explore Manifera's [MVP development](https://www.manifera.com/services/custom-software-development/) approach for funding-stage startups.
 
-## Case Study: A Gothenburg Founder's Smooth Diligence Pass
+## Illustrative Scenario: A Gothenburg Founder's Smooth Diligence Pass
 
-Fjällklint, a Gothenburg-based logistics-tech startup, was preparing for a seed round when its lead investor requested a lightweight technical review as part of diligence - a request the founder initially worried about, having heard stories of deals stalling over technical concerns discovered late.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Gothenburg-based logistics-tech startup was preparing for a seed round when its lead investor requested a lightweight technical review as part of diligence - a request the founder initially worried about, having heard stories of deals stalling over technical concerns discovered late.
 
 Because Manifera had built the platform with documented architecture, standard security practices, and a basic automated test suite from the initial build, the technical reviewer's findings were positive with no material concerns raised. The round closed on the original timeline, without the technical review becoming a negotiating point.
 
-> *"I'd braced for the technical review to be the scary part of the process. It ended up being the part that went by fastest, because there was nothing hiding underneath the demo."*
-> - **Founder, Fjällklint**
-
-Fjällklint's Series A term sheet closed within the originally projected timeline, with the lead investor later noting internally that the technical review had been one of the more straightforward parts of an otherwise lengthy diligence process. The founder now runs a lightweight version of the Johari exercise quarterly, explicitly asking the engineering team what an outside reviewer might notice that the team itself has stopped seeing.
+The company's Series A term sheet closed within the originally projected timeline, with the lead investor later noting internally that the technical review had been one of the more straightforward parts of an otherwise lengthy diligence process. The founder now runs a lightweight version of the Johari exercise quarterly, explicitly asking the engineering team what an outside reviewer might notice that the team itself has stopped seeing.
 
 ## Shrinking Your Own Blind Spots Before Someone Else Finds Them
 

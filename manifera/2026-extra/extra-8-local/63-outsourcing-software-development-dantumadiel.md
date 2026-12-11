@@ -75,16 +75,15 @@ Dantumadiel is a rural municipality in Friesland near the historic town of Dokku
 
 This structure is built specifically to survive the kind of rigorous vetting outlined above, because the governance accountability a VP of Engineering is testing for is a structural feature of the model, not a claim made only in the sales conversation. Learn more on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Logistics-Tech Company's Second-Attempt Vendor Selection
 
-Dokkumer Handelslogistik GmbH - despite the name, headquartered in Lower Saxony rather than Friesland, a coincidence the team found amusing during early calls - had been left with an unmaintainable codebase after its first outsourcing vendor delivered a project that passed every demo and then required a near-total rewrite once the client's own engineers tried to extend it. For the second vendor search, the VP of Engineering insisted on a structured playbook rather than repeating the previous process.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+The company - despite the name, headquartered in Lower Saxony rather than Friesland, a coincidence the team found amusing during early calls - had been left with an unmaintainable codebase after its first outsourcing vendor delivered a project that passed every demo and then required a near-total rewrite once the client's own engineers tried to extend it. For the second vendor search, the VP of Engineering insisted on a structured playbook rather than repeating the previous process.
 
 Manifera was evaluated through a paid three-week pilot, structured reference calls that specifically probed for past project friction, and an independent code audit performed by the client's own senior engineers, who found the pilot code met the team's existing test-coverage and documentation standards without exception. The governance interview clearly identified which Amsterdam-based architect would own escalation decisions throughout the engagement, a level of specificity the previous vendor had never provided. Six months into the resulting full engagement, the client's engineers reported the codebase remained as maintainable as the pilot had indicated it would be.
-
-> *"The pilot told us more in three weeks than the entire sales process for our first vendor told us in three months. This time, we knew exactly what we were getting before we signed anything larger."*
-> - **VP of Engineering, Dokkumer Handelslogistik GmbH, Germany**
 
 ## Sales-Pitch-Based Vendor Selection vs. Manifera's Verified Vetting Process
 

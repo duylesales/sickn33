@@ -45,16 +45,15 @@ A CTO redesigning a hiring process around these alternatives isn't lowering the 
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing hiring assessments that actually predict performance, paired with execution capacity built on developers who were evaluated on the skills the job actually requires. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how a genuinely predictive hiring process produces stronger engineering outcomes.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vilnius Fintech's Whiteboard Mismatch
 
-FinTech Sprendimai Vilnius UAB, a Vilnius-based fintech company, had used a purely algorithmic whiteboard interview process for two years, noticing that several hires who'd performed strongly in interviews struggled with the day-to-day realities of the codebase, while candidates who'd been rejected for weak whiteboard performance were later found, through informal channels, to have strong reputations for exactly the skills the role actually required.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vilnius-based fintech company had used a purely algorithmic whiteboard interview process for two years, noticing that several hires who'd performed strongly in interviews struggled with the day-to-day realities of the codebase, while candidates who'd been rejected for weak whiteboard performance were later found, through informal channels, to have strong reputations for exactly the skills the role actually required.
 
 Manifera helped redesign the process around a realistic, tool-permitted coding exercise and a code review component, replacing the whiteboard format entirely. The company's next hiring cohort showed a materially improved correlation between interview performance and 90-day on-the-job performance reviews, based on manager feedback the company tracked explicitly for the comparison.
-
-> *"We were rejecting people who couldn't invert a binary tree from memory and then wondering why our actual code quality wasn't improving. Once we started testing what the job actually is, we started hiring people who were actually good at the job."*
-> - **CTO, FinTech Sprendimai Vilnius UAB, Lithuania**
 
 ## Whiteboard-Algorithm Hiring vs. Manifera's Job-Realistic Assessment
 

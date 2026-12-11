@@ -43,16 +43,15 @@ A Rotterdam logistics platform also needs idempotent message processing baked in
 
 We built Manifera as Amsterdam-headquartered with a Ho Chi Minh City engineering hub specifically so a Rotterdam VP of Engineering gets architectural discipline on the hard integration decisions paired with a team that has the bandwidth to actually build and test every EDI connection properly. Read more about our approach on the [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Hamburg Freight Forwarder Whose Booking Tool Couldn't Survive a Carrier Format Change
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A mid-sized freight forwarding company based in Hamburg, Germany had commissioned a custom booking and tracking application from a local web agency two years earlier. The application worked in testing but had no dedicated integration layer - EDI parsing logic was scattered directly inside controller code across a dozen different endpoints. When one major shipping carrier updated its EDI format, the application began silently misreading container status codes, and nobody noticed for three weeks because there was no structured logging or dead-letter queue to surface the failures.
 
 Manifera rebuilt the integration layer as an isolated service with proper EDIFACT/X12 parsing, retry logic, and dead-letter queues that alert the operations team the moment a message fails to process, then refactored the booking application into a modular monolith with the integration service as a clean internal dependency. The next carrier format change six months later was handled with a configuration update and zero downtime.
-
-> *"Before, a carrier changing a file format meant a fire drill and a weekend of manual reconciliation. Now it's a Tuesday afternoon config change. That's the difference proper architecture makes."*
-> - **VP of Engineering, Freight Forwarding Company, Germany**
 
 ## Freelance Marketplace vs. Manifera Pod
 

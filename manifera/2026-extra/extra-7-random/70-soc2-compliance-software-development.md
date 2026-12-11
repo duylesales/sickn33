@@ -45,16 +45,15 @@ Most companies pursuing SOC 2 for the first time treat it as a compliance projec
 
 This is Dutch Management × Vietnamese Mastery: European compliance governance translating SOC 2 requirements into concrete engineering practice, paired with execution capacity that operationalizes those controls rather than performing them once a year. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how SOC 2 readiness built into delivery avoids the expensive annual scramble.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Malmö SaaS Company's Second-Year Audit Reality Check
 
-Malmö Molntjänster AB, a Swedish B2B SaaS provider, had passed its first SOC 2 Type I audit using a consultant-led evidence scramble, and eight months later, preparing for its Type II observation period, discovered that access reviews had lapsed, several new vendors had never been risk-assessed, and change management approval had quietly become inconsistent across the engineering team - none of the controls had actually persisted between audits.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Swedish B2B SaaS provider had passed its first SOC 2 Type I audit using a consultant-led evidence scramble, and eight months later, preparing for its Type II observation period, discovered that access reviews had lapsed, several new vendors had never been risk-assessed, and change management approval had quietly become inconsistent across the engineering team - none of the controls had actually persisted between audits.
 
 Manifera rebuilt the company's access provisioning and review process directly into its identity provider, wired change management evidence into the existing pull request and deployment workflow, and established a continuous vendor inventory process. The Type II audit period that followed generated evidence automatically throughout, and the company passed without the second scramble the CFO had budgeted for.
-
-> *"The first audit taught us nothing about actually running compliant, it just taught us how to pass an audit once. The second time, the controls were just how we worked, and the evidence showed up on its own."*
-> - **CFO, Malmö Molntjänster AB, Sweden**
 
 ## Pre-Audit Scramble vs. Manifera's Operationalized SOC 2 Readiness
 

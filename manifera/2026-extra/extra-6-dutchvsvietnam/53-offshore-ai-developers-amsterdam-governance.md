@@ -47,16 +47,15 @@ The structural answer is a split model: governance, contracting, data processing
 
 This is Dutch Management × Vietnamese Mastery: EU-jurisdiction accountability wrapped around Vietnamese engineering execution, so cost efficiency never comes at the expense of an auditable governance trail. Review the structure on Manifera's [AI development](https://www.manifera.com/services/ai-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Fintech's Data Processing Agreement Gap
 
-Solera Digital S.L., a Barcelona-based payments fintech, had an offshore AI vendor already under contract for a fraud-detection model when its compliance team discovered, during a routine vendor audit, that no formal Data Processing Agreement existed covering the transaction data being used for model training. The vendor's response - a generic mutual NDA - didn't come close to satisfying the audit requirement, and the CFO faced a choice between an expensive contract renegotiation or an unplanned vendor replacement mid-project.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Barcelona-based payments fintech had an offshore AI vendor already under contract for a fraud-detection model when its compliance team discovered, during a routine vendor audit, that no formal Data Processing Agreement existed covering the transaction data being used for model training. The vendor's response - a generic mutual NDA - didn't come close to satisfying the audit requirement, and the CFO faced a choice between an expensive contract renegotiation or an unplanned vendor replacement mid-project.
 
 Manifera took over the engagement with an Amsterdam-based entity signing a proper GDPR-structured Data Processing Agreement before any further model training occurred, with data residency and access terms the compliance team could actually present to their auditor. The Vietnam-based pod continued the fraud-detection work under the new governance terms with no disruption to the underlying engineering timeline.
-
-> *"We didn't need to slow the project down to fix the compliance gap. We needed the right counterparty, and once we had that, everything else kept moving."*
-> - **CFO, Solera Digital S.L., Barcelona**
 
 ## Ungoverned Offshore AI Vendor vs. Manifera's Amsterdam-Governed Model
 

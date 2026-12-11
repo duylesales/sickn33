@@ -47,16 +47,15 @@ A CEO evaluating software services should start by honestly answering which of t
 
 This is Dutch Management × Vietnamese Mastery: European clarity on what's actually being bought, paired with execution capacity structured to match. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how correctly categorizing your need prevents a contract structure that fights against what you actually require.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm Retailer's Mismatched Contract
 
-Handelsplattform Norden AB, a Stockholm-based retail-technology company, had engaged a software services provider under a project-based contract for what was, in reality, an ongoing, continuously evolving e-commerce platform with no genuine end state - the "project" kept extending because the underlying need was never actually bounded, producing repeated scope renegotiations and mounting frustration on both sides.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Stockholm-based retail-technology company had engaged a software services provider under a project-based contract for what was, in reality, an ongoing, continuously evolving e-commerce platform with no genuine end state - the "project" kept extending because the underlying need was never actually bounded, producing repeated scope renegotiations and mounting frustration on both sides.
 
 Manifera restructured the engagement as dedicated team augmentation with no artificial end date, matching the contract structure to the genuinely ongoing nature of the work. The renegotiation cycle stopped entirely, and the CEO reported the relationship became measurably more productive once the contract stopped fighting against the actual shape of the need.
-
-> *"We kept renegotiating scope every few months because we'd bought a 'project' for something that was never actually going to finish. Once we admitted that and restructured the contract to match, the friction just disappeared."*
-> - **CEO, Handelsplattform Norden AB, Sweden**
 
 ## Mismatched Software Services Contract vs. Manifera's Correctly Diagnosed Engagement
 

@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale wi
 
 This is Dutch Management × Vietnamese Mastery applied to airline operations platform development itself: governance that scopes scheduling architecture around genuine regulatory and safety requirements from the start, paired with execution capable of building sophisticated, compliance-grade scheduling infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for airline operations platforms.
 
-## Case Study: A Bologna Carrier's Scheduling Architecture Correction
+## Illustrative Scenario: A Bologna Carrier's Scheduling Architecture Correction
 
-Pianificazione Equipaggio Bologna, a Bologna-based regional airline, had built an initial crew scheduling platform around straightforward availability-based shift assignment, validated during development against a handful of calm test schedules where no delays or reassignments occurred. Months after launch, a disrupted operating day involving cascading weather delays and several same-day reassignments produced a roster that, on internal safety audit, revealed a crew member's actual cumulative duty hours had exceeded the regulatory limit during the disruption, undetected by the scheduling platform at the time.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bologna-based regional airline had built an initial crew scheduling platform around straightforward availability-based shift assignment, validated during development against a handful of calm test schedules where no delays or reassignments occurred. Months after launch, a disrupted operating day involving cascading weather delays and several same-day reassignments produced a roster that, on internal safety audit, revealed a crew member's actual cumulative duty hours had exceeded the regulatory limit during the disruption, undetected by the scheduling platform at the time.
 
 Manifera's Amsterdam team rebuilt the platform's core validation logic around continuous, rolling-window duty and rest tracking, triggering re-validation on every delay, reassignment, and standby activation rather than only at initial roster publication, a substantial rework of assignment logic operations staff had already grown reliant on.
 
-> *"Our test schedules never had the kind of cascading disruption that actually happens on a bad weather day. It wasn't until a real disrupted day exposed a genuine violation that we understood our scheduler had never actually been validated against the conditions where these problems come from."*
-> - **VP of Operations, Pianificazione Equipaggio Bologna**
-
-Pianificazione Equipaggio Bologna's rebuilt platform has since caught and automatically blocked several would-be violations during subsequent disrupted operating days, and the carrier now requires every scheduling system change to be validated against simulated disruption scenarios, not just calm-day test schedules.
+The company's rebuilt platform has since caught and automatically blocked several would-be violations during subsequent disrupted operating days, and the carrier now requires every scheduling system change to be validated against simulated disruption scenarios, not just calm-day test schedules.
 
 ## Naive Shift-Based Scheduling vs. Regulatory-Compliant Duty-Time Architecture
 

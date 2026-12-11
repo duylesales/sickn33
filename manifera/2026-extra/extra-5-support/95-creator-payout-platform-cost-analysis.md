@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to creator payout platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready payout infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for creator-economy payout platforms.
 
-## Case Study: A Maribor Company's Corrected Payout Platform Budget
+## Illustrative Scenario: A Maribor Company's Corrected Payout Platform Budget
 
-Ustvarjalčev Izplačilni Sistem Maribor, a Maribor-based creator payout platform, had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active creators, without a corresponding cost model for the company's actual projected creator volume or its ambition for expansion across multiple European countries with distinct tax and payout-rail requirements.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Maribor-based creator payout platform had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active creators, without a corresponding cost model for the company's actual projected creator volume or its ambition for expansion across multiple European countries with distinct tax and payout-rail requirements.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling ledger reconciliation, multi-country tax compliance, and multi-rail infrastructure against the company's realistic growth projections, revealing that compliance engineering and multi-currency infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a dozen creators looked completely fine. It wasn't until we modeled what actually happens at our real projected creator volume, across the countries we actually wanted to pay out to, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a launch date."*
-> - **CTO, Ustvarjalčev Izplačilni Sistem Maribor**
-
-Ustvarjalčev Izplačilni Sistem Maribor proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-day payout-accuracy and trust crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-day payout-accuracy and trust crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

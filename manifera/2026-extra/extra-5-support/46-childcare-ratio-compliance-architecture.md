@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to childcare management platform development itself: governance that scopes attendance architecture around genuine safety and compliance requirements from the start, paired with execution capable of building sophisticated, real-time monitoring infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for childcare management platforms.
 
-## Case Study: A Basel Network's Ratio Architecture Correction
+## Illustrative Scenario: A Basel Network's Ratio Architecture Correction
 
-Kinderbetreuung Basel, a Basel-based childcare management software provider, had built an initial attendance system around end-of-day ratio reconciliation, sufficient to demonstrate core check-in functionality during early internal testing with a small, stable test roster where staff and children rarely changed mid-session. Once the platform launched with its first genuinely busy multi-room center - with regular staff breaks, early pickups, and occasional last-minute absences - a licensing inspector's spot check flagged a specific infant room operating out of ratio for a period the center's own end-of-day report had never surfaced.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Basel-based childcare management software provider had built an initial attendance system around end-of-day ratio reconciliation, sufficient to demonstrate core check-in functionality during early internal testing with a small, stable test roster where staff and children rarely changed mid-session. Once the platform launched with its first genuinely busy multi-room center - with regular staff breaks, early pickups, and occasional last-minute absences - a licensing inspector's spot check flagged a specific infant room operating out of ratio for a period the center's own end-of-day report had never surfaced.
 
 Manifera's Amsterdam team rebuilt the platform's core attendance architecture around continuously monitored, room-level staffing and enrollment state, implementing a configurable ratio ruleset covering the center's specific age groups and jurisdiction, and building immediate alerting routed to the on-site director the moment any room's ratio fell out of compliance, a substantial rework of check-in and room-assignment systems that had been built without this architecture in mind.
 
-> *"Our end-of-day reports always looked fine because by the time we generated them, the moment when we were actually out of ratio had already come and gone. It wasn't until an inspector caught a specific gap during a real spot check that we understood our system was never built to catch this while it was actually happening."*
-> - **Director of Operations, Kinderbetreuung Basel**
-
-Kinderbetreuung Basel's rebuilt platform has since flagged and allowed staff to correct several genuine ratio-risk moments in real time before they became violations, and the network now treats live ratio monitoring as a baseline requirement for any center on the platform, not a reporting feature added after the fact.
+The company's rebuilt platform has since flagged and allowed staff to correct several genuine ratio-risk moments in real time before they became violations, and the network now treats live ratio monitoring as a baseline requirement for any center on the platform, not a reporting feature added after the fact.
 
 ## End-of-Day Reconciliation vs. Real-Time Ratio Compliance Architecture
 

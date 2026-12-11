@@ -45,16 +45,15 @@ For a Harlingen-based platform supporting time-sensitive ferry and harbor logist
 
 This is Dutch precision meeting Vietnamese execution speed: Amsterdam ensures the process respects your team and your risk tolerance, Ho Chi Minh City ensures the knowledge actually gets captured. Learn more about how we staff engagements like this on the [offshore software development services page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Maritime Software Firm That De-Risked Its Own Valuation
 
-Nordhavn Marine Software, a vessel-tracking and port-logistics platform based in Copenhagen, Denmark, discovered the same single-point-of-failure problem during Series A due diligence: their infrastructure existed entirely in the knowledge of one co-founding engineer, with no documentation and no infrastructure-as-code. The investor's technical review flagged it as a material risk requiring resolution before the round could close on originally proposed terms.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A vessel-tracking and port-logistics platform based in Copenhagen, Denmark discovered the same single-point-of-failure problem during Series A due diligence: their infrastructure existed entirely in the knowledge of one co-founding engineer, with no documentation and no infrastructure-as-code. The investor's technical review flagged it as a material risk requiring resolution before the round could close on originally proposed terms.
 
 Manifera's Autonomous Pod worked directly with the co-founder over ten weeks - through structured knowledge-extraction sessions rather than demanding he build the documentation alone - to codify the full infrastructure into Terraform, validated against the live production environment at every stage. The completed infrastructure-as-code migration was presented as part of the due-diligence follow-up, and the round closed without the risk discount originally proposed.
-
-> *"An investor's technical advisor told us bluntly that our infrastructure was a valuation problem. Six weeks later we handed them a fully documented, version-controlled system instead of an apology."*
-> - **CFO, Nordhavn Marine Software, Copenhagen**
 
 ## Tribal Knowledge vs. Manifera Infrastructure as Code
 

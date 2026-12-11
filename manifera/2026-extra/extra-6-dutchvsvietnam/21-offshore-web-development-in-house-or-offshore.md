@@ -45,16 +45,15 @@ For web development specifically, the technical stakes are concrete: a customer-
 
 This is Dutch Management × Vietnamese Mastery - European governance wrapped around a team that ships web platforms at Southeast Asian velocity and cost. First-time buyers can see how pods are structured on Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Retail-Tech Startup's First Offshore Decision
 
-Kempen Retail Analytics, an Eindhoven-based retail-tech startup building a customer analytics dashboard for mid-market retailers, had spent four months trying to fill two senior front-end roles with no success, while a Series A milestone tied to a public-facing self-serve product tier slipped by an entire quarter. The founder's first instinct against offshore development was that it would mean losing control of quality and architecture.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based retail-tech startup building a customer analytics dashboard for mid-market retailers had spent four months trying to fill two senior front-end roles with no success, while a Series A milestone tied to a public-facing self-serve product tier slipped by an entire quarter. The founder's first instinct against offshore development was that it would mean losing control of quality and architecture.
 
 Manifera scoped the platform architecture from Amsterdam - component structure, API contracts, a performance budget tied to Core Web Vitals - before the Vietnam pod wrote a single line. The pod, three engineers and a tech lead, shipped the self-serve tier in eleven weeks at roughly 45% of what two local senior hires would have cost for the same period, including the months those roles would likely have sat vacant.
-
-> *"I expected to be managing overseas developers myself. Instead I had one Amsterdam-based point of contact who already knew my architecture before the Vietnam team touched code."*
-> - **Founder & CTO, Kempen Retail Analytics**
 
 ## In-House Hire vs. Manifera Offshore Pod
 

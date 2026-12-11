@@ -54,16 +54,15 @@ This detail explains why simply telling a team "use an API instead of a direct c
 
 This is Dutch Management × Vietnamese Mastery applied to system integration itself: governance that mandates interface discipline rather than leaving it to individual convenience, paired with execution that implements integrations built to the standard, not around it. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to enterprise system integration.
 
-## Case Study: A Timișoara Manufacturer's Integration Cleanup
+## Illustrative Scenario: A Timișoara Manufacturer's Integration Cleanup
 
-Banat Industrial Systems, a Timișoara-based manufacturer, had accumulated over a decade of direct, ad hoc connections between its internal systems - inventory, order management, and a newer analytics platform each connecting directly to whichever other systems they needed data from, with no consistent interface standard governing any of it. A planned analytics platform upgrade turned into a much larger project once the team discovered how many undocumented direct connections would be affected by any change to the underlying systems.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Timișoara-based manufacturer had accumulated over a decade of direct, ad hoc connections between its internal systems - inventory, order management, and a newer analytics platform each connecting directly to whichever other systems they needed data from, with no consistent interface standard governing any of it. A planned analytics platform upgrade turned into a much larger project once the team discovered how many undocumented direct connections would be affected by any change to the underlying systems.
 
 Manifera's Amsterdam team, engaged for the resulting architecture rebuild, established a mandatory interface-based integration standard modeled explicitly on the Bezos mandate's logic, requiring every system-to-system connection to go through a documented, stable interface rather than a direct connection, regardless of how much faster a direct connection might have been for any single, immediate integration need.
 
-> *"We'd built ourselves the exact mess the old Amazon story warns about, one convenient shortcut at a time over ten years. Nobody had ever made the rule mandatory, so nobody ever had a reason to say no to the faster option."*
-> - **IT Director, Banat Industrial Systems**
-
-Banat Industrial Systems now enforces the interface requirement as a formal architecture review gate for any new integration, with the IT Director citing the Bezos mandate directly when explaining the policy's rationale to engineering teams and leadership alike, and specifically requiring every new interface to be designed as though a future, unknown consumer might depend on it, not just the immediate system it was originally built to serve.
+The company now enforces the interface requirement as a formal architecture review gate for any new integration, with the IT Director citing the Bezos mandate directly when explaining the policy's rationale to engineering teams and leadership alike, and specifically requiring every new interface to be designed as though a future, unknown consumer might depend on it, not just the immediate system it was originally built to serve.
 
 ## Direct Connections vs. Interface-Based Integration
 
@@ -76,7 +75,7 @@ Banat Industrial Systems now enforces the interface requirement as a formal arch
 
 ## Applying This to a Company That Isn't Amazon's Size
 
-A reasonable objection to citing a mandate from a company operating at Amazon's scale is that a much smaller organization might not face the same compounding risk, at least not yet - with only a handful of internal systems, the difference between a direct connection and a formal interface can feel like an academic distinction rather than a genuinely urgent one. This objection has some truth to it at the very smallest scale, but the underlying dynamic doesn't have a clean threshold below which it simply doesn't apply - every additional system and every additional integration adds to the same compounding pattern, just at a pace proportional to the company's own growth rate rather than Amazon's. The genuinely useful question for a smaller company isn't whether the mandate's full enterprise-scale rigor is currently necessary, but whether establishing the habit early, while the number of systems and integrations is still small and the retrofit cost is still low, is worth the modest upfront discipline it requires compared to inheriting Banat Industrial Systems' ten-year accumulation later.
+A reasonable objection to citing a mandate from a company operating at Amazon's scale is that a much smaller organization might not face the same compounding risk, at least not yet - with only a handful of internal systems, the difference between a direct connection and a formal interface can feel like an academic distinction rather than a genuinely urgent one. This objection has some truth to it at the very smallest scale, but the underlying dynamic doesn't have a clean threshold below which it simply doesn't apply - every additional system and every additional integration adds to the same compounding pattern, just at a pace proportional to the company's own growth rate rather than Amazon's. The genuinely useful question for a smaller company isn't whether the mandate's full enterprise-scale rigor is currently necessary, but whether establishing the habit early, while the number of systems and integrations is still small and the retrofit cost is still low, is worth the modest upfront discipline it requires compared to inheriting the company' ten-year accumulation later.
 
 ## Establishing Interface Discipline in Your Own Organization
 

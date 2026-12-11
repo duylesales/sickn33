@@ -60,16 +60,15 @@ This is a specific, practical reason a founder building in this category should 
 
 This is Dutch Management × Vietnamese Mastery applied to diagnostic AI product development itself: governance with direct familiarity with medical device regulatory realities and clinical validation rigor, paired with execution capable of building genuinely monitored, sustainably reliable diagnostic infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for diagnostic AI and clinical decision support products.
 
-## Case Study: A Bacău Startup's Recalibrated Validation Approach
+## Illustrative Scenario: A Bacău Startup's Recalibrated Validation Approach
 
-Diagnostic Inteligent Bacău, a Bacău-based health technology startup, had built an initial diagnostic support tool validated primarily against a curated benchmark dataset, positioned carefully as "decision support" specifically to target a lighter regulatory pathway, without ongoing post-market monitoring infrastructure planned beyond initial clearance. A regulatory review evaluating the tool's actual clinical function and influence on physician decisions determined it required a stricter regulatory classification than the company's positioning had assumed, significantly delaying the company's planned market timeline.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bacău-based health technology startup had built an initial diagnostic support tool validated primarily against a curated benchmark dataset, positioned carefully as "decision support" specifically to target a lighter regulatory pathway, without ongoing post-market monitoring infrastructure planned beyond initial clearance. A regulatory review evaluating the tool's actual clinical function and influence on physician decisions determined it required a stricter regulatory classification than the company's positioning had assumed, significantly delaying the company's planned market timeline.
 
 Manifera's Amsterdam team, engaged to rework the product's validation and regulatory approach alongside medical device regulatory counsel, redesigned the validation process around genuine prospective clinical population testing, restructured the regulatory strategy around the tool's actual clinical function rather than positioning language, and built ongoing post-market performance monitoring directly into the product's core infrastructure.
 
-> *"We'd genuinely believed careful positioning language would keep us in a lighter regulatory category, and found out the hard way that regulators evaluate what a tool actually does clinically, not how carefully we'd worded our marketing. Rebuilding around what the tool genuinely does, and validating it properly for that, was the only path that actually held up."*
-> - **Co-Founder, Diagnostic Inteligent Bacău**
-
-Diagnostic Inteligent Bacău successfully achieved appropriate regulatory clearance under the recalibrated approach, and the company now treats prospective clinical validation and ongoing drift monitoring as core, non-negotiable product infrastructure, not milestones to minimize on the path to market.
+The company successfully achieved appropriate regulatory clearance under the recalibrated approach, and the company now treats prospective clinical validation and ongoing drift monitoring as core, non-negotiable product infrastructure, not milestones to minimize on the path to market.
 
 ## Common Assumption vs. What Genuine Diagnostic AI Readiness Requires
 

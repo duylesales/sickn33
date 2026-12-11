@@ -55,7 +55,7 @@ target_persona: "C"
 
 A reasonable question is why this specific mismatch between assumed and actual PMS capability keeps recurring across the hospitality industry, given how common it evidently is. Part of the answer is structural: hotel PMS platforms carry genuinely long replacement cycles, often a decade or more, since a full PMS migration is itself a disruptive, expensive undertaking most properties defer as long as the existing system remains functionally adequate for core operations. This means a meaningful share of the industry's installed base is, at any given time, running infrastructure that predates the modern API-first integration assumptions a newer software vendor or internal development team brings to a new project by default. The gap isn't a temporary industry anomaly waiting to close - it's a structural, ongoing feature of an industry where the core operational system changes far more slowly than the applications and expectations being built to integrate with it.
 
-This is precisely why the audit-first approach described above deserves to be standard practice rather than a one-time lesson learned the hard way, as it was for Côte d'Azur Hospitality Group. A hotel group's PMS landscape isn't static either - new property acquisitions, partial system upgrades, and vendor consolidation all mean the actual integration capability across a portfolio can shift meaningfully between one project and the next, making a PMS capability audit a task worth repeating at the start of any new technology initiative touching guest or reservation data, not a check performed once and assumed to remain valid indefinitely.
+This is precisely why the audit-first approach described above deserves to be standard practice rather than a one-time lesson learned the hard way, as it was for the company. A hotel group's PMS landscape isn't static either - new property acquisitions, partial system upgrades, and vendor consolidation all mean the actual integration capability across a portfolio can shift meaningfully between one project and the next, making a PMS capability audit a task worth repeating at the start of any new technology initiative touching guest or reservation data, not a check performed once and assumed to remain valid indefinitely.
 
 ## Manifera's Approach: Scoping PMS Integration Against Real Infrastructure, Not Assumptions
 
@@ -64,16 +64,15 @@ This is precisely why the audit-first approach described above deserves to be st
 
 This is Dutch Management × Vietnamese Mastery applied to hospitality systems integration itself: governance that scopes projects against verified, real PMS capability rather than vendor marketing claims, paired with execution capable of building reliably around genuinely constrained legacy infrastructure. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach for hospitality technology integration.
 
-## Case Study: A Nice Hotel Group's Rescoped Integration Timeline
+## Illustrative Scenario: A Nice Hotel Group's Rescoped Integration Timeline
 
-Côte d'Azur Hospitality Group, a Nice-based hotel group operating twelve properties acquired over several years, had scoped a new guest mobile app assuming real-time PMS integration would be achievable across the full portfolio, based on the flagship property's modern, API-capable PMS installation.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Nice-based hotel group operating twelve properties acquired over several years had scoped a new guest mobile app assuming real-time PMS integration would be achievable across the full portfolio, based on the flagship property's modern, API-capable PMS installation.
 
 Manifera's Amsterdam team, engaged for the integration work, audited PMS capability across all twelve properties directly and found four properties, acquired earlier and never migrated to the group's newer PMS standard, ran older installations limited to batch file exchange with no real-time API available at all. The team redesigned the application's data freshness expectations to accommodate this reality - showing guests accurate but appropriately labeled "as of" timestamps for properties on batch-based systems, rather than falsely implying real-time accuracy the underlying PMS couldn't actually support.
 
-> *"We'd planned the whole app around what our best property could do. Auditing all twelve individually is what actually let us launch honestly everywhere, instead of overpromising real-time data at a third of our hotels."*
-> - **CTO, Côte d'Azur Hospitality Group**
-
-Côte d'Azur Hospitality Group now audits actual PMS integration capability across every property before scoping any new technology project touching guest or reservation data, rather than extrapolating from a single reference property.
+The company now audits actual PMS integration capability across every property before scoping any new technology project touching guest or reservation data, rather than extrapolating from a single reference property.
 
 ## PMS Integration Assumptions vs. Reality
 

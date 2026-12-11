@@ -45,16 +45,15 @@ Finally, this has to be verifiable, not just designed. Automated cross-tenant pe
 
 This is Dutch Management × Vietnamese Mastery: architectural risk owned at the governance layer, executed with the technical discipline a data-isolation rebuild demands. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure this for SaaS platforms hardening their tenancy model.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp HR-Tech Platform's Near-Miss
 
-Loonveld HR Solutions, an Antwerp-based payroll SaaS platform serving mid-market employers across the Benelux, discovered during a customer security audit that their reporting API had, for an unknown period, been vulnerable to a parameter-manipulation attack that could return payroll summaries for a different tenant if an authenticated user simply changed a numeric ID in the request. No confirmed exploitation was found, but the audit froze a €200,000 enterprise renewal until remediation was proven.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Antwerp-based payroll SaaS platform serving mid-market employers across the Benelux discovered during a customer security audit that their reporting API had, for an unknown period, been vulnerable to a parameter-manipulation attack that could return payroll summaries for a different tenant if an authenticated user simply changed a numeric ID in the request. No confirmed exploitation was found, but the audit froze a €200,000 enterprise renewal until remediation was proven.
 
 Manifera's pod conducted a full tenant-isolation audit, migrating the shared-schema database to Postgres row-level security with tenant context enforced at the connection layer, and rebuilt every cache key touching payroll data to include tenant identity. The Amsterdam team defined the isolation policy and signed off on the remediation plan the customer's security team required; the Vietnam pod executed the migration across 40+ tables and built an automated cross-tenant penetration suite now running in CI on every deploy. The renewal closed six weeks later, with the customer's security team citing the RLS implementation directly in their approval.
-
-> *"The audit that almost cost us our biggest account became the reason we passed the next three."*
-> - **CTO, Loonveld HR Solutions**
 
 ## Legacy Agency vs. Manifera Pod
 

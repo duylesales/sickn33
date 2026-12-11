@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to parking management platform development itself: governance that scopes reservation architecture around genuine reliability requirements from the start, paired with execution capable of building sophisticated, high-concurrency reservation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for parking management platforms.
 
-## Case Study: An Aarhus Platform's Reservation Architecture Correction
+## Illustrative Scenario: An Aarhus Platform's Reservation Architecture Correction
 
-Parkeringsløsning Aarhus, an Aarhus-based parking reservation platform, had built an initial booking system around naive, check-then-reserve inventory handling, sufficient to demonstrate core booking functionality during early internal testing with a handful of team members reserving different, pre-agreed spaces at a single test facility. Once the platform onboarded its first genuinely high-turnover facility near the city's central train station, driver complaints consistently cited arriving to find a confirmed space already occupied, and in a handful of visible cases, two separate confirmation emails for the identical space.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Aarhus-based parking reservation platform had built an initial booking system around naive, check-then-reserve inventory handling, sufficient to demonstrate core booking functionality during early internal testing with a handful of team members reserving different, pre-agreed spaces at a single test facility. Once the platform onboarded its first genuinely high-turnover facility near the city's central train station, driver complaints consistently cited arriving to find a confirmed space already occupied, and in a handful of visible cases, two separate confirmation emails for the identical space.
 
 Manifera's Amsterdam team rebuilt the platform's core reservation architecture around atomic, short-lived space locks with reliable expiry and reconciliation handling, restructuring the booking flow to support the lock-then-confirm pattern, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we were never actually competing with each other for the same space. It wasn't until real commuters were all booking around the same train station entrance that we understood the problem wasn't our booking screen, it was that our inventory system was never built to handle real contention in the first place."*
-> - **CTO, Parkeringsløsning Aarhus**
-
-Parkeringsløsning Aarhus's rebuilt platform handled its next high-turnover facility onboarding without a single double-booked space, and the platform now load-tests every new facility integration against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
+The company's rebuilt platform handled its next high-turnover facility onboarding without a single double-booked space, and the platform now load-tests every new facility integration against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
 
 ## Naive Reservation Handling vs. Locked, Reliable Reservation Architecture
 

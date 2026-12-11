@@ -43,16 +43,15 @@ The fourth mandate is experiment isolation - making sure concurrent tests on ove
 
 This is Dutch Management × Vietnamese Mastery: European statistical and architectural rigor paired with execution velocity that can rebuild a testing infrastructure without stalling the growth team's experiment calendar. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how experimentation-infrastructure pods are staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen SaaS Company's Phantom Wins
 
-Nordkilde Software, a Copenhagen-based B2B SaaS company, had shipped four consecutive "winning" pricing-page variants over a year based on a popular client-side testing tool, yet trial-to-paid conversion had been flat the entire time. An internal data analyst finally cross-referenced the tool's reported conversions against the actual billing system and found a persistent 22% discrepancy, traced to flicker-driven sample contamination and a testing tool that counted "conversions" using its own event definition, disconnected from the revenue system.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based B2B SaaS company had shipped four consecutive "winning" pricing-page variants over a year based on a popular client-side testing tool, yet trial-to-paid conversion had been flat the entire time. An internal data analyst finally cross-referenced the tool's reported conversions against the actual billing system and found a persistent 22% discrepancy, traced to flicker-driven sample contamination and a testing tool that counted "conversions" using its own event definition, disconnected from the revenue system.
 
 Manifera rebuilt the experimentation layer around server-side variant assignment integrated directly with Nordkilde's billing and analytics pipeline, added pre-registered sample-size gates, and implemented mutual exclusion across concurrent tests. Within the first quarter on the new infrastructure, two previously "confirmed" wins were re-tested and shown to be statistically flat, and one genuine 6% lift was identified and correctly attributed for the first time.
-
-> *"We'd been declaring victories for a year that never actually happened. The new infrastructure told us the truth for the first time, even when the truth was that we'd been wrong."*
-> - **CMO, Nordkilde Software**
 
 ## Legacy Agency vs. Manifera Pod
 

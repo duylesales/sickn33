@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to dating app backend cost estimation itself: governance that scopes the full, realistic cost picture including scale and trust-and-safety requirements before a project begins, paired with execution capable of building genuinely production-ready backend infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for dating app and social matching platforms.
 
-## Case Study: A Porto Company's Corrected Backend Budget
+## Illustrative Scenario: A Porto Company's Corrected Backend Budget
 
-Aplicativo de Encontros Porto, a Porto-based dating app company, had received an initial backend platform quote from a previous vendor validated against internal team testing with a handful of active users, without a corresponding cost model for the company's actual projected launch user volume or its ambition for expansion across multiple Portuguese and Spanish cities.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Porto-based dating app company had received an initial backend platform quote from a previous vendor validated against internal team testing with a handful of active users, without a corresponding cost model for the company's actual projected launch user volume or its ambition for expansion across multiple Portuguese and Spanish cities.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling matching behavior, data consistency requirements, and multi-region infrastructure against the company's realistic launch projections, revealing that matching engineering and regional infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a dozen people looked completely fine. It wasn't until we modeled what actually happens at our real projected launch scale, across the cities we actually wanted to serve, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a launch date."*
-> - **CTO, Aplicativo de Encontros Porto**
-
-Aplicativo de Encontros Porto proceeded with a realistically scoped backend build meeting its actual scale and regional reach requirements, avoiding a launch-day matching quality and trust crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped backend build meeting its actual scale and regional reach requirements, avoiding a launch-day matching quality and trust crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

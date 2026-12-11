@@ -43,16 +43,15 @@ The third is role and permission mapping that respects the company's existing en
 
 This is Dutch Management × Vietnamese Mastery - enterprise mobile development that integrates cleanly into your existing identity infrastructure from day one. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A South African Beverage Firm's Standalone-Login App
 
-Kaapstad Brouwerij Groep (Pty) Ltd, a beverage-manufacturing company based in Cape Town, South Africa, had commissioned an operations app that shipped with its own standalone login system, treated as sufficient at the time, and adoption stalled badly - employees forgot separate credentials within weeks, and IT declined to actively support a system outside the company's managed identity infrastructure.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A beverage-manufacturing company based in Cape Town, South Africa had commissioned an operations app that shipped with its own standalone login system, treated as sufficient at the time, and adoption stalled badly - employees forgot separate credentials within weeks, and IT declined to actively support a system outside the company's managed identity infrastructure.
 
 Manifera rebuilt the authentication layer to integrate with the company's existing enterprise SSO, with role mapping tied directly to existing identity groups. Adoption climbed to over 85% of the target user base within six weeks of the SSO-integrated relaunch, and IT formally adopted the app into its supported systems list.
-
-> *"The app itself hadn't changed much. What changed everything was that people didn't need to remember yet another password, and IT was finally willing to actually support it."*
-> - **CTO, Kaapstad Brouwerij Groep (Pty) Ltd, South Africa**
 
 ## Standalone-Login App vs. Manifera's SSO-Integrated Build
 

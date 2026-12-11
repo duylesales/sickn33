@@ -43,16 +43,15 @@ The third is a named technical lead on the outsourced side who has the seniority
 
 This is Dutch Management × Vietnamese Mastery - outsourced capacity that doesn't create a second, lower-standard codebase. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Industrial IoT Firm's Standards Mismatch
 
-Nordisk Sensorteknik AB, an industrial IoT company based in Malmö, Sweden, had outsourced a monitoring-dashboard module that worked functionally but used inconsistent error handling and no automated tests, creating a maintenance burden the in-house team hadn't budgeted for. Reconciling it took the internal team six weeks they hadn't planned to spend.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An industrial IoT company based in Malmö, Sweden had outsourced a monitoring-dashboard module that worked functionally but used inconsistent error handling and no automated tests, creating a maintenance burden the in-house team hadn't budgeted for. Reconciling it took the internal team six weeks they hadn't planned to spend.
 
 Manifera rebuilt the engagement around a shared definition of done, integrated into the client's existing GitHub review pipeline, with a named tech lead empowered to flag any request that would compromise test coverage. The next module shipped fully consistent with in-house standards, with zero retrofit time required.
-
-> *"The code worked. It just wasn't code we could maintain the way we maintain everything else. The second time, it was - because we defined 'done' before we started, not after."*
-> - **VP of Engineering, Nordisk Sensorteknik AB, Sweden**
 
 ## Ungoverned Outsourced Delivery vs. Manifera's Standards-Aligned Pod
 

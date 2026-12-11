@@ -1,7 +1,7 @@
 📉 Nearly 4 in 10 Dutch mid-market software contracts run 20%+ over budget - and finance usually finds out from the invoice, not the scope change.
 
 **The Pain Points:**
-❌ **The Silent Overrun:** A Noardeast-Fryslân manufacturer we assessed absorbed €140,000 in unplanned "additional development" charges on one warehouse-management build - with no early warning to finance.
+❌ **The Silent Overrun:** On an hourly-billed warehouse-management build, six figures of unplanned "additional development" charges can pile up with no early warning to finance.
 ❌ **The Talent Desert:** Hiring a senior in-house developer near Dokkum means competing with Leeuwarden and Groningen employers for a tiny candidate pool - €95,000+ fully loaded, 4-6 months to fill.
 ❌ **The Single-Freelancer Trap:** Local software outsourcing here often means one freelancer with no backup - lose them for two weeks and the project stalls.
 

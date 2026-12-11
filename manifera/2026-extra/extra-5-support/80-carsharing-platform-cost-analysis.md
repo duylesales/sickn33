@@ -62,16 +62,15 @@ An operator weighing whether to budget for this kind of pre-launch simulated loa
 
 This is Dutch Management × Vietnamese Mastery applied to car-sharing platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready fleet infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for car-sharing and vehicle-rental platforms.
 
-## Case Study: A Graz Operator's Corrected Backend Budget
+## Illustrative Scenario: A Graz Operator's Corrected Backend Budget
 
-Autoteilen Graz, a Graz-based car-sharing operator, had received an initial platform quote from a previous vendor validated against internal testing with a small test fleet and a handful of internal testers, without a corresponding cost model for the operator's actual projected member density or its ambition to expand across neighboring Austrian and German cities.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Graz-based car-sharing operator had received an initial platform quote from a previous vendor validated against internal testing with a small test fleet and a handful of internal testers, without a corresponding cost model for the operator's actual projected member density or its ambition to expand across neighboring Austrian and German cities.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling reservation contention, telematics reliability, and cross-border liability requirements against the operator's realistic growth projections, revealing that the reservation engine and compliance infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal test fleet never really competed for the same vehicle at the same time, so the quote looked complete. It wasn't until we modeled what actually happens at our real projected member density, across the cities and the border we actually wanted to serve, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a launch date."*
-> - **CTO, Autoteilen Graz**
-
-Autoteilen Graz proceeded with a realistically scoped backend build meeting its actual scale and cross-border compliance requirements, avoiding a double-booking and liability-exposure crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped backend build meeting its actual scale and cross-border compliance requirements, avoiding a double-booking and liability-exposure crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

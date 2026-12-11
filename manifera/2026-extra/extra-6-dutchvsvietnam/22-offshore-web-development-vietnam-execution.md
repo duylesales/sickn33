@@ -47,16 +47,15 @@ Finally, Ho Chi Minh City specifically has matured as a delivery hub in a way th
 
 This is Dutch Management × Vietnamese Mastery - European process rigor wrapped around proven Southeast Asian engineering depth. VPs of Engineering can review how pods are vetted and staffed on Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Groningen SaaS Company's Vendor Vetting Turnaround
 
-Noordster Digital, a Groningen-based B2B SaaS company building workforce scheduling software, had already been burned once by a Vietnam-based vendor who looked strong in the sales process but assigned junior engineers to the actual account once the contract was signed. Their VP of Engineering came to the next evaluation with a specific checklist - named engineers, process documentation, a real incident story - and most vendors couldn't answer completely.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Groningen-based B2B SaaS company building workforce scheduling software had already been burned once by a Vietnam-based vendor who looked strong in the sales process but assigned junior engineers to the actual account once the contract was signed. Their VP of Engineering came to the next evaluation with a specific checklist - named engineers, process documentation, a real incident story - and most vendors couldn't answer completely.
 
 Manifera provided named senior engineer profiles with verifiable project history, a documented code review and CI/CD process, and a specific account of a past production incident (a caching bug that caused stale scheduling data) along with the postmortem and process change that followed. The pod was staffed exactly as proposed, with no substitution after signing, and shipped the scheduling module's core rewrite within the committed ten-week window.
-
-> *"The difference this time was I could actually verify what I was buying before I signed anything. Nobody dodged a single question on my checklist."*
-> - **VP of Engineering, Noordster Digital**
 
 ## Unverified Offshore Vendor vs. Manifera Vietnam Pod
 

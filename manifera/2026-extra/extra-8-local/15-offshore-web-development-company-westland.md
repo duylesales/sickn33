@@ -73,16 +73,15 @@ Westland is the Netherlands' glastuinbouw capital, a dense concentration of gree
 
 This pairs a strategy-owning European team with a build-focused Southeast Asian engineering pod working under one accountable roof, not a design agency and a separate dev shop you have to coordinate between yourself. See the model in detail on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Flower Exporter Whose Campaigns Finally Converted
 
-Vlaeminck Bloementeelt NV, a Belgian floriculture export company selling cut flowers and potted plants into markets across Northern Europe and the Gulf states, ran its entire digital presence on an aging WordPress installation accumulated over eight years of ad hoc plugin additions. Mobile load times regularly exceeded eight seconds on the product catalog, and the marketing director had all but stopped running paid campaigns because the conversion data made the spend impossible to justify to the board.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Belgian floriculture export company selling cut flowers and potted plants into markets across Northern Europe and the Gulf states ran its entire digital presence on an aging WordPress installation accumulated over eight years of ad hoc plugin additions. Mobile load times regularly exceeded eight seconds on the product catalog, and the marketing director had all but stopped running paid campaigns because the conversion data made the spend impossible to justify to the board.
 
 Manifera rebuilt the platform on a headless CMS with a statically-generated storefront, implemented locale-aware routing and structured data for each target export market, and gave the marketing team a component-based publishing workflow requiring no developer involvement for new campaign pages. Mobile load time dropped under two seconds, and the next paid campaign - running on the same budget as the last pre-rebuild campaign - converted at nearly triple the rate.
-
-> *"We had blamed our ad copy and our targeting for two years. It turned out buyers were leaving before the page even finished loading. Once that was fixed, the same campaigns just started working."*
-> - **CMO, Vlaeminck Bloementeelt NV, Belgium**
 
 ## Legacy CMS Platform vs. Manifera Headless Rebuild
 

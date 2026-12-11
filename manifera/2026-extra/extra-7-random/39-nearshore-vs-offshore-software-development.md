@@ -45,16 +45,15 @@ This reframing doesn't eliminate geography from the decision - for genuinely syn
 
 This is Dutch Management × Vietnamese Mastery: European rigor in diagnosing the real driver behind a nearshore-versus-offshore decision, paired with execution capacity structured to deliver efficiently on the work that genuinely fits an asynchronous model. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how identifying actual collaboration needs, not just geography, drives the right sourcing decision.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgrade Retailer's Reflexive Nearshore Choice
 
-Дигитална Трговина Београд д.о.о., a Belgrade-based retail-technology company, had defaulted to a nearshore provider for a well-defined checkout-flow redesign with stable, clearly specified requirements, paying a nearshore premium for synchronous collaboration capacity the bounded, well-specified work never actually used.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Belgrade-based retail-technology company had defaulted to a nearshore provider for a well-defined checkout-flow redesign with stable, clearly specified requirements, paying a nearshore premium for synchronous collaboration capacity the bounded, well-specified work never actually used.
 
 Manifera's assessment identified the work as squarely in the asynchronous-friendly category, and the company shifted the engagement to an offshore structure with clear written specifications and daily asynchronous check-ins, reducing the effective cost by approximately 30% with no measurable change in delivery quality or timeline.
-
-> *"We paid the nearshore premium because it felt safer, without asking whether we actually needed to talk to the team in real time. Once we looked honestly at the work, it turned out we barely needed synchronous conversation at all, and we'd been paying for something we weren't using."*
-> - **CFO, Дигитална Трговина Београд д.о.о., Serbia**
 
 ## Geography-First Decision vs. Manifera's Collaboration-Type-First Decision
 

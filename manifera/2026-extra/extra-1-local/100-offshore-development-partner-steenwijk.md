@@ -47,16 +47,15 @@ A CFO who scores every vendor proposal against these four dimensions consistentl
 
 This is Dutch Management × Vietnamese Mastery - the structure this entire series has traced across a hundred articles, from Amsterdam's Zuidas to a water-management platform in Steenwijk: European governance discipline paired with deep, retained Southeast Asian engineering talent. See the full model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dutch Water-Board Technology Firm's Final Decision
 
-Kop van Overijssel Waterbeheer B.V., a water-management technology company based in Steenwijk, had three offshore development partner proposals on the table for a flood-monitoring platform: one significantly cheaper, one with the most polished technical demo, and one that scored consistently across governance, contractual clarity, cost honesty, and continuity without leading on any single dimension. The CFO nearly chose based on the demo before applying a consolidated checklist across all three.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A water-management technology company based in Steenwijk had three offshore development partner proposals on the table for a flood-monitoring platform: one significantly cheaper, one with the most polished technical demo, and one that scored consistently across governance, contractual clarity, cost honesty, and continuity without leading on any single dimension. The CFO nearly chose based on the demo before applying a consolidated checklist across all three.
 
 The consolidated scoring revealed the polished-demo vendor had no independent governance layer and vendor-entity-only IP terms, and the cheapest vendor's quote excluded any quality-verification function entirely. Manifera's proposal, though not the cheapest or the flashiest, scored highest across all four structural dimensions. Two years into the engagement, the platform has had zero governance-related incidents, with engineer retention on the account at 100% since launch.
-
-> *"We almost picked the demo. The checklist made us score everyone the same way instead of getting swept up by whoever presented last and best. The proposal that won on paper across every real dimension is the one still working perfectly two years later."*
-> - **CFO, Kop van Overijssel Waterbeheer B.V., Netherlands**
 
 ## Single-Dimension Vendor Selection vs. Manifera's Consolidated Standard
 

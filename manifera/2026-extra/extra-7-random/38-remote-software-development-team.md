@@ -45,16 +45,15 @@ A VP of Engineering who deliberately designs these three substitutes treats the 
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing the informal layer deliberately, paired with execution capacity that uses it to coordinate as effectively as a co-located team would. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how deliberately rebuilding informal coordination prevents the diffuse cost of a purely formal remote process.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nicosia Fintech's Missing Hallway
 
-Ψηφιακές Λύσεις Λευκωσία Λτδ, a Nicosia-based fintech company, had a remote software development team with well-designed formal processes - standups, sprint planning, documented specs - but no deliberate substitute for informal coordination, resulting in two engineers independently building overlapping solutions to a related problem over several weeks before either discovered the other's work.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Nicosia-based fintech company had a remote software development team with well-designed formal processes - standups, sprint planning, documented specs - but no deliberate substitute for informal coordination, resulting in two engineers independently building overlapping solutions to a related problem over several weeks before either discovered the other's work.
 
 Manifera helped design a lightweight informal-question channel with explicit cultural reinforcement, plus a brief daily ambient-visibility update distinct from formal standups. Duplicated effort incidents, tracked informally by the engineering leadership team, dropped to zero over the following two quarters.
-
-> *"Our formal process was fine. What we were missing was everything that used to happen by accident in the hallway. Once we deliberately built a place for the small stuff and a way to see what everyone was actually working on, we stopped duplicating each other's work."*
-> - **VP of Engineering, Ψηφιακές Λύσεις Λευκωσία Λτδ, Cyprus**
 
 ## Formal-Process-Only Remote Structure vs. Manifera's Rebuilt Informal Layer
 

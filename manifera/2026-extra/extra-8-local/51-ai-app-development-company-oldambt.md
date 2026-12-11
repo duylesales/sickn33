@@ -67,16 +67,15 @@ None of these mistakes are exotic. They show up in nearly every stalled AI pilot
 
 This is Dutch Management × Vietnamese Mastery - European project governance paired with Southeast Asian engineering talent, applied to AI features that have to actually survive production. Review the approach on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Portuguese Healthtech Provider's Stalled Pilot
 
-Saúde Conectada Lda., a remote-patient-monitoring healthtech provider based near Porto, Portugal, had built an internal AI triage-assistant prototype that summarized patient-reported symptoms for a nursing team. The demo impressed the board. Six months later it still hadn't shipped, because nobody on the original build team could answer basic production questions: what happens when the model's output format changes, how are false-negative triage summaries caught before a nurse acts on them, and what documentation exists to show a regulator how the system reaches its summaries.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A remote-patient-monitoring healthtech provider based near Porto, Portugal had built an internal AI triage-assistant prototype that summarized patient-reported symptoms for a nursing team. The demo impressed the board. Six months later it still hadn't shipped, because nobody on the original build team could answer basic production questions: what happens when the model's output format changes, how are false-negative triage summaries caught before a nurse acts on them, and what documentation exists to show a regulator how the system reaches its summaries.
 
 Manifera rebuilt the feature around a versioned evaluation harness scored against a clinically reviewed test set, a retrieval pipeline with a documented freshness SLA, and an explicit human-review gate for any summary flagged below a confidence threshold. The EU AI Act risk documentation was built alongside the feature, not after it, with override-frequency monitoring wired into the same dashboard the nursing team already used for shift handoffs. The prototype that had stalled for six months shipped to a pilot ward within nine weeks of the rebuild starting, and the compliance officer signed off on the first submission without a single round of documentation rework.
-
-> *"We had a prototype that worked in every demo and a compliance officer who couldn't sign off on any of it. What we needed wasn't a smarter model - it was an architecture that could actually be trusted with a patient's data."*
-> - **Head of Digital Health, Saúde Conectada Lda., Portugal**
 
 ## Generalist AI Agency vs. Manifera AI Pod
 

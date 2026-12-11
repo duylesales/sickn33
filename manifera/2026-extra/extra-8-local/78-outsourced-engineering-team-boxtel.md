@@ -57,16 +57,15 @@ W. Edwards Deming's line - "In God we trust; all others must bring data" - is a 
 
 This is a bridge between European business standards and APAC development velocity - an outsourced engineering team judged on data, not on a decade-old stereotype. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Energy-Sector Company's Stereotype Problem
 
-Energia Cyfrowa S.A., a grid-analytics software company based in Wrocław, Poland, had an engineering leadership team split on outsourcing - half citing a previous vendor's poor code quality from years earlier, half pointing at competitors visibly scaling faster with outsourced capacity. The VP of Engineering proposed a paid trial sprint as a way to settle the debate with evidence instead of opinion.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A grid-analytics software company based in Wrocław, Poland had an engineering leadership team split on outsourcing - half citing a previous vendor's poor code quality from years earlier, half pointing at competitors visibly scaling faster with outsourced capacity. The VP of Engineering proposed a paid trial sprint as a way to settle the debate with evidence instead of opinion.
 
 Manifera ran a three-week trial sprint against a defined analytics-service backlog, with full repository access and the same code review gates as the in-house team from day one. The trial's defect rate and review turnaround matched the in-house team's baseline, and the previously skeptical half of the leadership team approved a full pod engagement based on the trial data rather than a sales pitch.
-
-> *"We'd been arguing about outsourcing for a year based on one bad experience from 2016. Three weeks of actual data ended the argument in a way no amount of discussion ever could."*
-> - **VP of Engineering, Energia Cyfrowa S.A., Poland**
 
 ## Outdated Outsourcing Stereotype vs. Manifera's Evidence-Based Model
 

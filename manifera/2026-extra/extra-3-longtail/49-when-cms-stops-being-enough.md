@@ -53,14 +53,13 @@ A business's CMS follows a strikingly similar trajectory, at a much smaller time
 
 This is Dutch Management × Vietnamese Mastery applied to platform transitions themselves: honest assessment of when a CMS has genuinely been outgrown, paired with careful execution that protects existing business value through the migration. Explore [web app development](https://www.manifera.com/services/web-app-develop/) at Manifera.
 
-## Case Study: A Ghent B2B Distributor's Overdue Migration
+## Illustrative Scenario: A Ghent B2B Distributor's Overdue Migration
 
-Meerhof Supplies, a Ghent-based B2B distributor, had grown its WordPress site to 23 active plugins over four years, including a custom order-management workaround built directly into theme files by a series of different freelancers, none of whom had documented their changes.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Ghent-based B2B distributor had grown its WordPress site to 23 active plugins over four years, including a custom order-management workaround built directly into theme files by a series of different freelancers, none of whom had documented their changes.
 
 Manifera's Amsterdam team assessed the site and recommended separating the marketing content (staying on a headless CMS) from the order-management functionality (rebuilt as a proper web application). The Vietnam pod executed the migration over ten weeks, preserving all existing content while rebuilding the order-management system with proper architecture, version control, and testing.
-
-> *"We'd added one plugin at a time for four years, and each one felt small. Looking at the total picture all at once was the only way to see we'd been running actual custom software without treating it like custom software."*
-> - **Operations Director, Meerhof Supplies**
 
 The Operations Director now specifically credits an outside assessment, rather than internal review, for surfacing the problem - nobody on staff had the pre-degradation baseline in memory to recognize how far the site had actually drifted from a manageable state.
 

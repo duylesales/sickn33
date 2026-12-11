@@ -51,16 +51,15 @@ Haarlemmermeer is not a generic commuter town - it is built around Schiphol Airp
 
 This is Amsterdam-headquartered governance with a Ho Chi Minh City engineering hub doing the building - the structural answer to the Conway's Law problem described above. Review how this is scoped on our [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The German Manufacturer That Fired Its Third Vendor in Two Years
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A precision-components manufacturer headquartered outside Munich, Germany had cycled through three development vendors in two years trying to build a custom production-tracking system that integrated with its existing ERP. Each vendor had quoted a competitive day rate. Each engagement had ended the same way: a working prototype, a stalled second phase, and an architecture nobody outside the original vendor's team could safely extend. The company's CTO described the pattern as "buying the same failure at a slightly different price each time."
 
 Manifera's Amsterdam-based architects ran a two-week discovery engagement before writing a line of code, mapping the ERP integration points and documenting an architecture with clear service boundaries on a .NET and React stack. A four-person Autonomous Pod then built against that documented architecture, with every pull request reviewed against it before merge. Fourteen weeks later, the manufacturer had a production-tracking system that its own internal team could extend without the original delivery team present.
-
-> *"The other vendors sold us developers. Manifera sold us an architecture we could actually keep - that's the part nobody else even offered."*
-> - **Head of IT, Precision Components Manufacturer, Germany**
 
 ## Local Partner vs. Manifera Pod
 

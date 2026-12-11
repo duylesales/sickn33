@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to localization platform development itself: governance that scopes translation memory architecture around genuine consistency and reliability requirements from the start, paired with execution capable of building sophisticated, concurrency-safe data infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for localization technology companies.
 
-## Case Study: A Maribor Platform's Translation Memory Correction
+## Illustrative Scenario: A Maribor Platform's Translation Memory Correction
 
-Prevajalska Platforma Maribor, a Maribor-based localization technology company, had built an initial translation memory system around a single mutable record per segment, sufficient to demonstrate core editing functionality during early internal testing where a handful of team members deliberately worked separate, pre-assigned documents. Once the platform onboarded its first genuinely large enterprise client, with dozens of translators working the same product documentation concurrently across several target languages, project managers began fielding complaints about vanished edits and inconsistent terminology reappearing in supposedly finalized segments.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Maribor-based localization technology company had built an initial translation memory system around a single mutable record per segment, sufficient to demonstrate core editing functionality during early internal testing where a handful of team members deliberately worked separate, pre-assigned documents. Once the platform onboarded its first genuinely large enterprise client, with dozens of translators working the same product documentation concurrently across several target languages, project managers began fielding complaints about vanished edits and inconsistent terminology reappearing in supposedly finalized segments.
 
 Manifera's Amsterdam team rebuilt the platform's core translation memory architecture around per-segment version history and a structured conflict-resolution flow surfaced directly in the editor client, restructuring the storage layer and terminology propagation logic to support genuine concurrent-editing integrity, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing nothing ever collided because we'd unconsciously split the work so no two of us touched the same segment. It wasn't until a real enterprise project had dozens of translators genuinely working the same documentation that we understood the problem wasn't our editor, it was that our translation memory was never built to handle real concurrent edits in the first place."*
-> - **CTO, Prevajalska Platforma Maribor**
-
-Prevajalska Platforma Maribor's rebuilt platform handled its next large enterprise localization program without a single lost edit, and the platform now load-tests every new release against genuinely simulated concurrent translator activity before rollout, not just orderly internal walkthroughs.
+The company's rebuilt platform handled its next large enterprise localization program without a single lost edit, and the platform now load-tests every new release against genuinely simulated concurrent translator activity before rollout, not just orderly internal walkthroughs.
 
 ## Naive Translation Memory Handling vs. Conflict-Safe, Versioned Architecture
 

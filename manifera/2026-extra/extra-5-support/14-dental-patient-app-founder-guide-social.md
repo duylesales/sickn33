@@ -1,17 +1,25 @@
-🚨 You spent 3 months perfecting your dental patient app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Myth vs fact: dental patient apps 🦷
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+❌ **Myth:** Every patient should get a check-up reminder every six months.
+✅ **Fact:** NICE guideline CG19 recommends recall intervals based on each patient's risk, from 3 to 24 months for adults. The app should read the interval the dentist set in the practice system.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+❌ **Myth:** The app can run its own appointment diary.
+✅ **Fact:** Practices will not maintain two diaries. Read and write to the practice management system, or start with request-and-confirm.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+❌ **Myth:** Patients should book any treatment online.
+✅ **Fact:** Start with predictable types: check-ups, hygienist visits and emergency pain slots. Complex treatments come after a consultation.
 
-👉 Read the non-technical founder's guide to building a dental patient app app: https://www.manifera.com/blog/dental-patient-app-founder-guide
+❌ **Myth:** Patient records are just another database table.
+✅ **Fact:** Dental records are health data, a special category under the GDPR. In the Netherlands, the WGBO provisions set a standard record retention period of twenty years. Display records from the practice system instead of copying them.
 
-#DentalTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+❌ **Myth:** Email is fine for clinical questions.
+✅ **Fact:** Use secure in-app messaging with clear response times, and a phone number for anything urgent.
+
+❌ **Myth:** No-shows are just bad luck.
+✅ **Fact:** Reminders, easy rescheduling, waiting lists and, where policy allows, deposits reduce them.
+
+The best feature for many patients? A treatment plan and cost estimate in plain language, with the first step bookable in one tap.
+
+👉 Read the guide: https://www.manifera.com/blog/dental-patient-app-founder-guide
+
+#DentalTech #HealthTech #MobileAppDevelopment #PatientExperience #Manifera

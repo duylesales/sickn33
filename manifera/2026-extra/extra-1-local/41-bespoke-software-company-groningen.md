@@ -41,16 +41,15 @@ Groningen's business base - energy, agri-tech, logistics, and manufacturing firm
 
 This is Dutch Management × Vietnamese Mastery applied to rescue work specifically: European-grade risk governance deciding what's safe to touch, paired with a Vietnamese engineering bench large enough that no future CTO ever again depends on one irreplaceable person. See how we structure rescue engagements on our [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Warehouse System Nobody Was Allowed to Touch
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A family-owned logistics company outside Warsaw, Poland, ran its entire warehouse management system on code written by one freelance developer who disappeared after a contract dispute in 2023. The system controlled inbound receiving, pallet tracking, and outbound dispatch for three warehouses - and not one employee could safely modify it. A single failed database migration attempt by an internal junior developer had already caused an 11-hour outage that stalled dispatch for two client accounts.
 
 Manifera ran a two-week code archaeology audit, mapped 40+ undocumented integration points against the company's ERP and three courier APIs, and built a characterization test suite covering the system's actual behavior before touching anything. We then rebuilt the fragile modules on a documented Node.js service layer with automated deployment, while preserving the still-functional legacy core. Total time to a fully documented, team-safe system: nine weeks.
-
-> *"Our old system worked, until the day it didn't and nobody could explain why. Manifera didn't just fix the bugs - they made it so a new hire can actually understand what they're looking at."*
-> - **CTO, Logistics Group, Poland**
 
 ## The Freelancer Trap vs. the Manifera Pod
 

@@ -43,16 +43,15 @@ The fourth mandate is treating this as a scheduled, budgeted remediation project
 
 This is Dutch Management × Vietnamese Mastery: European risk-first governance applied to the one system in your codebase where a shortcut compounds into genuine business risk, paired with execution capacity that closes the gap methodically. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a proper authentication remediation removes a risk that's been sitting quietly since year one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lisbon Marketplace's Weekend-Built Login System
 
-Mercado Conectado Lda, a Lisbon-based B2B marketplace, was still running a password-reset flow written by the founding engineer in the company's first six months, with a reset-token expiry bug that, unknown to the team, allowed a token to be reused multiple times within its validity window. The gap was discovered internally during an unrelated security review, not by an attacker, but the CTO recognized how close the company had come to a very different discovery process.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lisbon-based B2B marketplace was still running a password-reset flow written by the founding engineer in the company's first six months, with a reset-token expiry bug that, unknown to the team, allowed a token to be reused multiple times within its validity window. The gap was discovered internally during an unrelated security review, not by an attacker, but the CTO recognized how close the company had come to a very different discovery process.
 
 Manifera conducted a full authentication audit, migrated session and password-reset logic to a hardened, actively maintained library, added single-use token enforcement, and implemented comprehensive authentication event logging. The migration was completed with zero user-facing disruption, and the subsequent third-party penetration test flagged zero authentication-related findings, compared to three moderate-severity issues found in the system's last audit two years earlier.
-
-> *"We built it fast because we needed users to be able to log in, and then it just kept working well enough that nobody wanted to touch it. Finding out how close we'd come, internally, before anyone external did, was the wake-up call that finally got it budgeted."*
-> - **CTO, Mercado Conectado Lda, Portugal**
 
 ## Homegrown Auth System vs. Manifera's Hardened Identity Migration
 

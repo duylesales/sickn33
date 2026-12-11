@@ -73,16 +73,15 @@ Wierden sits in the Twente region of Overijssel, a municipality whose economy gr
 
 This structure keeps release-risk decisions under accountable Dutch-based leadership while the day-to-day pipeline engineering happens through a dedicated, cost-efficient execution pod. Explore the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Industrial-Textiles Software Vendor's Release-Culture Reset
 
-Brockhagen Textiltechnik GmbH, a software vendor based in North Rhine-Westphalia supplying production-tracking systems to textile manufacturers, had normalized a monthly release ritual involving the entire senior engineering staff on a three-hour call, every time, regardless of how small the change was. The CTO had come to see this as simply the cost of doing business, until a key architect's planned time off forced the team to attempt a release without him and revealed just how dependent the process was on individual, unwritten knowledge.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A software vendor based in North Rhine-Westphalia supplying production-tracking systems to textile manufacturers had normalized a monthly release ritual involving the entire senior engineering staff on a three-hour call, every time, regardless of how small the change was. The CTO had come to see this as simply the cost of doing business, until a key architect's planned time off forced the team to attempt a release without him and revealed just how dependent the process was on individual, unwritten knowledge.
 
 Manifera rebuilt the release pipeline around automated testing gates, immutable deployment artifacts, and a canary rollout strategy with automated rollback tied to production-tracking system health checks. The team ran its first fully unattended release within six weeks, and within three months the war-room call had been retired entirely, replaced by an automated Slack notification confirming a clean deploy.
-
-> *"We used to block three hours and half the team's attention for every release, no matter how small. Now the notification just says 'deployed, all green,' and everyone goes back to what they were doing."*
-> - **CTO, Brockhagen Textiltechnik GmbH, Germany**
 
 ## War-Room Releases vs. Manifera's Automated Pipeline
 

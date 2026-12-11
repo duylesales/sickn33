@@ -45,16 +45,15 @@ The fourth function is compliance and risk ownership specific to EU operating co
 
 This is Dutch Management × Vietnamese Mastery: governance that actually functions inside the sprint cadence, not a compliance layer bolted on for the sales deck. See how Manifera structures this on the [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Nordwind Systems GmbH, Hamburg
+### An Illustrative Hamburg Engagement
 
-Nordwind Systems, a Hamburg-based logistics-software provider, had run an offshore full stack engagement for fourteen months under a vendor whose "governance" consisted of a monthly call and a project manager relaying tickets. A pre-Series-C technical due diligence review surfaced significant architectural drift: inconsistent data validation patterns across modules, a caching layer bolted on ad hoc by three different engineers with three different approaches, and no documented rationale for several core data model decisions. The investor's technical advisor flagged the codebase as a funding risk.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Hamburg-based logistics-software provider had run an offshore full stack engagement for fourteen months under a vendor whose "governance" consisted of a monthly call and a project manager relaying tickets. A pre-Series-C technical due diligence review surfaced significant architectural drift: inconsistent data validation patterns across modules, a caching layer bolted on ad hoc by three different engineers with three different approaches, and no documented rationale for several core data model decisions. The investor's technical advisor flagged the codebase as a funding risk.
 
 Manifera took over execution with the existing Vietnam-based engineers largely retained, but restructured governance around Amsterdam: pre-sprint architecture review became mandatory, an independent quarterly code audit was instituted, and the caching layer was consolidated into one documented approach within six weeks. The due diligence re-review, run three months later, cleared without further architectural concerns.
-
-> *"The engineers were never the problem. Nobody had been checking whether their good individual decisions added up to a coherent system."*
-> - **VP of Engineering, Nordwind Systems GmbH, Hamburg**
 
 ## Reporting-Only Vendor vs. Manifera Governance
 

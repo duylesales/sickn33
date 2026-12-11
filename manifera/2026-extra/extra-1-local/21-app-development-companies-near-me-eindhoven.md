@@ -43,16 +43,15 @@ None of this requires an agency with a Eindhoven address. It requires an agency 
 
 This is Dutch Management × Vietnamese Mastery in practice: European stakeholder discipline paired with a build capacity that scales to a launch date instead of the other way around. See how this structure applies to a full build via [Manifera's mobile app development services](https://www.manifera.com/services/mobile-app-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Trade Show Deadline That Almost Killed a Fashion Launch
 
-Rhein Fashion GmbH, a mid-sized German apparel brand expanding into the Benelux market, had committed to launching a loyalty and try-on app at a major regional trade event - with paid media already booked around the date. Their original local agency delivered a native iOS build only, three weeks late, with no Android equivalent and no App Store compliance review, triggering an immediate rejection for missing privacy disclosures. With eleven days to the trade show, the CMO brought in Manifera.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized German apparel brand expanding into the Benelux market had committed to launching a loyalty and try-on app at a major regional trade event - with paid media already booked around the date. Their original local agency delivered a native iOS build only, three weeks late, with no Android equivalent and no App Store compliance review, triggering an immediate rejection for missing privacy disclosures. With eleven days to the trade show, the CMO brought in Manifera.
 
 The Vietnam pod rebuilt the release pipeline around Flutter, consolidating iOS and Android into one submission cycle, corrected the App Tracking Transparency implementation, and ran a staged TestFlight and internal Play Store track in parallel to catch rejection risks before Apple did. The Amsterdam team managed daily standups directly with the CMO's agency-of-record for media, ensuring the app's deep-link structure matched the ad campaign's UTM and attribution setup exactly. The app cleared both stores four days before the event.
-
-> *"We didn't need an agency near our office. We needed one that treated our trade show date like it was their own deadline."*
-> - **CMO, Rhein Fashion GmbH**
 
 ## Local Agency vs. Manifera Pod
 

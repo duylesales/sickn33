@@ -43,7 +43,7 @@ A nonprofit that can't accurately demonstrate its restricted funds were spent in
 
 A specific pattern worth naming directly: this architectural gap is often invisible during a nonprofit's earliest grant-funded period, precisely because a small organization with one or two grants can often track restrictions adequately through informal means - a spreadsheet, careful manual bookkeeping, direct institutional knowledge held by a small finance team. The gap grows quietly and specifically as an organization's grant portfolio diversifies, both in number of concurrent grants and in the genuine variety of restriction types different funders attach, since experienced institutional and government funders in particular tend to attach increasingly specific, individually tailored restriction and reporting requirements as an organization's funding relationships mature and grow in both scale and sophistication.
 
-This means the fund restriction data model gap Segítő Kéz Alapítvány encountered isn't really a sign of poor initial system design given the organization's circumstances at the time - informal tracking was a genuinely reasonable approach for its earliest, simpler grant portfolio. It's a sign that the underlying system wasn't revisited and upgraded as the organization's actual grant complexity outgrew what informal or simplified tracking could reliably support, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that current grant complexity has outgrown what the underlying data model can actually represent, until a specific audit or reporting deadline makes the gap unmistakably visible under real time pressure.
+This means the fund restriction data model gap the company encountered isn't really a sign of poor initial system design given the organization's circumstances at the time - informal tracking was a genuinely reasonable approach for its earliest, simpler grant portfolio. It's a sign that the underlying system wasn't revisited and upgraded as the organization's actual grant complexity outgrew what informal or simplified tracking could reliably support, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that current grant complexity has outgrown what the underlying data model can actually represent, until a specific audit or reporting deadline makes the gap unmistakably visible under real time pressure.
 
 ## Why Board and Leadership Visibility Into Restricted Fund Status Matters Beyond Compliance Alone
 
@@ -58,16 +58,15 @@ This is a specific, practical reason that genuinely structured fund restriction 
 
 This is Dutch Management × Vietnamese Mastery applied to grant management platform development itself: governance that scopes fund tracking architecture around genuine compliance and audit requirements, paired with execution capable of building structured, verifiable restricted fund infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for nonprofit grant management technology.
 
-## Case Study: A Székesfehérvár Nonprofit's Fund Tracking Correction
+## Illustrative Scenario: A Székesfehérvár Nonprofit's Fund Tracking Correction
 
-Segítő Kéz Alapítvány, a Székesfehérvár-based nonprofit managing multiple concurrent grants from different funders with genuinely different restriction terms, had been tracking restricted funds using a simple category tag system that didn't capture each grant's specific conditions or link individual expenditures back to specific restricted fund sources. Ahead of a major grantor's compliance audit, the organization discovered it couldn't reliably reconstruct which specific expenses had been covered by which specific restricted grant, creating real risk during the audit process itself.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Székesfehérvár-based nonprofit managing multiple concurrent grants from different funders with genuinely different restriction terms had been tracking restricted funds using a simple category tag system that didn't capture each grant's specific conditions or link individual expenditures back to specific restricted fund sources. Ahead of a major grantor's compliance audit, the organization discovered it couldn't reliably reconstruct which specific expenses had been covered by which specific restricted grant, creating real risk during the audit process itself.
 
 Manifera's Amsterdam team rebuilt the platform's fund tracking architecture around structured, grant-specific restriction data, linking individual expenditures explicitly to their specific restricted fund source, and built direct grant-specific compliance reporting capability generated from this underlying structured data.
 
-> *"We'd been managing this manually with spreadsheets bridging the gap our system couldn't actually represent, and it was only a matter of time before that gap caused a real problem during an audit. Having the system itself actually track restrictions properly, not just labels, was what let us walk into our audit with confidence instead of last-minute spreadsheet reconstruction."*
-> - **Operations Lead, Segítő Kéz Alapítvány**
-
-Segítő Kéz Alapítvány passed its grantor compliance audit without findings following the platform rebuild, and now generates grant-specific compliance reports directly from the system for every active grant, rather than reconstructing this information manually when a report or audit is needed.
+The company passed its grantor compliance audit without findings following the platform rebuild, and now generates grant-specific compliance reports directly from the system for every active grant, rather than reconstructing this information manually when a report or audit is needed.
 
 ## Simple Category Tagging vs. Structured Fund Restriction Architecture
 

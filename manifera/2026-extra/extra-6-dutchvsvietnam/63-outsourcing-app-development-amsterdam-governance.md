@@ -43,16 +43,15 @@ For a CFO, the practical framework is three questions before signing: First, who
 
 This is Dutch Management × Vietnamese Mastery in practice - an EU-jurisdiction governance layer with real contractual teeth, wrapped around a Vietnam-based team executing at cost-efficient velocity. CFOs evaluating outsourcing app development can review the governance model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A The Hague Fintech's Pre-Diligence Cleanup
 
-Prinsenhof FinTech B.V., a The Hague-based regtech company preparing for a Series B round, discovered during pre-diligence prep that its existing offshore app vendor had never documented individual engineer IP assignment - only a vendor-entity-level agreement that its lawyers flagged as insufficient. The CFO faced a choice: delay the raise to remediate, or accept a valuation discount for unresolved IP risk.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A The Hague-based regtech company preparing for a Series B round discovered during pre-diligence prep that its existing offshore app vendor had never documented individual engineer IP assignment - only a vendor-entity-level agreement that its lawyers flagged as insufficient. The CFO faced a choice: delay the raise to remediate, or accept a valuation discount for unresolved IP risk.
 
 Manifera was brought in to rebuild the engagement under Amsterdam governance before the raise closed: individual engineer NDAs executed retroactively where possible, source repositories re-documented under client ownership, and an architecture sign-off process instituted going forward. The Amsterdam team produced a clean IP chain-of-custody file that satisfied the Series B investor's legal team without a valuation adjustment.
-
-> *"Our previous vendor never mentioned IP documentation until our lawyers asked for it during diligence. Manifera had it ready before anyone asked."*
-> - **CFO, Prinsenhof FinTech B.V., The Hague**
 
 ## Ungoverned Offshore Vendor vs. Manifera Amsterdam-Governed Pod
 

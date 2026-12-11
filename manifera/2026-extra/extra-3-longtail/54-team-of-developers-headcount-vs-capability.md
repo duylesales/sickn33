@@ -50,14 +50,13 @@ This isn't necessarily deliberate deception - a vendor genuinely committed to "a
 
 This is Dutch Management × Vietnamese Mastery applied to team commitment itself: transparent, specific allocation commitments paired with execution that actually delivers the committed capacity consistently. Allocation and seniority mix are written explicitly into the proposal and the resulting agreement, not left as a verbal assurance from a sales conversation, so the commitment is something a client can hold the engagement accountable to over its full duration rather than a first-impression promise that quietly drifts once the project is underway. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study: A Toulouse Founder's Proposal Comparison
+## Illustrative Scenario: A Toulouse Founder's Proposal Comparison
 
-A founder at Toulouse-based startup Occivol compared two proposals, both describing "a dedicated team of four developers" at similar headline pricing. Direct questioning revealed one vendor's "team of four" meant four developers each allocated 50% to the project (effectively two FTEs), while the other's meant four developers fully dedicated (four FTEs) at a comparable total price.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Toulouse-based startup compared two proposals, both describing "a dedicated team of four developers" at similar headline pricing. Direct questioning revealed one vendor's "team of four" meant four developers each allocated 50% to the project (effectively two FTEs), while the other's meant four developers fully dedicated (four FTEs) at a comparable total price.
 
 The founder chose the second vendor after this clarification, since the effective cost-per-FTE was significantly better once the actual allocation was accounted for - information the headline "team of four" language from both proposals hadn't revealed on its own.
-
-> *"Both proposals said the exact same words. Only one of them meant what I'd assumed those words meant."*
-> - **Founder, Occivol**
 
 The founder now writes exact allocation percentages directly into every vendor contract as a specific, checkable term, rather than trusting the proposal language alone, a direct application of closing the moral hazard gap through explicit, monitorable commitments instead of general assurances.
 

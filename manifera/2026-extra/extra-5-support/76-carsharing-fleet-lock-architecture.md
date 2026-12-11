@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to car-sharing platform development itself: governance that scopes reservation architecture around genuine fairness and reliability requirements from the start, paired with execution capable of building sophisticated, high-concurrency reservation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for car-sharing platforms.
 
-## Case Study: A Turku Platform's Fleet Architecture Correction
+## Illustrative Scenario: A Turku Platform's Fleet Architecture Correction
 
-Autonjako Turku, a Turku-based car-sharing platform, had built an initial reservation system around naive, check-then-reserve fleet handling, sufficient to demonstrate core reservation functionality during early internal testing with a handful of team members reserving different, pre-agreed vehicles in a well-supplied test area. Once the platform expanded into a lower-density residential district with only a small number of vehicles, member complaints consistently cited arriving to find a confirmed vehicle already claimed, and in a handful of visible cases, two separate confirmation notifications for the identical vehicle.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Turku-based car-sharing platform had built an initial reservation system around naive, check-then-reserve fleet handling, sufficient to demonstrate core reservation functionality during early internal testing with a handful of team members reserving different, pre-agreed vehicles in a well-supplied test area. Once the platform expanded into a lower-density residential district with only a small number of vehicles, member complaints consistently cited arriving to find a confirmed vehicle already claimed, and in a handful of visible cases, two separate confirmation notifications for the identical vehicle.
 
 Manifera's Amsterdam team rebuilt the platform's core reservation architecture around atomic, short-lived vehicle locks and a transparent fair queue for scarce vehicles, restructuring the reservation flow to support the lock-then-confirm pattern, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we always had more cars nearby than people testing. It wasn't until we expanded into a neighborhood where one car really was the only option for several members that we understood the problem wasn't our unlock screen, it was that our reservation system was never built to handle real scarcity in the first place."*
-> - **CTO, Autonjako Turku**
-
-Autonjako Turku's rebuilt platform handled its next low-density district expansion without a single double-booked vehicle, and the platform now load-tests every new service area against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
+The company's rebuilt platform handled its next low-density district expansion without a single double-booked vehicle, and the platform now load-tests every new service area against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
 
 ## Naive Reservation Handling vs. Locked, Fair Reservation Architecture
 

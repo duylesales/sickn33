@@ -47,16 +47,15 @@ A CTO doesn't need to abandon Kubernetes to fix this - the fix is treating the p
 
 This is Dutch Management × Vietnamese Mastery: governance discipline that prevents cluster sprawl from accumulating unnoticed, paired with execution capacity that keeps the platform continuously right-sized. Learn more about [Manifera's DevOps and cloud services via custom software development](https://www.manifera.com/services/custom-software-development/) and how disciplined container orchestration turns Kubernetes back into the cost-efficient platform it was meant to be.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Wrocław Logistics Company's Cluster Audit
 
-Systemy Logistyczne Wrocław Sp. z o.o., a Wrocław-based logistics software company, was running eleven Kubernetes clusters across its product lines with combined utilization estimated at under 30% of provisioned capacity, and no single team had full visibility into why several of the clusters existed or whether they were still needed.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Wrocław-based logistics software company was running eleven Kubernetes clusters across its product lines with combined utilization estimated at under 30% of provisioned capacity, and no single team had full visibility into why several of the clusters existed or whether they were still needed.
 
 Manifera's audit consolidated the eleven clusters down to four, with namespace-level RBAC replacing several clusters that had been created purely for isolation purposes, and implemented usage-based resource requests across all workloads. Combined infrastructure spend on Kubernetes dropped 41% within the first quarter after consolidation, with no reduction in deployed capability.
-
-> *"We had clusters running that three different people each thought belonged to someone else. Once we could actually see utilization cluster by cluster, cutting eleven down to four was the easy part."*
-> - **CTO, Systemy Logistyczne Wrocław Sp. z o.o., Poland**
 
 ## Ungoverned Kubernetes Sprawl vs. Manifera's Governed Orchestration
 

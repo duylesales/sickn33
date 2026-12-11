@@ -53,7 +53,7 @@ A client considering intensive activity monitoring for an offshore team is often
 
 It's worth noting that subsequent scholarship has questioned some specific details of the original Hawthorne Works studies, including how large and consistent the observed effect actually was across the different experimental conditions researchers ran at the time. This methodological refinement is worth acknowledging directly rather than glossing over, but it doesn't undermine the broader, since-replicated finding that matters here: across many later, more rigorously controlled studies in organizational and workplace psychology, the core insight that awareness of observation measurably changes behavior has held up consistently, even as the specific magnitude and mechanism proposed in the original 1920s and 1930s research have been refined and better understood over subsequent decades of follow-up work.
 
-This distinction matters for how confidently a CTO should act on the framework: the original Hawthorne studies are best understood as the finding's namesake and historical origin point, not as the sole or strongest evidence for it. The broader, more robust case for taking the distortion risk seriously in a monitoring context comes from the substantial body of later research the original studies inspired, which is precisely why the pattern Umeälven Digital observed directly in its own monitored team - high activity metrics alongside slowing real output - matches what the modern, refined version of this research literature would predict, not just an isolated coincidence specific to one company's experience.
+This distinction matters for how confidently a CTO should act on the framework: the original Hawthorne studies are best understood as the finding's namesake and historical origin point, not as the sole or strongest evidence for it. The broader, more robust case for taking the distortion risk seriously in a monitoring context comes from the substantial body of later research the original studies inspired, which is precisely why the pattern the company observed directly in its own monitored team - high activity metrics alongside slowing real output - matches what the modern, refined version of this research literature would predict, not just an isolated coincidence specific to one company's experience.
 
 ## Manifera's Approach: Transparency and Delivered Outcomes Over Surveillance
 
@@ -62,16 +62,15 @@ This distinction matters for how confidently a CTO should act on the framework: 
 
 This is Dutch Management × Vietnamese Mastery applied to the trust-and-visibility question itself: governance that builds trust through transparent outcomes rather than surveillance, paired with execution measured by what actually gets delivered. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) around genuine delivery accountability.
 
-## Case Study: A Umeå Company's Monitoring Reversal
+## Illustrative Scenario: A Umeå Company's Monitoring Reversal
 
-Umeälven Digital, a Umeå-based logistics software company, had required a previous offshore vendor to install continuous screenshot-monitoring software across the entire development team, believing the resulting activity data would provide reassuring visibility into how their outsourced budget was actually being spent day to day.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Umeå-based logistics software company had required a previous offshore vendor to install continuous screenshot-monitoring software across the entire development team, believing the resulting activity data would provide reassuring visibility into how their outsourced budget was actually being spent day to day.
 
 Six months in, the monitoring data showed consistently high activity levels, yet delivered output had noticeably slowed compared to the team's own earlier, unmonitored performance, and a subsequent internal review found developers had begun keeping unnecessary windows open and performing visibly active but low-value tasks specifically to maintain favorable-looking monitoring data, at the direct expense of the quieter, deep-focus work good software design actually requires. For a subsequent engagement with Manifera, the company dropped continuous monitoring entirely in favor of milestone-based delivery tracking and regular, transparent progress updates.
 
-> *"We'd installed the monitoring specifically to feel more confident about where our money was going. It turned out to be measuring how well the team had learned to perform for a screenshot, not how well the actual work was going."*
-> - **COO, Umeälven Digital**
-
-Umeälven Digital now evaluates any offshore engagement by delivered milestones and communication transparency, having concluded directly from its own experience that intensive activity monitoring measures a distorted version of productivity rather than a genuine one.
+The company now evaluates any offshore engagement by delivered milestones and communication transparency, having concluded directly from its own experience that intensive activity monitoring measures a distorted version of productivity rather than a genuine one.
 
 ## Monitoring-Based vs. Outcome-Based Trust
 

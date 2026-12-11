@@ -78,16 +78,15 @@ Ommen sits along the Vecht river in a part of Overijssel where the local economy
 
 This is European project governance paired with Southeast Asian engineering talent - a structure built so that public-sector-adjacent DevOps work is both auditable and affordable. Review the approach on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Public-Sector Vendor's Deployment Overhaul
 
-Steinfeld Kommunalservice AG, a municipal digital-services vendor based near Graz, Austria, had spent two years patching around a manual deployment process for its citizen-portal platform, absorbing an average of one significant production incident per month and an increasingly uncomfortable set of questions from its provincial audit committee about why releases still depended on a single engineer's personal runbook.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A municipal digital-services vendor based near Graz, Austria had spent two years patching around a manual deployment process for its citizen-portal platform, absorbing an average of one significant production incident per month and an increasingly uncomfortable set of questions from its provincial audit committee about why releases still depended on a single engineer's personal runbook.
 
 Manifera rebuilt the deployment architecture around Terraform-managed infrastructure, a gated GitHub Actions pipeline with integrated security scanning, and blue-green deployment behind Kubernetes, with Amsterdam-based leads translating the new process into the documentation format the audit committee actually needed. The Vietnam-based pod also wired the automated rollback contract directly into the pipeline's health checks, replacing a runbook that had previously depended on one senior engineer being reachable by phone during a release window. Within the first two full release cycles under the new pipeline, unplanned incidents dropped from roughly one per month to zero, and the deployment window shrank from a weekend event to a routine mid-week release that the audit committee now cites as a reference example for other municipal vendors.
-
-> *"Our auditors used to ask why a release needed a whole weekend. Now they ask why we ever thought it did."*
-> - **VP of Engineering, Steinfeld Kommunalservice AG, Austria**
 
 ## Manual, Tool-First DevOps vs. Manifera's Architected Pipeline
 

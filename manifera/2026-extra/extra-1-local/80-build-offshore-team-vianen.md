@@ -43,16 +43,15 @@ The final 30 days, 61-90, should demonstrate the team operating close to steady-
 
 This is Dutch Management × Vietnamese Mastery - a launch plan with defined checkpoints, not an open-ended ramp-up promise. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hungarian Logistics-Tech Firm's Undefined Ramp-Up
 
-Logisztikai Rendszerek Kft, a logistics-technology company based in Budapest, Hungary, had attempted to build an offshore team with only a general expectation that the team would "ramp up over a few months," and by month four the VP of Engineering couldn't point to specific progress against any defined milestone, just a general sense that things weren't moving fast enough.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A logistics-technology company based in Budapest, Hungary had attempted to build an offshore team with only a general expectation that the team would "ramp up over a few months," and by month four the VP of Engineering couldn't point to specific progress against any defined milestone, just a general sense that things weren't moving fast enough.
 
 Manifera restructured the engagement around a specific 30/60/90-day plan with defined, checkable outputs at each stage and a formal day-90 joint checkpoint. The rebuilt team hit each 30-day milestone on schedule, and the day-90 checkpoint confirmed steady-state velocity against pre-agreed metrics, giving the VP of Engineering the first concrete confirmation the launch had actually succeeded.
-
-> *"We'd been told to expect a ramp-up and nobody defined what that meant in checkable terms. The second time, we had a plan with actual milestones, and we could finally tell whether it was working."*
-> - **VP of Engineering, Logisztikai Rendszerek Kft, Hungary**
 
 ## Vague Ramp-Up Promise vs. Manifera's 90-Day Milestone Plan
 

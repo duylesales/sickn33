@@ -45,16 +45,15 @@ The fourth line is scaling elasticity. A Dutch agency, operating in the same tig
 
 This is Dutch Management × Vietnamese Mastery: the governance guarantee CTOs assume comes with local proximity, made explicit, paired with execution economics local agencies can't reach. Full details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Photonix Dynamics B.V., Eindhoven
+### An Illustrative Eindhoven Engagement
 
-Photonix Dynamics, an Eindhoven-based industrial IoT software company, had been quoted €780/day by a well-regarded Dutch agency for a full stack rebuild of its device management platform, against Manifera's Amsterdam-governed Vietnam pod quote of roughly half that. The CTO's board pushed back hard on choosing the cheaper option without proof of comparable governance, given the platform's exposure to industrial clients with strict uptime requirements.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Eindhoven-based industrial IoT software company had been quoted €780/day by a well-regarded Dutch agency for a full stack rebuild of its device management platform, against Manifera's Amsterdam-governed Vietnam pod quote of roughly half that. The CTO's board pushed back hard on choosing the cheaper option without proof of comparable governance, given the platform's exposure to industrial clients with strict uptime requirements.
 
 Manifera provided a documented governance structure matching the scrutiny the board demanded: named architecture reviewers, a quarterly independent audit clause written into the contract, and a binding escalation path. The pod scaled from three to six engineers within five weeks when a client contract accelerated the roadmap - a scaling speed the Dutch agency had separately quoted as "at least ten to twelve weeks" during the original bidding process. Total delivery cost over the first year came in 48% below the Dutch agency's equivalent quote.
-
-> *"The board's real objection was never the price gap - it was whether governance was real. Once that was contractual instead of assumed, the decision was straightforward."*
-> - **CTO, Photonix Dynamics B.V., Eindhoven**
 
 ## Dutch Agency vs. Manifera Amsterdam-Governed Pod
 

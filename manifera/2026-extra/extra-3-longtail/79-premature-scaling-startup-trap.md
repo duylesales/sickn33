@@ -62,16 +62,15 @@ This is precisely why having research to point to, rather than relying purely on
 
 This is Dutch Management × Vietnamese Mastery applied to startup build sequencing itself: governance informed by the research on what actually predicts startup survival, paired with execution disciplined enough to resist the natural pull toward over-building. Explore Manifera's [MVP and custom software development](https://www.manifera.com/services/custom-software-development/) approach for early-stage startups.
 
-## Case Study: A Plovdiv Founder's Redirected Build
+## Illustrative Scenario: A Plovdiv Founder's Redirected Build
 
-A founder at Plovdiv-based startup Trakia Health had initially briefed a previous vendor to build a horizontally scalable, multi-region architecture in anticipation of rapid growth following launch, based on an ambitious growth projection rather than any validated user demand. Eight months and a meaningful share of seed funding later, the platform had fewer than fifty active users and a technically impressive infrastructure with essentially no one using its scale capacity.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Plovdiv-based startup had initially briefed a previous vendor to build a horizontally scalable, multi-region architecture in anticipation of rapid growth following launch, based on an ambitious growth projection rather than any validated user demand. Eight months and a meaningful share of seed funding later, the platform had fewer than fifty active users and a technically impressive infrastructure with essentially no one using its scale capacity.
 
 Manifera's Amsterdam team, engaged for a strategic reset, walked the founder through the Startup Genome research directly and helped rescope toward a deliberately minimal rebuild focused on fast iteration with real users rather than infrastructure for a scale the product hadn't earned yet. The founder redirected the remaining runway toward validation, and within four months had the specific, evidence-based signal needed to justify a genuine scaling investment.
 
-> *"We'd built for the startup we hoped to become instead of the startup we actually were. The research made it clear that wasn't just my mistake - it's a specific, well-documented pattern with a name, and a known fix."*
-> - **Founder, Trakia Health**
-
-Trakia Health's founder now explicitly asks, before any significant technical investment, what specific validation evidence justifies it right now, rather than what the product would eventually need at a hoped-for future scale - a discipline he specifically credits with making it easier to say no to well-meaning advisors pushing for a more impressive-looking build.
+The company's founder now explicitly asks, before any significant technical investment, what specific validation evidence justifies it right now, rather than what the product would eventually need at a hoped-for future scale - a discipline he specifically credits with making it easier to say no to well-meaning advisors pushing for a more impressive-looking build.
 
 ## Matching Build Intensity to Validation Stage
 

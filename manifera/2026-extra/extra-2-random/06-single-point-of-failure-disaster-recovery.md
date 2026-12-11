@@ -43,16 +43,15 @@ The mandate that separates a real disaster-recovery posture from a diagram that 
 
 This is Dutch Management × Vietnamese Mastery: rigorous risk governance paired with a team disciplined enough to build and test resilience infrastructure correctly. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how resilience engagements like this are staffed and delivered.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bruges Fintech's 3am Wake-Up Call
 
-Nordwal Capital, a Bruges-based B2B payments fintech, discovered its exposure the hard way: a primary database instance failed at 2:40am with no automated failover configured, and the on-call engineer spent ninety minutes manually restoring service while enterprise clients' payment runs stalled. The postmortem revealed the "architecture diagram" the board had seen months earlier never disclosed that this database had no replica.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bruges-based B2B payments fintech discovered its exposure the hard way: a primary database instance failed at 2:40am with no automated failover configured, and the on-call engineer spent ninety minutes manually restoring service while enterprise clients' payment runs stalled. The postmortem revealed the "architecture diagram" the board had seen months earlier never disclosed that this database had no replica.
 
 Manifera's Amsterdam team audited every critical transaction path and found three additional undisclosed single points of failure beyond the database, including the payment gateway integration layer. The Vietnam pod implemented automated primary-replica failover with a sub-two-minute RTO, deployed the application layer across two availability zones, and ran quarterly failure drills to keep the team proven-ready rather than theoretically covered.
-
-> *"The old diagram made us feel safe. The new one comes with drills that prove it, and that's the difference that matters at 3am."*
-> - **CTO, Nordwal Capital**
 
 ## Legacy Agency vs. Manifera Pod
 

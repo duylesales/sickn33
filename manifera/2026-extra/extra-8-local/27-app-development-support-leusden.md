@@ -64,16 +64,15 @@ None of this is a reason to panic about an existing arrangement - it's a reason 
 
 Combining Scrum discipline from the Netherlands with Vietnam's deep technical talent pool means a Leusden CTO gets the SLA accountability of a governed relationship with the sustained bandwidth to actually keep the debt-paydown allocation from Step 4 real instead of theoretical. Explore the model on our [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Healthtech Company's Eighteen-Month Support Gap
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A healthtech company based in Munich, Germany had launched a patient-scheduling application built by a boutique agency that dissolved shortly after delivery. For eighteen months, an internal developer handled support requests in whatever spare time remained between other duties, with no formal SLA, no security patch cadence, and no structured logging. A scheduling-conflict bug went unresolved for eleven weeks because nobody could safely trace it through undocumented code, generating a stream of patient complaints before it was finally escalated.
 
 Manifera ran a full codebase and dependency audit in the first two weeks, uncovering four dependencies with known unpatched vulnerabilities and zero test coverage on the scheduling-conflict module specifically responsible for the recurring bug. Within a month, structured logging and P1-P4 SLA tiers were in place, the vulnerable dependencies were patched, and the scheduling bug was root-caused and fixed in nine days under the new arrangement.
-
-> *"We didn't know how exposed we were until the audit came back. Eleven weeks for a bug that took nine days once someone actually had visibility into the system - that gap alone justified the entire engagement."*
-> - **CTO, Healthtech Company, Germany**
 
 Eight months into the new arrangement, the same client's technical-debt allocation had also cleared two of the four originally flagged vulnerable dependencies, with the remaining two scheduled ahead of their next compliance audit cycle - a level of forward planning the previous ad hoc arrangement had never made room for.
 

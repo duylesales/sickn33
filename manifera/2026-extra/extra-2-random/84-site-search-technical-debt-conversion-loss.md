@@ -43,16 +43,15 @@ The fourth mandate is closing the loop between search analytics and merchandisin
 
 This is Dutch Management × Vietnamese Mastery: European commercial insight applied to what search failures actually represent, paired with execution capacity that builds search infrastructure capable of capturing the high-intent visitors a basic implementation loses silently. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper search relevance recovers conversion from your highest-intent visitors.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bratislava Marketplace's Silent Search Failures
 
-Digitálny Trh s.r.o., a Bratislava-based online marketplace, discovered through a search-analytics audit that 31% of on-site searches returned zero results, and a manual review of the top 100 zero-result queries found that roughly 60% of them were actually searching for products that existed in the catalog under slightly different terminology - color variants, brand-name misspellings, and category synonyms the basic keyword-match search had no way to handle.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bratislava-based online marketplace discovered through a search-analytics audit that 31% of on-site searches returned zero results, and a manual review of the top 100 zero-result queries found that roughly 60% of them were actually searching for products that existed in the catalog under slightly different terminology - color variants, brand-name misspellings, and category synonyms the basic keyword-match search had no way to handle.
 
 Manifera migrated the platform to Algolia with proper synonym mapping, typo tolerance, and relevance ranking, and established a monthly zero-result query review feeding directly into the merchandising team's taxonomy updates. Search-driven conversion rate increased by 34% within the first quarter after the migration, and the zero-result rate dropped from 31% to under 6%.
-
-> *"We were paying to bring people to our site who typed exactly what they wanted into our own search box, and losing them anyway. Once search actually understood 'navy' and 'blue' were the same thing, a third of those visitors stopped disappearing."*
-> - **CMO, Digitálny Trh s.r.o., Slovakia**
 
 ## Basic Keyword-Match Search vs. Manifera's Relevance-Engineered Search
 

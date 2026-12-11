@@ -47,16 +47,15 @@ The fifth question, increasingly common as boards get more sophisticated about o
 
 This is Dutch Management × Vietnamese Mastery: a board-ready governance structure built to answer exactly these five questions, not retrofitted after one gets asked. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Baltic Ledger ApS, Copenhagen
+### An Illustrative Copenhagen Engagement
 
-Baltic Ledger, a Copenhagen-based fintech infrastructure provider, had a full stack outsourcing proposal rejected by its board on first pass - not on cost, but because the CFO's original vendor comparison couldn't answer the GDPR data residency question or name a specific IP assignment clause structure. The board deferred the decision a full quarter, costing the company a competitive window on a product launch tied to a partner integration deadline.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based fintech infrastructure provider had a full stack outsourcing proposal rejected by its board on first pass - not on cost, but because the CFO's original vendor comparison couldn't answer the GDPR data residency question or name a specific IP assignment clause structure. The board deferred the decision a full quarter, costing the company a competitive window on a product launch tied to a partner integration deadline.
 
 Manifera's proposal for the resubmission led with the answers to all five questions before the board asked them: an Amsterdam entity holding GDPR liability and IP assignment accountability, documented source code escrow terms, and a named independent audit cadence. The board approved the engagement in a single meeting on the second attempt, and the CFO specifically credited the pre-answered governance framework with the difference.
-
-> *"The first proposal made the cost case. The second one made the accountability case. Only the second one got approved in one meeting."*
-> - **CFO, Baltic Ledger ApS, Copenhagen**
 
 ## Cost-Only Proposal vs. Manifera Board-Ready Framework
 

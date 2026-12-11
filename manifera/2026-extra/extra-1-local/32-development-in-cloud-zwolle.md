@@ -43,16 +43,15 @@ None of this requires a full rewrite. Most Zwolle-based platforms can get 80% of
 
 This is Dutch project discipline directly wired into a Vietnamese engineering bench built for exactly this kind of execution-heavy infrastructure work - a partnership model, not a vendor transaction. Explore how this works on our [web app development page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Antwerp Logistics Platform That Rebuilt Before Its Next Peak
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A Antwerp, Belgium-based freight and parcel logistics platform serving Benelux retailers came to Manifera after two consecutive peak-season outages, both traced to fixed-capacity infrastructure that couldn't absorb order-volume spikes above 2x baseline. Their in-house team had tried vertical scaling - bigger servers - which bought a few months before the same ceiling reappeared.
 
 Manifera decoupled the order-intake and tracking services from the core monolith, moved session and cart state to a managed Redis cluster, and rebuilt the deployment pipeline around Terraform with automated load-testing gating every release. We ran three full-scale traffic simulations before the next peak season hit. The platform absorbed a 4.1x traffic spike with zero downtime.
-
-> *"We spent two years thinking we had a hardware problem. We had an architecture problem. Manifera fixed the actual thing that was broken."*
-> - **VP of Engineering, Freight & Parcel Logistics Platform, Belgium**
 
 ## Fixed-Capacity Hosting vs. Manifera Cloud-Native Build
 

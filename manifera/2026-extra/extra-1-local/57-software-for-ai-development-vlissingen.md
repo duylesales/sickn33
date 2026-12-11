@@ -45,16 +45,15 @@ Fourth, and this is what actually protects you commercially: benchmark and maint
 
 This is Dutch-managed, Vietnam-built architecture - governance that protects your negotiating position, execution that keeps the technical door open. See our full technology approach on the [Manifera technologies page](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Publisher Whose AI Feature Broke Overnight
 
-Grupo Editorial Lumbre S.A., a mid-sized publishing company in Spain, built an AI-powered article summarization feature hardcoded directly against a single model provider's SDK, with no abstraction layer separating business logic from provider-specific calls. When that provider deprecated the model version in use with minimal warning, the summarization feature broke in production overnight, and the engineering team spent three weeks under pressure rewriting integration code that should have taken three days to swap.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized publishing company in Spain built an AI-powered article summarization feature hardcoded directly against a single model provider's SDK, with no abstraction layer separating business logic from provider-specific calls. When that provider deprecated the model version in use with minimal warning, the summarization feature broke in production overnight, and the engineering team spent three weeks under pressure rewriting integration code that should have taken three days to swap.
 
 Manifera's Autonomous Pod rebuilt the integration behind a model-agnostic gateway layer, standardized prompt storage separately from application code, and stood up a tested secondary provider integration as an ongoing fallback. When the next deprecation notice arrived eleven months later, the switch took an afternoon.
-
-> *"The first time a provider changed something under us, it cost three weeks and a very uncomfortable client call. The second time, we didn't even need a meeting about it."*
-> - **CTO, Grupo Editorial Lumbre S.A., Spain**
 
 ## Vendor-Locked AI Stack vs. Manifera's Portable Architecture
 

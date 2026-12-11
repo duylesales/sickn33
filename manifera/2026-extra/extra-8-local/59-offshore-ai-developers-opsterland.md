@@ -54,16 +54,15 @@ Fred Brooks's observation from The Mythical Man-Month - "adding manpower to a la
 
 This reflects Dutch-managed hiring discipline paired with Vietnam-built technical depth - a structure built to avoid every mistake on the list above by design, not by after-the-fact correction. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Aviation-Services Firm's Single-Freelancer Risk
 
-Alpenroute Flugtechnik GmbH, an aviation-services company based in Austria, had hired a single independent offshore AI developer to build a predictive-maintenance model for ground-support equipment. The model worked well for eight months, until the developer accepted a different contract and left with no handover documentation - the feature engineering logic and tuning decisions existed only in that one person's head, and the internal team couldn't safely modify the model without risking breaking it.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An aviation-services company based in Austria had hired a single independent offshore AI developer to build a predictive-maintenance model for ground-support equipment. The model worked well for eight months, until the developer accepted a different contract and left with no handover documentation - the feature engineering logic and tuning decisions existed only in that one person's head, and the internal team couldn't safely modify the model without risking breaking it.
 
 Manifera restructured the engagement around a three-person Autonomous Pod with a designated lead, built full documentation of the model's feature engineering and tuning history as a standard deliverable, and added an MLOps engineer to own monitoring and retraining going forward. The predictive-maintenance model has since been safely extended to two additional equipment categories, work the original single-freelancer structure had made too risky to attempt.
-
-> *"We had a great developer and a single point of failure in the same person. Losing them nearly meant losing the whole system. The pod structure means no single departure can do that to us again."*
-> - **Head of Engineering, Alpenroute Flugtechnik GmbH, Austria**
 
 ## Single-Freelancer AI Hiring vs. Manifera's Structured Pod Model
 

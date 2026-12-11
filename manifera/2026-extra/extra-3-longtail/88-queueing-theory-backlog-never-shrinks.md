@@ -56,16 +56,15 @@ This generality is worth naming explicitly because it means the relationship isn
 
 This is Dutch Management × Vietnamese Mastery applied to backlog management itself: governance that reports and explains the full equation, not just the flattering half of it, paired with execution that delivers genuinely reliable throughput as its half of the relationship. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) for sustained, measurable throughput.
 
-## Case Study: A Tartu Company's Backlog Reckoning
+## Illustrative Scenario: A Tartu Company's Backlog Reckoning
 
-Emajõe Software, a Tartu-based B2B platform company, had invested significantly in engineering process improvements over a year, genuinely doubling shipping velocity by several measures - yet the backlog, which leadership had expected to shrink substantially, was actually larger at the end of the year than at the start, prompting serious internal concern that the process investment hadn't actually worked.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Tartu-based B2B platform company had invested significantly in engineering process improvements over a year, genuinely doubling shipping velocity by several measures - yet the backlog, which leadership had expected to shrink substantially, was actually larger at the end of the year than at the start, prompting serious internal concern that the process investment hadn't actually worked.
 
 Manifera's Amsterdam team, engaged to review the situation, applied Little's Law directly to the company's own data and found the arrival rate of new backlog items - driven by a genuinely successful year of user growth generating proportionally more feature requests and bug reports - had grown even faster than the doubled velocity, fully explaining the flat-to-growing backlog without any failure in the velocity improvement itself.
 
-> *"We'd been treating the flat backlog as proof that a year of process investment hadn't worked. It turned out we'd just never been measuring the other half of the equation that actually explained what was happening."*
-> - **VP of Engineering, Emajõe Software**
-
-Emajõe Software now reports backlog trends using both velocity and arrival rate explicitly in leadership updates, framing backlog management as a shared product-and-engineering responsibility rather than a pure engineering throughput metric.
+The company now reports backlog trends using both velocity and arrival rate explicitly in leadership updates, framing backlog management as a shared product-and-engineering responsibility rather than a pure engineering throughput metric.
 
 ## Little's Law Applied to Backlog Management
 

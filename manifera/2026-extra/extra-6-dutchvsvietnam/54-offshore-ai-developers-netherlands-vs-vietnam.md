@@ -47,16 +47,15 @@ Scalability. Scaling a local team means repeating the six-month search for every
 
 This is Dutch Management × Vietnamese Mastery: the governance rigor of a Netherlands-based hire with the specialist depth and cost efficiency a single local hire can't match. Compare the full model on Manifera's [AI development](https://www.manifera.com/services/ai-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin SaaS Company's Side-by-Side Pilot
 
-Fenwick Cloud Systems Ltd, a Dublin-based B2B SaaS company, ran both paths in parallel as a deliberate test: opening a local senior AI/ML engineer vacancy while simultaneously piloting a Manifera Vietnam pod on a contained six-week proof of concept for an internal document-classification feature. The local search was still active with no finalist at the six-week mark. The Manifera pod had shipped a working, evaluated classification pipeline with 91% accuracy against a labeled test set in the same window, at roughly one-third the fully-loaded cost of the local salary band the CTO had budgeted.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Dublin-based B2B SaaS company ran both paths in parallel as a deliberate test: opening a local senior AI/ML engineer vacancy while simultaneously piloting a Manifera Vietnam pod on a contained six-week proof of concept for an internal document-classification feature. The local search was still active with no finalist at the six-week mark. The Manifera pod had shipped a working, evaluated classification pipeline with 91% accuracy against a labeled test set in the same window, at roughly one-third the fully-loaded cost of the local salary band the CTO had budgeted.
 
 The CTO closed the local vacancy and expanded the Manifera engagement to cover the full document-intelligence roadmap, with Amsterdam governance signing off on data handling given the customer contract data involved.
-
-> *"We ran the experiment specifically because I didn't trust a vendor's numbers over my own. The side-by-side comparison made the decision for me."*
-> - **CTO, Fenwick Cloud Systems Ltd, Dublin**
 
 ## Netherlands Local Hire vs. Amsterdam-Governed Vietnam Pod
 

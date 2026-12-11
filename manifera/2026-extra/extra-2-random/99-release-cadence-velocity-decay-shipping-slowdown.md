@@ -43,16 +43,15 @@ The fourth mandate is setting an explicit, tracked release-cadence target and tr
 
 This is Dutch Management × Vietnamese Mastery: European diagnostic rigor applied to a gradual, multi-causal problem most teams never formally investigate, paired with execution capacity that closes the specific bottlenecks once they're actually identified. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how a proper cadence diagnosis turns "we're just slower now" back into a specific, fixable set of problems.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Krakow Fintech's Three-Year Cadence Decline
 
-Technologie Płatnicze S.A., a Krakow-based fintech, had watched release cadence decline from weekly to roughly monthly over three years, with leadership generally accepting increased product complexity as the explanation until a new VP of Engineering requested an actual diagnostic measurement of the release pipeline's component timings.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Krakow-based fintech had watched release cadence decline from weekly to roughly monthly over three years, with leadership generally accepting increased product complexity as the explanation until a new VP of Engineering requested an actual diagnostic measurement of the release pipeline's component timings.
 
 Manifera's diagnosis found that test suite runtime had grown from twelve minutes to over ninety, driven largely by a backlog of thirty-one flaky tests the team had learned to simply re-run rather than fix, and that deployment had accumulated eleven manual verification steps added incrementally over years with no deliberate redesign. Fixing the flaky test backlog and automating the manual deployment steps reduced end-to-end release time from roughly four weeks back to under one, restoring the team's original weekly cadence within two months of the diagnosis.
-
-> *"We'd told ourselves the story that we were just a more complex product now, for three years, without ever actually measuring whether that story was true. It wasn't, really - it was ninety minutes of flaky tests and eleven manual steps nobody had ever gone back to fix."*
-> - **VP of Engineering, Technologie Płatnicze S.A., Poland**
 
 ## Accepted Cadence Decay vs. Manifera's Diagnosed Release Pipeline
 

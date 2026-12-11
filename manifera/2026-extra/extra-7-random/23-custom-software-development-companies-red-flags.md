@@ -45,16 +45,15 @@ This test costs a CTO nothing beyond deliberately including a testable assumptio
 
 This is Dutch Management × Vietnamese Mastery: European willingness to raise a concern even when it's inconvenient, paired with execution capacity that maintains the same discipline throughout the engagement. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuine technical engagement, visible from the very first conversation, predicts the quality of everything that follows.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Insurer's Too-Easy Discovery Call
 
-Verzekeringsplatform Gent NV, a Ghent-based insurance-technology company, had selected a custom software development company whose discovery conversation had agreed readily with every requirement presented, including a data-retention assumption that turned out to conflict with the company's actual regulatory obligations - a conflict the vendor never flagged, discovered only when an internal compliance review caught it three months into development, forcing a costly mid-project redesign.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Ghent-based insurance-technology company had selected a custom software development company whose discovery conversation had agreed readily with every requirement presented, including a data-retention assumption that turned out to conflict with the company's actual regulatory obligations - a conflict the vendor never flagged, discovered only when an internal compliance review caught it three months into development, forcing a costly mid-project redesign.
 
 Manifera's subsequent discovery process for the company's next project deliberately probed several stated requirements, catching two genuine issues - including a data-handling assumption similar to the one that had caused the earlier problem - before any development began, at zero cost to catch versus the substantial redesign cost of catching it later.
-
-> *"The first vendor agreed with literally everything we said in discovery, and it felt great in the room. It also meant nobody caught the one thing that actually needed catching, until it cost us a redesign to fix."*
-> - **CTO, Verzekeringsplatform Gent NV, Belgium**
 
 ## Frictionless Discovery vs. Manifera's Genuinely Engaged Discovery
 

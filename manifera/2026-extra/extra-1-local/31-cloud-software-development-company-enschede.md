@@ -43,16 +43,15 @@ EU-region hosting matters specifically for Overijssel-based industrial and IoT c
 
 For an Enschede CTO, this means European governance discipline sits directly on top of a Southeast Asian engineering bench that never sleeps through your sprint - a bridge between Dutch project rigor and Vietnamese execution speed that gets a migration production-ready in weeks, not the two quarters an in-house hire would need just to ramp up. See how we structure this on our [cloud migration services page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Munich IoT Firm That Lost a Contract to a Server Rack
 
-Kessler Systemtechnik, a Munich-based industrial IoT firm supplying predictive-maintenance sensors to automotive suppliers, lost a €500,000 framework agreement when the buyer's audit team discovered their entire platform ran on two co-located physical servers with no failover. The CTO brought Manifera in with one mandate: make the next audit unwinnable.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Munich-based industrial IoT firm supplying predictive-maintenance sensors to automotive suppliers lost a €500,000 framework agreement when the buyer's audit team discovered their entire platform ran on two co-located physical servers with no failover. The CTO brought Manifera in with one mandate: make the next audit unwinnable.
 
 We ran a two-week infrastructure audit, containerized the ingestion and analytics services separately from the legacy reporting monolith, migrated to Azure West Europe with Terraform-managed infrastructure, and built a CI/CD pipeline with automated rollback. Within ten weeks the platform passed a follow-up security review from a different, larger automotive client - this time on the first attempt.
-
-> *"Our product was never the problem. Our infrastructure story was. Manifera gave us something we could actually put in front of an auditor without flinching."*
-> - **CTO, Kessler Systemtechnik, Germany**
 
 ## Legacy Hosting Setup vs. Manifera Cloud Pod
 

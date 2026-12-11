@@ -43,16 +43,15 @@ The structural risk first-time CTOs underweight is treating SaaS architecture de
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based SaaS architecture discipline wrapped around a Ho Chi Minh City team that starts building while a comparable in-house search is still screening resumes. CTOs comparing SaaS development outsourcing against a local build can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen SaaS Company's Multi-Tenant Deadline
 
-Nordhavn SaaS ApS, a Copenhagen-based workforce-scheduling SaaS company, had a board deadline to rebuild its single-tenant architecture into a multi-tenant platform within seven months to unblock a pipeline of enterprise deals stuck in procurement. Their first-time CTO had spent eight weeks trying to hire three senior backend engineers, with only one offer extended - and declined.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Copenhagen-based workforce-scheduling SaaS company had a board deadline to rebuild its single-tenant architecture into a multi-tenant platform within seven months to unblock a pipeline of enterprise deals stuck in procurement. Their first-time CTO had spent eight weeks trying to hire three senior backend engineers, with only one offer extended - and declined.
 
 Manifera assembled a four-engineer pod in Ho Chi Minh City, led by a tech lead with prior experience architecting multi-tenant SaaS platforms for a European fintech client. The Amsterdam team reviewed and signed off on the tenant-isolation strategy - schema-per-tenant rather than shared-schema, given Nordhavn's data-residency commitments to enterprise customers - before a line of the rebuild was written. The platform shipped its multi-tenant architecture in month six, one month ahead of the board deadline.
-
-> *"We were still interviewing candidates when Manifera's pod had already reviewed our schema and flagged a data-isolation decision we'd gotten wrong in the original plan."*
-> - **CTO, Nordhavn SaaS ApS, Copenhagen**
 
 ## In-House SaaS Team vs. SaaS Development Outsourcing to a Vietnam Pod
 

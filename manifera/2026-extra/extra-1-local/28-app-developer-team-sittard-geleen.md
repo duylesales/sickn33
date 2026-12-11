@@ -41,16 +41,15 @@ Sprint velocity and cadence discipline is where team composition and team proces
 
 This is a bridge between European business standards and APAC development velocity: a CTO gets the architectural governance of a Dutch technical lead and the immediate execution capacity of a team that has already run this exact sprint cadence dozens of times. See examples of teams we've deployed on our [portfolio page](https://www.manifera.com/portfolio/), and how we scope mobile engagements on our [mobile app development page](https://www.manifera.com/services/mobile-app-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Rotterdam Port Safety Firm That Skipped a Six-Month Hiring Cycle
 
-A Rotterdam-based industrial safety software company, building inspection and compliance apps for port and logistics operators, had budgeted six months to build an in-house mobile team to support an urgent client rollout. After three months with only a single hire made, the CTO calculated the delay would cost the company its exclusivity window with a major port operator client.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based, building inspection and compliance apps for port and logistics operators, had budgeted six months to build an in-house mobile team to support an urgent client rollout. After three months with only a single hire made, the CTO calculated the delay would cost the company its exclusivity window with a major port operator client.
 
 Manifera deployed a full three-person Autonomous Pod - mobile lead, BFF engineer, QA automation specialist - within two weeks. The pod inherited the existing partial codebase, restructured the data layer for offline-first field use at industrial sites with poor connectivity, and shipped the client's first production release within the original deadline the in-house team was never going to hit.
-
-> *"We spent three months trying to hire the team we needed. Manifera delivered one, already working as a unit, in two weeks."*
-> - **CTO, industrial safety software company, Rotterdam, Netherlands**
 
 ## In-House Hiring Sprint vs. Manifera Pod Team
 

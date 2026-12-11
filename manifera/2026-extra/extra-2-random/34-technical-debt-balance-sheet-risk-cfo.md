@@ -43,16 +43,15 @@ The third element is preventing new debt from accumulating faster than old debt 
 
 This is Dutch Management × Vietnamese Mastery - financial-grade governance over technical liability, paired with execution capacity fast enough to actually retire it. See how governance is structured on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Insurtech's Invisible Liability
 
-Nordwelle Versicherungstechnik, a Hamburg-based insurtech platform, had never quantified its technical debt beyond an engineering backlog with hundreds of untriaged tickets. When a strategic partnership deal required a platform capability the codebase couldn't support without a six-month rewrite, the CFO commissioned an audit and discovered the underlying debt had been accumulating for four years with no financial visibility at any level above the engineering team.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Hamburg-based insurtech platform had never quantified its technical debt beyond an engineering backlog with hundreds of untriaged tickets. When a strategic partnership deal required a platform capability the codebase couldn't support without a six-month rewrite, the CFO commissioned an audit and discovered the underlying debt had been accumulating for four years with no financial visibility at any level above the engineering team.
 
 Manifera's Amsterdam governance layer built a categorized debt inventory within three weeks, quantifying €340,000 in high-risk remediation needs against systems directly supporting revenue, versus €180,000 in lower-priority cosmetic debt that could wait. The Vietnam pod executed the high-risk remediation over four months while shipping the partnership integration in parallel, using code-quality gates to prevent new debt from offsetting the progress. The partnership deal closed on schedule.
-
-> *"For four years, technical debt was a phrase engineering used and finance nodded along to without any real number attached. Once we had the number, it was obvious it should have been on our risk register the whole time."*
-> - **CFO, Nordwelle Versicherungstechnik**
 
 ## Legacy Agency vs. Manifera Pod
 

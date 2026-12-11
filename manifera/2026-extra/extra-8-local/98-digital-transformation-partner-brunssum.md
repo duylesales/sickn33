@@ -70,16 +70,15 @@ Brunssum's transformation from a coal-mining economy into a services, logistics,
 
 Amsterdam-based Manifera architects lead the dependency and risk audit, own the resilience architecture design, and hold the line on genuine architectural diversification even when a single-vendor shortcut looks faster in the moment. The Ho Chi Minh City Autonomous Pod builds the modular system module by module, documents institutional knowledge as a standard part of delivery, and executes the disaster recovery testing that proves the resilience design actually works under pressure. Review the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Industrial Firm's Diversification After Its Own Single-Industry Dependency Ended
 
-Nordkraft Industri AS, an industrial services company based in Narvik, Norway - a town whose economy had for decades been built around a single dominant ore-export dependency before it began actively diversifying into logistics and renewable energy services - had built its entire operational technology stack around one legacy ERP vendor and one specialist who alone understood its customizations. When that vendor announced an unexpected shift in its long-term product strategy, the CTO realized the company's technology function carried exactly the same concentrated-dependency risk the regional economy itself had spent years learning to avoid.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An industrial services company based in Narvik, Norway - a town whose economy had for decades been built around a single dominant ore-export dependency before it began actively diversifying into logistics and renewable energy services - had built its entire operational technology stack around one legacy ERP vendor and one specialist who alone understood its customizations. When that vendor announced an unexpected shift in its long-term product strategy, the CTO realized the company's technology function carried exactly the same concentrated-dependency risk the regional economy itself had spent years learning to avoid.
 
 Manifera led a structural resilience audit that identified both the vendor lock-in and the single-specialist knowledge risk as the two highest-priority dependencies to address, then rebuilt the core operational system as a modular, cloud-agnostic platform with documented, versioned business logic replacing the undocumented customizations. A rehearsed disaster recovery drill six months later confirmed the new architecture could survive the loss of any single vendor or team member without an operational outage, a guarantee the old system had never been able to offer.
-
-> *"We'd already lived through what happens when a whole town depends on one thing. It took an uncomfortable audit to realize our own IT department had quietly rebuilt the same mistake."*
-> - **CTO, Industrial Services Company, Norway**
 
 ## Modernization-in-Name-Only Vendor vs. Manifera Resilience-First Pod
 

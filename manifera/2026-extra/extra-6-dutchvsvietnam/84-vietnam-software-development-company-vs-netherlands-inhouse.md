@@ -45,16 +45,15 @@ Put together, the honest framing for a CTO's board deck isn't "in-house is bette
 
 This is Dutch Management × Vietnamese Mastery - the architectural judgment of an in-house senior team combined with the elasticity and cost base of offshore delivery. CTOs building a board comparison can review the model in detail on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics-Tech Firm's Hiring Freeze Workaround
 
-Deltaport Engineering BV, a Rotterdam-based port-logistics software company, had budgeted for three in-house senior hires to build a new customs-documentation automation module, but two open reqs sat unfilled for five months against a tightening senior engineering market in the Randstad, while the roadmap commitment to a major shipping client's integration deadline kept approaching. The CTO's board deck increasingly looked like a plan built on hires that weren't materializing.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based port-logistics software company had budgeted for three in-house senior hires to build a new customs-documentation automation module, but two open reqs sat unfilled for five months against a tightening senior engineering market in the Randstad, while the roadmap commitment to a major shipping client's integration deadline kept approaching. The CTO's board deck increasingly looked like a plan built on hires that weren't materializing.
 
 Manifera stood up a four-engineer pod within three weeks of contract signature, with Amsterdam-based architecture sign-off integrated directly into Deltaport's existing sprint cadence so the CTO retained the same visibility into technical decisions as an internal team would provide. The customs-documentation module shipped on the original deadline, and Deltaport later scaled the pod down to two engineers for a maintenance phase once the two delayed in-house hires eventually closed - a flexibility the original all-in-house plan never had.
-
-> *"We didn't abandon in-house hiring, we ran it in parallel. The pod covered the deadline the hiring pipeline couldn't hit, and we scaled it down cleanly once our own hires were in seat."*
-> - **CTO, Deltaport Engineering BV**
 
 ## Netherlands In-House Hiring vs. Manifera Governed Pod
 

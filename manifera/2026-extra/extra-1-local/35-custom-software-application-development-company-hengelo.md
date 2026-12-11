@@ -43,16 +43,15 @@ The result isn't a rewrite project with an open-ended timeline and no guaranteed
 
 It's the combination of Dutch Scrum discipline and Vietnam's deep bench of senior engineers that makes a rescue job like this survivable instead of a second failed vendor relationship. Read more about our approach on the [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Antwerp Retailer That Inherited a Codebase No One Could Extend
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A specialty retail company in Antwerp, Belgium, had commissioned its e-commerce platform from a low-cost offshore vendor operating on a fixed-price, minimum-oversight model. Eighteen months in, the platform had accumulated three separate, half-finished implementations of the same inventory-sync logic, none of them fully documented, and the original vendor's team had largely turned over.
 
 Manifera ran a two-week dependency-mapping engagement first, before writing a single line of new code, producing a full map of duplicated and dead logic across the platform. The rescue then proceeded module by module using the strangler fig pattern, with a test suite built alongside each rebuilt module. Within four months, the inventory-sync logic was consolidated into one tested, documented service, and feature velocity on the platform tripled.
-
-> *"The first vendor left us a system nobody could explain. Manifera's first deliverable wasn't code - it was a map of the mess. That's when I trusted the rest of the plan."*
-> - **CTO, Specialty Retail Platform, Belgium**
 
 ## Cut-Rate Offshore Vendor vs. Manifera Rescue Pod
 

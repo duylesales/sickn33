@@ -43,16 +43,15 @@ Treated as an engineering-only concern, this stays a backlog item indefinitely. 
 
 This is Dutch-managed, Vietnam-built delivery: the financial accountability sits with Amsterdam, the engineering speed comes from Ho Chi Minh City. Learn how we structure this on our [way of working page](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Retailer That Stopped Losing Deals on Speed Alone
 
-DuPre Retail Group, an omnichannel retail-technology company based in Lyon, France, was losing competitive deals specifically on release speed - their sales team could no longer credibly promise "next month" against competitors shipping every two weeks. Finance leadership had resisted investing in a DevOps rebuild because it looked like a pure engineering cost with no visible revenue line.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An omnichannel retail-technology company based in Lyon, France was losing competitive deals specifically on release speed - their sales team could no longer credibly promise "next month" against competitors shipping every two weeks. Finance leadership had resisted investing in a DevOps rebuild because it looked like a pure engineering cost with no visible revenue line.
 
 Manifera's Autonomous Pod built a full CI/CD pipeline with feature-flag-based release management over ten weeks, cutting DuPre's release cycle from monthly to weekly without adding headcount. Within two quarters, the sales team reported a measurable increase in win rate on deals where release speed had previously been cited as a blocker, and the finance team began tracking release cadence as a pipeline health metric.
-
-> *"We used to lose deals to companies with half our engineering budget, purely on speed. Once we could say 'weekly releases' instead of 'monthly,' that objection disappeared from sales calls."*
-> - **CFO, DuPre Retail Group, Lyon**
 
 ## Slow Release Cycles vs. Manifera Velocity
 

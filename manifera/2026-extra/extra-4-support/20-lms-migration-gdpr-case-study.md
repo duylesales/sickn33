@@ -45,7 +45,7 @@ This is precisely why comprehensive validation at the time of migration - rather
 
 ## Why Institutional Trust Compounds the Same Way Technical Debt Does
 
-An institution's registrar office, having gone through a genuinely careful, validated migration once, develops a specific kind of institutional confidence that pays dividends well beyond the original migration project - a willingness to trust future digital transformation initiatives that a poorly validated migration, even one that happened to work out fine by luck, tends to actively undermine. Universidade Coimbra Digital Learning's registrar office, having seen the comprehensive validation process firsthand and having subsequently confirmed its accuracy through real historical transcript requests, now approaches new technology initiatives from a starting position of trust rather than the wary skepticism a previous bad experience elsewhere in an institution's history often creates. This institutional trust, while harder to quantify than a migration timeline or budget line, is a genuine, durable asset a careful first migration builds and a careless one actively erodes for every subsequent technology project that comes after it.
+An institution's registrar office, having gone through a genuinely careful, validated migration once, develops a specific kind of institutional confidence that pays dividends well beyond the original migration project - a willingness to trust future digital transformation initiatives that a poorly validated migration, even one that happened to work out fine by luck, tends to actively undermine. The company's registrar office, having seen the comprehensive validation process firsthand and having subsequently confirmed its accuracy through real historical transcript requests, now approaches new technology initiatives from a starting position of trust rather than the wary skepticism a previous bad experience elsewhere in an institution's history often creates. This institutional trust, while harder to quantify than a migration timeline or budget line, is a genuine, durable asset a careful first migration builds and a careless one actively erodes for every subsequent technology project that comes after it.
 
 ## Manifera's Approach: Migrating LMS Data With the Long-Term Stakes It Actually Carries
 
@@ -54,14 +54,13 @@ An institution's registrar office, having gone through a genuinely careful, vali
 
 This is Dutch Management × Vietnamese Mastery applied to LMS migration itself: governance that reconciles institutional retention requirements with GDPR explicitly and defensibly, paired with execution that validates data integrity comprehensively rather than through sampling alone. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach for educational technology migrations.
 
-## Case Study: A Coimbra University's Careful LMS Transition
+## Illustrative Scenario: A Coimbra University's Careful LMS Transition
 
-Universidade Coimbra Digital Learning, a continuing education division at a Coimbra-based university, needed to migrate fifteen years of student records - grades, completion certificates, assessment history - from an aging, vendor-discontinued LMS to a modern platform, with genuine anxiety about historical record integrity given how frequently the institution still needed to produce historical transcripts and certification records for alumni years after their original coursework.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A continuing education division at a Coimbra-based university needed to migrate fifteen years of student records - grades, completion certificates, assessment history - from an aging, vendor-discontinued LMS to a modern platform, with genuine anxiety about historical record integrity given how frequently the institution still needed to produce historical transcripts and certification records for alumni years after their original coursework.
 
 Manifera's Amsterdam team implemented a cohort-by-cohort migration approach, validating every single record's data integrity against the source system before considering that cohort's migration complete, rather than relying on statistical sampling across the full historical dataset. The team also worked with the institution's registrar office to explicitly document retention periods for different record types, reconciling the institution's own multi-decade retention practice for certain credentials with GDPR's data minimization principle through a documented, defensible retention schedule.
-
-> *"Fifteen years of records meant fifteen years of edge cases nobody remembered creating. Validating every record, not a sample, is the only way we could actually be confident nothing important had quietly broken."*
-> - **IT Director, Universidade Coimbra Digital Learning**
 
 The institution has since received several historical transcript requests referencing records from the migrated system, all successfully and accurately retrieved without incident, and now requires the same comprehensive, per-cohort validation approach for any future system migration touching student records of any kind.
 

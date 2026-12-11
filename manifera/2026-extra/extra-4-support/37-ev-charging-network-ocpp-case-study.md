@@ -42,7 +42,7 @@ A charging network operator's hardware procurement decisions over a multi-year b
 
 ## Why This Constraint Is Often Invisible Until the Exact Moment It Becomes Expensive
 
-A specific reason this architectural trap catches otherwise well-run charging network operators, as it did Ladenetz Donau below: a proprietary, single-vendor-tested platform genuinely works well during initial deployment, when the network is small and homogeneous and the operator's relationship with its single hardware vendor is functioning smoothly. Nothing about early operations naturally surfaces the underlying constraint, because the constraint only becomes visible at the exact moment a second vendor relationship becomes genuinely necessary - a supply disruption, a pricing shift, a regional expansion requiring hardware better suited to local conditions - which is also typically the moment when the operator has the least flexibility to absorb a multi-month integration delay, since that delay is usually blocking a specific, already-committed business decision like an expansion timeline or a supply contingency plan.
+A specific reason this architectural trap catches otherwise well-run charging network operators, as it did the company below: a proprietary, single-vendor-tested platform genuinely works well during initial deployment, when the network is small and homogeneous and the operator's relationship with its single hardware vendor is functioning smoothly. Nothing about early operations naturally surfaces the underlying constraint, because the constraint only becomes visible at the exact moment a second vendor relationship becomes genuinely necessary - a supply disruption, a pricing shift, a regional expansion requiring hardware better suited to local conditions - which is also typically the moment when the operator has the least flexibility to absorb a multi-month integration delay, since that delay is usually blocking a specific, already-committed business decision like an expansion timeline or a supply contingency plan.
 
 This timing pattern is worth naming explicitly because it means the cost of the architecture decision doesn't show up as a steady, visible tax on ongoing operations the way some technical debt does - it shows up as a sudden, concentrated cost at precisely the moment the operator can least afford the delay, which makes it easy for the underlying risk to go unaddressed during calmer periods when there's no urgent vendor transition forcing the issue into view. A charging network operator evaluating its own platform's architecture benefits from asking the question proactively, during a period without immediate vendor pressure, rather than only discovering the answer once a real transition is already underway and time-constrained.
 
@@ -57,16 +57,15 @@ A related, often underweighted consequence of the standards-native versus propri
 
 This is Dutch Management × Vietnamese Mastery applied to EV charging platform development itself: governance that scopes hardware communication standards compliance as a foundational, business-critical architecture decision, paired with execution capable of building genuinely multi-vendor-compatible systems. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for EV charging network technology.
 
-## Case Study: A Linz Charging Network's Platform Correction
+## Illustrative Scenario: A Linz Charging Network's Platform Correction
 
-Ladenetz Donau, a Linz-based EV charging network operator, had launched its initial charge point management platform built specifically around its first hardware vendor's proprietary communication protocol, reasoning at the time that a single-vendor relationship simplified initial deployment. Eighteen months into operation, facing a supply shortage from that vendor and better regional pricing from an alternative hardware manufacturer, the operator discovered its platform couldn't communicate with the new vendor's stations without a substantial new integration project, directly delaying a planned network expansion by several months.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Linz-based EV charging network operator had launched its initial charge point management platform built specifically around its first hardware vendor's proprietary communication protocol, reasoning at the time that a single-vendor relationship simplified initial deployment. Eighteen months into operation, facing a supply shortage from that vendor and better regional pricing from an alternative hardware manufacturer, the operator discovered its platform couldn't communicate with the new vendor's stations without a substantial new integration project, directly delaying a planned network expansion by several months.
 
 Manifera's Amsterdam team rebuilt the platform's charge point communication layer as a genuine, standards-compliant OCPP server, tested against hardware from three different vendors during development, and migrated the existing deployed station fleet onto the new communication layer without service disruption to active charging sessions.
 
-> *"We thought locking into one vendor's protocol kept things simple. What it actually did was lock us into that vendor's supply chain and pricing for our entire network expansion, which is not a position we wanted to be negotiating from."*
-> - **IT Manager, Ladenetz Donau**
-
-Ladenetz Donau completed its expansion with the new hardware vendor without further platform delays, and now evaluates hardware vendor relationships purely on pricing, availability, and regional support, since its platform's OCPP-native architecture no longer constrains which vendors it can practically deploy.
+The company completed its expansion with the new hardware vendor without further platform delays, and now evaluates hardware vendor relationships purely on pricing, availability, and regional support, since its platform's OCPP-native architecture no longer constrains which vendors it can practically deploy.
 
 ## Proprietary Protocol Architecture vs. OCPP-Native Architecture
 

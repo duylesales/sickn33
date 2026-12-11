@@ -47,16 +47,15 @@ A local Netherlands agency solves some of these concerns by default - proximity 
 
 This is Dutch Management × Vietnamese Mastery in practice - Netherlands-based accountability at an offshore cost base. Review how engagements are structured on Manifera's [offshore software development company](https://www.manifera.com/services/offshore-software-development/) page before your first vendor conversation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Spanish Fintech's First Vendor Decision
 
-Cortés Fintech, a Barcelona-based payments startup, needed its first external development partner to build a merchant-onboarding platform ahead of a funding-round deadline. The founder had gathered three proposals: two local Spanish agencies quoting €70,000-€90,000 with a six-week start date, and one offshore vendor quoting €28,000 with vague team-composition language and no named references.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Barcelona-based payments startup needed its first external development partner to build a merchant-onboarding platform ahead of a funding-round deadline. The founder had gathered three proposals: two local Spanish agencies quoting €70,000-€90,000 with a six-week start date, and one offshore vendor quoting €28,000 with vague team-composition language and no named references.
 
 Manifera's proposal, at €34,000, included a named technical lead who stayed on the account from the scoping call through delivery, source code assigned to the founder's company from day one, and two referenceable clients the founder could speak with directly before signing. The merchant-onboarding platform shipped four weeks ahead of the funding-round deadline, with the founder able to demo working software rather than a roadmap slide.
-
-> *"I couldn't tell the good offshore vendors from the risky ones by reading their websites. The reference calls and the fact the same lead stayed on the project made the difference."*
-> - **Founder, Cortés Fintech**
 
 ## Generic Offshore Vendor vs. Manifera Governed Company
 

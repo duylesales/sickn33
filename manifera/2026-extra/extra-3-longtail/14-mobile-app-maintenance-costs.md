@@ -55,14 +55,13 @@ This reframes the 15-20% annual maintenance figure from an optional add-on into 
 
 This is Dutch Management × Vietnamese Mastery applied to the post-launch relationship itself: transparent upfront planning paired with continuity that keeps maintenance efficient rather than a repeated re-onboarding cost. Maintenance scope typically includes a defined monthly allotment of hours for OS-compatibility testing, dependency patching, and minor fixes, with a clear escalation path for anything larger - so a founder always knows what's covered before an issue arrives, rather than negotiating scope during an active problem. See how Manifera structures [mobile app development](https://www.manifera.com/services/mobile-app-development/) engagements through the full app lifecycle.
 
-## Case Study: A Dublin Retailer's Deferred-Maintenance Wake-Up Call
+## Illustrative Scenario: A Dublin Retailer's Deferred-Maintenance Wake-Up Call
 
-Clonmore Goods, a Dublin-based retail app, launched with a different vendor and skipped a maintenance contract to save budget. Fourteen months later, an iOS update broke the app's checkout flow for a significant share of iPhone users, and the original vendor - no longer under contract - quoted a six-week emergency engagement at a rate 40% above their original hourly maintenance rate to fix it.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Dublin-based retail app launched with a different vendor and skipped a maintenance contract to save budget. Fourteen months later, an iOS update broke the app's checkout flow for a significant share of iPhone users, and the original vendor - no longer under contract - quoted a six-week emergency engagement at a rate 40% above their original hourly maintenance rate to fix it.
 
 Manifera was brought in for the emergency fix and subsequently structured an ongoing maintenance contract at the standard 15-20% annual rate, covering proactive OS-compatibility testing ahead of future update cycles rather than reactive fixes after something breaks.
-
-> *"We thought skipping maintenance saved us €10,000 a year. The one emergency fix we eventually needed cost more than three years of maintenance would have."*
-> - **Founder, Clonmore Goods**
 
 The ongoing maintenance contract has since caught two other pending OS-compatibility issues proactively, both resolved during a scheduled update cycle rather than surfacing as customer-facing incidents the way the original checkout failure did.
 
@@ -98,7 +97,7 @@ Plan for 15-20% of the original build cost annually, covering OS compatibility, 
 
 ### (Scenario: founder wondering if they can skip maintenance to save money) Can I just skip maintenance and fix things only when they break?
 
-You can, but expect emergency fixes to cost more per hour than planned maintenance, arrive slower since they're unplanned, and risk real user impact before the fix lands - the case study above is a common pattern, not an outlier.
+You can, but expect emergency fixes to cost more per hour than planned maintenance, arrive slower since they're unplanned, and risk real user impact before the fix lands - the scenario above is a common pattern, not an outlier.
 
 ### (Scenario: founder deciding whether to keep the original build team) Should the same team that built my app also maintain it?
 

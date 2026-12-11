@@ -62,16 +62,15 @@ This is precisely why testing this dynamic specifically on a project's hardest, 
 
 This is Dutch Management × Vietnamese Mastery applied to honesty under complexity itself: governance that models and rewards calibrated confidence, paired with execution deep enough to recognize genuine complexity rather than glossing over it. Explore how Manifera approaches [custom software development](https://www.manifera.com/services/custom-software-development/) discovery conversations.
 
-## Case Study: A Limassol Founder's Confidence Recalibration
+## Illustrative Scenario: A Limassol Founder's Confidence Recalibration
 
-A founder at Limassol-based startup Kyrenia Freight had, during an early vendor search, favored a vendor who answered every question about a genuinely complex multi-currency freight billing requirement with immediate, unqualified confidence, while a competing vendor asked several specific follow-up questions and admitted needing to verify a couple of edge cases before committing to a firm answer.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Limassol-based startup had, during an early vendor search, favored a vendor who answered every question about a genuinely complex multi-currency freight billing requirement with immediate, unqualified confidence, while a competing vendor asked several specific follow-up questions and admitted needing to verify a couple of edge cases before committing to a firm answer.
 
 The founder initially read the qualified response as less impressive, until a colleague with technical background pointed out that the confident vendor's answers hadn't actually addressed several of the requirement's genuinely hard parts at all - they'd answered a simpler version of the question than the one actually asked. The founder chose the vendor who'd asked follow-up questions, and a subsequent reference call confirmed a track record of exactly the kind of careful, calibrated engagement the discovery conversation had suggested.
 
-> *"The confident answers felt better in the room. It took someone else pointing out that confident and correct aren't the same thing for me to actually notice the difference."*
-> - **Founder, Kyrenia Freight**
-
-Kyrenia Freight's founder now specifically asks a genuinely hard, detailed question during any vendor evaluation and pays closer attention to whether the response includes follow-up questions or caveats than to how confidently it's delivered, having learned specifically to test the hardest requirement rather than a generic one.
+The company's founder now specifically asks a genuinely hard, detailed question during any vendor evaluation and pays closer attention to whether the response includes follow-up questions or caveats than to how confidently it's delivered, having learned specifically to test the hardest requirement rather than a generic one.
 
 ## Confidence vs. Competence Signals
 

@@ -61,16 +61,15 @@ A founder who runs this evaluation carefully during vendor selection sometimes a
 
 This is Dutch Management × Vietnamese Mastery applied to fintech partner selection itself: governance with genuine EU financial regulatory fluency, paired with execution that implements compliance requirements correctly because the reasoning behind them is actually understood. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for regulated fintech founders.
 
-## Case Study: A Ghent Founder's Vendor Comparison
+## Illustrative Scenario: A Ghent Founder's Vendor Comparison
 
-A non-technical founder at Ghent-based startup Kouter Finance was evaluating three vendors for a peer-to-peer payments app, and initially favored the vendor with the most polished sales presentation and lowest quoted price, having no independent way to judge which vendor's fintech claims were genuinely substantiated.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A non-technical founder at a Ghent-based startup was evaluating three vendors for a peer-to-peer payments app, and initially favored the vendor with the most polished sales presentation and lowest quoted price, having no independent way to judge which vendor's fintech claims were genuinely substantiated.
 
 A technical advisor suggested running the specific compliance-scenario test directly: asking each vendor how they'd handle the GDPR-erasure-versus-AML-retention conflict. Two vendors gave vague, reassuring answers ("don't worry, we'll make sure it's compliant"). Manifera's Amsterdam team described the actual technical approach - anonymizing rather than deleting AML-retained records, with a specific data model supporting that distinction - in concrete, checkable detail.
 
-> *"I couldn't judge the code quality of any of them myself. What I could judge was who actually had a real answer versus who just sounded confident. That turned out to predict everything else."*
-> - **Founder, Kouter Finance**
-
-Kouter Finance's founder now uses the same specific-scenario test for any technical vendor evaluation, regardless of industry, having found it a more reliable filter than general reassurance or presentation polish.
+The company's founder now uses the same specific-scenario test for any technical vendor evaluation, regardless of industry, having found it a more reliable filter than general reassurance or presentation polish.
 
 ## Vague Fintech Claims vs. Genuine Regulatory Depth
 

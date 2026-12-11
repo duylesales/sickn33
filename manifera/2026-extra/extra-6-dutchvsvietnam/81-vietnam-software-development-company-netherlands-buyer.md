@@ -47,16 +47,15 @@ None of these four checks show up on a comparison page. They show up in how dire
 
 This is Dutch Management × Vietnamese Mastery - European contractual accountability wrapped around a team that executes at Southeast Asian velocity and cost. Netherlands-based CTOs doing due diligence can start with Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page, which lays out exactly how pods are staffed, governed, and made accountable.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Mobility Startup's Vendor Reset
 
-Helios Mobility BV, an Eindhoven-based EV fleet-management startup, had signed with a Vietnam software development company sourced through a freelancer marketplace after a founder's referral. The engagement looked promising for six weeks - then the two engineers originally demoed during sales calls were quietly reassigned to a different client, replaced by two junior developers with no handover period. Sprint commitments started slipping, and the CTO had no contractual mechanism to demand continuity because the original agreement never named individuals or defined a reassignment notice period.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based EV fleet-management startup had signed with a Vietnam software development company sourced through a freelancer marketplace after a founder's referral. The engagement looked promising for six weeks - then the two engineers originally demoed during sales calls were quietly reassigned to a different client, replaced by two junior developers with no handover period. Sprint commitments started slipping, and the CTO had no contractual mechanism to demand continuity because the original agreement never named individuals or defined a reassignment notice period.
 
 Manifera restructured the engagement around a named, continuity-locked pod of three engineers and a tech lead, with a written 30-day reassignment notice clause and Amsterdam-based architecture sign-off on the fleet-telemetry data pipeline given its downstream billing implications. Within five weeks the pod had re-established the original delivery velocity, and the CTO gained a documented escalation path that didn't exist under the previous vendor.
-
-> *"We'd signed a contract with a company, but in practice we were dependent on two specific people who could vanish with no notice. Manifera made continuity something we could actually enforce."*
-> - **CTO, Helios Mobility BV**
 
 ## Marketplace-Sourced Vendor vs. Manifera Governed Pod
 

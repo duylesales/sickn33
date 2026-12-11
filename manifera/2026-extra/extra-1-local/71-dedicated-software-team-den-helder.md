@@ -43,16 +43,15 @@ The third is a testing and deployment discipline that treats a maritime-operatio
 
 This is Dutch Management × Vietnamese Mastery - a dedicated team held to the standard the system's operational stakes actually demand. Review Manifera's dedicated team model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A British Offshore-Energy Firm's Single-Point-of-Failure Incident
 
-Tidewell Offshore Systems Ltd, an offshore-energy operations company based in Aberdeen, UK, had a dedicated software team supporting a vessel-scheduling platform, but only one engineer genuinely understood the system's critical scheduling logic. When that engineer was unreachable during a live incident, resolution stalled for over six hours while the rest of the team worked from incomplete documentation.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An offshore-energy operations company based in Aberdeen, UK had a dedicated software team supporting a vessel-scheduling platform, but only one engineer genuinely understood the system's critical scheduling logic. When that engineer was unreachable during a live incident, resolution stalled for over six hours while the rest of the team worked from incomplete documentation.
 
 Manifera restructured the dedicated team around redundant critical-path knowledge, a defined incident-severity framework, and rehearsed rollback procedures. The next comparable incident was resolved in under forty minutes by an engineer who had never touched that specific module before, using documentation and a runbook built specifically to eliminate that single point of failure.
-
-> *"We had a dedicated team. We didn't have redundancy. Those turned out to be very different things the one time it actually mattered."*
-> - **CTO, Tidewell Offshore Systems Ltd, UK**
 
 ## Standard Dedicated Team vs. Manifera's Reliability-Grade Team
 

@@ -45,16 +45,15 @@ Most CEOs choosing a software development vendor spend the bulk of their evaluat
 
 This is Dutch Management × Vietnamese Mastery: European accountability and direct communication answering exactly the escalation and continuity questions a CEO should be asking, paired with stable execution capacity that doesn't rotate away after the sales process ends. Learn more about [Manifera's dedicated teams](https://www.manifera.com/services/dedicated-teams/) and how a transparent evaluation process, including a real pilot, de-risks vendor selection before a long-term commitment.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cork Startup's Vendor Relationship That Looked Right and Wasn't
 
-Cork Software Solutions Ltd, an Irish e-commerce startup, had selected a previous development vendor based on an impressive portfolio and a persuasive sales process, only to discover after signing that the senior engineers from the pitch had been rotated to a new client and delivery was handled by a team the CEO had never met, with a communication process that broke down the first time a production issue occurred.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Irish e-commerce startup had selected a previous development vendor based on an impressive portfolio and a persuasive sales process, only to discover after signing that the senior engineers from the pitch had been rotated to a new client and delivery was handled by a team the CEO had never met, with a communication process that broke down the first time a production issue occurred.
 
 Manifera proposed a scoped, paid pilot engagement before any long-term commitment, delivered by the exact team that would handle the ongoing relationship, with an explicit escalation path the CEO tested during the pilot itself. The pilot's real-conditions performance gave the CEO confidence the sales process alone hadn't, and the long-term engagement that followed has run for over a year with the same core team still in place.
-
-> *"The pitch was great the first time too - that's not what went wrong. What went wrong was I never actually saw the team I'd be working with until after I'd signed. This time, I worked with the actual people, on a real piece of work, before I committed to anything longer."*
-> - **CEO, Cork Software Solutions Ltd, Ireland**
 
 ## Portfolio-Based Selection vs. Manifera's Pilot-Validated Selection
 

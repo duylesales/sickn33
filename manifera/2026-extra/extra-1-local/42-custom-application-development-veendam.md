@@ -41,16 +41,15 @@ Veendam's manufacturing and logistics companies, many family-owned and built up 
 
 This is Amsterdam sets the architecture, Ho Chi Minh City ships the code, applied under real deal-clock pressure: Dutch governance that speaks the acquirer's language, backed by an engineering bench fast enough to close the documentation gap before the window closes. See our approach on the [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Due Diligence That Almost Killed a €22M Deal
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A precision-parts manufacturer near Antwerp, Belgium was mid-acquisition when the buyer's advisors flagged a custom ERP-to-warehouse integration built in 2014 as an unauditable black box. The CFO had eleven days before the buyer's board reconvened to decide whether to proceed, re-price, or walk. The integration touched inventory valuation directly, which meant it touched the numbers the entire deal was priced on.
 
 Manifera's Amsterdam team joined the data room within 48 hours, ran a rapid reverse-engineering audit of the integration layer, and built automated reconciliation tests proving inventory figures tied out across both systems. We delivered a full data-flow map and a documented remediation plan the buyer's advisors could review directly. The deal closed on schedule, at the originally negotiated valuation, with no escrow holdback applied to the flagged system.
-
-> *"Eleven days before the board vote, we had a black box and no explanation. Manifera gave us a document our buyer's own advisors signed off on. That's the difference between closing at value and closing at a discount."*
-> - **CFO, Precision Manufacturing Group, Belgium**
 
 ## Legacy Vendor vs. Manifera Pod
 

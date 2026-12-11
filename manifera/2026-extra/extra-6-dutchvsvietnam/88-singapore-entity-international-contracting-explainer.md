@@ -45,16 +45,15 @@ The reassurance a CFO should take from this explainer isn't "trust us, it's fine
 
 This is Dutch Management × Vietnamese Mastery, with Singapore functioning purely as the international contracting and invoicing layer that makes cross-border payment and legal administration efficient for EU clients - never as a market, a governance function, or a delivery location. CFOs reviewing contract structure can find the full engagement model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm Fintech's Contract Structure Review
 
-Nordisk Fintech AB, a Stockholm-based payments platform, had its legal team flag Manifera's Singapore contracting entity during standard vendor due diligence, asking directly whether this indicated the engineering or governance model was different from what had been presented in the sales process. The CFO paused the contract signature pending a clear written explanation, having previously worked with a different vendor whose multi-jurisdictional structure turned out to obscure an actual change in who was accountable for delivery.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Stockholm-based payments platform had its legal team flag Manifera's Singapore contracting entity during standard vendor due diligence, asking directly whether this indicated the engineering or governance model was different from what had been presented in the sales process. The CFO paused the contract signature pending a clear written explanation, having previously worked with a different vendor whose multi-jurisdictional structure turned out to obscure an actual change in who was accountable for delivery.
 
 Manifera provided a written structural breakdown matching this explainer precisely: Singapore's role limited to contracting and invoicing mechanics, with explicit contract language confirming Amsterdam's governance accountability and Vietnam's exclusive engineering role, unaffected by which entity appeared on the invoice. Nordisk's legal team confirmed the structure was standard for a Europe-governed, Asia-delivered service model and cleared the contract within a week, with the CFO noting that the clarity of the written explanation, not just its content, was what resolved the concern.
-
-> *"We'd seen a multi-entity structure hide a real change in accountability before, so we asked hard questions. The difference here was that every question had a specific, checkable answer instead of a reassurance."*
-> - **CFO, Nordisk Fintech AB**
 
 ## Unexplained Multi-Jurisdiction Vendor vs. Manifera Disclosed Structure
 

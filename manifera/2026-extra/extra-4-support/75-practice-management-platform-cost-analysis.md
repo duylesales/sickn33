@@ -64,16 +64,15 @@ This phased prioritization, informed by which specific category carries the high
 
 This is Dutch Management × Vietnamese Mastery applied to practice management platform cost estimation itself: governance that scopes the full, realistic cost picture including genuine firm complexity before a project begins, paired with execution capable of building genuinely production-ready professional services infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for professional services practice management platforms.
 
-## Case Study: A Aveiro Firm's Corrected Practice Management Budget
+## Illustrative Scenario: A Aveiro Firm's Corrected Practice Management Budget
 
-Consultoria Profissional Aveiro, an Aveiro-based professional services firm, had received an initial practice management platform quote from a previous vendor scoped against a simplified hourly-billing reference scenario, without a corresponding cost model for the firm's genuinely diverse engagement portfolio, substantial client deliverable document management needs, or its regulatory requirement for formal conflict of interest checking given its specific practice area.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Aveiro-based professional services firm had received an initial practice management platform quote from a previous vendor scoped against a simplified hourly-billing reference scenario, without a corresponding cost model for the firm's genuinely diverse engagement portfolio, substantial client deliverable document management needs, or its regulatory requirement for formal conflict of interest checking given its specific practice area.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling engagement structure diversity, document version control requirements, and formal conflict checking against the firm's actual regulatory obligations, revealing that these categories together represented a substantially larger investment than the original simplified-scenario quote had suggested.
 
-> *"The original quote basically assumed we billed everyone the same way and didn't handle sensitive documents or conflicts at all. Once we actually laid out what our real engagement mix and our real regulatory obligations looked like, the picture was genuinely different, but it was the number we needed before committing to a platform decision."*
-> - **Managing Partner, Consultoria Profissional Aveiro**
-
-Consultoria Profissional Aveiro proceeded with a realistically scoped platform build meeting its actual engagement complexity and regulatory requirements, avoiding a costly post-launch discovery of missing conflict checking or document management capability its original simplified-scenario estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual engagement complexity and regulatory requirements, avoiding a costly post-launch discovery of missing conflict checking or document management capability its original simplified-scenario estimate would have risked.
 
 ## Demo-Based Estimate vs. Realistically Scoped Estimate
 

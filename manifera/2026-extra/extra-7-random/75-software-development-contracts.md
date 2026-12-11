@@ -45,16 +45,15 @@ A CEO who assumes that paying for custom software automatically means owning it 
 
 This is Dutch Management × Vietnamese Mastery: European contractual precision that leaves no ambiguity about what a CEO actually owns, paired with execution transparency that makes ownership verifiable throughout delivery, not just asserted in a document. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how contract clarity on IP protects a company long after the project itself has shipped.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Thessaloniki Startup's Near-Miss Acquisition Clause
 
-Thessaloniki Logismiko AE, a Greek logistics-tech startup, was midway through acquisition talks when the acquirer's legal team flagged that the startup's core platform had been built by a previous vendor under a contract that never explicitly distinguished the vendor's pre-existing framework code from IP created specifically for the client - creating a genuine question over whether the startup actually owned the full stack it was trying to sell.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Greek logistics-tech startup was midway through acquisition talks when the acquirer's legal team flagged that the startup's core platform had been built by a previous vendor under a contract that never explicitly distinguished the vendor's pre-existing framework code from IP created specifically for the client - creating a genuine question over whether the startup actually owned the full stack it was trying to sell.
 
 Manifera was engaged to rebuild the affected components under a contract with explicit, unambiguous IP assignment and clear pre-existing IP delineation, reviewed directly by the CEO's acquisition counsel before work began. The rebuilt components cleared the acquirer's technical and legal due diligence without qualification, and the deal closed on the revised terms without the ownership question resurfacing.
-
-> *"We were two weeks from a signed term sheet when a contract clause from years earlier almost became a dealbreaker. Nobody had read that IP language closely when we signed it originally, because at the time it just felt like boilerplate. It wasn't."*
-> - **CEO, Thessaloniki Logismiko AE, Greece**
 
 ## Boilerplate Contract Terms vs. Manifera's Precision-Drafted Contracts
 

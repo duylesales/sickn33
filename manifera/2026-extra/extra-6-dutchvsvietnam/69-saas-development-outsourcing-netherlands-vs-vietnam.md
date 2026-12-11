@@ -47,16 +47,15 @@ The honest recommendation: for a billing module specifically - high stakes, edge
 
 This is Dutch Management × Vietnamese Mastery in practice - Netherlands-level architecture scrutiny for a SaaS product's highest-stakes logic, delivered at Vietnam's cost structure. CTOs comparing software companies in Netherlands against Vietnam software outsourcing can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin SaaS Company's Billing-Module Bake-Off
 
-Liffey Analytics Ltd, a Dublin-based marketing-analytics SaaS company, ran competing proposals for a usage-based billing rebuild between a Netherlands-based software company and Manifera's Amsterdam-governed pod. The Dutch company quoted €165,000 for a four-month build; Manifera quoted €78,000 for the same scope, with a specific edge-case test plan covering mid-cycle plan changes and failed-payment dunning logic attached to the proposal.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Dublin-based marketing-analytics SaaS company ran competing proposals for a usage-based billing rebuild between a Netherlands-based software company and Manifera's Amsterdam-governed pod. The Dutch company quoted €165,000 for a four-month build; Manifera quoted €78,000 for the same scope, with a specific edge-case test plan covering mid-cycle plan changes and failed-payment dunning logic attached to the proposal.
 
 The CTO selected Manifera specifically because the edge-case test plan was more detailed than the Dutch company's proposal, not only because of price. The Amsterdam team reviewed the proration logic before it shipped and caught a rounding-error edge case in annual-to-monthly plan conversions that the pod's own testing hadn't yet surfaced. The module launched with zero billing-related support tickets in its first full billing cycle.
-
-> *"The price gap got our attention, but the edge-case test plan is what actually won the bid. Nobody else showed us they'd thought about proration rounding errors before we asked."*
-> - **CTO, Liffey Analytics Ltd, Dublin**
 
 ## Netherlands-Based Software Company vs. Amsterdam-Governed Vietnam Pod
 

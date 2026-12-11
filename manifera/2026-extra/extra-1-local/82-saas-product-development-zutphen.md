@@ -43,16 +43,15 @@ The third is the compounding value of a workflow-fitted tool over time - a custo
 
 This is Dutch Management × Vietnamese Mastery - a build-versus-buy comparison priced on real operational cost, not just sticker price. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Slovenian Manufacturing Firm's Workaround Tax
 
-Kovinska Proizvodnja d.o.o., a metalworking manufacturer based near Ljubljana, Slovenia, had subscribed to an off-the-shelf production-tracking SaaS tool that fit most of its process but required daily manual workarounds for a batch-tracking requirement the tool didn't natively support. Over eighteen months, the CFO calculated the cumulative time cost of those workarounds across the shop floor exceeded what a custom-fitted platform would have cost to build.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A metalworking manufacturer based near Ljubljana, Slovenia had subscribed to an off-the-shelf production-tracking SaaS tool that fit most of its process but required daily manual workarounds for a batch-tracking requirement the tool didn't natively support. Over eighteen months, the CFO calculated the cumulative time cost of those workarounds across the shop floor exceeded what a custom-fitted platform would have cost to build.
 
 Manifera built a custom production-tracking platform matched to the company's actual batch-tracking process, eliminating the daily workaround entirely. The CFO reported the true multi-year cost, once the eliminated workaround time was counted, came out lower than continuing the off-the-shelf subscription indefinitely.
-
-> *"The subscription looked cheap on the invoice every month. It wasn't cheap on the shop floor, where we were quietly paying for it in wasted minutes, every shift, for a year and a half."*
-> - **CFO, Kovinska Proizvodnja d.o.o., Slovenia**
 
 ## Sticker-Price Build-vs-Buy vs. Manifera's Operational-Cost Model
 

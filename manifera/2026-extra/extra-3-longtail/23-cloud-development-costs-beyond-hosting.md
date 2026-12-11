@@ -52,14 +52,13 @@ This is also why a rigorous cloud cost conversation has to happen between engine
 
 This is Dutch Management × Vietnamese Mastery applied to cloud economics itself: architectural discipline that designs for cost from the outset, paired with ongoing execution-level cost monitoring. Cost reviews are scheduled as a standing quarterly practice rather than a one-time cleanup, specifically because usage patterns and the assumptions behind original provisioning decisions shift as a product grows, and a review cadence catches that drift before it compounds into another surprise invoice a year later. Explore Manifera's [DevOps and cloud infrastructure](https://www.manifera.com/about-us/manifera-technologies/) practice.
 
-## Case Study: A Valencia SaaS Company's Cost Reduction
+## Illustrative Scenario: A Valencia SaaS Company's Cost Reduction
 
-Naranja Analytics, a Valencia-based SaaS company, had a monthly cloud bill that had grown to €14,000 without a corresponding increase in customer traffic, a discrepancy that had gone unexamined for over a year amid faster-priority product work.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Valencia-based SaaS company had a monthly cloud bill that had grown to €14,000 without a corresponding increase in customer traffic, a discrepancy that had gone unexamined for over a year amid faster-priority product work.
 
 Manifera's Amsterdam team ran a cost and architecture review, identifying over-provisioned database instances sized for a traffic peak that had never materialized, and un-optimized data transfer between two services that could have been co-located. The Vietnam pod implemented the changes over three weeks, reducing the monthly bill to €7,200 without any change to application functionality or performance.
-
-> *"We'd been paying for capacity we sized for a growth curve that hadn't happened yet. Nobody had gone back to check whether the original assumptions still held."*
-> - **CFO, Naranja Analytics**
 
 Naranja has since adopted the quarterly cost-and-architecture review as a standing practice, budgeting a small amount of engineering time each quarter specifically to prevent the same drift between provisioned capacity and real usage from recurring unnoticed. The CFO now presents cloud spend to the board using a simple TCO breakdown rather than the raw invoice figure alone, separating visible hosting cost from the estimated engineering-time and optimization-opportunity components.
 

@@ -73,16 +73,15 @@ Pekela is a former peat-colony, or "veenkolonie," region in Groningen with a his
 
 This structure replaces a stalled, understaffed AI initiative with a properly resourced, cross-functional pod under clear Dutch-based accountability for delivery. See the approach on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Industrial Manufacturer's Fourteen-Month Prototype
 
-Torfmoor Fertigungstechnik GmbH, an industrial equipment manufacturer based in Lower Saxony, had a defect-detection AI prototype that impressed factory managers in an internal demo more than a year before Manifera was engaged, and had not shipped since, cycling through contract data scientists while the underlying production data pipeline was never actually built. The CTO had assumed the problem was model accuracy and kept commissioning research to improve it, without anyone on the team accountable for actually shipping a version to the factory floor.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An industrial equipment manufacturer based in Lower Saxony had a defect-detection AI prototype that impressed factory managers in an internal demo more than a year before Manifera was engaged, and had not shipped since, cycling through contract data scientists while the underlying production data pipeline was never actually built. The CTO had assumed the problem was model accuracy and kept commissioning research to improve it, without anyone on the team accountable for actually shipping a version to the factory floor.
 
 Manifera's diagnosis found the real gap was structural: no dedicated ML engineer for productionization, no data engineer building the live sensor-data pipeline, and no defined threshold for what "good enough" looked like. After restructuring the team with those two missing roles, defining a concrete shipping threshold with factory operations stakeholders, and building the production data pipeline and monitoring infrastructure alongside the model, a scoped version of the defect-detection system shipped to its first production line within eight weeks.
-
-> *"We spent a year trying to make the model better. What we actually needed was someone whose job was getting it into production. Once that role existed, we shipped in two months."*
-> - **CTO, Torfmoor Fertigungstechnik GmbH, Germany**
 
 ## A Stalled Data-Science-Only Team vs. Manifera's Cross-Functional AI Pod
 

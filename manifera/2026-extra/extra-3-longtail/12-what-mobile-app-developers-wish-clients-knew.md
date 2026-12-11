@@ -65,16 +65,15 @@ The practical fix behavioral research suggests isn't "try harder to see the othe
 
 This is Dutch Management × Vietnamese Mastery applied to expectation-setting itself: proactive client education paired with execution that already assumes these realities. See how Manifera structures [mobile app development](https://www.manifera.com/services/mobile-app-development/) engagements from kickoff onward.
 
-## Case Study: A Warsaw Retailer's Smoother Second App
+## Illustrative Scenario: A Warsaw Retailer's Smoother Second App
 
-Odzienna, a Warsaw-based fashion retailer, had launched a first app with a different vendor where none of these seven dynamics were explained upfront - resulting in a frustrating cycle of vague feedback, late-stage design changes, and a launch that revealed device-specific bugs the client hadn't known to expect.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Warsaw-based fashion retailer had launched a first app with a different vendor where none of these seven dynamics were explained upfront - resulting in a frustrating cycle of vague feedback, late-stage design changes, and a launch that revealed device-specific bugs the client hadn't known to expect.
 
 For their second app, Manifera's Amsterdam team ran a kickoff session specifically covering these seven points, along with a structured feedback template for design reviews. The Vietnam pod built against a defined device matrix from day one. The second app launched with a fraction of the late-stage rework the first project had required.
 
-> *"Nobody had ever explained why 'just one more feature' was a bigger ask than it sounded like. Once we understood it, we made better decisions about when to ask."*
-> - **Marketing Director, Odzienna**
-
-Odzienna's marketing team has since started requesting the same kind of short technical walkthrough for other vendor relationships beyond software development, having found that the curse-of-knowledge gap it addresses shows up just as reliably in briefs handed to design agencies and video production partners.
+The company's marketing team has since started requesting the same kind of short technical walkthrough for other vendor relationships beyond software development, having found that the curse-of-knowledge gap it addresses shows up just as reliably in briefs handed to design agencies and video production partners.
 
 ## Expectation vs. Reality
 

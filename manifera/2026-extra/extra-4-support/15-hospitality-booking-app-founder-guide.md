@@ -57,16 +57,15 @@ A founder who internalizes the core lesson here - that the visible, exciting par
 
 This is Dutch Management × Vietnamese Mastery applied to hospitality booking technology itself: governance that scopes the genuinely hard technical problem correctly from the start, paired with execution capable of building reliable, real-time availability synchronization. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for hospitality and booking platforms.
 
-## Case Study: A Bordeaux Founder's Corrected Launch Plan
+## Illustrative Scenario: A Bordeaux Founder's Corrected Launch Plan
 
-A non-technical founder at Bordeaux-based startup Chartrons Stays had briefed a previous freelance developer to build a boutique hotel booking app, with the freelancer treating channel manager integration as a "we'll add it after launch" item, focused initially on building an attractive booking calendar UI. During a limited soft launch with three partner properties, two double bookings occurred within the first week, both requiring the properties to relocate guests to other accommodations at the company's expense - a costly, trust-damaging start that nearly ended the partnership with the properties involved.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Bordeaux-based startup had briefed a previous freelance developer to build a boutique hotel booking app, with the freelancer treating channel manager integration as a "we'll add it after launch" item, focused initially on building an attractive booking calendar UI. During a limited soft launch with three partner properties, two double bookings occurred within the first week, both requiring the properties to relocate guests to other accommodations at the company's expense - a costly, trust-damaging start that nearly ended the partnership with the properties involved.
 
 Manifera's Amsterdam team, engaged for the platform's rebuild, prioritized channel manager integration and real-time availability synchronization as the first phase of development, building the booking UI on top of a foundation that correctly prevented double bookings from day one of the corrected relaunch.
 
-> *"I didn't even know what a channel manager was when we started. I found out the hard way that it was the actual product, and the pretty calendar was just the part I could see."*
-> - **Founder, Chartrons Stays**
-
-Chartrons Stays' founder now asks every prospective technical hire or vendor about channel management experience specifically and directly, treating it as the single most important technical question in any hospitality tech hiring conversation.
+The company' founder now asks every prospective technical hire or vendor about channel management experience specifically and directly, treating it as the single most important technical question in any hospitality tech hiring conversation.
 
 ## Booking UI-First vs. Sync-First Development Approaches
 

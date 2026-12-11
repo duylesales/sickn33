@@ -45,16 +45,15 @@ Most production systems end up as a hybrid: prompt engineering for control and t
 
 This is Dutch Management × Vietnamese Mastery in practice: architectural judgment from Amsterdam, execution speed from Ho Chi Minh City. See how we scope AI architecture decisions on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Insurance Claims Model That Was Obsolete on Arrival
 
-AlpenSure Versicherung AG, a mid-sized insurance provider in Austria, fine-tuned a model to classify and summarize incoming claims, following a vendor's recommendation. Within a month, the model was misclassifying claims tied to newly introduced policy types, because those policies didn't exist when the training data was collected - and each retraining cycle to catch up cost several weeks and a meaningful engineering budget.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-sized insurance provider in Austria fine-tuned a model to classify and summarize incoming claims, following a vendor's recommendation. Within a month, the model was misclassifying claims tied to newly introduced policy types, because those policies didn't exist when the training data was collected - and each retraining cycle to catch up cost several weeks and a meaningful engineering budget.
 
 Manifera's Autonomous Pod ran an evaluation harness comparing the fine-tuned approach against a RAG architecture grounded in AlpenSure's live policy database. RAG won decisively on accuracy for anything policy-related, while a narrow fine-tuning layer stayed in place purely for claims summarization formatting - a stable, well-defined task fine-tuning is actually good at. Claims classification accuracy improved by double digits, and new policy types now get recognized the day they're added, with zero retraining.
-
-> *"We were retraining a model every few weeks just to keep up with our own policy updates. Now the model looks the answer up instead of trying to remember it - and it's right more often."*
-> - **VP of Engineering, AlpenSure Versicherung AG, Austria**
 
 ## Guesswork AI Architecture vs. Manifera's Fit-for-Purpose Approach
 

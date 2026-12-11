@@ -56,16 +56,15 @@ Ohno's waste-minimization framework offers a more useful lens specifically becau
 
 This is Dutch Management × Vietnamese Mastery applied to operational system migration itself: governance that plans the migration around minimizing real warehouse disruption, paired with execution disciplined enough to deliver a phased, validated cutover. Explore Manifera's [cloud migration](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/) approach for operational logistics systems.
 
-## Case Study: A Duisburg Logistics Company's Zero-Disruption Migration
+## Illustrative Scenario: A Duisburg Logistics Company's Zero-Disruption Migration
 
-Ruhrort Logistics, a Duisburg-based logistics company operating a large distribution warehouse, needed to migrate its aging on-premise WMS to EU cloud infrastructure both for GDPR data residency reasons and to escape a legacy system nearing end-of-support. The company's previous attempt at planning this migration internally had stalled after the operations team flagged that any full-warehouse cutover risked a costly disruption during peak shipping periods, and no safe window seemed to exist.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Duisburg-based logistics company operating a large distribution warehouse needed to migrate its aging on-premise WMS to EU cloud infrastructure both for GDPR data residency reasons and to escape a legacy system nearing end-of-support. The company's previous attempt at planning this migration internally had stalled after the operations team flagged that any full-warehouse cutover risked a costly disruption during peak shipping periods, and no safe window seemed to exist.
 
 Manifera's Amsterdam team proposed a phased migration by warehouse zone, starting with the lowest-volume receiving area, parallel-running the new cloud system against the existing on-premise system for two full weeks per zone before cutover, and building offline-tolerant handheld device behavior specifically to absorb brief connectivity gaps during each zone's transition. The full migration completed across six zones over ten weeks without a single reported picking or shipping disruption traceable to the migration itself.
 
-> *"We'd been planning for a migration that needed a safe window that didn't exist. The actual answer was never trying to move everything at once - moving one zone at a time meant we never needed a window big enough to be risky."*
-> - **Operations Director, Ruhrort Logistics**
-
-Ruhrort Logistics now uses the same phased, parallel-run migration pattern for any significant operational system change, treating a full-cutover approach as a last resort rather than a default plan - and the Operations Director specifically credits abandoning the "move fast" instinct borrowed from generic enterprise IT migration advice, which had never actually fit a system where downtime stops physical trucks, not just a dashboard nobody urgently needs in the next five minutes.
+The company now uses the same phased, parallel-run migration pattern for any significant operational system change, treating a full-cutover approach as a last resort rather than a default plan - and the Operations Director specifically credits abandoning the "move fast" instinct borrowed from generic enterprise IT migration advice, which had never actually fit a system where downtime stops physical trucks, not just a dashboard nobody urgently needs in the next five minutes.
 
 ## Migration Approaches Compared
 

@@ -43,16 +43,15 @@ The third is change-control process overhead - a formal review and approval gate
 
 This is Dutch Management × Vietnamese Mastery - compliance-grade engineering priced honestly from the start. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Biotech Firm's Retrofit Bill
 
-BioSysteem Vlaanderen NV, a biotech technology company based in Ghent, Belgium, had built a SaaS platform using a generic engineering quote with no audit-trail architecture or validation documentation practice, only to discover during a pre-audit readiness review that retrofitting the required compliance architecture into the already-built system would cost more than the platform's original development budget.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A biotech technology company based in Ghent, Belgium had built a SaaS platform using a generic engineering quote with no audit-trail architecture or validation documentation practice, only to discover during a pre-audit readiness review that retrofitting the required compliance architecture into the already-built system would cost more than the platform's original development budget.
 
 Manifera rebuilt the platform's core with immutable audit-trail architecture and established a validation documentation practice as a standard, ongoing engineering deliverable, priced explicitly into the engagement from the start of the rebuild. The subsequent formal audit passed without a single documentation gap flagged.
-
-> *"The generic quote looked like a bargain until the audit asked for records that were never built into the system in the first place. The honest quote, the second time, priced in exactly what compliance actually costs."*
-> - **CFO, BioSysteem Vlaanderen NV, Belgium**
 
 ## Generic Engineering Quote vs. Manifera's Compliance-Priced Model
 

@@ -54,16 +54,15 @@ Industry data on outsourced engineering engagements for regulated or infrastruct
 
 This is Dutch-managed, Vietnam-built engineering capacity - sized to a defined service boundary, not a headcount number pulled from a budget spreadsheet. See how the model works on the [offshore dedicated team page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Lower Saxony Grid Operator That Stopped Losing Institutional Knowledge
 
-Nordkreis Energie GmbH, a mid-sized grid-balancing and asset-management operator in Lower Saxony, Germany, had lost three senior engineers in eighteen months, each departure taking a slice of undocumented knowledge about a legacy SCADA integration layer with it. The remaining team was spending more time reverse-engineering its own systems than shipping features, and open senior reqs had sat unfilled for over five months.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-sized grid-balancing and asset-management operator in Lower Saxony, Germany had lost three senior engineers in eighteen months, each departure taking a slice of undocumented knowledge about a legacy SCADA integration layer with it. The remaining team was spending more time reverse-engineering its own systems than shipping features, and open senior reqs had sat unfilled for over five months.
 
 Manifera's team spent the first month exclusively on integration-boundary mapping and access-model design alongside the two remaining senior engineers, converting what had lived in their heads into runbooks and architecture decision records before a single feature ticket was picked up. A four-engineer Autonomous Pod then took ownership of the asset-management and reporting layers outright, operating behind a segmented bastion-host access model with full session logging near anything touching OT.
-
-> *"We stopped losing knowledge every time someone handed in their notice. The documentation Manifera built in month one is now more complete than anything we had after a decade of in-house development."*
-> - **Head of Engineering, Grid & Asset Operator, Germany**
 
 ## Local Recruiter vs. Manifera Autonomous Pod
 

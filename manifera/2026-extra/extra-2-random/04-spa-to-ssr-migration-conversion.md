@@ -43,16 +43,15 @@ The migration itself carries real technical tradeoffs that need explicit plannin
 
 This is Dutch Management × Vietnamese Mastery: strategic rendering architecture paired with a team that can convert routes fast without breaking the authenticated app. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how full stack architecture migrations like this are staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Legal-Tech Platform's Invisible Homepage
 
-Juralex, a Ghent-based legal-tech SaaS provider, had built its marketing site and product dashboard as one unified single-page app for engineering simplicity. Eighteen months in, organic traffic had stalled completely despite a growing content team, and a competitive audit showed rival firms with server-rendered sites ranking for the same keywords Juralex had been publishing content against for over a year with zero movement.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Ghent-based legal-tech SaaS provider had built its marketing site and product dashboard as one unified single-page app for engineering simplicity. Eighteen months in, organic traffic had stalled completely despite a growing content team, and a competitive audit showed rival firms with server-rendered sites ranking for the same keywords the company had been publishing content against for over a year with zero movement.
 
 Manifera's Amsterdam team mapped which routes needed server rendering - the marketing site, blog, and pricing pages - versus which could remain client-rendered behind login. The Vietnam pod converted the public surface to server-side rendering with an edge-caching layer over six weeks, leaving the authenticated dashboard untouched. Organic traffic grew 65% over the following two quarters, and Largest Contentful Paint on the homepage dropped from 4.8 seconds to 1.1 seconds.
-
-> *"We'd been blaming our content strategy for eighteen months. It turned out Google literally couldn't see the content we were publishing."*
-> - **CTO, Juralex**
 
 ## Legacy Agency vs. Manifera Pod
 

@@ -45,16 +45,15 @@ An SLA that promises "best effort" response times and "commercially reasonable" 
 
 This is Dutch Management × Vietnamese Mastery: European contractual rigor that makes an SLA genuinely enforceable, paired with execution capacity that treats those commitments as how the team actually operates. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly structured SLA protects you exactly when protection matters most.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brno Retailer's Toothless SLA Discovery
 
-Brněnský Software s.r.o., a Czech e-commerce retailer, had an SLA with its previous vendor promising "prompt" incident response and "commercially reasonable" uptime, and when a critical checkout bug went unaddressed for eleven hours during a peak sales period, the CFO discovered the vendor's contractual obligation was too vague to enforce any remedy at all - no defined severity tier had ever actually been triggered because none had been defined precisely enough to trigger.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Czech e-commerce retailer had an SLA with its previous vendor promising "prompt" incident response and "commercially reasonable" uptime, and when a critical checkout bug went unaddressed for eleven hours during a peak sales period, the CFO discovered the vendor's contractual obligation was too vague to enforce any remedy at all - no defined severity tier had ever actually been triggered because none had been defined precisely enough to trigger.
 
 Manifera's contract for the company's replatforming project included severity-tiered response times with unambiguous clocks, an uptime methodology both parties could calculate independently, and financial remedies scaled to breach severity. When a subsequent incident occurred, the SLA's terms functioned exactly as written, with the response time met and the incident resolved within the committed window.
-
-> *"Our old SLA read beautifully and did nothing when we actually needed it. The difference wasn't the promises - every vendor makes similar-sounding promises. The difference was whether the language could actually be enforced, and ours couldn't."*
-> - **CFO, Brněnský Software s.r.o., Czech Republic**
 
 ## Vague SLA Language vs. Manifera's Enforceable SLA Structure
 

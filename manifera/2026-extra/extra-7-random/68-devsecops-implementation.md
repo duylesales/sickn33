@@ -45,16 +45,15 @@ Most failed DevSecOps rollouts fail for the same reason: someone bolts a securit
 
 This is Dutch Management × Vietnamese Mastery: European pipeline governance that calibrates security gates to preserve both trust and velocity, paired with execution capacity that implements it across the full CI/CD lifecycle. Learn more about [Manifera's dedicated teams](https://www.manifera.com/services/dedicated-teams/) and how a well-implemented DevSecOps pipeline catches real risk without becoming a bottleneck engineers learn to bypass.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Aarhus Logistics Platform's Pipeline Engineers Stopped Trusting
 
-Aarhus DevOps ApS, a Danish logistics software provider, had rolled out a DevSecOps pipeline that blocked every build on any scanner finding, and within two months engineers had learned to add broad suppression comments to bypass the gate entirely - the VP of Engineering discovered that over 80% of recent findings had simply been suppressed rather than resolved, and genuine high-severity findings were buried in the same noise as trivial ones.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Danish logistics software provider had rolled out a DevSecOps pipeline that blocked every build on any scanner finding, and within two months engineers had learned to add broad suppression comments to bypass the gate entirely - the VP of Engineering discovered that over 80% of recent findings had simply been suppressed rather than resolved, and genuine high-severity findings were buried in the same noise as trivial ones.
 
 Manifera's team restaged the pipeline around severity-calibrated blocking, moved low-value checks to non-blocking visibility with a remediation SLA, and trained security champions on each of the client's three delivery teams. Suppression comments dropped to near zero within a quarter, and the two critical vulnerabilities the old noisy pipeline had missed during the review period were caught and fixed before reaching production.
-
-> *"We had a pipeline that technically ran every scan you could ask for, and engineers had learned to ignore all of it. Manifera didn't add more scanning - they fixed the thresholds so the gate actually meant something again."*
-> - **VP of Engineering, Aarhus DevOps ApS, Denmark**
 
 ## Bolted-On Scanning vs. Manifera's Calibrated DevSecOps Pipeline
 

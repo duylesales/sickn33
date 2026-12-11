@@ -45,16 +45,15 @@ A CFO who has signed a software development contract with an IP ownership clause
 
 This is Dutch Management × Vietnamese Mastery: European rigor in structuring escrow terms that hold up under real conditions, paired with execution discipline that keeps a system's full operational context genuinely deposit-ready at all times. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly structured escrow arrangement protects intellectual property that a company already owns but might not be able to access.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Porto Insurer's Escrow That Existed on Paper Only
 
-Escrita Digital Porto, Lda, a Porto-based insurance technology company, had a code escrow clause in its prior vendor contract that had never been tested - a single deposit made at signing, never updated, never verified to build, and covering only application code with no infrastructure or deployment artifacts included.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+The company, Lda, a Porto-based insurance technology company, had a code escrow clause in its prior vendor contract that had never been tested - a single deposit made at signing, never updated, never verified to build, and covering only application code with no infrastructure or deployment artifacts included.
 
 When Manifera took over the company's core policy management platform, the CFO requested a full escrow restructuring as part of the engagement: quarterly deposits verified through an independent build test, release triggers defined with specific cure periods rather than vague insolvency language, and a scope expanded to include infrastructure-as-code and deployment configuration. The company now has escrow protection that has actually been exercised in a test cycle, not merely referenced in a contract.
-
-> *"We had an escrow clause for three years and never once confirmed it would have actually worked. When we finally tested it with the old arrangement, the deposited code didn't even build. That's not protection, that's a false sense of one."*
-> - **CFO, Escrita Digital Porto, Lda, Portugal**
 
 ## Symbolic Escrow Clauses vs. Manifera's Verified Escrow Structure
 

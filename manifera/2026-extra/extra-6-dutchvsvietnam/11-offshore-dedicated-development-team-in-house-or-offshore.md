@@ -45,16 +45,15 @@ Cost is the variable that gets the most attention and deserves the least weight 
 
 This is Dutch Management × Vietnamese Mastery in practice - a founder gets European accountability without the Netherlands' hiring bottleneck. Start with Manifera's [offshore dedicated development team](https://www.manifera.com/services/offshore-software-development/) page to see how pods are structured before your next board update.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Hardware-Software Startup's Stalled Hiring Plan
 
-Lindeboom Analytics, an Eindhoven-based startup building predictive-maintenance software for industrial equipment, had raised a seed round and committed to a board timeline of shipping a v2 platform within two quarters. Six weeks into recruiting, only one of four planned engineering hires had accepted an offer, and the founder - acting as de facto CTO - was spending more time reviewing CVs than reviewing architecture.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Eindhoven-based startup building predictive-maintenance software for industrial equipment had raised a seed round and committed to a board timeline of shipping a v2 platform within two quarters. Six weeks into recruiting, only one of four planned engineering hires had accepted an offer, and the founder - acting as de facto CTO - was spending more time reviewing CVs than reviewing architecture.
 
 Manifera stood up a four-person dedicated pod in Ho Chi Minh City within five weeks, with a tech lead who had prior experience on industrial IoT data pipelines. The Amsterdam team handled architecture sign-off and IP structuring given the sensitivity of the client's proprietary maintenance algorithms, while the founder retained final product decisions. The pod shipped its first working release of the v2 ingestion pipeline within the original board-committed window - something the stalled local hiring plan had made structurally impossible.
-
-> *"We were about to tell our board we'd miss the roadmap because we couldn't hire fast enough. Six weeks later we had a team writing code against our actual backlog."*
-> - **Founder & CTO, Lindeboom Analytics**
 
 ## Local In-House Hiring vs. Manifera Dedicated Pod
 

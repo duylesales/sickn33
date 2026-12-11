@@ -43,16 +43,15 @@ The fourth mandate is suppression-list hygiene: ensuring that existing customers
 
 This is Dutch Management × Vietnamese Mastery: European data-governance discipline that refuses to let a CMO spend media budget on unverified audience segments, paired with engineering execution that can audit and repair the entire CDP data pipeline at the speed the marketing calendar demands. Learn more about [Manifera's web app development services](https://www.manifera.com/services/web-app-develop/) and how data-quality engineering is built into every marketing-technology engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen D2C Brand's Invisible Acquisition Waste
 
-Nordbloom, a Copenhagen-based direct-to-consumer skincare brand, had implemented a CDP to unify customer data across their Shopify store, mobile app, email platform, and Meta/Google Ads accounts. The platform was live and segments were flowing to all channels. But a quarterly audit revealed that 18% of the "prospecting" audience being pushed to Meta contained existing customers whose email addresses had been matched to cookie IDs incorrectly, and a further 9% consisted of profiles created by bot traffic that the CDP's identity resolution had treated as real users.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-Manifera was brought in to audit and remediate the CDP configuration. The team rebuilt the identity-resolution rules to require email or phone match (not just cookie) for profile merging, connected server-side purchase events that had been missing from the event stream, implemented a bot-detection filter upstream of the CDP, and built an automated weekly segment-validation report that flagged anomalies in audience composition before they reached paid channels. Nordbloom's customer acquisition cost dropped 21% in the first quarter post-remediation, not from better creative or bidding, but from no longer paying to target people who shouldn't have been in the audience.
+A Copenhagen-based direct-to-consumer skincare brand had implemented a CDP to unify customer data across their Shopify store, mobile app, email platform, and Meta/Google Ads accounts. The platform was live and segments were flowing to all channels. But a quarterly audit revealed that 18% of the "prospecting" audience being pushed to Meta contained existing customers whose email addresses had been matched to cookie IDs incorrectly, and a further 9% consisted of profiles created by bot traffic that the CDP's identity resolution had treated as real users.
 
-> *"We assumed the CDP was working because data was flowing. Nobody asked whether the data was correct until we started wondering why our acquisition costs kept climbing despite better creative."*
-> - **CMO, Nordbloom**
+Manifera was brought in to audit and remediate the CDP configuration. The team rebuilt the identity-resolution rules to require email or phone match (not just cookie) for profile merging, connected server-side purchase events that had been missing from the event stream, implemented a bot-detection filter upstream of the CDP, and built an automated weekly segment-validation report that flagged anomalies in audience composition before they reached paid channels. The company's customer acquisition cost dropped 21% in the first quarter post-remediation, not from better creative or bidding, but from no longer paying to target people who shouldn't have been in the audience.
 
 ## Misconfigured CDP vs. Properly Governed CDP
 

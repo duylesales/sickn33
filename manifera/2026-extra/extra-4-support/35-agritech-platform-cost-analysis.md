@@ -51,7 +51,7 @@ A consistent pattern across agritech platform cost underestimation: these catego
 
 ## Why Phasing by Data Source Reliability Changes the Investment Risk Profile
 
-A specific budgeting lever worth naming directly, illustrated by Cooperativa Agricolă Olt's approach in the case study below: the four cost categories above don't need to be fully solved simultaneously across an entire membership or customer base to start delivering real value. Prioritizing the platform's initial rollout around the fields and equipment with the most reliable underlying data - strong connectivity, consistent sensor uptime, equipment from manufacturers already well-integrated - lets an organization validate the platform's core analytics value before investing in the harder, more expensive work of handling the least reliable data sources and most fragmented equipment integrations.
+A specific budgeting lever worth naming directly, illustrated by the company's approach in the scenario below: the four cost categories above don't need to be fully solved simultaneously across an entire membership or customer base to start delivering real value. Prioritizing the platform's initial rollout around the fields and equipment with the most reliable underlying data - strong connectivity, consistent sensor uptime, equipment from manufacturers already well-integrated - lets an organization validate the platform's core analytics value before investing in the harder, more expensive work of handling the least reliable data sources and most fragmented equipment integrations.
 
 This phased approach doesn't reduce the total eventual cost of a fully comprehensive platform, but it meaningfully improves the investment's risk profile: an organization can demonstrate real value and correct scoping assumptions on its most favorable data sources first, building internal confidence and a track record before committing further budget to the genuinely harder, more expensive work of reconciling the messiest sensor gaps, most cloud-affected geographies, or most fragmented equipment fleets. For a CTO seeking budget approval for a project whose full cost is, as this analysis shows, genuinely hard to estimate with precision upfront, this phased framing is often a considerably easier investment to secure approval for than requesting the complete budget in a single upfront commitment.
 
@@ -62,16 +62,15 @@ This phased approach doesn't reduce the total eventual cost of a fully comprehen
 
 This is Dutch Management × Vietnamese Mastery applied to agritech platform cost estimation itself: governance that scopes the full, realistic cost picture before a project begins, paired with execution capable of building the robust data infrastructure a genuinely production-ready agritech platform requires. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for agritech data platforms.
 
-## Case Study: A Craiova Agricultural Cooperative's Corrected Budget
+## Illustrative Scenario: A Craiova Agricultural Cooperative's Corrected Budget
 
-Cooperativa Agricolă Olt, a Craiova-based agricultural cooperative, had received an initial agritech platform quote from a previous vendor based on a demo using clean, curated sample data from a small number of well-connected fields, without a realistic assessment of the cooperative's actual sensor network reliability across its full membership's genuinely diverse, often remotely located fields.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Craiova-based agricultural cooperative had received an initial agritech platform quote from a previous vendor based on a demo using clean, curated sample data from a small number of well-connected fields, without a realistic assessment of the cooperative's actual sensor network reliability across its full membership's genuinely diverse, often remotely located fields.
 
 Manifera's Amsterdam team conducted a structured cost scoping exercise using the cooperative's actual real historical sensor data and satellite imagery for its target region, which revealed meaningfully higher gap rates and cloud cover frequency than the original demo-based estimate had assumed, along with a genuinely diverse multi-brand equipment fleet across the cooperative's membership requiring several distinct manufacturer integrations rather than the single generic connector the original quote had scoped.
 
-> *"The original demo looked completely clean, which should have been the first warning sign - real data from our actual fields never looks that clean. Once we scoped against our real sensor gaps and real equipment mix, the picture was genuinely different, but it was the number we actually needed to plan around."*
-> - **CTO, Cooperativa Agricolă Olt**
-
-Cooperativa Agricolă Olt proceeded with a realistically scoped platform build, prioritizing its highest-reliability sensor network fields first and phasing in equipment integrations by manufacturer prevalence across its membership, completing the project within its revised, realistic budget.
+The company proceeded with a realistically scoped platform build, prioritizing its highest-reliability sensor network fields first and phasing in equipment integrations by manufacturer prevalence across its membership, completing the project within its revised, realistic budget.
 
 ## Demo-Based Estimate vs. Realistic Scoped Estimate
 

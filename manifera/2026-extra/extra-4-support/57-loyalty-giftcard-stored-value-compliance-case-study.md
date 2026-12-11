@@ -57,16 +57,15 @@ It's worth naming directly that this compliance architecture decision carries di
 
 This is Dutch Management × Vietnamese Mastery applied to retail loyalty platform development itself: governance with direct, practical familiarity with regulatory divergence across jurisdictions, paired with execution capable of building genuinely flexible, compliance-ready wallet infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for retail chains and loyalty platform operators.
 
-## Case Study: A Katowice Chain's Wallet System Correction
+## Illustrative Scenario: A Katowice Chain's Wallet System Correction
 
-Karta Lojalnościowa Katowice, a Katowice-based retail chain, had built an initial gift card and loyalty wallet system around a single, globally uniform expiration and dormancy fee policy, launching successfully in its home market before expanding into additional European territories where the chain's legal counsel flagged genuine regulatory risk under the existing policy design, given the specific jurisdiction's rules on stored-value expiration.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Katowice-based retail chain had built an initial gift card and loyalty wallet system around a single, globally uniform expiration and dormancy fee policy, launching successfully in its home market before expanding into additional European territories where the chain's legal counsel flagged genuine regulatory risk under the existing policy design, given the specific jurisdiction's rules on stored-value expiration.
 
 Manifera's Amsterdam team rebuilt the wallet system's core architecture around a configurable, region-specific ruleset, supporting both expiration restriction for stricter jurisdictions and enhanced disclosure for jurisdictions with transparency-focused requirements, alongside reliable jurisdiction determination logic and escheatment reporting support, all without requiring separate, parallel wallet systems per region.
 
-> *"We'd built one policy and assumed we'd just adjust it entirely wherever it caused a problem. It turned out the actual regulatory picture across our markets was more varied than a single policy could handle, and building real configurability was what let us keep operating properly across all our target markets rather than just retreating from the harder ones."*
-> - **IT Manager, Karta Lojalnościowa Katowice**
-
-Karta Lojalnościowa Katowice successfully launched in its additional target markets with region-appropriate wallet configurations, and now treats regulatory configurability as a standard architectural requirement for any new loyalty mechanic, rather than a single global design decided once.
+The company successfully launched in its additional target markets with region-appropriate wallet configurations, and now treats regulatory configurability as a standard architectural requirement for any new loyalty mechanic, rather than a single global design decided once.
 
 ## Single Global Policy vs. Region-Configurable Architecture
 

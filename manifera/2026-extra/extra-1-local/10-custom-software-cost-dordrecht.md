@@ -43,16 +43,15 @@ The third cost driver, specific to campaign-driven traffic, is elasticity: a cam
 
 This is Dutch-managed, Vietnam-built delivery, designed so a Dordrecht CMO gets a cost estimate that accounts for the architecture decisions actually driving the number, not just the visible marketing features. Learn more on our [web app development page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Austrian Retail Brand That Rebuilt Its Loyalty Platform Twice Before Getting the Architecture Right
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A mid-sized retail brand based in Vienna, Austria had commissioned a custom loyalty and personalization platform from a marketing agency's in-house development team, built as a monolithic system tightly coupled to their website's front-end. When the company launched a mobile app a year later, the development team discovered the loyalty logic couldn't be reused - it was embedded directly in web page templates - and had to rebuild the entire loyalty engine a second time to make it accessible to the app, at a cost nearly matching the original platform.
 
 Manifera was brought in for the rebuild, this time architecting a headless loyalty and customer data platform exposing REST APIs consumed independently by the web front-end, the mobile app, and in-store kiosk terminals. A subsequent campaign-driven traffic spike, three times the platform's previous peak, was absorbed with auto-scaling infrastructure and zero downtime. The company's next channel expansion, a WhatsApp-based loyalty notification feature, was delivered in three weeks as a pure API integration.
-
-> *"We paid to build our loyalty platform twice before anyone told us composable architecture would have let us build it once. Manifera's team was the first to actually explain the cost tradeoff instead of just quoting the cheapest first version."*
-> - **CMO, Retail Brand, Austria**
 
 ## Big Agency Retainer vs. Manifera Pod
 

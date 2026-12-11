@@ -43,16 +43,15 @@ Then comes adversarial testing, sometimes called red-teaming: before launch, and
 
 This is European business standards meeting APAC development velocity - the governance that protects your brand paired with the engineering speed that gets it built. Explore how we approach customer-facing AI features on our [web app development page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Chatbot That Invented Its Own Warranty Program
 
-Huisstijl Wonen NV, a mid-sized home furnishings retailer in Belgium, launched an AI shopping assistant nearly identical to the scenario above - impressive in the demo, ungrounded in production. Within three weeks of launch, the assistant had told multiple customers about a "lifetime warranty" that didn't exist and misquoted delivery timelines, forcing the marketing team to publicly clarify policy on social media twice in one month.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized home furnishings retailer in Belgium launched an AI shopping assistant nearly identical to the scenario above - impressive in the demo, ungrounded in production. Within three weeks of launch, the assistant had told multiple customers about a "lifetime warranty" that didn't exist and misquoted delivery timelines, forcing the marketing team to publicly clarify policy on social media twice in one month.
 
 Manifera's Autonomous Pod rebuilt the assistant on a RAG architecture grounded in Huisstijl Wonen's actual product and policy database, added confidence-based escalation to human agents, and built an evaluation harness from over 300 real customer queries pulled from support logs. Hallucinated responses dropped to a near-zero rate in testing, and the assistant now cites its source document on every policy-related answer.
-
-> *"We went from apologizing for our own AI to using it as a selling point in customer reviews. The difference wasn't the model - it was everything we'd built around it."*
-> - **CMO, Huisstijl Wonen NV, Belgium**
 
 ## Hallucinating Chatbot vs. Manifera-Engineered AI
 

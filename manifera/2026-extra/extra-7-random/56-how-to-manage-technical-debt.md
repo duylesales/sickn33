@@ -45,16 +45,15 @@ A CTO managing technical debt through this portfolio lens - weighting by ongoing
 
 This is Dutch Management × Vietnamese Mastery: European rigor in prioritizing technical debt by genuine ongoing cost, paired with execution capacity that delivers paydown effort where it actually improves development velocity. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how portfolio-based technical debt management delivers real improvement instead of a smaller aggregate number.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Fintech's Misdirected Debt Reduction
 
-Financiële Technologie Rotterdam B.V., a Rotterdam-based fintech company, had run a year-long technical debt reduction initiative targeting the largest, most visible debt items across its codebase by raw size, only to find developer velocity in its most actively-developed core modules barely improved, because much of the reduced debt had been in stable, rarely-touched peripheral code that was never actually generating meaningful ongoing friction.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based fintech company had run a year-long technical debt reduction initiative targeting the largest, most visible debt items across its codebase by raw size, only to find developer velocity in its most actively-developed core modules barely improved, because much of the reduced debt had been in stable, rarely-touched peripheral code that was never actually generating meaningful ongoing friction.
 
 Manifera helped rebuild the technical debt backlog around genuine ongoing-cost weighting, identifying that the highest-friction debt was concentrated in a specific, frequently-modified core module that had never ranked highly by raw debt size. Redirecting paydown effort to that module produced a measurable velocity improvement within the following quarter that the previous year's larger, unweighted effort had never achieved.
-
-> *"We spent a year paying down the biggest, most visible debt and could barely tell the difference in how fast we were moving. It turned out we'd been fixing debt nobody was actually tripping over, while the debt that was genuinely slowing us down every single day had never made it to the top of the list."*
-> - **CTO, Financiële Technologie Rotterdam B.V., Netherlands**
 
 ## Aggregate Debt Reduction vs. Manifera's Portfolio-Based Debt Management
 

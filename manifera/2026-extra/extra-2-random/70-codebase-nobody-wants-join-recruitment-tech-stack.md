@@ -43,16 +43,15 @@ The fourth mandate is using an offshore dedicated pod as a bridge: supplementing
 
 This is Dutch Management × Vietnamese Mastery: European management judgment that recognizes tech-stack modernization as a recruitment strategy, not just an engineering project, paired with execution capacity that can deliver the modernization before the next hiring cycle. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how bridge pods break the legacy-recruitment death spiral.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Logistics Company's Hiring Desert
 
-Portflow, an Antwerp-based freight-management platform, had been trying to hire two senior full-stack engineers for nine months. Seven candidates reached the final interview stage; six withdrew after the technical discussion revealed a CodeIgniter 2 codebase on PHP 5.6, FTP-based deployments, zero automated tests, and a staging environment shared across the entire company. The seventh accepted, lasted four months, and left for a company with a modern stack at the same salary.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-Manifera was brought in as a bridge pod to execute the modernization that Portflow couldn't hire internal engineers to perform. The team upgraded the language runtime to PHP 8.2, migrated the framework to Laravel (preserving the existing business logic through a strangler-fig approach), implemented a CI/CD pipeline with GitHub Actions, built a containerized staging environment with per-branch previews, and established a test suite covering the critical billing and tracking flows. The modernization took sixteen weeks. Portflow's next two senior-engineer hires both cited the modernized stack and CI/CD pipeline as factors in their decision to accept - and both noted that the company's transparency about the ongoing modernization journey made the role feel like an opportunity rather than a maintenance trap.
+An Antwerp-based freight-management platform had been trying to hire two senior full-stack engineers for nine months. Seven candidates reached the final interview stage; six withdrew after the technical discussion revealed a CodeIgniter 2 codebase on PHP 5.6, FTP-based deployments, zero automated tests, and a staging environment shared across the entire company. The seventh accepted, lasted four months, and left for a company with a modern stack at the same salary.
 
-> *"We couldn't hire the engineers to modernize the codebase, and we couldn't modernize the codebase without the engineers. The bridge pod broke the cycle - and the two engineers we hired afterward told us they wouldn't have accepted the role six months earlier."*
-> - **VP of Engineering, Portflow**
+Manifera was brought in as a bridge pod to execute the modernization that the company couldn't hire internal engineers to perform. The team upgraded the language runtime to PHP 8.2, migrated the framework to Laravel (preserving the existing business logic through a strangler-fig approach), implemented a CI/CD pipeline with GitHub Actions, built a containerized staging environment with per-branch previews, and established a test suite covering the critical billing and tracking flows. The modernization took sixteen weeks. The company's next two senior-engineer hires both cited the modernized stack and CI/CD pipeline as factors in their decision to accept - and both noted that the company's transparency about the ongoing modernization journey made the role feel like an opportunity rather than a maintenance trap.
 
 ## Legacy Environment vs. Modernized Environment (Recruitment Impact)
 

@@ -49,16 +49,15 @@ A CFO who walks in with structural answers to all five, rather than technical re
 
 This is Dutch Management × Vietnamese Mastery in practice - a contract structure built to survive board-level scrutiny on the questions that actually get asked. Review it on Manifera's [offshore software development company](https://www.manifera.com/services/offshore-software-development/) page before your next board packet goes out.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dutch Logistics-Tech Company's Delayed Signature
 
-Havenstad Logistics, a Rotterdam-based logistics-technology company, had a strong offshore software development company proposal ready for board sign-off, but the initial board packet focused entirely on the vendor's technical case studies and pricing. The board's questions at the meeting - about contracting jurisdiction, the data processing agreement, and how delivery quality would be independently checked - went unanswered in the room, and the signature was deferred to the following month.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based logistics-technology company had a strong offshore software development company proposal ready for board sign-off, but the initial board packet focused entirely on the vendor's technical case studies and pricing. The board's questions at the meeting - about contracting jurisdiction, the data processing agreement, and how delivery quality would be independently checked - went unanswered in the room, and the signature was deferred to the following month.
 
 The CFO returned to Manifera to restructure the proposal specifically around the five governance questions, securing written confirmation of the Amsterdam contracting entity, a reviewed GDPR-compliant DPA, and a phased three-milestone structure with independent sign-off at each stage. The revised packet was approved without further deferral at the next board meeting, and the engagement began five weeks after the original meeting date rather than being pushed further.
-
-> *"The board wasn't questioning whether the vendor could build good software - that was never in doubt. They wanted to know what protected us if something went wrong. Once that was answered clearly, the meeting took ten minutes."*
-> - **CFO, Havenstad Logistics**
 
 ## Technical-Case-Led Proposal vs. Governance-Led Board Packet
 

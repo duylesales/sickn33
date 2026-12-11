@@ -58,16 +58,15 @@ This finding has a direct, somewhat uncomfortable implication for how a founder 
 
 This is Dutch Management × Vietnamese Mastery applied to estimation itself: governance that grounds estimates in real historical outcomes rather than optimistic task breakdowns alone, paired with execution consistent enough to make that historical data genuinely meaningful. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to project estimation.
 
-## Case Study: A Larnaca Company's Recalibrated Estimate
+## Illustrative Scenario: A Larnaca Company's Recalibrated Estimate
 
-Larnaca Digital Freight had received a bottom-up estimate from a previous vendor for a customs documentation platform, presented with specific task-by-task detail that made the total feel rigorously calculated. The project ultimately ran 65% over that original estimate, a pattern the company later learned was close to typical for projects of that specific complexity profile across the industry, not a result of anything unusual about their specific project.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+The company had received a bottom-up estimate from a previous vendor for a customs documentation platform, presented with specific task-by-task detail that made the total feel rigorously calculated. The project ultimately ran 65% over that original estimate, a pattern the company later learned was close to typical for projects of that specific complexity profile across the industry, not a result of anything unusual about their specific project.
 
 For a subsequent related project, Manifera's Amsterdam team applied reference class forecasting directly, presenting both a bottom-up estimate and a reference-class-adjusted range based on actual historical outcomes from comparable past integration-heavy projects. The adjusted range, while initially uncomfortable to see, proved close to the project's actual final cost, a meaningfully more accurate prediction than a bottom-up number alone would have provided.
 
-> *"The detailed task-by-task estimate the first time felt more trustworthy because it was more specific. It was also completely wrong, in a completely predictable direction, and knowing that in advance the second time changed how we budgeted from the start."*
-> - **Operations Director, Larnaca Digital Freight**
-
-Larnaca Digital Freight now specifically asks any vendor for a reference-class-adjusted estimate alongside a bottom-up one, treating a vendor's willingness and ability to provide real historical outcome data as a meaningful evaluation criterion in its own right, separate entirely from how detailed or professionally formatted the accompanying task breakdown happens to look.
+The company now specifically asks any vendor for a reference-class-adjusted estimate alongside a bottom-up one, treating a vendor's willingness and ability to provide real historical outcome data as a meaningful evaluation criterion in its own right, separate entirely from how detailed or professionally formatted the accompanying task breakdown happens to look.
 
 ## Bottom-Up vs. Reference Class Forecasting
 

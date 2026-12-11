@@ -45,16 +45,15 @@ Fourth - and this is where most POCs actually die quietly - an ROI measurement f
 
 This pairs Dutch financial governance with Vietnamese engineering throughput, so every euro spent on an AI initiative has a defined path to a return or a defined point where it stops. See how we structure infrastructure and productionization work on our [cloud migration page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Property Valuation POC That Finally Got a Ship Date
 
-Emerald Space Analytics Ltd, a proptech company based in Dublin, Ireland, had an AI-powered property valuation proof of concept running for ten months with no production date, no defined unit cost, and increasingly skeptical investors asking pointed questions about the R&D line item on every board deck.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A proptech company based in Dublin, Ireland had an AI-powered property valuation proof of concept running for ten months with no production date, no defined unit cost, and increasingly skeptical investors asking pointed questions about the R&D line item on every board deck.
 
 Manifera's Autonomous Pod ran a two-week assessment establishing accuracy thresholds, modeled the true per-valuation compute cost at projected volume, and built a staged rollout plan with defined success gates. The system reached a limited production pilot within seven weeks, hit its accuracy and cost targets, and rolled out fully twelve weeks after Manifera's engagement began - with a clear, board-ready ROI figure for the first time in the project's history.
-
-> *"We finally had a number instead of a hope. Once we knew the actual cost per valuation and had gates instead of vibes, the board stopped asking when and started asking how fast we could scale it."*
-> - **CFO, Emerald Space Analytics Ltd, Ireland**
 
 ## POC Purgatory vs. Manifera Production Path
 

@@ -45,16 +45,15 @@ The fourth checkable element is defect-escape rate - the percentage of bugs that
 
 This is Dutch Management × Vietnamese Mastery: European rigor in verifying quality claims, paired with execution capacity that produces the evidence to back them. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuinely verifiable QA prevents the production incident a vague claim didn't actually protect against.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Fintech's Unverified Coverage Claim
 
-Belgische Betaaltechnologie NV, a Brussels-based fintech, had an internal team that consistently reported "comprehensive test coverage" in status updates, and when a currency-conversion edge case caused a production incident affecting several hundred transactions, the post-incident review discovered the actual test coverage on the currency-conversion module was under 15%, buried behind a healthy-looking aggregate coverage number dominated by simple, low-risk code.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Brussels-based fintech had an internal team that consistently reported "comprehensive test coverage" in status updates, and when a currency-conversion edge case caused a production incident affecting several hundred transactions, the post-incident review discovered the actual test coverage on the currency-conversion module was under 15%, buried behind a healthy-looking aggregate coverage number dominated by simple, low-risk code.
 
 Manifera rebuilt test coverage specifically targeting the highest-risk financial logic, established structurally independent QA review, and began tracking defect-escape rate explicitly as a standing metric reported to leadership. The following twelve months produced zero comparable incidents, with the tracked defect-escape rate giving leadership an actual number to trust instead of a reassuring sentence.
-
-> *"We'd been told 'comprehensive coverage' for two years and it turned out to mean almost nothing about the fifteen percent of the codebase that actually mattered. Now we know the real number, for the parts that matter, and it's the number that actually protects us."*
-> - **VP of Engineering, Belgische Betaaldiensten NV, Belgium**
 
 ## Vague QA Claims vs. Manifera's Verifiable QA Practice
 

@@ -43,16 +43,15 @@ The third test is asking directly about a technology choice they'd make differen
 
 This is Dutch Management × Vietnamese Mastery - full-stack hiring that tests for real depth, not resume breadth. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Italian Agri-Tech Firm's Shallow-Breadth Hire
 
-Agritecnica Lombarda S.r.l., an agri-technology company based near Milan, Italy, had hired a full-stack developer whose resume listed an impressive range of frameworks, but whose actual production output showed recurring, minor quality issues spread across the entire codebase - nothing catastrophic in any one place, just a persistent lack of depth everywhere.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An agri-technology company based near Milan, Italy had hired a full-stack developer whose resume listed an impressive range of frameworks, but whose actual production output showed recurring, minor quality issues spread across the entire codebase - nothing catastrophic in any one place, just a persistent lack of depth everywhere.
 
 Manifera introduced a depth-probing interview process for the client's subsequent hires, including a realistic full-feature exercise and a specific past-project trade-off discussion. The next developer hired demonstrated genuine depth in backend data modeling specifically, and while less broad on paper, produced measurably fewer defects across six months of production work.
-
-> *"The old resume looked more impressive. The new hire's resume looked narrower and their actual code was just better everywhere, because they knew at least one part of the stack really well instead of every part shallowly."*
-> - **CTO, Agritecnica Lombarda S.r.l., Italy**
 
 ## Breadth-Only Hiring vs. Manifera's Depth-Probing Standard
 

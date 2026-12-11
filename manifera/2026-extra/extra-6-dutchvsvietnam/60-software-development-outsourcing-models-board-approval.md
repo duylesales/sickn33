@@ -49,16 +49,15 @@ A CFO who walks in with these five answers prepared isn't just increasing approv
 
 This is Dutch Management × Vietnamese Mastery: a board-ready governance structure wrapped around execution that makes the approval case straightforward rather than adversarial. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Prague SaaS Company's Rebuilt Proposal
 
-Vltava Software a.s., a Prague-based B2B SaaS company, had a first board proposal for an offshore dedicated pod deferred because the CFO couldn't answer why a pod was chosen over cheaper staff augmentation, and had no comparative local-hiring cost data prepared. The board asked for a revised proposal with clearer structural justification before releasing budget.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Prague-based B2B SaaS company had a first board proposal for an offshore dedicated pod deferred because the CFO couldn't answer why a pod was chosen over cheaper staff augmentation, and had no comparative local-hiring cost data prepared. The board asked for a revised proposal with clearer structural justification before releasing budget.
 
 The revised proposal, built with Manifera's Amsterdam team, named the specific coordination risk staff augmentation would have carried for the company's ongoing platform-modernization work, included a six-week pilot phase with defined velocity targets, and presented fully-loaded local-hiring cost comparisons alongside the pod pricing. The board approved the revised proposal without a second deferral.
-
-> *"The first version asked the board to trust a preference. The second version gave them a structure to evaluate."*
-> - **CFO, Vltava Software a.s., Prague**
 
 ## Unstructured Outsourcing Pitch vs. Manifera-Backed Proposal
 

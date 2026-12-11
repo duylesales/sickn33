@@ -43,16 +43,15 @@ The break-even point varies by company size, but the pattern is consistent: once
 
 This is Dutch Management × Vietnamese Mastery - a European-grade business case paired with execution velocity that makes the custom build financially viable years earlier than a CFO would expect. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure this kind of consolidation engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Firm's Fourteen-Tool Problem
 
-Van Dalen Fulfillment, a Rotterdam-based third-party logistics provider, had accumulated fourteen SaaS subscriptions over six years of organic growth - a warehouse management tool, a separate billing platform, three regional carrier-integration tools, and a pile of point solutions bought to solve one-off problems that never got decommissioned. Their CFO discovered during a budget review that the company was paying for two different analytics platforms doing nearly the same job, because nobody had cross-checked the renewal list against actual usage in three years.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based third-party logistics provider had accumulated fourteen SaaS subscriptions over six years of organic growth - a warehouse management tool, a separate billing platform, three regional carrier-integration tools, and a pile of point solutions bought to solve one-off problems that never got decommissioned. Their CFO discovered during a budget review that the company was paying for two different analytics platforms doing nearly the same job, because nobody had cross-checked the renewal list against actual usage in three years.
 
 Manifera ran a TCO analysis comparing the full SaaS stack against a single custom-built operations platform, and the payback period came out under fourteen months once integration-maintenance labor was properly counted. The Amsterdam team structured the business case and IP terms; the Vietnam pod delivered the consolidated platform in five months, replacing eleven of the fourteen subscriptions outright and folding the remaining three into a unified data layer.
-
-> *"We'd been arguing about which SaaS tool to cut for two years. The actual answer was that we needed to stop subscribing altogether."*
-> - **CFO, Van Dalen Fulfillment**
 
 ## Legacy SaaS Stack vs. Manifera Custom Build
 

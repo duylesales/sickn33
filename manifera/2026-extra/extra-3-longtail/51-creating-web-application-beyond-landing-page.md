@@ -51,16 +51,15 @@ Authentication, authorization, and data consistency are essential complexity, in
 
 This is Dutch Management × Vietnamese Mastery applied to project categorization itself: honest scoping clarity paired with execution that meets the real engineering bar a web application requires. This distinction is raised explicitly during the very first scoping conversation, before a proposal is drafted, so a founder never receives a quote that quietly conflates the two categories and only discovers the mismatch once development has already started. Explore [web app development](https://www.manifera.com/services/web-app-develop/) at Manifera.
 
-## Case Study: A Verona Founder's Scope Correction
+## Illustrative Scenario: A Verona Founder's Scope Correction
 
-A founder at Verona-based startup Adigefarma had originally requested "a website with a login for our pharmacy partners to check inventory," budgeted specifically based on a marketing-site-level quote from a previous freelancer who had significantly and consequentially underestimated the actual real scope of the work involved.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Verona-based startup had originally requested "a website with a login for our pharmacy partners to check inventory," budgeted specifically based on a marketing-site-level quote from a previous freelancer who had significantly and consequentially underestimated the actual real scope of the work involved.
 
 Manifera's Amsterdam team clarified during discovery that the request was, in reality, a multi-tenant web application requiring proper authentication, role-based access control for different pharmacy partners, and real-time inventory data synchronization - a meaningfully different and larger scope than the original quote assumed. The founder adjusted the budget and timeline accordingly, and the Vietnam pod delivered a properly architected application rather than a fragile approximation.
 
-> *"I'd said 'just add a login' the same way I'd say 'just add a page.' Someone needed to tell me those two sentences meant completely different projects."*
-> - **Founder, Adigefarma**
-
-Adigefarma's pharmacy partner portal has since added two additional partner roles beyond the original scope, each accommodated within the existing role-based access architecture rather than requiring the kind of structural rework a static-site foundation would have demanded.
+The company's pharmacy partner portal has since added two additional partner roles beyond the original scope, each accommodated within the existing role-based access architecture rather than requiring the kind of structural rework a static-site foundation would have demanded.
 
 ## Why the Right Foundation Absorbs Complexity Instead of Compounding It
 

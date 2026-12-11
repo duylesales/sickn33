@@ -45,16 +45,15 @@ Finally, exit-interview knowledge capture, while better than nothing, is structu
 
 This is Dutch Management × Vietnamese Mastery: governance that treats tribal knowledge as a tracked risk, executed by a team structured so no single person's departure creates a continuity crisis. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build knowledge continuity into delivery from the start.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Leiden Biotech Platform's Silent Risk
 
-Genoveld Diagnostics, a Leiden-based biotech data platform, lost its most senior data-pipeline engineer with standard notice after five years, taking with him the only complete mental model of a compliance-critical sample-tracking pipeline that had no design documentation and had never had a second contributor. The VP of Engineering spent the three-week notice period trying to extract as much as possible, but a regulatory audit six weeks after the departure surfaced two undocumented edge cases in the pipeline that took the remaining team nearly a month to fully understand and validate.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Leiden-based biotech data platform lost its most senior data-pipeline engineer with standard notice after five years, taking with him the only complete mental model of a compliance-critical sample-tracking pipeline that had no design documentation and had never had a second contributor. The VP of Engineering spent the three-week notice period trying to extract as much as possible, but a regulatory audit six weeks after the departure surfaced two undocumented edge cases in the pipeline that took the remaining team nearly a month to fully understand and validate.
 
 Manifera was engaged to both stabilize the orphaned pipeline and build a knowledge-continuity process across Genoveld's broader platform. The Amsterdam team ran a knowledge-risk audit across all critical systems, ranking them by criticality and concentration, and found two more compliance-relevant systems in a similar single-owner state. The Vietnam pod rebuilt understanding of the sample-tracking pipeline through direct system work rather than passive document review, and instituted ADR discipline and rotation across the highest-risk systems going forward.
-
-> *"We found the other two ticking clocks before they went off instead of after. That audit alone was worth the engagement."*
-> - **VP of Engineering, Genoveld Diagnostics**
 
 ## Legacy Agency vs. Manifera Pod
 

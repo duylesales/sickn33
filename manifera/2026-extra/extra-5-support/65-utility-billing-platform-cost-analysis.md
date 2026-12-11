@@ -62,16 +62,15 @@ A utility weighing whether to budget for this kind of pre-deployment simulated l
 
 This is Dutch Management × Vietnamese Mastery applied to utility billing platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and multi-jurisdiction compliance requirements before a project begins, paired with execution capable of building genuinely production-ready billing infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for utility billing platform operators.
 
-## Case Study: A Plovdiv Provider's Corrected Billing Budget
+## Illustrative Scenario: A Plovdiv Provider's Corrected Billing Budget
 
-Komunalni Uslugi Plovdiv, a Plovdiv-based regional utility provider, had received an initial billing platform quote from a previous vendor validated against internal team testing with a handful of test meters and a single jurisdiction's tariff structure, without a corresponding cost model for the provider's actual projected meter fleet volume or its ambition for expansion into two additional regulatory territories.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Plovdiv-based regional utility provider had received an initial billing platform quote from a previous vendor validated against internal team testing with a handful of test meters and a single jurisdiction's tariff structure, without a corresponding cost model for the provider's actual projected meter fleet volume or its ambition for expansion into two additional regulatory territories.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling meter-data ingestion behavior, multi-jurisdiction tariff requirements, and payment-plan handling against the provider's realistic deployment projections, revealing that ingestion reconciliation and multi-jurisdiction tariff engineering alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a dozen meters looked completely fine. It wasn't until we modeled what actually happens at our real projected fleet scale, across the territories we actually wanted to serve, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a deployment date."*
-> - **CTO, Komunalni Uslugi Plovdiv**
-
-Komunalni Uslugi Plovdiv proceeded with a realistically scoped billing platform build meeting its actual scale and multi-jurisdiction requirements, avoiding a deployment-day billing accuracy and regulatory crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped billing platform build meeting its actual scale and multi-jurisdiction requirements, avoiding a deployment-day billing accuracy and regulatory crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

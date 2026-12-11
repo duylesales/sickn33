@@ -53,16 +53,15 @@ The third is a staged onboarding model for new engineers joining the pod - a def
 
 This is a bridge between European architectural governance and Vietnam's execution capacity at scale - an app dev team built to grow without letting Conway's Law write your codebase for you. See how Manifera structures scaling pods on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Irish Public-Sector Platform's Onboarding Fix
 
-Civara Public Digital Services Ltd, a public-sector digital-services provider based in Dublin, Ireland, had grown its citizen-portal app team from three to nine engineers over four months by adding contractors as budget allowed, with no explicit module ownership plan. New hires were assigned tickets across the codebase without a structured ramp, and within two quarters the team was spending more time in cross-team Slack threads resolving integration conflicts than shipping new features.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A public-sector digital-services provider based in Dublin, Ireland had grown its citizen-portal app team from three to nine engineers over four months by adding contractors as budget allowed, with no explicit module ownership plan. New hires were assigned tickets across the codebase without a structured ramp, and within two quarters the team was spending more time in cross-team Slack threads resolving integration conflicts than shipping new features.
 
 Manifera restructured the pod around the platform's actual bounded contexts - citizen identity, service requests, and case management - with explicit ownership per sub-team and versioned API contracts between them. New engineers were onboarded into a single bounded context first. Within one quarter, integration-related rework dropped enough that the team shipped its next major feature two sprints ahead of the original estimate.
-
-> *"We kept hiring to hit a headcount number. What we actually needed was a map of who owned what. Once we had that, the same headcount suddenly felt like enough."*
-> - **CTO, Civara Public Digital Services Ltd, Ireland**
 
 ## Bolt-On Contractors vs. Manifera's Architecture-First Pod
 

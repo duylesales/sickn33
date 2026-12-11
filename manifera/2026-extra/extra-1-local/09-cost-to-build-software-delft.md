@@ -43,16 +43,15 @@ The fourth driver, and the one purely geographic in nature, is legitimate rate a
 
 This reflects European project governance paired with Southeast Asian engineering talent - the arbitrage lever a Delft CFO can pull without touching scope discipline or team quality. See how engagements are priced and structured on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The French Deep-Tech Startup That Doubled Its Runway by Rebuilding the Cost Model, Not the Product
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A deep-tech startup based in Toulouse, France had received a quote from a local development agency to build a sensor-data analytics platform: €95,000 for a fully-featured version one, quoted at a single blended day rate with no team composition breakdown. Six weeks into the engagement, the company's Finance Director discovered the "senior" team consisted mostly of junior developers, the timeline had already slipped, and a change order had added €18,000 for features that should have been scoped as phase two from the start.
 
 Manifera restarted the engagement with an explicit MVP scope covering only the core sensor-ingestion and analytics workflow, a transparent senior-to-mid team ratio, and a fixed phase-one price of €52,000 delivered on a mainstream Python and React stack. Phase two features were scoped and priced separately, giving the company control over when to spend that budget. The rebuild extended the company's cash runway by nearly five months compared to the original agency's trajectory.
-
-> *"We weren't comparing apples to apples until Manifera showed us what was actually driving the number. Once we saw team composition and scope discipline laid out clearly, the original quote looked like what it was - underscoped and overpriced."*
-> - **Finance Director, Deep-Tech Startup, France**
 
 ## Local Dutch Agency Day Rate vs. Manifera Pod
 

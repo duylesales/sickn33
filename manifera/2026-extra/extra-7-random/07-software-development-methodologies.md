@@ -45,16 +45,15 @@ The diagnostic question a VP of Engineering should ask before choosing, or befor
 
 This is Dutch Management × Vietnamese Mastery: European judgment on which methodology genuinely fits, paired with execution capacity that runs the chosen approach with real discipline, not just its vocabulary. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how a genuinely matched methodology stops wasting capacity on process that isn't earning its keep.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Healthtech's Ceremony Without Substance
 
-Salute Digitale Milano S.r.l., a Milan-based healthtech company, ran textbook agile ceremonies - sprints, standups, retros - on a project with a regulated, largely fixed specification that had been approved months earlier, meaning the roadmap never actually changed sprint to sprint despite the team re-planning as if it might.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Milan-based healthtech company ran textbook agile ceremonies - sprints, standups, retros - on a project with a regulated, largely fixed specification that had been approved months earlier, meaning the roadmap never actually changed sprint to sprint despite the team re-planning as if it might.
 
 Manifera assessed the project's actual uncertainty profile, found it matched a phased approach far better than iterative agile, and restructured the team's practice around upfront specification rigor with iteration reserved for the genuinely uncertain UI-layer work. Process overhead dropped by roughly 18%, redirected into actual delivery capacity, without sacrificing the discipline the regulated core still required.
-
-> *"We were doing sprint planning for a plan that hadn't actually changed in four months. Admitting that let us stop pretending to be agile about the part that was never going to be, and put that saved time into the part that genuinely needed it."*
-> - **VP of Engineering, Salute Digitale Milano S.r.l., Italy**
 
 ## Mismatched Methodology Label vs. Manifera's Diagnosed Fit
 

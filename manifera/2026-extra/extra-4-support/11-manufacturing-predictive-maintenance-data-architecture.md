@@ -56,16 +56,15 @@ This reframing also changes how the investment should be pitched internally to a
 
 This is Dutch Management × Vietnamese Mastery applied to predictive maintenance projects themselves: governance that sequences the project correctly despite pressure to show a model quickly, paired with execution capable of building the unglamorous but foundational data pipeline work well. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for manufacturing and Industry 4.0 platforms.
 
-## Case Study: A Brno Manufacturer's Restarted Predictive Maintenance Project
+## Illustrative Scenario: A Brno Manufacturer's Restarted Predictive Maintenance Project
 
-Moravia Precision Components, a Brno-based manufacturer, had spent eight months on a predictive maintenance project with a previous vendor that jumped directly into model development, producing a model that, once deployed, performed barely better than the company's existing fixed maintenance schedule - a result that left the operations team skeptical the entire predictive maintenance concept was overhyped.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Brno-based manufacturer had spent eight months on a predictive maintenance project with a previous vendor that jumped directly into model development, producing a model that, once deployed, performed barely better than the company's existing fixed maintenance schedule - a result that left the operations team skeptical the entire predictive maintenance concept was overhyped.
 
 Manifera's Amsterdam team, engaged to diagnose the underperformance, found the root cause wasn't model quality - it was that sensor data and maintenance work orders had never been reliably joined by equipment and accurate failure timestamp, meaning the model had effectively been trained on noise. The team paused model development entirely, spent six weeks building the unified equipment identifier and event reconciliation layer, validated it against operations team-confirmed historical failures, and only then resumed model development. The retrained model, using the same underlying machine learning approach as before, produced meaningfully more accurate failure predictions than the original attempt.
 
-> *"We'd been told the model wasn't good enough and needed a better data scientist. It turned out the data scientist had never had a fair chance - the data itself had never actually been trustworthy enough to learn from."*
-> - **VP of Operations, Moravia Precision Components**
-
-Moravia Precision Components now treats data architecture validation as a mandatory, budgeted first phase for any predictive analytics project, with model development explicitly gated on that validation passing first.
+The company now treats data architecture validation as a mandatory, budgeted first phase for any predictive analytics project, with model development explicitly gated on that validation passing first.
 
 ## Model-First vs. Data-First Predictive Maintenance Projects
 

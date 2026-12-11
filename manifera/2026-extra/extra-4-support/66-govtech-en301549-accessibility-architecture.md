@@ -38,7 +38,7 @@ EN 301 549's actual requirements, extending beyond WCAG's baseline web content g
 
 ## Why Automated Scanning Tools Create a False Sense of Security Specifically
 
-A specific reason the gap Administration Numérique Namur encountered below recurs across public sector platforms: automated accessibility scanning tools have genuinely improved and are widely, reasonably adopted as a standard part of compliance verification, but their actual coverage is structurally limited to what can be verified through static markup and code analysis - the presence of alt text, contrast ratios, semantic HTML structure. These tools genuinely can't evaluate whether a dynamic interaction actually behaves sensibly for a real assistive technology user, whether a focus state actually moves logically through a complex form, or whether a screen reader announcement actually conveys coherent, useful information about what just changed on screen. A team that treats a clean automated scan result as equivalent to genuine compliance is trusting a tool for something it was never actually designed to fully verify, a mismatch between what the tool checks and what the underlying legal and usability standard actually requires.
+A specific reason the gap the company encountered below recurs across public sector platforms: automated accessibility scanning tools have genuinely improved and are widely, reasonably adopted as a standard part of compliance verification, but their actual coverage is structurally limited to what can be verified through static markup and code analysis - the presence of alt text, contrast ratios, semantic HTML structure. These tools genuinely can't evaluate whether a dynamic interaction actually behaves sensibly for a real assistive technology user, whether a focus state actually moves logically through a complex form, or whether a screen reader announcement actually conveys coherent, useful information about what just changed on screen. A team that treats a clean automated scan result as equivalent to genuine compliance is trusting a tool for something it was never actually designed to fully verify, a mismatch between what the tool checks and what the underlying legal and usability standard actually requires.
 
 This is precisely why a genuinely rigorous public sector platform development process treats automated scanning as one useful, but partial, verification layer among several, not as the definitive compliance signal - real assistive technology testing, ideally involving actual users of screen readers and other assistive technology rather than only internal team members using these tools unfamiliarly, remains necessary specifically because it's the only method that actually validates the dimension of accessibility automated tools structurally can't check.
 
@@ -53,16 +53,15 @@ It's worth naming directly that the gap between passing an automated scan and ge
 
 This is Dutch Management × Vietnamese Mastery applied to public sector platform development itself: governance that scopes accessibility as a foundational architecture requirement rather than a cosmetic checklist, paired with execution capable of building genuinely operable, assistive-technology-compatible infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for public sector and government technology platforms.
 
-## Case Study: A Namur Public Agency's Accessibility Correction
+## Illustrative Scenario: A Namur Public Agency's Accessibility Correction
 
-Administration Numérique Namur, a Namur-based public agency, had launched a citizen services platform with accessibility addressed as a late-stage adjustment - color contrast fixes and alt text additions applied to an already-built interface - that passed an initial automated accessibility scan but received real usability complaints from screen reader users unable to navigate several core citizen service workflows effectively, despite the platform technically passing its automated compliance checks.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Namur-based public agency had launched a citizen services platform with accessibility addressed as a late-stage adjustment - color contrast fixes and alt text additions applied to an already-built interface - that passed an initial automated accessibility scan but received real usability complaints from screen reader users unable to navigate several core citizen service workflows effectively, despite the platform technically passing its automated compliance checks.
 
 Manifera's Amsterdam team rebuilt the platform's core interactive component architecture around genuine accessibility handling, with proper focus management and state change communication built into the component library itself, and established ongoing testing with real assistive technology throughout subsequent development rather than relying on automated scanning alone.
 
-> *"We'd passed our automated accessibility scan and genuinely thought we were compliant. It took real screen reader users actually trying to complete our core workflows to show us that passing a scan and being genuinely usable were two very different things, and the gap was in decisions baked deep into our component architecture, not just surface markup."*
-> - **CTO, Administration Numérique Namur**
-
-Administration Numérique Namur's rebuilt platform received substantially improved feedback from assistive technology users in subsequent testing, and the agency now requires real assistive technology testing as a standard development milestone for any new feature, not a final compliance check conducted after development is otherwise complete.
+The company's rebuilt platform received substantially improved feedback from assistive technology users in subsequent testing, and the agency now requires real assistive technology testing as a standard development milestone for any new feature, not a final compliance check conducted after development is otherwise complete.
 
 ## Cosmetic Accessibility Adjustments vs. Architecturally Native Accessibility
 

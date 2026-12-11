@@ -41,7 +41,7 @@ A route optimization platform demo typically uses carefully selected, pre-verifi
 
 ## Why This Gap Is Genuinely Easy to Miss From an Engineering Team's Own Perspective
 
-A specific reason this data quality gap tends to go undiagnosed for longer than it should, as it did at Livrare Rapidă Craiova below: a delivery operations team experiencing real routing failures naturally focuses its diagnostic attention on the most visible, most directly controllable variable - the routing algorithm itself - since improving algorithm parameters and logic feels like a concrete, actionable response to a real operational problem, while the underlying address data quality issue is less visible, harder to directly observe, and requires a genuinely different diagnostic approach (tracing specific failed deliveries back to their root cause in the underlying data, rather than adjusting algorithm tuning parameters) that an operations team focused on algorithm performance metrics doesn't naturally arrive at without deliberately investigating specific failure cases individually.
+A specific reason this data quality gap tends to go undiagnosed for longer than it should, as it did at the company below: a delivery operations team experiencing real routing failures naturally focuses its diagnostic attention on the most visible, most directly controllable variable - the routing algorithm itself - since improving algorithm parameters and logic feels like a concrete, actionable response to a real operational problem, while the underlying address data quality issue is less visible, harder to directly observe, and requires a genuinely different diagnostic approach (tracing specific failed deliveries back to their root cause in the underlying data, rather than adjusting algorithm tuning parameters) that an operations team focused on algorithm performance metrics doesn't naturally arrive at without deliberately investigating specific failure cases individually.
 
 This is a specific instance of a broader diagnostic pattern worth naming directly: when a system's output quality depends on both an algorithm and the data that algorithm operates on, a team experiencing poor output quality naturally gravitates toward investigating and adjusting the more visible, more directly controllable algorithm component first, even when the actual root cause lies in the less visible, harder-to-diagnose data quality layer underneath. A team genuinely committed to diagnosing routing quality problems correctly benefits from deliberately investigating specific individual failure cases end-to-end - tracing a specific failed delivery back to its actual root cause - rather than assuming algorithm tuning is automatically the correct diagnostic starting point simply because it's the more visible, more familiar lever to adjust.
 
@@ -56,16 +56,15 @@ A related, practical point worth naming directly: the return on investment from 
 
 This is Dutch Management × Vietnamese Mastery applied to last-mile delivery platform development itself: governance that scopes routing architecture around genuine underlying data quality requirements, paired with execution capable of building verified, continuously improving address data infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for last-mile delivery and logistics technology.
 
-## Case Study: A Craiova Delivery Company's Data Foundation Correction
+## Illustrative Scenario: A Craiova Delivery Company's Data Foundation Correction
 
-Livrare Rapidă Craiova, a Craiova-based last-mile delivery company, had deployed a sophisticated route optimization platform against its existing customer address database, accumulated over years without systematic verification, discovering that a meaningful share of failed delivery attempts and driver complaints traced back not to routing algorithm quality but to genuinely inaccurate or ambiguous underlying address data the algorithm had no way to detect or correct.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Craiova-based last-mile delivery company had deployed a sophisticated route optimization platform against its existing customer address database, accumulated over years without systematic verification, discovering that a meaningful share of failed delivery attempts and driver complaints traced back not to routing algorithm quality but to genuinely inaccurate or ambiguous underlying address data the algorithm had no way to detect or correct.
 
 Manifera's Amsterdam team built address verification and geocoding validation directly into the customer address entry flow, added structured entrance and delivery point detail capability for complex locations, and built a feedback loop letting drivers flag and correct address discrepancies directly from the field, feeding these corrections back into the platform's address data foundation.
 
-> *"We'd assumed our routing problems were an algorithm tuning issue and kept trying to improve the optimization logic itself. It turned out a meaningful share of our actual problem was garbage address data going into an algorithm that had no way to know it was garbage, and no amount of algorithm tuning was ever going to fix that."*
-> - **IT Manager, Livrare Rapidă Craiova**
-
-Livrare Rapidă Craiova's failed delivery rate dropped substantially following the address data quality initiative, a considerably larger improvement than any prior algorithm tuning effort had produced, and the company now treats address data quality as an ongoing operational metric tracked alongside routing algorithm performance, not a one-time data cleanup project.
+The company's failed delivery rate dropped substantially following the address data quality initiative, a considerably larger improvement than any prior algorithm tuning effort had produced, and the company now treats address data quality as an ongoing operational metric tracked alongside routing algorithm performance, not a one-time data cleanup project.
 
 ## Unverified Address Data vs. Genuinely Structured, Verified Address Architecture
 

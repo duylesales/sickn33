@@ -43,16 +43,15 @@ The mandate for a CFO leading any acquisition involving meaningful software asse
 
 This is Dutch Management × Vietnamese Mastery applied to acquisition risk - governance-grade audit findings delivered fast enough to inform live deal negotiations. Learn more about the underlying engineering model on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Leuven Software Buyer's Pre-Signature Save
 
-Vandermeulen Capital, a Leuven-based private equity firm, was three weeks from signing a term sheet to acquire a promising vertical SaaS company when they engaged Manifera for an accelerated technical audit, having previously been burned by a prior acquisition where technical debt surfaced only after close.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Leuven-based private equity firm was three weeks from signing a term sheet to acquire a promising vertical SaaS company when they engaged Manifera for an accelerated technical audit, having previously been burned by a prior acquisition where technical debt surfaced only after close.
 
 The Amsterdam-led audit, executed jointly with a Vietnam-based engineering pod over twelve days, found the target's core matching engine could not scale beyond roughly triple current transaction volume without a significant rearchitecture, and identified an IP assignment gap tracing to an earlier outsourcing relationship with no individual-level contributor agreements. Vandermeulen used both findings to renegotiate the purchase price down 14% and structure a specific escrow holdback tied to IP remediation, protections that would not have existed without the pre-signature audit.
-
-> *"We were about to price this deal as if the technology was a clean asset. The audit told us it was a clean asset with two very specific, very expensive asterisks, and we negotiated accordingly instead of finding out the hard way after close."*
-> - **Managing Partner, Vandermeulen Capital**
 
 ## Legacy Agency vs. Manifera Pod
 

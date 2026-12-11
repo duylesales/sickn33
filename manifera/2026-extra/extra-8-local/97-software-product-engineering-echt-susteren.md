@@ -53,16 +53,15 @@ Echt-Susteren sits directly beside the Chemelot campus near Sittard-Geleen, one 
 
 This is a bridge between European business standards and APAC development velocity, built specifically to keep a growing product's domain model coherent long after the tenth, the fortieth, and the hundredth feature has shipped. See how this is structured on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Manufacturer's Three Different "Customers"
 
-Nordform Industri AB, a precision-parts manufacturer based in Västerås, Sweden, had spent two years building a custom order-and-production-tracking platform through a feature-factory vendor, one ticket at a time. By the time Manifera was brought in for an assessment, the platform had three different internal representations of "customer" - one in the order module, one in the invoicing module, one in the production-scheduling module - reconciled nightly by a fragile batch script nobody on the team fully trusted anymore.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A precision-parts manufacturer based in Västerås, Sweden had spent two years building a custom order-and-production-tracking platform through a feature-factory vendor, one ticket at a time. By the time Manifera was brought in for an assessment, the platform had three different internal representations of "customer" - one in the order module, one in the invoicing module, one in the production-scheduling module - reconciled nightly by a fragile batch script nobody on the team fully trusted anymore.
 
 Manifera's Amsterdam-based architects spent three weeks building a single documented domain model, then led a phased consolidation: the three "customer" representations were merged into one canonical entity behind an API contract, with the Ho Chi Minh City pod migrating each dependent module onto it one at a time, verified by new contract tests at every single step. The nightly reconciliation script was retired entirely six weeks later, because there was finally nothing left for it to reconcile.
-
-> *"We didn't realize how much of our engineering time was actually being spent reconciling our own data with itself until it just stopped being necessary. That's what 'product engineering' should have meant from the very start."*
-> - **CTO, Precision-Parts Manufacturer, Sweden**
 
 ## Generalist Agency vs. Manifera Product Engineering Pod
 

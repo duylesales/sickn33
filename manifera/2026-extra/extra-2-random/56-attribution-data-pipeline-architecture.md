@@ -43,16 +43,15 @@ The third mandate is a single source-of-truth data warehouse where marketing, sa
 
 This is Dutch Management × Vietnamese Mastery: European data-architecture rigor paired with execution velocity that can stand up a unified pipeline in a fraction of the time an in-house team stretched thin across other priorities would take. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how data-pipeline pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Manufacturing-Tech Company's Attribution Reset
 
-Baltika Systeme, a Hamburg-based B2B manufacturing-technology company, had switched attribution models twice in eighteen months, each time producing numbers the sales team openly distrusted because they contradicted CRM opportunity-source data. Investigation revealed the root cause was never the model - it was that web analytics, the CRM, and the ad platforms had never been identity-resolved into a single pipeline, so every "touchpoint" was really three or four fragmented, partially-overlapping records the attribution tool was doing its best to guess at.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based B2B manufacturing-technology company had switched attribution models twice in eighteen months, each time producing numbers the sales team openly distrusted because they contradicted CRM opportunity-source data. Investigation revealed the root cause was never the model - it was that web analytics, the CRM, and the ad platforms had never been identity-resolved into a single pipeline, so every "touchpoint" was really three or four fragmented, partially-overlapping records the attribution tool was doing its best to guess at.
 
 Manifera built a server-side tracking layer feeding a unified, identity-resolved data warehouse, integrating the ad platforms, CRM, and product analytics into one event stream before any attribution model was applied. Within one quarter, marketing and sales were finally looking at the same numbers for the first time, and the CMO reallocated 18% of paid spend away from a channel the old attribution had over-credited for two years.
-
-> *"We'd blamed the attribution model three times. It turned out we never had real data feeding it in the first place."*
-> - **CMO, Baltika Systeme**
 
 ## Legacy Agency vs. Manifera Pod
 

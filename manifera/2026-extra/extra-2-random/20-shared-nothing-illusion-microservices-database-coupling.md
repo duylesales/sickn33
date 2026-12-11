@@ -45,16 +45,15 @@ The third mandate is schema evolution governance: even within a service's own da
 
 This is Dutch Management × Vietnamese Mastery: European architectural rigor that refuses to ship a microservice label on a monolithic data layer, paired with execution discipline that can untangle years of accumulated database coupling at velocity. Learn more about [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) and how data sovereignty is built into every decomposition engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Platform's Phantom Independence
 
-VanDerBerg Logistics, a Rotterdam-based freight management platform, had migrated their monolithic PHP application to eight Node.js microservices over the course of a year. The architecture diagram looked clean. The deployment pipelines were independent. But all eight services still shared a single MySQL database with 140 tables, and a routine column rename in the shipment-tracking service triggered a cascade of null-pointer exceptions across four other services that had been reading the same column through direct table access.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based freight management platform had migrated their monolithic PHP application to eight Node.js microservices over the course of a year. The architecture diagram looked clean. The deployment pipelines were independent. But all eight services still shared a single MySQL database with 140 tables, and a routine column rename in the shipment-tracking service triggered a cascade of null-pointer exceptions across four other services that had been reading the same column through direct table access.
 
 Manifera was brought in to audit the actual data dependencies and execute a data-sovereignty migration. The team mapped 47 cross-service table dependencies, designed bounded contexts for each service's data domain, implemented an event bus for inter-service data synchronization, and migrated each service to its own database instance over sixteen weeks. Deployment failures caused by cross-service schema changes dropped to zero, and average deployment frequency per service increased from once every two weeks to multiple times per day.
-
-> *"We thought we had microservices. What we actually had was a monolith with a network in the middle. The data migration was the real decomposition - everything before it was cosmetic."*
-> - **CTO, VanDerBerg Logistics**
 
 ## Monolith vs. Shared-DB Microservices vs. True Microservices
 

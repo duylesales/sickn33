@@ -41,7 +41,7 @@ A content platform that incorrectly represents or enforces licensing restriction
 
 A specific pattern worth naming directly: this architectural gap tends to be invisible during a platform's earliest licensing relationships, precisely because early agreements are often genuinely simpler - a single territory, a straightforward date range, one distribution channel - conditions under which even a simplified rights data model represents the actual agreement terms adequately. The gap grows quietly and specifically as a platform's licensing relationships mature and its content suppliers become more sophisticated, since experienced rights holders and their legal counsel typically negotiate increasingly granular, multi-dimensional terms as a business relationship develops, reflecting genuine business considerations on their side, like protecting a separate deal already in place in a specific territory, or wanting to test different windowing strategies across different channels.
 
-This means the rights data model gap that Platforma Media Vest encountered isn't really a sign of poor initial system design given the information available at the time - a simplified model was a genuinely reasonable choice for the platform's earliest, genuinely simple agreements. It's a sign that the system wasn't revisited and upgraded as the underlying licensing relationships it needed to represent grew more sophisticated over time, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that its current agreements have outgrown what the underlying data model can actually represent, until a specific enforcement failure makes the gap unmistakably visible.
+This means the rights data model gap that the company encountered isn't really a sign of poor initial system design given the information available at the time - a simplified model was a genuinely reasonable choice for the platform's earliest, genuinely simple agreements. It's a sign that the system wasn't revisited and upgraded as the underlying licensing relationships it needed to represent grew more sophisticated over time, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that its current agreements have outgrown what the underlying data model can actually represent, until a specific enforcement failure makes the gap unmistakably visible.
 
 ## Why Rights Holders Increasingly Expect to See This Capability Directly
 
@@ -54,16 +54,15 @@ A related, practical development worth naming: as sophisticated rights holders h
 
 This is Dutch Management × Vietnamese Mastery applied to content rights management development itself: governance that scopes rights architecture around real licensing complexity and legal risk, paired with execution capable of building genuinely structured, auditable enforcement systems. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for media and content licensing platforms.
 
-## Case Study: A Timișoara Platform's Rights System Correction
+## Illustrative Scenario: A Timișoara Platform's Rights System Correction
 
-Platforma Media Vest, a Timișoara-based content licensing and distribution platform, had built an initial rights management system representing licensing as a single territory and date range per piece of content, sufficient for its early, relatively simple licensing agreements. As the platform's content library grew to include agreements with more sophisticated, multi-window and multi-channel licensing terms, the existing system's simplified data model couldn't represent these agreements accurately, leading to a specific incident where content was displayed in a territory outside its actual current licensing window due to the system's inability to represent that the content's territorial rights had changed mid-agreement.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Timișoara-based content licensing and distribution platform had built an initial rights management system representing licensing as a single territory and date range per piece of content, sufficient for its early, relatively simple licensing agreements. As the platform's content library grew to include agreements with more sophisticated, multi-window and multi-channel licensing terms, the existing system's simplified data model couldn't represent these agreements accurately, leading to a specific incident where content was displayed in a territory outside its actual current licensing window due to the system's inability to represent that the content's territorial rights had changed mid-agreement.
 
 Manifera's Amsterdam team rebuilt the platform's rights data model around genuinely multi-dimensional, combinable licensing terms, with enforcement logic checking territory, time window, and distribution channel at the point of content delivery, and an auditable log of exactly which licensing terms were active and enforced at any given time.
 
-> *"We found out our system couldn't represent what our own contracts actually said the hard way, with a rights holder flagging content live in a market it shouldn't have been. Rebuilding around what our licensing agreements actually looked like, rather than a simplified version of them, was not optional after that."*
-> - **IT Manager, Platforma Media Vest**
-
-Platforma Media Vest has had zero licensing enforcement incidents since the rebuild, and now uses its auditable rights enforcement record as a specific point of trust in negotiations with content rights holders evaluating whether to license additional content to the platform.
+The company has had zero licensing enforcement incidents since the rebuild, and now uses its auditable rights enforcement record as a specific point of trust in negotiations with content rights holders evaluating whether to license additional content to the platform.
 
 ## Simplified Rights Model vs. Multi-Dimensional Rights Architecture
 

@@ -43,16 +43,15 @@ The deeper principle: legacy risk isn't eliminated by rewriting code, it's elimi
 
 This is Dutch Management × Vietnamese Mastery: rigorous European risk assessment paired with a team disciplined enough to untangle production code without breaking it. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how audit-to-remediation engagements are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Retailer's Three-Agency Legacy
 
-Verhoeven & Co, an Antwerp-based home goods e-commerce company, had its platform built and rebuilt by three successive agencies over six years, each layering new features on top of the last without touching the underlying mess. By the time a new CTO arrived, checkout and inventory logic were so intertwined that a routine discount-code fix had twice taken down the entire checkout flow in production.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Antwerp-based home goods e-commerce company had its platform built and rebuilt by three successive agencies over six years, each layering new features on top of the last without touching the underlying mess. By the time a new CTO arrived, checkout and inventory logic were so intertwined that a routine discount-code fix had twice taken down the entire checkout flow in production.
 
 Manifera's Amsterdam team ran a two-week audit that identified four modules responsible for 70% of production incidents, then sequenced a twelve-week remediation plan. The Vietnam pod extracted checkout, inventory, and pricing into isolated services with characterization tests locking in correct behavior before any refactor began. Feature delivery time on the touched modules dropped from an average of three weeks to four days, and production incidents in those areas fell to zero in the following quarter.
-
-> *"We stopped being afraid of our own codebase. That sounds small until you've lived the alternative for six years."*
-> - **CTO, Verhoeven & Co**
 
 ## Legacy Agency vs. Manifera Pod
 

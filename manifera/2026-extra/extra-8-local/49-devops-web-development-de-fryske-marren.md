@@ -73,16 +73,15 @@ De Fryske Marren sits at the heart of Friesland's lake district, one of the regi
 
 This structure ensures the highest-stakes release decisions stay under Dutch-based accountability while the execution work that makes peak-season releases safe happens through a dedicated, cost-efficient offshore pod. Learn more on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Coastal-Tourism Platform's Peak-Season Release Rebuild
 
-Nordseewind Reiseplattform GmbH, a coastal vacation-rental and activity-booking platform based in Schleswig-Holstein, had a policy of freezing all releases for the ten weeks of its peak summer season, a defensive measure adopted after a full-cutover release once broke the payment flow for six hours during the platform's single busiest weekend. The CTO knew the freeze was costing the company valuable improvement time but didn't trust the deployment process enough to lift it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A coastal vacation-rental and activity-booking platform based in Schleswig-Holstein had a policy of freezing all releases for the ten weeks of its peak summer season, a defensive measure adopted after a full-cutover release once broke the payment flow for six hours during the platform's single busiest weekend. The CTO knew the freeze was costing the company valuable improvement time but didn't trust the deployment process enough to lift it.
 
 Manifera rebuilt the platform's release architecture around blue-green environments with canary traffic shifting and automated rollback tied to booking completion and payment success rates, validated against simulated peak-season load before go-live. The following summer, the team shipped twelve releases during what had previously been a hard freeze window, with zero peak-season incidents and one minor regression caught and auto-reverted within ninety seconds of a canary traffic shift.
-
-> *"We used to treat our busiest season as a reason to stop shipping. Now it's the season we trust the pipeline the most, because it's the one that's actually been tested against real peak load."*
-> - **CTO, Nordseewind Reiseplattform GmbH, Germany**
 
 ## Full-Cutover Deployment vs. Manifera's Blue-Green, Peak-Ready Pipeline
 

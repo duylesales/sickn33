@@ -43,16 +43,15 @@ The sequencing for remediating an existing sprawl mess without a disruptive big-
 
 This is Dutch Management × Vietnamese Mastery: disciplined integration architecture paired with a team that executes the migration without breaking what already works. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how integration remediation projects are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Liège Insurtech's Integration Map Nobody Had
 
-Assurello, a Liège-based insurtech provider, had grown its systems landscape organically over six years - CRM, policy engine, claims processing, and eleven third-party vendor APIs, all connected point-to-point by whichever engineer needed the connection at the time. A routine vendor API version change broke claims processing for two days because nobody knew three other internal systems depended on the same field structure.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Liège-based insurtech provider had grown its systems landscape organically over six years - CRM, policy engine, claims processing, and eleven third-party vendor APIs, all connected point-to-point by whichever engineer needed the connection at the time. A routine vendor API version change broke claims processing for two days because nobody knew three other internal systems depended on the same field structure.
 
 Manifera's Amsterdam team spent three weeks reverse-engineering the full integration topology - the first time it had ever existed as a single document - and designed a centralized gateway to replace the highest-risk direct connections. The Vietnam pod built the gateway and migrated the twelve most fragile point-to-point integrations over ten weeks, while new integrations were required to route through the gateway from day one. Sprint capacity lost to integration firefighting dropped from an estimated 30% to under 10% within the following quarter.
-
-> *"We finally had a map of our own systems. Six years in, that shouldn't have felt like a luxury."*
-> - **CTO, Assurello**
 
 ## Legacy Agency vs. Manifera Pod
 

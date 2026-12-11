@@ -43,16 +43,15 @@ The third is staged rollout specifically for integration changes, with a defined
 
 This is Dutch Management × Vietnamese Mastery - engineering discipline built for a dense, interconnected systems environment. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Spanish Fulfillment Firm's Downstream Failure
 
-Logística Ibérica Fulfillment S.L., a fulfillment-technology company based in Valencia, Spain, had an outsourced engineering team ship a WMS change that passed all unit tests and worked correctly in isolation, but three weeks later triggered an inventory-sync failure in a connected TMS integration nobody had mapped as a dependency, causing a full day of inventory-count discrepancies across two distribution centers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A fulfillment-technology company based in Valencia, Spain had an outsourced engineering team ship a WMS change that passed all unit tests and worked correctly in isolation, but three weeks later triggered an inventory-sync failure in a connected TMS integration nobody had mapped as a dependency, causing a full day of inventory-count discrepancies across two distribution centers.
 
 Manifera introduced mandatory dependency mapping for integration-touching changes and automated contract tests between the client's core connected systems. The next eight months of integration changes produced zero downstream failures of this kind, with dependency maps catching two would-be breaking changes before they shipped.
-
-> *"The change was perfect on its own. That was never the risk. The risk was everything downstream we didn't know was listening, and that's exactly what the new process catches now."*
-> - **CTO, Logística Ibérica Fulfillment S.L., Spain**
 
 ## Isolated-Change Practice vs. Manifera's Integration-Aware Discipline
 

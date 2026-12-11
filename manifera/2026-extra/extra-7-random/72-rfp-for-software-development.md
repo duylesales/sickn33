@@ -45,16 +45,15 @@ A CFO who sends out a loosely structured RFP for software development and receiv
 
 This is Dutch Management × Vietnamese Mastery: European proposal discipline that answers an RFP with the specificity a genuine comparison requires, paired with execution capacity that holds to those commitments through delivery. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how a rigorously structured RFP response turns bidding into a genuinely informative comparison.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Logistics Firm's RFP Rebuild
 
-Gentse Softwarediensten BV, a Ghent-based logistics software buyer, ran an initial RFP process that returned five bids ranging from roughly €90,000 to €380,000 for what the CFO believed was the same warehouse management integration project, and after weeks of trying to normalize the proposals manually, realized the spread reflected wildly different scope assumptions rather than genuine efficiency differences.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Ghent-based logistics software buyer ran an initial RFP process that returned five bids ranging from roughly €90,000 to €380,000 for what the CFO believed was the same warehouse management integration project, and after weeks of trying to normalize the proposals manually, realized the spread reflected wildly different scope assumptions rather than genuine efficiency differences.
 
 Manifera helped the CFO rebuild the RFP with a fixed scope section, a standardized five-category pricing breakdown, and explicit assumption questions on testing depth and team seniority, then reissued it to the same vendor pool. The rebid bids landed within a much narrower, genuinely comparable range, and the CFO selected a vendor with full confidence in what was actually being compared for the first time in the process.
-
-> *"The first round of bids taught me nothing except that our RFP was badly written. Once we forced everyone to answer the same specific questions the same specific way, the real differences between vendors finally became visible instead of buried in scope nobody had stated."*
-> - **CFO, Gentse Softwarediensten BV, Belgium**
 
 ## Loosely Structured RFPs vs. Manifera's Comparable-Bid RFP Structure
 

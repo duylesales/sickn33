@@ -47,16 +47,15 @@ The fifth is the pilot-first structuring question, identical in spirit to any of
 
 This is Dutch Management × Vietnamese Mastery in practice - an EU-accountable governance layer answering the sharpened, revenue-linked questions a SaaS board asks before approving offshore spend. CFOs preparing a SaaS-specific board proposal can review the structure on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan SaaS Company's Board Approval Despite a Skeptical Director
 
-Navigli Software S.p.A., a Milan-based procurement-SaaS company, needed board approval to shift a significant share of its engineering roadmap to an Amsterdam-governed Vietnam pod. One board director had previously watched a different portfolio company's offshore engagement cause a multi-day outage traced back to an unreviewed deployment, and arrived openly skeptical.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Milan-based procurement-SaaS company needed board approval to shift a significant share of its engineering roadmap to an Amsterdam-governed Vietnam pod. One board director had previously watched a different portfolio company's offshore engagement cause a multi-day outage traced back to an unreviewed deployment, and arrived openly skeptical.
 
 The CFO structured the proposal around Manifera's uptime-specific governance mechanism - every deployment with platform-wide blast radius independently reviewed by the Amsterdam team before release - and proposed a pilot scoped to a reporting module rather than core transaction infrastructure. The skeptical director specifically asked how this differed from the failed engagement he'd witnessed; the CFO's answer, grounded in the independent review structure rather than a general reassurance, secured his approval.
-
-> *"The director who'd seen an offshore engagement fail asked the hardest questions in the room. The Amsterdam review structure was the only answer that actually satisfied him."*
-> - **CFO, Navigli Software S.p.A., Milan**
 
 ## Unstructured Board Ask vs. Manifera-Backed Board Ask
 

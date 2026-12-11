@@ -45,16 +45,15 @@ The fourth component, and the one that resolves the comparison most cleanly, is 
 
 This is Dutch Management × Vietnamese Mastery: a cost comparison built to survive board scrutiny because nothing is hidden in either number. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Mediterrania Retail S.L., Barcelona
+### An Illustrative Barcelona Engagement
 
-Mediterrania Retail, a Barcelona-based e-commerce platform operator, had a Netherlands software company quote at €780,000 for an annual full stack build alongside a raw Vietnam vendor quote at €280,000 for what appeared to be the same scope. The CTO's initial instinct was to distrust the gap entirely and default to the safer-looking Netherlands number, until a structured breakdown revealed the Vietnam quote excluded any governance function, while the Netherlands quote bundled an implicit and largely undocumented one.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Barcelona-based e-commerce platform operator had a Netherlands software company quote at €780,000 for an annual full stack build alongside a raw Vietnam vendor quote at €280,000 for what appeared to be the same scope. The CTO's initial instinct was to distrust the gap entirely and default to the safer-looking Netherlands number, until a structured breakdown revealed the Vietnam quote excluded any governance function, while the Netherlands quote bundled an implicit and largely undocumented one.
 
 Manifera repriced the comparison with governance made explicit on both sides: an Amsterdam architecture review and audit function added to the Vietnam execution cost, bringing the total to €365,000 - still 53% below the Netherlands quote, but now with a documented, contractual governance layer the original Netherlands quote had only implied. The board approved the Manifera structure in a single meeting once the comparison was presented with governance held constant.
-
-> *"We almost paid double for a governance function that turned out not to be explicitly documented anywhere in the Netherlands vendor's contract either. Making both sides honest was what actually let us choose."*
-> - **CTO, Mediterrania Retail S.L., Barcelona**
 
 ## Netherlands Software Company vs. Vietnam Software Company (Governance Held Constant)
 

@@ -43,16 +43,15 @@ The third is a graceful degradation strategy - when the system genuinely can't g
 
 This is Dutch Management × Vietnamese Mastery - real-time reliability engineered for genuine peak operational tempo. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Rail-Freight Operator's Peak-Load Data Gap
 
-Kolejowy Operator Towarowy S.A., a rail-freight operator based near Katowice, Poland, had a freight-tracking platform built and tested only at average operational volume, and during an unusually high-throughput week, the platform's data synchronization silently fell behind by several minutes without any operator-visible warning, contributing to a scheduling conflict that delayed two freight movements.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A rail-freight operator based near Katowice, Poland had a freight-tracking platform built and tested only at average operational volume, and during an unusually high-throughput week, the platform's data synchronization silently fell behind by several minutes without any operator-visible warning, contributing to a scheduling conflict that delayed two freight movements.
 
 Manifera rebuilt the synchronization layer with explicit staleness tolerances, load-tested against genuine peak-throughput scenarios, and added operator-visible degradation warnings for any data approaching its staleness limit. The following peak season produced zero undetected staleness incidents, with the degradation warnings triggering appropriately twice without causing any scheduling conflict.
-
-> *"The system never lied to us on purpose. It just went quiet about how current the data actually was, right when that mattered most. Now it tells us when it's not sure, and that's the whole fix."*
-> - **VP of Engineering, Kolejowy Operator Towarowy S.A., Poland**
 
 ## Average-Load-Tested System vs. Manifera's Peak-Throughput Standard
 

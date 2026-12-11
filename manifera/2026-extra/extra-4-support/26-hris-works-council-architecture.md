@@ -57,16 +57,15 @@ This is a specific reason the technical architecture recommendations in this art
 
 This is Dutch Management × Vietnamese Mastery applied to European HR technology development itself: governance with direct, practical familiarity with European worker co-determination requirements, paired with execution capable of building the granular, auditable architecture those requirements demand. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for European HR technology.
 
-## Case Study: A Rotterdam Logistics Company's HRIS Rebuild
+## Illustrative Scenario: A Rotterdam Logistics Company's HRIS Rebuild
 
-Maasvlakte Logistiek, a Rotterdam-based logistics company deploying a new HRIS across its Dutch and German operations, had licensed a US-built platform whose automated scheduling optimization and performance monitoring features were architecturally inseparable from core scheduling functionality, creating a direct conflict when both national works councils raised formal objections to the monitoring capabilities specifically while having no objection to the underlying scheduling functionality itself.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Rotterdam-based logistics company deploying a new HRIS across its Dutch and German operations had licensed a US-built platform whose automated scheduling optimization and performance monitoring features were architecturally inseparable from core scheduling functionality, creating a direct conflict when both national works councils raised formal objections to the monitoring capabilities specifically while having no objection to the underlying scheduling functionality itself.
 
 Manifera's Amsterdam team, engaged after the deployment stalled amid the works council dispute, rebuilt the scheduling module with monitoring and algorithmic scoring features isolated as independently toggleable capabilities, each individually approvable, alongside an auditable configuration record documenting exactly which features were approved in each jurisdiction.
 
-> *"We'd bought a system that was either fully on or fully off from a monitoring perspective, and that's just not how works council approval actually works in practice. Being able to grant our German council exactly what they approved, distinct from what our Dutch council approved, is what actually got us unstuck."*
-> - **CTO, Maasvlakte Logistiek**
-
-Maasvlakte Logistiek completed its rollout with jurisdiction-specific approved configurations in both countries, and now treats granular, auditable feature control as a standard architecture requirement for any HR technology evaluated for European deployment.
+The company completed its rollout with jurisdiction-specific approved configurations in both countries, and now treats granular, auditable feature control as a standard architecture requirement for any HR technology evaluated for European deployment.
 
 ## US-Market HRIS Architecture vs. Works-Council-Ready Architecture
 

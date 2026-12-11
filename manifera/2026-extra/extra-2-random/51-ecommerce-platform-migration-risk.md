@@ -43,16 +43,15 @@ The third mandate is campaign-calendar decoupling. The migration date and the ca
 
 This is Dutch Management × Vietnamese Mastery: European risk governance wrapped around execution velocity that can compress a migration timeline without compromising the rollback safety net. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how migration pods are structured and governed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Home-Goods Retailer's Near-Miss
 
-Van Diesen Wonen, a Rotterdam-based home-goods retailer with roughly €18M in annual online revenue, had a platform migration scheduled to go live three weeks before Black Friday, driven entirely by the CMO's campaign launch date. The incumbent agency had never run a parallel traffic-split cutover before and proposed a single "big bang" go-live weekend with no defined rollback path. Six weeks out, Manifera was brought in to audit the plan and found the checkout integration with their Dutch payment provider hadn't been load-tested above 40% of expected Black Friday traffic.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based home-goods retailer with roughly €18M in annual online revenue had a platform migration scheduled to go live three weeks before Black Friday, driven entirely by the CMO's campaign launch date. The incumbent agency had never run a parallel traffic-split cutover before and proposed a single "big bang" go-live weekend with no defined rollback path. Six weeks out, Manifera was brought in to audit the plan and found the checkout integration with their Dutch payment provider hadn't been load-tested above 40% of expected Black Friday traffic.
 
 Manifera restructured the cutover around a phased traffic-split model, ran three separate load tests at 150% of projected peak volume, and built an automated rollback trigger tied to payment-success-rate monitoring. The migration went live four weeks before Black Friday instead of three weeks before, giving the platform a full stability window before the CMO's campaign spend began. Black Friday weekend closed with a 99.94% checkout success rate and zero rollback events.
-
-> *"We were three weeks from finding out the hard way that our rollback plan didn't exist. Manifera found that gap before it became a headline."*
-> - **CMO, Van Diesen Wonen**
 
 ## Legacy Agency vs. Manifera Pod
 

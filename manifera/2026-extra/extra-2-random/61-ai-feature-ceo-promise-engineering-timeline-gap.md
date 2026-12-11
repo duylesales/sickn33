@@ -43,16 +43,15 @@ The fourth mandate is an executive-alignment conversation - ideally before the n
 
 This is Dutch Management × Vietnamese Mastery: European architectural pragmatism that refuses to ship an AI feature without quality gates, paired with execution velocity that can compress a six-month AI build into a three-month sprint when the scope is correctly defined. Learn more about [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) and how AI feature delivery is structured to bridge the gap between executive ambition and engineering reality.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg HealthTech CEO's Conference Promise
 
-MediCore Analytics, a Hamburg-based clinical-data platform, had their CEO promise "AI-powered clinical note summarization" at a major healthcare conference, with a Q3 launch date - announced without consulting the CTO, who had no ML engineers, no NLP pipeline, and a data infrastructure built for structured query workloads, not unstructured text processing. The trade press covered the announcement, and two enterprise prospects explicitly cited the upcoming AI feature as a reason to enter contract negotiations.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Hamburg-based clinical-data platform had their CEO promise "AI-powered clinical note summarization" at a major healthcare conference, with a Q3 launch date - announced without consulting the CTO, who had no ML engineers, no NLP pipeline, and a data infrastructure built for structured query workloads, not unstructured text processing. The trade press covered the announcement, and two enterprise prospects explicitly cited the upcoming AI feature as a reason to enter contract negotiations.
 
 Manifera was brought in six weeks after the announcement to assess feasibility and execute a deliverable MVP. The team scoped a retrieval-augmented generation architecture using a medical-domain LLM via API, with a human-in-the-loop review flow for clinical accuracy, rather than the fully proprietary NLP model the demo had implied. The MVP shipped two weeks past the original Q3 deadline - a slip the CEO could credibly explain as "final compliance review" - and delivered clinical note summarization that met the accuracy threshold (92% factual precision verified by a clinical panel) without requiring the organization to build and maintain a proprietary ML training pipeline. The foundation was designed to evolve toward a fine-tuned proprietary model as the training-data corpus grew, but the MVP architecture shipped customer value within the compressed timeline.
-
-> *"I told 800 people we'd have AI summarization by October. The engineering team told me we wouldn't have it by March. Manifera found the architecture that made both of us right - close enough."*
-> - **CTO, MediCore Analytics**
 
 ## CEO Demo vs. Production AI Feature
 

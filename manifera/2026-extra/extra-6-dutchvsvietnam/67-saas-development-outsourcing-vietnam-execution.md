@@ -47,16 +47,15 @@ The fifth, and the one an Amsterdam governance layer specifically exists to prov
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based technical scrutiny paired with a Ho Chi Minh City team that has actually shipped SaaS products, not just generic web applications. VPs of Engineering vetting SaaS development outsourcing can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna SaaS Company's Vendor Vetting Process
 
-Donauwerk Software GmbH, a Vienna-based expense-management SaaS company, had shortlisted three vendors for outsourcing a new usage-based billing module. Their VP of Engineering, wary after a peer company's bad offshore experience, insisted on a technical architecture call with the actual proposed tech lead and a review of anonymized code samples before signing with any vendor.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Vienna-based expense-management SaaS company had shortlisted three vendors for outsourcing a new usage-based billing module. Their VP of Engineering, wary after a peer company's bad offshore experience, insisted on a technical architecture call with the actual proposed tech lead and a review of anonymized code samples before signing with any vendor.
 
 Manifera's proposed tech lead walked through a specific tenant-isolation tradeoff relevant to Donauwerk's existing schema-per-tenant setup, and the code sample provided passed internal review with specific praise for its test coverage and error-handling consistency - details the other two vendors either couldn't produce or produced with visibly weaker quality. Manifera was selected, and the billing module shipped with zero major rework during a six-week post-launch monitoring window.
-
-> *"The other two vendors gave us a sales pitch. Manifera's tech lead gave us a technical conversation about our actual schema. That was the entire decision."*
-> - **VP of Engineering, Donauwerk Software GmbH, Vienna**
 
 ## Portfolio-Deck Vendor vs. Verified Manifera Pod
 

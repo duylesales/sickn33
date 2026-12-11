@@ -63,16 +63,15 @@ Stichtse Vecht sits directly between Utrecht city's dense tech-employer cluster 
 
 Dutch-managed, Vietnam-built - a Stichtse Vecht VP of Engineering gets the architectural coherence of a stable team without spending another quarter competing against Utrecht and Amsterdam employers for the same scarce local candidates. Learn more on our [offshore dedicated team](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Logistics Firm's Freelance Roster Collapse
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A logistics company based in Antwerp, Belgium had assembled a four-person freelance team to build a route-optimization mobile app for its driver fleet. Two months in, the lead freelance developer accepted a full-time offer elsewhere and departed with ten days' notice, taking undocumented context about the routing algorithm's edge-case handling with him. The remaining three contractors, none of whom had full visibility into his work, spent six weeks reverse-engineering decisions that had never been written down.
 
 Manifera assembled a five-person Autonomous Pod - including a dedicated technical lead responsible for documentation discipline from day one - to take over the project. The pod reconstructed the routing logic within the first two weeks by pairing systematic code review with the surviving freelancers' partial knowledge, then completed the remaining feature set on the original timeline the client had assumed was lost.
-
-> *"We thought we'd have to restart from scratch. Instead we lost six weeks instead of six months, because this time the team documented decisions as they went instead of after something broke."*
-> - **VP of Engineering, Logistics Company, Belgium**
 
 ## The Economics
 
@@ -98,7 +97,7 @@ Because the freelance day rate doesn't account for attrition-driven re-onboardin
 
 Most pods reach productive full capacity within two to three weeks, including a structured onboarding period to review existing code and documentation, considerably faster than the multi-month timeline a competitive in-house search typically requires.
 
-### (Scenario: VP of Engineering concerned about documentation and knowledge transfer) How does Manifera prevent the kind of undocumented-knowledge loss that happened with the freelance roster in the case study?
+### (Scenario: VP of Engineering concerned about documentation and knowledge transfer) How does Manifera prevent the kind of undocumented-knowledge loss that happened with the freelance roster in the scenario?
 
 Every pod includes a technical lead accountable for documenting architectural decisions as they're made, not retroactively, specifically so a single person's departure never becomes a single point of failure for institutional knowledge.
 
@@ -111,7 +110,7 @@ Every pod includes a technical lead accountable for documenting architectural de
     { "@type": "Question", "name": "(Scenario: VP of Engineering worried about losing control by using an external pod) Does using an external pod mean giving up architectural control over the product?", "acceptedAnswer": { "@type": "Answer", "text": "No, Amsterdam-based governance leads work directly on scope and architecture decisions, so you retain the same technical direction as an in-house team without owning day-to-day staffing risk." } },
     { "@type": "Question", "name": "(Scenario: VP of Engineering comparing freelance cost against a pod quote) Why would a fixed-rate pod ever cost less than a freelance roster with a lower quoted day rate?", "acceptedAnswer": { "@type": "Answer", "text": "The freelance day rate doesn't account for attrition-driven re-onboarding and lost velocity when a contractor departs mid-project, which a pod's built-in redundancy avoids." } },
     { "@type": "Question", "name": "(Scenario: VP of Engineering assessing how fast a pod can actually start) How quickly can a Manifera pod reach full working capacity on our codebase?", "acceptedAnswer": { "@type": "Answer", "text": "Most pods reach productive full capacity within two to three weeks, including structured onboarding, considerably faster than a competitive in-house search timeline." } },
-    { "@type": "Question", "name": "(Scenario: VP of Engineering concerned about documentation and knowledge transfer) How does Manifera prevent the kind of undocumented-knowledge loss that happened with the freelance roster in the case study?", "acceptedAnswer": { "@type": "Answer", "text": "Every pod includes a technical lead accountable for documenting architectural decisions as they're made, so a single person's departure never becomes a single point of failure." } }
+    { "@type": "Question", "name": "(Scenario: VP of Engineering concerned about documentation and knowledge transfer) How does Manifera prevent the kind of undocumented-knowledge loss that happened with the freelance roster in the scenario?", "acceptedAnswer": { "@type": "Answer", "text": "Every pod includes a technical lead accountable for documenting architectural decisions as they're made, so a single person's departure never becomes a single point of failure." } }
   ]
 }
 </script>

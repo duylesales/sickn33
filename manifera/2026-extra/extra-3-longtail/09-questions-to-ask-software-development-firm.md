@@ -77,14 +77,13 @@ This is also why the specific wording of these ten questions matters more than i
 
 This is Dutch Management × Vietnamese Mastery applied to pre-sale transparency: European process discipline paired with an execution structure built to answer these ten questions comfortably. None of the ten require special preparation on Manifera's side, because the underlying practices - named team assignment, documented discovery, written change-order policy - are how every engagement already runs, not a script assembled for the sales conversation. [Schedule a free consultation](https://www.manifera.com/contact-us/) and bring the list.
 
-## Case Study: A Milan Retail-Tech Company's Question List
+## Illustrative Scenario: A Milan Retail-Tech Company's Question List
 
-Corsetti Digital, a Milan-based retail-tech company, brought a version of this exact question list to four vendor kickoff calls. Two firms couldn't answer question 6 about engineer departure redundancy. One couldn't provide a complexity-matched reference for question 7. Manifera's Amsterdam team answered all ten with specifics on the first call, including a direct introduction to a past client with a nearly identical integration profile.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Milan-based retail-tech company brought a version of this exact question list to four vendor kickoff calls. Two firms couldn't answer question 6 about engineer departure redundancy. One couldn't provide a complexity-matched reference for question 7. Manifera's Amsterdam team answered all ten with specifics on the first call, including a direct introduction to a past client with a nearly identical integration profile.
 
 The resulting engagement shipped Corsetti's inventory-sync platform in twelve weeks, with the kickoff-call answers holding up against actual delivery at every point the founder checked.
-
-> *"Half the vendors we talked to treated these questions like an interrogation. The ones worth working with treated them like a normal Tuesday."*
-> - **Founder, Corsetti Digital**
 
 Corsetti now shares its own version of the ten-question list with other founders in its local startup network, along with the simple three-point scoring sheet the founder built after the fact to compare the four calls objectively, treating both together as one of the more useful, low-cost pieces of vendor due diligence available to a first-time buyer of custom software.
 

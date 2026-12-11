@@ -72,16 +72,15 @@ None of this requires a large team to fix. It requires a deliberate decision, us
 
 This is one foot in Amsterdam's boardroom, one foot in Ho Chi Minh City's build pipeline - AI app development services built for a roadmap, not just a single release. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) services.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Logistics Platform's Backlog Breakthrough
 
-Trasa Logistyka Sp. z o.o., a freight-visibility platform based near Wrocław, Poland, had shipped one AI-powered delivery-time-prediction feature after a grueling eight-month build, with three more AI features stuck in the backlog because the Head of Product couldn't justify asking engineering to repeat that timeline three more times.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A freight-visibility platform based near Wrocław, Poland had shipped one AI-powered delivery-time-prediction feature after a grueling eight-month build, with three more AI features stuck in the backlog because the Head of Product couldn't justify asking engineering to repeat that timeline three more times.
 
 Manifera extracted the reusable pieces from the first feature - the data pipeline, evaluation harness, and monitoring setup - into shared infrastructure, then built the second feature, a dynamic route-risk flag, on top of it. The second feature shipped in five weeks. The third and fourth followed within the same quarter, each faster than the last, using the same underlying platform. By the fourth feature, the engineering time spent on data plumbing and evaluation setup had dropped to a fraction of what the first feature required, and the Head of Product was able to commit to a fifth feature for the following quarter with a confidence the original nine-month timeline never allowed.
-
-> *"The first AI feature nearly killed our roadmap for the year. The second one, built on what we'd already invested in, took five weeks. That's when I understood we hadn't been buying a feature the first time - we'd been buying infrastructure and just didn't know it yet."*
-> - **Head of Product, Trasa Logistyka Sp. z o.o., Poland**
 
 ## Bespoke-Per-Feature Agency vs. Manifera's Shared-Platform Pod
 

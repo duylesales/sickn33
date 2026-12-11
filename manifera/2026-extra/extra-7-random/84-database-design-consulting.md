@@ -45,16 +45,15 @@ A CTO reviewing a database schema that's performed fine for two years frequently
 
 This is Dutch Management × Vietnamese Mastery: European rigor in anticipating the schema decisions that only become visible at scale, paired with execution capacity that builds the database correctly the first time rather than retrofitting it under growth pressure. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how deliberate database design avoids the multi-month, high-risk migrations that reactive schema decisions eventually force.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Marketplace's Auto-Increment Ceiling
 
-Schema Architectuur Antwerpen BV, an Antwerp-based B2B marketplace platform, had built its core transactions table around a simple auto-incrementing integer primary key that performed fine for its first two years, until transaction volume growth made horizontal sharding necessary - at which point the team discovered that every foreign key reference across dozens of dependent tables assumed the original key format, turning what should have been a straightforward partitioning project into a multi-month migration touching nearly the entire schema.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Antwerp-based B2B marketplace platform had built its core transactions table around a simple auto-incrementing integer primary key that performed fine for its first two years, until transaction volume growth made horizontal sharding necessary - at which point the team discovered that every foreign key reference across dozens of dependent tables assumed the original key format, turning what should have been a straightforward partitioning project into a multi-month migration touching nearly the entire schema.
 
 Manifera led the migration to a shard-ready key strategy and, critically, redesigned the company's indexing approach around actual observed production query patterns rather than the original development-time assumptions, cutting the slowest transaction queries' latency substantially. The company now runs a documented schema review at each major growth milestone rather than waiting for scale to force the issue.
-
-> *"The auto-increment key was the easy choice two years earlier and it became the reason a sharding project that should have taken a few weeks took most of a quarter. We didn't have a database problem, we had a decision from two years ago that finally came due."*
-> - **CTO, Schema Architectuur Antwerpen BV, Belgium**
 
 ## Set-and-Forget Schema Design vs. Manifera's Growth-Anticipating Database Design
 

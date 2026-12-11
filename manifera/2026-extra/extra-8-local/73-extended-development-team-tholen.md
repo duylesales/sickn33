@@ -70,16 +70,15 @@ Manifera structures extended development team engagements so speed never comes a
 
 This is added velocity without added fragmentation - the in-house team stays in charge of what gets built, while gaining the hands to build it on time. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Regional Produce Brand's Harvest-Season Launch
 
-Verger Direct SAS, a direct-to-consumer fruit and produce brand based in Avignon, France, needed a consumer storefront live ahead of its stone-fruit harvest season, with an in-house team of two fully occupied maintaining an existing wholesale platform and no realistic path to building the new storefront alone in time.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A direct-to-consumer fruit and produce brand based in Avignon, France needed a consumer storefront live ahead of its stone-fruit harvest season, with an in-house team of two fully occupied maintaining an existing wholesale platform and no realistic path to building the new storefront alone in time.
 
 Manifera's extended team was given direct access to the wholesale platform's inventory and pricing logic from the first week, working in daily sync with Verger Direct's in-house lead who retained final say on scope throughout. Load testing calibrated to the brand's planned regional media push caught a checkout-concurrency limit two weeks before launch that would otherwise have failed during the exact week of peak press attention. The storefront launched on schedule, held through a traffic spike triple the platform's previous daily peak, and a two-week post-launch support tail resolved several minor real-traffic issues within hours rather than days.
-
-> *"We had three weeks to explain our wholesale logic to a new team and eight weeks to launch. Because they plugged directly into our real data instead of guessing at it, we never lost time to a rebuild that didn't match reality."*
-> - **CMO, Verger Direct SAS, France**
 
 ## Freelance Hire vs. Manifera Extended Team
 

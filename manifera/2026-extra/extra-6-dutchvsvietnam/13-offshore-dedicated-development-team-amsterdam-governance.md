@@ -45,16 +45,15 @@ The fourth dimension is financial continuity risk. A dedicated pod contracted di
 
 This is Dutch Management × Vietnamese Mastery in practice - a CFO gets EU-jurisdiction accountability wrapped around a Southeast Asian execution cost base. Review the governance structure on Manifera's [offshore dedicated development team](https://www.manifera.com/services/offshore-software-development/) page before the next finance committee review.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Fintech's Jurisdiction Discovery
 
-Kaltenberg Systems, a Vienna-based payments and lending platform, had contracted an offshore development pod directly through an execution-only entity for a new lending-decision module. During a routine annual risk review, the CFO discovered the contract had no EU-jurisdiction counterparty - disputes were subject to arbitration in a jurisdiction the company's legal counsel had never worked in, and the data processing agreement covering customer financial data had no GDPR-specific subprocessor terms at all.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-based payments and lending platform had contracted an offshore development pod directly through an execution-only entity for a new lending-decision module. During a routine annual risk review, the CFO discovered the contract had no EU-jurisdiction counterparty - disputes were subject to arbitration in a jurisdiction the company's legal counsel had never worked in, and the data processing agreement covering customer financial data had no GDPR-specific subprocessor terms at all.
 
 Manifera restructured the engagement under an Amsterdam-headquartered contract, with a GDPR-compliant data processing agreement covering the Vietnam pod as a documented subprocessor, and architecture sign-off routed through Amsterdam before any release touching the lending-decision logic. The restructuring closed the gap flagged in the risk review within one quarter, ahead of the company's next board-level compliance audit.
-
-> *"Our engineers were never the risk. Our contract was. Once Amsterdam sat between us and the execution team, our own risk framework finally had something to check against."*
-> - **CFO, Kaltenberg Systems**
 
 ## Execution-Only Offshore Vendor vs. Manifera Governed Structure
 

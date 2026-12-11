@@ -45,16 +45,15 @@ Building for both from the start, rather than bolting resilience on after an emb
 
 We built this hybrid model specifically so a Hilversum media CTO gets European engineering discipline sitting between the business and the codebase, with a Vietnam-based team that has the sustained bandwidth to run the rigorous load-testing cycles media platforms actually require. See our full technology approach on the [tech stack page](https://www.manifera.com/about-us/manifera-technologies/) or explore our [custom software development services](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Copenhagen Streaming Platform That Kept Falling Over During Live Events
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A mid-sized streaming and media production company based in Copenhagen, Denmark had built a custom audience engagement platform - live polls, chat, and second-screen content tied to broadcast programming. The original build used a monolithic Rails application with session state held in-memory, meaning it could not scale horizontally at all; every attempt to add server capacity during a traffic spike required a full restart, which dropped every active user session.
 
 Manifera re-architected the platform's session handling to externalize state into Redis, moved the application onto containerized, auto-scaling infrastructure on AWS, and built a CDN layer in front of all static assets. We then ran three full-scale load tests simulating the company's largest historical broadcast spike before their next major live event went out. The platform handled a 40x traffic spike during that event with zero downtime.
-
-> *"We used to hold our breath during every major broadcast. Now the platform scales and we don't even get an alert - Manifera turned our biggest operational risk into a non-event."*
-> - **CTO, Streaming and Media Production Company, Denmark**
 
 ## Generic Web Agency vs. Manifera Pod
 

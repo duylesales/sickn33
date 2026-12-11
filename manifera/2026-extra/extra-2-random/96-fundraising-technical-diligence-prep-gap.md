@@ -43,16 +43,15 @@ The fourth mandate is running an internal mock diligence review well before the 
 
 This is Dutch Management × Vietnamese Mastery: European investor-relations judgment applied to what a technical reviewer actually needs to see, paired with execution capacity that turns genuine engineering quality into documentation that proves it efficiently. Learn more about [Manifera's technical due diligence support](https://www.manifera.com/services/custom-software-development/) and how proper preparation keeps a fundraising timeline from stalling on documentation that should have already existed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Berlin Proptech's Diligence Delay
 
-Immobilien Digital Berlin GmbH, a Berlin-based proptech company, had its Series A term sheet contingent on technical due diligence that stretched from an expected one week to nearly four, as the investor's technical advisor repeatedly requested documentation - architecture overview, security summary, test coverage data - that didn't exist in any presentable form, requiring the engineering team to assemble it reactively while also continuing regular development work.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Berlin-based proptech company had its Series A term sheet contingent on technical due diligence that stretched from an expected one week to nearly four, as the investor's technical advisor repeatedly requested documentation - architecture overview, security summary, test coverage data - that didn't exist in any presentable form, requiring the engineering team to assemble it reactively while also continuing regular development work.
 
 Manifera ran a mock technical diligence review ahead of the company's subsequent Series B process, using it to produce a comprehensive architecture document, security posture summary, and quantified engineering health metrics well before any investor conversation began. The Series B technical diligence was completed in five business days, with the investor's technical advisor specifically noting the quality and completeness of the provided documentation as unusually strong for the company's stage.
-
-> *"The Series A diligence delay was expensive in ways that had nothing to do with our actual engineering, which was fine the whole time. The Series B version of us just had the documentation ready before anyone asked, and the whole process moved at the speed it should have the first time."*
-> - **CEO, Immobilien Digital Berlin GmbH, Germany**
 
 ## Reactive Diligence Response vs. Manifera's Proactive Readiness Preparation
 

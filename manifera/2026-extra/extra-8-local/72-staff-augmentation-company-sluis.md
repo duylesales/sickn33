@@ -69,16 +69,15 @@ For a Sluis-based platform whose engineering demand is itself somewhat seasonal 
 
 This is Dutch-managed, Vietnam-built staff augmentation - the structural discipline of a bridge between European business standards and APAC development velocity, not a staffing-agency body shop. See how we structure augmentation engagements on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Insurer That Stopped Losing Context Every Time a Contractor Rotated Off
 
-Alpenrisk Versicherungsdienste GmbH, a mid-sized specialty insurance provider based in Graz, Austria, had spent eighteen months cycling through a generalist staffing agency's contractors to keep pace with a claims-processing platform rebuild - with each new contractor requiring roughly three weeks to become productive, and the agency swapping people mid-project twice without warning.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A mid-sized specialty insurance provider based in Graz, Austria had spent eighteen months cycling through a generalist staffing agency's contractors to keep pace with a claims-processing platform rebuild - with each new contractor requiring roughly three weeks to become productive, and the agency swapping people mid-project twice without warning.
 
 Manifera scoped a bounded module - the claims-intake and document-verification service - assigned a two-person Autonomous Pod for the full nine-month engagement with a written continuity guarantee, and embedded them into Alpenrisk's existing code review process from week one. The module shipped six weeks ahead of the original augmentation-agency estimate, with zero unplanned contractor swaps across the full engagement, and Alpenrisk's own core engineers reported spending less than an hour a week on coordination overhead with the pod by month three, down from several hours a day during the previous agency's engagement.
-
-> *"We finally had augmentation staff who felt like part of the team instead of visitors. The difference wasn't the number of people - it was that the same two people were still there in month nine who were there in month one."*
-> - **CTO, Alpenrisk Versicherungsdienste GmbH, Austria**
 
 ## Generalist Staffing Agency vs. Manifera Augmentation
 

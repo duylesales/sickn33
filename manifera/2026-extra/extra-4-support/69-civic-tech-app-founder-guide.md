@@ -57,16 +57,15 @@ A more reliable sequencing, even at MVP stage, involves researching or directly 
 
 This is Dutch Management × Vietnamese Mastery applied to civic-tech app development itself: governance that scopes the app around its genuine civic impact requirement rather than its most visible submission interface, paired with execution capable of building municipally-integrable, trustworthy reporting infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for civic-tech and public engagement founders.
 
-## Case Study: A Sfântu Gheorghe Founder's Integration Rebuild
+## Illustrative Scenario: A Sfântu Gheorghe Founder's Integration Rebuild
 
-A non-technical founder at Sfântu Gheorghe-based startup Oraș Activ had built an initial civic reporting app MVP with a freelance developer, using free-text issue descriptions with no status tracking, and had signed an initial municipal partnership based on the app's clean submission interface. The municipal partner's staff, however, found themselves manually re-reading and re-categorizing every free-text submission before routing it internally, and citizens who submitted reports had no visibility into what happened afterward, leading to declining app usage despite the formal partnership being in place.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A non-technical founder at Sfântu a Gheorghe-based startup had built an initial civic reporting app MVP with a freelance developer, using free-text issue descriptions with no status tracking, and had signed an initial municipal partnership based on the app's clean submission interface. The municipal partner's staff, however, found themselves manually re-reading and re-categorizing every free-text submission before routing it internally, and citizens who submitted reports had no visibility into what happened afterward, leading to declining app usage despite the formal partnership being in place.
 
 Manifera's Amsterdam team, engaged for the rebuild, restructured issue categorization to align directly with the municipal partner's actual department structure, built status tracking reflecting the municipality's real workflow stages, and researched the specific public records requirements applicable to the partnership to ensure the data handling approach met the municipality's actual legal obligations.
 
-> *"We had a signed partnership and a nice-looking app, and genuinely didn't understand why usage was declining until we actually sat with municipal staff and watched them manually untangle every submission we sent them. The reporting form was never the hard part - getting our data structure to actually match how they worked was."*
-> - **Founder, Oraș Activ**
-
-Oraș Activ's rebuilt app produced measurably faster municipal response times and recovered citizen engagement following the introduction of visible status tracking, and the founder now treats municipal workflow research as a required first step for any new city partnership, before any app customization work begins.
+The company's rebuilt app produced measurably faster municipal response times and recovered citizen engagement following the introduction of visible status tracking, and the founder now treats municipal workflow research as a required first step for any new city partnership, before any app customization work begins.
 
 ## Simple Reporting Form vs. Municipally-Integrated Civic-Tech Architecture
 

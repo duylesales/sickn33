@@ -56,16 +56,15 @@ This matters practically because internal teams are frequently wrong about which
 
 This is Dutch Management × Vietnamese Mastery applied to roadmap strategy itself: governance that categorizes features by actual user-satisfaction effect rather than treating a roadmap as an undifferentiated list, paired with execution that calibrates investment to match. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to product roadmap strategy.
 
-## Case Study: A Bratislava SaaS Company's Roadmap Rebalance
+## Illustrative Scenario: A Bratislava SaaS Company's Roadmap Rebalance
 
-Dunaj Software, a Bratislava-based SaaS company, had a roadmap organized purely by stakeholder request frequency, resulting in continued heavy investment in incremental improvements to already-solid core functionality while a specific, genuinely novel feature idea - repeatedly suggested internally but never prioritized - sat untouched for over a year because it never generated the kind of urgent, visible pressure the other roadmap items did.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bratislava-based SaaS company had a roadmap organized purely by stakeholder request frequency, resulting in continued heavy investment in incremental improvements to already-solid core functionality while a specific, genuinely novel feature idea - repeatedly suggested internally but never prioritized - sat untouched for over a year because it never generated the kind of urgent, visible pressure the other roadmap items did.
 
 Manifera's Amsterdam team introduced the Kano framework during a roadmap planning session, categorizing the existing backlog explicitly and identifying that several heavily-resourced items were must-be features already at "solidly adequate," receiving further investment with little additional satisfaction to show for it, while the neglected feature idea was a genuine attractive-category candidate with real potential to differentiate the product. The team rebalanced the roadmap, capping further must-be investment and protecting dedicated capacity for the previously neglected feature.
 
-> *"We'd been polishing things nobody was going to notice while the one idea that could have actually excited people sat in the backlog because it never felt urgent enough to prioritize. Categorizing it properly is what finally got it built."*
-> - **Head of Product, Dunaj Software**
-
-Dunaj Software now explicitly categorizes every roadmap item by Kano type during planning, with a standing protected allocation specifically for attractive-category features that would otherwise keep losing to louder, more visible priorities, and now runs a lightweight version of Kano's original paired-question survey before committing significant capacity to any feature believed to be genuinely delightful.
+The company now explicitly categorizes every roadmap item by Kano type during planning, with a standing protected allocation specifically for attractive-category features that would otherwise keep losing to louder, more visible priorities, and now runs a lightweight version of Kano's original paired-question survey before committing significant capacity to any feature believed to be genuinely delightful.
 
 ## The Three Kano Categories
 

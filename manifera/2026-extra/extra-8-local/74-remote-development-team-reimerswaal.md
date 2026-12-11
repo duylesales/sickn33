@@ -72,16 +72,15 @@ Manifera builds accountability into the remote model structurally rather than le
 
 This is a remote team that is more visible and more accountable than most in-house teams manage to be, precisely because the visibility is engineered rather than assumed. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Seafood Traceability Platform's Accountability Rebuild
 
-Traçamer SAS, a seafood supply-chain traceability software provider based in Nantes, France, had inherited a remote development team with no enforced code review and no named component ownership, and a compliance-reporting error had gone unresolved for over a week because nobody could identify who had last touched the affected module.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A seafood supply-chain traceability software provider based in Nantes, France had inherited a remote development team with no enforced code review and no named component ownership, and a compliance-reporting error had gone unresolved for over a week because nobody could identify who had last touched the affected module.
 
 Manifera implemented tooling-enforced code review, documented ownership for every critical component, and a rehearsed incident-response drill within the first six weeks of the engagement. When a similar compliance-reporting issue arose eight months later, the Ho Chi Minh City pod identified the responsible module and author within minutes, and the fix shipped the same day, with a full incident record available for Traçamer's own regulatory audit trail.
-
-> *"The old team was remote and invisible. This team is remote and I can see everything - who touched what, who reviewed it, and what happened during the one incident we've had since. That's a completely different kind of remote."*
-> - **VP of Engineering, Traçamer SAS, France**
 
 ## Unstructured Remote Team vs. Manifera Accountable Pod
 

@@ -70,16 +70,15 @@ Zundert sits close enough to the Belgian border that cross-border commerce is no
 
 Manifera's own delivery model mirrors the cross-border reality this platform has to handle. Amsterdam-based architects own the cost model itself - the pod structure, the tax and currency architecture decisions, and the written change-request policy agreed with your CFO before a contract is signed. The Ho Chi Minh City Autonomous Pod then builds against that fixed capacity, delivering the tax engine, currency handling, and platform features sprint by sprint at a predictable monthly cost that does not fluctuate with every regulatory update. Review the structure on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Nursery Exporter's Fixed-Bid Contract That Kept Growing
 
-Björkdala Plantskola AB, a wholesale ornamental plant exporter based outside Helsingborg, Sweden, had signed a fixed-bid contract with a local vendor to build a cross-border sales platform serving customers in Denmark and Germany. Eight months in, the CFO had approved eleven separate change orders, each one triggered by a tax or currency edge case the original fixed-price scope hadn't anticipated, and the running total had grown to nearly double the signed contract value.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A wholesale ornamental plant exporter based outside Helsingborg, Sweden had signed a fixed-bid contract with a local vendor to build a cross-border sales platform serving customers in Denmark and Germany. Eight months in, the CFO had approved eleven separate change orders, each one triggered by a tax or currency edge case the original fixed-price scope hadn't anticipated, and the running total had grown to nearly double the signed contract value.
 
 Manifera proposed a dedicated pod model instead, with an explicit tax-rate engine and currency-handling foundation built in the first month, and a written policy that reasonable scope evolution would be absorbed within the pod's fixed monthly capacity. The rebuilt platform launched within four months at a predictable monthly run-rate, and the CFO reported zero unplanned change-order invoices in the two quarters following launch, despite two separate tax-rate updates in that window.
-
-> *"We'd stopped being able to forecast what the project would actually cost us. Once the tax logic was built to be configurable instead of hardcoded, the surprises just stopped happening."*
-> - **CFO, Ornamental Plant Export Company, Sweden**
 
 ## Fixed-Bid Local Vendor vs. Manifera Dedicated Pod
 

@@ -41,7 +41,7 @@ Rather than trying to infer real meaning from whether a company calls itself a f
 
 Amos Tversky and Daniel Kahneman's research on framing effects, published in a series of papers through the late 1970s and early 1980s that contributed to Kahneman's 2002 Nobel Memorial Prize in Economic Sciences, demonstrated that how a choice is described - its framing - measurably changes how people evaluate it, even when the underlying substance of the choice is held completely constant. Their best-known illustration involved describing an identical medical outcome in terms of survival rates versus mortality rates: the same statistical reality produced systematically different decisions depending purely on which frame was used to present it, despite the numbers themselves never changing.
 
-The "firm" versus "agency" distinction operates as a framing effect on vendor search behavior, not a substantive difference in what's actually on offer. A founder who has decided, often for reasons unrelated to any real evidence, that "firm" connotes technical rigor is applying a self-generated frame to an otherwise neutral label - and that frame then actively shapes which companies enter the search at all, before any actual evaluation of technical depth, track record, or engagement structure has taken place. This is precisely why Loirevague's founder excluded genuinely strong vendors from her shortlist without ever comparing them on the merits: the framing effect operated upstream of evaluation entirely, at the search stage, where a word choice determined which companies she even considered before any substantive comparison could occur.
+The "firm" versus "agency" distinction operates as a framing effect on vendor search behavior, not a substantive difference in what's actually on offer. A founder who has decided, often for reasons unrelated to any real evidence, that "firm" connotes technical rigor is applying a self-generated frame to an otherwise neutral label - and that frame then actively shapes which companies enter the search at all, before any actual evaluation of technical depth, track record, or engagement structure has taken place. This is precisely why the company's founder excluded genuinely strong vendors from her shortlist without ever comparing them on the merits: the framing effect operated upstream of evaluation entirely, at the search stage, where a word choice determined which companies she even considered before any substantive comparison could occur.
 
 ## Manifera's Approach: Specificity Over Labeling
 
@@ -50,14 +50,13 @@ The "firm" versus "agency" distinction operates as a framing effect on vendor se
 
 This is Dutch Management × Vietnamese Mastery applied to positioning clarity itself: specific, direct communication about actual capability and structure, rather than relying on a label to do that communication work. Prospective clients are encouraged to skip the branding question in their first conversation entirely and start with the operational one instead - service scope, engagement model, and a reference matched to their project's complexity - since that's the information that actually predicts how the relationship will go. Learn about [Manifera's actual services](https://www.manifera.com/services/custom-software-development/) directly.
 
-## Case Study: A Nantes Founder's Label Confusion Resolved
+## Illustrative Scenario: A Nantes Founder's Label Confusion Resolved
 
-A founder at Nantes-based startup Loirevague had specifically and deliberately searched for "software development firm," genuinely believing it implied more technical rigor than "agency," narrowing her search in a way that quietly excluded several genuinely strong technical vendors who simply happened to use the word "agency" somewhere in their own branding.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Nantes-based startup had specifically and deliberately searched for "software development firm," genuinely believing it implied more technical rigor than "agency," narrowing her search in a way that quietly excluded several genuinely strong technical vendors who simply happened to use the word "agency" somewhere in their own branding.
 
 A conversation with an advisor reframed the search around the actual dimensions that mattered - engineering specialization, track record with projects at her complexity level, and engagement structure - rather than the label. This broadened her effective shortlist and led her to a vendor whose branding used "agency" but whose actual team and track record matched exactly what she'd been trying to filter for with the word "firm."
-
-> *"I'd been filtering by a word that turned out to mean almost nothing. What I actually cared about was completely evaluable without that word at all."*
-> - **Founder, Loirevague**
 
 She now deliberately runs vendor searches using neutral, criteria-based language rather than labels carrying unexamined connotations, having recognized in hindsight how much a single framed word had been silently doing on her behalf.
 

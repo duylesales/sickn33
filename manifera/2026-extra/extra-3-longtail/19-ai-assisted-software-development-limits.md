@@ -49,7 +49,7 @@ None of these replace architectural judgment, requirements discovery, or the sen
 
 Beyond the general pattern of AI accelerating pattern-matchable work while leaving judgment-heavy work largely untouched, a specific and widely reported finding from controlled research deserves attention on its own: a 2025 randomized study by the nonprofit research group METR, measuring experienced open-source developers working on real tasks in codebases they were already familiar with, found that developers using AI coding assistants were measurably slower on those tasks than developers working without them - while the same developers, surveyed afterward, believed the AI tools had made them meaningfully faster. The gap between perceived and measured productivity ran in the opposite direction from what almost everyone in the study expected going in, including the researchers themselves.
 
-This finding doesn't generalize to every task or every developer - the study's specific conditions (experienced developers, familiar large codebases, real production tasks) matter to interpreting it correctly, and other studies and contexts have found genuine speedups, particularly for less experienced developers or more boilerplate-heavy work. But it's a useful corrective to purely anecdotal claims of AI-driven speedup, because it demonstrates a specific, measurable mechanism for exactly the overclaiming pattern the Ostrelle case study below describes: a tool can feel faster to use - less friction moment to moment, less time spent staring at a blank editor - while the actual measured time to complete a task, including review and correction of the AI's output, doesn't shrink proportionally or even shrinks at all.
+This finding doesn't generalize to every task or every developer - the study's specific conditions (experienced developers, familiar large codebases, real production tasks) matter to interpreting it correctly, and other studies and contexts have found genuine speedups, particularly for less experienced developers or more boilerplate-heavy work. But it's a useful corrective to purely anecdotal claims of AI-driven speedup, because it demonstrates a specific, measurable mechanism for exactly the overclaiming pattern the company case study below describes: a tool can feel faster to use - less friction moment to moment, less time spent staring at a blank editor - while the actual measured time to complete a task, including review and correction of the AI's output, doesn't shrink proportionally or even shrinks at all.
 
 The practical lesson isn't "don't use AI coding assistants" - it's "measure, don't just ask people how it felt." Perceived speed and measured output are different variables that can move in opposite directions, which is precisely why Manifera tracks sprint output and defect rates before and after AI tool adoption rather than relying on developer self-report alone, following the same methodological caution the METR findings suggest is warranted.
 
@@ -60,16 +60,15 @@ The practical lesson isn't "don't use AI coding assistants" - it's "measure, don
 
 This is Dutch Management × Vietnamese Mastery applied to AI tooling itself: architectural judgment that AI can't replace, paired with execution velocity that AI assistance genuinely accelerates within a disciplined review process. Learn about [Manifera's technology approach](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study: A Nantes SaaS Company's AI-Assisted Sprint
+## Illustrative Scenario: A Nantes SaaS Company's AI-Assisted Sprint
 
-Ostrelle, a Nantes-based SaaS company, adopted AI coding assistants across its team expecting a roughly 2x velocity increase and instead saw a 15-20% increase in overall sprint output after several sprints - faster boilerplate and test scaffolding, but no meaningful change in the time spent on architecture decisions or requirements clarification, which had always been the larger share of the work.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
-Manifera's Amsterdam team helped Ostrelle recalibrate expectations and specifically target AI assistance at the categories of work - standard API endpoints, UI components, test scaffolding - where it genuinely delivered the largest gains, while maintaining the same senior review discipline for architecture and security-relevant code.
+A Nantes-based SaaS company adopted AI coding assistants across its team expecting a roughly 2x velocity increase and instead saw a 15-20% increase in overall sprint output after several sprints - faster boilerplate and test scaffolding, but no meaningful change in the time spent on architecture decisions or requirements clarification, which had always been the larger share of the work.
 
-> *"We'd been sold a 2x number. The real number was smaller, but it was real, and once we stopped expecting AI to do the judgment work, the tool became genuinely useful instead of a source of disappointment."*
-> - **Engineering Manager, Ostrelle**
+Manifera's Amsterdam team helped the company recalibrate expectations and specifically target AI assistance at the categories of work - standard API endpoints, UI components, test scaffolding - where it genuinely delivered the largest gains, while maintaining the same senior review discipline for architecture and security-relevant code.
 
-Ostrelle's team has since added a lightweight before/after measurement to any new tooling adoption going forward, not just AI assistants, having learned firsthand how easily a tool's felt experience can diverge from what a sprint retrospective's actual numbers show.
+The company's team has since added a lightweight before/after measurement to any new tooling adoption going forward, not just AI assistants, having learned firsthand how easily a tool's felt experience can diverge from what a sprint retrospective's actual numbers show.
 
 ## Why Perceived Speed and Measured Speed Can Diverge So Sharply
 

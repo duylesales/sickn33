@@ -56,16 +56,15 @@ The practical implication for evaluating a developer or team is that the useful 
 
 This is Dutch Management × Vietnamese Mastery applied to talent evaluation itself: governance that assembles the right depth-and-breadth composition for a project's actual needs, paired with execution built on genuine, demonstrated depth rather than a long but shallow technology list. Explore Manifera's [software development team](https://www.manifera.com/services/offshore-software-development/) composition and expertise.
 
-## Case Study: A Novi Sad Founder's Reconsidered Hire
+## Illustrative Scenario: A Novi Sad Founder's Reconsidered Hire
 
-A founder at Novi Sad-based startup Petrovaradin Tech had initially favored a freelance developer whose profile listed exposure to over fifteen different frameworks and languages, reading the breadth as evidence of strong, versatile capability for a project requiring deep, specific expertise in a particular real-time data processing stack.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at Novi a Sad-based startup had initially favored a freelance developer whose profile listed exposure to over fifteen different frameworks and languages, reading the breadth as evidence of strong, versatile capability for a project requiring deep, specific expertise in a particular real-time data processing stack.
 
 A technical advisor pointed out, during a review of the freelancer's actual project history, that none of the fifteen-plus technologies had more than a few months of documented use, and none matched the specific depth the project's core technical challenge actually required. The founder instead chose a team with demonstrated, multi-year depth in exactly the required stack, combined with reasonable collaborative range across adjacent concerns - a considerably shorter technology list, but the right shape for the project's actual needs.
 
-> *"The long list looked more impressive on paper. What it actually meant was a few months each with fifteen things, when what I needed was years with the one thing that actually mattered for my project."*
-> - **Founder, Petrovaradin Tech**
-
-Petrovaradin Tech's founder now asks specifically about depth and duration of experience with core relevant technologies during any hiring or vendor evaluation, treating a long, breadth-heavy list as a prompt for further questions rather than a positive signal on its own.
+The company's founder now asks specifically about depth and duration of experience with core relevant technologies during any hiring or vendor evaluation, treating a long, breadth-heavy list as a prompt for further questions rather than a positive signal on its own.
 
 ## Reading Technical Profiles by Shape, Not Length
 

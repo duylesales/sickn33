@@ -45,16 +45,15 @@ A CTO running an AI readiness assessment weighted correctly toward these three d
 
 This is Dutch Management × Vietnamese Mastery: European rigor in assessing the genuine binding constraint on AI readiness, paired with execution capacity that examines real data conditions firsthand rather than relying on optimistic assumptions. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly weighted AI readiness assessment prevents a mid-project discovery that data, not infrastructure, was the real constraint.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Genoa Shipping Company's Infrastructure-Only Assessment
 
-Logistica Marittima Genova S.p.A., a Genoa-based shipping-logistics company, had conducted an AI readiness assessment focused almost entirely on cloud infrastructure and computing capacity, concluding the company was ready to proceed, only to discover during actual implementation that shipment and customs data was scattered across incompatible legacy systems with inconsistent formats that the infrastructure-focused assessment had never examined.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Genoa-based shipping-logistics company had conducted an AI readiness assessment focused almost entirely on cloud infrastructure and computing capacity, concluding the company was ready to proceed, only to discover during actual implementation that shipment and customs data was scattered across incompatible legacy systems with inconsistent formats that the infrastructure-focused assessment had never examined.
 
 Manifera's subsequent readiness assessment for the company's next AI initiative included hands-on examination of representative data samples across the relevant systems, identifying the specific accessibility and consistency gaps upfront and scoping a data-readiness phase before the AI initiative's technical build began. The project proceeded with an accurate timeline that accounted for the genuine constraint from the start.
-
-> *"Our first assessment checked all the infrastructure boxes and told us we were ready. We were ready on paper and nowhere close in practice, because nobody had actually looked at the data itself. The second time, someone did, and the timeline we got was one we could actually trust."*
-> - **CTO, Logistica Marittima Genova S.p.A., Italy**
 
 ## Infrastructure-Focused Assessment vs. Manifera's Data-Weighted Readiness Assessment
 

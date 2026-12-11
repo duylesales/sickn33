@@ -43,16 +43,15 @@ Technology stack selection should favor longevity and talent availability over n
 
 This is Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool, structured so a Leiden CTO gets an honest scoping conversation before committing budget, not a vendor eager to sell the biggest possible build. Explore our approach on the [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Swiss Biotech Startup Drowning in Cross-Referenced Spreadsheets
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A biotech startup based in Basel, Switzerland was running its sample tracking and experimental results process across a combination of a legacy LIMS system and roughly fifteen interconnected spreadsheets maintained by different research staff. Data had to be manually copied between systems for every reporting cycle, and the company's Head of R&D estimated the team was losing eight to ten hours a week collectively to manual re-entry, with periodic transcription errors that required time-consuming reconciliation.
 
 Manifera scoped and built a lightweight custom data-lineage service using Python and an event-sourced data model, exposing APIs that both the existing LIMS and the reporting layer integrated against, replacing the manual spreadsheet bridge entirely. Every data change is now automatically logged with a full audit trail, and reporting that used to take two days of manual reconciliation now runs on demand. The company deliberately kept its existing LIMS and reporting tools in place - only the broken connective layer was custom-built.
-
-> *"We assumed custom software meant replacing everything we already had. Manifera built exactly the piece that was actually broken, and left the rest alone. That restraint saved us both money and disruption."*
-> - **CTO, Biotech Startup, Switzerland**
 
 ## Off-the-Shelf SaaS vs. Manifera Custom Build
 

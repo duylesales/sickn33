@@ -47,16 +47,15 @@ Fit matters as much as seniority, and it's evaluated separately. A team with str
 
 This is Dutch Management × Vietnamese Mastery in practice - European technical screening applied before Southeast Asian execution begins, so a VP of Engineering isn't left validating seniority claims alone. Review how engineers are screened and assigned on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Groningen Energy-Tech Firm's Seniority Mismatch
 
-Noorderlicht Energy Systems, a Groningen-based energy-grid software company, had engaged an offshore vendor that assigned engineers billed as "senior full-stack developers" to build a smart-grid load-balancing module. Eight weeks in, the VP of Engineering discovered the assigned team had never made an independent architecture decision - every prior project they'd worked had arrived fully specified from an internal product team - and the module's data model needed a full rework once real-world grid data exposed assumptions no one had questioned.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Groningen-based energy-grid software company had engaged an offshore vendor that assigned engineers billed as "senior full-stack developers" to build a smart-grid load-balancing module. Eight weeks in, the VP of Engineering discovered the assigned team had never made an independent architecture decision - every prior project they'd worked had arrived fully specified from an internal product team - and the module's data model needed a full rework once real-world grid data exposed assumptions no one had questioned.
 
 Manifera assessed the engagement and rebuilt the pod around two engineers with documented architecture-ownership history from prior regulated-industry work, paired with an Amsterdam-based technical lead who reviewed the revised data model against Noorderlicht's grid-compliance requirements before implementation began. The rebuilt module shipped nine weeks later with zero major rework cycles, and the VP now requires an architecture-ownership work sample from any vendor before accepting a "senior" designation.
-
-> *"We were buying job titles, not judgment. Once we saw the difference, we couldn't unsee it."*
-> - **VP of Engineering, Noorderlicht Energy Systems, Groningen**
 
 ## Generic Vendor Screening vs. Manifera Seniority Assessment
 

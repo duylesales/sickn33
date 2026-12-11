@@ -45,16 +45,15 @@ For a Heerenveen platform where release timing regularly collides with live even
 
 This is a bridge between European business standards and APAC development velocity - Amsterdam sets what "safe" means, Ho Chi Minh City makes it automatic. See how this fits our broader delivery model on the [web app development services page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Ticketing Platform That Stopped Losing Sales to Its Own Releases
 
-Alpenwerk Digital, an event-ticketing and fan-engagement platform based in Vienna, Austria, had a solid forward deployment pipeline but no automated rollback path, meaning every bad release stayed live for however long it took an engineer to notice, diagnose, and manually revert. During a high-demand concert on-sale, a broken discount-code integration stayed live for 52 minutes, causing a wave of abandoned carts during the platform's highest-traffic hour of the quarter.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An event-ticketing and fan-engagement platform based in Vienna, Austria had a solid forward deployment pipeline but no automated rollback path, meaning every bad release stayed live for however long it took an engineer to notice, diagnose, and manually revert. During a high-demand concert on-sale, a broken discount-code integration stayed live for 52 minutes, causing a wave of abandoned carts during the platform's highest-traffic hour of the quarter.
 
 Manifera's Autonomous Pod implemented blue-green deployment with synthetic checkout health checks and canary rollout with automated rollback triggers over seven weeks. In the first major on-sale event after launch, a genuine regression was caught and automatically reverted within 40 seconds of the canary traffic shift - before it ever reached the majority of users.
-
-> *"We used to find out about broken releases from angry fans on Twitter. Now the system reverts before most of our customers even notice something went wrong."*
-> - **CTO, Alpenwerk Digital, Vienna**
 
 ## No Rollback vs. Manifera Automated Rollback
 

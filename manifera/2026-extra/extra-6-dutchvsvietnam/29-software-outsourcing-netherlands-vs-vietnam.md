@@ -49,16 +49,15 @@ For a CTO building the comparison honestly: the cost differential is large and d
 
 This is Dutch Management × Vietnamese Mastery - Dutch-level accountability at a fraction of the Dutch cost base. CTOs building their comparison can review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Industrial Software Company's Structured Comparison
 
-Rhône Industrial Software, a Lyon-based industrial IoT software company, brought two proposals to its board: a Western European outsourcing firm quoting €820 per day per senior engineer, and an Amsterdam-governed Vietnam pod quoting €310 per day for equivalent seniority, with Dutch legal accountability built into the contract. The CTO built a structured five-variable comparison rather than presenting a preference, and the board approved the Vietnam pod based on the documented risk-adjusted cost differential.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based industrial IoT software company brought two proposals to its board: a Western European outsourcing firm quoting €820 per day per senior engineer, and an Amsterdam-governed Vietnam pod quoting €310 per day for equivalent seniority, with Dutch legal accountability built into the contract. The CTO built a structured five-variable comparison rather than presenting a preference, and the board approved the Vietnam pod based on the documented risk-adjusted cost differential.
 
 The pod started within eight days of contract signing and delivered the company's device-fleet management module on the committed twelve-week timeline, at roughly 62% lower total cost than the Western European quote for the same scope and seniority.
-
-> *"Once I laid out the comparison variable by variable instead of just picking the option I was more comfortable with, the board didn't need convincing - the numbers did that."*
-> - **CTO, Rhône Industrial Software**
 
 ## Dutch Software Outsourcing Company vs. Amsterdam-Governed Vietnam Pod
 

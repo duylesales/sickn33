@@ -64,16 +64,15 @@ Patterns across AI vendor engagements worth weighing before a final decision:
 
 This reflects Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub built specifically for the operational half of AI delivery that demo-stage vendors skip. Review the delivery model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish SaaS Company's Abandoned AI Pilot
 
-Nordkyst Analytics ApS, a SaaS company based in Aarhus, Denmark, had commissioned an AI software development company to build a churn-prediction model that performed impressively in the initial demo. Six months after launch, nobody on the internal team had retrained it, model accuracy had visibly degraded, and the original vendor's contract had no retraining clause at all - the engagement had simply ended at "delivered," leaving the client with a decaying model and no clear next step.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A SaaS company based in Aarhus, Denmark had commissioned an AI software development company to build a churn-prediction model that performed impressively in the initial demo. Six months after launch, nobody on the internal team had retrained it, model accuracy had visibly degraded, and the original vendor's contract had no retraining clause at all - the engagement had simply ended at "delivered," leaving the client with a decaying model and no clear next step.
 
 Manifera rebuilt the pipeline with automated drift monitoring, a quarterly retraining cadence written into the delivery plan, and direct integration into the client's existing CRM so churn-risk flags reached the customer-success team automatically rather than sitting in an unused dashboard. Model accuracy has held steady for over a year since, and adoption by the customer-success team went from near-zero to a daily working tool within the first month.
-
-> *"The first vendor built us a model. Manifera built us a system that keeps working after launch, which turned out to be the actual thing we needed and didn't know to ask for the first time around."*
-> - **VP of Product, Nordkyst Analytics ApS, Denmark**
 
 ## Demo-Stage AI Vendors vs. Manifera's Production-Grade Standard
 

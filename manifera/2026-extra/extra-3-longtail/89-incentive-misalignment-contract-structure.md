@@ -56,16 +56,15 @@ This distinction matters for how a founder or CTO should read this article's arg
 
 This is Dutch Management × Vietnamese Mastery applied to contract design itself: governance that structures incentives deliberately rather than trusting goodwill to compensate for a misaligned payment model, paired with execution consistent enough that incentive alignment is reinforced by track record, not just contract language. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to engagement structuring.
 
-## Case Study: A Iași Company's Contract Redesign
+## Illustrative Scenario: A Iași Company's Contract Redesign
 
-Moldova Tech Solutions, a Iași-based logistics software company, had operated under a pure hourly contract with a previous vendor for over a year, watching estimated hours consistently run over without a clear way to distinguish genuine scope complexity from the incentive misalignment mechanism design theory predicts a pure hourly structure would produce.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Iași-based logistics software company had operated under a pure hourly contract with a previous vendor for over a year, watching estimated hours consistently run over without a clear way to distinguish genuine scope complexity from the incentive misalignment mechanism design theory predicts a pure hourly structure would produce.
 
 Manifera's Amsterdam team proposed restructuring the engagement around milestone-based payment tied to specific, verifiable deliverables, with a capped hourly component for genuinely uncertain scope elements and explicit quality gates independent of the payment structure entirely. The redesigned contract gave both sides a shared, aligned interest in efficient, verifiable delivery rather than relying on trust alone to bridge an unaddressed structural gap.
 
-> *"We'd assumed the overruns were about complexity or maybe dishonesty. It was neither - it was just a contract that never gave anyone a real financial reason to move faster, restructured now so that reason actually exists."*
-> - **CTO, Moldova Tech Solutions**
-
-Moldova Tech Solutions now evaluates every new vendor contract explicitly for incentive alignment, asking directly whether the payment structure rewards the outcome the company actually wants before signing, rather than assuming professionalism alone will bridge whatever gap the structure leaves open - a distinction the CTO now frames explicitly as fixing the structure, not questioning any particular vendor's honesty.
+The company now evaluates every new vendor contract explicitly for incentive alignment, asking directly whether the payment structure rewards the outcome the company actually wants before signing, rather than assuming professionalism alone will bridge whatever gap the structure leaves open - a distinction the CTO now frames explicitly as fixing the structure, not questioning any particular vendor's honesty.
 
 ## Contract Structures and Their Incentive Alignment
 

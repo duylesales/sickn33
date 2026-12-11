@@ -44,7 +44,7 @@ The DevOps Research and Assessment (DORA) program, whose multi-year findings wer
 
 What makes this research directly relevant to the MVP-to-scale-up transition is a specific, counterintuitive finding that runs through the DORA program's work: the practices that predict high performance - automated testing, small and frequent deployments, documented architecture, fast recovery from incidents - are not naturally occurring behaviors that teams drift into as they grow. They're deliberate practices that have to be built in, and teams optimized purely for early-stage speed often have to unlearn some of their MVP-era habits rather than simply scale them up, because "ship fast without much process" and "ship fast reliably at scale" turn out to require different underlying disciplines, not just more of the same discipline applied to a bigger codebase.
 
-This is precisely the gap Vellmark's technical due diligence process below exposed: an early-stage vendor optimized correctly for MVP-stage speed, but the absence of documented architecture and load-tested database design meant none of the practices DORA's research associates with high scale-up performance had been built in along the way. The transition isn't a matter of the same team simply working harder or longer as the company grows - it requires deliberately adopting a different, measurable set of engineering practices, the same ones DORA's research has spent years identifying and validating across a large sample of real organizations.
+This is precisely the gap the company's technical due diligence process below exposed: an early-stage vendor optimized correctly for MVP-stage speed, but the absence of documented architecture and load-tested database design meant none of the practices DORA's research associates with high scale-up performance had been built in along the way. The transition isn't a matter of the same team simply working harder or longer as the company grows - it requires deliberately adopting a different, measurable set of engineering practices, the same ones DORA's research has spent years identifying and validating across a large sample of real organizations.
 
 ## Manifera's Approach: Built for the Transition, Not Just One Stage
 
@@ -53,16 +53,15 @@ This is precisely the gap Vellmark's technical due diligence process below expos
 
 This is Dutch Management × Vietnamese Mastery applied to the scaling relationship itself: European compliance and process maturity paired with delivery capacity that grows alongside the client rather than requiring a vendor switch at the exact moment switching is most disruptive. A second or third pod, when the roadmap calls for it, is staffed from the same pool of engineers already familiar with Manifera's documentation and code review standards, keeping the ramp-up for added capacity measured in days rather than the months a brand-new vendor relationship would require. Learn about Manifera's [way of working](https://www.manifera.com/about-us/our-way-of-working/) across growth stages.
 
-## Case Study: A Berlin Marketplace's Series B Transition
+## Illustrative Scenario: A Berlin Marketplace's Series B Transition
 
-Vellmark, a Berlin-based B2B marketplace, had built its MVP with a small local agency well-suited to early-stage speed. Ahead of a Series B round, technical due diligence flagged the absence of documented architecture decisions and a database design that hadn't been load-tested past 10,000 concurrent users, against a roadmap projecting 150,000 within a year.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Berlin-based B2B marketplace had built its MVP with a small local agency well-suited to early-stage speed. Ahead of a Series B round, technical due diligence flagged the absence of documented architecture decisions and a database design that hadn't been load-tested past 10,000 concurrent users, against a roadmap projecting 150,000 within a year.
 
 Manifera's Amsterdam team ran an architecture audit, documented existing decisions, and redesigned the database layer for the projected scale, while the Vietnam pod implemented the changes without disrupting ongoing feature development. The due-diligence gap closed before the round, and the platform has since handled traffic well past the original 10,000-user ceiling.
 
-> *"Our original agency wasn't wrong for where we started. We just needed a partner who could grow with the traffic curve, not just the feature list."*
-> - **CTO, Vellmark**
-
-Vellmark's engineering team has since started tracking its own deployment frequency and change failure rate internally, treating the two DORA metrics as an early warning system for whether the team's practices are keeping pace with the platform's growing scale, rather than waiting for the next due-diligence process to reveal a gap.
+The company's engineering team has since started tracking its own deployment frequency and change failure rate internally, treating the two DORA metrics as an early warning system for whether the team's practices are keeping pace with the platform's growing scale, rather than waiting for the next due-diligence process to reveal a gap.
 
 ## Measuring Your Own Readiness With the Same Indicators
 

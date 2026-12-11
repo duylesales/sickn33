@@ -43,16 +43,15 @@ The third is a defined rollback threshold and procedure - a clear, pre-agreed po
 
 This is Dutch Management × Vietnamese Mastery - cutover discipline engineered specifically to protect order fulfillment through a system transition. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Furniture Manufacturer's Cutover Incident
 
-Nordisk Møbelproduktion A/S, a furniture manufacturer based in Aarhus, Denmark, had replaced its ERP system with a cutover plan that focused primarily on the new system's setup and lacked a rehearsed runbook or defined rollback threshold. Cutover day produced a batch of duplicated orders and several inventory discrepancies that weren't caught until the production floor was already working from incorrect data, costing two days of confused, partially re-worked production.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A furniture manufacturer based in Aarhus, Denmark had replaced its ERP system with a cutover plan that focused primarily on the new system's setup and lacked a rehearsed runbook or defined rollback threshold. Cutover day produced a batch of duplicated orders and several inventory discrepancies that weren't caught until the production floor was already working from incorrect data, costing two days of confused, partially re-worked production.
 
 Manifera ran the subsequent phase-two rollout with full data-migration validation, a rehearsed cutover runbook tested against a staging environment mirroring real production volume, and a pre-agreed rollback threshold. The phase-two cutover completed without a single order or inventory discrepancy, and the production floor experienced no disruption.
-
-> *"The first cutover taught us the hard way that features weren't the risk. The transition itself was the risk, and nobody had actually rehearsed it before we did it for real."*
-> - **CTO, Nordisk Møbelproduktion A/S, Denmark**
 
 ## Feature-Focused Migration vs. Manifera's Cutover-Disciplined Approach
 

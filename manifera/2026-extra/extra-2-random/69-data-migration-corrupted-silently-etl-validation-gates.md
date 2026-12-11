@@ -43,16 +43,15 @@ The fourth mandate is a rollback strategy that is tested before the migration ru
 
 This is Dutch Management × Vietnamese Mastery: European data-governance discipline that treats migration correctness as a non-negotiable acceptance criterion, paired with execution capacity that can build validation-hardened pipelines at the speed the modernization timeline requires. Learn more about [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) and how data-migration engagements are structured around validation, not just transportation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels HealthTech's Silent Currency Corruption
 
-MediBridge, a Brussels-based healthcare billing platform, migrated their patient-billing database from a legacy Oracle system to PostgreSQL as part of a cloud modernization project. The migration script processed 1.8 million billing records and completed without errors. Record counts matched. Schema validation passed. The team moved on. Seven weeks later, a hospital client reported that a subset of their invoices showed amounts approximately 15% lower than expected - and the investigation revealed that the migration's decimal-precision handling had truncated amounts for records exceeding six decimal places in the source system, silently rounding down 89,000 billing records. The total financial impact was €2.1 million in under-billed charges across forty-three hospital clients.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Brussels-based healthcare billing platform migrated their patient-billing database from a legacy Oracle system to PostgreSQL as part of a cloud modernization project. The migration script processed 1.8 million billing records and completed without errors. Record counts matched. Schema validation passed. The team moved on. Seven weeks later, a hospital client reported that a subset of their invoices showed amounts approximately 15% lower than expected - and the investigation revealed that the migration's decimal-precision handling had truncated amounts for records exceeding six decimal places in the source system, silently rounding down 89,000 billing records. The total financial impact was €2.1 million in under-billed charges across forty-three hospital clients.
 
 Manifera was brought in to build the remediation and, critically, to redesign the migration pipeline with proper validation gates for the second phase of the modernization. The team implemented field-level reconciliation across a 25,000-record random sample for every migration batch, semantic validation rules for financial fields (currency consistency, decimal precision preservation, negative-value handling), transformation-audit logging for every type conversion and format normalization, and a tested rollback procedure validated against the staging environment before every production run. The second phase migrated 3.2 million records with zero post-migration data-quality incidents.
-
-> *"The migration 'succeeded' - the script finished, the records arrived, the counts matched. What nobody checked was whether the numbers in those records were still correct. That distinction cost us €2.1 million."*
-> - **CTO, MediBridge**
 
 ## Completion-Only Migration vs. Validation-Gated Migration
 

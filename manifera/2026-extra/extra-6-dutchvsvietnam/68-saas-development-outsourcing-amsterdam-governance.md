@@ -45,16 +45,15 @@ The fourth, and the one that ties the first three together financially, is the a
 
 This is Dutch Management × Vietnamese Mastery in practice - an EU-accountable governance layer built for the specific risk profile of a live SaaS product, wrapped around a cost-efficient Vietnam-based execution team. CFOs evaluating offshore software development services for a SaaS product can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona SaaS Company's SLA Near-Miss
 
-Litoral Cloud S.L., a Barcelona-based logistics-SaaS company, had an existing offshore engagement with no governance layer when a database migration, deployed without independent review, degraded query performance across the platform during peak hours - triggering an SLA breach warning from its largest enterprise customer, whose contract carried a service-credit penalty clause.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Barcelona-based logistics-SaaS company had an existing offshore engagement with no governance layer when a database migration, deployed without independent review, degraded query performance across the platform during peak hours - triggering an SLA breach warning from its largest enterprise customer, whose contract carried a service-credit penalty clause.
 
 The CFO brought in Manifera to restructure the engagement under Amsterdam governance before the next major deployment. The Amsterdam team instituted a pre-deployment architecture review specifically for changes with platform-wide blast radius, and reworked the data-residency documentation to reflect a healthcare customer's requirements added after the original contract was scoped. No further SLA incidents occurred in the following two quarters.
-
-> *"We came within one incident of triggering real financial penalties in an enterprise contract. Amsterdam governance is the reason our next three deployments didn't repeat that."*
-> - **CFO, Litoral Cloud S.L., Barcelona**
 
 ## Ungoverned Offshore SaaS Vendor vs. Manifera Amsterdam-Governed Pod
 

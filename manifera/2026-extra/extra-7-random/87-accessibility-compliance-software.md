@@ -45,16 +45,15 @@ A CMO who installs an automated accessibility scanning widget, watches the repor
 
 This is Dutch Management × Vietnamese Mastery: European rigor in defining what genuine WCAG compliance actually requires, paired with execution capacity that keeps accessibility built into every subsequent release rather than treating it as a one-time fix. Learn more about [Manifera's web app development](https://www.manifera.com/services/web-app-develop/) and how a compliance process combining automated and manual testing closes the gap a scanning tool alone leaves open.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Athens Retailer's Clean Scan, Real Legal Exposure
 
-Προσβασιμότητα Ψηφιακή Αθήνα ΕΠΕ, an Athens-based online retail company, had installed an automated accessibility scanning widget and maintained a consistently clean error report for over a year, only to receive a formal accessibility complaint referencing specific keyboard-navigation and screen reader barriers on its checkout flow - barriers the automated scan had never been capable of detecting.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Athens-based online retail company had installed an automated accessibility scanning widget and maintained a consistently clean error report for over a year, only to receive a formal accessibility complaint referencing specific keyboard-navigation and screen reader barriers on its checkout flow - barriers the automated scan had never been capable of detecting.
 
 Manifera conducted a full manual audit combining keyboard-only navigation testing and real screen reader testing against the site's key user flows, identified and remediated the specific barriers named in the complaint along with several others the scan had missed, and integrated accessibility checks into the company's ongoing content publishing workflow to prevent regression. The company resolved the complaint and now runs quarterly manual spot-checks alongside continuous automated scanning.
-
-> *"We had a dashboard showing zero accessibility errors for over a year, and it turned out that dashboard had never once tested whether someone using a screen reader could actually check out. The scan wasn't wrong about what it measured, it just wasn't measuring the thing that actually mattered."*
-> - **CMO, Προσβασιμότητα Ψηφιακή Αθήνα ΕΠΕ, Greece**
 
 ## Scan-Only Compliance vs. Manifera's Combined Compliance Process
 

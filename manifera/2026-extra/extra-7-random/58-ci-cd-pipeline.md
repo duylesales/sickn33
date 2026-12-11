@@ -47,16 +47,15 @@ A VP of Engineering who tracks pipeline duration explicitly, parallelizes genuin
 
 This is Dutch Management × Vietnamese Mastery: European discipline in measuring what CI/CD is actually for, paired with execution capacity that builds pipelines optimized for genuine speed. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how a genuinely fast CI/CD pipeline delivers the productivity value automation alone doesn't.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cluj Software Company's Slow-But-Automated Pipeline
 
-Soluții Software Cluj S.R.L., a Cluj-based software company, had a fully automated CI/CD pipeline that had grown to over 40 minutes of wall-clock time as its test suite expanded over two years, with developers routinely context-switching to other work while waiting and losing meaningful time reorienting when the pipeline finally completed, a cost the company had never explicitly measured or addressed since the pipeline was technically working as automated.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Cluj-based software company had a fully automated CI/CD pipeline that had grown to over 40 minutes of wall-clock time as its test suite expanded over two years, with developers routinely context-switching to other work while waiting and losing meaningful time reorienting when the pipeline finally completed, a cost the company had never explicitly measured or addressed since the pipeline was technically working as automated.
 
 Manifera helped restructure the pipeline around parallelized test execution and fast-feedback-first ordering, reducing typical feedback time for common failures to under 8 minutes while maintaining full test coverage in the complete pipeline. Developer-reported context-switching friction, tracked through an internal team survey before and after, dropped substantially, and the company's release cadence increased measurably within the following quarter.
-
-> *"Our pipeline was automated, which we thought meant it was done. It just meant nobody had to click a button. Once we actually measured how long developers were waiting and context-switching, we realized 'automated' and 'fast' were completely different problems, and we'd only ever solved the first one."*
-> - **VP of Engineering, Soluții Software Cluj S.R.L., Romania**
 
 ## Automated-Only Pipeline vs. Manifera's Speed-Optimized Pipeline
 

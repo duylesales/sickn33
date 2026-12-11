@@ -58,16 +58,15 @@ This distinction matters practically for how an insurtech founder or COO should 
 
 This is Dutch Management × Vietnamese Mastery applied to insurtech platform development itself: governance that scopes regulatory reporting as a core requirement from the start, paired with execution capable of building the structured data architecture that requirement actually demands. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for regulated insurtech platforms.
 
-## Case Study: A Wiesbaden Insurer's Rescoped Claims Platform
+## Illustrative Scenario: A Wiesbaden Insurer's Rescoped Claims Platform
 
-Rheingau Assekuranz, a Wiesbaden-based regional insurer, had commissioned a digital claims platform from a previous vendor focused entirely on the policyholder-facing workflow, with Solvency II reporting treated as a "we'll handle it in phase two" item. Eighteen months into live operation, with several thousand claims processed, the company's actuarial team discovered the platform had never captured claim development history at the granularity needed for accurate technical provisions reporting, meaning that data was permanently unavailable for every claim already processed.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Wiesbaden-based regional insurer had commissioned a digital claims platform from a previous vendor focused entirely on the policyholder-facing workflow, with Solvency II reporting treated as a "we'll handle it in phase two" item. Eighteen months into live operation, with several thousand claims processed, the company's actuarial team discovered the platform had never captured claim development history at the granularity needed for accurate technical provisions reporting, meaning that data was permanently unavailable for every claim already processed.
 
 Manifera's Amsterdam team, engaged for the platform's redesign, worked directly with Rheingau's actuarial team to rebuild the claims data model around Solvency II's reporting categories and claim development tracking from the ground up, and built a dedicated QRT export layer. Going forward, all newly processed claims captured the necessary regulatory data correctly; the company worked with its actuarial team separately to estimate development patterns for the historical gap as best as available data allowed.
 
-> *"We'd been told compliance reporting could be phase two. Nobody told us that meant we'd permanently lose the ability to report accurately on everything processed before phase two actually happened."*
-> - **CFO, Rheingau Assekuranz**
-
-Rheingau Assekuranz now requires actuarial sign-off on any claims system data model before development begins, treating regulatory reporting architecture as a phase-one requirement for any future platform work, not a later addition.
+The company now requires actuarial sign-off on any claims system data model before development begins, treating regulatory reporting architecture as a phase-one requirement for any future platform work, not a later addition.
 
 ## Claims Platform Scoping: Customer-First vs. Regulation-Aware
 

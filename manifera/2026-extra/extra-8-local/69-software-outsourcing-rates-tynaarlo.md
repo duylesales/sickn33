@@ -72,16 +72,15 @@ Manifera structures its rate to make the variables a CTO actually needs visible 
 
 This means the rate a CTO sees already reflects what a comparable in-house senior review process would otherwise need to catch after the fact. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Logistics-Tech Firm's Rate Reckoning
 
-Fretlogique SAS, a freight-logistics software provider based in Lille, France, had selected an outsourcing vendor purely on the lowest quoted hourly rate, only to find within the first quarter that a senior in-house engineer was spending close to half his time correcting inconsistent code and filling in missing test coverage the vendor's rate had never included.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A freight-logistics software provider based in Lille, France had selected an outsourcing vendor purely on the lowest quoted hourly rate, only to find within the first quarter that a senior in-house engineer was spending close to half his time correcting inconsistent code and filling in missing test coverage the vendor's rate had never included.
 
 Manifera ran a decomposed rate comparison with Fretlogique's CTO before the switch, itemizing seniority mix, included QA, and architectural ownership against the incumbent vendor's actual delivered output. A paid pilot with the Ho Chi Minh City pod tracked in-house review time explicitly, showing it dropped to near zero within the first month once code review and testing were included as standard rather than billed separately.
-
-> *"Our old vendor's rate was 25% cheaper on the invoice and nearly 40% more expensive once we counted what our own senior engineer was spending fixing their output. Seeing that number in writing was what finally changed the decision."*
-> - **CTO, Fretlogique SAS, France**
 
 ## Headline Rate Comparison vs. Manifera Decomposed Rate
 

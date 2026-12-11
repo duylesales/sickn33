@@ -57,7 +57,7 @@ A consistent pattern across public sector platform cost underestimation: an init
 
 A specific, practical point worth naming directly: a development team's own genuine prior experience delivering public sector projects specifically is itself a meaningful cost and risk factor, distinct from general technical competence. A team with strong commercial software delivery experience but no genuine prior public sector delivery history is considerably more likely to produce exactly the kind of commercial-norms-based estimate this article describes, not through any lack of skill, but simply because the specific requirements this article covers aren't part of standard commercial software delivery practice and aren't something a team naturally anticipates without direct prior exposure to public sector delivery specifically.
 
-This is a specific, practical reason a public sector procurement evaluation should weight a vendor's genuine, specific public sector delivery track record meaningfully in its own right, not simply as one general competence signal among many equally weighted factors - a vendor with direct prior public sector experience is considerably more likely to produce an initial cost estimate that's actually realistic from the start, avoiding the disruptive mid-project cost correction Ayuntamiento Digital Alcalá experienced in the case study below, simply because the specific cost categories this article describes are already a familiar, anticipated part of that vendor's standard scoping process rather than a gap discovered only once the project is already underway.
+This is a specific, practical reason a public sector procurement evaluation should weight a vendor's genuine, specific public sector delivery track record meaningfully in its own right, not simply as one general competence signal among many equally weighted factors - a vendor with direct prior public sector experience is considerably more likely to produce an initial cost estimate that's actually realistic from the start, avoiding the disruptive mid-project cost correction the company experienced in the scenario below, simply because the specific cost categories this article describes are already a familiar, anticipated part of that vendor's standard scoping process rather than a gap discovered only once the project is already underway.
 
 ## Manifera's Approach: Realistic Public Sector Platform Cost Scoping From the Start
 
@@ -66,16 +66,15 @@ This is a specific, practical reason a public sector procurement evaluation shou
 
 This is Dutch Management × Vietnamese Mastery applied to public sector platform cost estimation itself: governance that scopes the full, realistic cost picture including public-sector-specific requirements before a project begins, paired with execution capable of building genuinely compliant, production-ready government technology. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for public sector and government technology platforms.
 
-## Case Study: A Alcalá de Henares Agency's Corrected Budget
+## Illustrative Scenario: A Alcalá de Henares Agency's Corrected Budget
 
-Ayuntamiento Digital Alcalá, an Alcalá de Henares-based municipal digital services department, had received an initial platform quote from a previous vendor scoped using commercial software development norms, without a corresponding cost model for genuine architectural accessibility compliance, formal government security certification, or integration with the municipality's several genuinely legacy backend systems.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Alcalá de Henares-based municipal digital services department had received an initial platform quote from a previous vendor scoped using commercial software development norms, without a corresponding cost model for genuine architectural accessibility compliance, formal government security certification, or integration with the municipality's several genuinely legacy backend systems.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling accessibility architecture, formal security certification requirements, and a detailed legacy system integration assessment, revealing that these public-sector-specific categories alone represented a substantially larger investment than the original commercially-scoped quote had suggested.
 
-> *"The original quote read like a good commercial software estimate, which is exactly the problem - we're not building commercial software. Once we scoped against what our actual accessibility, security, and legacy integration requirements really were, the picture was genuinely different, but it was the number we needed before committing to a public budget and timeline."*
-> - **IT Director, Ayuntamiento Digital Alcalá**
-
-Ayuntamiento Digital Alcalá proceeded with a realistically scoped platform build meeting its genuine public sector requirements, avoiding a mid-project scope and budget crisis its original commercially-scoped estimate would have risked once these requirements surfaced during development, a considerably harder correction to make gracefully within a public budget cycle than getting the scope right from the initial proposal.
+The company proceeded with a realistically scoped platform build meeting its genuine public sector requirements, avoiding a mid-project scope and budget crisis its original commercially-scoped estimate would have risked once these requirements surfaced during development, a considerably harder correction to make gracefully within a public budget cycle than getting the scope right from the initial proposal.
 
 ## Commercial-Norms Estimate vs. Realistically Scoped Public Sector Estimate
 

@@ -50,18 +50,17 @@ A discovery call is, in exactly this sense, a revealed-preference test of a vend
 
 This is Dutch Management × Vietnamese Mastery applied to the very first conversation: discovery discipline paired with follow-through that demonstrates the call's content genuinely mattered. [Schedule a free consultation](https://www.manifera.com/contact-us/) and evaluate this exact list on us.
 
-## Case Study: A Cardiff Founder's Comparative Calls
+## Illustrative Scenario: A Cardiff Founder's Comparative Calls
 
-A founder at Cardiff-based startup Taffwyn Health took discovery calls with four vendors for a patient-scheduling platform, later comparing notes using a version of this exact checklist. Two vendors launched directly into a pitch within the first five minutes without asking about her specific compliance requirements. One asked general questions but sent a clearly templated follow-up proposal. The fourth - Manifera - spent twenty minutes asking about her specific healthcare compliance needs before discussing approach at all, with a technical lead present, and the follow-up proposal directly referenced the compliance requirements discussed.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-> *"I almost didn't notice how different those four calls actually were until I compared my notes side by side. The differences predicted exactly what I later confirmed through references."*
-> - **Founder, Taffwyn Health**
+A founder at a Cardiff-based startup took discovery calls with four vendors for a patient-scheduling platform, later comparing notes using a version of this exact checklist. Two vendors launched directly into a pitch within the first five minutes without asking about her specific compliance requirements. One asked general questions but sent a clearly templated follow-up proposal. The fourth - Manifera - spent twenty minutes asking about her specific healthcare compliance needs before discussing approach at all, with a technical lead present, and the follow-up proposal directly referenced the compliance requirements discussed.
 
 The founder now explicitly separates what a vendor says about their process from what she directly observes them doing on the call itself, treating any gap between the two as more informative than either signal read in isolation would be.
 
 ## Reading the Gap Between Claim and Behavior
 
-The most useful diagnostic a founder can apply, drawing directly on Samuelson's framework, isn't simply observing behavior in isolation - it's comparing a vendor's stated claims against their revealed behavior on the same call and noting the size of any gap. A vendor who explicitly claims to prioritize discovery and then spends eighteen of twenty minutes pitching is revealing a meaningful discrepancy between stated and revealed preference, a discrepancy that Taffwyn Health's two pitch-first vendors displayed clearly once the founder began comparing what they'd claimed in earlier marketing materials against what they actually did live on the call.
+The most useful diagnostic a founder can apply, drawing directly on Samuelson's framework, isn't simply observing behavior in isolation - it's comparing a vendor's stated claims against their revealed behavior on the same call and noting the size of any gap. A vendor who explicitly claims to prioritize discovery and then spends eighteen of twenty minutes pitching is revealing a meaningful discrepancy between stated and revealed preference, a discrepancy that the company's two pitch-first vendors displayed clearly once the founder began comparing what they'd claimed in earlier marketing materials against what they actually did live on the call.
 
 ## Discovery Call Signals
 

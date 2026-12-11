@@ -54,16 +54,15 @@ A company that struggles to move fast enough internally to keep pace with genuin
 
 This is Dutch Management × Vietnamese Mastery applied to the shadow IT problem itself: governance that makes the approved path genuinely fast, paired with execution capacity that removes the bandwidth excuse driving unapproved adoption. Explore Manifera's [dedicated software development team](https://www.manifera.com/services/offshore-software-development/) model.
 
-## Case Study: A Aveiro Manufacturer's Shadow Discovery
+## Illustrative Scenario: A Aveiro Manufacturer's Shadow Discovery
 
-Ílhavo Componentes, an Aveiro-based manufacturer, conducted its first comprehensive shadow IT audit after a near-miss data exposure incident traced back to a departmental spreadsheet system nobody in IT knew existed. The audit found eleven additional unapproved tools in active, business-critical use across the company, several handling customer or supplier data that should have fallen under the same governance standards as the approved systems.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Aveiro-based manufacturer conducted its first comprehensive shadow IT audit after a near-miss data exposure incident traced back to a departmental spreadsheet system nobody in IT knew existed. The audit found eleven additional unapproved tools in active, business-critical use across the company, several handling customer or supplier data that should have fallen under the same governance standards as the approved systems.
 
 Manifera's Amsterdam team, engaged to help both remediate the immediate gaps and address the underlying capacity issue, found that most of the shadow tools had emerged specifically because IT's internal team, chronically understaffed relative to request volume, had a multi-month backlog for any new tool request - department heads had learned, correctly, that going around the process was often the only way to get a genuine need addressed in a reasonable timeframe.
 
-> *"We'd been treating shadow IT as a discipline problem. It was actually a capacity problem - people weren't ignoring the process to be difficult, they were routing around a bottleneck that made the process itself unreasonably slow."*
-> - **IT Director, Ílhavo Componentes**
-
-Ílhavo Componentes now maintains a dedicated team relationship specifically to keep the approved development backlog short enough that shadow IT stops being the faster option, alongside a genuine fast-track review path for low-risk requests. The IT Director specifically cites Haag and Eckhardt's research when explaining the revised approach to company leadership, framing the response explicitly around capacity rather than discipline.
+The company now maintains a dedicated team relationship specifically to keep the approved development backlog short enough that shadow IT stops being the faster option, alongside a genuine fast-track review path for low-risk requests. The IT Director specifically cites Haag and Eckhardt's research when explaining the revised approach to company leadership, framing the response explicitly around capacity rather than discipline.
 
 ## Why Shadow IT Persists Despite Policy
 

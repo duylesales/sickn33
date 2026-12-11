@@ -45,16 +45,15 @@ A CEO reviewing a new product redesign in a polished stakeholder presentation al
 
 This is Dutch Management × Vietnamese Mastery: European rigor in validating design against real user behavior, paired with execution capacity that turns validated design decisions into a consistent, accessible product at scale. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and [web app development](https://www.manifera.com/services/web-app-develop/) services and how UX/UI design services can deliver a product that performs, not just presents well.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan SaaS Company's Beautiful Redesign With Flat Conversion
 
-Disegno Digitale Milano S.r.l., a Milan-based SaaS company serving small business accounting teams, had shipped a full visual redesign that received unanimous internal praise, only to find signup-to-activation conversion unchanged three months post-launch, with a subsequent usability review revealing that first-time users consistently got lost in a restructured navigation that made intuitive sense to the internal team but not to someone encountering the product cold.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Milan-based SaaS company serving small business accounting teams had shipped a full visual redesign that received unanimous internal praise, only to find signup-to-activation conversion unchanged three months post-launch, with a subsequent usability review revealing that first-time users consistently got lost in a restructured navigation that made intuitive sense to the internal team but not to someone encountering the product cold.
 
 Manifera ran moderated usability testing with real prospective users against the existing redesign, identified the specific navigation and information architecture points causing drop-off, and rebuilt the onboarding flow's structure around what testing showed users actually needed to find first. Activation conversion improved substantially within the following quarter, validated against the same before-and-after metric that had shown no movement after the original redesign.
-
-> *"Everyone internally loved the new look, and for three months the numbers told us that didn't matter at all. We'd optimized for a room full of people who already knew where everything was, not for the person opening the product for the first time."*
-> - **CEO, Disegno Digitale Milano S.r.l., Italy**
 
 ## Presentation-Optimized Redesign vs. Manifera's Usability-Validated Design
 

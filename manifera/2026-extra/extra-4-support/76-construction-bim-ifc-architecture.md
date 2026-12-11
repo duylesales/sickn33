@@ -44,7 +44,7 @@ A specific, concrete business consequence of this architectural choice: a constr
 
 ## Why This Gap Is Especially Common Among Startups Built Around a Single Early Client's Tool Stack
 
-A specific reason this architectural mismatch shows up repeatedly among construction technology startups specifically, as it did at Costruzioni Digitali Terni below: an early-stage startup's first significant client relationship often shapes foundational product decisions more than a founder might later realize, since building specifically and efficiently for that first client's actual tool stack is a genuinely reasonable, pragmatic early-stage priority. The risk isn't in that initial pragmatic choice - it's in not recognizing explicitly that this choice was made for a specific client's circumstances rather than representing a deliberate, generalizable architecture decision, meaning the platform's actual applicability to the broader, genuinely tool-diverse construction market remains untested and potentially considerably narrower than the founding team assumes until a meaningfully different second or third client relationship actually surfaces the gap.
+A specific reason this architectural mismatch shows up repeatedly among construction technology startups specifically, as it did at the company below: an early-stage startup's first significant client relationship often shapes foundational product decisions more than a founder might later realize, since building specifically and efficiently for that first client's actual tool stack is a genuinely reasonable, pragmatic early-stage priority. The risk isn't in that initial pragmatic choice - it's in not recognizing explicitly that this choice was made for a specific client's circumstances rather than representing a deliberate, generalizable architecture decision, meaning the platform's actual applicability to the broader, genuinely tool-diverse construction market remains untested and potentially considerably narrower than the founding team assumes until a meaningfully different second or third client relationship actually surfaces the gap.
 
 This is a specific instance of a broader pattern worth naming directly across many of the technical case studies in this collection: an architecture decision that's genuinely correct and efficient for a startup's specific first customer can quietly become an unexamined default that doesn't actually generalize, and a founding team benefits from periodically and deliberately asking whether foundational architecture decisions reflect genuine, considered choices about the platform's target market, or simply reflect whatever happened to work for the specific circumstances of the earliest customer relationship that shaped the product's initial build.
 
@@ -59,16 +59,15 @@ A related, practical consideration worth naming directly: government agencies an
 
 This is Dutch Management × Vietnamese Mastery applied to construction technology platform development itself: governance that scopes building data architecture around genuine cross-tool interoperability, paired with execution capable of building standards-compliant, semantically rich building data infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for construction technology and BIM coordination platforms.
 
-## Case Study: A Terni Construction Tech Startup's Architecture Correction
+## Illustrative Scenario: A Terni Construction Tech Startup's Architecture Correction
 
-Costruzioni Digitali Terni, a Terni-based construction technology startup, had built an initial project coordination platform around a single, popular proprietary BIM format, adequate for projects where the general contractor's team used that specific tool consistently. As the company pursued larger, more complex projects involving multiple specialty subcontractors using genuinely different design tools, the platform's proprietary-format-only architecture couldn't ingest a meaningful share of actual project participants' model data without a fragile, information-losing conversion process.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Terni-based construction technology startup had built an initial project coordination platform around a single, popular proprietary BIM format, adequate for projects where the general contractor's team used that specific tool consistently. As the company pursued larger, more complex projects involving multiple specialty subcontractors using genuinely different design tools, the platform's proprietary-format-only architecture couldn't ingest a meaningful share of actual project participants' model data without a fragile, information-losing conversion process.
 
 Manifera's Amsterdam team rebuilt the platform's core building data architecture around native IFC support, with proper handling of IFC's object relationships and metadata, and built validation logic specifically surfacing data quality issues in imported models from the genuinely varied source tools real projects actually involve.
 
-> *"We'd built for the tool our biggest early client happened to use and just assumed that covered the market. Once we tried to serve projects with a genuinely mixed set of design tools across different firms, our proprietary-format approach fell apart, and rebuilding around the actual open standard was what let us serve the real, messy diversity of tools construction projects actually involve."*
-> - **CTO, Costruzioni Digitali Terni**
-
-Costruzioni Digitali Terni now successfully coordinates building data across projects with genuinely diverse tool usage among different participating firms, directly expanding the platform's addressable project base beyond its original single-tool assumption.
+The company now successfully coordinates building data across projects with genuinely diverse tool usage among different participating firms, directly expanding the platform's addressable project base beyond its original single-tool assumption.
 
 ## Proprietary Format Architecture vs. IFC-Native Architecture
 

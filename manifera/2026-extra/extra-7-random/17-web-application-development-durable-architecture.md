@@ -45,16 +45,15 @@ The fourth, and the one most directly tied to whether future teams can safely ma
 
 This is Dutch Management × Vietnamese Mastery: European discipline protecting what matters for the long term, paired with execution capacity that builds systems future teams can actually inherit successfully. Learn more about [Manifera's web application development](https://www.manifera.com/services/web-app-develop/) and how attention to longevity-determining decisions prevents an archaeology project three years from now.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Gothenburg Retailer's Undocumented Inheritance
 
-Nordisk E-handel Göteborg AB, a Gothenburg-based online retailer, had a web application built by a founding engineering team that left over a two-year period, and the incoming engineering lead discovered a codebase with no documented reasoning for major architectural choices, inconsistent patterns between features built by different original engineers, and a test suite that verified almost nothing about intended business behavior.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Gothenburg-based online retailer had a web application built by a founding engineering team that left over a two-year period, and the incoming engineering lead discovered a codebase with no documented reasoning for major architectural choices, inconsistent patterns between features built by different original engineers, and a test suite that verified almost nothing about intended business behavior.
 
 Manifera ran a structured knowledge-reconstruction effort, documenting the reasoning behind the recoverable architectural decisions, establishing consistent patterns for new development going forward, and building real test coverage for the core business logic that finally functioned as documentation. New engineer onboarding time dropped from roughly ten weeks to three within the following two hires.
-
-> *"The people who built it were long gone and had taken all the 'why' with them. We spent months reconstructing decisions that would have taken an afternoon to write down properly the first time."*
-> - **Engineering Lead, Nordisk E-handel Göteborg AB, Sweden**
 
 ## Undocumented Web Application vs. Manifera's Longevity-Protected Build
 

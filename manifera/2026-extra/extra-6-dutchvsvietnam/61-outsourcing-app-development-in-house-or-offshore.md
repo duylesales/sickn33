@@ -43,16 +43,15 @@ The variable most first-time CTOs get wrong is assuming "offshore" means "unmana
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based oversight wrapped around a Ho Chi Minh City team that starts shipping while a comparable in-house search is still screening CVs. CTOs comparing outsourcing apps against a local build for the first time can review the model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Eindhoven Mobility Startup's Five-Month Deadline
 
-Lichtveld Mobility B.V., an Eindhoven-based EV-charging startup, had raised a seed round with a board-mandated deadline: a driver-facing charging-network app live within five months. Their first-time CTO had spent six weeks trying to hire two senior mobile engineers locally, losing one candidate to a counteroffer and watching the second stall in "final decision" limbo.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based EV-charging startup had raised a seed round with a board-mandated deadline: a driver-facing charging-network app live within five months. Their first-time CTO had spent six weeks trying to hire two senior mobile engineers locally, losing one candidate to a counteroffer and watching the second stall in "final decision" limbo.
 
 Manifera assembled a three-engineer, one-tech-lead pod in Ho Chi Minh City within three weeks of contract signing. The Amsterdam team reviewed the app's real-time charger-availability architecture against Lichtveld's existing backend and signed off on the offline-fallback design needed for underground parking structures with poor connectivity. The pod shipped a working beta in month three and a production release three weeks ahead of the board deadline.
-
-> *"We spent six weeks trying to hire two people and got nowhere. Manifera had a full pod shipping code in three weeks."*
-> - **CTO, Lichtveld Mobility B.V., Eindhoven**
 
 ## In-House Build vs. Outsourcing App Development to a Vietnam Pod
 

@@ -47,16 +47,15 @@ For a CFO, the compliance question isn't "is Vietnam a safe place to develop sof
 
 This is Dutch Management × Vietnamese Mastery - engineering delivery from Vietnam, GDPR compliance accountability held in Amsterdam under a framework a European client's own Data Protection Officer can evaluate directly. Details on how engagements are structured are on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Health-Cloud Provider's Compliance Rebuild
 
-Alpenrose Health Cloud GmbH, a Vienna-based digital health platform handling patient scheduling data, had engaged an offshore development team through a vendor that referenced "GDPR-compliant practices" in its marketing but had never executed Standard Contractual Clauses specific to the engagement, and had no documented DPA distinguishing controller and processor responsibilities. When Alpenrose's Data Protection Officer conducted an internal vendor audit ahead of a compliance certification renewal, the gap surfaced immediately - there was no legal transfer mechanism actually in place for the personal data the offshore team had been accessing for over a year.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Vienna-based digital health platform handling patient scheduling data had engaged an offshore development team through a vendor that referenced "GDPR-compliant practices" in its marketing but had never executed Standard Contractual Clauses specific to the engagement, and had no documented DPA distinguishing controller and processor responsibilities. When Alpenrose's Data Protection Officer conducted an internal vendor audit ahead of a compliance certification renewal, the gap surfaced immediately - there was no legal transfer mechanism actually in place for the personal data the offshore team had been accessing for over a year.
 
 Manifera restructured the engagement with the Amsterdam entity as accountable processor, executed SCCs specific to Alpenrose's data categories, rebuilt the development environment around synthetic patient-scheduling data with production access logged and time-limited to specific incident response cases, and ran a rehearsed breach notification drill to validate the 72-hour chain end to end. The compliance certification renewal proceeded on schedule with the vendor gap fully closed.
-
-> *"We'd been operating on an assumption of compliance for over a year with no actual legal mechanism behind it. That's a far worse position than knowing you have a gap - you don't even know to look for it."*
-> - **Data Protection Officer, Alpenrose Health Cloud GmbH**
 
 ## Generic "GDPR-Compliant" Vendor vs. Manifera Documented Structure
 

@@ -47,16 +47,15 @@ A CTO evaluating whether to invest in design systems development should treat it
 
 This is Dutch Management × Vietnamese Mastery: disciplined governance that keeps a design system enforced and coherent, paired with execution capacity that builds it fast enough to actually get adopted. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly built design system turns duplicated UI work into shared, reusable infrastructure.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia SaaS Company's Component Sprawl
 
-Software Horizontal Valencia SL, a Valencia-based vertical SaaS provider, had grown to six product squads, each maintaining its own slightly different button, form, and modal components, resulting in visible inconsistency across the product and an estimated quarter of front-end sprint capacity spent rebuilding UI elements that already existed somewhere in the codebase.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Valencia-based vertical SaaS provider had grown to six product squads, each maintaining its own slightly different button, form, and modal components, resulting in visible inconsistency across the product and an estimated quarter of front-end sprint capacity spent rebuilding UI elements that already existed somewhere in the codebase.
 
 Manifera built a coded component library with token-based theming and accessibility handling baked into each component, alongside a lightweight contribution and review process that made the shared library faster to use than building custom. Within two quarters, duplicated component work across the six squads had dropped to a small fraction of its previous level, freeing meaningful front-end capacity for actual feature work.
-
-> *"Every squad had its own modal, and none of them behaved quite the same way. Once the shared library was actually faster to use than building your own, adoption wasn't a mandate - it just happened."*
-> - **CTO, Software Horizontal Valencia SL, Spain**
 
 ## Per-Team Component Building vs. Manifera's Shared Design System
 

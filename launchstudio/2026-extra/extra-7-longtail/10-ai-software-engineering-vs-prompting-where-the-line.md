@@ -1,6 +1,5 @@
 ---
 Title: "AI Software Engineering vs. Prompting: Where the Line Actually Is"
-Description: "AI software engineering and prompting your way to a working app get called the same thing. They are not, and the gap matters once real users arrive."
 Keywords: ai software engineering, ai and software development, ai software development, software ai, ai saas platform
 Buyer Stage: Consideration
 Target Persona: Technical Solo Founder / Indie Hacker
@@ -13,12 +12,11 @@ Target Persona: Technical Solo Founder / Indie Hacker
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "AI Software Engineering vs. Prompting: Where the Line Actually Is",
-  "description": "AI software engineering and prompting your way to a working app get called the same thing. They are not, and the gap matters once real users arrive.",
-  "inLanguage": "en",
+  "description": "AI software engineering and prompting your way to a working app get called the same thing constantly. They aren't, and the difference matters once real users show up.",
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-13",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/ai-software-engineering-vs-prompting-where-the-line-actually-is/" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/ai-software-engineering-vs-prompting-where-the-line" }
 }
 </script>
 
@@ -28,7 +26,7 @@ Plenty of people will tell you that prompting an AI tool until your app works is
 
 "It works" describes an outcome, not a process. A car with no brakes can drive forward perfectly well right up until it needs to stop. Engineering, as a discipline, is specifically concerned with the things that only matter under conditions your happy-path testing never exercises - failure modes, edge cases, concurrent access, malicious input. Prompting an AI tool until the demo behaves correctly validates the happy path. It says nothing about what happens outside it, and outside-the-happy-path is precisely where paying customers eventually go, because real usage is messier than a demo click-through.
 
-This distinction has a long history that predates AI entirely - it's the same reason "it compiles" was never treated as equivalent to "it's production-ready" even back when every line was hand-written. What has changed isn't the underlying principle, it's the speed at which "it works" can now be reached, which compresses the time between having no product and having something that looks finished enough to launch, without correspondingly compressing the separate work of verifying it actually is.
+This distinction has a long history that predates AI entirely - it's the same reason "it compiles" was never treated as equivalent to "it's production-ready" even back when every line was hand-written. What's changed isn't the underlying principle, it's the speed at which "it works" can now be reached, which compresses the time between having no product and having something that looks finished enough to launch, without correspondingly compressing the separate work of verifying it actually is.
 
 ## Myth: Reading the Code the AI Wrote Counts as Reviewing It
 
@@ -69,9 +67,9 @@ Casper brought ShiftSync to LaunchStudio, where engineers added an automated tes
 > "I thought careful prompting was the engineering. It took a real incident to show me that reviewing suggestions and testing failure modes are two completely different jobs."
 > - **Casper Lindqvist, Founder, ShiftSync (Malmö)**
 
-**Cost & Timeline:** €2,800 [test suite, error monitoring, and failure-mode hardening] - completed in 11 business days.
+**Cost & Timeline:** €2,800 (test suite, error monitoring, and failure-mode hardening) - completed in 11 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Is prompting an AI tool until an app works the same thing as software engineering?
 
@@ -97,7 +95,6 @@ Things like automated test coverage for failure cases, error monitoring, authori
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "inLanguage": "en",
   "mainEntity": [
     { "@type": "Question", "name": "Is prompting an AI tool until an app works the same thing as software engineering?", "acceptedAnswer": { "@type": "Answer", "text": "No. Prompting validates the happy path, while engineering addresses failure modes, edge cases, and concurrent or adversarial conditions that happy-path testing doesn't exercise." } },
     { "@type": "Question", "name": "If I review every line of AI-generated code myself, is that enough?", "acceptedAnswer": { "@type": "Answer", "text": "Reading code for coherence and reviewing it for correctness under edge cases are different activities. Solo review often catches the first but misses the second." } },

@@ -50,14 +50,13 @@ Crawford and Sobel's formal result was that cheap talk can still convey some rea
 
 This is Dutch Management × Vietnamese Mastery applied to sales-conversation honesty itself: governance that answers probing questions specifically rather than defaulting to confident generality, paired with an execution track record that can actually back it up. See [Manifera's portfolio](https://www.manifera.com/portfolio/) for specific, checkable project history.
 
-## Case Study: A Katowice Founder's Probing Conversation
+## Illustrative Scenario: A Katowice Founder's Probing Conversation
 
-A founder at Silesia-based logistics startup Węglar asked four vendors the "how many projects like this have you built" question directly during discovery calls for a multi-carrier tracking platform. Three vendors gave vague answers ("we've done similar work") that, on further probing, revealed no genuinely comparable past project. The fourth described two specific past projects with named technical challenges and how they were solved.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Silesia-based logistics startup asked four vendors the "how many projects like this have you built" question directly during discovery calls for a multi-carrier tracking platform. Three vendors gave vague answers ("we've done similar work") that, on further probing, revealed no genuinely comparable past project. The fourth described two specific past projects with named technical challenges and how they were solved.
 
 The founder chose the fourth vendor specifically because the specificity of the answer matched what a direct reference call later confirmed - a genuine, checkable track record rather than confident generality.
-
-> *"Every single vendor said yes to my requirements. Only one of them could actually back it up with a real story when I pushed."*
-> - **Founder, Węglar**
 
 The founder now describes the four probing questions internally as "the cost test" - a shorthand for asking, of any vendor claim, whether the specific claim being made would actually cost something real to fabricate, or whether it's free to say regardless of whether it's true.
 

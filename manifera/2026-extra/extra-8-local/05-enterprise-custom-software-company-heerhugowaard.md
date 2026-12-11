@@ -57,16 +57,15 @@ Heerhugowaard sits in the Alkmaar region and built its modern identity partly on
 
 This is Dutch-managed, Vietnam-built - the best of both continents, applied at a scale most boutique local agencies aren't structured to sustain. Enterprise engagement details are outlined on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Danish Retail Group That Stopped Re-Procuring Vendors Every Phase
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A multi-brand retail group headquartered in Aarhus, Denmark had run its store-systems modernization program through three separate vendor contracts over eighteen months - one for discovery, a different one for the core platform build, and a third brought in when the second vendor's team was reassigned mid-program. Each transition cost the CIO's team weeks of re-briefing and lost institutional knowledge, and the compliance documentation required for the group's EU data handling obligations had to be reconstructed twice.
 
 Manifera was engaged for the program's next phase with an explicit governance-continuity commitment: the same Amsterdam-based architectural team would stay engaged from discovery through multi-year maintenance, with the Ho Chi Minh City pod scaling from four to eleven engineers as the rollout expanded across the group's store networks in three countries. Eleven months in, the CIO reported zero vendor-transition losses and a fully current compliance documentation trail maintained continuously rather than rebuilt.
-
-> *"We'd been re-explaining our own systems to a new vendor team every six months. Manifera is the first partner that just... stayed, and the compliance paperwork finally stopped resetting to zero every time."*
-> - **CIO, Multi-Brand Retail Group, Denmark**
 
 ## Regional Agency vs. Manifera Pod
 
@@ -80,7 +79,7 @@ Manifera was engaged for the program's next phase with an explicit governance-co
 
 ## The Enterprise Economics
 
-At enterprise scale, the cost of re-procuring a vendor at each program phase is rarely itemized but is real: institutional knowledge loss, re-briefing time, and duplicated compliance documentation typically add 15-20% to a multi-year program's total cost when governance continuity is broken. Holding governance constant while executing through a Ho Chi Minh City pod, by contrast, delivers senior enterprise engineering talent at 45-60% below the €750-€1,000/day typical enterprise-agency rate in the wider Randstad market. For a mid-size, multi-year enterprise modernization program, that combination - continuity avoided cost plus the delivery-cost arbitrage - typically nets out to €200,000 or more in avoided spend over a three-year program compared to the re-procurement pattern described in the case study above.
+At enterprise scale, the cost of re-procuring a vendor at each program phase is rarely itemized but is real: institutional knowledge loss, re-briefing time, and duplicated compliance documentation typically add 15-20% to a multi-year program's total cost when governance continuity is broken. Holding governance constant while executing through a Ho Chi Minh City pod, by contrast, delivers senior enterprise engineering talent at 45-60% below the €750-€1,000/day typical enterprise-agency rate in the wider Randstad market. For a mid-size, multi-year enterprise modernization program, that combination - continuity avoided cost plus the delivery-cost arbitrage - typically nets out to €200,000 or more in avoided spend over a three-year program compared to the re-procurement pattern described in the scenario above.
 
 If your organization's enterprise software roadmap has already survived one vendor transition and you're bracing for another, that's not a inevitability - it's a governance-model choice. Book a free consultation with a senior architect to review your current program structure at our [contact page](https://www.manifera.com/contact-us/).
 

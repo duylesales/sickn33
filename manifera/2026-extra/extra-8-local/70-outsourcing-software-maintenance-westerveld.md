@@ -72,16 +72,15 @@ Manifera structures legacy maintenance outsourcing so continuity risk is activel
 
 This structure exists specifically to prevent single-person risk from simply relocating from one engineer to one offshore team - continuity is designed into the process itself. Read more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Tourism-Booking Platform's Succession Plan
 
-Randonnée Réservations SAS, a hiking and outdoor-tourism booking platform based in Grenoble, France, faced the retirement of its founding technical lead, the sole engineer who understood a decade-old reservations core that still processed the majority of the company's bookings, with no documented succession plan in place.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A hiking and outdoor-tourism booking platform based in Grenoble, France faced the retirement of its founding technical lead, the sole engineer who understood a decade-old reservations core that still processed the majority of the company's bookings, with no documented succession plan in place.
 
 Manifera ran an eight-week structured knowledge-transfer engagement, mapping the system's highest-risk modules first and pairing the departing lead directly with the Ho Chi Minh City maintenance pod on the least-documented logic. A living architecture document, built incrementally through the transfer sessions rather than as a separate project, captured the business reasoning behind several long-standing workarounds that had never been written down anywhere. Eighteen months after the founding lead's departure, incident rates on the legacy core remained stable rather than spiking, and two previously fragile modules had been incrementally modernized as part of routine maintenance tickets.
-
-> *"We were bracing for the six months of chaos we'd heard other companies describe after a founder-engineer leaves. Because the knowledge transfer happened before he left, not after, that chaos simply never arrived."*
-> - **VP of Engineering, Randonnée Réservations SAS, France**
 
 ## Reactive Handoff vs. Manifera Structured Maintenance
 

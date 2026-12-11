@@ -57,16 +57,15 @@ This is a specific reason a founder benefits from seeking out technical marketpl
 
 This is Dutch Management × Vietnamese Mastery applied to ride-sharing platform development itself: governance that scopes the platform around its genuine core competitive differentiator rather than its most visible interface, paired with execution capable of building sophisticated, real-time marketplace infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for mobility marketplace founders.
 
-## Case Study: A Kragujevac Founder's Matching System Rebuild
+## Illustrative Scenario: A Kragujevac Founder's Matching System Rebuild
 
-A non-technical founder at Kragujevac-based startup Prevoz Sada had built an initial ride-sharing MVP with a freelance developer using naive nearest-driver matching, sufficient to demonstrate the concept during early, small-scale testing. As the platform grew to real operational scale in its home city, riders and drivers both began reporting inconsistent wait times and inefficient assignments during peak demand periods, with the naive matching approach failing to account for driver trajectory and genuine demand patterns across the city.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A non-technical founder at a Kragujevac-based startup had built an initial ride-sharing MVP with a freelance developer using naive nearest-driver matching, sufficient to demonstrate the concept during early, small-scale testing. As the platform grew to real operational scale in its home city, riders and drivers both began reporting inconsistent wait times and inefficient assignments during peak demand periods, with the naive matching approach failing to account for driver trajectory and genuine demand patterns across the city.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the matching system to account for driver direction of travel and near-term availability alongside position, integrated dynamic pricing directly with real-time supply-demand signals from the improved matching system, and built specific handling for the platform's actual lower-liquidity secondary service areas rather than assuming uniform marketplace density citywide.
 
-> *"Our early demo matching looked totally fine with a handful of test drivers. It wasn't until we had real competing demand during rush hour that we found out 'nearest driver' was actually costing us both rider patience and driver earnings, and fixing that turned out to be a much bigger project than the booking screen ever was."*
-> - **Founder, Prevoz Sada**
-
-Prevoz Sada's rebuilt matching system meaningfully improved both rider wait times and driver utilization during peak periods, and the founder now treats matching sophistication as the platform's core ongoing engineering investment area, ahead of interface refinements.
+The company's rebuilt matching system meaningfully improved both rider wait times and driver utilization during peak periods, and the founder now treats matching sophistication as the platform's core ongoing engineering investment area, ahead of interface refinements.
 
 ## Naive Matching vs. Sophisticated, Marketplace-Aware Matching
 

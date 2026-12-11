@@ -43,16 +43,15 @@ The third is monitoring calibrated to the operational reality - alerting on the 
 
 This is Dutch Management × Vietnamese Mastery - engineering discipline built for a supply chain that doesn't pause for a bad deploy. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Dairy Cooperative's Collection-Window Outage
 
-Mejerikooperativet Vestjylland A.m.b.A., a dairy cooperative based in Herning, Denmark, had a dedicated engineering team push a routine deployment during an active collection window, and a bug in the scheduling logic caused two collection routes to receive incorrect pickup times, resulting in spoiled product from a delayed pickup.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A dairy cooperative based in Herning, Denmark had a dedicated engineering team push a routine deployment during an active collection window, and a bug in the scheduling logic caused two collection routes to receive incorrect pickup times, resulting in spoiled product from a delayed pickup.
 
 Manifera rebuilt the deployment process around defined blackout windows aligned to the cooperative's actual collection schedule, with rehearsed rollback procedures tested against realistic failure scenarios before going live. Twelve months of subsequent deployments produced zero collection-window incidents.
-
-> *"Software teams talk about downtime windows like they're a scheduling inconvenience. For us, a bad deploy at the wrong hour is spoiled product on a truck. That distinction had to be built into how we deployed, not just hoped for."*
-> - **CTO, Mejerikooperativet Vestjylland A.m.b.A., Denmark**
 
 ## Generic Software SLA vs. Manifera's Operationally-Calibrated Engineering
 

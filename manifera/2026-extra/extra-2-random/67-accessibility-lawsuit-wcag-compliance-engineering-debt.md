@@ -43,16 +43,15 @@ The fourth mandate is producing a VPAT (Voluntary Product Accessibility Template
 
 This is Dutch Management × Vietnamese Mastery: European regulatory awareness that understands the EAA and ADA compliance landscape and plans remediation accordingly, paired with execution capacity that can process thousands of individual accessibility violations at the speed the legal timeline demands. Learn more about [Manifera's web app development services](https://www.manifera.com/services/web-app-develop/) and how accessibility is built into every UI engineering engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin EdTech's Government Contract Blocker
 
-Learnhive, a Dublin-based education-technology platform serving universities across Europe, was shortlisted for a €1.2M contract with a Dutch government education authority - their largest deal ever. The procurement evaluation required VPAT documentation demonstrating WCAG 2.1 AA compliance. Learnhive had never tested for accessibility. A rapid audit revealed 2,300+ violations across the platform: no keyboard navigation, inaccessible custom dropdown components used on every page, video content without captions, and color-contrast failures on the primary navigation and all form elements.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
-Manifera was brought in to execute a prioritized remediation. Rather than fixing all 2,300 violations sequentially, the team identified the eighteen shared components responsible for 78% of the violations, rebuilt those components with full accessibility support, and propagated the fixes across the platform. The remaining 22% of violations (page-specific issues, content-level problems) were addressed in a second phase. A VPAT was produced and submitted within ten weeks, the procurement evaluation continued, and Learnhive closed the contract three months later.
+A Dublin-based education-technology platform serving universities across Europe was shortlisted for a €1.2M contract with a Dutch government education authority - their largest deal ever. The procurement evaluation required VPAT documentation demonstrating WCAG 2.1 AA compliance. The company had never tested for accessibility. A rapid audit revealed 2,300+ violations across the platform: no keyboard navigation, inaccessible custom dropdown components used on every page, video content without captions, and color-contrast failures on the primary navigation and all form elements.
 
-> *"We almost lost a seven-figure deal because our dropdown menus didn't work with a keyboard. Accessibility wasn't on our radar until it was literally on our term sheet."*
-> - **CEO, Learnhive**
+Manifera was brought in to execute a prioritized remediation. Rather than fixing all 2,300 violations sequentially, the team identified the eighteen shared components responsible for 78% of the violations, rebuilt those components with full accessibility support, and propagated the fixes across the platform. The remaining 22% of violations (page-specific issues, content-level problems) were addressed in a second phase. A VPAT was produced and submitted within ten weeks, the procurement evaluation continued, and the company closed the contract three months later.
 
 ## Accessibility-Ignorant vs. Accessibility-First Development
 

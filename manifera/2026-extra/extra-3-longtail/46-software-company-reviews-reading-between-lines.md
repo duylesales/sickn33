@@ -50,20 +50,19 @@ The persuasive power of two hundred five-star reviews operates through exactly t
 
 This is Dutch Management × Vietnamese Mastery applied to reputation itself: governance that doesn't rely on review volume as a substitute for verifiable substance, paired with execution consistency that a genuine reference conversation confirms. Rather than soliciting a review from every client regardless of how a project went, Manifera prioritizes maintaining a smaller set of clients willing to speak directly to prospective buyers - a structure that favors depth and verifiability over the review count that a solicitation campaign would otherwise inflate. Explore Manifera's [portfolio and client relationships](https://www.manifera.com/portfolio/).
 
-## Case Study: A Wiesbaden Founder's Review Deep-Dive
+## Illustrative Scenario: A Wiesbaden Founder's Review Deep-Dive
 
-A founder at Wiesbaden-based startup Klarpuls initially favored a vendor with over 150 five-star reviews over one with 20, until reading the larger set closely revealed a pattern: nearly all were short, generic, and dated within the same three-month window two years earlier, with almost no reviews since - a pattern suggesting an aggressive early review campaign rather than sustained quality.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Wiesbaden-based startup initially favored a vendor with over 150 five-star reviews over one with 20, until reading the larger set closely revealed a pattern: nearly all were short, generic, and dated within the same three-month window two years earlier, with almost no reviews since - a pattern suggesting an aggressive early review campaign rather than sustained quality.
 
 The smaller review set, by contrast, included several detailed accounts spanning different years, including one describing a mid-project scope challenge and how it was resolved. The founder chose the second vendor after a reference call confirmed the detail in those reviews, and the resulting engagement matched what the reviews had described.
 
-> *"The bigger number felt safer at first glance. Reading the actual text instead of just the star count told a very different story."*
-> - **Founder, Klarpuls**
-
-Klarpuls now applies the same read-the-actual-text approach to evaluating its own suppliers more broadly, treating review count as a secondary signal behind specificity and recency across every vendor category, not just software development.
+The company now applies the same read-the-actual-text approach to evaluating its own suppliers more broadly, treating review count as a secondary signal behind specificity and recency across every vendor category, not just software development.
 
 ## Deliberately Overriding the Social Proof Shortcut
 
-The founder describes the correction as consciously procedural rather than purely instinctive: before weighting any vendor's review profile, the team now explicitly asks whether the number in front of them is doing the actual persuading, separate from anything the review text itself demonstrates. Naming the heuristic out loud, in Klarpuls's experience, made it noticeably easier to resist in the moment a large number would otherwise have quietly done the deciding on its own.
+The founder describes the correction as consciously procedural rather than purely instinctive: before weighting any vendor's review profile, the team now explicitly asks whether the number in front of them is doing the actual persuading, separate from anything the review text itself demonstrates. Naming the heuristic out loud, in the company's experience, made it noticeably easier to resist in the moment a large number would otherwise have quietly done the deciding on its own.
 
 ## A Practical Test for Whether a Number Is Doing the Persuading
 

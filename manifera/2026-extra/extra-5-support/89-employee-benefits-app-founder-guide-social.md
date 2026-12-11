@@ -1,17 +1,22 @@
-🚨 You spent 3 months perfecting your employee benefits app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Five questions HR and finance ask about a benefits app, answered. 🧾
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+**Q: Why can't you just set up our benefits once?**
+A: Because they come from layers of rules: contracts, collective labour agreements, company policy and tax law, and they change every year. A configurable rules engine with effective dates is what keeps the platform maintainable.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**Q: How does the Dutch work-related costs scheme fit in?**
+A: Under the werkkostenregeling, employers have a free allowance based on the wage bill, with a final levy above it and specific exemptions. The platform classifies each benefit and shows finance how much of the allowance is left.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+**Q: Can we rely on employee consent to process their data?**
+A: Rarely. The EDPB notes that consent is seldom valid in employment because of the imbalance of power. Use other legal bases, keep voluntary benefits optional and keep health data from wellbeing benefits away from the employer.
 
-👉 Read the non-technical founder's guide to building a employee benefits app app: https://www.manifera.com/blog/employee-benefits-app-founder-guide
+**Q: What about payroll?**
+A: Most choices change salary or deductions. Choices go to payroll with the right codes and periods, respect cut-off dates, come back as confirmations and are corrected when contracts change.
 
-#HRTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+**Q: Where do errors usually happen?**
+A: At the edges: joiners in October, part-time changes in May, leavers with unused budgets and a leased bicycle. React to contract events automatically and test those cases before launch.
+
+Bonus: show employees the total value of their package. Many underestimate it.
+
+👉 Read the guide: https://www.manifera.com/blog/employee-benefits-app-founder-guide
+
+#HRTech #EmployeeBenefits #Payroll #MobileAppDevelopment #Manifera

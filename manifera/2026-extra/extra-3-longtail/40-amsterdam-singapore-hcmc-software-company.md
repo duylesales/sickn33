@@ -54,14 +54,13 @@ This is the precise economic logic behind why a single-location competitor genui
 
 This is Dutch Management × Vietnamese Mastery, structurally: the three-location model isn't incidental geography, it's the deliberate architecture that makes the combination of European governance and Vietnamese execution economics actually work in practice. Clients typically interact primarily with the Amsterdam team throughout an engagement, with Singapore and Ho Chi Minh City visible mainly through the coordination and delivery results they produce - the multi-location structure is designed to be an operational advantage the client benefits from, not additional complexity the client has to personally manage. Learn more about [Manifera's offices and team](https://www.manifera.com/about-us/).
 
-## Case Study: A Zurich Insurer's Multi-Region Coordination Need
+## Illustrative Scenario: A Zurich Insurer's Multi-Region Coordination Need
 
-Alvinar Assurance, a Zurich-based insurer actively expanding into Southeast Asian markets, needed a technology partner genuinely capable of both EU-compliant architecture for its existing European operations and real regional coordination for a new Singapore-based subsidiary launch - a specific combination few single-location vendors could credibly offer together.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Zurich-based insurer actively expanding into Southeast Asian markets needed a technology partner genuinely capable of both EU-compliant architecture for its existing European operations and real regional coordination for a new Singapore-based subsidiary launch - a specific combination few single-location vendors could credibly offer together.
 
 Manifera's Amsterdam team led the EU-compliant core platform architecture directly, while the Singapore presence actively supported coordination with Alvinar's new regional subsidiary, and the Ho Chi Minh City pod fully executed the entire build. The structure let Alvinar work with a single, genuinely accountable partner across both regulatory environments rather than personally coordinating two entirely separate European and Southeast Asian vendors themselves.
-
-> *"We genuinely didn't need three separate vendors pretending to coordinate with each other. We needed one real company that already had an actual presence everywhere we specifically needed one."*
-> - **CTO, Alvinar Assurance**
 
 Alvinar's CTO now describes the arrangement, borrowing the trade-theory language directly, as "letting each office do what it has comparative advantage at" rather than asking any single team to be self-sufficient across governance, coordination, and execution simultaneously.
 

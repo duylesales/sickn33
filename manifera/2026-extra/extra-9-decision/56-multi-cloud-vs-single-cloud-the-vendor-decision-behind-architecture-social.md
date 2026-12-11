@@ -2,7 +2,7 @@ Two DevOps vendors, two proposals. One pushed multi-cloud "for resilience." Only
 
 **The Pain Points:**
 ❌ **Folklore, Not Evidence:** "Avoid lock-in" gets pitched as best practice without proof it fits your risk profile.
-❌ **The Hidden Staffing Tax:** Multi-cloud has required 2.3x the infrastructure headcount of single-cloud setups to reach the same maturity.
+❌ **The Hidden Staffing Tax:** Multi-cloud means two IAM models, two networking stacks and two on-call skill sets, so the infrastructure team has to grow to reach the same maturity.
 ❌ **Arbitrage That Doesn't Arbitrage:** Below ~€80K/month cloud spend, cross-provider savings rarely beat duplicated tooling costs.
 
 **The Manifera Solution:**

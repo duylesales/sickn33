@@ -45,16 +45,15 @@ The model choice should follow from the actual problem, not from whichever a ven
 
 This is Dutch Management × Vietnamese Mastery: correct structural diagnosis paired with execution built for Vietnamese engineering depth and velocity. Review the full model breakdown on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Public-Sector Vendor's Model Mismatch
 
-Meridian Public Systems SA, a Brussels-based govtech software provider, had signed a staff-augmentation contract to build a new citizen-services portal - a sustained, evolving product area, not a stable capacity gap. Three months in, the CTO was personally running daily coordination across six individual contractors, none of whom owned the portal's architecture end-to-end, and the company's own senior architects were spending a third of their time managing offshore work instead of the roadmap they'd been hired to drive.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Brussels-based govtech software provider had signed a staff-augmentation contract to build a new citizen-services portal - a sustained, evolving product area, not a stable capacity gap. Three months in, the CTO was personally running daily coordination across six individual contractors, none of whom owned the portal's architecture end-to-end, and the company's own senior architects were spending a third of their time managing offshore work instead of the roadmap they'd been hired to drive.
 
 Manifera restructured the engagement as a dedicated pod: four engineers, a tech lead, and embedded QA, with the tech lead absorbing the coordination work the CTO had been carrying personally. Sprint velocity stabilized within four weeks, and the CTO's own architects returned to strategic work rather than day-to-day offshore management.
-
-> *"We didn't need cheaper engineers. We needed someone else to own the coordination we were doing ourselves without realizing it."*
-> - **CTO, Meridian Public Systems SA, Brussels**
 
 ## Staff Augmentation vs. Manifera Dedicated Pod
 

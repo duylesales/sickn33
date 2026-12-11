@@ -73,16 +73,15 @@ Westerkwartier is a rural Groningen municipality formed through a 2019 merger of
 
 This structure keeps the architecture decision itself under independent, Dutch-based technical governance, while a dedicated execution pod builds whichever combination of techniques the evaluation results actually justify. Learn more on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Agricultural-Cooperative's Misguided Fine-Tuning Project
 
-Kornfeld Agrargenossenschaft GmbH, an agricultural cooperative software provider based in Bavaria, had spent four months and a substantial budget fine-tuning a large language model on historical agronomy reports, only to find the resulting assistant confidently citing outdated pest-management guidance because the fine-tuned model had no way to incorporate the current season's updated advisories without another full retraining cycle. The VP of Engineering had chosen fine-tuning based on a vendor's recommendation without first building an evaluation set to test whether the actual requirement was fresh, traceable knowledge rather than a change in reasoning style.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An agricultural cooperative software provider based in Bavaria had spent four months and a substantial budget fine-tuning a large language model on historical agronomy reports, only to find the resulting assistant confidently citing outdated pest-management guidance because the fine-tuned model had no way to incorporate the current season's updated advisories without another full retraining cycle. The VP of Engineering had chosen fine-tuning based on a vendor's recommendation without first building an evaluation set to test whether the actual requirement was fresh, traceable knowledge rather than a change in reasoning style.
 
 Manifera built an evaluation set of representative agronomy questions, confirmed that the core requirement was current, source-traceable factual grounding rather than a custom reasoning pattern, and replaced the fine-tuning approach with a RAG pipeline pulling from a continuously updated advisory database. Every answer now cites its source document, updates to pest advisories take effect the same day they're published rather than after a retraining cycle, and the evaluation-set accuracy score improved meaningfully over the original fine-tuned model.
-
-> *"We paid for a technique, not a solution. Once someone built an evaluation set and asked what we actually needed - current, traceable answers - the right architecture became obvious, and it wasn't the expensive one we'd already built."*
-> - **VP of Engineering, Kornfeld Agrargenossenschaft GmbH, Germany**
 
 ## Vendor-Default Technique Selection vs. Manifera's Evaluation-Driven Architecture
 

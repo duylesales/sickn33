@@ -47,16 +47,15 @@ The fifth, and the one most Netherlands-based VPs underweight until they've been
 
 This is Dutch Management × Vietnamese Mastery in practice - verifiable process discipline wrapped around genuine technical depth. Review how pods are structured on Manifera's [offshore dedicated development team](https://www.manifera.com/services/offshore-software-development/) page before your next vendor evaluation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Robotics Firm's Rebuilt QA Process
 
-Vandermeer Robotics, a Ghent-based industrial automation company, had engaged a different Vietnam-based vendor to build the control software for a new sensor-fusion module. The engineering team's own review, six months in, found that roughly a third of the delivered code carried undocumented workarounds that hadn't surfaced in any status report, and the VP of Engineering had no clear escalation path beyond a generic account manager who couldn't answer technical questions.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Ghent-based industrial automation company had engaged a different Vietnam-based vendor to build the control software for a new sensor-fusion module. The engineering team's own review, six months in, found that roughly a third of the delivered code carried undocumented workarounds that hadn't surfaced in any status report, and the VP of Engineering had no clear escalation path beyond a generic account manager who couldn't answer technical questions.
 
 Manifera rebuilt the engagement with a documented code review workflow - every pull request reviewed by a named senior engineer against an explicit architecture checklist - and an Amsterdam-based technical governance lead who reviewed the sensor-fusion module's architecture before the rework began. The Vietnam pod, largely the same underlying talent pool but under a materially different process structure, cleared the technical debt within two sprints and shipped the next module on schedule with zero undocumented workarounds found in the subsequent audit.
-
-> *"The engineers weren't the problem the first time around - the process around them was invisible. Now I can actually see how a decision got made."*
-> - **VP of Engineering, Vandermeer Robotics**
 
 ## Unverified Vietnam Vendor vs. Manifera Governed Pod
 

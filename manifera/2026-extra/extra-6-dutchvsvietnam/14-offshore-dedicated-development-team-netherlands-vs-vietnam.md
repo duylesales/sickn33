@@ -45,16 +45,15 @@ Run honestly, the comparison isn't "Netherlands is safe and Vietnam is risky." I
 
 This is Dutch Management × Vietnamese Mastery in practice - the exact structure that makes this comparison come out favorably rather than defaulting to local hiring out of unquantified caution. See the model on Manifera's [offshore dedicated development team](https://www.manifera.com/services/offshore-software-development/) page before your next board presentation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Industrial-Software Company's Board-Ready Comparison
 
-Moreau Industrie, a Lyon-based industrial-software company, needed to double its engineering capacity within two quarters to meet a client-driven delivery commitment. The CTO built two fully costed options for the board: a local hiring plan projecting €640,000 annually for five senior engineers with an estimated five-month ramp to full capacity, and an Amsterdam-governed Vietnam pod projecting €260,000 annually with a four-week ramp.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Lyon-based industrial-software company needed to double its engineering capacity within two quarters to meet a client-driven delivery commitment. The CTO built two fully costed options for the board: a local hiring plan projecting €640,000 annually for five senior engineers with an estimated five-month ramp to full capacity, and an Amsterdam-governed Vietnam pod projecting €260,000 annually with a four-week ramp.
 
 The board approved the pod option specifically because the comparison was quantified rather than argued on instinct. Manifera stood up a five-engineer pod within five weeks of signing, with an Amsterdam-based technical lead reviewing architecture against Moreau's existing industrial control systems. The client-driven delivery commitment was met a full six weeks ahead of the original two-quarter deadline.
-
-> *"The board didn't approve Vietnam because they trusted Vietnam - they approved it because I could finally show them real numbers instead of an opinion."*
-> - **CTO, Moreau Industrie**
 
 ## Local Netherlands Hiring vs. Amsterdam-Governed Vietnam Pod
 

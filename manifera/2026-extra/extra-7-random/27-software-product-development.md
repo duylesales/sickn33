@@ -45,16 +45,15 @@ Recognizing which model applies - before committing budget and team structure - 
 
 This is Dutch Management × Vietnamese Mastery: European clarity on the project-versus-product distinction from day one, paired with execution capacity structured for genuine ongoing product evolution. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a product-appropriate engagement model prevents the post-launch decay most software products quietly suffer.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cork Fintech's Post-Launch Stall
 
-Airgead Digiteach Chorcaí Teo, a Cork-based fintech company, had launched an internal risk-scoring product with a project team that disbanded upon delivery, treating the launch date as completion - and watched the product's relevance decay over fourteen months as market risk factors shifted and the tool's underlying logic remained frozen at its launch-day state.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cork-based fintech company had launched an internal risk-scoring product with a project team that disbanded upon delivery, treating the launch date as completion - and watched the product's relevance decay over fourteen months as market risk factors shifted and the tool's underlying logic remained frozen at its launch-day state.
 
 Manifera restructured the engagement around ongoing product evolution, retaining a small persistent team with institutional knowledge of the tool's history and establishing a quarterly review cadence tied to actual usage and market data. The product has continued evolving for over two years since, remaining materially more relevant to current risk conditions than its original launch-day version.
-
-> *"We shipped it, called it done, and moved the team to the next project. A year later it barely reflected the market anymore. The fix wasn't rebuilding it - it was recognizing it was never actually done in the first place."*
-> - **CEO, Airgead Digiteach Chorcaí Teo, Ireland**
 
 ## Project-Model Product Development vs. Manifera's Ongoing Product Model
 

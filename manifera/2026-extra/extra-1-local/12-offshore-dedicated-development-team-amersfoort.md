@@ -47,16 +47,15 @@ Finally, IP and code ownership structure needs to be unambiguous from the first 
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub - European accountability structures wrapped around Southeast Asian technical depth. VPs of Engineering assessing what "dedicated" should really mean can review the model on Manifera's [offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Logistics Platform's Shared-Pool Discovery
 
-Verhoeven Fleet Systems, a fleet-management software provider based near Antwerp, had contracted a "dedicated team" from a regional outsourcing firm to build a new telematics integration module. Six weeks in, sprint velocity had dropped by a third, and their VP of Engineering discovered - through an offhand comment in a status call - that two of the four "dedicated" engineers were also staffed on a different client's project whenever that client's priorities spiked.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A fleet-management software provider based near Antwerp had contracted a "dedicated team" from a regional outsourcing firm to build a new telematics integration module. Six weeks in, sprint velocity had dropped by a third, and their VP of Engineering discovered - through an offhand comment in a status call - that two of the four "dedicated" engineers were also staffed on a different client's project whenever that client's priorities spiked.
 
 Manifera rebuilt the engagement as a genuinely exclusive pod: four engineers under contract terms explicitly barring cross-client allocation, with a tech lead reporting directly into Verhoeven's own Jira board rather than a vendor-side tracker. The Amsterdam team handled the transition, including a clean handoff of in-progress work from the previous vendor, and the Vietnam pod reached full sprint velocity within three weeks. The telematics module shipped nine weeks later, on the revised timeline the VP had set after the reset.
-
-> *"The difference wasn't skill - the previous engineers were competent. It was that our sprint plan stopped depending on someone else's fire drill."*
-> - **VP of Engineering, Verhoeven Fleet Systems**
 
 ## Shared-Pool Vendor vs. Manifera Dedicated Pod
 

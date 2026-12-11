@@ -45,16 +45,15 @@ A CFO who pre-empts all three of these questions - employee relations framing, r
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure built to answer not just the financial questions a board asks, but the harder people and reputation questions underneath them. Review the governance and staffing model on Manifera's [outsourcing software development](https://www.manifera.com/services/offshore-software-development/) page before your board presentation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Warsaw Fintech's Employee-Relations Objection, Resolved
 
-Płatność Cyfrowa S.A., a Warsaw-based payments fintech, had a Vietnam outsourcing proposal stall at the board level after a director raised concern about how the existing twenty-person Warsaw engineering team would react, and whether the move undercut the company's public positioning around "engineered in Poland" technical talent - a phrase used in its own investor materials.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Warsaw-based payments fintech had a Vietnam outsourcing proposal stall at the board level after a director raised concern about how the existing twenty-person Warsaw engineering team would react, and whether the move undercut the company's public positioning around "engineered in Poland" technical talent - a phrase used in its own investor materials.
 
 The CFO worked with Manifera's Amsterdam team to restructure the proposal around additive capacity only: a defined new workstream - a merchant-onboarding module the in-house team didn't have capacity for - routed to a Vietnam pod, with the classification work shared transparently with the Warsaw team before the board vote, and the governance narrative describing exactly how Amsterdam oversight preserved the company's quality standard. The board approved the revised proposal in a single sitting, and the Warsaw team's engagement survey scores showed no measurable dip following the announcement.
-
-> *"The board wasn't worried about the spreadsheet. They were worried about our own engineers and our own investor story. Once we could answer both specifically, the financial case was the easy part."*
-> - **CFO, Płatność Cyfrowa S.A., Warsaw**
 
 ## Numbers-Only Board Pitch vs. Manifera Full-Spectrum Pitch
 
@@ -76,7 +75,7 @@ A board doesn't reject outsourcing on principle - it rejects proposals that leav
 
 The employee-relations answer only holds up if the internal communication actually happens before the board vote, not after, and the announcement itself needs three specific elements to land as additive rather than threatening. First, name the exact workstream moving offshore and confirm explicitly which roles and workstreams are not affected - a vague "we're exploring some outsourcing" invites the team to assume the worst about scope, while a specific "the merchant-onboarding module moves to a dedicated outsourcing development team; your current sprint work is unaffected" gives them nothing to fill in with anxiety. Second, explain the actual reason in capacity terms, not cost terms - "we don't have bandwidth to build this without pulling three of you off the roadmap you're already committed to" lands very differently than a cost-savings framing, even when cost was part of the real rationale. Third, give the team a channel to ask questions before the board vote, not after it's already a done deal - a 15-minute team session with the CTO taking questions directly, held a few days ahead of the board meeting, converts a top-down announcement into a heard concern.
 
-Companies that skip this step and announce only after board approval consistently see a measurable engagement-survey dip in the following quarter; companies that communicate first, as in the case study above, typically don't.
+Companies that skip this step and announce only after board approval consistently see a measurable engagement-survey dip in the following quarter; companies that communicate first, as in the scenario above, typically don't.
 
 ## By The Numbers: What Separates a One-Sitting Approval from a Tabled Proposal
 

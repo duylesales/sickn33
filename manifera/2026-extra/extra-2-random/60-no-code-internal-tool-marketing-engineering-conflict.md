@@ -43,16 +43,15 @@ The fourth mandate is an internal-tooling partnership between marketing and engi
 
 This is Dutch Management × Vietnamese Mastery: European governance discipline that systematically closes shadow-IT risk without shutting down the marketing operations that depend on it, paired with execution velocity that can rebuild and migrate internal tools on the timeline marketing's calendar demands. Learn more about [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) and how internal-tooling engagements are structured to serve both marketing speed and engineering standards.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Munich Consumer Brand's Shadow IT Reckoning
 
-Kreidler Brands, a Munich-based consumer goods company operating across six European markets, had accumulated eleven no-code tools built by the marketing team over three years - campaign trackers, creative approval workflows, influencer payment processors, and a reporting dashboard aggregating data from Meta, Google, and TikTok. When the company underwent a SOC 2 readiness assessment, auditors flagged seven of these tools as having no access controls, no encryption for stored credentials, and no audit trails - making the company non-compliant for the enterprise clients they were pursuing.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Munich-based consumer goods company operating across six European markets had accumulated eleven no-code tools built by the marketing team over three years - campaign trackers, creative approval workflows, influencer payment processors, and a reporting dashboard aggregating data from Meta, Google, and TikTok. When the company underwent a SOC 2 readiness assessment, auditors flagged seven of these tools as having no access controls, no encryption for stored credentials, and no audit trails - making the company non-compliant for the enterprise clients they were pursuing.
 
 Manifera was brought in to audit, triage, and migrate the most critical tools. Three low-risk tools were left on the no-code platform with added access controls and documented ownership. Four medium-risk tools were wrapped with governance layers - credential vaults, user authentication, and logging. Four high-risk tools, including the media-spend orchestration system and the influencer payment processor, were rebuilt as governed web applications with proper authentication, role-based access, encrypted credential storage, and full audit trails. The migration was completed over twelve weeks using a bridge architecture that kept marketing operational throughout, and the company passed its SOC 2 assessment three months later.
-
-> *"Marketing built those tools because engineering couldn't build them fast enough. The problem wasn't that we built them - the problem was that nobody told us when they'd crossed the line from prototype to mission-critical system."*
-> - **CMO, Kreidler Brands**
 
 ## Shadow IT No-Code vs. Governed Internal Tooling
 

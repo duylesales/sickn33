@@ -1,17 +1,22 @@
-🚨 You spent 3 months perfecting your veterinary clinic app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Building an app for veterinary clinics? Five questions clinic owners will ask you, and the answers that win them over. 🐾
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+**Q: Do I have to replace my practice management system?**
+A: No. The app should read and write appointments, records and invoices in the system you already use. If integration is not possible yet, start with a request-and-confirm flow your staff handle in their own software.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**Q: Will it book a 90-minute dental in a 30-minute slot?**
+A: Not if appointment types, durations, vets, rooms and species rules are modelled properly, and configurable per clinic.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+**Q: What happens when an owner's dog has eaten chocolate?**
+A: A visible emergency path with your emergency and out-of-hours numbers, plus vet-approved triage questions that tell urgent cases to call, not book.
 
-👉 Read the non-technical founder's guide to building a veterinary clinic app app: https://www.manifera.com/blog/veterinary-clinic-app-founder-guide
+**Q: Can reminders bring animals back for vaccinations?**
+A: Yes, if they are driven by the clinic's records. And records for deceased animals must be updated promptly. A wrong reminder there is deeply painful for an owner.
 
-#VetTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+**Q: Can owners order medicines in the app?**
+A: They can request repeat prescriptions. The vet decides, under EU Regulation 2019/6 and national rules. Online sale of medicines is a separate, regulated business.
+
+Bonus: keep care reminders and marketing separate, with separate consent. The ePrivacy rules treat them differently.
+
+👉 Read the full guide: https://www.manifera.com/blog/veterinary-clinic-app-founder-guide
+
+#VetTech #VeterinaryClinic #MobileAppDevelopment #PracticeManagement #Manifera

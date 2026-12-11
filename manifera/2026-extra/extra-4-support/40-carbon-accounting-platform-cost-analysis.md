@@ -51,7 +51,7 @@ A consistent pattern across carbon accounting platform cost underestimation: an 
 
 ## Why Phasing Scope 3 Rollout by Supplier Tier Manages This Cost Realistically
 
-A practical budgeting lever specifically relevant to Scope 3's disproportionate cost, illustrated by Industries Provençales' approach below: rather than attempting comprehensive Scope 3 data collection across an organization's entire supplier base simultaneously, a phased rollout prioritizing the highest-emissions or highest-spend supplier tier first lets an organization capture the largest share of its actual Scope 3 footprint with a more contained initial supplier engagement effort, deferring the harder, lower-return work of engaging a long tail of smaller suppliers to a later phase.
+A practical budgeting lever specifically relevant to Scope 3's disproportionate cost, illustrated by the company' approach below: rather than attempting comprehensive Scope 3 data collection across an organization's entire supplier base simultaneously, a phased rollout prioritizing the highest-emissions or highest-spend supplier tier first lets an organization capture the largest share of its actual Scope 3 footprint with a more contained initial supplier engagement effort, deferring the harder, lower-return work of engaging a long tail of smaller suppliers to a later phase.
 
 This phasing approach doesn't eliminate the total eventual cost of comprehensive Scope 3 coverage, but it meaningfully improves the investment's near-term return, since a relatively small number of major suppliers typically account for a disproportionate share of total Scope 3 emissions in most supply chains, meaning a tiered rollout captures most of the accounting value considerably faster and at lower initial cost than attempting full supplier coverage from day one, while still building toward comprehensive coverage over a realistic, budget-conscious timeline.
 
@@ -62,16 +62,15 @@ This phasing approach doesn't eliminate the total eventual cost of comprehensive
 
 This is Dutch Management × Vietnamese Mastery applied to carbon accounting platform cost estimation itself: governance that scopes the full, realistic cost picture including methodological rigor before a project begins, paired with execution capable of building the auditable, maintainable infrastructure genuine carbon accounting requires. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for carbon accounting and sustainability reporting platforms.
 
-## Case Study: A Toulon Manufacturer's Corrected Carbon Accounting Budget
+## Illustrative Scenario: A Toulon Manufacturer's Corrected Carbon Accounting Budget
 
-Industries Provençales, a Toulon-based industrial manufacturer, had received an initial carbon accounting platform quote from a previous vendor scoped primarily around Scope 1 and 2 calculation, with Scope 3 treated as a future phase without dedicated supplier engagement workflow budget, despite Scope 3 representing the clear majority of the company's actual total emissions footprint given its extensive supplier network.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Toulon-based industrial manufacturer had received an initial carbon accounting platform quote from a previous vendor scoped primarily around Scope 1 and 2 calculation, with Scope 3 treated as a future phase without dedicated supplier engagement workflow budget, despite Scope 3 representing the clear majority of the company's actual total emissions footprint given its extensive supplier network.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping that explicitly budgeted Scope 3 supplier data collection workflow, ongoing emissions factor database management, and structured audit trail capability anticipating an upcoming regulatory disclosure requirement, revealing the original estimate had substantially underrepresented the project's actual full scope.
 
-> *"The original quote would have given us a number for the smaller part of our footprint and left the larger part, our actual supply chain emissions, as an afterthought. Once we understood what genuinely capturing Scope 3 required, the real budget picture looked very different, but it was the number that actually matched the regulatory requirement we were facing."*
-> - **CTO, Industries Provençales**
-
-Industries Provençales completed its platform build with full Scope 1, 2, and 3 coverage and a structured, auditable methodology trail supporting its regulatory disclosure requirement, and now treats Scope 3 supplier engagement as a standing operational workflow rather than a one-time project phase.
+The company completed its platform build with full Scope 1, 2, and 3 coverage and a structured, auditable methodology trail supporting its regulatory disclosure requirement, and now treats Scope 3 supplier engagement as a standing operational workflow rather than a one-time project phase.
 
 ## Demo-Based Estimate vs. Realistically Scoped Estimate
 

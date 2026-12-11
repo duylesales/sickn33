@@ -43,16 +43,15 @@ This is the point at which "IT development outsourcing" stops being a cost conve
 
 This is Dutch Management × Vietnamese Mastery in practice - the scaling capacity a tight Dutch labor market can't supply on its own timeline, governed with the same rigor your in-house team already expects. Netherlands CTOs evaluating this path for the first time can start with Manifera's [offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics-Tech Firm's Six-Vacancy Problem
 
-Havenlogic B.V., a Rotterdam-based port-logistics software company, needed to double its engineering headcount within two quarters to deliver a new terminal-scheduling platform its largest client had already contracted for. Six vacancies went live simultaneously; four months later, only two were filled, and the delivery date for the client contract was now at serious risk. The CTO estimated the company was losing roughly six weeks of roadmap progress for every month the vacancies sat open.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based port-logistics software company needed to double its engineering headcount within two quarters to deliver a new terminal-scheduling platform its largest client had already contracted for. Six vacancies went live simultaneously; four months later, only two were filled, and the delivery date for the client contract was now at serious risk. The CTO estimated the company was losing roughly six weeks of roadmap progress for every month the vacancies sat open.
 
 Manifera stood up a four-engineer pod in Ho Chi Minh City within three weeks of the first scoping call, matched to the exact stack Havenlogic's in-house team already used. The Amsterdam team ran architecture alignment with Havenlogic's lead engineer before the pod's first sprint, so the two teams shared one set of standards from day one. The terminal-scheduling platform shipped on the original client-committed date, with the in-house Rotterdam team remaining focused on the two vacancies that genuinely needed local, on-site domain expertise.
-
-> *"We stopped treating hiring as the only lever. The pod gave us the capacity the local market couldn't, on the timeline the client actually needed."*
-> - **CTO, Havenlogic B.V., Rotterdam**
 
 ## Local Hiring vs. Manifera Pod
 

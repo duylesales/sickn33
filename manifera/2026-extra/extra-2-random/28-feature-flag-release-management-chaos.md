@@ -45,16 +45,15 @@ The fourth requirement is environment parity enforcement. Flag state drift betwe
 
 This is Dutch Management × Vietnamese Mastery: governance that treats flag debt as a tracked liability, paired with a full stack delivery team that keeps the flag inventory clean as a matter of routine, not emergency cleanup. Explore how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build release management discipline into full stack delivery.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia Fintech's Release-Day Reset
 
-Solvana Pay, a Valencia-based fintech lending platform, had accumulated 280 feature flags over three years of full stack development outsourcing with no lifecycle policy. Release day had become a two-person, four-hour manual verification ritual, and a production incident six months earlier - traced to a stale flag combination nobody remembered configuring - had cost the company an estimated €55,000 in reconciliation and customer-communication overhead.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Valencia-based fintech lending platform had accumulated 280 feature flags over three years of full stack development outsourcing with no lifecycle policy. Release day had become a two-person, four-hour manual verification ritual, and a production incident six months earlier - traced to a stale flag combination nobody remembered configuring - had cost the company an estimated €55,000 in reconciliation and customer-communication overhead.
 
 Manifera's engagement started with a full flag audit, tagging each of the 280 flags by type, owner, and age; 190 were identified as stale release flags safe to remove, and a mandatory expiration policy was implemented for all future flags, enforced by the flag management tooling itself rather than convention. Combinatorial testing was scoped to realistic rollout sequences rather than exhaustive coverage, and flag state was brought under version control with full change history. Within one quarter, release verification time dropped from four hours to under thirty minutes, and the flag inventory has stayed under 60 active flags since.
-
-> *"Release day used to be the most stressful day of the sprint. Now it's routine, because we actually know what every live flag does."*
-> - **VP of Engineering, Solvana Pay**
 
 ## Legacy Agency vs. Manifera Pod
 

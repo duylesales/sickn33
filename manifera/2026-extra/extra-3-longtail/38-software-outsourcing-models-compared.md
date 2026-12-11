@@ -57,14 +57,13 @@ Williamson's framework predicts, and the case studies throughout this article co
 
 This is Dutch Management × Vietnamese Mastery applied to outsourcing model selection itself: honest fit assessment paired with execution flexibility across all three structures. A client isn't locked into the model chosen at kickoff either - as internal management capacity or project shape changes, the engagement can transition from staff augmentation to a dedicated team, or from project-based to ongoing, without restarting the relationship from scratch. Explore [software development outsourcing](https://www.manifera.com/services/offshore-software-development/) models at Manifera.
 
-## Case Study: A Vaasa Manufacturer's Hybrid Engagement
+## Illustrative Scenario: A Vaasa Manufacturer's Hybrid Engagement
 
-Pohjanmeri Industries, a Vaasa-based manufacturer, initially requested staff augmentation for a new IoT monitoring platform, despite having no internal engineering management capacity dedicated to directing augmented engineers - a mismatch that had caused a previous staff-aug engagement with a different vendor to stall from lack of direction.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Vaasa-based manufacturer initially requested staff augmentation for a new IoT monitoring platform, despite having no internal engineering management capacity dedicated to directing augmented engineers - a mismatch that had caused a previous staff-aug engagement with a different vendor to stall from lack of direction.
 
 Manifera's Amsterdam team recommended a dedicated team model instead, with Manifera providing technical leadership and process while Pohjanmeri retained product direction. The Vietnam pod delivered the platform under this structure in fourteen weeks, with the client citing the clearer ownership split as the key difference from their previous stalled attempt.
-
-> *"We'd asked for the wrong model because we didn't know there was a choice. Once someone explained the difference, the right answer was obvious."*
-> - **Operations Director, Pohjanmeri Industries**
 
 Pohjanmeri has since used the dedicated team model for two follow-on features, and has begun training an internal engineering lead specifically so a future project could transition to staff augmentation once that internal management capacity genuinely exists. The operations director now describes this explicitly as building toward a Williamson-style hierarchy mode deliberately, rather than requesting it prematurely before the internal capacity actually existed to support it.
 

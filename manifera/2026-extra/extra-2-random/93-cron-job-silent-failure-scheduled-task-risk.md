@@ -43,16 +43,15 @@ The fourth mandate is a defined ownership and review process for every scheduled
 
 This is Dutch Management × Vietnamese Mastery: European governance discipline that treats scheduled infrastructure as accountable, owned systems, paired with execution capacity that builds the monitoring most teams never realize they're missing until a failure is discovered by accident. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how proper scheduled-task observability catches a silent failure in hours, not months.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vilnius Fintech's Five-Month Reconciliation Gap
 
-Finansų Technologijos UAB, a Vilnius-based fintech, discovered its nightly billing-reconciliation cron job had been silently failing for five months following a server migration, when a finance team member noticed a discrepancy during an unrelated internal audit. Reconstructing five months of reconciliation data required a dedicated engineering and finance effort spanning several weeks.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vilnius-based fintech discovered its nightly billing-reconciliation cron job had been silently failing for five months following a server migration, when a finance team member noticed a discrepancy during an unrelated internal audit. Reconstructing five months of reconciliation data required a dedicated engineering and finance effort spanning several weeks.
 
 Manifera built a complete inventory of the company's forty-three scheduled tasks, discovering six with no current clear owner, implemented dead man's switch monitoring and outcome verification for all business-critical jobs, and established quarterly ownership reviews. Within the following year, the monitoring caught two separate scheduled-task failures within their expected run window - both resolved same-day, with zero data reconstruction required.
-
-> *"Five months of silently broken reconciliation, found by accident during an audit that had nothing to do with it. The second and third times something similar started to break, we knew within hours instead of finding out from someone else's unrelated discovery."*
-> - **VP of Engineering, Finansų Technologijos UAB, Lithuania**
 
 ## Unmonitored Scheduled Tasks vs. Manifera's Observable Job Infrastructure
 

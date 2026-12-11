@@ -45,16 +45,15 @@ A VP of Engineering evaluating whether IT staff augmentation is the right respon
 
 This is Dutch Management × Vietnamese Mastery: European rigor in matching engagement model to actual need, paired with execution capacity that fits cleanly when staff augmentation is genuinely the right answer. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how choosing the right engagement model prevents friction a mismatched one creates.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Luxembourg Fintech's Mismatched Augmentation
 
-Solutions Financières Digitales Luxembourg S.A., a Luxembourg-based fintech company, had brought on IT staff augmentation to address a persistent delivery slowdown, only to find the augmented contractors added further strain to an already-overstretched internal management structure that had no spare bandwidth to direct new individual contributors - worsening the delivery problem rather than solving it.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Luxembourg-based fintech company had brought on IT staff augmentation to address a persistent delivery slowdown, only to find the augmented contractors added further strain to an already-overstretched internal management structure that had no spare bandwidth to direct new individual contributors - worsening the delivery problem rather than solving it.
 
 Manifera's assessment identified the actual issue as a well-defined new product initiative that needed genuine dedicated-team ownership, not augmentation of an already-stretched existing team. Restructuring the engagement around a dedicated team with its own ownership and considerably less need for internal day-to-day direction resolved the delivery slowdown within the following quarter.
-
-> *"We kept adding people to help our stretched team, and it kept making things worse because our managers had nothing left to direct them with. What we actually needed was a team that could own something end to end, not more hands needing more of our management's time."*
-> - **VP of Engineering, Solutions Financières Digitales Luxembourg S.A., Luxembourg**
 
 ## Default Staff Augmentation vs. Manifera's Diagnosed Model Fit
 

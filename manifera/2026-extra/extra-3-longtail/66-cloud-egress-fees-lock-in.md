@@ -56,14 +56,13 @@ This is precisely why the fix isn't "never use a proprietary service" or "always
 
 This is Dutch Management × Vietnamese Mastery applied to cloud strategy itself: governance that accounts for the full cost of a provider relationship, not just its advertised entry price, paired with execution that keeps genuine portability realistic rather than theoretical. Learn about Manifera's [cloud migration](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/) approach for EU-compliant infrastructure.
 
-## Case Study: A Bern Insurer's Migration Reassessment
+## Illustrative Scenario: A Bern Insurer's Migration Reassessment
 
-Alpenversicherung Digital, a Bern-based insurer, had initially selected a cloud provider for a GDPR-driven migration based primarily on its attractive, heavily advertised compute and storage pricing, without properly evaluating egress costs or the extent of proprietary managed services the initial architecture proposal actually relied on.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bern-based insurer had initially selected a cloud provider for a GDPR-driven migration based primarily on its attractive, heavily advertised compute and storage pricing, without properly evaluating egress costs or the extent of proprietary managed services the initial architecture proposal actually relied on.
 
 Manifera's Amsterdam team, engaged to review the migration plan before implementation began, flagged that the proposed architecture depended heavily on several of the provider's proprietary services with no clean equivalent elsewhere, and that projected data volumes would make a future migration away from that provider meaningfully more expensive than the entry pricing suggested. The team revised the architecture toward more portable, standard patterns - containerized services, a widely-supported database engine - before implementation, preserving the compliance benefit while keeping a future provider change realistic rather than theoretical.
-
-> *"We'd compared providers by their advertised hosting price like we were comparing hotel rates. Nobody had shown us the actual cost of the door being harder to walk back out of."*
-> - **Head of IT Infrastructure, Alpenversicherung Digital**
 
 Alpenversicherung's infrastructure team now requires an explicit switching-cost estimate as part of any cloud provider evaluation, alongside the advertised pricing comparison that used to be the primary decision factor on its own. The head of IT infrastructure describes the estimate as deliberately uncomfortable to produce - forcing a specific number onto a risk that used to stay comfortably abstract until a switching decision made it unavoidably concrete.
 

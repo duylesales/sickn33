@@ -47,16 +47,15 @@ A CFO who insists on this scoping process before accepting any web app developme
 
 This is Dutch Management × Vietnamese Mastery: European rigor in producing a real number, paired with execution capacity that delivers against it transparently. Learn more about [Manifera's web application development](https://www.manifera.com/services/web-app-develop/) and how genuine scoping produces a web app development cost figure worth actually budgeting against.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Oslo Insurtech's Sales-Anchor Surprise
 
-Forsikring Digital Norge AS, an Oslo-based insurtech, had accepted a precise-sounding web app development cost quote given during an initial sales call, before any real requirements discovery had happened, and discovered three months into development that the quote had assumed a much simpler integration with the company's existing policy-management system than what actually existed - a gap that added nearly 40% to the original number once the real integration complexity became unavoidable.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Oslo-based insurtech had accepted a precise-sounding web app development cost quote given during an initial sales call, before any real requirements discovery had happened, and discovered three months into development that the quote had assumed a much simpler integration with the company's existing policy-management system than what actually existed - a gap that added nearly 40% to the original number once the real integration complexity became unavoidable.
 
 Manifera's subsequent engagement for a related platform used a full scoping process - requirements depth, technical discovery of the existing systems, explicit non-functional requirements conversation - before quoting a number, with every assumption behind the figure made explicit. The final cost landed within 5% of the original scoped estimate.
-
-> *"The first number felt reassuringly precise and turned out to be almost meaningless, because nobody had actually looked at what our existing system required to integrate with. The second time, the number came with its assumptions attached, and when reality matched those assumptions, so did the cost."*
-> - **CFO, Forsikring Digital Norge AS, Norway**
 
 ## Sales-Anchor Estimate vs. Manifera's Scoped Cost Figure
 

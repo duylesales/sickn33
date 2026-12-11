@@ -50,7 +50,7 @@ Sociologist Diane Vaughan's research on the Space Shuttle Challenger disaster, p
 
 Software vendors who treat "we test as we build" as sufficient QA are running the same organizational pattern at a smaller, less catastrophic scale. A vendor's first few projects without a dedicated QA phase might ship without an incident purely by chance - the specific bugs a proper QA phase would have caught simply didn't happen to matter for those particular projects. Each incident-free project reinforces, organizationally, that skipping dedicated QA is an acceptable practice rather than a real, unaddressed gap, exactly the mechanism Vaughan's research describes - success obscures rather than validates the underlying risk, because success under a flawed process is evidence of luck, not evidence the process was actually sound.
 
-This is precisely why founders can't rely on a vendor's own confidence about their process as a proxy for its actual soundness - a vendor genuinely believes their lightweight process is fine, the same way NASA's engineers genuinely believed the O-ring erosion was within acceptable, understood limits, right up until the belief was catastrophically wrong. Sionnach Health's decision to weight the QA line item heavily during vendor selection, described below, is effectively a defense against exactly this normalization dynamic: refusing to accept "it's worked fine so far" from any vendor as sufficient evidence that a genuinely adequate testing process exists underneath the confidence.
+This is precisely why founders can't rely on a vendor's own confidence about their process as a proxy for its actual soundness - a vendor genuinely believes their lightweight process is fine, the same way NASA's engineers genuinely believed the O-ring erosion was within acceptable, understood limits, right up until the belief was catastrophically wrong. The company's decision to weight the QA line item heavily during vendor selection, described below, is effectively a defense against exactly this normalization dynamic: refusing to accept "it's worked fine so far" from any vendor as sufficient evidence that a genuinely adequate testing process exists underneath the confidence.
 
 ## Manifera's Approach: QA as a Named, Budgeted Phase
 
@@ -59,14 +59,13 @@ This is precisely why founders can't rely on a vendor's own confidence about the
 
 This is Dutch Management × Vietnamese Mastery applied to proposal honesty itself: transparent scoping paired with genuinely independent execution of the QA it promises. See how Manifera scopes [custom software development](https://www.manifera.com/services/custom-software-development/) proposals with QA built in.
 
-## Case Study: A Cork Healthtech's Proposal Comparison
+## Illustrative Scenario: A Cork Healthtech's Proposal Comparison
 
-Sionnach Health, a Cork-based healthtech startup, compared three proposals for a patient-scheduling platform. Two proposals listed "Design → Development → Launch" with no distinct QA phase; the third - from Manifera - itemized unit, integration, E2E, cross-device, and security testing as separate scoped phases with their own timeline.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Cork-based healthtech startup compared three proposals for a patient-scheduling platform. Two proposals listed "Design → Development → Launch" with no distinct QA phase; the third - from Manifera - itemized unit, integration, E2E, cross-device, and security testing as separate scoped phases with their own timeline.
 
 The founder initially favored one of the shorter, cheaper proposals until asking each vendor directly how QA would be handled - one vendor described "testing as we build" with no independent review step, a critical gap for a healthcare application handling patient data. Sionnach chose Manifera specifically on the strength of the QA scoping, and the resulting platform passed a third-party security audit required for healthcare compliance on the first attempt.
-
-> *"The QA line item was the most boring-looking part of the proposal, and it turned out to be the part that actually protected us."*
-> - **Founder, Sionnach Health**
 
 Sionnach's founder now describes her own evaluation approach explicitly as refusing to accept "it's worked fine before" as evidence, requiring instead a specific description of the process itself, independent of any individual vendor's track record of good luck to date.
 

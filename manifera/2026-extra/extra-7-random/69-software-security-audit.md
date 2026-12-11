@@ -47,16 +47,15 @@ A software security audit that consists of running an automated scanner and hand
 
 This is Dutch Management × Vietnamese Mastery: European audit rigor that defines what "thorough" genuinely means, paired with hands-on technical execution capacity to actually deliver it. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how a genuinely thorough security audit produces a report that holds up under real scrutiny.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Wrocław Fintech's Pre-Acquisition Audit Gap
 
-Bezpieczny Kod Wrocław Sp. z o.o., a Wrocław-based fintech, had a "clean" security audit report from a previous engagement when an acquiring company's own technical due diligence team found a broken object-level authorization flaw in the core API within two days - the original audit had run an automated scan and reformatted its output, never actually testing the authorization model against different account roles.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Wrocław-based fintech had a "clean" security audit report from a previous engagement when an acquiring company's own technical due diligence team found a broken object-level authorization flaw in the core API within two days - the original audit had run an automated scan and reformatted its output, never actually testing the authorization model against different account roles.
 
 Manifera was brought in to perform a genuine audit before the acquisition could proceed, examining the architecture, authorization logic, dependency chain, and infrastructure configuration in full. The team found and helped remediate three additional authorization gaps the acquirer's due diligence hadn't yet reached, delivering a report thorough enough that the acquirer's own security team accepted it as sufficient evidence, keeping the deal on its original timeline.
-
-> *"Our previous 'audit' had a clean bill of health and somehow missed the exact thing a buyer's technical team found in two days. That's the moment you realize a scan and an audit aren't the same thing. Manifera's version actually held up to someone else checking their work."*
-> - **CTO, Bezpieczny Kod Wrocław Sp. z o.o., Poland**
 
 ## Scan-and-Report Audits vs. Manifera's Thorough Security Audit
 

@@ -56,16 +56,15 @@ This distinction is precisely why the periodic architecture health assessment ma
 
 This is Dutch Management × Vietnamese Mastery applied to maintenance strategy itself: governance that structures SLA terms around a system's actual failure-curve phase, paired with execution that addresses both incident response and underlying structural risk. Explore Manifera's approach to [custom software development](https://www.manifera.com/services/custom-software-development/) and ongoing maintenance.
 
-## Case Study: A Nicosia Retailer's Restructured Maintenance Agreement
+## Illustrative Scenario: A Nicosia Retailer's Restructured Maintenance Agreement
 
-Lefkosia Retail Group, a Nicosia-based retail technology company, had operated under a standard flat-rate maintenance SLA with a previous vendor that performed reasonably well for years during its platform's stable middle life, but proved inadequate twice: once during a major release when a surge of new issues overwhelmed the steady-state support capacity the SLA had been resourced for, and again years later when the platform's aging architecture began generating a rising rate of failures the standard response-time SLA managed reactively without ever addressing the accumulating structural cause.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Nicosia-based retail technology company had operated under a standard flat-rate maintenance SLA with a previous vendor that performed reasonably well for years during its platform's stable middle life, but proved inadequate twice: once during a major release when a surge of new issues overwhelmed the steady-state support capacity the SLA had been resourced for, and again years later when the platform's aging architecture began generating a rising rate of failures the standard response-time SLA managed reactively without ever addressing the accumulating structural cause.
 
 Manifera's Amsterdam team, engaged for a maintenance strategy reset, restructured the agreement explicitly around the bathtub curve's three phases: temporarily elevated support capacity scheduled around any major release, standard steady-state terms for normal operation, and a semi-annual architecture health assessment specifically designed to catch and address wear-out-phase structural risk before it manifested as a rising incident rate.
 
-> *"Our old SLA treated every point in the system's life the same way. It turned out the two times we actually got hurt were exactly the two phases that template was never designed for."*
-> - **IT Director, Lefkosia Retail Group**
-
-Lefkosia Retail Group now evaluates any new maintenance agreement explicitly against all three curve phases, rather than assuming a standard flat-rate SLA template adequately covers a system's entire operational life, and specifically requires that any architecture health assessment finding be paired with a corrective investment plan, not just a monitoring report.
+The company now evaluates any new maintenance agreement explicitly against all three curve phases, rather than assuming a standard flat-rate SLA template adequately covers a system's entire operational life, and specifically requires that any architecture health assessment finding be paired with a corrective investment plan, not just a monitoring report.
 
 ## SLA Structure Across the Three Failure Phases
 

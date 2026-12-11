@@ -43,7 +43,7 @@ The specific principle behind building compliance in from the first sprint has a
 
 Cavoukian's framework identifies this as a difference in kind, not just in cost: a system designed with privacy as a foundational requirement treats data minimization, purpose limitation, and access control as architectural constraints shaping every subsequent decision, the way a building's load-bearing walls shape every later renovation. A system where privacy is added afterward treats those same requirements as features to be patched in, working around structural decisions - a data model, an access pattern, a logging strategy - that were never built to accommodate them, the equivalent of trying to add a load-bearing wall to a building that was never designed to support one.
 
-This is precisely the distinction Meridiane Capital's two build sequences illustrate below. The first attempt treated compliance as a gate to pass through after building - Cavoukian's model predicts, correctly, that this produces exactly the kind of expensive rearchitecture Meridiane actually experienced. The second attempt treated compliance architecture as the blueprint itself, which is privacy by design applied precisely as Cavoukian's framework, and now GDPR's own legal text, describes it. The framework isn't a fintech-specific insight - it's a general principle about system design that happens to be unusually well-documented and legally codified in exactly the domain this article covers.
+This is precisely the distinction the company's two build sequences illustrate below. The first attempt treated compliance as a gate to pass through after building - Cavoukian's model predicts, correctly, that this produces exactly the kind of expensive rearchitecture Meridiane actually experienced. The second attempt treated compliance architecture as the blueprint itself, which is privacy by design applied precisely as Cavoukian's framework, and now GDPR's own legal text, describes it. The framework isn't a fintech-specific insight - it's a general principle about system design that happens to be unusually well-documented and legally codified in exactly the domain this article covers.
 
 ## Manifera's Approach: Compliance Architecture From the First Sprint
 
@@ -52,14 +52,13 @@ This is precisely the distinction Meridiane Capital's two build sequences illust
 
 This is Dutch Management × Vietnamese Mastery applied to regulated software itself: European compliance expertise shaping the architecture, paired with disciplined execution that maintains that compliance through every subsequent feature. Every subsequent feature added to a compliance-first fintech codebase is checked against the original data handling and audit-logging model before development starts, which keeps the architecture from quietly eroding one convenient shortcut at a time the way it does when compliance is treated as a one-time milestone rather than an ongoing standard. Explore [custom software development](https://www.manifera.com/services/custom-software-development/) for regulated industries at Manifera.
 
-## Case Study: A Luxembourg Fintech's Compliant-From-Day-One Build
+## Illustrative Scenario: A Luxembourg Fintech's Compliant-From-Day-One Build
 
-Meridiane Capital, a Luxembourg-based fintech, had previously worked with a generalist agency on an initial prototype that stored transaction data without proper tokenization or immutable audit logging - a gap discovered during pre-launch compliance review that required an eight-week rearchitecture before the product could legally handle real customer funds.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Luxembourg-based fintech had previously worked with a generalist agency on an initial prototype that stored transaction data without proper tokenization or immutable audit logging - a gap discovered during pre-launch compliance review that required an eight-week rearchitecture before the product could legally handle real customer funds.
 
 For the platform's next major module, Manifera's Amsterdam team designed the compliance architecture - tokenization strategy, audit logging, role-based access control - before any development began. The Vietnam pod built against that foundation, and the module passed its compliance review on the first submission, with zero rearchitecture required.
-
-> *"The first time, compliance was a gate we hit after building. The second time, it was the blueprint we built from. The difference in cost and stress was not subtle."*
-> - **CTO, Meridiane Capital**
 
 Meridiane has since applied the same compliance-first sequencing to two additional modules, both passing their respective compliance reviews on the first submission without the rearchitecture cost the original prototype required. The CTO now cites Cavoukian's framework directly in internal architecture reviews, treating "would this design still work if a regulator audited it tomorrow" as a standing question for every new module, not a checkpoint reserved for the end of a build.
 

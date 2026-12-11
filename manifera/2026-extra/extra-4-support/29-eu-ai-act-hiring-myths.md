@@ -56,16 +56,15 @@ A related, quieter myth worth naming: some founders reasonably wait for fuller r
 
 This is Dutch Management × Vietnamese Mastery applied to hiring AI product development itself: governance with direct familiarity with EU AI Act requirements as they apply to recruitment technology specifically, paired with execution capable of building the genuine technical capabilities those requirements demand. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for AI-assisted recruitment products.
 
-## Case Study: A Tallinn Startup's Corrected Compliance Approach
+## Illustrative Scenario: A Tallinn Startup's Corrected Compliance Approach
 
-Palgatalent, a Tallinn-based recruitment technology startup, had built an initial candidate ranking MVP with ranking logic that functioned well but offered no meaningful way to explain why a specific candidate received a specific score, treating this as a feature to potentially add later rather than a foundational requirement. A prospective enterprise client's procurement review, informed by EU AI Act obligations, flagged this gap directly, threatening a deal the startup had been counting on to validate its European market entry.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Tallinn-based recruitment technology startup had built an initial candidate ranking MVP with ranking logic that functioned well but offered no meaningful way to explain why a specific candidate received a specific score, treating this as a feature to potentially add later rather than a foundational requirement. A prospective enterprise client's procurement review, informed by EU AI Act obligations, flagged this gap directly, threatening a deal the startup had been counting on to validate its European market entry.
 
 Manifera's Amsterdam team, engaged to address the gap, rebuilt the ranking system's core logic to produce a genuine, structured explanation for each candidate's ranking - which specific factors contributed and to what degree - alongside a redesigned recruiter review interface requiring active engagement with ranking rationale rather than passive approval.
 
-> *"We'd built genuinely good ranking technology and just assumed explaining it was a documentation problem we'd handle separately. It turned out to be a core engineering requirement we'd built the product without, and that gap almost cost us our first major enterprise client."*
-> - **Co-Founder, Palgatalent**
-
-Palgatalent closed its enterprise deal following the rebuild and now treats explainability and genuine human oversight design as non-negotiable requirements for any new ranking or screening feature, evaluated during initial scoping rather than pre-launch review.
+The company closed its enterprise deal following the rebuild and now treats explainability and genuine human oversight design as non-negotiable requirements for any new ranking or screening feature, evaluated during initial scoping rather than pre-launch review.
 
 ## Common Assumption vs. EU AI Act Actual Requirement
 

@@ -47,16 +47,15 @@ Modeled together, the actual comparison isn't "cheap Vietnam versus expensive Ne
 
 This is Dutch Management × Vietnamese Mastery applied directly to the Netherlands-versus-Vietnam decision itself: the rate advantage of Vietnam execution without the structural risk that makes an ungoverned version of that same decision go wrong. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Porto Fintech's Four-Variable Recalculation
 
-Douro Pagamentos Digitais, a Porto-based fintech, had initially decided to hire two additional Netherlands-based senior engineers based on a straightforward rate and ramp-up comparison against an unstructured offshore quote, concluding the offshore option's hidden governance overhead made it not worth the rate savings. Before committing, the CTO ran the comparison again against a properly governed Vietnam pod structure specifically.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Porto-based fintech had initially decided to hire two additional Netherlands-based senior engineers based on a straightforward rate and ramp-up comparison against an unstructured offshore quote, concluding the offshore option's hidden governance overhead made it not worth the rate savings. Before committing, the CTO ran the comparison again against a properly governed Vietnam pod structure specifically.
 
 With Manifera's Amsterdam governance layer absorbing the oversight function and a documented four-week ramp-up matching the Netherlands hiring timeline, the total-cost comparison shifted meaningfully in favor of the Vietnam pod once governance overhead was modeled correctly instead of assumed. Douro proceeded with the pod structure and reallocated the resulting budget difference toward accelerating a separate product initiative.
-
-> *"Our first comparison wasn't wrong about the day rate, it was wrong about everything else. Once we modeled governance overhead and ramp-up properly instead of assuming the worst case, the actual numbers told a different story."*
-> - **CTO, Douro Pagamentos Digitais**
 
 ## Netherlands In-House vs. Vietnam Offshore Pod
 

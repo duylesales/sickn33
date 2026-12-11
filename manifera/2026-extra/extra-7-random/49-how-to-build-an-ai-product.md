@@ -45,16 +45,15 @@ A CEO overseeing AI product development should specifically ask whether these th
 
 This is Dutch Management × Vietnamese Mastery: European foresight in architecting for inevitable model change, paired with execution capacity that builds an AI product genuinely able to evolve with the underlying technology. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how model-portable architecture protects an AI product's investment over its realistic lifetime.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cagliari Startup's Model-Locked Rebuild
 
-Soluzioni Digitali Cagliari S.r.l., a Cagliari-based startup, had built its AI product with prompts and output-handling logic tightly coupled throughout the codebase to one specific model's particular behavior, and faced a rebuild effort nearly as large as the original build when a meaningfully better and more cost-effective model became available roughly eighteen months later.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Cagliari-based startup had built its AI product with prompts and output-handling logic tightly coupled throughout the codebase to one specific model's particular behavior, and faced a rebuild effort nearly as large as the original build when a meaningfully better and more cost-effective model became available roughly eighteen months later.
 
 Manifera helped rebuild the product with a clean separation between core product logic and model-specific integration, along with model-agnostic structural safeguards and a portable evaluation framework. When the next generation of models arrived roughly a year later, the company evaluated and switched to a better-performing model within two weeks, at a small fraction of the original rebuild's cost.
-
-> *"The first time a better model came out, switching to it cost us almost as much as building the product in the first place. The second time, it took two weeks, because we'd finally built it assuming this would keep happening instead of hoping it wouldn't."*
-> - **CEO, Soluzioni Digitali Cagliari S.r.l., Italy**
 
 ## Model-Locked Architecture vs. Manifera's Model-Portable Architecture
 

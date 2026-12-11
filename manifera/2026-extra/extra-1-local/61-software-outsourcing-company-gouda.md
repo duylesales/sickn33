@@ -41,16 +41,15 @@ The third is what happens to institutional knowledge if the engagement needs to 
 
 This is Dutch Management × Vietnamese Mastery - cost efficiency with the governance layer that actually protects it. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Cold-Chain Distributor's Scope Reset
 
-Noordzee Fresh Logistics NV, a cold-chain distributor based in Ghent, Belgium, had engaged a software outsourcing company on a fixed low rate with no defined change-order process. Three months in, a necessary integration with a new customs system had been billed as ad hoc extra work with no prior estimate, and the CFO had lost visibility into what the remaining budget would actually cover.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A cold-chain distributor based in Ghent, Belgium had engaged a software outsourcing company on a fixed low rate with no defined change-order process. Three months in, a necessary integration with a new customs system had been billed as ad hoc extra work with no prior estimate, and the CFO had lost visibility into what the remaining budget would actually cover.
 
 Manifera took over delivery, rebuilt the engagement around milestone-gated payment with an explicit change-order trigger, and gave the CFO an Amsterdam-based contact independently verifying progress every two weeks. The customs integration shipped on the revised, transparently-costed timeline, and the CFO reported knowing the total exposure at every stage going forward.
-
-> *"We picked the lower rate and got billed for every surprise anyway. The second time, we picked the structure instead, and the number on the invoice actually matched the number we expected."*
-> - **CFO, Noordzee Fresh Logistics NV, Belgium**
 
 ## Rate-Led Vendor Selection vs. Manifera's Governed Structure
 

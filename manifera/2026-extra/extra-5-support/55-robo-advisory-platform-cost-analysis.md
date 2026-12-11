@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to robo-advisory platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for robo-advisory and automated portfolio platforms.
 
-## Case Study: A Maribor Company's Corrected Platform Budget
+## Illustrative Scenario: A Maribor Company's Corrected Platform Budget
 
-Robo-Svetovanje Maribor, a Maribor-based robo-advisory platform company, had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active client accounts, without a corresponding cost model for the company's actual projected launch client volume or its ambition for expansion across multiple EU jurisdictions.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Maribor-based robo-advisory platform company had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active client accounts, without a corresponding cost model for the company's actual projected launch client volume or its ambition for expansion across multiple EU jurisdictions.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling execution behavior, compliance and audit-trail requirements, and multi-jurisdiction suitability infrastructure against the company's realistic launch projections, revealing that execution reliability engineering and suitability-engine configurability alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a dozen accounts looked completely fine. It wasn't until we modeled what actually happens at our real projected launch scale, across the jurisdictions we actually wanted to serve, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a launch date."*
-> - **CTO, Robo-Svetovanje Maribor**
-
-Robo-Svetovanje Maribor proceeded with a realistically scoped platform build meeting its actual scale and multi-jurisdiction requirements, avoiding a launch-day execution and compliance crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and multi-jurisdiction requirements, avoiding a launch-day execution and compliance crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

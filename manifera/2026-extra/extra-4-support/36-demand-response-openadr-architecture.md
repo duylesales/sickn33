@@ -53,16 +53,15 @@ This is a specific instance of a broader pattern worth naming directly: a demand
 
 This is Dutch Management × Vietnamese Mastery applied to demand response platform development itself: governance that scopes utility communication standards compliance as a foundational architecture decision, paired with execution capable of building genuinely certified, protocol-native systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for energy technology and demand response platforms.
 
-## Case Study: A Cork Energy Startup's Architecture Correction
+## Illustrative Scenario: A Cork Energy Startup's Architecture Correction
 
-Gréine Fuinneamh, a Cork-based energy technology startup, had built an initial commercial demand response platform around a proprietary internal event model, planning to add OpenADR compliance once a specific utility partnership required it. When a major utility partnership opportunity did materialize, the engineering team discovered the platform's internal orchestration logic, deeply built around the proprietary event structure, didn't map cleanly to OpenADR's bidirectional acknowledgment and performance reporting requirements, threatening to delay the partnership significantly.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Cork-based energy technology startup had built an initial commercial demand response platform around a proprietary internal event model, planning to add OpenADR compliance once a specific utility partnership required it. When a major utility partnership opportunity did materialize, the engineering team discovered the platform's internal orchestration logic, deeply built around the proprietary event structure, didn't map cleanly to OpenADR's bidirectional acknowledgment and performance reporting requirements, threatening to delay the partnership significantly.
 
 Manifera's Amsterdam team rebuilt the platform's core event data model around native OpenADR structures, implementing genuine Virtual End Node capability with proper event acknowledgment and load response reporting, avoiding a translation layer and enabling the orchestration logic to work directly against standards-compliant event data.
 
-> *"We'd assumed we could bolt OpenADR on once we actually needed it. It turned out our whole orchestration engine had been built around assumptions that didn't match how the standard actually expects events and responses to flow, and that gap cost us real time on a partnership we couldn't afford to delay."*
-> - **CTO, Gréine Fuinneamh**
-
-Gréine Fuinneamh completed its utility partnership integration on a considerably faster timeline following the rebuild, and now qualifies for demand response program participation across multiple utility territories without building a new proprietary integration for each one.
+The company completed its utility partnership integration on a considerably faster timeline following the rebuild, and now qualifies for demand response program participation across multiple utility territories without building a new proprietary integration for each one.
 
 ## Proprietary Event Architecture vs. Native OpenADR Architecture
 

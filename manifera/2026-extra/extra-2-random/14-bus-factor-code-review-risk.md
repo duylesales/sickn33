@@ -45,16 +45,15 @@ Finally, this needs an owner at the architecture-governance level, because bus f
 
 This is Dutch Management × Vietnamese Mastery: governance that treats knowledge concentration as a managed risk, paired with a delivery model where no single engineer is ever the sole holder of critical context. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build review discipline into every pod from kickoff.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Medtech Platform's Single Point of Failure
 
-Corvelia Medtech, a Lyon-based digital health platform, discovered its bus factor problem the hard way: the engineer who had single-handedly built and maintained their patient-matching algorithm for four years left with three weeks' notice. No one else had ever reviewed a line of that code. The CTO spent the notice period trying to extract as much context as possible into hurried documentation, but the first production bug after the departure took the remaining team eleven days to diagnose - a fix that would have taken hours with a second engineer who understood the system.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Lyon-based digital health platform discovered its bus factor problem the hard way: the engineer who had single-handedly built and maintained their patient-matching algorithm for four years left with three weeks' notice. No one else had ever reviewed a line of that code. The CTO spent the notice period trying to extract as much context as possible into hurried documentation, but the first production bug after the departure took the remaining team eleven days to diagnose - a fix that would have taken hours with a second engineer who understood the system.
 
 Manifera was brought in to both stabilize the orphaned system and rebuild the team's review culture going forward. The Amsterdam team audited commit history across all of Corvelia's critical services, surfacing three more modules quietly running at bus factor one before they became emergencies. The Vietnam pod took ownership of the patient-matching algorithm through a structured pairing rotation, rebuilding institutional knowledge across three engineers within six weeks, and instituted mandatory rotated review across every critical-path repository going forward.
-
-> *"We found out we had three more ticking clocks before they went off. Now every critical system has at least three people who actually understand it."*
-> - **CTO, Corvelia Medtech**
 
 ## Legacy Agency vs. Manifera Pod
 

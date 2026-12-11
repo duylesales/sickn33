@@ -43,16 +43,15 @@ The remaining gap after pricing in proper governance is not a rounding error - i
 
 This is Dutch Management × Vietnamese Mastery - the structure that makes the cost gap real and defensible rather than a risk masquerading as a discount. Explore the pod model on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Amsterdam Fintech's Budget Reality Check
 
-Kloosterveld Payments, an Amsterdam-based fintech scale-up, had budgeted for five additional in-house senior engineers at a fully loaded cost of roughly €525,000 a year. The CFO, skeptical of offshore economics after a prior bad experience with an ungoverned freelance arrangement, commissioned a comparison against a properly governed Manifera pod before finalizing the hiring plan.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Amsterdam-based fintech scale-up had budgeted for five additional in-house senior engineers at a fully loaded cost of roughly €525,000 a year. The CFO, skeptical of offshore economics after a prior bad experience with an ungoverned freelance arrangement, commissioned a comparison against a properly governed Manifera pod before finalizing the hiring plan.
 
 The Manifera proposal, including the Amsterdam governance layer's architecture oversight and quality assurance, priced the equivalent five-engineer capacity at approximately €195,000 a year - a 63% reduction versus the in-house plan, with the governance cost fully itemized rather than hidden. Kloosterveld piloted the pod on a six-week scoped project before committing further, validating code quality against their existing standards, then extended to a full engagement.
-
-> *"I went in assuming the number was too good to be true, and my job was to find out what we'd be giving up. What we found is that the governance layer is exactly what makes the savings real instead of risky."*
-> - **CFO, Kloosterveld Payments**
 
 ## Legacy Agency vs. Manifera Pod
 

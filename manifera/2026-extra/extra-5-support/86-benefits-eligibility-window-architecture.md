@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to employee benefits platform development itself: governance that scopes enrollment architecture around genuine reliability and trust requirements from the start, paired with execution capable of building sophisticated, high-concurrency eligibility infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for employee benefits platform companies.
 
-## Case Study: A Valladolid Provider's Eligibility Architecture Correction
+## Illustrative Scenario: A Valladolid Provider's Eligibility Architecture Correction
 
-Plataforma de Beneficios Valladolid, a Valladolid-based employee benefits platform provider, had built an initial enrollment system around batch, overnight eligibility validation, sufficient to demonstrate core election functionality during early internal testing with a handful of team members submitting test elections one at a time. Once the platform onboarded its first genuinely large enterprise client, with thousands of employees submitting elections within a concentrated two-week enrollment window, HR administrators began fielding complaints about delayed rejection notices and dependents losing coverage days after employees believed their enrollment was complete.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valladolid-based employee benefits platform provider had built an initial enrollment system around batch, overnight eligibility validation, sufficient to demonstrate core election functionality during early internal testing with a handful of team members submitting test elections one at a time. Once the platform onboarded its first genuinely large enterprise client, with thousands of employees submitting elections within a concentrated two-week enrollment window, HR administrators began fielding complaints about delayed rejection notices and dependents losing coverage days after employees believed their enrollment was complete.
 
 Manifera's Amsterdam team rebuilt the platform's core enrollment architecture around a synchronous eligibility rules engine and a validate-then-confirm election flow, restructuring election handling and eligibility reconciliation to support real-time validation at genuine concurrent scale, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we were submitting one election at a time and checking it manually afterward. It wasn't until a real enterprise client's employees were all enrolling within the same two-week window that we understood the problem wasn't our election form, it was that our eligibility checking was never built to happen in real time in the first place."*
-> - **CTO, Plataforma de Beneficios Valladolid**
-
-Plataforma de Beneficios Valladolid's rebuilt platform handled its next large enterprise open enrollment without a single delayed rejection, and the platform now load-tests every new enrollment configuration against genuinely simulated concurrent submission volume before going live, not just orderly internal walkthroughs.
+The company's rebuilt platform handled its next large enterprise open enrollment without a single delayed rejection, and the platform now load-tests every new enrollment configuration against genuinely simulated concurrent submission volume before going live, not just orderly internal walkthroughs.
 
 ## Batch Eligibility Validation vs. Real-Time Eligibility Architecture
 

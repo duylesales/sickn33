@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to restaurant ordering platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready ordering infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for restaurant chains and hospitality ordering platforms.
 
-## Case Study: A Timișoara Chain's Corrected Platform Budget
+## Illustrative Scenario: A Timișoara Chain's Corrected Platform Budget
 
-Platformă de Comenzi Timișoara, a Timișoara-based restaurant chain, had received an initial ordering platform quote from a previous vendor validated against internal team testing with a handful of sequential orders through a single location and channel, without a corresponding cost model for the chain's actual projected peak-hour volume across its multiple locations and three simultaneous delivery marketplace integrations.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Timișoara-based restaurant chain had received an initial ordering platform quote from a previous vendor validated against internal team testing with a handful of sequential orders through a single location and channel, without a corresponding cost model for the chain's actual projected peak-hour volume across its multiple locations and three simultaneous delivery marketplace integrations.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling peak-hour throughput, multi-channel payment compliance, and multi-location inventory sync against the chain's realistic operational projections, revealing that kitchen-routing engineering and marketplace integration alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a handful of orders looked completely fine. It wasn't until we modeled what actually happens across all our locations during a real Friday rush, with all three delivery marketplaces firing at once, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a launch date."*
-> - **CTO, Platformă de Comenzi Timișoara**
-
-Platformă de Comenzi Timișoara proceeded with a realistically scoped platform build meeting its actual throughput and multi-location requirements, avoiding a peak-hour kitchen-routing and inventory crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual throughput and multi-location requirements, avoiding a peak-hour kitchen-routing and inventory crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

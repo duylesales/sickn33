@@ -59,16 +59,15 @@ A specific reason this architectural mismatch shows up repeatedly among mobility
 
 This is Dutch Management × Vietnamese Mastery applied to connected vehicle platform development itself: governance that scopes vehicle data architecture around genuine multi-manufacturer scalability, paired with execution capable of building normalized, standards-aligned data infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for connected vehicle and fleet telematics platforms.
 
-## Case Study: A Miskolc Fleet Platform's Architecture Correction
+## Illustrative Scenario: A Miskolc Fleet Platform's Architecture Correction
 
-Flotta Digitális, a Miskolc-based fleet telematics startup, had built an initial connected vehicle data platform with direct, bespoke integrations to its first two manufacturer partnerships, each built as an entirely custom project without a shared internal data model to normalize against. As fleet customers increasingly requested support for additional vehicle manufacturers already common in their actual fleets, each new manufacturer relationship required a multi-month, largely from-scratch integration effort, directly constraining the platform's realistic growth pace.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Miskolc-based fleet telematics startup had built an initial connected vehicle data platform with direct, bespoke integrations to its first two manufacturer partnerships, each built as an entirely custom project without a shared internal data model to normalize against. As fleet customers increasingly requested support for additional vehicle manufacturers already common in their actual fleets, each new manufacturer relationship required a multi-month, largely from-scratch integration effort, directly constraining the platform's realistic growth pace.
 
 Manifera's Amsterdam team rebuilt the platform's core vehicle data architecture around the Extended Vehicle model's shared conceptual framework, normalizing incoming data from each manufacturer's ExVe-compliant interface into a genuinely consistent internal representation, and building a consent and authentication layer designed to work consistently across manufacturer implementations.
 
-> *"Every new manufacturer used to mean starting mostly from scratch. Once we rebuilt around the shared architecture the industry standard actually provides, adding a new manufacturer became a meaningfully smaller, more predictable piece of work instead of its own multi-month project every time."*
-> - **CTO, Flotta Digitális**
-
-Flotta Digitális has since added coverage for several additional vehicle manufacturers at a meaningfully faster pace than its original bespoke-integration approach supported, directly expanding its addressable fleet customer base.
+The company has since added coverage for several additional vehicle manufacturers at a meaningfully faster pace than its original bespoke-integration approach supported, directly expanding its addressable fleet customer base.
 
 ## Ad Hoc Manufacturer Integration vs. Extended Vehicle-Aligned Architecture
 

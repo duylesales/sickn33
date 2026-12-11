@@ -43,16 +43,15 @@ For a Zeewolde operator, this discipline matters in a very concrete way: a busin
 
 Amsterdam-headquartered, Ho Chi Minh City-executed - built specifically so no single engineer, anywhere, is ever the only person who understands your production system. See the technical depth of our teams on our [tech stack page](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Dublin Logistics Platform That Documented Its Last Remaining Expert
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A logistics coordination company in Dublin, Ireland, ran its core routing and dispatch system on a fifteen-year-old .NET codebase maintained almost entirely by one long-tenured developer, with the rest of the original team long since departed. When that developer announced plans to retire within the year, leadership realized no one else could safely modify the routing engine's core logic.
 
 Manifera paired an engineering team directly with the retiring developer over a structured twelve-week knowledge-extraction engagement, producing architecture decision records, dependency-mapped module documentation, and characterization tests for the routing engine's highest-risk logic. By the retirement date, two engineers - one from the client's own team, one from Manifera's ongoing support pod - could independently make and verify changes to the system.
-
-> *"We were one resignation letter away from a system nobody could touch. Now it's documented well enough that losing any single person wouldn't be a crisis - just a transition."*
-> - **VP of Engineering, Logistics Coordination Platform, Ireland**
 
 ## Single-Developer Dependency vs. Manifera Documented Pod
 

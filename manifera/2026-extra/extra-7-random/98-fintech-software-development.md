@@ -47,16 +47,15 @@ A CEO evaluating a fintech software development partner should ask specifically 
 
 This is Dutch Management × Vietnamese Mastery: European regulatory fluency that gets the compliance architecture right the first time, paired with execution capacity that builds financial-grade reliability into the transaction layer. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how fintech app development done right avoids the costly remediation generalist builds tend to trigger.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brno Lending Platform's Partnership Blocker
 
-Finanční Technologie Brno s.r.o., a Brno-based consumer lending platform, had built its initial product with a generalist vendor and was blocked from signing a banking-as-a-service partnership because its architecture stored raw card data directly and had no tamper-evident audit trail for loan decisioning.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Brno-based consumer lending platform had built its initial product with a generalist vendor and was blocked from signing a banking-as-a-service partnership because its architecture stored raw card data directly and had no tamper-evident audit trail for loan decisioning.
 
 Manifera re-architected the payment flow to route card data directly to a tokenizing processor, removing the bulk of the platform from PCI-DSS scope, and built an append-only audit log for every loan decision and disbursement. The banking partnership that had been blocked for four months closed within six weeks of the re-architecture being completed.
-
-> *"Our original vendor built us a good-looking product. What they didn't build was anything our banking partner's security team could actually sign off on. Six weeks after Manifera fixed the architecture, the partnership that had been stuck for four months was done."*
-> - **CEO, Finanční Technologie Brno s.r.o., Czech Republic**
 
 ## Generalist Fintech Builds vs. Manifera's Compliance-Architected Development
 

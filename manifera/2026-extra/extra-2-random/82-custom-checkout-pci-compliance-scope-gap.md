@@ -43,16 +43,15 @@ The fourth mandate is periodic compliance-scope verification, not a one-time che
 
 This is Dutch Management × Vietnamese Mastery: European compliance governance applied to a risk most engineering teams don't know they're carrying, paired with execution capacity that delivers a UX-competitive checkout without the compliance burden a naive implementation creates. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly architected payment flows keep compliance scope exactly where the business intends it.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Helsinki Retail Platform's Unplanned Scope Expansion
 
-Kauppapaikka Suomi Oy, a Helsinki-based retail platform, discovered during a routine compliance review that a checkout redesign implemented eighteen months earlier had replaced their payment provider's hosted iframe with a custom form submitting through their own backend, moving the company from SAQ A eligibility to full SAQ D requirements without anyone having made that decision deliberately. The company had been processing tens of thousands of transactions monthly under a compliance posture it hadn't chosen.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Helsinki-based retail platform discovered during a routine compliance review that a checkout redesign implemented eighteen months earlier had replaced their payment provider's hosted iframe with a custom form submitting through their own backend, moving the company from SAQ A eligibility to full SAQ D requirements without anyone having made that decision deliberately. The company had been processing tens of thousands of transactions monthly under a compliance posture it hadn't chosen.
 
 Manifera re-architected the checkout around a modern, well-implemented tokenization approach using the payment provider's hosted fields, achieving a comparably seamless visual experience to the non-compliant custom form while restoring SAQ A eligibility, and established mandatory compliance sign-off for any future payment-flow change. The company's next compliance assessment confirmed the restored, minimal-scope posture, and the CFO reported the annual compliance burden and associated costs dropped by roughly 70%.
-
-> *"An engineer trying to make checkout feel nicer accidentally turned us into a much bigger compliance problem than anyone realized for a year and a half. The fix looked almost identical to users. It just stopped touching our servers with card data at all."*
-> - **CFO, Kauppapaikka Suomi Oy, Finland**
 
 ## Undetected PCI Scope Creep vs. Manifera's Governed Payment Architecture
 

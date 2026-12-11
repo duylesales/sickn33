@@ -43,16 +43,15 @@ A hybrid structure - a fixed-price discovery phase producing a detailed specific
 
 This is Dutch Management × Vietnamese Mastery - commercial discipline that prevents the pricing model itself from becoming the source of budget risk. Review contracting structures on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Retail-Tech Company's Change-Order Spiral
 
-Lindeveld Retail Technologies, a Ghent-based retail-tech company, had signed a fixed-price contract for a new inventory platform based on a two-page scope document. By month four, seven change orders had added 38% to the original €280,000 quote, and the CFO had lost confidence in the vendor's estimates and in her own ability to forecast the project's true cost.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Ghent-based retail-tech company had signed a fixed-price contract for a new inventory platform based on a two-page scope document. By month four, seven change orders had added 38% to the original €280,000 quote, and the CFO had lost confidence in the vendor's estimates and in her own ability to forecast the project's true cost.
 
 Manifera was engaged to complete the remaining work and restructured the commercial approach: a two-week paid discovery phase produced a detailed specification with explicit inclusions and exclusions, after which the remaining build was quoted fixed-price against that specification with a defined change-order process requiring CFO sign-off above a small threshold. The remaining project delivered within 3% of the re-quoted number, and the discovery investment paid for itself by eliminating the change-order pattern entirely.
-
-> *"The two weeks we spent on discovery before repricing the project saved us more than the discovery phase cost, many times over. I finally had a number I could actually report to the board and trust."*
-> - **CFO, Lindeveld Retail Technologies**
 
 ## Legacy Agency vs. Manifera Pod
 

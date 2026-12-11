@@ -49,16 +49,15 @@ None of these five signals require trusting a sales pitch - each is a specific a
 
 This is Dutch Management × Vietnamese Mastery in practice - engineering process discipline that produces verifiable quality artifacts, not marketing assurances. Review the quality process on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Fintech's Quality Audit Before Scaling
 
-Nordhavn Digital, a Copenhagen-based fintech infrastructure provider, was evaluating a Vietnam software development company for a payments-adjacent platform expansion and requested standard quality artifacts before proceeding: CI configuration, redacted PR review threads, and critical-path test coverage figures. The initial vendor under consideration could not produce PR review evidence beyond approval timestamps, and its cited 90% test coverage figure, on inspection, excluded the reconciliation module entirely.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based fintech infrastructure provider was evaluating a Vietnam software development company for a payments-adjacent platform expansion and requested standard quality artifacts before proceeding: CI configuration, redacted PR review threads, and critical-path test coverage figures. The initial vendor under consideration could not produce PR review evidence beyond approval timestamps, and its cited 90% test coverage figure, on inspection, excluded the reconciliation module entirely.
 
 Manifera was brought in as an alternative and provided a full quality artifact package during evaluation: CI gate configuration from a comparable prior fintech engagement, redacted PR threads showing substantive review discussion, and coverage figures broken out by module with reconciliation-adjacent code specifically highlighted above 90%. Nordhavn's VP of Engineering proceeded with Manifera, with Amsterdam conducting a quarterly independent quality audit as a standing part of the engagement.
-
-> *"The other vendor told us their code was well-tested. Manifera showed us, module by module, and let us pick which modules to inspect ourselves."*
-> - **VP of Engineering, Nordhavn Digital, Copenhagen**
 
 ## Vendor "Quality Assurance" Claims vs. Manifera Verifiable Process
 

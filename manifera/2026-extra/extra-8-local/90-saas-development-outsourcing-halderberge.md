@@ -70,16 +70,15 @@ Halderberge sits inside a genuinely industrial pocket of West Brabant, encompass
 
 Amsterdam-based Manifera architects own the data-integrity standard itself, translating ALCOA+ and segregation-of-duties requirements into a concrete technical specification before development starts, and holding that standard through every architectural decision made across the engagement. The Ho Chi Minh City Autonomous Pod then builds the immutable event model, the constraint layer, and the platform features against that specification, giving a VP of Engineering outsourcing velocity without outsourcing the compliance judgment that has to stay close to the business. See how the model works on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Specialty Chemicals Distributor's Audit That Went Smoothly for Once
 
-Nordkjemi AS, a specialty chemicals distribution company based near Bergen, Norway, had built its batch-tracking system with a generalist outsourcing vendor two years earlier, using a conventional mutable-record architecture with a basic audit log added as an afterthought. When an insurer's compliance review asked the company to demonstrate that a specific batch's recorded handling temperature had never been altered after the fact, the VP of Engineering discovered the audit log itself could theoretically have been edited by the same database role that edited the batch record - a gap the review flagged as a material finding.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A specialty chemicals distribution company based near Bergen, Norway had built its batch-tracking system with a generalist outsourcing vendor two years earlier, using a conventional mutable-record architecture with a basic audit log added as an afterthought. When an insurer's compliance review asked the company to demonstrate that a specific batch's recorded handling temperature had never been altered after the fact, the VP of Engineering discovered the audit log itself could theoretically have been edited by the same database role that edited the batch record - a gap the review flagged as a material finding.
 
 Manifera rebuilt the batch-tracking core around an immutable, append-only event model with database-level constraints and a strict segregation of duties between recording and approval roles, migrating historical data into the new event structure without disrupting daily operations. The following year's compliance review took a fraction of the time of the previous one, because every batch record could be traced back through its full event history on demand, with no manual reconstruction required.
-
-> *"The first audit took us three stressful weeks of pulling logs together by hand. The second one took an afternoon, because the system could just answer the question itself."*
-> - **VP of Engineering, Specialty Chemicals Distributor, Norway**
 
 ## Generalist Outsourcing Vendor vs. Manifera Compliance-Grade Pod
 

@@ -47,16 +47,15 @@ A CTO's real job here isn't choosing microservices or monolith as an ideological
 
 This is Dutch Management × Vietnamese Mastery: architectural discipline that avoids a fashionable but wrong migration, paired with execution capacity that extracts services safely, one at a time. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly sequenced microservices migration avoids trading one set of problems for a worse one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Helsinki Logistics Platform's Stalled Migration
 
-Rahtilogistiikka Helsinki Oy, a Helsinki-based logistics software provider, had begun a self-directed microservices migration eighteen months earlier and found deployment frequency had actually dropped, with the engineering team spending more time debugging distributed transaction failures than shipping features, while several "microservices" still shared the same database.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Helsinki-based logistics software provider had begun a self-directed microservices migration eighteen months earlier and found deployment frequency had actually dropped, with the engineering team spending more time debugging distributed transaction failures than shipping features, while several "microservices" still shared the same database.
 
 Manifera's architecture review found the boundaries had been drawn around technical layers rather than team ownership, and that the shared database was recreating the monolith's coupling without any of its operational simplicity. Manifera redrew the service boundaries around actual team ownership and completed the database separation for the three highest-value services first, restoring deployment frequency to above the original monolith's baseline within two quarters.
-
-> *"We had all the operational overhead of microservices and none of the benefits, because the boundaries were wrong from the start. Fixing three services properly did more for us than the previous eighteen months of migrating everything at once."*
-> - **CTO, Rahtilogistiikka Helsinki Oy, Finland**
 
 ## Fashion-Driven Migration vs. Manifera's Diagnostic-Led Migration
 

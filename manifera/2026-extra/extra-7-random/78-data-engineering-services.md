@@ -47,16 +47,15 @@ A CTO scoping a data engineering investment should expect these five layers - in
 
 This is Dutch Management × Vietnamese Mastery: European rigor in scoping a data foundation that will actually hold up in production, paired with execution capacity that builds and maintains that foundation continuously. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly engineered data layer turns analytics investment into reliable, trusted output.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia Marketplace's Data Scientist Doing Data Engineering's Job
 
-Datos Inteligentes Valencia S.L., a Valencia-based online marketplace, had hired a data scientist a year earlier expecting predictive models for inventory forecasting, but an internal audit found the data scientist had spent roughly 70% of the year writing and re-writing extraction scripts that broke every time a source system's schema changed, with almost no time left for actual modeling.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valencia-based online marketplace had hired a data scientist a year earlier expecting predictive models for inventory forecasting, but an internal audit found the data scientist had spent roughly 70% of the year writing and re-writing extraction scripts that broke every time a source system's schema changed, with almost no time left for actual modeling.
 
 Manifera built a proper data engineering foundation for the company - automated ingestion with schema drift handling, a dbt-based transformation layer with tested business logic, and orchestration with explicit dependency management - freeing the data scientist to spend the majority of her time on modeling for the first time. The first working forecasting model shipped within six weeks of the pipeline going live.
-
-> *"We thought we'd hired a data scientist. For a year, we'd actually hired a data engineer who happened to also know machine learning, and she was doing the wrong job the whole time. Once the pipeline existed, she did in six weeks what we'd been waiting a year for."*
-> - **CTO, Datos Inteligentes Valencia S.L., Spain**
 
 ## Analyst-Built Pipelines vs. Manifera's Engineered Data Foundation
 

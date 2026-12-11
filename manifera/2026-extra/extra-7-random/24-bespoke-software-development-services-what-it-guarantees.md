@@ -45,16 +45,15 @@ The fourth checkable difference is ownership and portability of the resulting sy
 
 This is Dutch Management × Vietnamese Mastery: European rigor in genuine bespoke discovery, paired with execution capacity that builds systems designed for the specific business, not configured from a template. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuine bespoke development delivers on what the premium price actually promises.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bratislava Logistics Firm's Templated Disappointment
 
-Logistické Riešenia Bratislava a.s., a Bratislava-based logistics company, had paid bespoke pricing for what turned out to be a configured version of a provider's existing base product, discovering the gap when a genuinely business-specific route-optimization requirement emerged that the underlying template's architecture couldn't accommodate without a costly, separate rebuild the original bespoke price had never covered.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bratislava-based logistics company had paid bespoke pricing for what turned out to be a configured version of a provider's existing base product, discovering the gap when a genuinely business-specific route-optimization requirement emerged that the underlying template's architecture couldn't accommodate without a costly, separate rebuild the original bespoke price had never covered.
 
 Manifera's subsequent engagement started with genuinely deep requirements discovery specific to the company's actual logistics workflows, building an architecture designed around the business from the start rather than adapted from an existing base. When a similar novel requirement emerged eighteen months later, the system accommodated it as a normal extension rather than requiring a rebuild.
-
-> *"We paid bespoke price for what turned out to be a template with our logo on it. The second time, we knew to actually ask what 'bespoke' meant before signing, and the difference showed up exactly when we needed the system to bend and it actually could."*
-> - **CEO, Logistické Riešenia Bratislava a.s., Slovakia**
 
 ## Templated Work vs. Manifera's Genuine Bespoke Development
 

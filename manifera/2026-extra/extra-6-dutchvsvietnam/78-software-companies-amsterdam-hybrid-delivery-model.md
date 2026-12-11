@@ -47,16 +47,15 @@ A CFO who runs a shortlist of Amsterdam hybrid firms through these four tests - 
 
 This is Dutch Management × Vietnamese Mastery, structured to pass all four tests a CFO should be running against any Amsterdam hybrid vendor. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Alpenkredit Digital GmbH, Vienna
+### An Illustrative Vienna Engagement
 
-Alpenkredit Digital, a Vienna-based consumer lending platform, had signed with an Amsterdam-headquartered firm marketed as a hybrid governance model, paying a rate roughly 25% above pure offshore pricing for the promised oversight. Eleven months in, a security review revealed no documented pre-build architecture reviews had ever occurred - the "governance" team turned out to be the same account managers handling commercial relations, with no separated technical review function at all.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Vienna-based consumer lending platform had signed with an Amsterdam-headquartered firm marketed as a hybrid governance model, paying a rate roughly 25% above pure offshore pricing for the promised oversight. Eleven months in, a security review revealed no documented pre-build architecture reviews had ever occurred - the "governance" team turned out to be the same account managers handling commercial relations, with no separated technical review function at all.
 
 Manifera replaced the engagement with genuine hybrid governance: a named Amsterdam technical lead with explicit pre-build review authority, a documented escalation process with real binding power, and a transparent invoice breakdown showing governance as a distinct, verifiable line item. Alpenkredit's next security review, six months later, found a fully auditable trail of architectural decisions and sign-offs for the first time in the engagement's history.
-
-> *"We were paying a governance premium for eleven months without a single governance function actually happening. The difference once it was real wasn't subtle."*
-> - **CFO, Alpenkredit Digital GmbH, Vienna**
 
 ## Rebranded Staffing Deal vs. Manifera Genuine Hybrid Governance
 

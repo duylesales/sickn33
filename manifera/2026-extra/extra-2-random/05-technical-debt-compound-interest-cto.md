@@ -43,16 +43,15 @@ The remediation mandate is a fixed capacity allocation, not a one-time cleanup s
 
 This is Dutch Management × Vietnamese Mastery: disciplined financial framing of engineering risk paired with a team that ships repayment work without slowing the roadmap. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how sustained debt-service engagements are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Leuven Healthtech's Velocity Recovery
 
-Medivane, a Leuven-based healthtech scale-up, had watched average feature delivery time nearly double over two years without any single crisis forcing the issue - just a slow, invisible erosion the CTO could feel but couldn't yet quantify for the board. An internal estimate suggested a third of every sprint was going to unplanned rework.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Leuven-based healthtech scale-up had watched average feature delivery time nearly double over two years without any single crisis forcing the issue - just a slow, invisible erosion the CTO could feel but couldn't yet quantify for the board. An internal estimate suggested a third of every sprint was going to unplanned rework.
 
 Manifera's Amsterdam team built a debt register scoring each module by change frequency and defect rate, identifying the 20% of the codebase generating 65% of the rework. The Vietnam pod began a standing 20% sprint allocation to remediation on those modules while continuing feature delivery on the rest. Within five months, sprint velocity on the flagged modules rose 45%, and the unplanned-rework share of engineering capacity dropped from an estimated 35% to under 15%.
-
-> *"We finally had a number to put in front of the board instead of a feeling. That number is what got remediation funded."*
-> - **CTO, Medivane**
 
 ## Legacy Agency vs. Manifera Pod
 

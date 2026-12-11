@@ -43,16 +43,15 @@ The fourth mandate is a periodic third-party code audit - an independent technic
 
 This is Dutch Management × Vietnamese Mastery: European governance discipline that guarantees portability from contract day one, paired with execution capacity that can competently take over - or hand off - a codebase without months of costly reverse-engineering. Learn more about [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) and how ownership is structured into every engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Media Company's Costly Exit
 
-Fonteyne Media, a Brussels-based B2B media and events company, had been paying a legacy agency an average of €14,000 per month for marketing-site maintenance and small feature work, on a codebase the agency had built with no documentation, hosting accounts under the agency's own name, and repository access the client had never actually held. When the CMO tried to solicit competitive quotes for a planned site redesign, three separate vendors declined to bid without an expensive discovery phase just to understand the existing code.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Brussels-based B2B media and events company had been paying a legacy agency an average of €14,000 per month for marketing-site maintenance and small feature work, on a codebase the agency had built with no documentation, hosting accounts under the agency's own name, and repository access the client had never actually held. When the CMO tried to solicit competitive quotes for a planned site redesign, three separate vendors declined to bid without an expensive discovery phase just to understand the existing code.
 
 Manifera was brought in to run a technical audit and untangle the handover, migrating source code and hosting to Fonteyne's own accounts, documenting the previously opaque integrations, and rebuilding the least legible sections of the codebase to a documented, portable standard. The subsequent redesign went to competitive bid for the first time in five years, and Fonteyne's ongoing development costs dropped by roughly 45% once genuine vendor competition was possible.
-
-> *"We didn't realize we'd been paying a lock-in premium for five years until we tried to leave and found out we couldn't, not easily. Now any competent vendor can pick up our codebase."*
-> - **CMO, Fonteyne Media**
 
 ## Legacy Agency vs. Manifera Pod
 

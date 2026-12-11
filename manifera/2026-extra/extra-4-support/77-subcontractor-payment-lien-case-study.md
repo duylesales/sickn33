@@ -60,16 +60,15 @@ This is a specific, practical reason the documentation infrastructure this artic
 
 This is Dutch Management × Vietnamese Mastery applied to construction payment platform development itself: governance that scopes payment architecture around genuine legal risk and documentation requirements, paired with execution capable of building structured, defensible payment infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for construction technology and payment management platforms.
 
-## Case Study: A Odense Contractor's Payment System Correction
+## Illustrative Scenario: A Odense Contractor's Payment System Correction
 
-Byggefirma Odense, an Odense-based general contracting firm, had been using a simple payment tracking spreadsheet system supplemented by manually collected, inconsistently filed lien waiver paperwork, discovering during a dispute with a subcontractor on a completed project that it couldn't produce complete, properly organized waiver documentation for several specific payment stages, weakening the firm's position in the resulting dispute.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Odense-based general contracting firm had been using a simple payment tracking spreadsheet system supplemented by manually collected, inconsistently filed lien waiver paperwork, discovering during a dispute with a subcontractor on a completed project that it couldn't produce complete, properly organized waiver documentation for several specific payment stages, weakening the firm's position in the resulting dispute.
 
 Manifera's Amsterdam team built a structured payment platform explicitly tying lien waiver collection to each specific payment application, distinguishing conditional and unconditional waivers correctly, with precise per-subcontractor retainage tracking and a complete, organized, retrievable audit trail for every project.
 
-> *"We'd been paying our subcontractors correctly and on time, and genuinely thought that meant we were protected. It took an actual dispute to show us that being paid correctly and being able to prove you followed proper lien waiver process are two different things, and we'd only ever really managed the first one."*
-> - **IT Manager, Byggefirma Odense**
-
-Byggefirma Odense has since successfully defended two subsequent payment disputes with complete, readily retrievable documentation from the new system, and now treats structured lien waiver and retainage tracking as a non-negotiable requirement for any project's payment process.
+The company has since successfully defended two subsequent payment disputes with complete, readily retrievable documentation from the new system, and now treats structured lien waiver and retainage tracking as a non-negotiable requirement for any project's payment process.
 
 ## Simple Payment Tracking vs. Structured Lien-Protective Architecture
 

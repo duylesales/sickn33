@@ -43,7 +43,7 @@ A live-rate-table architecture works adequately during initial development and e
 
 ## Why Retroactively Reconstructing Version History Is Genuinely Difficult, Not Just Inconvenient
 
-A specific, important detail worth naming directly, since Seguradora Digital Aveiro's case study below describes attempting exactly this correction: reconstructing historical rate version records after the fact, once a platform has already been operating without genuine versioning for some period, is a fundamentally harder and less reliable undertaking than building genuine versioning in from the start. Depending on how the original live-rate-table architecture was built, the specific historical rate and rule values that applied at a specific past policy issuance date may not be fully recoverable at all if they were simply overwritten by subsequent updates without any change history preserved anywhere in the system, meaning a retroactive reconstruction effort can, in the worst case, only partially succeed, leaving some historical policies with genuinely incomplete or uncertain rate justification even after a dedicated correction effort.
+A specific, important detail worth naming directly, since the scenario below describes attempting exactly this correction: reconstructing historical rate version records after the fact, once a platform has already been operating without genuine versioning for some period, is a fundamentally harder and less reliable undertaking than building genuine versioning in from the start. Depending on how the original live-rate-table architecture was built, the specific historical rate and rule values that applied at a specific past policy issuance date may not be fully recoverable at all if they were simply overwritten by subsequent updates without any change history preserved anywhere in the system, meaning a retroactive reconstruction effort can, in the worst case, only partially succeed, leaving some historical policies with genuinely incomplete or uncertain rate justification even after a dedicated correction effort.
 
 This is a specific, practical reason building genuine rate versioning from an underwriting platform's very first version matters more than it might initially appear - unlike many other architectural gaps that can be fully corrected retroactively given sufficient engineering effort, a genuine rate versioning gap risks a permanent, unrecoverable loss of historical accuracy for policies issued during the period before the gap was corrected, a risk that simply doesn't exist for a platform that built genuine versioning in from day one.
 
@@ -58,16 +58,15 @@ A related, practical business consideration worth naming directly: sophisticated
 
 This is Dutch Management × Vietnamese Mastery applied to insurtech underwriting platform development itself: governance that scopes rating architecture around genuine policy lifecycle and regulatory requirements, paired with execution capable of building structured, auditable rate versioning infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for insurtech and underwriting technology platforms.
 
-## Case Study: A Aveiro Insurtech's Architecture Correction
+## Illustrative Scenario: A Aveiro Insurtech's Architecture Correction
 
-Seguradora Digital Aveiro, an Aveiro-based insurtech company, had built its real-time underwriting platform around a single live rate table without structured version history, adequate during its first year of operation before any rate changes had occurred. Following its first significant rate update, the company discovered it could no longer accurately reconstruct which specific rate structure had applied to policies issued before the update, creating genuine difficulty servicing renewals for these earlier policies correctly and, more seriously, creating a real gap during a subsequent regulatory audit that specifically requested historical rate justification for a sample of older policies.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Aveiro-based insurtech company had built its real-time underwriting platform around a single live rate table without structured version history, adequate during its first year of operation before any rate changes had occurred. Following its first significant rate update, the company discovered it could no longer accurately reconstruct which specific rate structure had applied to policies issued before the update, creating genuine difficulty servicing renewals for these earlier policies correctly and, more seriously, creating a real gap during a subsequent regulatory audit that specifically requested historical rate justification for a sample of older policies.
 
 Manifera's Amsterdam team rebuilt the platform's rating engine around genuine, timestamped rate and rule versioning, retroactively reconstructing historical version records from available data where possible, and tying every subsequently issued policy explicitly to its specific applicable rate version going forward.
 
-> *"We'd built assuming our rates would basically just live in one place and get updated as needed. It took our first real rate change, and then a regulatory audit request we genuinely struggled to answer accurately, to show us we needed real historical version tracking, not just a rate table that happened to reflect whatever was currently true."*
-> - **CTO, Seguradora Digital Aveiro**
-
-Seguradora Digital Aveiro's rebuilt platform now maintains complete, auditable rate version history, and the company passed its next regulatory audit without the historical reconstruction difficulty the original architecture would have created.
+The company's rebuilt platform now maintains complete, auditable rate version history, and the company passed its next regulatory audit without the historical reconstruction difficulty the original architecture would have created.
 
 ## Live-Rate-Table Architecture vs. Genuine Rate Versioning Architecture
 

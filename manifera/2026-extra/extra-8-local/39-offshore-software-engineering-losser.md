@@ -73,16 +73,15 @@ Losser sits directly on the German border within the Twente region of Overijssel
 
 This structure means the risk-reduction strategy is owned by senior European architects while the substantial, sustained effort of pairing and knowledge capture is delivered by a dedicated Vietnam-based Autonomous Pod with the bandwidth a stretched internal team doesn't have. See how the model works on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Manufacturing Platform That Survived Its Last Original Engineer's Retirement
 
-Bogaert Textiel Innovatie NV, a Belgian textile-manufacturing technology company, had a production-planning system built and maintained almost entirely by one senior developer for over eighteen years, with no other engineer possessing meaningful familiarity with its legacy VB.NET codebase or its undocumented integration with a separate inventory system. When that developer announced his retirement date, the VP of Engineering had less than a year to prevent a genuine operational crisis.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Belgian textile-manufacturing technology company had a production-planning system built and maintained almost entirely by one senior developer for over eighteen years, with no other engineer possessing meaningful familiarity with its legacy VB.NET codebase or its undocumented integration with a separate inventory system. When that developer announced his retirement date, the VP of Engineering had less than a year to prevent a genuine operational crisis.
 
 Manifera embedded a dedicated Autonomous Pod alongside the departing developer for real maintenance and feature work over several months, mapping the undocumented inventory integration and capturing tacit business logic through structured pairing rather than a documentation sprint. By the retirement date, ownership of every critical module had been distributed across at least two engineers, and the team independently resolved a production issue in the system's first month without the original developer's involvement.
-
-> *"We had eighteen months and one person who understood a system our entire production line depended on. Now we have a documented system and a team that's already proven it can run it without him."*
-> - **VP of Engineering, Bogaert Textiel Innovatie NV, Belgium**
 
 ## Undocumented Single-Person Ownership vs. Manifera's Structured Continuity Model
 

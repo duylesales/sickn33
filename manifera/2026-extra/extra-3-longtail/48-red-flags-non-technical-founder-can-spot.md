@@ -59,14 +59,13 @@ The five red flags in this article work precisely because they're thin-slice-det
 
 This is Dutch Management × Vietnamese Mastery applied to non-technical founder trust itself: process transparency evaluable without technical background, paired with execution that consistently justifies it. None of these five behaviors are reserved for prospective clients who happen to ask - they're the same standard applied throughout an active engagement, which is precisely why a founder can use this list to evaluate an existing vendor relationship just as usefully as a new one. [Schedule a free consultation](https://www.manifera.com/contact-us/) and run this exact five-point check on us.
 
-## Case Study: A Bilbao Founder's Five-Point Filter
+## Illustrative Scenario: A Bilbao Founder's Five-Point Filter
 
-A non-technical founder at Bilbao-based startup Sanferrán ran this exact five-point check across three shortlisted vendors. Two failed on multiple points - one gave vague answers about team assignment, another pushed for a signature before any discovery conversation. The third, Manifera, named the assigned engineers, offered a reference call and a two-week pilot, and provided a written change-order policy before any contract was signed.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
-> *"I couldn't evaluate anyone's code. What I could evaluate was whether they'd actually answer my questions directly, and that turned out to predict everything else."*
-> - **Founder, Sanferrán**
+A non-technical founder at a Bilbao-based startup ran this exact five-point check across three shortlisted vendors. Two failed on multiple points - one gave vague answers about team assignment, another pushed for a signature before any discovery conversation. The third, Manifera, named the assigned engineers, offered a reference call and a two-week pilot, and provided a written change-order policy before any contract was signed.
 
-Sanferrán's founder has since shared the five-point checklist with two other non-technical founders in her network, both of whom used it to identify a vague-answer pattern in a shortlisted vendor before signing anything.
+The company's founder has since shared the five-point checklist with two other non-technical founders in her network, both of whom used it to identify a vague-answer pattern in a shortlisted vendor before signing anything.
 
 ## Trusting a Single Call More Than Felt Reasonable at the Time
 
@@ -84,7 +83,7 @@ The founder admits she initially worried that basing a significant decision on a
 
 ## Why Thin Slicing Doesn't Replace Deeper Diligence Entirely
 
-Ambady's research is a genuine argument for trusting a well-chosen brief observation, not an argument for skipping deeper diligence altogether once a vendor clears the first-call bar. The value of the thin slice is specifically in screening - it's an efficient, low-cost way to filter out vendors who fail on basic process and honesty signals before investing further time, not a substitute for the reference calls, pilot projects, and written contract terms that a genuinely serious engagement still warrants once a vendor has passed the initial filter. Treating the five red flags as a first-pass screen, and treating a clean pass as an invitation to go deeper rather than a signal to stop looking, is what actually kept Sanferrán's founder from over-relying on a single impression the way a less disciplined reading of the research might have encouraged.
+Ambady's research is a genuine argument for trusting a well-chosen brief observation, not an argument for skipping deeper diligence altogether once a vendor clears the first-call bar. The value of the thin slice is specifically in screening - it's an efficient, low-cost way to filter out vendors who fail on basic process and honesty signals before investing further time, not a substitute for the reference calls, pilot projects, and written contract terms that a genuinely serious engagement still warrants once a vendor has passed the initial filter. Treating the five red flags as a first-pass screen, and treating a clean pass as an invitation to go deeper rather than a signal to stop looking, is what actually kept the company's founder from over-relying on a single impression the way a less disciplined reading of the research might have encouraged.
 
 The distinction matters because thin-slicing research has occasionally been misapplied to justify skipping due diligence entirely on the theory that "first impressions are basically always right" - a stronger claim than the actual research supports. What the studies show is that consistent behavioral patterns are detectable quickly, not that every judgment formed quickly is automatically correct, or that no further verification is worthwhile once a favorable first impression has formed. A founder who uses the five-point check as a fast, genuinely informative filter, then follows a clean result with reference calls and a written contract, is applying the research correctly. A founder who treats a good first call as sufficient evidence on its own is asking more of a six-second thin slice than even Ambady's own findings claim it can deliver.
 

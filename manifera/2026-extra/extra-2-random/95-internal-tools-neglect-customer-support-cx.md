@@ -43,16 +43,15 @@ The fourth mandate is dedicated, ring-fenced engineering capacity for internal t
 
 This is Dutch Management × Vietnamese Mastery: European commercial framing that connects internal tooling quality directly to customer experience, paired with execution capacity dedicated specifically to keeping the tools your customer-facing team depends on actually working well. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how proper internal tooling investment improves customer experience through the team serving customers every day.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Turin Insurance-Tech Firm's Slow Admin Panel
 
-Assicurazioni Digitali S.p.A., a Turin-based insurance-technology company, had a support-team admin panel that had grown so slow - customer record lookups routinely taking thirty to forty seconds - that average call handling time had crept up significantly over eighteen months, a trend leadership had attributed to support-team performance rather than the tool the team was actually working within.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Turin-based insurance-technology company had a support-team admin panel that had grown so slow - customer record lookups routinely taking thirty to forty seconds - that average call handling time had crept up significantly over eighteen months, a trend leadership had attributed to support-team performance rather than the tool the team was actually working within.
 
 Manifera measured the admin panel's actual load times and error rates, calculated the customer-facing cost in added call-handling time, and built a dedicated internal-tooling capacity that rebuilt the panel's slowest queries and added three of the support team's most-requested features. Average call handling time dropped 22% within six weeks of the rebuilt panel's release, and the VP of Engineering reported the support team's own satisfaction scores, tracked separately, showed the sharpest improvement recorded since the metric had been introduced.
-
-> *"We'd been quietly blaming support performance for something that was actually a tool nobody outside their team had looked at in over a year. Once we measured what the slow panel was actually costing customers, the case for fixing it made itself."*
-> - **VP of Engineering, Assicurazioni Digitali S.p.A., Italy**
 
 ## Neglected Internal Tooling vs. Manifera's Ring-Fenced Investment Model
 

@@ -43,16 +43,15 @@ The organizational mandate runs parallel to the technical one. Microservices onl
 
 This is Dutch Management × Vietnamese Mastery: disciplined architectural sequencing paired with a team that can build the operational scaffolding decomposition actually requires. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how architecture migrations of this scale are staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Manufacturing-Tech Platform's Right-Sized Decomposition
 
-Voltera Systems, an Eindhoven-based industrial IoT platform, had a monolith straining under one specific workload: real-time sensor-data ingestion that needed to scale independently from the customer-facing dashboard. The previous engineering lead had pushed for a full twelve-service rewrite; the board asked Manifera for a second opinion before signing off on the budget.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Eindhoven-based industrial IoT platform had a monolith straining under one specific workload: real-time sensor-data ingestion that needed to scale independently from the customer-facing dashboard. The previous engineering lead had pushed for a full twelve-service rewrite; the board asked Manifera for a second opinion before signing off on the budget.
 
 Manifera's Amsterdam team ran a two-week readiness assessment and found that only the ingestion pipeline needed independent scaling - the rest of the platform's pain traced back to database contention, not architecture. The Vietnam pod extracted the ingestion service alone, with its own data store and deployment pipeline, while refactoring the remaining monolith's internal module boundaries. Voltera got the scaling headroom it needed for €90,000 instead of the originally quoted €480,000 full rewrite, and shipped it in nine weeks.
-
-> *"We almost spent half a million dollars solving a problem we didn't have. Manifera told us the truth before we signed the bigger contract, not after."*
-> - **CTO, Voltera Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

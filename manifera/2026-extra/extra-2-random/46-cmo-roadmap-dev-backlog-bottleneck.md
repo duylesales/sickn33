@@ -43,16 +43,15 @@ The mandate for any CMO serious about this is to bring a specific ask to the CTO
 
 This is Dutch Management × Vietnamese Mastery - marketing finally gets an engineering capacity it can plan a campaign calendar against. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how dedicated marketing pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Retailer's Quarterly Launch Problem
 
-Adler & Cie, a Vienna-based direct-to-consumer retail brand, had missed three consecutive quarterly campaign launch dates because every marketing engineering request sat in the same backlog as the product team's roadmap, triaged by an engineering lead who reported into product, not marketing. The CMO had no visibility into why a two-week landing page build kept slipping to six weeks, and paid media budgets were repeatedly committed against dates the backlog couldn't hit.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-Manifera stood up a dedicated marketing engineering pod, with the Amsterdam team structuring the allocation as a ring-fenced sprint capacity reporting directly to the CMO's campaign calendar, separate from the product backlog entirely. The Vietnam pod began delivering landing pages, tracking integrations, and personalization features on a two-week sprint cadence tied to the campaign calendar, and Adler & Cie hit its next four consecutive launch dates on schedule for the first time in over a year.
+A Vienna-based direct-to-consumer retail brand had missed three consecutive quarterly campaign launch dates because every marketing engineering request sat in the same backlog as the product team's roadmap, triaged by an engineering lead who reported into product, not marketing. The CMO had no visibility into why a two-week landing page build kept slipping to six weeks, and paid media budgets were repeatedly committed against dates the backlog couldn't hit.
 
-> *"We stopped negotiating with product for engineering time. Marketing finally had a team that answered to the campaign calendar, not the product roadmap."*
-> - **CMO, Adler & Cie**
+Manifera stood up a dedicated marketing engineering pod, with the Amsterdam team structuring the allocation as a ring-fenced sprint capacity reporting directly to the CMO's campaign calendar, separate from the product backlog entirely. The Vietnam pod began delivering landing pages, tracking integrations, and personalization features on a two-week sprint cadence tied to the campaign calendar, and the company hit its next four consecutive launch dates on schedule for the first time in over a year.
 
 ## Shared Backlog vs. Manifera Marketing Pod
 

@@ -52,14 +52,13 @@ This distinction matters directly for how a European buyer should evaluate Vietn
 
 This is Dutch Management × Vietnamese Mastery in its most literal form: European process governance paired with a technical talent pool built specifically around modern software development capability. Ongoing internal training keeps the Ho Chi Minh City pod current as frameworks evolve, rather than assuming initial hiring alone maintains that currency indefinitely - a deliberate practice given how quickly modern web and mobile ecosystems continue to shift. Learn more about [Manifera's team](https://www.manifera.com/about-us/) and its Ho Chi Minh City engineering hub.
 
-## Case Study: A Cologne Manufacturer's First Vietnam Engagement
+## Illustrative Scenario: A Cologne Manufacturer's First Vietnam Engagement
 
-Rheinguss Industrietechnik, a Cologne-based manufacturer, had never worked with a Vietnam-based team before and initially assumed a trade-off between cost and technical currency, based on prior experience with a different, less mature outsourcing market.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cologne-based manufacturer had never worked with a Vietnam-based team before and initially assumed a trade-off between cost and technical currency, based on prior experience with a different, less mature outsourcing market.
 
 Manifera's Amsterdam team scoped a modern React and Node.js-based internal tooling platform, and the Vietnam pod delivered using current framework versions and cloud-native deployment practices the client's own internal team hadn't yet fully adopted. The engagement became a template for two subsequent projects.
-
-> *"We expected to trade currency with modern practices for cost. What we actually got was a team more current with modern React patterns than parts of our own internal team."*
-> - **CTO, Rheinguss Industrietechnik**
 
 Rheinguss has since sent two of its own internal engineers to shadow the Ho Chi Minh City pod for a short period during a subsequent project, specifically to bring some of the observed modern React patterns back into the company's internal development standards. The CTO describes this explicitly as importing accumulated human capital directly, rather than merely purchasing a cheaper deliverable.
 

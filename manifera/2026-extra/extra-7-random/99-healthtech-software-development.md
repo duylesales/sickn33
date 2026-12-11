@@ -47,16 +47,15 @@ A CEO evaluating a healthtech software development partner should ask specifical
 
 This is Dutch Management × Vietnamese Mastery: regulatory architecture discipline that gets PHI handling right from the first data model, paired with execution capacity that builds real clinical interoperability. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how healthcare software development done right survives a hospital system's actual security review.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Thessaloniki Telehealth Platform's Stalled Hospital Deal
 
-Ψηφιακή Υγεία Θεσσαλονίκη ΑΕ, a Thessaloniki-based telehealth platform, had a signed BAA and encryption in place but stored all patient data in a single undifferentiated database with role-based access applied uniformly, which failed a regional hospital system's security review over minimum-necessary access concerns during procurement.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Thessaloniki-based telehealth platform had a signed BAA and encryption in place but stored all patient data in a single undifferentiated database with role-based access applied uniformly, which failed a regional hospital system's security review over minimum-necessary access concerns during procurement.
 
 Manifera re-architected the data layer to segment PHI by care team and scope access down to the minimum necessary per clinical role, and built a granular audit log capturing every PHI access with purpose codes. The hospital system's security team approved the revised architecture, and the deal that had stalled for five months during procurement closed the following quarter.
-
-> *"We had the paperwork right and the architecture wrong, and the hospital's security team saw straight through it. Once access was actually scoped the way our BAA said it was, the deal that had been stuck for five months moved in weeks."*
-> - **CEO, Ψηφιακή Υγεία Θεσσαλονίκη ΑΕ, Greece**
 
 ## Checklist-Only HIPAA Compliance vs. Manifera's Architected PHI Compliance
 

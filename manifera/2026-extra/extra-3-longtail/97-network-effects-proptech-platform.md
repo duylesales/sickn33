@@ -45,7 +45,7 @@ A single-sided product's MVP minimizes features while testing a core hypothesis 
 
 ## Why Rochet and Tirole's Framework Extends Beyond the Bootstrapping Phase
 
-It's worth noting that the two-sided dynamic Rochet and Tirole documented doesn't resolve permanently once a platform achieves initial bootstrapping density - it remains a live structural property of the business for as long as the platform operates, shaping decisions well beyond the initial launch. Pricing changes, feature additions, and even minor policy shifts continue to need evaluation through a two-sided lens indefinitely: a change that makes the platform meaningfully better for landlords but slightly more burdensome for tenants risks reintroducing exactly the kind of side-to-side imbalance that undermined Cávado Imóveis's original broad launch, just through a different mechanism than insufficient initial density.
+It's worth noting that the two-sided dynamic Rochet and Tirole documented doesn't resolve permanently once a platform achieves initial bootstrapping density - it remains a live structural property of the business for as long as the platform operates, shaping decisions well beyond the initial launch. Pricing changes, feature additions, and even minor policy shifts continue to need evaluation through a two-sided lens indefinitely: a change that makes the platform meaningfully better for landlords but slightly more burdensome for tenants risks reintroducing exactly the kind of side-to-side imbalance that undermined the company's original broad launch, just through a different mechanism than insufficient initial density.
 
 This is why a genuinely two-sided-aware platform strategy treats Rochet and Tirole's framework as an ongoing operating discipline, not a one-time bootstrapping technique to apply during launch and then set aside. Every meaningful product or business decision made after achieving initial density is worth asking the same underlying question the bootstrapping phase required: does this change maintain, strengthen, or risk the balance between both sides that the platform's entire value proposition actually depends on, a question a single-sided product's roadmap planning process simply never has to ask in the same structural way.
 
@@ -56,16 +56,15 @@ This is why a genuinely two-sided-aware platform strategy treats Rochet and Tiro
 
 This is Dutch Management × Vietnamese Mastery applied to two-sided platform strategy itself: governance that understands and plans around the bootstrapping problem specifically, paired with execution flexible enough to sequence development around achieving real density rather than feature count. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach for marketplace and platform products.
 
-## Case Study: A Braga Proptech Founder's Narrowed Launch
+## Illustrative Scenario: A Braga Proptech Founder's Narrowed Launch
 
-A founder at Braga-based proptech startup Cávado Imóveis had initially built a feature-rich platform intended to launch across the entire northern Portugal region all at once, reasoning that broader initial reach would maximize early adoption numbers. Six months after launch, the platform had a reasonable total user count but thin, scattered density in any single specific area - landlords in one town rarely had enough local tenant activity to generate real engagement, and vice versa, leaving the core network effect essentially unrealized despite genuine total usage numbers that looked perfectly reasonable in isolation.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A founder at a Braga-based proptech startup had initially built a feature-rich platform intended to launch across the entire northern Portugal region all at once, reasoning that broader initial reach would maximize early adoption numbers. Six months after launch, the platform had a reasonable total user count but thin, scattered density in any single specific area - landlords in one town rarely had enough local tenant activity to generate real engagement, and vice versa, leaving the core network effect essentially unrealized despite genuine total usage numbers that looked perfectly reasonable in isolation.
 
 Manifera's Amsterdam team, engaged for a strategic reset, proposed deliberately narrowing focus to a single, dense neighborhood within Braga itself, temporarily de-emphasizing the broader regional footprint, and prioritizing features that specifically supported achieving real density in that narrow market rather than continuing to build out the platform's broader feature list. Within ten weeks of the narrowed relaunch, that single neighborhood achieved genuine two-sided density, with landlords and tenants both reporting the platform as genuinely useful for the very first time.
 
-> *"We'd built a great product for a market that didn't exist yet in any single place. Making the market smaller, on purpose, is what actually let the product start working the way it was designed to."*
-> - **Founder, Cávado Imóveis**
-
-Cávado Imóveis has since expanded neighborhood by neighborhood, achieving genuine density in each new area before moving on, rather than returning to the original broad, simultaneous regional launch strategy that had spread engagement too thin.
+The company has since expanded neighborhood by neighborhood, achieving genuine density in each new area before moving on, rather than returning to the original broad, simultaneous regional launch strategy that had spread engagement too thin.
 
 ## Single-Sided vs. Two-Sided Platform Build Strategy
 

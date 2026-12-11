@@ -42,7 +42,7 @@ Joel Spolsky's widely cited 2002 essay "The Law of Leaky Abstractions" describes
 
 This is a more useful way to think about the native-versus-cross-platform decision than a simple performance-versus-speed trade-off, because it reframes the real question: not "is cross-platform good enough," but "where specifically is this abstraction likely to leak for my particular feature set." A messaging app with standard UI, REST API calls, and push notifications is unlikely to hit a leak anywhere meaningful. An app doing real-time camera processing, complex hardware sensor fusion, or frame-perfect animation is working in exactly the territory where cross-platform abstractions have historically leaked, because the underlying native platforms genuinely behave differently at that level of detail and no framework fully hides that difference.
 
-Spolsky's broader point - that all non-trivial abstractions leak to some degree, and the question is never "does it leak" but "where and how much" - is why a competent technical assessment during discovery matters more than a blanket policy of "always native" or "always cross-platform." Neither policy accounts for where a specific project's abstraction boundary actually sits, and a wrong guess in either direction produces either unnecessary cost (over-engineering with native where cross-platform would have worked fine) or an expensive mid-project discovery of exactly the kind Pulsera experienced.
+Spolsky's broader point - that all non-trivial abstractions leak to some degree, and the question is never "does it leak" but "where and how much" - is why a competent technical assessment during discovery matters more than a blanket policy of "always native" or "always cross-platform." Neither policy accounts for where a specific project's abstraction boundary actually sits, and a wrong guess in either direction produces either unnecessary cost (over-engineering with native where cross-platform would have worked fine) or an expensive mid-project discovery of exactly the kind the company experienced.
 
 ## Manifera's Approach: Choosing Based on Product Reality, Not Default Preference
 
@@ -51,22 +51,21 @@ Spolsky's broader point - that all non-trivial abstractions leak to some degree,
 
 This is Dutch Management × Vietnamese Mastery applied to technology selection itself: architectural judgment paired with the technical range to execute whichever choice actually fits. In practice, this means a client rarely has to pre-commit to a stack before discovery is complete - the recommendation follows from a specific assessment of performance-critical features and platform-specific requirements, not from which framework the assigned team happens to prefer working in. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) capabilities across both approaches.
 
-## Case Study: A Barcelona Fitness App's Mid-Course Correction
+## Illustrative Scenario: A Barcelona Fitness App's Mid-Course Correction
 
-Pulsera, a Barcelona-based fitness startup, had built its first version in a cross-platform framework, only to discover mid-development that its core real-time heart-rate visualization feature needed frame-rate performance the framework's bridge architecture couldn't reliably deliver on older Android devices.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Barcelona-based fitness startup had built its first version in a cross-platform framework, only to discover mid-development that its core real-time heart-rate visualization feature needed frame-rate performance the framework's bridge architecture couldn't reliably deliver on older Android devices.
 
 Manifera's Amsterdam team assessed the specific performance-critical component and recommended a hybrid approach: the core app remained cross-platform, while the heart-rate visualization module was rebuilt as a native module bridged into the existing codebase. The Vietnam pod delivered the native module in five weeks, resolving the frame-rate issue without a full app rewrite.
 
-> *"We didn't need to throw away six months of work. We just needed someone to correctly diagnose which 10% of the app actually needed to be native."*
-> - **CTO, Pulsera**
-
-The hybrid module has since become the template for two subsequent performance-sensitive features Pulsera has added, each assessed individually for whether it genuinely needs native performance or can stay within the shared cross-platform codebase. The team now describes this assessment internally as "finding where the abstraction leaks" before committing to an approach - a small vocabulary shift that, in the CTO's telling, changed the conversation from an all-or-nothing platform debate into a feature-by-feature technical question with a checkable answer.
+The hybrid module has since become the template for two subsequent performance-sensitive features the company has added, each assessed individually for whether it genuinely needs native performance or can stay within the shared cross-platform codebase. The team now describes this assessment internally as "finding where the abstraction leaks" before committing to an approach - a small vocabulary shift that, in the CTO's telling, changed the conversation from an all-or-nothing platform debate into a feature-by-feature technical question with a checkable answer.
 
 ## Identifying the Leak Before It Costs You a Rewrite
 
 The practical version of this diagnosis doesn't require deep framework internals knowledge - it requires asking, for each planned feature, whether it depends on frame-perfect timing, direct hardware sensor access, or platform-specific APIs that a cross-platform bridge has to approximate rather than call directly. Features that are primarily about data display, forms, and standard navigation almost never hit these boundaries. Features built around camera processing, AR, precise haptics, or background processing with strict OS-level constraints are exactly where a cross-platform bridge's approximation of native behavior is most likely to diverge from what the feature actually needs.
 
-Running this check during discovery, before architecture is committed to, costs a founder almost nothing - a short technical conversation, not a specialized audit. Discovering the same leak mid-build, as Pulsera did, costs weeks of rework and a scramble to retrofit a native module into an architecture that wasn't originally designed to accommodate one. The Law of Leaky Abstractions doesn't say abstractions are bad; it says the leak is inevitable somewhere, and the only real choice a team has is whether they find it during a planning conversation or during a production incident.
+Running this check during discovery, before architecture is committed to, costs a founder almost nothing - a short technical conversation, not a specialized audit. Discovering the same leak mid-build, as the company did, costs weeks of rework and a scramble to retrofit a native module into an architecture that wasn't originally designed to accommodate one. The Law of Leaky Abstractions doesn't say abstractions are bad; it says the leak is inevitable somewhere, and the only real choice a team has is whether they find it during a planning conversation or during a production incident.
 
 ## Native vs. Cross-Platform at a Glance
 
@@ -102,7 +101,7 @@ Not necessarily - you can start cross-platform for the core app and add a native
 
 ### [Scenario: founder evaluating a cross-platform proposal] What's the biggest risk of choosing cross-platform incorrectly?
 
-Discovering a genuine performance ceiling - like the frame-rate issue in the case study - after significant development investment, which is why assessing performance-critical features during discovery, before committing to a stack, matters so much.
+Discovering a genuine performance ceiling - like the frame-rate issue in the scenario - after significant development investment, which is why assessing performance-critical features during discovery, before committing to a stack, matters so much.
 
 <script type="application/ld+json">
 {

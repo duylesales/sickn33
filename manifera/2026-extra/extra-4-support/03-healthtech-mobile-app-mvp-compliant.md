@@ -61,16 +61,15 @@ A founder who scopes carefully and ultimately keeps the product on the wellness 
 
 This is Dutch Management × Vietnamese Mastery applied to healthtech MVP development itself: governance that scopes the regulatory boundary honestly before development starts, paired with execution that builds compliant data architecture into the MVP rather than bolting it on later. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for healthtech products.
 
-## Case Study: A Leiden Founder's Reclassified MVP
+## Illustrative Scenario: A Leiden Founder's Reclassified MVP
 
-A founder at Leiden-based startup Rijnzicht Health had briefed a previous freelance developer to build a wellness app MVP that included an AI-driven symptom-severity scoring feature, without anyone flagging that this specific feature likely pushed the product into MDR medical device territory. The MVP shipped, gained early user traction, and only during a due diligence conversation ahead of a seed round did an investor's technical advisor flag the classification issue - by which point removing or substantially reworking the feature meant disrupting the exact functionality driving user engagement.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Leiden-based startup had briefed a previous freelance developer to build a wellness app MVP that included an AI-driven symptom-severity scoring feature, without anyone flagging that this specific feature likely pushed the product into MDR medical device territory. The MVP shipped, gained early user traction, and only during a due diligence conversation ahead of a seed round did an investor's technical advisor flag the classification issue - by which point removing or substantially reworking the feature meant disrupting the exact functionality driving user engagement.
 
 Manifera's Amsterdam team, engaged for the subsequent rebuild, worked with the founder to explicitly separate the product into two tracks: a wellness-classified core app that could continue evolving freely, and a clearly scoped, separately roadmapped path toward the symptom-scoring feature's eventual MDR-compliant relaunch once the appropriate regulatory pathway was resourced.
 
-> *"We'd built the exciting feature first and never asked what category it put us in until someone else asked for us. Splitting the roadmap into what we could ship now and what needed a real regulatory plan was the fix - losing the feature entirely wasn't necessary, just building it properly."*
-> - **Founder, Rijnzicht Health**
-
-Rijnzicht Health now runs every new feature idea through an explicit MDR classification check before scoping, treating it as a standard product-planning step rather than a concern raised only when an outside party happens to notice.
+The company now runs every new feature idea through an explicit MDR classification check before scoping, treating it as a standard product-planning step rather than a concern raised only when an outside party happens to notice.
 
 ## Wellness App vs. Medical Device Software
 

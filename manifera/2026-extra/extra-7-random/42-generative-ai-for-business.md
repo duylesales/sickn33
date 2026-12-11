@@ -45,16 +45,15 @@ A CEO who runs this honest, explicit prioritization exercise before committing b
 
 This is Dutch Management × Vietnamese Mastery: European discipline in prioritizing generative AI by genuine business value, paired with execution capacity that delivers against whichever use cases the honest prioritization actually surfaces. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how value-based prioritization improves realized ROI across a generative AI portfolio.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bergamo Manufacturer's Reprioritized AI Roadmap
 
-Sistemi Industriali Bergamo S.p.A., a Bergamo-based manufacturer, had initially prioritized a sophisticated customer-facing conversational AI feature over a quieter internal use case - automating quality-report generation from inspection data - based purely on which seemed more impressive to showcase to the board.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bergamo-based manufacturer had initially prioritized a sophisticated customer-facing conversational AI feature over a quieter internal use case - automating quality-report generation from inspection data - based purely on which seemed more impressive to showcase to the board.
 
 Manifera helped the CEO run an explicit value-and-difficulty assessment across both use cases, revealing the quality-report automation delivered clearly quantifiable time savings at meaningfully lower implementation risk, while the conversational feature's value depended on customer adoption levels that were genuinely uncertain. The company reprioritized the quality-report automation first, delivering measurable value within two months, before returning to the more ambitious customer-facing initiative with a better-informed sense of its actual risk.
-
-> *"We were about to spend our AI budget on the thing that would look best in a board presentation. Once we actually scored both ideas on real value and real difficulty, the boring one was clearly the better bet, and it paid off faster than the exciting one would have."*
-> - **CEO, Sistemi Industriali Bergamo S.p.A., Italy**
 
 ## Visibility-Driven Prioritization vs. Manifera's Value-Based Prioritization
 

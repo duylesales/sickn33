@@ -42,7 +42,7 @@ A specific, concrete business consequence of this architectural choice: an ecomm
 
 ## Why This Gap Is Genuinely Invisible Until a Second Channel Is Actually Attempted
 
-A specific reason this architectural mismatch shows up repeatedly among growing ecommerce companies specifically, as it did at Emporio Digital Kavala below: a monolithic-first platform works genuinely well, often for years, as long as the business operates through a single web storefront channel, since there's no operational pressure surfacing the platform's actual API incompleteness during this period. The gap only becomes visible the moment a second channel is genuinely attempted, at which point a company discovers the true extent of the interwoven logic problem all at once, often under real business pressure to launch the new channel on a specific timeline, precisely the worst possible moment to discover a foundational architecture gap that would have been considerably cheaper to address proactively.
+A specific reason this architectural mismatch shows up repeatedly among growing ecommerce companies specifically, as it did at the company below: a monolithic-first platform works genuinely well, often for years, as long as the business operates through a single web storefront channel, since there's no operational pressure surfacing the platform's actual API incompleteness during this period. The gap only becomes visible the moment a second channel is genuinely attempted, at which point a company discovers the true extent of the interwoven logic problem all at once, often under real business pressure to launch the new channel on a specific timeline, precisely the worst possible moment to discover a foundational architecture gap that would have been considerably cheaper to address proactively.
 
 This is a specific, practical reason a CTO scoping a new ecommerce platform, even one initially launching with a single web storefront channel, benefits from asking explicitly whether multi-channel expansion is a realistic future possibility for the business, and if so, treating genuine headless architecture as a foundational requirement from the very first version rather than a future consideration to address once a second channel becomes an active, time-pressured priority.
 
@@ -57,16 +57,15 @@ A related, forward-looking consideration worth naming directly: the specific sal
 
 This is Dutch Management × Vietnamese Mastery applied to ecommerce platform development itself: governance that scopes commerce architecture around genuine future channel flexibility, paired with execution capable of building complete, API-first commerce infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for ecommerce and headless commerce platforms.
 
-## Case Study: A Kavala Ecommerce Company's Architecture Correction
+## Illustrative Scenario: A Kavala Ecommerce Company's Architecture Correction
 
-Emporio Digital Kavala, a Kavala-based ecommerce company, had built its original platform as a traditional monolithic storefront, later attempting to add API support when the company decided to launch a mobile app. The retrofitted API covered basic product browsing and checkout but lacked complete coverage of several commerce features the web storefront relied on internally, forcing the mobile app team to either omit these features or duplicate significant commerce logic outside the API layer, a genuinely disruptive and slower path than a complete API would have provided.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Kavala-based ecommerce company had built its original platform as a traditional monolithic storefront, later attempting to add API support when the company decided to launch a mobile app. The retrofitted API covered basic product browsing and checkout but lacked complete coverage of several commerce features the web storefront relied on internally, forcing the mobile app team to either omit these features or duplicate significant commerce logic outside the API layer, a genuinely disruptive and slower path than a complete API would have provided.
 
 Manifera's Amsterdam team rebuilt the platform's core commerce logic around a genuinely complete, API-first architecture, rebuilding the existing web storefront itself to consume this new API rather than retaining its original tightly-interwoven structure, ensuring the API's completeness was validated through the company's own primary storefront's real use.
 
-> *"We thought adding an API to our existing storefront would be a contained project. It turned out our commerce and presentation logic were tangled together deeply enough that a genuinely complete API meant essentially rebuilding around a new foundation, not just adding an API layer on top of what we already had."*
-> - **CTO, Emporio Digital Kavala**
-
-Emporio Digital Kavala's mobile app launched on the new, genuinely complete commerce API without the feature gaps and duplicated logic the original retrofit attempt had produced, and the company has since added a marketplace integration considerably faster than its mobile app development took, directly benefiting from the now-complete, validated commerce API foundation.
+The company's mobile app launched on the new, genuinely complete commerce API without the feature gaps and duplicated logic the original retrofit attempt had produced, and the company has since added a marketplace integration considerably faster than its mobile app development took, directly benefiting from the now-complete, validated commerce API foundation.
 
 ## Monolithic-First Architecture vs. Genuine Headless Architecture
 

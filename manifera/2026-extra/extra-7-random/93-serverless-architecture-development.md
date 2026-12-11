@@ -47,16 +47,15 @@ The right approach isn't avoiding serverless - it's modeling the cost curve at r
 
 This is Dutch Management × Vietnamese Mastery: cost-modeling discipline that prevents an unpleasant post-launch bill, paired with execution capacity that builds the right hybrid architecture from day one. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly modeled serverless application development keeps costs predictable as traffic scales.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Aarhus Media Platform's Scaling Surprise
 
-Digital Medieplatform Aarhus ApS, an Aarhus-based media streaming platform, had built its entire content-delivery API on AWS Lambda for its speed to market, and found that as viewership grew past a few million monthly requests, the monthly compute bill had grown to nearly three times what an equivalent always-on container deployment would have cost for the same sustained traffic pattern.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Aarhus-based media streaming platform had built its entire content-delivery API on AWS Lambda for its speed to market, and found that as viewership grew past a few million monthly requests, the monthly compute bill had grown to nearly three times what an equivalent always-on container deployment would have cost for the same sustained traffic pattern.
 
 Manifera modeled the cost curve for the platform's actual traffic pattern and found that the content-delivery path, being sustained and predictable rather than spiky, was the wrong fit for serverless, while the platform's ad-personalization path, which was genuinely spiky, was the right fit. Migrating just the content-delivery path to an always-on container deployment while keeping ad-personalization serverless cut total compute costs by 46%.
-
-> *"We'd assumed serverless was cheaper because that's the pitch. Once we actually modeled our real traffic pattern against the pricing, it was obvious half our system was on the wrong architecture."*
-> - **VP of Engineering, Digital Medieplatform Aarhus ApS, Denmark**
 
 ## Serverless-by-Default vs. Manifera's Cost-Modeled Hybrid Architecture
 

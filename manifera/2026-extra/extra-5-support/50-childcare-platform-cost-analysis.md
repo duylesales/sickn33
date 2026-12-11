@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to childcare platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready childcare management infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for childcare management platforms.
 
-## Case Study: A Valladolid Company's Corrected Platform Budget
+## Illustrative Scenario: A Valladolid Company's Corrected Platform Budget
 
-Cuidado Infantil Valladolid, a Valladolid-based childcare management software company, had received an initial platform quote from a previous vendor validated against internal team testing with a single test center and one classroom, without a corresponding cost model for the company's actual projected expansion across multiple Spanish cities and centers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valladolid-based childcare management software company had received an initial platform quote from a previous vendor validated against internal team testing with a single test center and one classroom, without a corresponding cost model for the company's actual projected expansion across multiple Spanish cities and centers.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling real-time ratio-compliance behavior, subsidy-reconciliation requirements, and multi-center credential sync against the company's realistic expansion projections, revealing that ratio-compliance engineering and multi-center infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with one classroom looked completely fine. It wasn't until we modeled what actually happens across the number of centers and classrooms we actually wanted to serve that the real engineering picture looked meaningfully different, but it was the number we needed before committing to our expansion plan."*
-> - **CTO, Cuidado Infantil Valladolid**
-
-Cuidado Infantil Valladolid proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-day ratio-compliance and billing-accuracy crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-day ratio-compliance and billing-accuracy crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

@@ -73,16 +73,15 @@ Neder-Betuwe sits at the heart of the Betuwe fruit-growing region in Gelderland,
 
 This structure means the highest-stakes decisions - what to touch first, how much risk a given extraction carries - sit with senior European architects, while the substantial engineering effort of characterization testing and incremental refactoring moves at Autonomous Pod velocity. See how the model works on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Order Management System That Stopped Breaking Itself
 
-Cassiers Software Herstel NV, a Belgian company providing order and inventory management software for fruit and vegetable wholesalers, had inherited a nine-year-old codebase built by a rotating cast of contractors, none of whom had left meaningful documentation behind. A change to a promotional pricing rule had silently broken stock reservation logic in an unrelated module, an incident that surfaced only when a major wholesale client received an order confirmation for inventory that no longer existed.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Belgian company providing order and inventory management software for fruit and vegetable wholesalers had inherited a nine-year-old codebase built by a rotating cast of contractors, none of whom had left meaningful documentation behind. A change to a promotional pricing rule had silently broken stock reservation logic in an unrelated module, an incident that surfaced only when a major wholesale client received an order confirmation for inventory that no longer existed.
 
 Manifera mapped the full dependency graph of the pricing and inventory modules, built characterization tests capturing their actual current behavior, and extracted both behind a strangler-fig facade with enforced interface boundaries between them. The extraction was completed without a single regression against the characterization test suite, and the specific coupling that caused the original incident was structurally eliminated rather than merely patched.
-
-> *"We were seriously discussing a full rewrite before this. Instead, they fixed the actual coupling that caused our incident and left us with a system we finally understand, without betting the business on a multi-year rebuild."*
-> - **CTO, Cassiers Software Herstel NV, Belgium**
 
 ## Full Rewrite vs. Manifera's Incremental Modularization Approach
 

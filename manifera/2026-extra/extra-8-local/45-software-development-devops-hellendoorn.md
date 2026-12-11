@@ -73,16 +73,15 @@ Hellendoorn is an Overijssel municipality best known for the Sallandse Heuvelrug
 
 This structure lets a small Hellendoorn-based team access senior infrastructure architecture without carrying a dedicated platform engineer on permanent headcount. See the approach on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Precision-Manufacturing Software Vendor's Drift Diagnosis
 
-Auenwald Präzisionssoftware GmbH, a small software vendor in Baden-Württemberg building shop-floor scheduling tools for precision manufacturers, had spent nearly a year treating each "works in staging" bug as a one-off mystery, burning an estimated two to three engineer-days investigating each occurrence without ever identifying a systemic cause. The VP of Engineering had begun to suspect the staging environment itself was the problem but lacked the internal bandwidth to prove it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A small software vendor in Baden-Württemberg building shop-floor scheduling tools for precision manufacturers had spent nearly a year treating each "works in staging" bug as a one-off mystery, burning an estimated two to three engineer-days investigating each occurrence without ever identifying a systemic cause. The VP of Engineering had begun to suspect the staging environment itself was the problem but lacked the internal bandwidth to prove it.
 
 Manifera's audit found that staging and production had diverged across seventeen distinct configuration values and two dependency versions, none of it documented anywhere. After migrating both environments to Terraform-defined infrastructure with centralized secrets management and a single promoted build artifact, the team went four consecutive months without a single environment-specific production bug, compared to roughly one every three weeks beforehand.
-
-> *"We used to lose entire sprints chasing bugs that only lived in production. Once staging and production were actually defined the same way, those bugs just stopped happening."*
-> - **VP of Engineering, Auenwald Präzisionssoftware GmbH, Germany**
 
 ## Drift-Prone Environments vs. Manifera's Codified Infrastructure
 

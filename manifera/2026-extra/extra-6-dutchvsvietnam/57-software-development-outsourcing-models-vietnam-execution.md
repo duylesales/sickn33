@@ -45,16 +45,15 @@ The practical diagnostic for a VP evaluating a Vietnam-based vendor: ask who own
 
 This is Dutch Management × Vietnamese Mastery: risk-aware structural design paired with execution built for sustained, predictable delivery. Review the pod model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Manufacturer's Coordination Collapse
 
-Lombardia Ricambi S.p.A., a Milan-based industrial parts manufacturer building an internal inventory-management platform, had contracted individual Vietnam-based engineers directly through a staffing marketplace to extend their small internal team. Within two sprints, the VP of Engineering was personally running four separate daily check-ins across a six-hour gap, code review quality varied engineer to engineer with no shared standard, and sprint velocity landed at roughly 60% of what was committed at signing.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Milan-based industrial parts manufacturer building an internal inventory-management platform had contracted individual Vietnam-based engineers directly through a staffing marketplace to extend their small internal team. Within two sprints, the VP of Engineering was personally running four separate daily check-ins across a six-hour gap, code review quality varied engineer to engineer with no shared standard, and sprint velocity landed at roughly 60% of what was committed at signing.
 
 Manifera restructured the engagement as a dedicated pod with a single tech lead in Ho Chi Minh City owning both the technical roadmap and a structured daily overlap window with Milan. The Amsterdam team designed the reporting cadence and escalation path before the pod's first sprint. Velocity recovered to committed levels within three weeks, and the VP's daily involvement dropped from four separate check-ins to one structured standup.
-
-> *"The engineers hadn't gotten better. The structure around them had - and that turned out to be the entire problem."*
-> - **VP of Engineering, Lombardia Ricambi S.p.A., Milan**
 
 ## Uncoordinated Staff Augmentation vs. Manifera Dedicated Pod
 

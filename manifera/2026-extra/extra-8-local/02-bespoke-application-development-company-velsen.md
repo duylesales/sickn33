@@ -58,16 +58,15 @@ Velsen sits at the mouth of the North Sea Canal and is home to Tata Steel's IJmu
 
 This is Amsterdam-headquartered governance with a Ho Chi Minh City engineering hub doing the building, giving a Velsen VP of Engineering a capacity lever that doesn't depend on winning a local hiring war. Details on how pods are structured live on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Belgian Fintech Scale-Up That Stopped Losing Sprints to Empty Seats
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A Antwerp-headquartered fintech scale-up building a merchant payments dashboard had budget approved for four senior engineering seats but had filled only two after five months of searching, running its roadmap at roughly 60% of planned velocity. The VP of Engineering had already pushed the launch date twice and was preparing to push it a third time when the company brought in Manifera.
 
 Manifera's Amsterdam-based architects spent the first two weeks documenting the existing codebase's domain boundaries - it was salvageable but poorly modularized - and refactoring the highest-risk modules before staffing a four-person Autonomous Pod against the newly documented architecture. The pod reached full contribution velocity within eighteen days. The merchant dashboard shipped nine weeks after that, on the revised timeline the VP had committed to only once, not three times.
-
-> *"We stopped trying to win a hiring race we were never going to win. Manifera's pod hit full speed faster than our last two local hires combined."*
-> - **VP of Engineering, Payments Fintech Scale-Up, Belgium**
 
 ## Local Company vs. Manifera Pod
 

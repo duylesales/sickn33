@@ -53,14 +53,13 @@ An RFP scoring rubric is a quantitative indicator in exactly Campbell's sense, a
 
 This is Dutch Management × Vietnamese Mastery applied to procurement evaluation itself: substantive participation in the evaluation methods that actually reveal delivery capability, rather than optimizing primarily for proposal-writing polish. Explore [Manifera's approach](https://www.manifera.com/services/custom-software-development/) to project engagement and evaluation.
 
-## Case Study: A Karlsruhe Manufacturer's Corrected RFP Process
+## Illustrative Scenario: A Karlsruhe Manufacturer's Corrected RFP Process
 
-Baldenberg Systems, a Karlsruhe-based manufacturer, ran an initial RFP for a supply chain platform that, scored purely on written response quality, ranked a large agency's polished but generic proposal above Manifera's more specific but less elaborately formatted response.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Karlsruhe-based manufacturer ran an initial RFP for a supply chain platform that, scored purely on written response quality, ranked a large agency's polished but generic proposal above Manifera's more specific but less elaborately formatted response.
 
 The procurement lead, aware of this exact blind spot, added a technical Q&A round and a two-week paid pilot for the top two scorers before final selection. The pilot revealed the highly-scored agency assigning a largely junior team inconsistent with their proposal's implied seniority, while Manifera's pilot demonstrated the specific technical depth its more modest written response hadn't fully conveyed. The final selection reversed the initial written-response ranking.
-
-> *"Our RFP scoring almost picked the better writer instead of the better builder. The pilot round is what actually corrected for that."*
-> - **Procurement Lead, Baldenberg Systems**
 
 Baldenberg's procurement lead now explicitly names this as "Campbell's Law risk" in internal process documentation, treating any single scored metric with inherent suspicion and deliberately pairing it with at least one evaluation method that's structurally harder to optimize toward without also improving the actual underlying capability.
 

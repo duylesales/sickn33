@@ -1,118 +1,219 @@
 ---
-title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Direct-to-Consumer Fashion App"
-keywords: "mobile app development, mobile application development, build a software, custom software development"
+title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a DTC Fashion App"
+keywords: "DTC fashion app development, fashion ecommerce app, size and fit recommendation, fashion returns reduction, mobile app development"
 buyer_stage: "Awareness"
-target_persona: "D"
+target_persona: "Non-Technical Founder"
 ---
 
-# What a Non-Technical Founder Should Know About Mobile App Development Before Building a Direct-to-Consumer Fashion App
+# What a Non-Technical Founder Should Know About Mobile App Development Before Building a DTC Fashion App
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Building a Direct-to-Consumer Fashion App MVP as a Non-Technical Founder",
-  "description": "A step-by-step guide for a non-technical founder scoping a DTC fashion app MVP, covering why post-launch sizing and return-rate data matter more than the initial lookbook content itself.",
-  "step": [
-    { "@type": "HowToStep", "name": "Understand why sizing and return-rate data, not launch lookbook content, determines a fashion app's fate", "text": "Recognize that a DTC fashion app's long-term success depends on post-launch, data-driven sizing iteration, not the initial lookbook build alone." },
-    { "@type": "HowToStep", "name": "Decide on your sizing and return-event tracking architecture from the start", "text": "Choose a data model capturing granular sizing-selection and return-reason events, not just aggregate order and return counts." },
-    { "@type": "HowToStep", "name": "Plan for remote configuration of promotions and product availability", "text": "Build the ability to adjust promotions and product availability without requiring an app store update cycle." },
-    { "@type": "HowToStep", "name": "Scope sizing-guidance A/B testing infrastructure as a core capability, not an afterthought", "text": "Design the ability to test variations of the sizing-guidance flow directly against real customers to reduce returns." }
+  "@type": "Article",
+  "headline": "What a Non-Technical Founder Should Know About Mobile App Development Before Building a DTC Fashion App",
+  "description": "A founder's guide to building a direct-to-consumer fashion app: size and fit data, returns economics, limited drops and traffic peaks, product content, EU consumer rules, the ban on destroying unsold apparel, inventory across channels, consent-based personalisation and what to build first.",
+  "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "inLanguage": "en",
+  "about": [{"@type": "Thing", "name": "Direct-to-consumer fashion app"}, {"@type": "Thing", "name": "Mobile app development"}],
+  "citation": [
+    {"@type": "CreativeWork", "name": "Consumer Rights Directive 2011/83/EU", "url": "https://eur-lex.europa.eu/eli/dir/2011/83/oj"},
+    {"@type": "CreativeWork", "name": "Ecodesign for Sustainable Products Regulation (EU) 2024/1781", "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj"},
+    {"@type": "CreativeWork", "name": "Baymard Institute: cart abandonment rate statistics", "url": "https://baymard.com/lists/cart-abandonment-rate"},
+    {"@type": "CreativeWork", "name": "EDPB Guidelines 05/2020 on consent", "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"},
+    {"@type": "CreativeWork", "name": "European Accessibility Act, Directive (EU) 2019/882", "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"},
+    {"@type": "CreativeWork", "name": "Payment Services Directive (EU) 2015/2366", "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"}
   ]
 }
 </script>
 
-A first-time founder building a direct-to-consumer fashion app typically scopes the MVP around lookbook and catalog content - styled product photography, editorial browsing, category curation - treating a visually compelling lookbook as the product to get right before shipping. For the overwhelming majority of successful DTC fashion apps, the launch lookbook is genuinely just the starting point: the actual determinant of whether an app succeeds commercially is how well the founder can observe real sizing and return behavior after launch and iterate quickly in response, a capability that depends entirely on data and configuration architecture decisions made before launch, not on the lookbook content itself.
+Direct-to-consumer fashion brands live on two numbers that rarely appear in pitch decks about apps: the share of orders that come back and the share of stock that sells at full price. A beautiful app with smooth animations does nothing for either. An app that helps customers choose the right size, presents garments honestly, handles limited drops without crashing, makes exchanges easier than refunds and turns return data into better products can change both.
 
-## Step 1: Understand Why Sizing and Return-Rate Data, Not Launch Lookbook Content, Determines a Fashion App's Fate
+For a non-technical founder, the app decision in fashion is therefore a business decision first. This guide explains what is specific to fashion: size and fit, returns, product content, drops, inventory across channels, EU consumer rules, the new ban on destroying unsold clothing for large companies and the role of personalisation. It ends with a realistic first release.
 
-DTC fashion apps with any meaningful post-launch commercial trajectory depend on ongoing sizing operations - sizing-guidance adjustments, fit-data tuning, and return-rate reduction driven by observing how real customers actually size and return garments, not how the founding team assumed fit would work during development. A founder who treats launch as the finish line, without building the data infrastructure needed to observe and respond to real post-launch sizing behavior, is optimizing for exactly the wrong milestone: a beautiful lookbook matters, but a DTC fashion app's actual commercial success is determined considerably more by how effectively the founder can identify and fix the specific reasons customers order the wrong size and return garments, information that's invisible without genuine, granular sizing and return-reason data captured from day one.
+## Key Takeaways
 
-## Step 2: Decide on Your Sizing and Return-Event Tracking Architecture From the Start
+- **Size and fit is the core problem.** Wrong size is a leading reason for fashion returns, so the app should help customers choose correctly.
+- **Returns are a product feature and a cost centre.** Design exchanges, return reasons and refund flows deliberately.
+- **Drops and launches create extreme traffic peaks** and attract bots.
+- **Product content must be honest and detailed**: fabric, fit notes, model measurements and accurate colours.
+- **EU rules** on consumer information, withdrawal and, for large companies, the destruction of unsold apparel shape your systems.
+- **An app is for loyal customers.** Acquisition usually happens elsewhere.
 
-A common early-stage mistake tracks only aggregate metrics - total orders, overall return rate, average order value - without capturing the granular, specific sizing events (which size a customer selected relative to their stated measurements, which specific garment category drives the highest return rate, what reason a customer cited for returning a specific item) that actually explain why aggregate return numbers look the way they do. Aggregate metrics tell a founder that returns are a problem; granular event data is what tells a founder specifically which garments and which sizing guidance are actually driving the returns, information that's directly actionable for iteration in a way aggregate numbers alone aren't. Building genuine, granular sizing and return-reason tracking from the MVP stage, even if the initial analytics dashboard displaying this data is simple, preserves the ability to diagnose specific fit problems as they emerge, rather than having only aggregate numbers that confirm a problem exists without explaining what it actually is.
+## Know Whether You Need an App Yet
 
-## Step 3: Plan for Remote Configuration of Promotions and Product Availability
+Most DTC fashion brands start with a web shop on a commerce platform, and that is right. An app becomes valuable when a brand has a core of returning customers who buy several times a year, follow drops and engage with content. Apps then offer notifications for drops and restocks, wish lists, saved sizes, faster checkout and a loyalty experience.
 
-A DTC fashion app whose promotions, product availability, and featured collections are hardcoded into the app binary requires a full app store submission and review cycle for even a minor adjustment, a process that typically takes days and directly limits how quickly a founder can respond to real sizing signals, run a time-sensitive promotion, or pull a garment showing an unusually high return rate. Building remote configuration capability from the start - letting promotional campaigns, product availability, and featured collection parameters be adjusted server-side without requiring a new app build - is a foundational architecture decision that directly determines how quickly a founder can actually act on the sizing and return insights Step 2's data infrastructure surfaces, and retrofitting genuine remote configuration onto an app architected around hardcoded content is a considerably larger undertaking than building this capability in from the start.
+If your brand is new, invest first in the web shop, product data, sizing and returns. Build the app on the same back end when repeat purchase data shows that customers would use it. Ask your development partner to choose a commerce architecture that allows this without rebuilding.
 
-## Step 4: Scope Sizing-Guidance A/B Testing Infrastructure as a Core Capability, Not an Afterthought
+## Solve Size and Fit Before Anything Else
 
-Beyond simply observing sizing and return behavior and making configuration adjustments based on aggregate judgment, genuinely effective return-rate reduction depends on the ability to test specific hypotheses directly against real customer segments - does a specific sizing-guidance format actually reduce wrong-size orders, does a specific fit-recommendation flow actually improve customer confidence at checkout - through structured A/B testing rather than intuition-based, sequential trial and error. Building even basic A/B testing infrastructure (the ability to serve different sizing-guidance variants to different customer segments and measure the resulting return-rate difference) from a reasonably early stage lets a founder make sizing decisions based on genuine evidence specific to its own actual customer base, rather than intuition or generic apparel industry benchmarks that may not accurately reflect how this specific app's specific customers actually size and return.
+Customers cannot try clothes on before buying online, so they guess or order two sizes and return one. Every avoidable return costs shipping, handling, often repackaging and sometimes the product itself. Size and fit features therefore have a direct return on investment.
 
-## Why This Foundation Is Easy to Underweight at MVP Stage
+Options, from simple to advanced:
 
-A specific reason sizing and return-reason data, remote content configuration, and A/B testing infrastructure are easy to deprioritize early: none of these capabilities are visible in a launch demo, since a demo naturally showcases the app's lookbook and browsing design rather than its post-launch sizing infrastructure, which by definition has nothing to show before real customers and real post-launch sizing and return data exist. This is precisely the trap - the infrastructure that actually determines a DTC fashion app's long-term commercial success is invisible at exactly the stage when a founder is making the architecture decisions that determine whether that infrastructure will exist when it's actually needed, immediately after launch when early sizing and return data starts arriving and the founder needs to be able to act on it quickly.
+- **Detailed size charts per product**, not per brand, with garment measurements, not only body measurements.
+- **Fit notes** written by your team: runs small, relaxed fit, designed to be worn oversized.
+- **Model information**: height and size worn, ideally with several models.
+- **Saved size profiles**: customers record their size in your brand by category, and the app pre-selects it.
+- **Fit recommendations** based on the customer's previous purchases and returns, or on a short questionnaire about height, build and preferred fit.
+- **Return-reason feedback** shown to customers, such as "most customers say this runs small".
 
-## Why Investor Conversations Often Ask for This Data Specifically
+The more advanced options depend on clean data: consistent size labels across collections, measured garment specifications and structured return reasons. Agree on the data model with your development partner and your production team before launching sizing features.
 
-A specific, practical reason this infrastructure deserves early investment beyond its direct product value: investors evaluating a DTC fashion app for further funding typically ask specifically for granular return-rate data broken down by garment category and return reason, not just headline order volume, since this granular data is what actually lets a sophisticated evaluator distinguish an app with a genuinely fixable sizing problem, addressable through better guidance and fit data, from one with a more fundamental unit-economics issue driven by structurally unsustainable return rates. A founder without this granular data available when these conversations happen is at a real, avoidable disadvantage, unable to make the kind of specific, evidence-based case for the app's potential that a founder with genuine sizing infrastructure and data can make confidently.
+## Design Returns, Exchanges and Their Data
 
-This is a specific, practical reason to treat the data infrastructure described in this article as valuable independent of its role in the founder's own internal iteration process - it's also frequently the specific evidence a founder needs to have ready when pursuing the additional funding many DTC fashion apps require to reach their full commercial potential beyond what a small founding team's own initial resources can sustain alone.
+Under the Consumer Rights Directive, consumers in the EU generally have 14 days to withdraw from distance contracts without giving a reason, with refunds due within set deadlines. Many fashion brands offer longer periods. Returns are unavoidable; the goal is to make them efficient and informative.
 
-## Manifera's Approach: Building DTC Fashion Apps With Genuine Sizing Infrastructure
+- **Self-service returns** from the order history, with item selection, reason codes and return options.
+- **Exchanges for another size or colour**, reserved immediately so that the right item is not sold out by the time the return arrives. Exchanges keep revenue; refunds lose it.
+- **Store credit options** with a small incentive.
+- **Structured return reasons** at item level: too small, too large, quality, colour different from images, changed mind.
+- **Condition checks** on arrival, recorded so that refunds and restocking decisions are consistent.
 
-- **Amsterdam (Governance/Sizing-Informed Product Scoping):** Dutch project leads scope DTC fashion app architecture around genuine post-launch sizing data, promotional configuration, and testing infrastructure from the initial design phase, rather than a lookbook-first framing.
-- **Vietnam (Execution/Granular Sizing Analytics and Remote Configuration Engineering):** The engineering pod builds granular sizing and return-reason tracking, remote content configuration, and sizing-guidance A/B testing infrastructure designed to support genuine data-driven return-rate reduction from day one.
+Feed return data back into product pages, size recommendations and design decisions. A product with high "too small" returns needs a fit note today and a pattern correction next season.
 
-This is Dutch Management × Vietnamese Mastery applied to DTC fashion app development itself: governance that scopes the app around its genuine long-term success determinant rather than its most visible launch lookbook content, paired with execution capable of building robust sizing infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for direct-to-consumer fashion app founders.
+## Prepare for Drops and Traffic Peaks
 
-## Case Study: A Bilbao Founder's Sizing Infrastructure Rebuild
+Many DTC brands sell through limited drops, collaborations and launches announced on social media. Traffic can jump from a few hundred to tens of thousands of visitors within minutes. Systems that work on a normal day can fail precisely when sales potential is highest.
 
-A non-technical founder at Bilbao-based startup Moda Directa had built an initial DTC fashion app MVP with a freelance developer, tracking only aggregate order and return-rate metrics with hardcoded promotions and product availability requiring a full app store update for any adjustment. Post-launch, the founder could see return rates running unsustainably high but had no granular data explaining which garments or sizing guidance were actually driving them, and testing even a suspected sizing-chart fix required a multi-day app store review cycle each time.
+Plan for:
 
-Manifera's Amsterdam team, engaged for the rebuild, implemented granular sizing and return-reason tracking capturing specific garment-category return patterns and stated return reasons, built remote configuration for promotions and product availability, and added basic A/B testing infrastructure letting the founder test specific sizing-guidance hypotheses directly against real customer segments.
+- **Load testing** of browsing, cart and checkout at expected peak levels before major drops.
+- **Inventory reservation**: decide whether stock is reserved when added to cart or at payment, and how long reservations last, to avoid overselling.
+- **Queues or waiting rooms** for very large launches, which are fairer than random failures.
+- **Bot protection** against automated purchasing of limited items for resale, including purchase limits per customer.
+- **Notifications** to app users when drops go live, staggered if needed to manage load.
 
-> *"We knew our returns were too high but had no way to know which garments or which part of our sizing guidance were actually the problem, and even our best guesses took days to test since everything was baked into the app itself. Once we could see specifically which categories were driving returns and adjust our sizing guidance live without an app store cycle, we finally started fixing the real problem instead of guessing at it."*
-> - **Founder, Moda Directa**
+These measures are invisible in normal operation and decisive on launch day. After each drop, review what happened: peak traffic, checkout failures, sell-out time and suspected bot orders, and adjust limits and capacity for the next one.
 
-Moda Directa identified and corrected a specific sizing-chart discrepancy in one of its highest-return garment categories within weeks of the rebuild, measurably reducing returns, and the founder now treats sizing infrastructure as a core, ongoing product investment rather than a one-time launch consideration.
+## Invest in Product Content
 
-## Lookbook-First MVP vs. Sizing-Ready Architecture
+In fashion, content sells. Customers want to see how a garment drapes, moves and looks on different bodies, and to know what it is made of. Product pages and app screens should show:
 
-| Factor | Lookbook-First MVP | Sizing-Ready Architecture |
-|---|---|---|
-| Post-launch data | Aggregate order and return metrics only | Granular, diagnosable sizing and return-reason data |
-| Promotion and availability updates | Requires app store review cycle | Server-side, immediate remote configuration |
-| Hypothesis testing | Intuition-based, sequential guessing | Structured A/B testing against real segments |
-| Ability to respond to return-rate problems | Slow, limited diagnosis | Fast, evidence-based iteration |
+- **Several images**, including details of fabric and finishing, and on-model images in more than one size where possible.
+- **Video** of the garment in movement.
+- **Accurate colour**, with consistent lighting, since "colour different from picture" is a common return reason.
+- **Composition and care information**, which EU textile labelling rules require on products and which customers expect online.
+- **Sustainability information** that is specific and verifiable. Vague environmental claims are under increasing regulatory scrutiny in the EU, so describe concrete facts such as materials and production locations.
 
-## Scoping Your Own DTC Fashion App's Sizing Foundation Correctly
+Your content management workflow matters: who photographs, who writes fit notes, who checks composition data and how quickly new products go live. A slow content process delays launches.
 
-Before building a direct-to-consumer fashion app MVP, invest in granular sizing and return-reason tracking, remote content configuration, and basic sizing-guidance A/B testing infrastructure from the start - an app's long-term success depends considerably more on this post-launch iteration capability than on the launch lookbook content itself. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) about scoping a DTC fashion app MVP with genuine sizing readiness.
+## Understand the Ban on Destroying Unsold Clothing
 
-## Frequently Asked Questions
+The Ecodesign for Sustainable Products Regulation (EU) 2024/1781 introduced a ban on destroying unsold consumer products in certain categories. For apparel, clothing accessories and footwear, the ban has applied to large companies since 19 July 2026, with medium-sized companies following later and small and micro enterprises exempt. Limited exceptions exist, for example for unsafe or damaged products, and companies must document why any destruction was permitted. Large companies also face disclosure obligations about unsold products discarded.
 
-### (Scenario: non-technical founder scoping a DTC fashion app) Why does sizing infrastructure matter more than lookbook content for a fashion app's success?
+Even if your brand is not yet large, the direction matters for your systems:
 
-An app's actual commercial success depends considerably more on effectively observing and responding to real post-launch sizing and return behavior than on lookbook quality alone, making sizing infrastructure the more decisive investment.
+- **Track unsold stock** by product, reason and disposal route: resale, outlet, donation, recycling.
+- **Plan channels for surplus**, such as outlet sections, resale programmes or bundles, inside your platform.
+- **Use demand data** from pre-orders, wish lists and drop sign-ups to size production runs more accurately.
 
-### (Scenario: founder tracking only aggregate return metrics) Why isn't tracking overall return rate enough to improve a DTC fashion app?
+A platform that already records stock movements and disposal decisions in structured form will make compliance much easier when your brand grows.
 
-Aggregate metrics confirm a return problem exists but don't explain which garments or sizing guidance are actually driving it, while granular event data provides the specific, actionable information needed to diagnose and fix the actual cause.
+## Plan for Resale and Repair
 
-### (Scenario: founder with hardcoded promotions and availability) Why does remote configuration matter more than it initially appears?
+A growing number of fashion brands run their own resale or repair programmes: customers return worn items for credit, the brand inspects and resells them, or offers repairs to extend product life. These programmes support sustainability goals, reduce pressure on unsold stock and bring customers back to the app. They also add complexity. Each second-hand item is unique, with its own condition grade, photos and price, so your catalogue must handle single-item listings next to normal products. Trade-in credit must be tracked in a ledger, repairs need booking and status updates, and returns of resale items may follow different rules from new goods. You do not need this in the first release, but ask your development partner to keep the product and order model flexible enough to add it without a rebuild.
 
-Hardcoded content requires a full app store review cycle for any adjustment, directly limiting how quickly a founder can respond to real sizing signals or pull a garment showing a high return rate, while remote configuration enables immediate, server-side adjustments.
+## Keep Inventory Consistent Across Channels
 
-### (Scenario: founder relying on intuition for sizing-guidance decisions) Should a DTC fashion app founder rely on intuition or structured testing for sizing-guidance decisions?
+DTC brands often sell through their own web shop and app, marketplaces, wholesale partners and pop-up stores. Each channel draws from the same stock. Without a central view, items are oversold in one channel while sitting unsold in another.
 
-Structured A/B testing against real customer segments provides genuine evidence specific to an app's actual customer base, more reliable than intuition or generic apparel industry benchmarks that may not reflect how this specific app's customers actually size.
+Ask your development partner how the platform will:
 
-### (Scenario: founder wondering why this gap isn't caught earlier) Why is sizing infrastructure easy to underweight during MVP scoping?
+- **Synchronise stock** across channels, with buffers for channels that update slowly.
+- **Allocate stock** to channels, for example reserving limited items for the app.
+- **Handle returns** coming back into available stock after inspection.
+- **Support pre-orders and backorders** with clear delivery dates.
 
-None of this infrastructure is visible in a launch demo, since it has nothing to show before real customers and post-launch sizing and return data exist, making it easy to deprioritize at exactly the stage when the relevant architecture decisions are actually being made.
+## Personalise With Respect
+
+Fashion apps can personalise feeds, recommendations and notifications based on browsing, purchases, saved items and sizes. Done well, this helps customers find what fits their style and size. It also relies on personal data and, often, on tracking technologies that require consent under EU rules. The European Data Protection Board's guidelines on consent describe what valid consent looks like: freely given, specific, informed and unambiguous.
+
+Practical points:
+
+- **Use first-party data** from accounts, orders and saved sizes for personalisation where you have a legal basis.
+- **Ask for consent** for tracking and marketing where required, with refusal as easy as acceptance.
+- **Limit third-party SDKs** in the app.
+- **Let customers control** their preferences, saved sizes and notification categories.
+
+## Make Checkout Effortless for Returning Customers
+
+The Baymard Institute documents an average cart abandonment rate of around 70 percent across the studies it collects. For fashion apps, returning customers should check out with saved addresses, sizes and payment methods in a few taps, with wallets such as Apple Pay and Google Pay and local methods such as iDEAL in the Netherlands. Strong customer authentication under the revised Payment Services Directive should be handled smoothly by your payment provider. If you offer buy-now-pay-later, show the terms clearly and make sure returns adjust the payment plan correctly.
+
+## Remember Accessibility
+
+The European Accessibility Act applies to many e-commerce services from 28 June 2025, with an exemption for microenterprises providing services. Fashion apps are often heavy on images and gestures, which can exclude customers with visual or motor impairments. Describe products in text, support screen readers, keep contrast sufficient and avoid relying on gestures alone.
+
+## Measure What Matters in Fashion
+
+From launch, track:
+
+- Return rate by product, size and reason.
+- Share of returns converted to exchanges or store credit.
+- Size recommendation usage and its effect on returns.
+- Full-price sell-through by collection.
+- Drop performance: conversion, sell-out time, failed checkouts and bot activity.
+- Repeat purchase rate of app users compared with web users.
+
+## What to Build First
+
+For a brand with an established customer base:
+
+1. Product pages with detailed sizing, fit notes and content.
+2. Saved size profiles and simple fit guidance.
+3. Fast checkout with saved details and local payment methods.
+4. Self-service returns and exchanges with structured reasons.
+5. Drop notifications, wish lists and restock alerts.
+6. Inventory synchronisation with your other channels.
+7. Consent management, accessible design and a back office for content and drops.
+
+## Common Mistakes
+
+- Building an app before having returning customers.
+- Brand-level size charts instead of product-level measurements.
+- Refund-only return flows with no easy exchange.
+- Free-text return reasons that cannot be analysed.
+- No load testing before drops.
+- Vague sustainability claims and no tracking of unsold stock.
+
+## How Manifera Helps Fashion Founders
+
+Manifera builds commerce platforms for fashion and lifestyle brands: mobile apps and web shops on a shared back end, size and fit features, return and exchange flows, drop infrastructure with queues and bot protection, inventory synchronisation and consent-aware personalisation. Our project leads in Amsterdam, at Herengracht 420, work with you on scope and European requirements, while our engineering teams in Ho Chi Minh City build and test the platform. Since 2014 we have delivered more than 160 projects for over 120 clients. Explore our [mobile app development services](https://www.manifera.com/services/mobile-app-development/) or [talk to our team](https://www.manifera.com/contact-us/).
+
+## Frequently Asked Questions (FAQ)
+
+### (Scenario: founder fighting high return rates) What reduces fashion returns most?
+
+Accurate product-level size charts, fit notes, model information, saved size profiles and recommendations based on return data. Easy exchanges also keep revenue when returns happen.
+
+### (Scenario: brand planning a limited drop) How do we stop the app from crashing on launch day?
+
+Load test at expected peaks, reserve inventory clearly, use a queue for large launches, protect against bots and stagger notifications if needed.
+
+### (Scenario: founder reviewing sustainability rules) Does the EU ban on destroying unsold clothing apply to us?
+
+The ESPR ban applies to large companies from 19 July 2026, with medium-sized companies later and small and micro enterprises exempt. Tracking unsold stock and disposal routes now prepares you for growth.
+
+### (Scenario: brand deciding on return policy) How long must we accept returns?
+
+EU consumers generally have 14 days to withdraw from distance contracts without giving a reason, with defined exceptions. Many brands offer longer voluntary periods.
+
+### (Scenario: young DTC brand) Should we launch with an app?
+
+Usually not. Start with a strong web shop and add an app on the same back end when repeat customers and drops justify it.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder scoping a DTC fashion app) Why does sizing infrastructure matter more than lookbook content for a fashion app's success?", "acceptedAnswer": { "@type": "Answer", "text": "Success depends considerably more on responding to real post-launch sizing and return behavior than on lookbook quality alone." } },
-    { "@type": "Question", "name": "(Scenario: founder tracking only aggregate return metrics) Why isn't tracking overall return rate enough to improve a DTC fashion app?", "acceptedAnswer": { "@type": "Answer", "text": "Aggregate metrics confirm a problem exists but don't explain which garments or guidance drive it, unlike granular event data." } },
-    { "@type": "Question", "name": "(Scenario: founder with hardcoded promotions and availability) Why does remote configuration matter more than it initially appears?", "acceptedAnswer": { "@type": "Answer", "text": "Hardcoded content requires a full app store cycle for adjustment, while remote configuration enables immediate response." } },
-    { "@type": "Question", "name": "(Scenario: founder relying on intuition for sizing-guidance decisions) Should a DTC fashion app founder rely on intuition or structured testing for sizing-guidance decisions?", "acceptedAnswer": { "@type": "Answer", "text": "Structured A/B testing against real customer segments is more reliable than intuition or generic apparel industry benchmarks." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why this gap isn't caught earlier) Why is sizing infrastructure easy to underweight during MVP scoping?", "acceptedAnswer": { "@type": "Answer", "text": "It has nothing to show in a launch demo before real customers exist, making it easy to deprioritize during initial scoping." } }
+    {"@type": "Question", "name": "(Scenario: founder fighting high return rates) What reduces fashion returns most?", "acceptedAnswer": {"@type": "Answer", "text": "Product-level sizing, fit notes, model information, saved sizes, data-based recommendations and easy exchanges."}},
+    {"@type": "Question", "name": "(Scenario: brand planning a limited drop) How do we stop the app from crashing on launch day?", "acceptedAnswer": {"@type": "Answer", "text": "Load testing, inventory reservation, queues, bot protection and staggered notifications."}},
+    {"@type": "Question", "name": "(Scenario: founder reviewing sustainability rules) Does the EU ban on destroying unsold clothing apply to us?", "acceptedAnswer": {"@type": "Answer", "text": "It applies to large companies from 19 July 2026, medium-sized later, with small and micro enterprises exempt."}},
+    {"@type": "Question", "name": "(Scenario: brand deciding on return policy) How long must we accept returns?", "acceptedAnswer": {"@type": "Answer", "text": "EU consumers generally have a 14-day right of withdrawal for distance contracts, with exceptions."}},
+    {"@type": "Question", "name": "(Scenario: young DTC brand) Should we launch with an app?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not; start with a strong web shop and add an app when repeat customers justify it."}}
   ]
 }
 </script>

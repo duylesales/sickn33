@@ -54,16 +54,15 @@ This distinction matters because it's precisely what separates the Lindy argumen
 
 This is Dutch Management × Vietnamese Mastery applied to technology selection itself: governance that treats survival track record as real evidence in a stack decision, paired with execution built on frameworks that have already demonstrated durability under real competitive pressure. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach and technology choices.
 
-## Case Study: A Nicosia Fintech's Framework Comparison
+## Illustrative Scenario: A Nicosia Fintech's Framework Comparison
 
-Kyproservice Digital, a Nicosia-based fintech platform, was weighing a newly popular frontend framework against a decade-established alternative for a core customer-facing dashboard rebuild, with internal engineering opinion split roughly evenly based mostly on which felt more exciting to work with.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Nicosia-based fintech platform was weighing a newly popular frontend framework against a decade-established alternative for a core customer-facing dashboard rebuild, with internal engineering opinion split roughly evenly based mostly on which felt more exciting to work with.
 
 Manifera's Amsterdam team introduced the Lindy effect explicitly as a decision framework during the evaluation, walking through how many previously popular frontend frameworks had risen and subsequently faded during the older candidate's own ten-year survival window - a track record the newer framework, by definition, hadn't yet had the opportunity to be tested against. The team chose the established framework, and eighteen months later, two of the frameworks that had been competing for developer attention alongside the newer candidate at the time of the decision had already seen adoption decline significantly.
 
-> *"The exciting choice felt like the forward-thinking one. Looking at which frameworks were exciting five years ago and aren't anymore was what actually changed our minds."*
-> - **CTO, Kyproservice Digital**
-
-Kyproservice Digital now explicitly discusses a candidate technology's survival track record, framed in Lindy terms, as a standard part of any major stack decision, alongside more conventional performance and ecosystem considerations - with the CTO specifically noting the distinction between betting against a genuinely novel capability versus betting against mere excitement, since the team's next decision, months later, did favor a newer tool once they confirmed it offered something the established alternatives genuinely couldn't.
+The company now explicitly discusses a candidate technology's survival track record, framed in Lindy terms, as a standard part of any major stack decision, alongside more conventional performance and ecosystem considerations - with the CTO specifically noting the distinction between betting against a genuinely novel capability versus betting against mere excitement, since the team's next decision, months later, did favor a newer tool once they confirmed it offered something the established alternatives genuinely couldn't.
 
 ## Framework Age as Evidence
 

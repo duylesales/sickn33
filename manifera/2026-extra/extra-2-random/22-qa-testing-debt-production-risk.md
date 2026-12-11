@@ -45,16 +45,15 @@ The fourth requirement is defining production risk explicitly rather than leavin
 
 This is Dutch Management × Vietnamese Mastery: independent quality governance paired with a delivery team that treats test debt as a tracked cost, not a hidden one. Learn how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build QA into full stack delivery from day one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Marketplace's Checkout Regression
 
-Verkado Marketplace, an Antwerp-based B2B marketplace platform, suffered a checkout outage during a promotional campaign that cost an estimated €90,000 in lost transactions over four hours. The postmortem traced the root cause to a regression in discount-code logic that a stale integration test suite - untouched for five months - should have caught but no longer even ran in CI, having been silently disabled after a flaky failure nobody investigated.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Antwerp-based B2B marketplace platform suffered a checkout outage during a promotional campaign that cost an estimated €90,000 in lost transactions over four hours. The postmortem traced the root cause to a regression in discount-code logic that a stale integration test suite - untouched for five months - should have caught but no longer even ran in CI, having been silently disabled after a flaky failure nobody investigated.
 
 Manifera's engagement started with a full-stack test audit that mapped coverage against business-criticality rather than raw percentage, flagging checkout, auth, and payment reconciliation as tier-one paths requiring a hard merge gate. A dedicated QA engineer joined the delivery pod permanently rather than being shared across projects, and flaky-test triage became a standing weekly commitment rather than a backlog item. Six months later, Verkado had zero critical-path production incidents traceable to test gaps, and release confidence let the team ship twice as often.
-
-> *"We used to find out about test debt from an outage. Now we see it on a dashboard before it ships."*
-> - **VP of Engineering, Verkado Marketplace**
 
 ## Legacy Agency vs. Manifera Pod
 

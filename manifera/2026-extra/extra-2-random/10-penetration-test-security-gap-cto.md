@@ -43,16 +43,15 @@ Beyond the immediate fix list, the mandate is establishing a recurring cadence: 
 
 This is Dutch Management × Vietnamese Mastery: disciplined security risk governance paired with a team that closes findings fast enough to save the deal. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how security remediation engagements are staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Mechelen Proptech's Race Against a Deal Clock
 
-Buildwise Digital, a Mechelen-based proptech SaaS provider, had a €900,000 enterprise contract contingent on passing the client's security review. The penetration test came back with a critical authentication bypass and three high-severity findings, and procurement gave a hard 45-day remediation window before the deal would be reopened to competing bids.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Mechelen-based proptech SaaS provider had a €900,000 enterprise contract contingent on passing the client's security review. The penetration test came back with a critical authentication bypass and three high-severity findings, and procurement gave a hard 45-day remediation window before the deal would be reopened to competing bids.
 
 Manifera's Amsterdam team triaged the findings within 48 hours and built a remediation roadmap sequenced against the deadline, prioritizing the authentication bypass first given its blast radius. The Vietnam pod centralized the application's authorization middleware, closed the encryption gap, and wired automated dependency scanning into the CI pipeline, delivering a clean re-test report in 34 days. The deal closed on schedule, and the client's security team specifically cited the speed and thoroughness of remediation in their final sign-off notes.
-
-> *"We went from a deal-killing report to a compliance win in five weeks. That timeline saved the contract."*
-> - **CTO, Buildwise Digital**
 
 ## Legacy Agency vs. Manifera Pod
 

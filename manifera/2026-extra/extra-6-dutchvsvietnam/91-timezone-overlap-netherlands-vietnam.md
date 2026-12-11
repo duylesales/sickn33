@@ -41,16 +41,15 @@ The failure mode that actually costs money isn't the gap itself - it's the assum
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance layer that treats timezone design as an engineering decision, wrapped around a team that executes reliably in the hours it owns alone. See how Manifera structures pods around this model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Freight-Tech Firm's Silent Capacity Loss
 
-Maasdijk Freight Systems, a Rotterdam-based logistics-tech company building route-optimization software, had engaged an offshore development team in Vietnam through a previous vendor with no defined overlap window. Engineers worked whatever hours suited them locally, standups were recorded and watched asynchronously by whoever was awake, and blockers routinely sat unresolved for a full 24 hours. The VP of Engineering estimated the pod was delivering at roughly 65% of its quoted velocity, with the gap consistently blamed on "timezone difference" without anyone examining whether the difference had actually been designed around.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based logistics-tech company building route-optimization software had engaged an offshore development team in Vietnam through a previous vendor with no defined overlap window. Engineers worked whatever hours suited them locally, standups were recorded and watched asynchronously by whoever was awake, and blockers routinely sat unresolved for a full 24 hours. The VP of Engineering estimated the pod was delivering at roughly 65% of its quoted velocity, with the gap consistently blamed on "timezone difference" without anyone examining whether the difference had actually been designed around.
 
 Manifera restructured the engagement around a fixed daily overlap block - 15:00 to 17:00 ICT, corresponding to 9:00 to 11:00 CET - held as a mandatory live session for standup, blocker triage, and pairing on anything genuinely ambiguous. Outside that window, the Vietnam pod worked from written specs and decision logs maintained in the shared backlog, escalating only true blockers through a defined on-call path. Within one sprint cycle, measured velocity rose to within 90% of quoted capacity.
-
-> *"We weren't fighting a six-hour gap. We were fighting the fact that nobody had ever put a meeting on the calendar for the two hours that actually overlapped."*
-> - **VP of Engineering, Maasdijk Freight Systems**
 
 ## Undesigned Timezone Gap vs. Manifera's Structured Overlap
 

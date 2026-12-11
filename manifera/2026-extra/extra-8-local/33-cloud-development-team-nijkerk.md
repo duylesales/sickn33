@@ -58,16 +58,15 @@ Nijkerk's economic base - food processing, furniture manufacturing, and increasi
 
 This is Combining Scrum discipline from the Netherlands with Vietnam's deep technical talent pool, structured specifically to avoid the fragmentation a CIO managing multiple vendors already knows too well. See how pods are structured on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian SaaS Platform That Merged Three Vendors Into One Pod
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A B2B SaaS company based in Graz, Austria, providing workforce-scheduling software, had built its cloud platform through three separate vendors: an Austrian infrastructure consultancy, a freelance application development team, and a QA contractor brought in only before major releases. Integration bugs between the scheduling engine and the notification service had caused two consecutive release delays, and each delay triggered a three-way blame cycle before anyone started actually fixing the bug.
 
 Manifera replaced all three vendor relationships with a single cross-functional pod. Within the first month, the pod had unified the infrastructure-as-code approach, standardized the API contracts between services, and folded QA directly into the sprint cycle rather than treating it as a pre-release gate. The next major release shipped on schedule for the first time in three cycles, and the integration bug category that had caused the prior delays essentially disappeared because the same engineers who wrote the scheduling engine also wrote and tested its integration points.
-
-> *"We spent a year debugging our vendors instead of our software. Once it was one team instead of three, the bugs that used to take weeks to even diagnose started getting fixed in days."*
-> - **CIO, Workforce-Scheduling SaaS Platform, Austria**
 
 ## Three Fragmented Vendors vs. One Manifera Cloud Pod
 

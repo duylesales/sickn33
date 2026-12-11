@@ -43,16 +43,15 @@ The fourth differentiator, and the one that ties the other three together, is wh
 
 This is Dutch Management × Vietnamese Mastery in practice - Vietnamese engineering depth verified and governed by a Dutch layer with every incentive to report accurately. See Manifera's team structure on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nijmegen Health-Tech Firm's Attrition Problem
 
-Waalzorg Health Technologies, a Nijmegen-based health-tech company, had engaged a vietnam software development vendor that looked strong on paper - competitive rate, polished deck, claimed senior team. By month five, three of the five original engineers had rotated off the project, replaced by less experienced hires the VP of Engineering hadn't approved or even been told about in advance, and the pod's velocity on a patient-data integration module had stalled entirely.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Nijmegen-based health-tech company had engaged a vietnam software development vendor that looked strong on paper - competitive rate, polished deck, claimed senior team. By month five, three of the five original engineers had rotated off the project, replaced by less experienced hires the VP of Engineering hadn't approved or even been told about in advance, and the pod's velocity on a patient-data integration module had stalled entirely.
 
 Manifera took over the engagement and rebuilt the pod around named engineers with multi-year tenure at the company, a dedicated tech lead with prior healthtech integration experience verified through direct technical interview, and an Amsterdam-based governance layer that reported any staffing change to the client before it happened, not after. Attrition on the rebuilt pod was zero over the following ten months, and the integration module shipped on the revised schedule.
-
-> *"The rate was never the problem. We just never asked how long their engineers actually stay, and that turned out to be the only number that mattered."*
-> - **VP of Engineering, Waalzorg Health Technologies**
 
 ## Look-Alike Vietnam Vendor vs. Manifera's Vetted Pod
 

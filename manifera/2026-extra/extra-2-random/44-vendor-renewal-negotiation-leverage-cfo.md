@@ -43,16 +43,15 @@ The third safeguard is timing: never let a renewal negotiation start inside the 
 
 This is Dutch Management × Vietnamese Mastery - an engagement structured from day one to preserve your negotiating position, not erode it. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how contracts and documentation standards are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Manufacturer's Renewal Trap
 
-Brandt Industrieautomation, a Hamburg-based industrial automation firm, had spent five years with an outsourcing vendor that controlled every aspect of their production-scheduling platform, with no source code access, no architecture documentation, and a single contractor who'd been the sole point of contact for three years. At renewal, the vendor proposed a 28% rate increase, correctly calculating that the client had no realistic way to switch.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based industrial automation firm had spent five years with an outsourcing vendor that controlled every aspect of their production-scheduling platform, with no source code access, no architecture documentation, and a single contractor who'd been the sole point of contact for three years. At renewal, the vendor proposed a 28% rate increase, correctly calculating that the client had no realistic way to switch.
 
 Manifera was brought in for a switch assessment and rebuilt the platform's institutional knowledge from the ground up during the transition, with the Amsterdam team structuring a new contract with full client-owned IP and documentation requirements baked in as a sprint deliverable from week one. The Vietnam pod delivered the platform rebuild in six months, and Brandt now runs an annual benchmarking exercise before each renewal, specifically because the option to switch is now real, not theoretical.
-
-> *"We paid the lock-in tax for five years without realizing it. The moment switching became credible again, our negotiating position changed completely."*
-> - **CFO, Brandt Industrieautomation**
 
 ## Legacy Vendor Lock-In vs. Manifera Pod
 

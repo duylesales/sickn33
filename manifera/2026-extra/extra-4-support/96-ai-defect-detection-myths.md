@@ -49,7 +49,7 @@ These assumptions aren't unreasonable - computer vision's genuine, visible succe
 
 ## Why This Ongoing Maintenance Need Deserves Explicit Budget, Not Just Technical Acknowledgment
 
-A specific, practical point worth naming directly: ongoing performance monitoring and periodic retraining aren't purely a technical best practice to be acknowledged in principle - they require genuine, dedicated ongoing budget and operational responsibility assigned within the manufacturing organization, similar to how physical equipment maintenance carries its own dedicated budget and staff responsibility rather than being treated as an assumed byproduct of the original equipment purchase. A manufacturing leader who approves initial defect detection deployment budget without also planning for this ongoing maintenance cost and responsibility is setting the system up for exactly the kind of unaddressed accuracy degradation Produzione Industriale Enna experienced below, not because the underlying technical need wasn't understood in the abstract, but because no specific budget or organizational ownership was assigned to actually act on that understanding over time.
+A specific, practical point worth naming directly: ongoing performance monitoring and periodic retraining aren't purely a technical best practice to be acknowledged in principle - they require genuine, dedicated ongoing budget and operational responsibility assigned within the manufacturing organization, similar to how physical equipment maintenance carries its own dedicated budget and staff responsibility rather than being treated as an assumed byproduct of the original equipment purchase. A manufacturing leader who approves initial defect detection deployment budget without also planning for this ongoing maintenance cost and responsibility is setting the system up for exactly the kind of unaddressed accuracy degradation the company experienced below, not because the underlying technical need wasn't understood in the abstract, but because no specific budget or organizational ownership was assigned to actually act on that understanding over time.
 
 This is a specific, practical reason a manufacturing leader evaluating a defect detection system investment should ask explicitly, at the point of initial deployment approval, who within the organization will own ongoing performance monitoring and retraining responsibility and what budget is allocated for this ongoing work - treating this as a genuine, budgeted operational line item from the start, not an assumed, unstaffed responsibility that quietly falls through organizational cracks once the initial deployment project itself is formally considered complete.
 
@@ -60,16 +60,15 @@ This is a specific, practical reason a manufacturing leader evaluating a defect 
 
 This is Dutch Management × Vietnamese Mastery applied to manufacturing defect detection system development itself: governance that scopes detection systems around genuine production variability and sustained accuracy requirements, paired with execution capable of building continuously reliable, appropriately-tuned detection infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for manufacturing quality control technology.
 
-## Case Study: A Enna Manufacturer's Recalibrated Defect Detection System
+## Illustrative Scenario: A Enna Manufacturer's Recalibrated Defect Detection System
 
-Produzione Industriale Enna, an Enna-based manufacturer, had deployed a defect detection system validated strongly against its initial training sample, without ongoing performance monitoring or periodic retraining planned beyond initial deployment. Roughly a year into operation, following a material supplier change that subtly altered defect appearance characteristics, quality staff noticed the system's actual real-world detection accuracy had degraded meaningfully, a gap that had gone unaddressed since no ongoing monitoring process had been established to catch it.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Enna-based manufacturer had deployed a defect detection system validated strongly against its initial training sample, without ongoing performance monitoring or periodic retraining planned beyond initial deployment. Roughly a year into operation, following a material supplier change that subtly altered defect appearance characteristics, quality staff noticed the system's actual real-world detection accuracy had degraded meaningfully, a gap that had gone unaddressed since no ongoing monitoring process had been established to catch it.
 
 Manifera's Amsterdam team, engaged to rework the system, built ongoing performance monitoring comparing the model's actual real-world accuracy against expected baseline performance, established a periodic retraining schedule incorporating current production data, and rebalanced the system's detection threshold to reduce false positive rate based on direct quality staff feedback about which flags had eroded their trust in the system's alerts.
 
-> *"We treated our initial validation numbers as the final answer and moved on to other priorities. It took a supplier change and a real accuracy gap for us to realize the system needed ongoing attention just like any other part of our quality process, not a one-time deployment we could consider finished."*
-> - **Quality Director, Produzione Industriale Enna**
-
-Produzione Industriale Enna's recalibrated system recovered its detection accuracy following the retraining and now undergoes scheduled periodic performance review and retraining as a standard, ongoing quality process responsibility, not a one-time deployment milestone.
+The company's recalibrated system recovered its detection accuracy following the retraining and now undergoes scheduled periodic performance review and retraining as a standard, ongoing quality process responsibility, not a one-time deployment milestone.
 
 ## Common Assumption vs. What Genuine Defect Detection Reliability Requires
 

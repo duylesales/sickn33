@@ -43,16 +43,15 @@ The final piece is observability: structured logging, distributed tracing, and a
 
 For an Almelo manufacturer, this is European project governance paired with Southeast Asian engineering talent - Amsterdam sets the architecture standard, Ho Chi Minh City delivers the throughput to hit it on schedule. Explore the approach on our [cloud migration page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Munich Freight Operator That Stopped Fearing Peak Season
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A Munich, Germany-based freight and logistics operator ran its warehouse management and route-optimization systems on a single on-prem server cluster that had survived three "temporary" hardware extensions. Every peak season - pre-Christmas, primarily - the system buckled under order volume, forcing dispatchers back onto phone calls and spreadsheets while the platform caught up.
 
 Manifera decomposed the monolith into containerized services, moved the platform to Azure West Europe with Kubernetes-managed autoscaling, and rebuilt the deployment pipeline around Terraform-managed infrastructure. The following peak season, the platform absorbed a 4x order-volume spike with zero manual intervention and no downtime.
-
-> *"We used to schedule extra staff every December just to handle the system falling over. Last December, nobody noticed peak season had started - the platform just scaled."*
-> - **Head of IT, Freight & Logistics Operator, Germany**
 
 ## Traditional IT Vendor vs. Manifera Cloud Software House
 

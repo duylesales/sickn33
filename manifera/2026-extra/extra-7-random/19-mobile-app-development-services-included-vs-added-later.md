@@ -45,16 +45,15 @@ The fourth is a defined post-launch iteration window - the capacity to make quic
 
 This is Dutch Management × Vietnamese Mastery: European clarity on what's actually included, paired with execution capacity that builds the launch-critical pieces in from the start. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and how confirming scope explicitly prevents a launch-week scramble to source what was quietly missing.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Porto Retailer's Analytics Gap
 
-Retalho Digital Porto Lda, a Porto-based retail company, had engaged a vendor for mobile app development services and assumed analytics tracking was included, discovering only during launch-week campaign planning that the delivered app had no event tracking or attribution setup at all - a gap that required an emergency two-week engineering sprint to close, delaying the coordinated marketing campaign by nearly a month.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Porto-based retail company had engaged a vendor for mobile app development services and assumed analytics tracking was included, discovering only during launch-week campaign planning that the delivered app had no event tracking or attribution setup at all - a gap that required an emergency two-week engineering sprint to close, delaying the coordinated marketing campaign by nearly a month.
 
 Manifera's subsequent engagement for the company's next app confirmed analytics integration, app-store optimization support, and a defined two-week post-launch iteration window explicitly in the original scope, all delivered as part of the standard engagement without a separate scramble.
-
-> *"We found out the app had no way to measure whether our launch campaign worked about ten days before launch. That's not a gap you close calmly - you close it in a panic, which is exactly what we did."*
-> - **CMO, Retalho Digital Porto Lda, Portugal**
 
 ## Assumed Scope vs. Manifera's Confirmed Mobile App Development Services
 

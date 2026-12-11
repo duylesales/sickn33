@@ -47,16 +47,15 @@ Most application security programs fail not from lack of intent but from lack of
 
 This is Dutch Management × Vietnamese Mastery: European security governance defining what "secure by default" actually means, paired with execution capacity that builds it directly into the delivery pipeline. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how security practices get embedded from the first commit rather than retrofitted after an incident.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Fintech's Pre-Enterprise-Sale Security Overhaul
 
-Wiener Softwaretechnik GmbH, a Vienna-based fintech platform, had grown its engineering team quickly and shipped fast, but had no SAST coverage, no dependency scanning, and credentials scattered across configuration files - none of which mattered until a major enterprise prospect's security questionnaire flagged all three as blockers to signing. The CTO needed a credible remediation plan in weeks, not a multi-quarter security transformation.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Vienna-based fintech platform had grown its engineering team quickly and shipped fast, but had no SAST coverage, no dependency scanning, and credentials scattered across configuration files - none of which mattered until a major enterprise prospect's security questionnaire flagged all three as blockers to signing. The CTO needed a credible remediation plan in weeks, not a multi-quarter security transformation.
 
 Manifera's Amsterdam team built a prioritized remediation roadmap while the Ho Chi Minh City pod implemented CI-wired SAST and SCA scanning, migrated all credentials to a managed secrets store, and closed the highest-severity findings within a month. The enterprise deal closed on schedule, and the company now cites its security posture proactively in sales conversations rather than scrambling to answer it reactively.
-
-> *"We'd been treating security as something we'd get to. One questionnaire made it existential. Manifera didn't sell us a security program - they fixed the specific gaps that were actually blocking the deal, fast, and then built the pipeline so those gaps couldn't come back."*
-> - **CTO, Wiener Softwaretechnik GmbH, Austria**
 
 ## Reactive Security vs. Manifera's Built-In Practice Set
 

@@ -55,16 +55,15 @@ This is a specific, practical reason the calibration work described above deserv
 
 This is Dutch Management × Vietnamese Mastery applied to legaltech AI product development itself: governance that scopes contract review products around genuine legal risk judgment rather than general document analysis assumptions, paired with execution capable of building calibrated, trustworthy AI features. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for AI-assisted legal products.
 
-## Case Study: A Wrocław Startup's Product Correction
+## Illustrative Scenario: A Wrocław Startup's Product Correction
 
-Kontrakt.ai, a Wrocław-based legaltech startup, had built an initial contract review MVP that flagged clause deviations from a standard playbook with a single, undifferentiated confidence score, without distinguishing reliably-detected pattern matches from genuinely context-dependent risk assessments. Early customer feedback revealed users were treating all flags with equal weight, including risk judgments the underlying model was considerably less reliable on than its confident presentation suggested.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Wrocław-based legaltech startup had built an initial contract review MVP that flagged clause deviations from a standard playbook with a single, undifferentiated confidence score, without distinguishing reliably-detected pattern matches from genuinely context-dependent risk assessments. Early customer feedback revealed users were treating all flags with equal weight, including risk judgments the underlying model was considerably less reliable on than its confident presentation suggested.
 
 Manifera's Amsterdam team, engaged to rework the product alongside a legal domain consultant, redesigned the output to explicitly separate clause pattern detection (presented with high confidence) from contextual risk assessment (explicitly flagged as requiring independent legal review), with clear visual and language distinctions between the two categories throughout the interface.
 
-> *"We'd built something that was technically accurate about what it detected, but presented everything with the same confident tone. Once we saw users trusting the hardest, least reliable judgments the same as the easiest ones, the fix became obvious - and overdue."*
-> - **Co-Founder, Kontrakt.ai**
-
-Kontrakt.ai now treats confidence differentiation as a core product requirement for any new contract analysis feature, validated directly against legal domain expert review before release rather than general user testing alone.
+The company now treats confidence differentiation as a core product requirement for any new contract analysis feature, validated directly against legal domain expert review before release rather than general user testing alone.
 
 ## Common Assumption vs. What a Trustworthy Product Actually Requires
 

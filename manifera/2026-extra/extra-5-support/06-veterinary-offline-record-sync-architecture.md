@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to veterinary platform development itself: governance that scopes record architecture around genuine field reliability requirements from the start, paired with execution capable of building sophisticated, offline-capable record infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for multi-location and rural veterinary platforms.
 
-## Case Study: A Pécs Practice's Record Architecture Correction
+## Illustrative Scenario: A Pécs Practice's Record Architecture Correction
 
-Állatorvosi Nyilvántartás Pécs, a Pécs-based multi-location veterinary practice group, had built its initial patient record platform around direct, always-online reads and writes against a central database, sufficient to demonstrate core functionality during early internal testing conducted entirely from the group's well-connected central office. Once the platform was rolled out to the group's rural satellite clinics and mobile large-animal unit, veterinary staff consistently reported losing treatment notes during connectivity drops and having to revert to paper documentation they then manually re-entered once back online, a workflow that introduced its own transcription errors.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Pécs-based multi-location veterinary practice group had built its initial patient record platform around direct, always-online reads and writes against a central database, sufficient to demonstrate core functionality during early internal testing conducted entirely from the group's well-connected central office. Once the platform was rolled out to the group's rural satellite clinics and mobile large-animal unit, veterinary staff consistently reported losing treatment notes during connectivity drops and having to revert to paper documentation they then manually re-entered once back online, a workflow that introduced its own transcription errors.
 
 Manifera's Amsterdam team rebuilt the platform's core record architecture around genuine local-first storage and field-level conflict-resolution sync, restructuring the application layer to distinguish locally-queued changes from confirmed synced changes and reconcile divergent edits from multiple devices, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"Everything worked perfectly in our own testing because our office has the best internet connection in the region. It wasn't until our rural clinics and our mobile unit actually tried using it in the field that we understood the problem wasn't the interface, it was that the whole system assumed a connection that our field staff simply don't reliably have."*
-> - **CTO, Állatorvosi Nyilvántartás Pécs**
-
-Állatorvosi Nyilvántartás Pécs's rebuilt platform now functions reliably through extended connectivity gaps at its rural and mobile sites, and the practice group treats connectivity-loss testing as a standard part of validating any new platform feature, not just orderly office-based testing.
+The company's rebuilt platform now functions reliably through extended connectivity gaps at its rural and mobile sites, and the practice group treats connectivity-loss testing as a standard part of validating any new platform feature, not just orderly office-based testing.
 
 ## Always-Online Record Handling vs. Offline-First, Conflict-Resolved Architecture
 

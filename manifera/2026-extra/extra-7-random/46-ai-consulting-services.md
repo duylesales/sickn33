@@ -45,16 +45,15 @@ A CEO evaluating AI consulting services against these three tests - genuine comp
 
 This is Dutch Management × Vietnamese Mastery: European rigor in producing company-specific strategic analysis, paired with execution capacity that grounds recommendations in genuine technical feasibility. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuinely company-grounded AI consulting produces recommendations a generic strategy deck never could.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Palermo Retailer's Generic Strategy Deck
 
-Commercio Digitale Palermo S.r.l., a Palermo-based retail company, had commissioned an AI consulting engagement that delivered a polished but generic overview of AI opportunities in retail, none of it grounded in the company's actual data landscape or evaluated against its specific technical environment, leaving the CEO with no clearer sense of which use case to actually pursue first.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Palermo-based retail company had commissioned an AI consulting engagement that delivered a polished but generic overview of AI opportunities in retail, none of it grounded in the company's actual data landscape or evaluated against its specific technical environment, leaving the CEO with no clearer sense of which use case to actually pursue first.
 
 Manifera's subsequent engagement began with genuine access to and analysis of the company's actual sales, inventory, and customer data systems, producing a ranked list of three specific use cases with explicit value and implementation-difficulty scoring, and a clear recommendation for which to pursue first. The company began implementation on the top-ranked use case within a month, with a much clearer sense of expected value than the earlier generic strategy work had provided.
-
-> *"The first deck could have been written for any retailer in Europe. It told us AI was important, which we already knew. The second engagement actually looked at our own data and told us specifically what to build first and why. That's the difference between a strategy deck and actual strategy."*
-> - **CEO, Commercio Digitale Palermo S.r.l., Italy**
 
 ## Generic Strategy Deck vs. Manifera's Company-Grounded AI Consulting
 

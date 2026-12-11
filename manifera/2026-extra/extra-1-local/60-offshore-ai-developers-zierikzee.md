@@ -43,16 +43,15 @@ For a Zierikzee firm competing for the same thin slice of Dutch AI talent as eve
 
 As our founder Herre Roelevink puts it, Manifera is not just a code vendor - we are a long-term partner, connecting engineering workflows directly to business outcomes. That's the model behind every offshore AI pod we build: not headcount arbitrage, but full-capability delivery. See how we structure these teams on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Retailer That Stopped Competing for One Person and Started Building a Team
 
-Polmarket Retail Group S.A., a mid-sized e-commerce retailer in Poland, spent nearly a year trying to hire a senior AI/ML engineer to lead a product-recommendation initiative, competing directly against Warsaw's largest tech employers for the same narrow talent pool and losing on salary every time. The initiative sat on the roadmap, unstaffed, while leadership grew increasingly skeptical it would ever move.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A mid-sized e-commerce retailer in Poland spent nearly a year trying to hire a senior AI/ML engineer to lead a product-recommendation initiative, competing directly against Warsaw's largest tech employers for the same narrow talent pool and losing on salary every time. The initiative sat on the roadmap, unstaffed, while leadership grew increasingly skeptical it would ever move.
 
 Manifera assembled an Autonomous Pod combining MLOps, vector database, and evaluation specialists in place of the single unfilled local role. The recommendation engine - grounded in a RAG architecture over Polmarket's live catalog, with a proper evaluation harness and observability from day one - reached production in eleven weeks, at a fraction of what one more quarter of the failed local search would have cost in recruiter fees alone.
-
-> *"We spent a year trying to hire one person who didn't exist at a price we could pay. We spent eleven weeks building the actual team we needed instead."*
-> - **CFO, Polmarket Retail Group S.A., Poland**
 
 ## Local AI Hire vs. Manifera Offshore AI Pod
 

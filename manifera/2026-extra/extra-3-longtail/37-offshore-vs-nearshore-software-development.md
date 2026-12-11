@@ -53,14 +53,13 @@ This reframes Nordkontor's experience below more precisely than "the gap didn't 
 
 This is Dutch Management × Vietnamese Mastery applied to the offshore-nearshore trade-off itself: a European-timezone governance layer that gives clients the responsiveness of nearshore, paired with offshore execution economics. The daily overlap window is scheduled deliberately in the early Vietnam morning and late European afternoon, giving both sides a real-time slot for the ambiguous or urgent items that shouldn't wait for the next async handoff, while the bulk of routine collaboration still runs asynchronously without anyone working unusual hours to sustain it. Explore [offshore software development](https://www.manifera.com/services/offshore-software-development/) at Manifera.
 
-## Case Study: A Hamburg Retailer's Structured Offshore Engagement
+## Illustrative Scenario: A Hamburg Retailer's Structured Offshore Engagement
 
-Nordkontor Retail, a Hamburg-based retailer, had initially ruled out offshore development after a poor prior experience with an unmanaged offshore engagement that left the team without real-time access to project leadership and frequent miscommunication on ambiguous requirements.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Hamburg-based retailer had initially ruled out offshore development after a poor prior experience with an unmanaged offshore engagement that left the team without real-time access to project leadership and frequent miscommunication on ambiguous requirements.
 
 Manifera's Amsterdam-based project leadership provided real-time European-hours availability, with the Vietnam pod operating under structured documentation practices and a scheduled overlap window for daily synchronous check-ins on open questions. The engagement delivered a customer loyalty platform on schedule, with the client reporting that communication felt closer to their previous nearshore experience despite the larger geographic distance.
-
-> *"Our bad experience wasn't really about the time zone. It was about nobody actively managing the gap. Once someone was, the distance stopped mattering nearly as much."*
-> - **IT Director, Nordkontor Retail**
 
 Nordkontor's IT director now explicitly briefs new internal stakeholders on the distinction between the two modes before any project involving the offshore team begins, framing the daily overlap window as the high-context channel and the sprint documentation as the low-context one, so nobody mistakes the absence of constant real-time chat for an absence of genuine communication discipline.
 

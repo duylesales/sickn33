@@ -1,8 +1,8 @@
 ---
 title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Retail Shopping App"
-keywords: "mobile app development, mobile application development, build a software, custom software development"
+keywords: "retail shopping app development, ecommerce mobile app, omnichannel retail app, European Accessibility Act ecommerce, mobile app development"
 buyer_stage: "Awareness"
-target_persona: "D"
+target_persona: "Non-Technical Founder"
 ---
 
 # What a Non-Technical Founder Should Know About Mobile App Development Before Building a Retail Shopping App
@@ -10,109 +10,206 @@ target_persona: "D"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Building a Retail Shopping App MVP as a Non-Technical Founder",
-  "description": "A step-by-step guide for a non-technical founder scoping a retail shopping app MVP, covering why post-launch conversion data and live pricing configuration matter more than the initial catalog UI itself.",
-  "step": [
-    { "@type": "HowToStep", "name": "Understand why conversion-funnel data, not launch catalog UI, determines a shopping app's fate", "text": "Recognize that a shopping app's long-term success depends on post-launch, data-driven conversion iteration, not the initial catalog build alone." },
-    { "@type": "HowToStep", "name": "Decide on your conversion-funnel and cart-abandonment tracking architecture from the start", "text": "Choose a data model capturing granular checkout and cart-abandonment events, not just aggregate sales metrics." },
-    { "@type": "HowToStep", "name": "Plan for remote configuration of pricing and promotions", "text": "Build the ability to adjust prices, discounts, and promotional campaigns without requiring an app store update cycle." },
-    { "@type": "HowToStep", "name": "Scope checkout-flow A/B testing infrastructure as a core capability, not an afterthought", "text": "Design the ability to test variations of the checkout flow directly against real customers." }
+  "@type": "Article",
+  "headline": "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Retail Shopping App",
+  "description": "A founder's guide to building a retail shopping app: whether an app is needed at all, product and inventory data, store and online integration, checkout and payments, EU consumer and pricing rules, accessibility, personalisation and consent, loyalty and what to build first.",
+  "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "inLanguage": "en",
+  "about": [{"@type": "Thing", "name": "Retail shopping app"}, {"@type": "Thing", "name": "Mobile app development"}],
+  "citation": [
+    {"@type": "CreativeWork", "name": "Baymard Institute: cart abandonment rate statistics", "url": "https://baymard.com/lists/cart-abandonment-rate"},
+    {"@type": "CreativeWork", "name": "Consumer Rights Directive 2011/83/EU", "url": "https://eur-lex.europa.eu/eli/dir/2011/83/oj"},
+    {"@type": "CreativeWork", "name": "European Accessibility Act, Directive (EU) 2019/882", "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"},
+    {"@type": "CreativeWork", "name": "Web Content Accessibility Guidelines 2.2", "url": "https://www.w3.org/TR/WCAG22/"},
+    {"@type": "CreativeWork", "name": "Payment Services Directive (EU) 2015/2366", "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"},
+    {"@type": "CreativeWork", "name": "EDPB Guidelines 05/2020 on consent", "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"}
   ]
 }
 </script>
 
-A first-time founder building a retail shopping app typically scopes the MVP around catalog and browse UI - product listings, search and filtering, category navigation - treating a polished browsing experience as the product to get right before shipping. For the overwhelming majority of successful shopping apps, the launch catalog UI is genuinely just the starting point: the actual determinant of whether an app succeeds commercially is how well the founder can observe real conversion-funnel behavior after launch and iterate quickly in response, a capability that depends entirely on data and configuration architecture decisions made before launch, not on the catalog UI itself.
+Retailers are often told they need an app. Sometimes they do. Often they need a faster mobile website, better product data, accurate stock information and a checkout that does not lose customers. A shopping app is a channel for customers who already buy from you regularly; it rarely brings in new customers on its own. Founders and retail managers who skip that distinction spend a large budget on an app that few people install and fewer open twice.
 
-## Step 1: Understand Why Conversion-Funnel Data, Not Launch Catalog UI, Determines a Shopping App's Fate
+This guide is for non-technical founders planning a retail shopping app, whether for a new direct-to-consumer brand, an established retailer with stores or a platform serving several retailers. It explains the decisions that determine whether the app is worth building and whether it works: the role of the app next to the website, product and stock data, store integration, checkout and payments, EU consumer and pricing rules, accessibility, personalisation and loyalty.
 
-Shopping apps with any meaningful post-launch commercial trajectory depend on ongoing conversion operations - checkout-flow adjustments, promotional tuning, and cart-abandonment recovery driven by observing how real customers actually behave, not how the founding team assumed they would behave during development. A founder who treats launch as the finish line, without building the data infrastructure needed to observe and respond to real post-launch shopping behavior, is optimizing for exactly the wrong milestone: a polished catalog UI matters, but a shopping app's actual commercial success is determined considerably more by how effectively the founder can identify and fix the specific reasons customers abandon a cart or drop off during checkout, information that's invisible without genuine, granular behavioral data captured from day one.
+## Key Takeaways
 
-## Step 2: Decide on Your Conversion-Funnel and Cart-Abandonment Tracking Architecture From the Start
+- **Start with the question "why an app?"** Repeat purchases, loyalty, in-store use and notifications justify an app; acquisition usually does not.
+- **Product and stock data drive the experience.** Without accurate data, no app design will help.
+- **Online and store systems must be connected** for click-and-collect, returns in store and accurate availability.
+- **Checkout is where most revenue is lost.** Baymard's research puts the documented average cart abandonment rate at around 70 percent.
+- **EU consumer rules** shape returns, information and the display of price reductions.
+- **Accessibility requirements** apply to many e-commerce services under the European Accessibility Act.
 
-A common early-stage mistake tracks only aggregate metrics - total sales, overall conversion rate, average order value - without capturing the granular, specific checkout events (which step of checkout a customer abandoned, which payment method failed, how long a customer hesitated on a specific pricing screen before leaving) that actually explain why aggregate conversion numbers look the way they do. Aggregate metrics tell a founder that conversion is a problem; granular event data is what tells a founder specifically where and why customers are abandoning their cart, information that's directly actionable for iteration in a way aggregate numbers alone aren't. Building genuine, granular funnel tracking from the MVP stage, even if the initial analytics dashboard displaying this data is simple, preserves the ability to diagnose specific conversion problems as they emerge, rather than having only aggregate numbers that confirm a problem exists without explaining what it actually is.
+## Decide What the App Is For
 
-## Step 3: Plan for Remote Configuration of Pricing and Promotions
+An app competes for space on a customer's phone. People install apps from brands they use often. Good reasons to build one include:
 
-A shopping app whose prices, discount rules, and promotional campaigns are hardcoded into the app binary requires a full app store submission and review cycle for even a minor pricing adjustment, a process that typically takes days and directly limits how quickly a founder can respond to real conversion signals or run a time-sensitive promotion. Building remote configuration capability from the start - letting pricing, discount logic, and promotional campaign parameters be adjusted server-side without requiring a new app build - is a foundational architecture decision that directly determines how quickly a founder can actually act on the conversion insights Step 2's data infrastructure surfaces, and retrofitting genuine remote configuration onto an app architected around hardcoded pricing is a considerably larger undertaking than building this capability in from the start.
+- **Frequent purchases**, such as groceries, pharmacy, pet supplies or fashion for loyal customers.
+- **Loyalty programmes** where points, personal offers and digital receipts add value.
+- **In-store features**: scanning products for information, checking stock in a nearby store, self-checkout or digital loyalty cards.
+- **Notifications** about restocks, orders and personal offers, which are more effective in apps than email.
 
-## Step 4: Scope Checkout-Flow A/B Testing Infrastructure as a Core Capability, Not an Afterthought
+Weak reasons include "competitors have one" and "it will bring new customers". New customers usually arrive through search, marketplaces, social media and the website.
 
-Beyond simply observing customer behavior and making configuration adjustments based on aggregate judgment, genuinely effective conversion operations depends on the ability to test specific hypotheses directly against real customer segments - does a specific checkout-flow simplification actually improve completion rate, does a specific promotional framing actually reduce cart abandonment - through structured A/B testing rather than intuition-based, sequential trial and error. Building even basic A/B testing infrastructure (the ability to serve different checkout-flow variants to different customer segments and measure the resulting conversion difference) from a reasonably early stage lets a founder make conversion decisions based on genuine evidence specific to its own actual customer base, rather than intuition or generic e-commerce benchmarks that may not accurately reflect how this specific app's specific customers actually respond.
+A practical approach is to build a strong mobile web shop first and an app that shares the same back end, product data, accounts and checkout. Ask your development partner to design the platform this way, so that the app adds features rather than duplicating systems.
 
-## Why This Foundation Is Easy to Underweight at MVP Stage
+## Get Product Data Right
 
-A specific reason conversion-funnel data, remote pricing configuration, and A/B testing infrastructure are easy to deprioritize early: none of these capabilities are visible in a launch demo, since a demo naturally showcases the app's catalog browsing and design rather than its post-launch conversion infrastructure, which by definition has nothing to show before real customers and real post-launch checkout data exist. This is precisely the trap - the infrastructure that actually determines a shopping app's long-term commercial success is invisible at exactly the stage when a founder is making the architecture decisions that determine whether that infrastructure will exist when it's actually needed, immediately after launch when early conversion data starts arriving and the founder needs to be able to act on it quickly.
+Shopping apps show products. If product data is incomplete, inconsistent or slow to update, the app looks poor no matter how it is designed. Product data includes:
 
-## Why Investors Ask for This Data Specifically
+- **Titles, descriptions and attributes** such as size, colour, material, dimensions and compatibility.
+- **Images and videos** in sizes suitable for mobile.
+- **Variants**: one product in many sizes and colours, each with its own stock and sometimes price.
+- **Categories and filters** that match how customers search.
+- **Legal information** such as energy labels or safety warnings where required.
 
-A specific, practical reason this infrastructure deserves early investment beyond its direct product value: investors evaluating a retail shopping app for further funding typically ask specifically for granular conversion-funnel and cart-abandonment data broken down by checkout step and customer segment, not just headline sales numbers, since this granular data is what actually lets a sophisticated evaluator distinguish an app with a genuinely fixable conversion problem from one with a more fundamental product-market fit issue. A founder without this granular data available when these conversations happen is at a real, avoidable disadvantage, unable to make the kind of specific, evidence-based case for the app's potential that a founder with genuine conversion infrastructure and data can make confidently.
+Many retailers keep this data in several systems: an enterprise resource planning system, a product information management system, the web shop and spreadsheets. A shopping app is a good moment to decide which system is the source of truth for each type of data. Without that decision, the app shows different information from the website and the store.
 
-This is a specific, practical reason to treat the data infrastructure described in this article as valuable independent of its role in the founder's own internal iteration process - it's also frequently the specific evidence a founder needs to have ready when pursuing the additional funding many shopping apps require to reach their full commercial potential beyond what a small founding team's own initial resources can sustain alone.
+## Make Search Work on a Small Screen
 
-## Manifera's Approach: Building Retail Shopping Apps With Genuine Conversion Infrastructure
+On a phone, customers search more and browse less, because navigating deep category trees with a thumb is tedious. Search quality therefore has a direct effect on sales. A good app search tolerates spelling mistakes, understands synonyms and the words customers use rather than internal product names, suggests results while typing, handles searches by size, colour or brand and never returns an empty page without alternatives. Searches that return nothing are valuable data: they show missing products, missing synonyms and demand you do not serve yet. Ask your development partner whether search will use a dedicated search engine or the shop platform's built-in function, and how your team will tune results and synonyms without developer help.
 
-- **Amsterdam (Governance/Conversion-Informed Product Scoping):** Dutch project leads scope shopping app architecture around genuine post-launch conversion data, pricing configuration, and testing infrastructure from the initial design phase, rather than a catalog-UI-first framing.
-- **Vietnam (Execution/Granular Funnel Analytics and Remote Configuration Engineering):** The engineering pod builds granular conversion-funnel tracking, remote pricing configuration, and checkout A/B testing infrastructure designed to support genuine data-driven conversion operations from day one.
+## Connect Online and Store
 
-This is Dutch Management × Vietnamese Mastery applied to retail shopping app development itself: governance that scopes the app around its genuine long-term success determinant rather than its most visible launch catalog UI, paired with execution capable of building robust conversion infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for retail shopping app founders.
+For retailers with physical stores, the app becomes valuable when it connects the two:
 
-## Case Study: An Aarhus Founder's Conversion Infrastructure Rebuild
+- **Real-time stock by store**, so customers know whether a product is available nearby.
+- **Click-and-collect**, with clear pickup times and notifications.
+- **Returns in store** for online purchases, which requires the store system to recognise online orders.
+- **Digital receipts and loyalty** applied to store purchases.
+- **Endless aisle**: ordering in store for home delivery when a size is not available.
 
-A non-technical founder at Aarhus-based startup Indkøbsappen had built an initial retail shopping app MVP with a freelance developer, tracking only aggregate sales metrics with hardcoded prices and promotions requiring a full app store update for any adjustment. Post-launch, the founder could see cart-abandonment rates running high but had no granular data explaining why, and testing even a suspected pricing-display fix required a multi-day app store review cycle each time.
+These features depend on integration with the point-of-sale system, stock management and order management. Stock accuracy is the most common weakness: showing a product as available in a store where it cannot be found damages trust quickly. Buffer stock rules, regular synchronisation and clear wording such as "limited stock" help.
 
-Manifera's Amsterdam team, engaged for the rebuild, implemented granular funnel tracking capturing specific checkout drop-off points and cart-abandonment patterns, built remote configuration for pricing and promotional campaigns, and added basic A/B testing infrastructure letting the founder test specific checkout-flow hypotheses directly against real customer segments.
+## Treat Checkout as the Most Important Screen
 
-> *"We knew cart abandonment was bad but had no way to know at which exact step people were actually leaving, and even our best guesses took days to test since everything was baked into the app itself. Once we could see specifically where customers dropped off and adjust pricing and checkout live without an app store cycle, we finally started fixing the real problem instead of guessing at it."*
-> - **Founder, Indkøbsappen**
+The Baymard Institute, which researches e-commerce usability, reports a documented average cart abandonment rate of around 70 percent across the studies it has collected. Some abandonment is normal browsing behaviour, but a large part comes from checkout problems that can be fixed: unexpected costs, forced account creation, long forms, missing payment methods and doubts about returns.
 
-Indkøbsappen identified and corrected a specific payment-step friction point causing the observed cart-abandonment spike within weeks of the rebuild, measurably improving conversion, and the founder now treats conversion infrastructure as a core, ongoing product investment rather than a one-time launch consideration.
+Design checkout carefully:
 
-## Catalog-UI-First MVP vs. Conversion-Ready Architecture
+- **Show total costs early**, including shipping, before the customer reaches payment.
+- **Allow guest checkout**, with an easy option to create an account afterwards.
+- **Use saved addresses and payment methods** for returning customers.
+- **Offer local payment methods**: in the Netherlands, iDEAL is widely used alongside cards, wallets and buy-now-pay-later options.
+- **Support strong customer authentication**, required for many online payments under the revised Payment Services Directive, with a payment provider that handles it smoothly in apps.
+- **State delivery times and the return policy** clearly before payment.
 
-| Factor | Catalog-UI-First MVP | Conversion-Ready Architecture |
-|---|---|---|
-| Post-launch data | Aggregate sales metrics only | Granular, diagnosable funnel data |
-| Pricing and promotion updates | Requires app store review cycle | Server-side, immediate remote configuration |
-| Hypothesis testing | Intuition-based, sequential guessing | Structured A/B testing against real segments |
-| Ability to respond to abandonment problems | Slow, limited diagnosis | Fast, evidence-based iteration |
+Every change to checkout should be measured, because small improvements here affect revenue more than most new features.
 
-## Scoping Your Own Retail Shopping App's Conversion Foundation Correctly
+## Follow EU Consumer and Pricing Rules
 
-Before building a retail shopping app MVP, invest in granular funnel tracking, remote pricing configuration, and basic checkout A/B testing infrastructure from the start - an app's long-term success depends considerably more on this post-launch iteration capability than on the launch catalog UI itself. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) about scoping a retail shopping app MVP with genuine conversion readiness.
+Selling online to consumers in the EU brings obligations that your app must support:
 
-## Frequently Asked Questions
+- **Pre-contractual information**: the Consumer Rights Directive requires clear information about the product, total price, delivery, the trader's identity and the right of withdrawal before the customer is bound.
+- **Right of withdrawal**: consumers generally have 14 days to withdraw from distance contracts without giving a reason, with defined exceptions. Your return flows, refund timing and communications must reflect this.
+- **Price reductions**: EU rules require that an announced price reduction refers to the lowest price applied in the period before the reduction, normally 30 days. Your pricing system must keep price history to display this correctly.
+- **Personalised pricing**: if prices are personalised based on automated decision-making, consumers must be informed.
+- **Reviews**: if you display customer reviews, you must inform customers whether and how you check that they come from real buyers.
 
-### (Scenario: non-technical founder scoping a shopping app) Why does conversion infrastructure matter more than catalog UI for a shopping app's success?
+These rules are often implemented on the website and forgotten in the app. Make sure both channels use the same back-end logic for prices, information and returns.
 
-An app's actual commercial success depends considerably more on effectively observing and responding to real post-launch checkout behavior than on catalog UI quality alone, making conversion infrastructure the more decisive investment.
+## Design Returns as Part of the Product
 
-### (Scenario: founder tracking only aggregate sales metrics) Why isn't tracking overall conversion rate enough to improve a shopping app?
+Returns are costly, but a difficult return process costs more in lost customers. In the app, customers should be able to start a return from their order history, choose the items and reason, see whether they can return by post or in a store, get a label or code and follow the refund status. Behind that flow, your systems must handle partial returns, exchanges for another size, refunds to the original payment method within the legal deadlines, deduction of loyalty points and restocking. Return reasons are one of the most useful data sources a retailer has: repeated "too small" for one product points to a sizing description problem, and repeated "not as pictured" to an image problem. Make sure reasons are captured in structured form, not free text, so they can be analysed by product and category.
 
-Aggregate metrics confirm a conversion problem exists but don't explain where or why customers are abandoning their cart, while granular event data provides the specific, actionable information needed to diagnose and fix the actual cause.
+## Build Accessibility In
 
-### (Scenario: founder with hardcoded pricing) Why does remote pricing configuration matter more than it initially appears?
+The European Accessibility Act applies accessibility requirements to a range of products and services, including e-commerce services, from 28 June 2025, with an exemption for microenterprises providing services. Accessible apps work with screen readers, use sufficient contrast, support larger text, label buttons and images, and allow navigation without precise gestures. The Web Content Accessibility Guidelines are the widely used reference for these requirements.
 
-Hardcoded pricing requires a full app store review cycle for any adjustment, directly limiting how quickly a founder can respond to real conversion signals or run a time-sensitive promotion, while remote configuration enables immediate, server-side adjustments.
+Accessibility is easier and cheaper when built into the design system from the start. It also improves usability for everyone: clear labels, readable text and simple flows help all customers.
 
-### (Scenario: founder relying on intuition for checkout design decisions) Should a shopping app founder rely on intuition or structured testing for checkout-flow decisions?
+## Personalise With Consent
 
-Structured A/B testing against real customer segments provides genuine evidence specific to an app's actual customer base, more reliable than intuition or generic e-commerce benchmarks that may not reflect how this specific app's customers actually respond.
+Shopping apps can personalise product recommendations, offers and notifications. Personalisation is valuable, but it depends on data about browsing and buying, and tracking tools in apps are subject to EU privacy and electronic communications rules. Where consent is needed, it must be freely given, specific, informed and unambiguous, as the European Data Protection Board's guidelines on consent explain.
 
-### (Scenario: founder wondering why this gap isn't caught earlier) Why is conversion infrastructure easy to underweight during MVP scoping?
+Good practice:
 
-None of this infrastructure is visible in a launch demo, since it has nothing to show before real customers and post-launch checkout data exist, making it easy to deprioritize at exactly the stage when the relevant architecture decisions are actually being made.
+- **Ask for consent where required**, with clear choices that are as easy to refuse as to accept.
+- **Limit third-party software** in the app to what you need, since each SDK may collect data.
+- **Respect platform rules**, such as Apple's App Tracking Transparency requirement for tracking across other companies' apps.
+- **Use first-party data** from purchases and loyalty for personalisation where you have a valid legal basis.
+
+## Make Loyalty Simple
+
+Loyalty is often the main reason customers keep a retail app. Keep the programme easy to understand: how points are earned, what they are worth, when they expire. Show the digital loyalty card prominently for use in stores. Personal offers should be relevant and not too frequent. Behind the scenes, loyalty requires accurate customer identification across channels, a ledger of points and rules for returns, which should deduct points earned on returned items.
+
+## Plan Notifications Carefully
+
+Push notifications can drive sales, but too many lead to uninstalls. Use them for order updates, restocks of items a customer is waiting for, personal offers within agreed limits and reminders the customer asked for. Let customers choose categories, and measure the effect of every campaign on opt-outs as well as sales.
+
+## Measure the Right Things
+
+From launch, track:
+
+- App share of total revenue and of repeat purchases.
+- Conversion from product view to purchase, and checkout drop-off by step.
+- Retention: active users after 30 and 90 days.
+- Stock accuracy complaints and click-and-collect failures.
+- Returns rate by category and reason.
+- Notification opt-out rates.
+
+## Plan for Change
+
+App updates are rarely blocked by stores for long; Apple typically reviews at least half of submissions within 24 hours and 90 percent within 48 hours. Keep promotions, banners, categories, delivery options and content managed from the back office so that merchandising changes do not require releases.
+
+## What to Build First
+
+A realistic first release for a retailer with stores:
+
+1. Product browsing with search, filters and accurate data.
+2. Stock by store and click-and-collect.
+3. Fast checkout with guest option, local payment methods and clear costs.
+4. Account, order history and returns that follow EU rules.
+5. Digital loyalty card and points.
+6. Consent management and accessible design.
+7. Back-office control of content, promotions and notifications.
+
+## Common Mistakes
+
+- Building an app to acquire new customers.
+- Launching with incomplete product data.
+- Showing stock that is not really available.
+- Long checkout with forced account creation.
+- Discounts displayed without correct reference prices.
+- Accessibility left until the end.
+
+## How Manifera Helps Retail Founders
+
+Manifera builds retail and e-commerce platforms: mobile apps and web shops on a shared back end, integrations with POS, ERP and product information systems, checkout and payment flows, loyalty programmes, consent management and accessible design systems. Our project leads in Amsterdam, at Herengracht 420, work with you on scope and European requirements, while our engineering teams in Ho Chi Minh City build and test the platform. Since 2014 we have delivered more than 160 projects for over 120 clients. Explore our [mobile app development services](https://www.manifera.com/services/mobile-app-development/) or [talk to our team](https://www.manifera.com/contact-us/).
+
+## Frequently Asked Questions (FAQ)
+
+### (Scenario: retailer wondering if an app is worth it) Do we need an app or a better mobile website?
+
+If customers buy often and loyalty or in-store features matter, an app can pay off. For acquisition and occasional buyers, a fast mobile website usually matters more. Build both on a shared back end.
+
+### (Scenario: founder improving conversion) Why do so many customers abandon checkout?
+
+Baymard's research documents an average cart abandonment rate around 70 percent. Common fixable causes include unexpected costs, forced account creation, long forms and missing payment methods.
+
+### (Scenario: retailer running a sale) What rules apply to showing discounts?
+
+EU rules require announced reductions to refer to the lowest price applied in the period before the reduction, normally 30 days. Keep price history in your system to display it correctly.
+
+### (Scenario: founder checking accessibility duties) Does the European Accessibility Act apply to our app?
+
+It applies to many e-commerce services from 28 June 2025, with an exemption for microenterprises providing services. Build accessibility into the design from the start, using WCAG as a reference.
+
+### (Scenario: retailer with stores) What makes a retail app useful in the store?
+
+Stock by store, click-and-collect, a digital loyalty card, digital receipts and returns of online orders in store, all depending on integration with store systems.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder scoping a shopping app) Why does conversion infrastructure matter more than catalog UI for a shopping app's success?", "acceptedAnswer": { "@type": "Answer", "text": "Success depends considerably more on responding to real post-launch checkout behavior than on catalog UI quality alone." } },
-    { "@type": "Question", "name": "(Scenario: founder tracking only aggregate sales metrics) Why isn't tracking overall conversion rate enough to improve a shopping app?", "acceptedAnswer": { "@type": "Answer", "text": "Aggregate metrics confirm a problem exists but don't explain where or why, unlike granular event data that enables diagnosis." } },
-    { "@type": "Question", "name": "(Scenario: founder with hardcoded pricing) Why does remote pricing configuration matter more than it initially appears?", "acceptedAnswer": { "@type": "Answer", "text": "Hardcoded pricing requires a full app store cycle for adjustment, while remote configuration enables immediate response." } },
-    { "@type": "Question", "name": "(Scenario: founder relying on intuition for checkout design decisions) Should a shopping app founder rely on intuition or structured testing for checkout-flow decisions?", "acceptedAnswer": { "@type": "Answer", "text": "Structured A/B testing against real customer segments is more reliable than intuition or generic e-commerce benchmarks." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why this gap isn't caught earlier) Why is conversion infrastructure easy to underweight during MVP scoping?", "acceptedAnswer": { "@type": "Answer", "text": "It has nothing to show in a launch demo before real customers exist, making it easy to deprioritize during initial scoping." } }
+    {"@type": "Question", "name": "(Scenario: retailer wondering if an app is worth it) Do we need an app or a better mobile website?", "acceptedAnswer": {"@type": "Answer", "text": "An app pays off for frequent buyers and loyalty or in-store features; a fast mobile website matters more for acquisition."}},
+    {"@type": "Question", "name": "(Scenario: founder improving conversion) Why do so many customers abandon checkout?", "acceptedAnswer": {"@type": "Answer", "text": "Baymard documents about 70 percent average abandonment; fixable causes include unexpected costs and forced accounts."}},
+    {"@type": "Question", "name": "(Scenario: retailer running a sale) What rules apply to showing discounts?", "acceptedAnswer": {"@type": "Answer", "text": "Reductions must refer to the lowest prior price, normally over 30 days."}},
+    {"@type": "Question", "name": "(Scenario: founder checking accessibility duties) Does the European Accessibility Act apply to our app?", "acceptedAnswer": {"@type": "Answer", "text": "It applies to many e-commerce services from 28 June 2025, with an exemption for microenterprises providing services."}},
+    {"@type": "Question", "name": "(Scenario: retailer with stores) What makes a retail app useful in the store?", "acceptedAnswer": {"@type": "Answer", "text": "Store stock, click-and-collect, digital loyalty, receipts and in-store returns, based on store system integration."}}
   ]
 }
 </script>

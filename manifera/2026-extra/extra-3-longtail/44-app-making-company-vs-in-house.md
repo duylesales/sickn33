@@ -53,14 +53,13 @@ This reframes Sölvi's decision below not as "outsource versus build in-house" a
 
 This is Dutch Management × Vietnamese Mastery applied to the build decision itself: honest strategic guidance paired with delivery flexibility for whichever path actually fits. Where the honest recommendation is to wait, or to pursue a technical co-founder search instead of engaging Manifera at all, that guidance is given directly - the discovery conversation is structured to serve the founder's actual decision, not to close a deal regardless of fit. Explore how Manifera works with [founders](https://www.manifera.com/services/custom-software-development/) at this decision point.
 
-## Case Study: A Reykjavík Founder's Deliberate Choice
+## Illustrative Scenario: A Reykjavík Founder's Deliberate Choice
 
-Sölvi Kárason, a non-technical founder in Reykjavík, initially assumed he needed to find a technical co-founder before building anything, delaying his product by several months while an in-house search stalled without meaningful progress.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A non-technical founder in Reykjavík initially assumed he needed to find a technical co-founder before building anything, delaying his product by several months while an in-house search stalled without meaningful progress.
 
 A discovery conversation with Manifera's Amsterdam team worked through this exact framework: engineering wasn't his core competitive edge (deep logistics domain expertise was), and speed to validation mattered more than long-term in-house ownership at this stage. He engaged Manifera for the initial build with an option to transition to a dedicated team relationship post-validation, which he exercised eight months later once the product found early traction.
-
-> *"I'd assumed the only real path was finding a technical co-founder. Nobody had walked me through why that assumption might not fit my specific situation."*
-> - **Founder, logistics-tech startup**
 
 He has since transitioned to a small internal engineering team of his own, with the original Manifera-built codebase's documentation and architecture decision records making that handoff meaningfully smoother than starting from an undocumented, unfamiliar system would have been. He now describes the original engagement, in retrospect, as having paid a modest premium specifically for the option to make this exact transition on his own timeline rather than being forced into a permanent decision before he had the traction to justify one.
 

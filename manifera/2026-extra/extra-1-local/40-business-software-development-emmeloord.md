@@ -43,16 +43,15 @@ Every schema, API, and data flow discovered or built during this process gets do
 
 A partner structure, not a vendor relationship - Dutch governance owns the compliance risk, Vietnamese engineering owns the execution speed. Learn more about how we scope this work on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Stockholm Manufacturer That Beat Its ISO Audit Deadline
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 An industrial component manufacturer in Stockholm, Sweden, relied on an internal quality-tracking tool built over a decade earlier that could not generate the batch-level traceability reports required for an upcoming ISO recertification audit. The original developer had left the company, the schema was undocumented, and an in-house estimate for a full replacement ran to eight months - three months past the audit date.
 
 Manifera reverse-engineered the existing database schema within the first two weeks, identified that the required traceability data largely existed but wasn't structured for reporting, and built a targeted API and reporting layer on top of the existing data store using the strangler fig pattern. The compliant traceability reports were generating correctly six weeks before the audit date, and the manufacturer passed recertification without a single traceability-related finding.
-
-> *"We were prepared to explain to our board why we might lose certification. Instead we walked into the audit with reports the auditor said were cleaner than most companies twice our size produce."*
-> - **CFO, Industrial Component Manufacturer, Sweden**
 
 ## Frozen Legacy Tool vs. Manifera Compliance-Ready Rebuild
 

@@ -48,16 +48,15 @@ The second architectural decision that matters is where computation happens. Pus
 
 This is a bridge between European business standards and APAC development velocity, built specifically for the reality that a factory floor doesn't stop generating data outside business hours. Details on how a full team is structured are on the [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Bavarian Agri-Tech Firm That Lost a Harvest Season to a Single Dashboard Bug
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A precision-farming equipment manufacturer based in Bavaria, Germany had built sensor-monitoring software for its soil and irrigation equipment around a single contracted developer, engaged part-time for two years. When a firmware update to the company's field sensors silently broke the data-parsing logic in the dashboard, nobody caught it for six weeks during peak growing season - the contractor was juggling two other clients and had no structured QA process to catch the regression.
 
 Manifera assembled a five-person software engineering team - backend, frontend, QA, DevOps, and an IoT/data specialist - within four weeks of contract signature. The team rebuilt the ingestion pipeline with automated regression tests specifically covering firmware-version compatibility, and instituted a structured on-call rotation so no single person's availability determined incident response time. The following growing season, the same class of firmware update was caught by automated tests before it ever reached a customer-facing dashboard.
-
-> *"We lost an entire harvest season of trustworthy data to a bug nobody was watching for. Now we have a team, not a person, and a team doesn't have blind spots the way one very busy contractor does."*
-> - **VP of Engineering, Precision Farming Equipment Manufacturer, Germany**
 
 ## Contractor Patchwork vs. Manifera Software Engineering Team
 

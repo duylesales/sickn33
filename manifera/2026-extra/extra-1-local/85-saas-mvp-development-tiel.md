@@ -43,16 +43,15 @@ The third is explicit, documented tracking of every deliberate shortcut taken to
 
 This is Dutch Management × Vietnamese Mastery - MVP speed that doesn't quietly mortgage the product's second version. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Portuguese Foodtech Startup's Post-Launch Slowdown
 
-FreshRota Lda, a foodtech startup based in Porto, Portugal, had built its MVP in five weeks with zero technical-debt discipline, hitting its fundraising deadline successfully. Within four months of launch, every new feature was taking two to three times longer than the team's original estimates, because the initial data model couldn't support the product's actual evolving requirements without extensive rework on nearly every change.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A foodtech startup based in Porto, Portugal had built its MVP in five weeks with zero technical-debt discipline, hitting its fundraising deadline successfully. Within four months of launch, every new feature was taking two to three times longer than the team's original estimates, because the initial data model couldn't support the product's actual evolving requirements without extensive rework on nearly every change.
 
 Manifera rebuilt the core data model over three weeks while keeping the product live, then re-established minimal core-path test coverage and a visible shortcut log for future MVP-style work. Feature velocity on the following quarter's roadmap returned close to the original post-launch estimates.
-
-> *"We hit the fundraising deadline and then spent four months finding out what that speed had actually cost us. The rebuild took three weeks. The original 'fast' MVP had cost us far more than three weeks by the time we fixed it."*
-> - **CMO, FreshRota Lda, Portugal**
 
 ## Speed-Only MVP vs. Manifera's Debt-Disciplined MVP
 

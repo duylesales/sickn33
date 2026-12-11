@@ -43,16 +43,15 @@ The mandate for any offshore software development team engagement is a pre-signi
 
 This is Dutch Management × Vietnamese Mastery - European contract discipline wrapped around offshore execution economics, so the savings you underwrite are the savings you actually keep. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how contracts are structured to eliminate this exposure.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Manufacturer's Unhedged Contract
 
-Fabrienne Systèmes, a Lyon-based industrial software provider, had signed a two-year offshore engagement priced in the vendor's local currency with no exchange mechanism, no defined transition clause, and payment milestones tied to subjective "sprint completion" language that led to repeated disputes over whether deliverables qualified for payment release. A 9% adverse currency movement in the first year combined with three disputed milestone payments had already erased most of the projected savings.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based industrial software provider had signed a two-year offshore engagement priced in the vendor's local currency with no exchange mechanism, no defined transition clause, and payment milestones tied to subjective "sprint completion" language that led to repeated disputes over whether deliverables qualified for payment release. A 9% adverse currency movement in the first year combined with three disputed milestone payments had already erased most of the projected savings.
 
 Manifera was engaged to restructure the arrangement, with the Amsterdam team renegotiating the contract into euro-denominated pricing with quarterly review, objective and testable milestone definitions tied to automated test coverage, and a defined ninety-day transition-out clause. The Vietnam pod continued delivery uninterrupted under the new terms, and Fabrienne's finance team regained the ability to forecast engineering cost with confidence for the first time in the engagement.
-
-> *"We'd been managing a currency position without knowing it. Once the contract was priced in euros with real milestones, our forecasting problem simply disappeared."*
-> - **CFO, Fabrienne Systèmes**
 
 ## Unstructured Offshore Contract vs. Manifera Pod
 

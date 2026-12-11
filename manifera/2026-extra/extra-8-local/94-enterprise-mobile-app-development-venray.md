@@ -70,16 +70,15 @@ Venray sits at the center of a Noord-Limburg economy genuinely built around agri
 
 Amsterdam-based Manifera architects own the identity architecture decisions - which OIDC flows to implement, how conditional access policies map onto the mobile app, and how offline token handling is designed - working directly with your CTO and your existing identity team before development starts. The Ho Chi Minh City Autonomous Pod builds the authentication flows, MDM integration, and application features against that architecture, tested against your real identity provider tenant rather than a simplified mock. Review the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Agri-Logistics Firm's SSO Gap That Nearly Became an Incident
 
-Agrologistik A/S, a cold-chain logistics company based near Aarhus, Denmark, had deployed a driver-facing delivery app built by a regional vendor that implemented what the CTO had been told was "full SSO support." When a contract driver's employment ended abruptly, IT deactivated the account in Entra ID as usual, only to discover weeks later that the mobile app had cached a long-lived local token that never re-checked with the identity provider, leaving active access on the former driver's personal device well past the offboarding date.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A cold-chain logistics company based near Aarhus, Denmark had deployed a driver-facing delivery app built by a regional vendor that implemented what the CTO had been told was "full SSO support." When a contract driver's employment ended abruptly, IT deactivated the account in Entra ID as usual, only to discover weeks later that the mobile app had cached a long-lived local token that never re-checked with the identity provider, leaving active access on the former driver's personal device well past the offboarding date.
 
 Manifera rebuilt the app's authentication layer around proper OIDC federation with short-lived access tokens and a defined refresh cycle, alongside conditional access policies requiring MDM enrollment for any device accessing delivery and cold-chain data. The company's next security audit specifically tested offboarding speed and confirmed mobile access was revoked within the same window as every other corporate system, closing a gap that had gone unnoticed for over a year under the previous vendor's implementation.
-
-> *"We thought we had SSO. What we actually had was a login screen that borrowed our logo and ignored everything happening in our identity provider afterward."*
-> - **CTO, Cold-Chain Logistics Company, Denmark**
 
 ## Checkbox SSO Vendor vs. Manifera Enterprise Identity Pod
 

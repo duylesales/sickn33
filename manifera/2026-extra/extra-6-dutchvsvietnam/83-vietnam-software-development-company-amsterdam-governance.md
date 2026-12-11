@@ -45,16 +45,15 @@ None of these three risk categories show up on an initial proposal comparison. T
 
 This is Dutch Management × Vietnamese Mastery - a structure priced to make offshore savings durable rather than a one-time discount. CFOs modeling risk-adjusted cost can review Manifera's structure on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin Health-Analytics Firm's Due Diligence Scare
 
-Cormac Health Analytics, a Dublin-based clinical data platform, had engaged a pure Vietnam-based offshore development company for eighteen months at an attractively low day rate with no European governance layer. During a Series B due diligence process, the acquiring investor's legal team flagged that the master services agreement assigned IP only at the vendor-entity level under Vietnamese law, with no individual engineer NDAs on file - a gap that put the entire platform's IP chain of custody in question at the worst possible moment in the company's fundraising timeline.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Dublin-based clinical data platform had engaged a pure Vietnam-based offshore development company for eighteen months at an attractively low day rate with no European governance layer. During a Series B due diligence process, the acquiring investor's legal team flagged that the master services agreement assigned IP only at the vendor-entity level under Vietnamese law, with no individual engineer NDAs on file - a gap that put the entire platform's IP chain of custody in question at the worst possible moment in the company's fundraising timeline.
 
 Manifera was brought in to restructure the engagement mid-round: an Amsterdam entity assumed the contract, individual engineer NDAs were executed retroactively and going forward, and a full IP assignment audit was completed against Dutch and EU-recognized standards within three weeks - fast enough to satisfy the investor's legal team before the round closed. The CFO estimated the fix cost a fraction of what a failed or delayed round would have cost the company.
-
-> *"We'd saved money on the day rate for eighteen months and nearly lost the round over a clause nobody had checked. The governance layer is the part of the cost we should have paid for from day one."*
-> - **CFO, Cormac Health Analytics**
 
 ## Ungoverned Offshore Vendor vs. Manifera Governed Structure
 

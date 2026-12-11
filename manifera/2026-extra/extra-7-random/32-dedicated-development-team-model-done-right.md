@@ -45,16 +45,15 @@ A CTO who treats a dedicated development team the way these three requirements d
 
 This is Dutch Management × Vietnamese Mastery: European guidance on realizing the dedicated model's actual value, paired with execution capacity that builds genuine, compounding product knowledge. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how treating the model as a genuine extension of your team unlocks the advantage you're paying for.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Sofia Retailer's Underused Dedicated Team
 
-Дигитални Решения София АД, a Sofia-based retail-technology company, had engaged a dedicated development team but managed it purely through a ticket queue, with no roadmap visibility or two-way technical discussion, effectively running a project-based engagement at dedicated-team rates for over a year.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Sofia-based retail-technology company had engaged a dedicated development team but managed it purely through a ticket queue, with no roadmap visibility or two-way technical discussion, effectively running a project-based engagement at dedicated-team rates for over a year.
 
 Manifera restructured the engagement to include the dedicated team in weekly planning sessions and roadmap discussions, treating the team's technical input as a genuine part of decision-making. Within six months, the team began proactively flagging technical risks and suggesting improvements the previous ticket-only arrangement had never surfaced.
-
-> *"We were paying for a dedicated team and running it like a task queue. Once we actually brought them into the planning conversations, we started getting the thing we were paying for in the first place - people who understood our product well enough to tell us things we hadn't thought to ask."*
-> - **CTO, Дигитални Решения София АД, Bulgaria**
 
 ## Ticket-Queue Management vs. Manifera's Genuine Team Extension
 

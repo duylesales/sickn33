@@ -24,7 +24,7 @@ Nearly four in ten Dutch mid-market software contracts run more than 20% over th
 
 **The Pain:** A CFO at a manufacturing or agri-processing company near Dokkum, in Noardeast-Fryslân, is looking for a software outsourcing company to build or extend a production-planning or logistics system, but every local quote she's collected so far comes with a day rate up front and a shrug about what happens once the project meets reality.
 
-**The Agitation:** In a region where the nearest serious talent pool sits forty minutes away in Leeuwarden, "local" software outsourcing options are thin, and the ones that exist often can't absorb a sudden scope change without a change order, a delay, and a renegotiated invoice. A finance team that can't predict its software spend two months out can't credibly present a capex forecast to ownership, and a mid-sized Frisian manufacturer we assessed had already absorbed €140,000 in unplanned "additional development" charges on a single warehouse-management build before the CFO called in an outside review.
+**The Agitation:** In a region where the nearest serious talent pool sits forty minutes away in Leeuwarden, "local" software outsourcing options are thin, and the ones that exist often can't absorb a sudden scope change without a change order, a delay, and a renegotiated invoice. A finance team that can't predict its software spend two months out can't credibly present a capex forecast to ownership, and on a hourly-billed warehouse-management build it is entirely possible for six figures of unplanned "additional development" charges to accumulate before anyone in finance sees them coming.
 
 ## The Architectural Mandate
 
@@ -68,16 +68,15 @@ It also means recruitment isn't a realistic fallback. Hiring a senior in-house d
 
 This is European project governance paired with Southeast Asian engineering talent, applied directly to a Frisian manufacturer's budget cycle. Review the delivery model on Manifera's [custom software development page](https://www.manifera.com/services/custom-software-development/) or the [offshore development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Cork Manufacturer That Stopped Guessing at Its Own IT Budget
 
-Kilcolman Precision Systems, a precision-components manufacturer outside Cork, Ireland, had spent eleven months on a time-and-materials engagement with a local software outsourcing company to rebuild its production-scheduling system. Every invoice arrived a different size, the finance director had stopped presenting IT spend to the board because she could no longer defend the trend line, and the system itself was still six weeks from a usable release with no firm end date.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A precision-components manufacturer outside Cork, Ireland had spent eleven months on a time-and-materials engagement with a local software outsourcing company to rebuild its production-scheduling system. Every invoice arrived a different size, the finance director had stopped presenting IT spend to the board because she could no longer defend the trend line, and the system itself was still six weeks from a usable release with no firm end date.
 
 Manifera took over the remaining scope under a fixed-capacity pod: four engineers, a fixed monthly rate, and a two-week sprint cadence with a written burndown the finance director could hand straight to the board. The remaining build was completed in ten weeks, at a total cost within 5% of the quoted figure - the first accurate forecast the finance team had received on the project since it began. Just as importantly, the handover included documented architecture decisions the original vendor had never written down, so the finance director's own IT lead could maintain the system going forward without depending on a rotating cast of external contractors.
-
-> *"I stopped dreading the monthly invoice because I finally knew what it would say before it arrived. That's not a small thing when you're the one explaining the number upstairs."*
-> - **Finance Director, Precision Components Manufacturer, Ireland**
 
 ## Freelance/Local Outsourcing vs. Manifera Fixed-Capacity Pod
 
@@ -93,7 +92,7 @@ Manifera took over the remaining scope under a fixed-capacity pod: four engineer
 
 A five-person fixed-capacity pod delivering a production-planning or logistics build typically runs €42,000 a month with Manifera's model, against €76,000 a month for an equivalent five-person team assembled from Dutch or regional Frisian freelancers and small agencies at prevailing day rates of roughly €750-€850. That's a 45% reduction in monthly burn - €34,000 a month, or just over €400,000 annualized on a sustained engagement - without touching sprint cadence or quality gates.
 
-The bigger number is the one that never shows up on an invoice: the €140,000 in unplanned overage a Frisian manufacturer described earlier in this article absorbed on a single build, money that existed only because the delivery model had no structural mechanism to prevent it. Fixed-capacity pricing doesn't negotiate that risk away - it removes the mechanism that produces it in the first place.
+The bigger number is the one that never shows up on an invoice: the six-figure unplanned overage described earlier in this article, money that exists only because the delivery model had no structural mechanism to prevent it. Fixed-capacity pricing doesn't negotiate that risk away - it removes the mechanism that produces it in the first place.
 
 Run the comparison over a full year rather than a single quarter, and the gap widens further. A twelve-month engagement at €76,000 a month totals roughly €912,000 through a local or freelance-assembled team; the same scope at €42,000 a month totals €504,000 - a difference of just over €400,000 that can fund a second initiative entirely, or simply return to the balance sheet as margin protected rather than spent. For a Noardeast-Fryslân manufacturer operating on the thin margins typical of agri-food processing, that's not a rounding difference in an IT line item - it's often a meaningful percentage of annual operating cash flow. If your last software project cost more than what finance approved, that's the number worth running before your next one starts. [Request a fixed-capacity cost breakdown for your project](https://www.manifera.com/contact-us/) and see exactly what your monthly number would look like.
 

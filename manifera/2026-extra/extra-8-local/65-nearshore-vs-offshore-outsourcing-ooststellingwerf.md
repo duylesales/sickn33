@@ -72,16 +72,15 @@ Manifera prices its offshore model with governance made explicit rather than fol
 
 This structure exists specifically so a CFO's total-cost-of-ownership model has real numbers to plug in for governance overhead, rather than treating it as a hidden cost that surfaces later. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Agricultural Cooperative's Outsourcing Reset
 
-Terravigne SA, an agricultural cooperative technology provider based in Dijon, France, had signed an offshore contract purely on hourly-rate comparison two years prior, only to find that an unverified junior-heavy team produced a farm-management platform requiring a near-total rework within eighteen months, at a cost that erased every euro the original rate difference had promised to save.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An agricultural cooperative technology provider based in Dijon, France had signed an offshore contract purely on hourly-rate comparison two years prior, only to find that an unverified junior-heavy team produced a farm-management platform requiring a near-total rework within eighteen months, at a cost that erased every euro the original rate difference had promised to save.
 
 Manifera's Amsterdam team built a total-cost-of-ownership model with Terravigne's CFO before any development began, itemizing seniority mix, governance overhead, and a structured daily overlap window with the Ho Chi Minh City pod. A pilot engagement tracked actual cost-per-shipped-feature against the model's projection for two months before scaling, confirming the projected total cost held within 8% of the original estimate - a level of predictability the previous vendor had never come close to.
-
-> *"The previous vendor's rate looked 20% cheaper on paper and cost us a rewrite eighteen months later. Having a real total-cost model before we signed anything is the only reason this engagement's numbers actually matched what we were told upfront."*
-> - **CFO, Terravigne SA, France**
 
 ## Rate-Only Comparison vs. Manifera Total-Cost Model
 

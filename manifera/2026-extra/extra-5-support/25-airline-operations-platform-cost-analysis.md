@@ -62,16 +62,15 @@ An airline weighing whether to budget for this kind of pre-launch simulated disr
 
 This is Dutch Management × Vietnamese Mastery applied to airline operations platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and multi-regulator requirements before a project begins, paired with execution capable of building genuinely production-ready operations infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for airline operations platforms.
 
-## Case Study: A Thessaloniki Carrier's Corrected Platform Budget
+## Illustrative Scenario: A Thessaloniki Carrier's Corrected Platform Budget
 
-Αερομεταφορές Θεσσαλονίκης, a Thessaloniki-based regional airline, had received an initial operations platform quote from a previous vendor validated against internal team testing with a small, calm test schedule, without a corresponding cost model for the carrier's actual fleet scale or its cross-leasing arrangements bringing several aircraft under a second regulatory authority.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Thessaloniki-based regional airline had received an initial operations platform quote from a previous vendor validated against internal team testing with a small, calm test schedule, without a corresponding cost model for the carrier's actual fleet scale or its cross-leasing arrangements bringing several aircraft under a second regulatory authority.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling compliance-engine behavior under realistic disruption frequency, MRO directive tracking across both applicable regulators, and real-time data integration resilience, revealing that compliance engineering and multi-regulator MRO tracking alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a quiet week of scheduling looked completely fine. It wasn't until we modeled what actually happens on a genuinely disrupted day, across both regulators our fleet actually answers to, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a platform rollout date."*
-> - **CTO, Αερομεταφορές Θεσσαλονίκης**
-
-Αερομεταφορές Θεσσαλονίκης proceeded with a realistically scoped platform build meeting its actual fleet scale and multi-regulator compliance requirements, avoiding a launch-period compliance and reliability crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual fleet scale and multi-regulator compliance requirements, avoiding a launch-period compliance and reliability crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

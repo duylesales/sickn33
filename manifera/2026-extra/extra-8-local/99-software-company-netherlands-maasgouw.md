@@ -70,16 +70,15 @@ Maasgouw's identity is inseparable from the Maas river running through it, and t
 
 Amsterdam-based Manifera principals negotiate the contractual standard directly with your CFO - IP ownership, escrow terms, SLA penalties, and data portability - before any development work begins, applying the same rigor a CFO would expect from due diligence on any other critical supplier relationship. The Ho Chi Minh City Autonomous Pod then delivers against that agreed standard, sprint by sprint, with SLA performance reported on the schedule negotiated at signature. Review the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Freight Operator's Vendor That Nearly Disappeared Mid-Project
 
-Maritim Fragt A/S, an inland and coastal freight operator based near Aalborg, Denmark, had contracted a small boutique software vendor to build a cargo-tracking platform, without conducting financial due diligence on the vendor itself or securing a source-code escrow arrangement. Ten months into the engagement, the vendor unexpectedly entered financial difficulty and reduced its team by half within weeks, leaving the CFO facing the real possibility of losing access to a partially built, business-critical platform with no contractual fallback.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An inland and coastal freight operator based near Aalborg, Denmark had contracted a small boutique software vendor to build a cargo-tracking platform, without conducting financial due diligence on the vendor itself or securing a source-code escrow arrangement. Ten months into the engagement, the vendor unexpectedly entered financial difficulty and reduced its team by half within weeks, leaving the CFO facing the real possibility of losing access to a partially built, business-critical platform with no contractual fallback.
 
 Manifera was engaged to recover the codebase, complete the platform under a properly structured contract with source-code escrow and explicit IP ownership terms, and negotiate a penalty-backed SLA before go-live. The platform launched four months later than the original timeline but with contractual protections the original engagement had entirely lacked, and the CFO now requires escrow and financial due diligence as a standing requirement for every subsequent vendor relationship.
-
-> *"We'd checked their portfolio and their price. We never checked whether the company itself would still exist in a year, and it very nearly didn't."*
-> - **CFO, Inland and Coastal Freight Operator, Denmark**
 
 ## Feature-and-Price Shortlist vs. Manifera Due-Diligence Standard
 

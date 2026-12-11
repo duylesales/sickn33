@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to dental claims platform development itself: governance that scopes claims architecture around genuine payer diversity and traceability requirements from the start, paired with execution capable of building sophisticated, revenue-cycle-grade claims infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for multi-location dental service organizations.
 
-## Case Study: A Ghent DSO's Claims Architecture Correction
+## Illustrative Scenario: A Ghent DSO's Claims Architecture Correction
 
-Tandheelkundige Netwerkgroep Gent, a Ghent-based dental service organization, had built its initial claims system around one-shot EDI 837D submission with manual, front-desk-driven correction of rejected claims, sufficient during its first year operating three practices with a narrow, familiar payer mix. Once the organization expanded to fourteen locations across a considerably wider payer mix, its finance team began flagging a growing volume of aged claims with no clear record of whether they had ever been corrected and resubmitted, and a handful of resubmissions had been flagged by payers as duplicate claims, triggering further delay.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Ghent-based dental service organization had built its initial claims system around one-shot EDI 837D submission with manual, front-desk-driven correction of rejected claims, sufficient during its first year operating three practices with a narrow, familiar payer mix. Once the organization expanded to fourteen locations across a considerably wider payer mix, its finance team began flagging a growing volume of aged claims with no clear record of whether they had ever been corrected and resubmitted, and a handful of resubmissions had been flagged by payers as duplicate claims, triggering further delay.
 
 Manifera's Amsterdam team rebuilt the organization's core claims architecture around versioned claim state and a payer-specific rejection-code mapping layer, restructuring resubmission handling to preserve a complete, auditable history of every claim version and preventing the duplicate-submission flags the prior manual process had been triggering.
 
-> *"We genuinely couldn't tell you, for a claim sitting unpaid for four months, whether anyone had ever actually tried to fix it. Once every claim had a real version history and the correction path was actually mapped to what each payer expected back, the aged-claims problem stopped being a mystery and started being something we could just work through systematically."*
-> - **CTO, Tandheelkundige Netwerkgroep Gent**
-
-Tandheelkundige Netwerkgroep Gent's rebuilt claims platform reduced its aged, unresolved claim backlog considerably within two quarters, and the organization now treats deterministic resubmission tracking as a standard requirement for any new payer relationship it onboards, not a manual process left to individual practice staff.
+The company's rebuilt claims platform reduced its aged, unresolved claim backlog considerably within two quarters, and the organization now treats deterministic resubmission tracking as a standard requirement for any new payer relationship it onboards, not a manual process left to individual practice staff.
 
 ## Naive One-Shot Submission vs. Deterministic Resubmission Architecture
 

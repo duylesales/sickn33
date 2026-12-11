@@ -38,7 +38,7 @@ Every Kubernetes migration carries risk of unplanned downtime, and the vendor's 
 
 ## Cost Modeling: Cluster Sprawl and the Hidden Bill
 
-Kubernetes migrations frequently produce a counterintuitive outcome: infrastructure costs go up in the months immediately following migration, not down, because default resource requests are often set conservatively high during the transition, and nobody circles back to right-size them once the migration is declared complete. In a review of post-migration cost patterns across client engagements we've supported, cloud spend increased by an average of 22% in the first 90 days post-migration before optimization work brought it back down, typically settling 12% to 18% below the pre-migration baseline once right-sizing and autoscaling were properly tuned. Ask the vendor directly whether their engagement scope includes this post-migration cost optimization phase, or whether it ends at "the migration is technically complete" - a materially different, and materially less valuable, deliverable.
+Kubernetes migrations frequently produce a counterintuitive outcome: infrastructure costs go up in the months immediately following migration, not down, because default resource requests are often set conservatively high during the transition, and nobody circles back to right-size them once the migration is declared complete. A cost spike in the first months after go-live is therefore a common pattern, and the bill usually comes back down only when someone is explicitly responsible for right-sizing resource requests and tuning autoscaling afterwards. Ask the vendor directly whether their engagement scope includes this post-migration cost optimization phase, or whether it ends at "the migration is technically complete" - a materially different, and materially less valuable, deliverable.
 
 ## Team Handoff and Knowledge Transfer After Migration
 
@@ -79,7 +79,7 @@ Deployment experience covers standing up new, greenfield workloads on Kubernetes
 
 ### How much should cloud costs be expected to change after a Kubernetes migration?
 
-Costs frequently rise in the short term, by roughly 22% in the first 90 days in patterns we've observed, before optimization work brings them down, typically settling 12% to 18% below the pre-migration baseline once resource requests are right-sized and autoscaling is properly tuned.
+Costs frequently rise in the short term, because default resource requests are set conservatively high during the transition. They come back down only after resource requests are right-sized and autoscaling is properly tuned, which is why that optimization phase should be inside the vendor's scope.
 
 ### What should be included in a vendor's Kubernetes migration runbook?
 
@@ -122,7 +122,7 @@ The stateful tier needs its own separately tested rollback procedure. Rolling ba
     {
       "@type": "Question",
       "name": "How much should cloud costs be expected to change after a Kubernetes migration?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Costs frequently rise in the short term, by roughly 22% in the first 90 days in observed patterns, before optimization work brings them down, typically settling 12% to 18% below the pre-migration baseline once properly tuned." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Costs frequently rise in the short term because default resource requests are set high during the transition, and come back down only after right-sizing and autoscaling are properly tuned." }
     },
     {
       "@type": "Question",

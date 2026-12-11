@@ -45,16 +45,15 @@ The fourth, and most overlooked, is QA embedded inside the sprint rather than bo
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based scrutiny of every estimate, paired with a Ho Chi Minh City team accountable for the numbers it commits to. VPs of Engineering evaluating outsourcing app development can review the delivery model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Groningen Fintech's Second Attempt at Outsourcing
 
-Noordwind Software B.V., a Groningen-based payments-adjacent fintech, had previously outsourced a merchant-facing app to a staff-augmentation vendor whose estimates slipped repeatedly, ultimately delaying launch by two full quarters. Their VP of Engineering approached a second attempt with explicit skepticism about any promised timeline.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Groningen-based payments-adjacent fintech had previously outsourced a merchant-facing app to a staff-augmentation vendor whose estimates slipped repeatedly, ultimately delaying launch by two full quarters. Their VP of Engineering approached a second attempt with explicit skepticism about any promised timeline.
 
 Manifera structured the engagement around a dedicated pod with the tech lead who scoped the work also owning delivery, velocity tracked against the pod's own first two sprints rather than a generic estimate, and QA embedded from sprint one. The Amsterdam team reviewed every sprint commitment against the pod's actual burn-down before it reached Noordwind's leadership. The app shipped within one week of the original estimate given at kickoff - a first for the company's outsourcing history.
-
-> *"The estimate we got in week one was the estimate we hit in week twelve. That had never happened to us before."*
-> - **VP of Engineering, Noordwind Software B.V., Groningen**
 
 ## Staff-Augmentation Vendor vs. Manifera Dedicated Pod
 

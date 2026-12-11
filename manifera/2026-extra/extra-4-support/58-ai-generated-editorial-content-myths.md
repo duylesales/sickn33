@@ -58,16 +58,15 @@ This is a specific reason transparency about how and where AI generation is actu
 
 This is Dutch Management × Vietnamese Mastery applied to AI-assisted editorial content development itself: governance that scopes content pipelines around genuine production and legal realities rather than optimistic cost projections, paired with execution capable of building well-curated, appropriately-scoped generation systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for digital publishers and newsroom platforms.
 
-## Case Study: A Zagreb Publisher's Recalibrated Content Pipeline
+## Illustrative Scenario: A Zagreb Publisher's Recalibrated Content Pipeline
 
-Digitalno Novinarstvo Zagreb, a Zagreb-based digital publisher, had planned an ambitious content production budget assuming AI-generated draft articles and summaries could largely replace routine human reporting work, projecting cost savings scaled roughly proportionally to the volume of content the generation tools could produce. Early production revealed that nearly all generated drafts required substantial human fact-checking and editing to meet the publisher's actual accuracy bar, with the verification pass consuming a meaningfully larger share of the production budget than the original projection had assumed.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Zagreb-based digital publisher had planned an ambitious content production budget assuming AI-generated draft articles and summaries could largely replace routine human reporting work, projecting cost savings scaled roughly proportionally to the volume of content the generation tools could produce. Early production revealed that nearly all generated drafts required substantial human fact-checking and editing to meet the publisher's actual accuracy bar, with the verification pass consuming a meaningfully larger share of the production budget than the original projection had assumed.
 
 Manifera's Amsterdam team, engaged to rework the production pipeline, repositioned AI generation as an acceleration tool specifically for templated summaries and metadata within human-edited workflows, rebuilt the budget around realistic fact-checking cost, and established ongoing legal review specific to the publisher's actual generation tools and content usage.
 
-> *"We'd budgeted as if generation volume and cost savings moved together in a straight line. What we actually found was that the fact-checking work needed to make generated content genuinely publishable didn't shrink the way the generation volume grew, and that gap was where our original budget really fell apart."*
-> - **Editorial Director, Digitalno Novinarstvo Zagreb**
-
-Digitalno Novinarstvo Zagreb's recalibrated pipeline, focused on generation within verified editorial constraints rather than broad reporting replacement, delivered content meeting the publisher's actual accuracy bar within a realistically budgeted production timeline.
+The company's recalibrated pipeline, focused on generation within verified editorial constraints rather than broad reporting replacement, delivered content meeting the publisher's actual accuracy bar within a realistically budgeted production timeline.
 
 ## Common Assumption vs. What AI-Assisted Editorial Production Actually Requires
 

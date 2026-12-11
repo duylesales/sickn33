@@ -47,16 +47,15 @@ Quantified, the governance layer typically adds 8-15% to the pure execution cost
 
 This is Dutch Management × Vietnamese Mastery - an independently accountable governance layer wrapped around Southeast Asian delivery economics. CFOs can review how this structure is priced and contracted on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nijmegen Insurer's Direct-Contract Near Miss
 
-Van Doorn Insurance Group, a Nijmegen-based insurance technology provider, had a signed proposal on the table for a policy-administration module directly with a Vietnam-based execution vendor, with no European governance entity in the contract chain. During final legal review, the CFO's team flagged that the contract offered no defined GDPR processor accountability for the significant volume of policyholder data the module would touch, and no realistic enforcement path if a dispute arose.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Nijmegen-based insurance technology provider had a signed proposal on the table for a policy-administration module directly with a Vietnam-based execution vendor, with no European governance entity in the contract chain. During final legal review, the CFO's team flagged that the contract offered no defined GDPR processor accountability for the significant volume of policyholder data the module would touch, and no realistic enforcement path if a dispute arose.
 
 Manifera restructured the engagement with the Amsterdam entity holding explicit accountability for GDPR compliance and quality sign-off, while the same Vietnam execution team delivered the build. The revised structure added roughly 10% to the original quote. The CFO approved it same-week, citing the compliance and enforceability gap as disqualifying in the original structure regardless of price.
-
-> *"The original contract would have saved us maybe €12,000. The gap it left on data accountability could have cost us a hundred times that in a bad year. It wasn't close."*
-> - **CFO, Van Doorn Insurance Group**
 
 ## Direct Offshore Contract vs. Manifera Hybrid Governance
 

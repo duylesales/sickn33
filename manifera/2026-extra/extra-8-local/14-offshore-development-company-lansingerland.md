@@ -73,16 +73,15 @@ Lansingerland sits at the center of the Netherlands' glasshouse-horticulture bel
 
 This structure means a single accountable partner runs both the evaluation and the delivery, rather than a sales team handing you off to a delivery team you never vetted. Learn how the model is structured on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Greenhouse-Tech Vendor That Stopped Gambling on Demo Calls
 
-Meersman Horticultuur Systemen NV, a climate-control software vendor based in Belgium serving greenhouse operators across the Low Countries, had signed its previous offshore partner after one confident sales call, only to watch the engagement stall when the two engineers who ran that call left the account within ten weeks, taking undocumented architectural knowledge with them. The company's leadership team, badly burned, mandated a formal evaluation process for any future outsourcing decision - and treated the mandate as a serious constraint rather than paperwork.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A climate-control software vendor based in Belgium serving greenhouse operators across the Low Countries had signed its previous offshore partner after one confident sales call, only to watch the engagement stall when the two engineers who ran that call left the account within ten weeks, taking undocumented architectural knowledge with them. The company's leadership team, badly burned, mandated a formal evaluation process for any future outsourcing decision - and treated the mandate as a serious constraint rather than paperwork.
 
 Manifera ran a two-week paid pilot sprint against a real slice of Meersman's greenhouse-sensor integration layer, provided named engineers with contractual tenure commitments, and put an Amsterdam-based architect in direct ownership of the migration risk before a single line of the full build began. The CTO's board approved the engagement based on pilot output and reference checks, not a pitch deck, and the platform shipped its first customer-facing release on schedule five months later.
-
-> *"The pilot sprint told us more in two weeks than the previous vendor's entire sales process told us in two months. We finally knew what we were buying before we paid for it."*
-> - **CTO, Meersman Horticultuur Systemen NV, Belgium**
 
 ## Demo-Based Vendor Selection vs. Manifera's Evaluation-to-Delivery Model
 

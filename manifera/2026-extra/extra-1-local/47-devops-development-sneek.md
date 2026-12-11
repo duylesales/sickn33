@@ -45,16 +45,15 @@ For a Sneek-based platform whose traffic is sharply seasonal - quiet in winter, 
 
 This reflects a bridge between European business standards and APAC development velocity - Amsterdam ensures nothing is rushed into production unsafely, Ho Chi Minh City ensures the backlog actually gets finished. Explore our approach on the [cloud migration services page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Mobility Platform Stuck Between Two Worlds
 
-Kilkenny Mobility, a transport-tech company based in Dublin, Ireland, had a Kubernetes migration that stalled at roughly half complete for over a year after the original migration lead left the company. The unfinished state meant their ride-scheduling service - the most business-critical, and also the most stateful - remained on legacy VMs, while newer services ran cleanly in containers, leaving engineers maintaining two deployment playbooks for every release.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A transport-tech company based in Dublin, Ireland had a Kubernetes migration that stalled at roughly half complete for over a year after the original migration lead left the company. The unfinished state meant their ride-scheduling service - the most business-critical, and also the most stateful - remained on legacy VMs, while newer services ran cleanly in containers, leaving engineers maintaining two deployment playbooks for every release.
 
 Manifera's Autonomous Pod completed a full audit of the remaining services, prioritized the stateful scheduling service first given its business criticality, and executed a phased cutover with canary validation over twelve weeks. The legacy VM environment was fully decommissioned, and the team consolidated onto a single CI/CD pipeline for the first time in over a year.
-
-> *"We'd been living with one foot in each world for so long it felt normal. Finishing the migration removed a tax on every single release we didn't realize we were still paying."*
-> - **CTO, Kilkenny Mobility, Dublin**
 
 ## Half-Migrated Containers vs. Manifera Completion
 

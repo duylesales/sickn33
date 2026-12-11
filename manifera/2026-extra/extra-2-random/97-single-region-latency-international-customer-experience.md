@@ -43,16 +43,15 @@ The fourth mandate is prioritizing latency improvements by actual revenue and gr
 
 This is Dutch Management × Vietnamese Mastery: European commercial prioritization applied to a technical decision most teams never revisit, paired with execution capacity that closes a specific, measurable performance gap for the customers actually experiencing it. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly prioritized regional architecture closes the international performance gap your local team can't feel firsthand.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam SaaS Company's Singapore Expansion Surprise
 
-Havenlogistiek Software B.V., a Rotterdam-based SaaS company, expanded into the Asia-Pacific market and began fielding a rising volume of vague performance complaints from customers in Singapore and Australia, while the Rotterdam-based product team's own daily experience of the platform remained unchanged and fast, leaving the complaints initially unexplained internally.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based SaaS company expanded into the Asia-Pacific market and began fielding a rising volume of vague performance complaints from customers in Singapore and Australia, while the Rotterdam-based product team's own daily experience of the platform remained unchanged and fast, leaving the complaints initially unexplained internally.
 
 Manifera implemented real user monitoring segmented by customer region, quantifying that Asia-Pacific customers were experiencing average page-load times over three times slower than European customers, driven primarily by base network latency to the single European deployment region. A CDN was implemented immediately for static assets, and a regional read-replica deployment closer to the Asia-Pacific customer base followed within ten weeks, reducing measured latency for that segment by 68%.
-
-> *"Nobody on our team could feel the problem because none of us were the ones experiencing it. Once we actually measured it by region instead of going by vague complaints, the gap was impossible to ignore, and closing it was more straightforward than we expected."*
-> - **CTO, Havenlogistiek Software B.V., Netherlands**
 
 ## Single-Region-by-Default vs. Manifera's Geography-Prioritized Architecture
 

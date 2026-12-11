@@ -43,16 +43,15 @@ The mistake most Amsterdam CTOs make is assuming offshore execution means giving
 
 This is what we mean by Dutch Management × Vietnamese Mastery: European governance discipline paired with a deep, stable Southeast Asian engineering bench, so an Amsterdam CTO gets architectural control without carrying the full cost of Amsterdam-based headcount. Learn more about how we structure this on our [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Manufacturing Scale-Up That Couldn't Hire Its Way Out
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A mid-sized industrial equipment manufacturer headquartered near Stuttgart, Germany needed a custom application to replace a spreadsheet-driven production scheduling process across four factories. Their internal engineering team - three developers - had spent eight months building a fragile PHP monolith with no test coverage, no staging environment, and a single developer who understood the deployment process. When that developer left, deployments stopped entirely for six weeks.
 
 Manifera was brought in to rescue the build. We ran a two-week architectural audit, kept the useful domain logic, rebuilt the application on Laravel with a proper service layer, introduced automated testing and a GitHub Actions CI/CD pipeline, and stood up a four-person Autonomous Pod to finish the remaining scheduling modules. The application went from "one person can deploy it, maybe" to a fully documented, team-owned system in eleven weeks.
-
-> *"We didn't need more developers. We needed an architecture that didn't depend on one person's memory. Manifera rebuilt the foundation and then just kept shipping - that's the part our old agency never managed."*
-> - **CTO, Industrial Equipment Manufacturer, Germany**
 
 ## Local Agency vs. Manifera Pod
 

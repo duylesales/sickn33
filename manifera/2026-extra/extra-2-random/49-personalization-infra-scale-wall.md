@@ -43,16 +43,15 @@ The mandate for a CMO approaching or just past a Series B is to audit personaliz
 
 This is Dutch Management × Vietnamese Mastery - personalization infrastructure built to survive the growth it's meant to accelerate. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how scalable marketing infrastructure engagements are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Berlin SaaS Company's Post-Raise Slowdown
 
-Lindqvist Cloud Solutions, a Berlin-based B2B SaaS company, had built its early growth engine on behavior-triggered personalization that ran smoothly through its seed and Series A stages. Within four months of closing a Series B and tripling its user base, the CMO noticed personalized onboarding emails going out with data up to eighteen hours stale, and segment-based in-app messaging that had once felt instant was now visibly lagging behind actual user behavior.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Berlin-based B2B SaaS company had built its early growth engine on behavior-triggered personalization that ran smoothly through its seed and Series A stages. Within four months of closing a Series B and tripling its user base, the CMO noticed personalized onboarding emails going out with data up to eighteen hours stale, and segment-based in-app messaging that had once felt instant was now visibly lagging behind actual user behavior.
 
 Manifera's Amsterdam team audited the existing personalization stack against the company's growth trajectory and designed a real-time event-streaming architecture to replace the batch-based segment logic that had hit its ceiling. The Vietnam pod delivered the new data pipeline and segmentation engine in ten weeks, restoring near-real-time personalization at triple the previous data volume, with headroom engineered in for the next funding-driven growth spike.
-
-> *"We thought we had a marketing problem. It was actually an infrastructure ceiling we'd been about to hit for months without knowing it."*
-> - **CMO, Lindqvist Cloud Solutions**
 
 ## Legacy Personalization Stack vs. Manifera Infrastructure
 

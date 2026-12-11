@@ -72,16 +72,15 @@ Raalte sits in the Salland region of Overijssel, between Deventer and Zwolle, an
 
 This is a bridge between European business standards and APAC development velocity - a rebuild sequence that's both correctly ordered and fast to execute. Review the approach on Manifera's [web app development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swiss Aviation Software Provider's Release Cadence Turnaround
 
-Rhonetal Aviation Systems AG, a flight-operations software provider based near Geneva, Switzerland, had a release cadence stretched to six weeks per deployment, with two of the previous four releases slipping due to environment mismatches that surfaced only on deployment day - a particularly costly failure mode in aviation software, where certified releases carry downstream scheduling consequences for airline operations customers.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A flight-operations software provider based near Geneva, Switzerland had a release cadence stretched to six weeks per deployment, with two of the previous four releases slipping due to environment mismatches that surfaced only on deployment day - a particularly costly failure mode in aviation software, where certified releases carry downstream scheduling consequences for airline operations customers.
 
 Manifera executed the full five-step rebuild over an eleven-week engagement: containerization first, then Terraform-managed infrastructure, a gated pipeline with integrated security scanning, canary rollout behind Kubernetes, and observability instrumented before cutover. Amsterdam-based architects also restructured the release ownership model from three separate handoff teams into a single cross-functional pod, directly addressing the Conway's Law pattern that had been quietly reproducing the platform's fragmented deployment history. The release cadence dropped from six weeks to three days, and the CTO reported zero environment-mismatch incidents across the first six releases under the new process, along with a test-coverage increase on critical flight-scheduling flows from roughly 40% to over 85%.
-
-> *"We went from bracing for every release to barely noticing them. Three days instead of six weeks changed how the whole product team plans."*
-> - **CTO, Rhonetal Aviation Systems AG, Switzerland**
 
 ## Manual Release Cadence vs. Manifera's Five-Step Pipeline
 

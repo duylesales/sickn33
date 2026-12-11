@@ -45,16 +45,15 @@ The fifth determinant, and the one that ties the others together, is whether the
 
 This is Dutch Management × Vietnamese Mastery - the specification discipline and governance oversight that actually determines outsourcing success, paired with proven Southeast Asian delivery depth. VPs of Engineering can review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Fintech's Second Attempt at Vietnam Outsourcing
 
-Öhman Fintech, a Copenhagen-based payments technology company, had a failed first attempt at Vietnam outsourcing behind it - a previous vendor engagement where requirements were handed over as a loose product brief, staff rotated twice in four months, and the resulting codebase needed a significant rework before it could go to production. The VP of Engineering was skeptical that a second attempt would go differently, attributing the first failure to "offshore risk" broadly.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based payments technology company had a failed first attempt at Vietnam outsourcing behind it - a previous vendor engagement where requirements were handed over as a loose product brief, staff rotated twice in four months, and the resulting codebase needed a significant rework before it could go to production. The VP of Engineering was skeptical that a second attempt would go differently, attributing the first failure to "offshore risk" broadly.
 
 Manifera's Amsterdam team ran a three-week structured discovery phase before any code was written, converting the loose brief into a specified backlog with acceptance criteria per feature, then assigned a Ho Chi Minh City pod contracted for project-duration continuity with weekly Amsterdam-side quality review. The rebuild shipped on the revised timeline with zero staff rotation across the nine-month engagement.
-
-> *"The second time worked because the problem was never actually 'Vietnam' - it was that nobody had done the discovery work the first time around."*
-> - **VP of Engineering, Öhman Fintech**
 
 ## Ungoverned/Unstructured Outsourcing vs. Manifera's Structured Model
 

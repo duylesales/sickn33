@@ -43,16 +43,15 @@ Third, deployment safety needs to be structural, not procedural. Canary releases
 
 This reflects Manifera's structure in practice: an Amsterdam-headquartered governance layer paired with a Ho Chi Minh City engineering hub delivering at a pace no single in-house team can match while also shipping features. Explore how we approach this on our [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Fintech That Retired Its Saturday War-Room
 
-Voss Analytics, a fintech data-services company based in Ghent, Belgium, ran a monthly release process that required its entire eight-person senior engineering team online for a full Saturday, coordinating manual database migrations and service restarts by voice call. A release gone wrong in month nine locked out client dashboards for eleven hours, triggering contractual SLA penalties with two enterprise banking clients.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
-Manifera's Autonomous Pod rebuilt the pipeline over ten weeks: GitHub Actions running full automated test coverage on every merge, feature flags decoupling deployment from release, and canary rollouts with automated health-check rollback. Within three months, Voss Analytics moved from monthly war-room releases to multiple unsupervised weekday deploys, and the Saturday release ritual was permanently retired.
+A fintech data-services company based in Ghent, Belgium ran a monthly release process that required its entire eight-person senior engineering team online for a full Saturday, coordinating manual database migrations and service restarts by voice call. A release gone wrong in month nine locked out client dashboards for eleven hours, triggering contractual SLA penalties with two enterprise banking clients.
 
-> *"Our best engineers were spending their weekends babysitting a process that should never have needed a human in the loop. We got our Saturdays - and our senior team's focus - back."*
-> - **CTO, Voss Analytics, Ghent**
+Manifera's Autonomous Pod rebuilt the pipeline over ten weeks: GitHub Actions running full automated test coverage on every merge, feature flags decoupling deployment from release, and canary rollouts with automated health-check rollback. Within three months, the company moved from monthly war-room releases to multiple unsupervised weekday deploys, and the Saturday release ritual was permanently retired.
 
 ## War-Room Releases vs. Manifera CI/CD
 

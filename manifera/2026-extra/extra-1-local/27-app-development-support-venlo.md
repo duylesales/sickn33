@@ -41,16 +41,15 @@ Mobile CI/CD is the other half of the equation. Every fix, however small, needs 
 
 This is Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool - a support model built for logistics operations that cannot afford an eleven-hour gap. Read more about how our teams operate on our [way of working page](https://www.manifera.com/about-us/our-way-of-working/), and explore the underlying engagement on our [mobile app development page](https://www.manifera.com/services/mobile-app-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Lyon Fulfillment Center That Fired Its Freelancer After a Six-Hour Outage
 
-A Lyon-based e-commerce fulfillment company relied on a solo freelance developer to maintain its picking and packing app across three warehouses. When an Android OS update silently broke the barcode scanner integration on 60% of handheld devices during a peak sales weekend, the freelancer took six hours to diagnose the issue and had no rollback mechanism in place - the fix had to be built live, under pressure, with no testing.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Lyon-based relied on a solo freelance developer to maintain its picking and packing app across three warehouses. When an Android OS update silently broke the barcode scanner integration on 60% of handheld devices during a peak sales weekend, the freelancer took six hours to diagnose the issue and had no rollback mechanism in place - the fix had to be built live, under pressure, with no testing.
 
 Manifera was engaged immediately after, running a full support audit and rebuilding the deployment pipeline with staged rollouts, a tested device compatibility matrix, and 24/5 on-call coverage backed by a written SLA. The next mandatory OS update, four months later, was caught in staging and patched before a single warehouse device received it.
-
-> *"We went from hoping nothing broke to knowing exactly who was accountable if it did. The SLA alone changed how we plan every peak season now."*
-> - **CFO, e-commerce fulfillment company, Lyon, France**
 
 ## Freelance/Ad-Hoc Support vs. Manifera Support Pod
 

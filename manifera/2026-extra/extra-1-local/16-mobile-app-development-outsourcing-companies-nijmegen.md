@@ -43,16 +43,15 @@ Finally, timezone-overlap engineering matters more for mobile than for most back
 
 This is Dutch-managed, Vietnam-built in practice: European governance setting the guardrails, Southeast Asian engineering velocity doing the building. VPs comparing models can start with Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Freight-Tech App Rebuilt After a Marketplace Failure
 
-Frachtwerk GmbH, a Hamburg-based freight-matching platform, had outsourced its driver-facing mobile app to a marketplace of independent freelancers, hired one contract at a time as budget allowed. The app worked in demos but crashed under real driver load - GPS tracking silently dropped connections, and the crash rate climbed past 4% within two months of a major client rollout, triggering an enterprise customer to pause their contract pending a fix.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based freight-matching platform had outsourced its driver-facing mobile app to a marketplace of independent freelancers, hired one contract at a time as budget allowed. The app worked in demos but crashed under real driver load - GPS tracking silently dropped connections, and the crash rate climbed past 4% within two months of a major client rollout, triggering an enterprise customer to pause their contract pending a fix.
 
 Manifera assigned a dedicated pod that spent the first ten days entirely on stabilization: rebuilding the CI/CD pipeline, adding proper crash reporting, and tracing the GPS dropout to a background-thread handling bug the previous freelancers had patched over rather than fixed. Within six weeks the crash rate was under 0.3%, and the same pod stayed on to build the next two feature releases, carrying full context forward instead of re-learning the codebase each time.
-
-> *"We'd been treating our mobile app like a series of freelance gigs. Manifera treated it like a product with an owner. That's the difference that got our biggest client back on contract."*
-> - **VP of Engineering, Frachtwerk GmbH**
 
 ## Freelance Marketplace vs. Manifera Dedicated Mobile Pod
 

@@ -49,16 +49,15 @@ The sixth, often unspoken but always present, is reputational risk - will approv
 
 This is Dutch Management × Vietnamese Mastery in practice - an EU-accountable governance layer built specifically to answer the questions a board asks before approving offshore spend. CFOs preparing a board proposal can review the structure on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Software Company's Board Approval in One Meeting
 
-Rhône Digital SAS, a Lyon-based B2B software company, needed board approval to shift its app development budget from a Paris-based agency to an offshore structure. The CFO had been warned by a peer at another company that the same proposal had taken three board cycles to approve elsewhere, largely on data protection and vendor continuity concerns raised late in the process.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based B2B software company needed board approval to shift its app development budget from a Paris-based agency to an offshore structure. The CFO had been warned by a peer at another company that the same proposal had taken three board cycles to approve elsewhere, largely on data protection and vendor continuity concerns raised late in the process.
 
 Working with Manifera's Amsterdam team, the CFO built the proposal around a specific data processing agreement, documented IP assignment structure, and a six-week pilot engagement scoped before any full-year commitment. The board approved the pilot in a single meeting, with the two most skeptical directors specifically citing the EU-jurisdiction accountability structure as what resolved their concerns.
-
-> *"I walked in expecting to defend this proposal twice. The specificity of the Amsterdam entity's accountability structure meant I only had to defend it once."*
-> - **CFO, Rhône Digital SAS, Lyon**
 
 ## Underprepared Board Proposal vs. Manifera-Backed Proposal
 

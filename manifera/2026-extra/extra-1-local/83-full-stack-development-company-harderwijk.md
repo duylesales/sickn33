@@ -43,16 +43,15 @@ The third test is asking how the vendor handles genuine specialization needs - b
 
 This is Dutch Management × Vietnamese Mastery - full-stack capability that actually eliminates handoff friction, not a label over the same silos. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Croatian Tourism-Tech Firm's Handoff Bottleneck
 
-Jadranski Turistički Sustavi d.o.o., a tourism-technology company based in Split, Croatia, had hired a "full-stack" development team that turned out to be frontend and backend specialists coordinating internally, producing the same handoff delays the CTO had specifically hired a full-stack team to avoid - features stalled at the API-contract boundary between the two groups repeatedly during a high-season feature push.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A tourism-technology company based in Split, Croatia had hired a "full-stack" development team that turned out to be frontend and backend specialists coordinating internally, producing the same handoff delays the CTO had specifically hired a full-stack team to avoid - features stalled at the API-contract boundary between the two groups repeatedly during a high-season feature push.
 
 Manifera restructured the engagement with engineers who genuinely shipped features solo from schema to UI, escalating to specialized support only for the small subset of work that legitimately required deep expertise. Feature delivery speed during the following season improved measurably, with the API-boundary stalls eliminated entirely.
-
-> *"We paid for full-stack and got two specialist teams with a longer combined job title. The second team actually built things end-to-end, and the difference showed up immediately in how fast features actually shipped."*
-> - **VP of Engineering, Jadranski Turistički Sustavi d.o.o., Croatia**
 
 ## Relabeled Specialist Silos vs. Manifera's Genuine Full-Stack Ownership
 

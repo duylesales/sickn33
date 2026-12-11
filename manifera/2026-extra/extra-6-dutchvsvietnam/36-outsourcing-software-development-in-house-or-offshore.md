@@ -45,16 +45,15 @@ The practical framework, then, is a roadmap audit: classify every major workstre
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure that protects what makes your product differentiated while offloading everything else to a faster, lower-cost execution layer. Netherlands founders evaluating this framework for the first time can start with Manifera's [offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Healthtech's All-or-Nothing Mistake, Corrected
 
-Vitalis Salut Digital SL, a Barcelona-based healthtech company building a patient-triage platform, had initially outsourced its entire roadmap - including the core symptom-assessment algorithm - to a generalist outsourcing vendor to move fast on limited seed funding. Eighteen months later, the founder discovered that no one inside the company, and increasingly no one at the vendor either, given team rotation, fully understood the algorithm's edge-case logic, making it nearly impossible to safely extend for a new clinical use case investors were asking about.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Barcelona-based healthtech company building a patient-triage platform had initially outsourced its entire roadmap - including the core symptom-assessment algorithm - to a generalist outsourcing vendor to move fast on limited seed funding. Eighteen months later, the founder discovered that no one inside the company, and increasingly no one at the vendor either, given team rotation, fully understood the algorithm's edge-case logic, making it nearly impossible to safely extend for a new clinical use case investors were asking about.
 
 Manifera restructured the engagement around the core-context split: the founder's small in-house team took direct ownership of the symptom-assessment algorithm's architecture and clinical logic, with Amsterdam providing structured technical governance, while a Vietnam-based pod took over the patient-facing dashboard, appointment integration, and admin reporting layer entirely. Within two sprints, the founder reported understanding the core algorithm's logic for the first time in a year, while shipping the context workstreams faster than the previous all-outsourced arrangement had managed.
-
-> *"We'd outsourced the one thing that actually made us different. Splitting it this way meant we got our product's brain back, and everything else got faster, not slower."*
-> - **Founder, Vitalis Salut Digital SL, Barcelona**
 
 ## All-or-Nothing Outsourcing vs. Manifera Core-Context Split
 

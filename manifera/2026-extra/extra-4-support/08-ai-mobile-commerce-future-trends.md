@@ -69,16 +69,15 @@ A specific reason for evaluating AI mobile commerce features by their actual arc
 
 This is Dutch Management × Vietnamese Mastery applied to AI feature scoping itself: governance that separates real architectural investment from surface-level AI branding, paired with execution capable of building the specific infrastructure each genuine capability requires. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach to AI-driven commerce features.
 
-## Case Study: A Valencia Retailer's Rescoped AI Roadmap
+## Illustrative Scenario: A Valencia Retailer's Rescoped AI Roadmap
 
-Horta Retail, a Valencia-based fashion retailer, had received a vendor proposal bundling five "AI-powered" mobile commerce features into a single project quote, with no differentiation in cost or timeline between a recommendation model upgrade and a full visual search capability requiring new vector database infrastructure.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Valencia-based fashion retailer had received a vendor proposal bundling five "AI-powered" mobile commerce features into a single project quote, with no differentiation in cost or timeline between a recommendation model upgrade and a full visual search capability requiring new vector database infrastructure.
 
 Manifera's Amsterdam team broke the roadmap into the five trends above, scoring each by actual architectural impact. The recommendation improvement and FAQ chatbot moved forward immediately as lightweight additions to existing infrastructure; visual search and conversational discovery were rescoped as separate, larger projects with their own dedicated infrastructure budget and timeline, sequenced after a product data enrichment phase the original bundled quote hadn't accounted for at all.
 
-> *"Everything had been labeled 'AI feature' with one combined price. Once we saw that two of the five needed almost nothing new and two needed entirely new infrastructure we didn't have yet, the roadmap actually made sense as a sequence instead of one big leap."*
-> - **Head of Digital, Horta Retail**
-
-Horta Retail now evaluates every proposed AI feature against the same architectural-impact framework before accepting a bundled cost estimate, treating "AI-powered" as a label requiring its own follow-up question rather than a self-explanatory scope.
+The company now evaluates every proposed AI feature against the same architectural-impact framework before accepting a bundled cost estimate, treating "AI-powered" as a label requiring its own follow-up question rather than a self-explanatory scope.
 
 ## AI Mobile Commerce Trends by Architectural Impact
 

@@ -73,16 +73,15 @@ Bunschoten, encompassing the historic Spakenburg fishing harbor on the Eemmeer, 
 
 This structure means the decision about what to build at this stage sits with senior European architects, while the actual implementation moves at the pace a Vietnam-based Autonomous Pod is built for. Learn more about how the model is structured on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Heritage Tour Platform That Stopped Double-Booking
 
-Verstraete Visserij Technologie NV, a Belgian company operating a booking and logistics platform for coastal heritage tours and fishing-history museum visits, had built its MVP as a single monolithic application that served its first two years of steady growth without issue, until a national heritage weekend drove concurrent booking traffic five times higher than any previous peak and the platform double-booked several tour slots within the same afternoon. The VP of Engineering knew a full rewrite would take too long and risk stalling a product that was otherwise working well for most of the year.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Belgian company operating a booking and logistics platform for coastal heritage tours and fishing-history museum visits had built its MVP as a single monolithic application that served its first two years of steady growth without issue, until a national heritage weekend drove concurrent booking traffic five times higher than any previous peak and the platform double-booked several tour slots within the same afternoon. The VP of Engineering knew a full rewrite would take too long and risk stalling a product that was otherwise working well for most of the year.
 
 Manifera audited the platform against real traffic patterns, identified the booking and payment flow as the sole genuine bottleneck rather than rebuilding indiscriminately, and implemented transactional locking, idempotent request handling, and a queue-based booking confirmation system extracted into its own scalable service. The rest of the monolith was deliberately left untouched. The following heritage weekend, booking traffic hit a new record with zero double-bookings and no payment flow incidents.
-
-> *"We were bracing for a full rewrite. Instead, they fixed exactly the one part of the system that was actually broken and left the rest alone. That was the right call and it saved us months."*
-> - **VP of Engineering, Verstraete Visserij Technologie NV, Belgium**
 
 ## Reactive Patching vs. Manifera's Staged Growth Model
 

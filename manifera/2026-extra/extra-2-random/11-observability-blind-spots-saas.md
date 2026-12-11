@@ -45,16 +45,15 @@ Finally, observability has to be a first-class line item in the delivery process
 
 This is Dutch Management × Vietnamese Mastery: strategic ownership of what to measure, paired with the execution velocity to actually build it across a growing service footprint. Explore how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure this split for SaaS platforms scaling past their first observability crisis.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics-SaaS Platform's Blind Spot
 
-Havendock Systems, a Rotterdam-based SaaS provider for port logistics scheduling, had grown from three services to over twenty in eighteen months, with monitoring that had never grown past the original three. Their engineering team learned about a three-day data synchronization failure affecting a top-five customer only when that customer's operations manager called asking why scheduled vessel slots didn't match reality. The root cause - a silently failing Kafka consumer that never threw an error, just stopped advancing its offset - had been invisible to every dashboard they owned.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based SaaS provider for port logistics scheduling had grown from three services to over twenty in eighteen months, with monitoring that had never grown past the original three. Their engineering team learned about a three-day data synchronization failure affecting a top-five customer only when that customer's operations manager called asking why scheduled vessel slots didn't match reality. The root cause - a silently failing Kafka consumer that never threw an error, just stopped advancing its offset - had been invisible to every dashboard they owned.
 
 Manifera's pod rebuilt the platform's observability layer around distributed tracing and tenant-scoped data-freshness SLOs rather than raw infrastructure metrics. The Amsterdam team defined which business signals mattered per customer tier; the Vietnam pod instrumented all twenty services and stood up an alerting pipeline that pages on business-outcome breaches, not CPU spikes. Within the first month post-launch, the new system caught two similar consumer-lag failures before any customer noticed - both resolved in under fifteen minutes.
-
-> *"We used to find out about outages from our customers. Now we find out before they'd even notice."*
-> - **VP of Engineering, Havendock Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

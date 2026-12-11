@@ -43,16 +43,15 @@ Attrition risk deserves its own line item and is almost always omitted. Senior e
 
 This is Dutch Management × Vietnamese Mastery - a commercial structure a finance function can model with confidence because nothing is hidden in the fine print. Review the underlying pod structure on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Utrecht SaaS Company's Spreadsheet Correction
 
-Velden Analytics, a Utrecht-based B2B SaaS company, had built a hiring plan to add four senior engineers in-house at a modeled cost of €95,000 fully loaded per head. When the CFO commissioned an honest TCO comparison against a Manifera dedicated pod, the in-house model's real cost - once recruiting fees, six-month ramp, and 18% projected attrition were included - came to €131,000 per head per year.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Utrecht-based B2B SaaS company had built a hiring plan to add four senior engineers in-house at a modeled cost of €95,000 fully loaded per head. When the CFO commissioned an honest TCO comparison against a Manifera dedicated pod, the in-house model's real cost - once recruiting fees, six-month ramp, and 18% projected attrition were included - came to €131,000 per head per year.
 
 Manifera's Amsterdam team built a side-by-side model using the client's own compensation benchmarks and Manifera's actual contract terms, with no rate hidden behind a placeholder. The comparison showed the dedicated pod option at 52% of the corrected in-house TCO for equivalent seniority, with a four-week ramp instead of six months. Velden's board approved a hybrid plan: two senior in-house hires for product-strategy roles, and a Manifera pod for execution-heavy feature work.
-
-> *"The spreadsheet we walked into the board meeting with the first time was wrong, not because anyone lied, but because nobody had priced the two options the same way. The corrected model is the one that actually held up under questioning."*
-> - **CFO, Velden Analytics**
 
 ## Legacy Agency vs. Manifera Pod
 

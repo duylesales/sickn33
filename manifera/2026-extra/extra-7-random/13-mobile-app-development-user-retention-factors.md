@@ -45,16 +45,15 @@ The fourth predictor, and the one most under-invested in relative to its impact,
 
 This is Dutch Management × Vietnamese Mastery: European strategic focus on what actually predicts retention, paired with execution capacity that builds for real-world conditions, not demo conditions. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and how designing for retention from day one prevents a launch that looks like success and quietly isn't.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Prague Fitness App's Download-Optimized Launch
 
-Fitness Aplikace Praha s.r.o., a Prague-based fitness-app startup, had launched a mobile app development effort optimized entirely for download conversion - a slick app-store listing, a five-screen onboarding flow explaining every feature before letting a user reach the core workout tracker - and while download numbers looked strong at launch, day-three retention sat under 15%, well below what the business case required.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Prague-based fitness-app startup had launched a mobile app development effort optimized entirely for download conversion - a slick app-store listing, a five-screen onboarding flow explaining every feature before letting a user reach the core workout tracker - and while download numbers looked strong at launch, day-three retention sat under 15%, well below what the business case required.
 
 Manifera rebuilt the onboarding flow around reaching the core value within the first thirty seconds, tested performance explicitly against older devices and degraded network conditions, and redesigned the notification strategy around genuinely useful workout reminders rather than generic re-engagement prompts. Day-three retention more than doubled within the following release cycle.
-
-> *"We'd spent all our attention on getting the download. Nobody had spent nearly enough attention on the ninety seconds after that, which turned out to be the only part that actually determined whether the download meant anything."*
-> - **Founder, Fitness Aplikace Praha s.r.o., Czech Republic**
 
 ## Download-Optimized Mobile App Development vs. Manifera's Retention-Focused Approach
 

@@ -62,16 +62,15 @@ A provider weighing whether to budget for this kind of pre-launch simulated load
 
 This is Dutch Management × Vietnamese Mastery applied to localization platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready localization infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for localization technology companies and language service providers.
 
-## Case Study: A Graz Provider's Corrected Platform Budget
+## Illustrative Scenario: A Graz Provider's Corrected Platform Budget
 
-Übersetzungsplattform Graz, a Graz-based language service provider, had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active translators, without a corresponding cost model for the provider's actual projected large-project volume or its ambition to serve regulated-content clients across several European markets.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Graz-based language service provider had received an initial platform quote from a previous vendor validated against internal team testing with a handful of active translators, without a corresponding cost model for the provider's actual projected large-project volume or its ambition to serve regulated-content clients across several European markets.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling translation memory concurrency, quality-review auditability, and multi-jurisdiction data residency requirements against the provider's realistic project pipeline, revealing that translation memory engineering and data residency infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with a handful of translators looked completely fine. It wasn't until we modeled what actually happens on our real large-scale projects, across the regulated clients we actually wanted to serve, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a platform launch date."*
-> - **CTO, Übersetzungsplattform Graz**
-
-Übersetzungsplattform Graz proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-project data-loss and compliance crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and compliance requirements, avoiding a launch-project data-loss and compliance crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

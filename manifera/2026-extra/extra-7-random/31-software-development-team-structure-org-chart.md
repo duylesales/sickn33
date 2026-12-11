@@ -43,16 +43,15 @@ The third consideration is that structure should follow product architecture and
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing structure around genuine fit, paired with execution capacity organized to match a product's real architecture. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how a well-matched team structure eliminates coordination costs a borrowed structure quietly creates.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zagreb Platform's Borrowed Structure
 
-Digitalne Usluge Zagreb d.o.o., a Zagreb-based platform company, had adopted a squad-based team structure popularized by a much larger, well-known technology company, without examining whether their own product's tightly-coupled architecture actually matched the loosely-coupled assumptions the borrowed structure required - generating persistent cross-squad coordination overhead that slowed delivery for over a year before the mismatch was diagnosed.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Zagreb-based platform company had adopted a squad-based team structure popularized by a much larger, well-known technology company, without examining whether their own product's tightly-coupled architecture actually matched the loosely-coupled assumptions the borrowed structure required - generating persistent cross-squad coordination overhead that slowed delivery for over a year before the mismatch was diagnosed.
 
 Manifera helped redesign the team structure around the company's actual product architecture, consolidating two artificially separated squads working on tightly-coupled functionality into a single team with clear ownership, while preserving the squad boundaries that did match genuinely separable components. Cross-team escalations dropped by roughly 60% within the following quarter.
-
-> *"We copied a structure that worked beautifully for a company with a completely different kind of product. Once we actually looked at our own architecture and matched the teams to it instead of to what was fashionable, half our coordination problems just disappeared."*
-> - **VP of Engineering, Digitalne Usluge Zagreb d.o.o., Croatia**
 
 ## Borrowed Team Structure vs. Manifera's Fit-Designed Structure
 

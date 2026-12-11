@@ -45,7 +45,7 @@ A consulting firm whose time-tracking and billing system can't accurately repres
 
 A specific pattern worth naming directly: this architectural gap is often invisible during a consulting firm's earliest growth period, when a small, relatively homogeneous client base might genuinely operate almost entirely on standard hourly billing, making a simplified data model a reasonable fit for the firm's actual circumstances at the time. The gap grows quietly and specifically as a firm's client portfolio diversifies, both in the range of billing arrangements different clients negotiate and in the sophistication of the firm's own service offerings, since a growing, maturing consulting practice frequently moves toward offering fixed-fee and value-based pricing specifically as a differentiator from smaller, purely hourly-billing competitors, precisely the kind of engagement structure a simplified hourly-only system can't represent.
 
-This means the billing architecture gap Tanácsadó Csoport Kecskemét encountered isn't really a sign of poor initial system design given the firm's circumstances at the time - a simplified hourly model was a genuinely reasonable starting point for its earliest, more homogeneous client base. It's a sign that the underlying system wasn't revisited and upgraded as the firm's actual engagement portfolio complexity outgrew what the simplified model could reliably support, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that current engagement complexity has outgrown what the underlying data model can actually represent, until a specific billing error or reconciliation crisis makes the gap unmistakably visible.
+This means the billing architecture gap the company encountered isn't really a sign of poor initial system design given the firm's circumstances at the time - a simplified hourly model was a genuinely reasonable starting point for its earliest, more homogeneous client base. It's a sign that the underlying system wasn't revisited and upgraded as the firm's actual engagement portfolio complexity outgrew what the simplified model could reliably support, a mismatch that's easy to miss precisely because nothing about the system's day-to-day operation naturally signals that current engagement complexity has outgrown what the underlying data model can actually represent, until a specific billing error or reconciliation crisis makes the gap unmistakably visible.
 
 ## Why Partner-Level Trust in Financial Reporting Depends Directly on This Architecture
 
@@ -60,16 +60,15 @@ This is a specific, practical reason firm leadership should treat engagement str
 
 This is Dutch Management × Vietnamese Mastery applied to professional services platform development itself: governance that scopes billing architecture around genuine engagement complexity and financial accuracy requirements, paired with execution capable of building structured, verifiable billing infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for professional services and consulting technology.
 
-## Case Study: A Kecskemét Consulting Firm's Billing System Correction
+## Illustrative Scenario: A Kecskemét Consulting Firm's Billing System Correction
 
-Tanácsadó Csoport Kecskemét, a Kecskemét-based consulting firm managing a genuinely diverse client portfolio combining hourly, fixed-fee, and milestone-based engagements, had been using a time-tracking system built around a simplified hourly-rate assumption, requiring staff to maintain separate spreadsheets tracking actual billing terms for non-hourly engagements. This created a persistent reconciliation burden and, on one occasion, an invoicing error where a fixed-fee engagement's tracked hours were mistakenly billed directly to the client at the firm's standard hourly rate, requiring an awkward, relationship-damaging correction.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Kecskemét-based consulting firm managing a genuinely diverse client portfolio combining hourly fixed-fee, and milestone-based engagements, had been using a time-tracking system built around a simplified hourly-rate assumption, requiring staff to maintain separate spreadsheets tracking actual billing terms for non-hourly engagements. This created a persistent reconciliation burden and, on one occasion, an invoicing error where a fixed-fee engagement's tracked hours were mistakenly billed directly to the client at the firm's standard hourly rate, requiring an awkward, relationship-damaging correction.
 
 Manifera's Amsterdam team rebuilt the platform's engagement data model around explicit, structured billing configuration per engagement, supporting hourly, fixed-fee, milestone, and blended-rate structures natively, with reporting capability generating accurate profitability analysis correctly distinguishing engagement types.
 
-> *"We'd been managing our actual engagement complexity through spreadsheets bridging what our system couldn't represent, and it was only a matter of time before that gap caused a real billing mistake with a client. Having the system itself actually understand our different engagement types, not just assume everything was hourly, was what finally closed that gap."*
-> - **IT Manager, Tanácsadó Csoport Kecskemét**
-
-Tanácsadó Csoport Kecskemét has had zero billing structure errors since the rebuild, and the firm's leadership now has genuinely accurate profitability visibility across its full engagement portfolio, informing which engagement types and client relationships the firm actually prioritizes going forward.
+The company has had zero billing structure errors since the rebuild, and the firm's leadership now has genuinely accurate profitability visibility across its full engagement portfolio, informing which engagement types and client relationships the firm actually prioritizes going forward.
 
 ## Simplified Hourly Model vs. Structured Engagement Architecture
 

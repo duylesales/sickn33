@@ -45,16 +45,15 @@ The fourth difference is that enterprise applications need a genuine feedback lo
 
 This is Dutch Management × Vietnamese Mastery: European discipline calibrated specifically for captive internal users, paired with execution capacity that builds enterprise tools people actually want to use, not just tools they're required to. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper enterprise application development discipline prevents the daily, compounding cost of a tool nobody enjoys using.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Munich Manufacturer's Shadow Spreadsheet Problem
 
-Fertigungssysteme München GmbH, a Munich-based manufacturer, had commissioned an internal production-scheduling application built with consumer-app instincts - polished visually, but without direct input from the shop-floor schedulers who'd actually use it daily - and eighteen months after launch, the scheduling team had quietly built a parallel spreadsheet system because the official tool didn't handle several real daily scenarios the original specification had missed.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Munich-based manufacturer had commissioned an internal production-scheduling application built with consumer-app instincts - polished visually, but without direct input from the shop-floor schedulers who'd actually use it daily - and eighteen months after launch, the scheduling team had quietly built a parallel spreadsheet system because the official tool didn't handle several real daily scenarios the original specification had missed.
 
 Manifera rebuilt the scheduling application with direct, ongoing input from the actual schedulers, integrated it properly with the existing inventory and shift-management systems it needed to talk to, and built in the audit logging the compliance team required. Shadow-spreadsheet usage dropped to zero within two months of the rebuilt version's launch, and the schedulers reported the tool finally matched how they actually worked.
-
-> *"We built something that looked great in the demo to the department head who commissioned it. The people actually using it every day had quietly given up on it and built their own workaround, and nobody told us until we finally asked them directly."*
-> - **CTO, Fertigungssysteme München GmbH, Germany**
 
 ## Consumer-App Instincts vs. Manifera's Enterprise-Calibrated Discipline
 

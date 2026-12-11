@@ -70,16 +70,15 @@ Bernheze sits within a genuinely manufacturing-oriented pocket of Noord-Brabant,
 
 Amsterdam-based Manifera strategists work with your CMO on the adoption architecture itself - the rollout sequencing, the champions program, and the analytics framework that will catch a stalling launch early - before a single screen is designed. The Ho Chi Minh City Autonomous Pod builds the offline-first mobile application itself, iterating quickly on real field feedback from the pilot group rather than a fixed spec written before anyone touched a real job site. Learn more about how the model is structured on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Field-Service Equipment Maker's App That Technicians Actually Kept Open
 
-Fältverktyg AB, a manufacturer of industrial service equipment based near Jönköping, Sweden, had launched a field-technician app the previous year through a local agency, rolling it out company-wide on a single mandated date. Within two months, usage had dropped by more than half, and the CMO discovered through informal interviews that technicians found the login process too slow and the app unusable in the metal-frame warehouses where much of their work took place.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A manufacturer of industrial service equipment based near Jönköping, Sweden had launched a field-technician app the previous year through a local agency, rolling it out company-wide on a single mandated date. Within two months, usage had dropped by more than half, and the CMO discovered through informal interviews that technicians found the login process too slow and the app unusable in the metal-frame warehouses where much of their work took place.
 
 Manifera rebuilt the core job-logging workflow around offline-first storage and single sign-on tied to each technician's company device, then piloted it with three senior technicians for three weeks before a phased rollout coached by that same pilot group. Daily active usage across the field team more than doubled compared to the original launch within the first quarter, and the CMO reported technicians proactively asking for the app to be extended to additional workflows - a request that had never come up under the original rollout.
-
-> *"The first version failed because nobody asked the technicians what would actually make their day faster. The second version succeeded because that was the only question we asked."*
-> - **CMO, Industrial Service Equipment Manufacturer, Sweden**
 
 ## Feature-First Agency Build vs. Manifera Adoption-First Pod
 

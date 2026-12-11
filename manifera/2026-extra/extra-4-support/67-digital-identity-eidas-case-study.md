@@ -44,7 +44,7 @@ A platform built initially around a single national identity verification integr
 
 ## Why This Gap Is Especially Common in Border Regions and Growing More So Over Time
 
-A specific reason this architectural mismatch shows up disproportionately in municipalities and regional government bodies specifically, as it did at Stadtverwaltung Trier, is that the actual scale of cross-border need often grows gradually and isn't necessarily visible at the point a platform's original identity architecture decisions were made. A municipality in a border region may have launched its original digital services platform when its cross-border resident and worker population was genuinely small, making a national-only identity approach a reasonable, low-priority architectural decision at the time. As EU labor mobility and cross-border residency patterns continue evolving, particularly in border regions where cross-border commuting and residency are increasingly common, the population actually affected by this architectural gap can grow considerably beyond what the platform's original scoping assumptions anticipated, without the underlying system ever being revisited to reflect this changed reality.
+A specific reason this architectural mismatch shows up disproportionately in municipalities and regional government bodies specifically, as it did at the company, is that the actual scale of cross-border need often grows gradually and isn't necessarily visible at the point a platform's original identity architecture decisions were made. A municipality in a border region may have launched its original digital services platform when its cross-border resident and worker population was genuinely small, making a national-only identity approach a reasonable, low-priority architectural decision at the time. As EU labor mobility and cross-border residency patterns continue evolving, particularly in border regions where cross-border commuting and residency are increasingly common, the population actually affected by this architectural gap can grow considerably beyond what the platform's original scoping assumptions anticipated, without the underlying system ever being revisited to reflect this changed reality.
 
 This is a specific reason a public sector IT lead in a border region or a country with significant EU labor mobility exposure should treat eIDAS readiness as a standing architecture consideration to revisit periodically, not a one-time decision made once at initial platform launch and assumed to remain appropriate indefinitely as the actual population the service needs to serve continues to evolve.
 
@@ -59,16 +59,15 @@ It's worth naming directly that beyond the practical access equity concern, many
 
 This is Dutch Management × Vietnamese Mastery applied to government digital service development itself: governance with direct, practical familiarity with EU cross-border digital identity requirements, paired with execution capable of building genuinely extensible, standards-based identity verification infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for government and public sector digital services.
 
-## Case Study: A Trier Municipal Service's Identity Architecture Correction
+## Illustrative Scenario: A Trier Municipal Service's Identity Architecture Correction
 
-Stadtverwaltung Trier, a Trier-based municipal government service, had built an initial citizen services platform with identity verification tightly coupled to its national eID scheme, without eIDAS-compliant cross-border architecture, adequate for its initially local user base but creating a genuine access barrier as the service expanded to cover residency and employment services relevant to a growing population of cross-border workers and residents from neighboring EU countries.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Trier-based municipal government service had built an initial citizen services platform with identity verification tightly coupled to its national eID scheme, without eIDAS-compliant cross-border architecture, adequate for its initially local user base but creating a genuine access barrier as the service expanded to cover residency and employment services relevant to a growing population of cross-border workers and residents from neighboring EU countries.
 
 Manifera's Amsterdam team rebuilt the platform's authentication architecture around a genuinely extensible identity provider model, decoupling core platform logic from any single national eID scheme's specific assumptions, and completed the formal eIDAS node integration required to actually enable cross-border identity recognition in practice.
 
-> *"We'd built everything assuming our own national eID scheme was simply how identity would always work on our platform. Once we actually needed to serve residents using a different, equally valid EU-recognized identity, we found out how deeply that single assumption had been baked into nearly everything we'd built."*
-> - **IT Manager, Stadtverwaltung Trier**
-
-Stadtverwaltung Trier's rebuilt platform now genuinely supports cross-border eID recognition, and the municipality reports meaningfully improved digital access for its cross-border resident population, who previously needed to rely on slower, non-digital identity verification alternatives.
+The company's rebuilt platform now genuinely supports cross-border eID recognition, and the municipality reports meaningfully improved digital access for its cross-border resident population, who previously needed to rely on slower, non-digital identity verification alternatives.
 
 ## National-Only Identity Architecture vs. eIDAS-Ready Architecture
 

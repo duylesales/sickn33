@@ -45,16 +45,15 @@ A CTO evaluating software architecture consulting should specifically ask whethe
 
 This is Dutch Management × Vietnamese Mastery: European rigor in matching architectural recommendations to genuine team and operational reality, paired with execution capacity that builds architecture the team can actually operate well. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how software architecture consulting grounded in genuine team fit avoids the operational cost of premature sophistication.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Verona Logistics Startup's Premature Microservices
 
-Logistica Digitale Verona S.r.l., a Verona-based logistics startup, had adopted a sophisticated microservices architecture recommended by a previous consulting engagement, based on anticipated future scale, only to find its four-person engineering team spending a disproportionate share of its time managing the operational complexity of distributed services, tracing issues across service boundaries, and coordinating deployments, well before the company's actual scale justified that complexity.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Verona-based logistics startup had adopted a sophisticated microservices architecture recommended by a previous consulting engagement, based on anticipated future scale, only to find its four-person engineering team spending a disproportionate share of its time managing the operational complexity of distributed services, tracing issues across service boundaries, and coordinating deployments, well before the company's actual scale justified that complexity.
 
 Manifera helped consolidate the architecture into a well-structured, modular application with clean internal boundaries designed to be extracted into services later if genuine scale warranted it, dramatically reducing operational overhead. The team's development velocity increased noticeably within the following quarter, and the architecture retained a clear path to future microservice extraction whenever it was genuinely needed.
-
-> *"We built the architecture that would have made sense for a team five times our size, because it looked more sophisticated on paper. Once we right-sized it to what our actual team could operate well, we stopped fighting our own infrastructure and started shipping faster."*
-> - **CTO, Logistica Digitale Verona S.r.l., Italy**
 
 ## Elegance-First Architecture Consulting vs. Manifera's Team-Fit Architecture Consulting
 

@@ -43,16 +43,15 @@ The third is how the platform will actually test for tenant isolation failures -
 
 This is Dutch Management × Vietnamese Mastery - a SaaS foundation built to get the one decision right that's genuinely hard to fix later. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Kenyan Agtech Startup's Tenancy Migration
 
-Shamba Digital Ltd, an agtech startup based in Nairobi, Kenya, had built its crop-monitoring SaaS platform on a shared-schema model with tenant isolation enforced only by developer discipline in each query, no systematic mechanism. As the customer base grew past thirty tenants, the risk of a single missed query causing a cross-tenant data leak became unacceptable, forcing a migration to schema-per-tenant isolation while the platform stayed live.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An agtech startup based in Nairobi, Kenya had built its crop-monitoring SaaS platform on a shared-schema model with tenant isolation enforced only by developer discipline in each query, no systematic mechanism. As the customer base grew past thirty tenants, the risk of a single missed query causing a cross-tenant data leak became unacceptable, forcing a migration to schema-per-tenant isolation while the platform stayed live.
 
 Manifera ran the migration over ten weeks, introducing systematic tenant-context propagation and continuous automated isolation testing as part of the new architecture, executed without a single customer-facing outage. The CTO reported the automated tests caught two isolation-breaking bugs in the following six months that developer discipline alone would very likely have missed.
-
-> *"We built fast and treated isolation as something we'd handle carefully in code review. Careful in code review doesn't scale past a few dozen tenants, and we found that out at the worst possible time to fix it."*
-> - **CTO, Shamba Digital Ltd, Kenya**
 
 ## Isolation-as-Afterthought vs. Manifera's Isolation-First Architecture
 

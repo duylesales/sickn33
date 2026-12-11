@@ -65,16 +65,15 @@ Industry data on SaaS platforms consistently shows a few patterns worth a CTO's 
 
 This reflects Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub - a multi-tenant build priced and architected for the platform's next growth stage, not just its current customer count. Review the approach on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French SaaS Vendor's Security Questionnaire Wall
 
-Solstice Cloud Analytique SAS, a mid-market SaaS analytics vendor based in Lyon, France, had built its platform on a shared-schema model with tenant filtering handled entirely in application code, and had scaled cleanly to sixty customers before its first enterprise prospect's procurement team sent back a security questionnaire the existing architecture could not honestly answer. The deal stalled for four months while the internal team debated a rebuild, unable to commit engineering capacity away from the roadmap long enough to execute it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-market SaaS analytics vendor based in Lyon, France had built its platform on a shared-schema model with tenant filtering handled entirely in application code, and had scaled cleanly to sixty customers before its first enterprise prospect's procurement team sent back a security questionnaire the existing architecture could not honestly answer. The deal stalled for four months while the internal team debated a rebuild, unable to commit engineering capacity away from the roadmap long enough to execute it.
 
 Manifera implemented database-enforced row-level security across the existing shared schema without a full rebuild, added per-tenant resource quotas to the background job queue, and delivered a documented isolation model the compliance team could hand directly to procurement. The stalled enterprise deal closed within six weeks of the questionnaire being resubmitted, and two further enterprise deals that had been quietly avoided for the same reason moved forward in the following quarter.
-
-> *"We had been treating the security questionnaire as a sales problem for a year. It was an architecture problem the whole time, and once it was actually fixed, three deals that had nothing obviously wrong with them just started closing."*
-> - **VP of Engineering, Solstice Cloud Analytique SAS, France**
 
 ## Retrofit Rebuild vs. Manifera's Isolation-First Approach
 

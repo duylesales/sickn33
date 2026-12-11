@@ -43,16 +43,15 @@ The fourth mandate is re-scoping the estimate honestly once the real architectur
 
 This is Dutch Management × Vietnamese Mastery: European architectural judgment that recognizes real-time collaboration as the distributed-systems problem it actually is, paired with execution capacity experienced in the specific libraries and patterns that solve it correctly. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly scoped real-time architecture avoids months of production firefighting.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Design-Tool Startup's Conflict Resolution Spiral
 
-Kreativraum GmbH, a Vienna-based collaborative design-tool startup, had spent five months trying to ship a multi-user canvas-editing feature built on a broadcast-based websocket layer added to their existing REST architecture. Concurrent edits from two designers on the same canvas routinely produced visually broken states, and a network reconnection after even a brief interruption sometimes duplicated a user's own recent changes back onto the canvas.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Vienna-based collaborative design-tool startup had spent five months trying to ship a multi-user canvas-editing feature built on a broadcast-based websocket layer added to their existing REST architecture. Concurrent edits from two designers on the same canvas routinely produced visually broken states, and a network reconnection after even a brief interruption sometimes duplicated a user's own recent changes back onto the canvas.
 
 Manifera re-architected the collaboration layer around Yjs, a proven CRDT library, replacing the custom broadcast-and-merge logic entirely, and built explicit presence tracking and reconnection state reconciliation as first-class components with dedicated test coverage for concurrent-edit scenarios. The rebuilt feature shipped in nine weeks and has run in production for the following eight months without a single reported conflict-resolution defect.
-
-> *"We spent five months patching a broadcast layer that was never going to work, because we never actually named what kind of problem we were solving. Once we called it a CRDT problem and used the library built for exactly that, it took nine weeks."*
-> - **CTO, Kreativraum GmbH, Austria**
 
 ## Broadcast-Layer Approach vs. Manifera's CRDT-Based Architecture
 

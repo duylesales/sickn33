@@ -47,16 +47,15 @@ The fifth mechanic, and the most direct line to the CFO's own risk register, is 
 
 This is Dutch Management × Vietnamese Mastery in practice - a Netherlands-headquartered accountability structure wrapped around Southeast Asian execution capacity, built specifically so a CFO has a real answer when risk committee asks who's accountable. The full structure is outlined on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Maritime Software Firm's Due Diligence Gap
 
-Nordwerft Maritime Software, a Hamburg-based provider of vessel-tracking and port-logistics software, was mid-acquisition talks when their CFO discovered that an offshore app development vendor building a customer-facing tracking app had never formalized individual engineer IP assignment - only a generic vendor-level NDA. The acquiring company's legal team flagged it as an open item that could delay or reprice the deal.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Hamburg-based provider of vessel-tracking and port-logistics software was mid-acquisition talks when their CFO discovered that an offshore app development vendor building a customer-facing tracking app had never formalized individual engineer IP assignment - only a generic vendor-level NDA. The acquiring company's legal team flagged it as an open item that could delay or reprice the deal.
 
 Manifera was brought in to restructure the engagement under Dutch-entity governance: individual engineer NDAs and IP assignment were formalized retroactively and going forward, data-handling architecture was reviewed against GDPR requirements given the app's EU customer base, and the Amsterdam entity took contractual accountability for the engagement. The due diligence flag was resolved within three weeks, ahead of the acquisition's closing timeline.
-
-> *"Our lawyers found the gap. Manifera closed it before it became a line item in the deal negotiation."*
-> - **CFO, Nordwerft Maritime Software, Hamburg**
 
 ## Ungoverned Offshore Vendor vs. Manifera Governed Structure
 

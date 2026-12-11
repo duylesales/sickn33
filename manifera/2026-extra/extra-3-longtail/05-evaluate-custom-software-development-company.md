@@ -71,14 +71,13 @@ Treating these six steps as a simple checklist - did the vendor say yes to all o
 
 This is also why founders should be wary of treating any single step as sufficient on its own. A glowing reference alone is weaker evidence than it appears, since a vendor selects which references to offer - the real signal comes from combining a reference call with a pilot, so the founder isn't relying solely on a data point the vendor chose to share. Each additional costly signal a vendor is willing to provide narrows the gap between what they claim and what a founder can actually verify before committing real budget.
 
-## Case Study: A Munich Logistics Firm's Pilot-First Decision
+## Illustrative Scenario: A Munich Logistics Firm's Pilot-First Decision
 
-Ravenholt Logistics, based in Munich, shortlisted three vendors for a route-optimization platform and requested a paid two-week discovery pilot from each before choosing. Two vendors declined, citing "standard process doesn't include a pilot." Manifera's Amsterdam team ran the pilot, producing a documented requirements analysis and a working proof-of-concept for the highest-risk integration.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+The company, based in Munich, shortlisted three vendors for a route-optimization platform and requested a paid two-week discovery pilot from each before choosing. Two vendors declined, citing "standard process doesn't include a pilot." Manifera's Amsterdam team ran the pilot, producing a documented requirements analysis and a working proof-of-concept for the highest-risk integration.
 
 That pilot became the basis for an accurate fixed-price quote, and the Vietnam pod delivered the full platform in fourteen weeks with no scope disputes - because both sides had already tested how they'd work together before signing anything larger.
-
-> *"The two vendors who wouldn't do a pilot were telling us something important before we even asked. We just had to listen to it."*
-> - **Head of Operations, Ravenholt Logistics**
 
 ## Vendor Vetting Checklist
 

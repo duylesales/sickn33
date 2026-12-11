@@ -64,16 +64,15 @@ The genuinely expensive part isn't PSD2 or GDPR individually - it's where they i
 
 This is Dutch Management × Vietnamese Mastery applied to regulated fintech development itself: governance that understands EU payments and data protection regulation in genuine depth, paired with execution that builds compliance into the architecture rather than bolting it on afterward. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for regulated fintech products.
 
-## Case Study: A Utrecht Fintech's Realistic Rebudget
+## Illustrative Scenario: A Utrecht Fintech's Realistic Rebudget
 
-Domplein Payments, a Utrecht-based fintech startup, had budgeted its first lending product using a generic custom software estimate plus a flat 20% "compliance buffer" suggested by an early advisor, with no breakdown of where that buffer would actually be spent.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Utrecht-based fintech startup had budgeted its first lending product using a generic custom software estimate plus a flat 20% "compliance buffer" suggested by an early advisor, with no breakdown of where that buffer would actually be spent.
 
 Manifera's Amsterdam team, engaged during the scoping phase, broke the compliance requirement into specific line items: a dedicated SCA-capable authentication service, a data model designed around purpose-limited tables from the start, and an erasure-versus-retention decision tree built in consultation with the founder's AML counsel. The resulting budget was higher in the authentication and data-architecture line items than the original flat buffer had allocated, but lower overall than the generic 20% applied everywhere - because large parts of the application, like internal reporting dashboards, genuinely didn't carry the same compliance weight.
 
-> *"The 20% buffer felt like a number nobody could actually defend. Once we saw it broken into the four or five places it was actually going, the budget conversation with our investors got a lot easier, not harder."*
-> - **CTO, Domplein Payments**
-
-Domplein Payments now uses the same line-item compliance breakdown for every new feature that touches payments or personal data, rather than reapplying a flat percentage assumption.
+The company now uses the same line-item compliance breakdown for every new feature that touches payments or personal data, rather than reapplying a flat percentage assumption.
 
 ## PSD2 vs. GDPR: Where Each Cost Concentrates
 

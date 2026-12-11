@@ -45,16 +45,15 @@ Communication cadence and timezone-overlap engineering round out the mandate - a
 
 This is Scrum discipline imported from the Netherlands, paired with Vietnam's deep bench of engineering talent - architecture rigor with delivery speed. CTOs assessing engineering capacity can start with Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Paris Fintech's Undocumented Payments Core, Rebuilt With Ownership
 
-Solenne Pay, a Paris-based payments processor, had a core transaction engine originally built by an offshore vendor that delivered working software and then dissolved the team entirely once the contract ended. Eighteen months later, a compliance audit flagged architectural gaps the internal team couldn't explain because no design documentation existed, and a scaling event during a product launch caused intermittent transaction failures nobody could diagnose quickly.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Paris-based payments processor had a core transaction engine originally built by an offshore vendor that delivered working software and then dissolved the team entirely once the contract ended. Eighteen months later, a compliance audit flagged architectural gaps the internal team couldn't explain because no design documentation existed, and a scaling event during a product launch caused intermittent transaction failures nobody could diagnose quickly.
 
 Manifera's Amsterdam team ran a two-week technical assessment before writing any code, mapping the existing architecture, identifying three critical debt hotspots, and documenting design decisions the original vendor had never recorded. The Vietnam pod then rebuilt the highest-risk components with full documentation as a contractual deliverable, and stayed engaged post-launch specifically so institutional knowledge wouldn't disappear again.
-
-> *"The first vendor gave us code. Manifera gave us a system we actually understand, with people who still know it eight months later. That's the part nobody else offered."*
-> - **CTO, Solenne Pay**
 
 ## Generalist Offshore Vendor vs. Manifera Specialist Pod
 

@@ -47,16 +47,15 @@ A CFO who requires all four variables addressed explicitly, for both options, be
 
 This is Dutch Management × Vietnamese Mastery: European rigor applied to a decision most companies make backwards, paired with execution capacity that delivers honestly against whichever path the analysis actually supports. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a genuine build-versus-buy analysis prevents an expensive decision reverse-engineered from a preference.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Turin Manufacturer's Reverse-Engineered Build Decision
 
-Automazione Industriale Torino S.p.A., a Turin-based manufacturer, had an engineering team push for building a custom inventory system, with a supporting analysis that compared only the initial build cost against a buy option's multi-year subscription cost, never accounting for the build option's ongoing maintenance burden.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Turin-based manufacturer had an engineering team push for building a custom inventory system, with a supporting analysis that compared only the initial build cost against a buy option's multi-year subscription cost, never accounting for the build option's ongoing maintenance burden.
 
 Manifera helped the CFO rerun the analysis with all four variables applied consistently, revealing that the process in question was genuinely commodity functionality with no real differentiation, and that the true multi-year cost of building, once maintenance was properly counted, exceeded the buy option's total cost by a meaningful margin. The company bought an off-the-shelf solution instead, redirecting the engineering capacity that would have built a custom system toward a genuinely differentiating initiative.
-
-> *"The original analysis only compared the numbers that made building look good. Once we ran all four variables honestly, buying was clearly the right call, and the team that wanted to build got to spend that capacity on something that actually needed to be custom instead."*
-> - **CFO, Automazione Industriale Torino S.p.A., Italy**
 
 ## Preference-Driven Analysis vs. Manifera's Four-Variable Framework
 

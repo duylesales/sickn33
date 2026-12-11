@@ -51,7 +51,7 @@ A consistent pattern across donor CRM cost underestimation: an initial demo or p
 
 ## Why an Early Data Assessment Is the Single Highest-Leverage Step in This Process
 
-A specific, practical recommendation worth naming directly, illustrated by Udruga Podrška Zadar's experience below: of the four cost categories this article covers, historical data migration complexity is typically both the hardest to estimate accurately without direct investigation and the category most likely to reveal a genuinely large gap between assumed and actual cost. This makes a focused, relatively low-cost early data assessment - actually examining a representative sample of the organization's real historical data sources, quantifying duplicate and inconsistent record rates, and identifying exactly how many distinct data sources genuinely need to be reconciled - a disproportionately high-value step relative to its own modest cost, since it directly informs the accuracy of the single cost category most likely to be wildly mis-estimated without it.
+A specific, practical recommendation worth naming directly, illustrated by the company's experience below: of the four cost categories this article covers, historical data migration complexity is typically both the hardest to estimate accurately without direct investigation and the category most likely to reveal a genuinely large gap between assumed and actual cost. This makes a focused, relatively low-cost early data assessment - actually examining a representative sample of the organization's real historical data sources, quantifying duplicate and inconsistent record rates, and identifying exactly how many distinct data sources genuinely need to be reconciled - a disproportionately high-value step relative to its own modest cost, since it directly informs the accuracy of the single cost category most likely to be wildly mis-estimated without it.
 
 A nonprofit organization weighing whether this kind of early assessment is worth the additional upfront time and modest cost before committing to a full project budget should weigh it against the alternative: committing to a budget based on an untested clean-data assumption, then discovering the real data fragmentation only once migration work is already underway and a budget overrun has already become difficult to avoid or explain to organizational leadership and board oversight. The relatively small cost of an early, focused data assessment is considerably easier to justify and absorb than a mid-project budget correction discovered after work has already begun under a flawed initial assumption.
 
@@ -62,16 +62,15 @@ A nonprofit organization weighing whether this kind of early assessment is worth
 
 This is Dutch Management × Vietnamese Mastery applied to donor CRM cost estimation itself: governance that scopes the full, realistic cost picture including data and integration complexity before a project begins, paired with execution capable of building genuinely production-ready nonprofit donor management infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for nonprofit donor CRM platforms.
 
-## Case Study: A Zadar Nonprofit's Corrected CRM Budget
+## Illustrative Scenario: A Zadar Nonprofit's Corrected CRM Budget
 
-Udruga Podrška Zadar, a Zadar-based nonprofit, had received an initial donor CRM quote from a previous vendor based on a demo using clean sample data, without a realistic assessment of the organization's actual donor history fragmented across a decade-old previous CRM, several years of spreadsheet-based tracking during a system transition period, and three separate active fundraising channels each with its own payment integration.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Zadar-based nonprofit had received an initial donor CRM quote from a previous vendor based on a demo using clean sample data, without a realistic assessment of the organization's actual donor history fragmented across a decade-old previous CRM, several years of spreadsheet-based tracking during a system transition period, and three separate active fundraising channels each with its own payment integration.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping including an early data assessment revealing meaningful duplicate and inconsistent records across the organization's fragmented historical sources, which, alongside the multi-channel integration and jurisdiction-specific receipting requirements, revealed the original demo-based estimate had substantially underrepresented the project's actual full scope.
 
-> *"The original quote assumed our data would basically just import cleanly. Once we actually looked at what a decade of donor history across three different tracking methods really looked like, the real picture was very different, but it was the number we actually needed to plan around before committing to a timeline."*
-> - **Technical Lead, Udruga Podrška Zadar**
-
-Udruga Podrška Zadar completed its donor CRM migration with a properly deduplicated, accurate consolidated donor history and reliable multi-channel integration, avoiding the data integrity problems a rushed, underscoped migration would likely have produced.
+The company completed its donor CRM migration with a properly deduplicated, accurate consolidated donor history and reliable multi-channel integration, avoiding the data integrity problems a rushed, underscoped migration would likely have produced.
 
 ## Demo-Based Estimate vs. Realistically Scoped Estimate
 

@@ -47,16 +47,15 @@ A CTO who explicitly budgets for these four categories - rather than treating a 
 
 This is Dutch Management × Vietnamese Mastery: European honesty about the true scope of production AI engineering, paired with execution capacity that builds the full production system, not just the demonstrable part. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how realistic scoping prevents an AI initiative from running over a demo-based estimate.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Kraków Insurer's Underestimated AI Build
 
-Rozwiązania Cyfrowe Kraków S.A., a Kraków-based insurance-technology company, had budgeted an AI-powered claims-triage system based on a compelling internal demo, expecting a production version within six weeks, only to discover the reliability, monitoring, and integration work required extended the actual build to nearly five months.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Kraków-based insurance-technology company had budgeted an AI-powered claims-triage system based on a compelling internal demo, expecting a production version within six weeks, only to discover the reliability, monitoring, and integration work required extended the actual build to nearly five months.
 
 Manifera's subsequent AI initiatives for the company began with an explicit scope breakdown across all four production categories before any timeline commitment was made, giving the CFO and CTO a realistic budget upfront. The next project delivered within 10% of its estimated timeline.
-
-> *"The demo worked so well we assumed we were most of the way there. We were maybe twenty percent of the way there. Once we actually understood what production-grade meant for an AI system, our estimates finally started holding."*
-> - **CTO, Rozwiązania Cyfrowe Kraków S.A., Poland**
 
 ## Demo-Based Estimating vs. Manifera's Full-Scope AI Engineering
 

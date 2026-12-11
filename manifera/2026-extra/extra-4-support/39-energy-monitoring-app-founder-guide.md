@@ -57,16 +57,15 @@ This is a useful distinction for a non-technical founder to hold onto more broad
 
 This is Dutch Management × Vietnamese Mastery applied to energy monitoring app development itself: governance that scopes data architecture around genuine future feature potential rather than the minimum needed for an initial simple interface, paired with execution capable of building flexible, granular energy data infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for energy technology founders.
 
-## Case Study: A Aarhus Founder's Data Architecture Rebuild
+## Illustrative Scenario: A Aarhus Founder's Data Architecture Rebuild
 
-A non-technical founder at Aarhus-based startup Strømindsigt had built an initial energy monitoring app MVP with a freelance developer, storing only daily aggregated consumption totals against a flat per-unit rate assumption. Nine months in, with strong early user interest in a planned time-of-use optimization feature, the founder discovered the existing data model had never captured the granular, interval-level consumption data that feature genuinely required, and historical data for existing users couldn't be reconstructed at the needed granularity.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Aarhus-based startup had built an initial energy monitoring app MVP with a freelance developer, storing only daily aggregated consumption totals against a flat per-unit rate assumption. Nine months in, with strong early user interest in a planned time-of-use optimization feature, the founder discovered the existing data model had never captured the granular, interval-level consumption data that feature genuinely required, and historical data for existing users couldn't be reconstructed at the needed granularity.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the data architecture around 15-minute interval consumption capture, added support for multiple smart meter data formats across the founder's target Nordic markets, and built a flexible tariff data model supporting genuine time-of-use and regional pricing complexity.
 
-> *"We'd built a really clean-looking daily summary and thought that was the foundation. It turned out the actual foundation - the granular data our best future feature needed - was never being captured at all, and we simply couldn't get that history back for our existing users."*
-> - **Founder, Strømindsigt**
-
-Strømindsigt now captures granular interval data by default for all new users regardless of which features are currently visible in the app, treating data capture scope as a forward-looking architecture decision independent of the current interface's immediate needs.
+The company now captures granular interval data by default for all new users regardless of which features are currently visible in the app, treating data capture scope as a forward-looking architecture decision independent of the current interface's immediate needs.
 
 ## Aggregated-Only vs. Granular, Flexible Energy Data Architecture
 

@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated testi
 
 This is Dutch Management × Vietnamese Mastery applied to veterinary practice platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready practice management infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for multi-location veterinary practice groups.
 
-## Case Study: A Maribor Group's Corrected Platform Budget
+## Illustrative Scenario: A Maribor Group's Corrected Platform Budget
 
-Veterinarska Platforma Maribor, a Maribor-based veterinary practice group, had received an initial practice management platform quote from a previous vendor validated against single-clinic testing with a handful of sequential bookings, without a corresponding cost model for the group's actual multi-location scheduling volume, its rural satellite clinics with unreliable connectivity, or its integrations with three separate diagnostic lab providers.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Maribor-based veterinary practice group had received an initial practice management platform quote from a previous vendor validated against single-clinic testing with a handful of sequential bookings, without a corresponding cost model for the group's actual multi-location scheduling volume, its rural satellite clinics with unreliable connectivity, or its integrations with three separate diagnostic lab providers.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling concurrent scheduling load, offline-first requirements for the rural clinics, and multi-provider lab integration against the group's realistic operational footprint, revealing that offline-sync engineering and multi-provider lab integration alone represented a substantially larger investment than the original single-clinic-validated quote had suggested.
 
-> *"Our single-clinic testing looked completely fine. It wasn't until we modeled what actually happens across all our locations, including our rural clinics that lose connectivity regularly and our three separate lab integrations, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a rollout timeline."*
-> - **CTO, Veterinarska Platforma Maribor**
-
-Veterinarska Platforma Maribor proceeded with a realistically scoped platform build meeting its actual scheduling, compliance, and connectivity requirements, avoiding a multi-location rollout crisis its original single-clinic-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scheduling, compliance, and connectivity requirements, avoiding a multi-location rollout crisis its original single-clinic-validated estimate would have risked.
 
 ## Single-Clinic Validated Estimate vs. Realistic Scoped Estimate
 

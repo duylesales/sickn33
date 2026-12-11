@@ -45,16 +45,15 @@ The fourth risk dimension is financial exposure pacing - whether the engagement 
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance structure built around a CFO's actual risk framework, not just a delivery team's technical competence. Review the governance and contracting model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Breda Payments Firm's Open-Ended Exposure
 
-Bredase Betaaldiensten, a Breda-based payments technology company, had approved an offshore dev engagement structured as a flat monthly retainer with no independent governance layer and no EU-based contractual entity in the chain. When the engagement began underperforming in month four - reduced output, unexplained scope substitutions - the CFO found there was no independent party to verify what had actually gone wrong, and the offshore-jurisdiction contract offered little practical recourse.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Breda-based payments technology company had approved an offshore dev engagement structured as a flat monthly retainer with no independent governance layer and no EU-based contractual entity in the chain. When the engagement began underperforming in month four - reduced output, unexplained scope substitutions - the CFO found there was no independent party to verify what had actually gone wrong, and the offshore-jurisdiction contract offered little practical recourse.
 
 Manifera restructured the relationship around a Netherlands-based contractual entity, milestone-gated payment tied to independently verified delivery, and an Amsterdam governance layer with explicit authority to flag and resolve scope or quality issues before they reached the invoice. The CFO's finance team reported full visibility into exposure at each milestone going forward, with contractual recourse now sitting under familiar Dutch commercial law.
-
-> *"We'd evaluated the engineers thoroughly and never once asked who was accountable if things went wrong. That question turned out to matter more than every technical interview combined."*
-> - **CFO, Bredase Betaaldiensten**
 
 ## Ungoverned Offshore Retainer vs. Manifera's Governed Structure
 

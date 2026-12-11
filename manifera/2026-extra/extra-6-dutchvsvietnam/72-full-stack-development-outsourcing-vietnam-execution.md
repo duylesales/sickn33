@@ -45,16 +45,15 @@ The fourth signal, and the one that most determines long-term reliability, is en
 
 This is Dutch Management × Vietnamese Mastery: European scrutiny on who's actually accountable for the seam, paired with a Vietnamese engineering base deep enough to staff it correctly. See how pod composition is structured on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Verrily SAS, Lyon
+### An Illustrative Lyon Engagement
 
-Verrily, a Lyon-based SaaS provider for regional retail supply chains, had been running a full stack engagement with a Vietnam-based vendor for a year under a structure that turned out to be two siloed teams - five frontend engineers and four backend engineers reporting to different leads, coordinating through a shared Slack channel. Integration bugs had become routine: three production incidents in four months traced to API contract mismatches nobody caught before deploy, each requiring a rushed hotfix and an apology to enterprise customers.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Lyon-based SaaS provider for regional retail supply chains had been running a full stack engagement with a Vietnam-based vendor for a year under a structure that turned out to be two siloed teams - five frontend engineers and four backend engineers reporting to different leads, coordinating through a shared Slack channel. Integration bugs had become routine: three production incidents in four months traced to API contract mismatches nobody caught before deploy, each requiring a rushed hotfix and an apology to enterprise customers.
 
 Manifera restructured the engagement into a genuine pod: one tech lead accountable for both sides of every feature, an integration test suite covering the actual contract between the two layers, and a single coordinated release process. The VP of Engineering required every proposed engineer to pass a cross-stack technical interview before assignment. Production incidents traced to the frontend-backend seam dropped to zero across the following two quarters.
-
-> *"We'd been paying for 'full stack' and getting two teams that happened to share an invoice. The difference once someone actually owned the seam was immediate."*
-> - **VP of Engineering, Verrily SAS, Lyon**
 
 ## Siloed Vendor Teams vs. Manifera Full-Stack Pod
 

@@ -60,16 +60,15 @@ A founder doesn't need a formal audit to get a rough read on their own bus facto
 
 Answering these honestly tends to surprise founders who've been happy with their freelancer's output, because code quality and bus factor are almost entirely independent variables - a freelancer can write excellent, clean code and still represent a bus factor of one, since the risk isn't about how good the code is, it's about how much of the reasoning behind it exists nowhere but in one person's head. Conflating "the code works well" with "the knowledge is safe" is precisely the trap that makes this risk so easy to miss until the freelancer is already unavailable and it's too late to ask them anything.
 
-## Case Study: A Stockholm Fintech's Transition Point
+## Illustrative Scenario: A Stockholm Fintech's Transition Point
 
-Vindeby, a Stockholm-based fintech, had built its MVP with a single talented freelancer over eight months - until that freelancer accepted a full-time offer three weeks before a compliance audit that required documented architecture decisions the freelancer had never written down.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
-Manifera's Amsterdam team spent two weeks reverse-engineering the existing codebase into documented architecture, while the Vietnam pod began building the compliance layer the audit required in parallel. The transition cost roughly six weeks of documentation overhead that a company-structured team would never have needed to pay - but from that point forward, Vindeby had a redundant team with no single point of failure.
+A Stockholm-based fintech had built its MVP with a single talented freelancer over eight months - until that freelancer accepted a full-time offer three weeks before a compliance audit that required documented architecture decisions the freelancer had never written down.
 
-> *"We loved working with our freelancer. We just didn't realize we'd built a company on a foundation only one person understood, until he left."*
-> - **Founder, Vindeby**
+Manifera's Amsterdam team spent two weeks reverse-engineering the existing codebase into documented architecture, while the Vietnam pod began building the compliance layer the audit required in parallel. The transition cost roughly six weeks of documentation overhead that a company-structured team would never have needed to pay - but from that point forward, the company had a redundant team with no single point of failure.
 
-Vindeby now runs a lightweight documentation review at the end of every sprint regardless of team structure, specifically to keep architectural reasoning captured as organizational knowledge rather than letting it accumulate silently in any one person's head again.
+The company now runs a lightweight documentation review at the end of every sprint regardless of team structure, specifically to keep architectural reasoning captured as organizational knowledge rather than letting it accumulate silently in any one person's head again.
 
 ## Freelancer vs. Software Development Company
 

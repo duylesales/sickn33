@@ -47,16 +47,15 @@ A CTO who builds these four structural safeguards around the prompt, rather than
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing genuine reliability into an LLM integration, paired with execution capacity that builds the structural safeguards a prompt alone can't provide. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how structural safeguards produce an LLM integration reliable enough to depend on in production.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Katowice Retailer's Prompt-Only Integration
 
-Handel Cyfrowy Katowice Sp. z o.o., a Katowice-based retail company, had integrated an LLM-powered customer-support assistant relying primarily on prompt engineering, which performed well during testing but produced occasional confidently-incorrect responses to genuinely unusual customer questions once live, with no structural mechanism to catch or route these cases appropriately.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Katowice-based retail company had integrated an LLM-powered customer-support assistant relying primarily on prompt engineering, which performed well during testing but produced occasional confidently-incorrect responses to genuinely unusual customer questions once live, with no structural mechanism to catch or route these cases appropriately.
 
 Manifera helped redesign the integration with output validation against expected response structures, confidence-aware routing for unusual query types toward human handoff, and ongoing evaluation against real production queries. Confidently-incorrect response incidents, tracked through the company's support quality review process, dropped by approximately 80% within the following quarter.
-
-> *"We spent weeks perfecting the prompt and assumed that was the reliability work. It turned out the prompt was maybe half the job - the other half was building the safety net for when the model didn't do what we asked, which happened more than we expected."*
-> - **CTO, Handel Cyfrowy Katowice Sp. z o.o., Poland**
 
 ## Prompt-Only Reliability vs. Manifera's Structurally Safeguarded Integration
 

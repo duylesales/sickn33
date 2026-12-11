@@ -47,16 +47,15 @@ Boards approving an offshore engineering budget for the first time tend to ask a
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure built to survive board scrutiny, not just win a budget line item on cost alone. Review it on Manifera's [offshore dedicated development team](https://www.manifera.com/services/offshore-software-development/) page before your next board deck goes out.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Health-Tech Company's Second Board Attempt
 
-Nørrebro Health Analytics, a Copenhagen-based health-data software company, had a board-level budget request for an offshore dedicated team tabled once already, when the board's questions about data governance and accountability went unanswered in the original proposal. The CFO had built a strong cost case but hadn't anticipated the board's focus on GDPR exposure, given the sensitivity of health data under the company's regulatory obligations.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based health-data software company had a board-level budget request for an offshore dedicated team tabled once already, when the board's questions about data governance and accountability went unanswered in the original proposal. The CFO had built a strong cost case but hadn't anticipated the board's focus on GDPR exposure, given the sensitivity of health data under the company's regulatory obligations.
 
 Manifera's Amsterdam team worked directly with the CFO to build a second proposal that led with the governance structure - the GDPR-compliant data processing agreement, the Amsterdam-held contract, and a defined pilot period with explicit milestone checkpoints - with cost savings presented as the second, not the first, argument. The revised proposal was approved at the next board meeting without further deferral.
-
-> *"The first time, I led with the savings and got stuck on questions I couldn't answer. The second time, I led with governance, and the savings conversation took five minutes because the risk questions were already closed."*
-> - **CFO, Nørrebro Health Analytics**
 
 ## Cost-Led Proposal vs. Governance-Led Proposal
 

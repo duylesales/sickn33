@@ -47,7 +47,7 @@ These assumptions aren't unreasonable - commercial AI deployment often does trea
 
 ## Why This Matters Disproportionately for a Startup's Ability to Actually Win Public Sector Business
 
-A specific, practical point worth naming directly: public sector procurement processes, particularly in the EU given the regulatory environment this article describes, increasingly build fairness, explainability, and human oversight requirements directly into formal procurement evaluation criteria, not merely as an informal preference a purchasing official might raise. A startup that arrives at a public sector procurement process without these capabilities already built in, as Digitalna Uprava Rijeka experienced below, isn't simply facing a minor gap to explain away - it risks failing a formal evaluation criterion outright, a considerably harder position to recover from mid-procurement than having built the capability proactively before the sales process began.
+A specific, practical point worth naming directly: public sector procurement processes, particularly in the EU given the regulatory environment this article describes, increasingly build fairness, explainability, and human oversight requirements directly into formal procurement evaluation criteria, not merely as an informal preference a purchasing official might raise. A startup that arrives at a public sector procurement process without these capabilities already built in, as the company experienced below, isn't simply facing a minor gap to explain away - it risks failing a formal evaluation criterion outright, a considerably harder position to recover from mid-procurement than having built the capability proactively before the sales process began.
 
 This is a specific, practical reason a founder targeting public sector customers specifically should treat this article's requirements as a genuine go-to-market prerequisite, not merely a technical best practice - a public sector sales cycle is often long and resource-intensive, and discovering a fundamental capability gap partway through, after significant sales investment has already been made, is a considerably more costly and disruptive way to learn this lesson than building the capability in from the very first product design conversation.
 
@@ -58,16 +58,15 @@ This is a specific, practical reason a founder targeting public sector customers
 
 This is Dutch Management × Vietnamese Mastery applied to public sector AI tool development itself: governance with direct familiarity with EU AI Act and public sector accountability requirements, paired with execution capable of building genuinely fair, explainable, appropriately-overseen decision-support systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for public sector and civic technology products.
 
-## Case Study: A Rijeka Startup's Recalibrated Public Sector Tool
+## Illustrative Scenario: A Rijeka Startup's Recalibrated Public Sector Tool
 
-Digitalna Uprava Rijeka, a Rijeka-based civic technology startup, had built an initial benefit eligibility screening tool evaluated primarily on aggregate accuracy, marketed to a prospective municipal client with confidence based on strong overall performance metrics. During procurement due diligence, the municipality's legal team specifically requested disaggregated fairness analysis and case-level explanation capability, neither of which the original tool had been built to provide.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rijeka-based civic technology startup had built an initial benefit eligibility screening tool evaluated primarily on aggregate accuracy, marketed to a prospective municipal client with confidence based on strong overall performance metrics. During procurement due diligence, the municipality's legal team specifically requested disaggregated fairness analysis and case-level explanation capability, neither of which the original tool had been built to provide.
 
 Manifera's Amsterdam team, engaged to rework the tool alongside a public sector policy consultant, built disaggregated fairness evaluation across relevant demographic groups into the validation pipeline, added genuine case-level explanation capability articulating the specific factors behind each individual decision, and designed substantive human review as a permanent, architecturally supported feature rather than a temporary interim step.
 
-> *"We'd built and marketed the tool around our best accuracy number, genuinely proud of it, and hadn't considered that a municipality's legal team would reasonably ask a completely different set of questions before ever considering deployment. Rebuilding around what public accountability actually requires, not just what looked impressive statistically, was what actually got us through procurement."*
-> - **Co-Founder, Digitalna Uprava Rijeka**
-
-Digitalna Uprava Rijeka successfully completed procurement with its recalibrated tool, and now treats fairness disaggregation, case-level explainability, and durable human oversight as core, non-negotiable product requirements for any public sector deployment, evaluated from initial scoping rather than discovered during procurement.
+The company successfully completed procurement with its recalibrated tool, and now treats fairness disaggregation, case-level explainability, and durable human oversight as core, non-negotiable product requirements for any public sector deployment, evaluated from initial scoping rather than discovered during procurement.
 
 ## Common Assumption vs. What Genuine Public Sector AI Accountability Requires
 

@@ -57,16 +57,15 @@ The practical implication is that a CTO applying this framework shouldn't treat 
 
 This is Dutch Management × Vietnamese Mastery applied to insurance core system strategy itself: governance that identifies where real differentiation lives before recommending a path, paired with execution focused on building precisely the custom layer a wrap approach actually requires. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for insurance and insurtech platforms.
 
-## Case Study: A Bratislava Insurer's Reconsidered Core Strategy
+## Illustrative Scenario: A Bratislava Insurer's Reconsidered Core Strategy
 
-Dunaj Poisťovňa, a Bratislava-based regional insurer, had begun scoping a fully custom core system replacement, driven by frustration with its existing commercial platform's dated customer-facing experience, without clearly separating that frustration (a customer experience problem) from the underlying policy administration functionality (which was actually working adequately).
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bratislava-based regional insurer had begun scoping a fully custom core system replacement, driven by frustration with its existing commercial platform's dated customer-facing experience, without clearly separating that frustration (a customer experience problem) from the underlying policy administration functionality (which was actually working adequately).
 
 Manifera's Amsterdam team, engaged during the scoping phase, walked through the build-buy-wrap framework directly with the CTO and found the company's actual competitive friction was concentrated entirely in the customer-facing digital experience - the existing core platform's policy administration, billing, and regulatory reporting were functioning well and didn't need replacement. The team scoped a wrap approach instead: a fully custom policyholder portal and claims submission experience integrated with the existing core platform's APIs, at a meaningfully smaller cost and shorter timeline than the originally planned full core replacement.
 
-> *"We'd conflated 'our core system needs replacing' with 'our customer experience is outdated,' and they turned out to be almost completely separate problems. Once we saw that clearly, the actual project got a lot smaller and a lot faster."*
-> - **CTO, Dunaj Poisťovňa**
-
-Dunaj Poisťovňa's new customer-facing experience launched in a fraction of the time a full core replacement would have required, and the company now applies the same "where does the friction actually live" question before scoping any major system investment.
+The company's new customer-facing experience launched in a fraction of the time a full core replacement would have required, and the company now applies the same "where does the friction actually live" question before scoping any major system investment.
 
 ## Build vs. Buy vs. Wrap Comparison
 

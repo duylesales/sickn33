@@ -47,16 +47,15 @@ A CFO under pressure to reduce software development cost should specifically exh
 
 This is Dutch Management × Vietnamese Mastery: European rigor in identifying genuine cost reduction levers, paired with execution capacity that eliminates real inefficiency rather than cutting real value. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuine efficiency levers reduce software development cost without reducing what's actually delivered.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Plovdiv Logistics Company's Value-Cutting Cost Reduction
 
-Логистични Технологии Пловдив ЕООД, a Plovdiv-based logistics-technology company, had reduced its software development budget by cutting testing scope and selecting a less experienced team for a new tracking platform, only to spend more in post-launch bug fixes and rework over the following year than the original budget reduction had saved.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Plovdiv-based logistics-technology company had reduced its software development budget by cutting testing scope and selecting a less experienced team for a new tracking platform, only to spend more in post-launch bug fixes and rework over the following year than the original budget reduction had saved.
 
 Manifera helped the company's subsequent project apply genuine efficiency levers instead - a more rigorous upfront requirements phase that reduced mid-project rework, and a build-versus-buy analysis that redirected a meaningful share of planned custom development toward a configured off-the-shelf component. The project delivered at a genuinely lower total cost, with full original scope and quality intact.
-
-> *"We cut testing and hired cheaper to save money, and ended up spending more fixing what broke after launch than we'd saved in the first place. The real savings the second time came from not wasting effort in the first place, not from doing less."*
-> - **CFO, Логистични Технологии Пловдив ЕООД, Bulgaria**
 
 ## Scope-and-Quality Cost Cutting vs. Manifera's Genuine Efficiency Levers
 

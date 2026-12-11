@@ -73,16 +73,15 @@ Tubbergen is a rural Twente municipality in Overijssel whose economy remains sub
 
 This structure gives a CFO a single accountable partner for both the compliance-requirements analysis and the actual system build, rather than a compliance consultant and a separate software vendor working from different assumptions. See how the model works on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Manufacturer That Stopped Losing Records to Formula Errors
 
-Van Damme Landbouw Diensten NV, a Belgian agricultural-equipment component manufacturer, had tracked supplier quality certifications and calibration records in a shared Excel workbook for over a decade, maintained primarily by one long-tenured administrative employee. A customer quality audit found that a formula error had silently overwritten several months of certification records with no way to recover the original data, resulting in an official finding of inadequate record-keeping controls that put a significant supply contract at risk during its upcoming renewal.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Belgian agricultural-equipment component manufacturer had tracked supplier quality certifications and calibration records in a shared Excel workbook for over a decade, maintained primarily by one long-tenured administrative employee. A customer quality audit found that a formula error had silently overwritten several months of certification records with no way to recover the original data, resulting in an official finding of inadequate record-keeping controls that put a significant supply contract at risk during its upcoming renewal.
 
 Manifera mapped the company's actual ISO 9001 and customer-specific quality obligations, then built a compliance tracking system with immutable audit logging, role-based access control, and automated expiry alerting for certifications and calibration schedules. Historical records were migrated with full integrity verification, and the system now generates audit-ready evidence reports directly, cutting audit preparation from days of manual compilation to minutes. The contract renewal proceeded with the customer's quality team citing the new system as a specific point in the company's favor.
-
-> *"We went from an audit finding that threatened a major contract to using our own compliance system as a selling point in the renewal conversation. That's not a small swing."*
-> - **CFO, Van Damme Landbouw Diensten NV, Belgium**
 
 ## Spreadsheet-Based Compliance vs. Manifera's Audited System
 

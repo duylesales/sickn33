@@ -47,7 +47,7 @@ These assumptions aren't a sign of poor judgment - AI's genuine, well-publicized
 
 ## Why This Matters More for Buyer Trust Than for Technical Correctness Alone
 
-A specific, practical consequence worth naming directly: a farmer or agricultural lender relying on a yield prediction to make a real financial decision - how much input credit to extend, whether a specific insurance product is priced correctly, how to plan storage and logistics capacity - is making that decision based on the confidence the product communicates, not solely on the model's actual underlying accuracy. A product that overstates its precision through a confident single-number forecast, even if the underlying model is genuinely well-built, sets up exactly the kind of trust-damaging mismatch AgroPredikt experienced once real-world variance inevitably diverges from the presented number. Conversely, a product that communicates honest uncertainty from the start, even with a comparatively simpler underlying model, tends to build more durable buyer trust over time, because its stated confidence and its actual reliability stay aligned rather than diverging unpredictably the first time an unusual season occurs.
+A specific, practical consequence worth naming directly: a farmer or agricultural lender relying on a yield prediction to make a real financial decision - how much input credit to extend, whether a specific insurance product is priced correctly, how to plan storage and logistics capacity - is making that decision based on the confidence the product communicates, not solely on the model's actual underlying accuracy. A product that overstates its precision through a confident single-number forecast, even if the underlying model is genuinely well-built, sets up exactly the kind of trust-damaging mismatch the company experienced once real-world variance inevitably diverges from the presented number. Conversely, a product that communicates honest uncertainty from the start, even with a comparatively simpler underlying model, tends to build more durable buyer trust over time, because its stated confidence and its actual reliability stay aligned rather than diverging unpredictably the first time an unusual season occurs.
 
 ## Manifera's Approach: Building Agricultural AI Products With Genuine Domain Rigor
 
@@ -56,16 +56,15 @@ A specific, practical consequence worth naming directly: a farmer or agricultura
 
 This is Dutch Management × Vietnamese Mastery applied to agricultural AI product development itself: governance that scopes yield prediction around genuine agronomic complexity rather than a pure algorithm-quality framing, paired with execution capable of building robust, honestly-calibrated prediction systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for agricultural AI products.
 
-## Case Study: A Plovdiv Startup's Recalibrated Approach
+## Illustrative Scenario: A Plovdiv Startup's Recalibrated Approach
 
-AgroPredikt, a Plovdiv-based agritech startup, had built an initial yield prediction model that performed strongly in historical backtesting and was marketed to early customers with confident, single-number yield forecasts. A season with unusual weather patterns outside the model's historical training range produced predictions that missed actual yields by a meaningfully wider margin than backtesting had suggested, creating real credibility damage with early customers who had reasonably taken the confident point estimates at face value.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Plovdiv-based agritech startup had built an initial yield prediction model that performed strongly in historical backtesting and was marketed to early customers with confident, single-number yield forecasts. A season with unusual weather patterns outside the model's historical training range produced predictions that missed actual yields by a meaningfully wider margin than backtesting had suggested, creating real credibility damage with early customers who had reasonably taken the confident point estimates at face value.
 
 Manifera's Amsterdam team, engaged to rework the product alongside an agronomist consultant, redesigned the model's feature inputs around genuine crop-specific agronomic knowledge, rebuilt the output to communicate a clear confidence range rather than a single number, and implemented a continuous recalibration pipeline incorporating current-season ground truth data as it became available throughout the growing season.
 
-> *"Our backtesting numbers looked great, and we let that confidence show up in how we presented predictions to customers. What we actually needed was to be honest that a single number was never going to be reliable on its own, and to build the ongoing recalibration that makes the range genuinely trustworthy."*
-> - **Co-Founder, AgroPredikt**
-
-AgroPredikt now presents all yield forecasts as a confidence range with explicit scenario assumptions, and its recalibration pipeline has measurably improved live-season prediction accuracy compared to its original static, backtesting-validated-only approach.
+The company now presents all yield forecasts as a confidence range with explicit scenario assumptions, and its recalibration pipeline has measurably improved live-season prediction accuracy compared to its original static, backtesting-validated-only approach.
 
 ## Common Assumption vs. What Reliable Yield Prediction Actually Requires
 

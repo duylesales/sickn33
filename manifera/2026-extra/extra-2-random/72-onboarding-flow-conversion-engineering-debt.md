@@ -43,16 +43,15 @@ The fourth mandate is closing the loop between marketing and engineering with a 
 
 This is Dutch Management × Vietnamese Mastery: European commercial judgment that treats onboarding as revenue infrastructure, paired with execution capacity dedicated specifically to keeping the funnel that pays for marketing's traffic actually working. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how a ring-fenced conversion pod protects marketing's acquisition spend.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Fintech's Silent Funnel Leak
 
-Credito Semplice S.p.A., a Milan-based consumer fintech, had been running paid acquisition campaigns for eight months while a verification-step bug on Safari and iOS silently cost the company roughly 19% of qualified signups, a defect engineering had logged but never scheduled against a roadmap dominated by feature launches. The CMO discovered the scale of the leak only after a funnel audit tied the drop directly to browser-specific session data.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Milan-based consumer fintech had been running paid acquisition campaigns for eight months while a verification-step bug on Safari and iOS silently cost the company roughly 19% of qualified signups, a defect engineering had logged but never scheduled against a roadmap dominated by feature launches. The CMO discovered the scale of the leak only after a funnel audit tied the drop directly to browser-specific session data.
 
 Manifera stood up a dedicated conversion-pod separate from the main roadmap team, fixed the Safari validation defect within the first sprint, and instrumented step-level funnel tracking across the full onboarding flow going forward. Activated users per marketing euro spent improved by 21% within the following quarter, with the dedicated pod continuing to catch and fix smaller conversion leaks before they accumulated into a comparable loss.
-
-> *"We'd been paying full price for traffic that was quietly losing a fifth of itself to a bug everyone knew about and nobody's sprint ever included. Once conversion had its own dedicated engineering capacity, it stopped being the thing that always lost the priority argument."*
-> - **CMO, Credito Semplice S.p.A., Italy**
 
 ## Unowned Onboarding Backlog vs. Manifera's Ring-Fenced Conversion Pod
 

@@ -45,16 +45,15 @@ The fourth question is documented ramp-up velocity. Ask for a specific, named on
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure built to answer every question on this checklist before a CTO has to ask it twice. Review how pods are staffed and governed on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Groningen Energy-Tech Firm's Vendor Reset
 
-Noordveld Energy Systems, a Groningen-based energy-tech company, had selected an offshore development partner based largely on client logos and a competitive day rate, without asking about governance separation or IP assignment specificity. Four months in, the CTO discovered the vendor's IP clause only assigned rights at the corporate level, with no individual engineer NDAs - an exposure that surfaced during early conversations with a prospective Series B investor and had to be renegotiated under time pressure.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Groningen-based energy-tech company had selected an offshore development partner based largely on client logos and a competitive day rate, without asking about governance separation or IP assignment specificity. Four months in, the CTO discovered the vendor's IP clause only assigned rights at the corporate level, with no individual engineer NDAs - an exposure that surfaced during early conversations with a prospective Series B investor and had to be renegotiated under time pressure.
 
 Manifera replaced the engagement with a governance-first structure: individual engineer NDAs, client-owned repositories from day one, and an Amsterdam-based architecture team providing independent sign-off separate from the Vietnam pod's delivery reporting. The renegotiated IP structure cleared investor due diligence on the first pass, and the CTO built the four-question checklist directly into future vendor evaluations.
-
-> *"We'd asked about their process and their people. We never asked who owned the code if something went wrong - and that was the question that actually mattered."*
-> - **CTO, Noordveld Energy Systems**
 
 ## Standard Procurement Checklist vs. Manifera's Governance-First Model
 

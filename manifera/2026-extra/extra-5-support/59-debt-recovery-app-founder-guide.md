@@ -1,8 +1,8 @@
 ---
 title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Debt Recovery App"
-keywords: "mobile app development, mobile application development, build a software, custom software development"
+keywords: "debt recovery app development, debt collection software, incasso software Wki, payment arrangement portal, mobile app development"
 buyer_stage: "Awareness"
-target_persona: "D"
+target_persona: "Non-Technical Founder"
 ---
 
 # What a Non-Technical Founder Should Know About Mobile App Development Before Building a Debt Recovery App
@@ -10,109 +10,196 @@ target_persona: "D"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Building a Debt Recovery App MVP as a Non-Technical Founder",
-  "description": "A step-by-step guide for a non-technical founder scoping a debt recovery app MVP, covering why post-launch payment-completion data architecture matters more than the initial payment-plan UI itself.",
-  "step": [
-    { "@type": "HowToStep", "name": "Understand why payment-completion data, not the launch payment-plan UI, determines a debt recovery app's fate", "text": "Recognize that a debt recovery app's long-term success depends on post-launch data-driven iteration, not the initial build alone." },
-    { "@type": "HowToStep", "name": "Decide on your event tracking and analytics architecture from the start", "text": "Choose a data model capturing granular debtor behavior events, not just aggregate metrics." },
-    { "@type": "HowToStep", "name": "Plan for remote configuration of payment-plan terms", "text": "Build the ability to adjust payment-plan structures and offers without requiring an app store update cycle." },
-    { "@type": "HowToStep", "name": "Scope A/B testing infrastructure as a core capability, not an afterthought", "text": "Design the ability to test variations of payment-reminder messaging with real debtors." }
+  "@type": "Article",
+  "headline": "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Debt Recovery App",
+  "description": "A founder's guide to building a debt recovery app, with a focus on the Netherlands and the EU: regulation of collection services, statutory collection costs, debtor communication and tone, payment arrangements, vulnerable debtors, disputes, data protection, automated decisions and what to build first.",
+  "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "inLanguage": "en",
+  "about": [{"@type": "Thing", "name": "Debt recovery app"}, {"@type": "Thing", "name": "Mobile app development"}],
+  "citation": [
+    {"@type": "CreativeWork", "name": "Rijksoverheid: rules for debt collection services from 1 April 2024", "url": "https://www.rijksoverheid.nl/actueel/nieuws/2024/02/09/per-1-april-regels-voor-incassodienstverlening"},
+    {"@type": "CreativeWork", "name": "Rijksoverheid: no collection costs by unregistered collection service providers", "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/21/geen-incassokosten-bij-niet-geregistreerde-incassodienstverlener"},
+    {"@type": "CreativeWork", "name": "Consumer Credit Directive (EU) 2023/2225", "url": "https://eur-lex.europa.eu/eli/dir/2023/2225/oj"},
+    {"@type": "CreativeWork", "name": "General Data Protection Regulation (EU) 2016/679", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"},
+    {"@type": "CreativeWork", "name": "EU Artificial Intelligence Act, Regulation (EU) 2024/1689", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
+    {"@type": "CreativeWork", "name": "Web Content Accessibility Guidelines 2.2", "url": "https://www.w3.org/TR/WCAG22/"}
   ]
 }
 </script>
 
-A first-time founder building a debt recovery app typically scopes the MVP around the payment-plan UI - a debtor-facing dashboard for viewing balances, selecting a repayment plan, and making a payment - treating the launch build as the product to get right before shipping. For the overwhelming majority of successful debt recovery apps, the launch build is genuinely just the starting point: the actual determinant of whether an app succeeds long-term is how well the founder can observe real debtor behavior after launch and iterate quickly in response, a capability that depends entirely on data and configuration architecture decisions made before launch, not on the launch payment-plan UI itself.
+Debt collection has a poor reputation, often deserved: threatening letters, unclear costs, phone calls at the wrong moments and little room for people who cannot pay. It is also a necessary part of the economy. Businesses need to recover what they are owed, and many debtors want to pay but need clarity, time or a realistic arrangement. Digital tools can improve both sides: fewer letters, faster payments, less stress and fewer costs.
 
-## Step 1: Understand Why Payment-Completion Data, Not the Launch UI, Determines a Debt Recovery App's Fate
+For a non-technical founder, building a debt recovery app is not mainly a design challenge. It is a regulatory, ethical and operational one. In the Netherlands, collection services have been regulated since 2024, consumer collection costs are capped by law and the EU's new consumer credit rules require forbearance before enforcement for credit agreements. Debtors include vulnerable people whose situation can get worse through careless communication. This guide explains the decisions that determine whether your product is compliant, effective and fair.
 
-Debt recovery apps with any meaningful post-launch lifecycle depend on ongoing recovery operations - payment-plan adjustments, re-engagement messaging, and repayment-flow tuning driven by observing how real debtors actually behave, not how the founding team assumed they would behave during development. A founder who treats launch as the finish line, without building the data infrastructure needed to observe and respond to real post-launch debtor behavior, is optimizing for exactly the wrong milestone: launch UI quality matters, but a debt recovery app's actual commercial success is determined considerably more by how effectively the founder can identify and fix the specific reasons debtors abandon a payment plan mid-way or fail to complete their first payment, information that's invisible without genuine, granular behavioral data captured from day one.
+## Key Takeaways
 
-## Step 2: Decide on Your Event Tracking and Analytics Architecture From the Start
+- **Know whether you are a regulated collection service provider.** In the Netherlands, providers must be registered under the Wki.
+- **Collection costs for consumers are capped by law** and can only be charged after a proper reminder.
+- **Tone and timing of communication** affect both recovery rates and debtor wellbeing.
+- **Payment arrangements must be realistic and easy to set up.**
+- **Vulnerable debtors need routes to help**, not escalation.
+- **Data protection and automated decisions** need careful design.
 
-A common early-stage mistake tracks only aggregate metrics - total recovered balance, overall plan-completion percentage, aggregate app opens - without capturing the granular, specific debtor behavior events (which payment-plan screen a debtor abandoned, how long they spent reviewing a specific plan option before dropping off, whether they opened a payment reminder but never completed the linked payment) that actually explain why aggregate numbers look the way they do. Aggregate metrics tell a founder that plan completion or re-engagement is a problem; granular event data is what tells a founder specifically where and why debtors are dropping off, information that's directly actionable for iteration in a way aggregate numbers alone aren't. Building genuine, granular event tracking from the MVP stage, even if the initial analytics dashboard displaying this data is simple, preserves the ability to diagnose specific completion problems as they emerge, rather than having only aggregate numbers that confirm a problem exists without explaining what it actually is.
+## Understand the Regulatory Landscape
 
-## Step 3: Plan for Remote Configuration of Payment-Plan Terms
+In the Netherlands, the Wet kwaliteit incassodienstverlening (Wki) entered into force on 1 April 2024. It introduced a register of collection service providers managed by Justis, the screening agency of the Ministry of Justice and Security, along with quality requirements for collection services. The Inspectorate of Justice and Security supervises compliance. Providers must be registered to operate, and the Dutch government has announced that collection costs may not be charged by a collection service provider that is not registered.
 
-A debt recovery app whose payment-plan structures, installment terms, and settlement offers are hardcoded into the app binary requires a full app store submission and review cycle for even a minor plan adjustment, a process that typically takes days and directly limits how quickly a founder can respond to real debtor behavior signals or a creditor's changing recovery strategy. Building remote configuration capability from the start - letting payment-plan terms, installment structures, and promotional settlement offers be adjusted server-side without requiring a new app build - is a foundational architecture decision that directly determines how quickly a founder can actually act on the completion-rate insights Step 2's data infrastructure surfaces, and retrofitting genuine remote configuration onto an app architected around hardcoded plan parameters is a considerably larger undertaking than building this capability in from the start.
+The Wki covers parties that collect debts for others and also parties that buy debts and then collect them. If your product is software used by creditors or collection agencies, your customers carry the registration duty, but they will expect your software to help them meet the quality requirements, for example around communication, record keeping and complaint handling.
 
-## Step 4: Scope A/B Testing Infrastructure as a Core Capability, Not an Afterthought
+Out-of-court collection costs for consumers are regulated by the Dutch rules on standardisation of extrajudicial collection costs, in force since 2012. These rules cap the amounts that can be charged to consumers according to a statutory scale, and require that the consumer first receives a written reminder giving at least fourteen days to pay without costs, often called the fourteen-day letter. For business debtors, parties have more freedom to agree on costs.
 
-Beyond simply observing debtor behavior and making configuration adjustments based on aggregate judgment, genuinely effective recovery operations depends on the ability to test specific hypotheses directly against real debtor segments - does a specific payment-reminder message actually improve completion rates, does a specific plan-structure variant actually sustain repayment better - through structured A/B testing rather than intuition-based, sequential trial and error. Building even basic A/B testing infrastructure (the ability to serve different reminder-messaging or plan-structure variants to different debtor segments and measure the resulting completion difference) from a reasonably early stage lets a founder make recovery decisions based on genuine evidence specific to its own actual debtor base, rather than intuition or generic collections industry benchmarks that may not accurately reflect how this specific app's specific debtors actually respond.
+Other EU countries have their own rules, and the Consumer Credit Directive (EU) 2023/2225, applicable from 20 November 2026, requires creditors under consumer credit agreements to exercise reasonable forbearance before enforcement proceedings are started, and to have policies for this. If your platform serves lenders, these requirements must be reflected in the workflows.
 
-## Why This Foundation Is Easy to Underweight at MVP Stage
+## Decide Whose Product It Is
 
-A specific reason payment-completion data, remote configuration, and A/B testing infrastructure are easy to deprioritize early: none of these capabilities are visible in a launch demo, since a demo naturally showcases the app's payment-plan UI and dashboard rather than its post-launch operational infrastructure, which by definition has nothing to show before real debtors and real post-launch data exist. This is precisely the trap - the infrastructure that actually determines a debt recovery app's long-term success is invisible at exactly the stage when a founder is making the architecture decisions that determine whether that infrastructure will exist when it's actually needed, immediately after launch when early payment-completion data starts arriving and the founder needs to be able to act on it quickly.
+Debt recovery software comes in several forms:
 
-## Why Investor Conversations Often Ask for This Data Specifically
+1. **Software for creditors** who manage their own receivables: reminders, payment links, arrangements and handover to a collection agency when needed.
+2. **Software for collection agencies**: case management, communication, payment arrangements, legal steps and reporting to clients.
+3. **A debtor portal or app** where people see their debts, ask questions, pay or propose arrangements, offered by a creditor or agency.
+4. **Debt overview and help tools** for consumers with multiple debts, often in cooperation with debt counselling organisations.
 
-A specific, practical reason this infrastructure deserves early investment beyond its direct product value: investors and creditor-partners evaluating a debt recovery app for further funding or a larger portfolio contract typically ask specifically for granular payment-completion and re-engagement data broken down by cohort and drop-off point, not just headline aggregate recovery numbers, since this granular data is what actually lets a sophisticated evaluator distinguish an app with a genuinely fixable completion problem from one with a more fundamental product-fit issue. A founder without this granular data available when these conversations happen is at a real, avoidable disadvantage, unable to make the kind of specific, evidence-based case for the app's potential that a founder with genuine recovery infrastructure and data can make confidently.
+The debtor-facing app is usually the most visible, but its value depends on the case management behind it. Clarify which parts you build and who your paying customer is.
 
-This is a specific, practical reason to treat the data infrastructure described in this article as valuable independent of its role in the founder's own internal iteration process - it's also frequently the specific evidence a founder needs to have ready when pursuing the additional funding or creditor partnerships many debt recovery apps require to reach their full commercial potential beyond what a small founding team's own initial resources can sustain alone.
+## Encode the Rules in the Workflow
 
-## Manifera's Approach: Building Debt Recovery Apps With Genuine Recovery Infrastructure
+Compliance in collections depends on doing the right thing at the right moment. Your system should enforce the sequence rather than relying on staff memory:
 
-- **Amsterdam (Governance/Recovery-Informed Product Scoping):** Dutch project leads scope debt recovery app architecture around genuine post-launch data, configuration, and testing infrastructure from the initial design phase, rather than a launch-UI-first framing.
-- **Vietnam (Execution/Granular Analytics and Remote Configuration Engineering):** The engineering pod builds granular event tracking, remote configuration, and A/B testing infrastructure designed to support genuine data-driven recovery operations from day one.
+- **Reminder before costs**: no collection costs added for consumers until the statutory reminder has been sent and its period has passed.
+- **Cost calculation**: automatic calculation according to the statutory scale for consumers, with the formula and inputs stored.
+- **Communication limits**: rules on frequency, channels and times of contact, configurable per client and jurisdiction.
+- **Disputes**: when a debtor disputes a claim, collection activity pauses until the dispute is handled.
+- **Escalation**: legal steps only after defined conditions and approvals.
+- **Audit trail**: every letter, message, call, payment and change recorded with time and author.
 
-This is Dutch Management × Vietnamese Mastery applied to debt recovery app development itself: governance that scopes the app around its genuine long-term success determinant rather than its most visible launch UI, paired with execution capable of building robust recovery infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for debt recovery app founders.
+Keep these rules configurable and versioned, because they change and differ between countries and creditor policies. A system that hardcodes Dutch rules will be expensive to adapt when you expand.
 
-## Case Study: A Sliema Founder's Recovery Infrastructure Rebuild
+## Communicate in a Way That Gets People to Act
 
-A non-technical founder at Sliema-based startup Rkupru tad-Dejn Sliema had built an initial debt recovery app MVP with a freelance developer, tracking only aggregate recovery metrics with hardcoded payment-plan terms requiring a full app store update for any adjustment. Post-launch, the founder could see plan-completion rates dropping sharply after the second installment but had no granular data explaining why, and correcting even a suspected plan-structure friction issue required a multi-day app store review cycle each time.
+Research and practice in behavioural design for collections show that clear, respectful and specific messages lead to more payments than threatening ones. Many debtors avoid opening letters because they expect bad news. Digital channels make it possible to communicate better:
 
-Manifera's Amsterdam team, engaged for the rebuild, implemented granular event tracking capturing specific plan-abandonment points and reminder-engagement behavior patterns, built remote configuration for payment-plan terms and settlement offers, and added basic A/B testing infrastructure letting the founder test specific completion hypotheses directly against real debtor segments.
+- **Plain language**: what is owed, to whom, for what, by when, and what happens next.
+- **One clear action**: pay now, choose an arrangement or contact us.
+- **Friendly tone**, especially in early stages.
+- **Channel choice**: email, SMS, app notifications, letters, with the debtor's preference respected where possible.
+- **Accessibility**: readable on a phone, understandable for people with limited literacy, and usable with assistive technology, guided by the Web Content Accessibility Guidelines.
+- **Multiple languages** where your debtor population needs them.
 
-> *"We knew completion rates were bad after the second installment but had absolutely no way to know why, and even our best guesses took days to actually test because everything was baked into the app itself. Once we could see specifically where debtors dropped off and adjust our plan terms live without an app store cycle, we finally started actually fixing the real problem instead of guessing at it."*
-> - **Founder, Rkupru tad-Dejn Sliema**
+Test messages and measure their effect, but never test approaches that are misleading or intimidating. Compliance must approve templates.
 
-Rkupru tad-Dejn Sliema identified and corrected a specific installment-timing friction point causing the observed second-payment drop-off within weeks of the rebuild, measurably improving plan-completion rates, and the founder now treats recovery infrastructure as a core, ongoing product investment rather than a one-time launch consideration.
+## Make Payment Arrangements Easy and Realistic
 
-## Launch-UI-First MVP vs. Recovery-Ready Architecture
+Many debtors cannot pay the full amount at once. An app that lets them propose or choose an arrangement within set limits, without phone calls, increases recovery and reduces workload.
 
-| Factor | Launch-UI-First MVP | Recovery-Ready Architecture |
-|---|---|---|
-| Post-launch data | Aggregate metrics only | Granular, diagnosable event data |
-| Payment-plan updates | Requires app store review cycle | Server-side, immediate remote configuration |
-| Hypothesis testing | Intuition-based, sequential guessing | Structured A/B testing against real segments |
-| Ability to respond to completion problems | Slow, limited diagnosis | Fast, evidence-based iteration |
+Design considerations:
 
-## Scoping Your Own Debt Recovery App's Recovery Foundation Correctly
+- **Arrangement rules** per creditor: minimum instalment, maximum term, whether costs and interest continue.
+- **Affordability**: simple questions or links to budget tools help set realistic instalments. Arrangements that fail lead to more costs and stress.
+- **Payment methods**: direct debit for instalments, payment links with local methods such as iDEAL in the Netherlands, and flexibility to change dates.
+- **Missed payments**: friendly reminders and an easy way to adjust before the arrangement is cancelled.
+- **Overview**: the debtor always sees the remaining balance, paid amounts and next due date.
 
-Before building a debt recovery app MVP, invest in granular event tracking, remote configuration, and basic A/B testing infrastructure from the start - an app's long-term success depends considerably more on this post-launch iteration capability than on the launch payment-plan UI itself. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) about scoping a debt recovery app MVP with genuine recovery readiness.
+## Recognise and Support Vulnerable Debtors
 
-## Frequently Asked Questions
+Some debtors are in serious financial difficulty, have multiple debts or face illness, job loss, bereavement or other problems. Escalating collection against them often recovers little and can cause harm. Good practice is to:
 
-### (Scenario: non-technical founder scoping a debt recovery app) Why does recovery infrastructure matter more than the launch payment-plan UI for a debt recovery app's success?
+- **Offer routes to help**, such as links to municipal debt assistance and recognised counselling organisations.
+- **Allow debtors to indicate difficulty** without judgment, and pause or adjust collection accordingly.
+- **Train staff and design scripts** for sensitive conversations.
+- **Record vulnerability carefully**, since information about health or personal circumstances is sensitive personal data, with strict access and clear purpose.
+- **Respect formal debt arrangements**, including statutory debt restructuring, which may require collection to stop.
 
-An app's actual commercial success depends considerably more on effectively observing and responding to real post-launch debtor behavior than on launch UI quality alone, making recovery infrastructure the more decisive investment.
+## Handle Disputes and Complaints Properly
 
-### (Scenario: founder tracking only aggregate metrics) Why isn't tracking overall recovered balance or plan-completion percentage enough to improve a debt recovery app?
+A share of claims are disputed: services not delivered, wrong amounts, debts already paid or identity fraud. Your platform should let debtors raise a dispute with evidence, pause collection, route the case to the creditor and record the outcome. Complaints about the collection process itself must be handled within defined times. Regulators look at how complaints are handled, and good dispute handling avoids pursuing claims that should not be collected.
 
-Aggregate metrics confirm a completion problem exists but don't explain where or why debtors are dropping off, while granular event data provides the specific, actionable information needed to diagnose and fix the actual cause.
+## Protect Data and Be Careful With Automation
 
-### (Scenario: founder with hardcoded payment-plan terms) Why does remote configuration matter more than it initially appears?
+Collection involves personal data about financial difficulties, which people find particularly sensitive. Under the General Data Protection Regulation, you need a legal basis, clear purposes, retention periods, security and transparency. Be careful with data sharing between creditors, agencies and partners, and with enrichment from external sources such as address or phone data providers.
 
-Hardcoded plan parameters require a full app store review cycle for any adjustment, directly limiting how quickly a founder can respond to real debtor behavior signals, while remote configuration enables immediate, server-side adjustments.
+Automation, including scoring models that predict who will pay or decide which action to take, can improve efficiency. It also raises questions. The GDPR restricts decisions based solely on automated processing that significantly affect individuals, and the EU Artificial Intelligence Act classifies certain AI systems in the credit context, such as those used to evaluate creditworthiness of natural persons, as high-risk. Even where your use is not high-risk, document models, test them for unfair outcomes and keep human review for decisions that significantly affect debtors, such as legal escalation.
 
-### (Scenario: founder relying on intuition for messaging design decisions) Should a debt recovery app founder rely on intuition or structured testing for reminder-messaging decisions?
+## Integrate With Creditors and Reconcile Every Payment
 
-Structured A/B testing against real debtor segments provides genuine evidence specific to an app's actual debtor base, more reliable than intuition or generic collections industry benchmarks that may not reflect how this specific app's debtors actually respond.
+Collection starts in the creditor's systems: the invoicing or billing platform, the accounting package or the enterprise resource planning system. Manual handover of claims by spreadsheet causes errors, such as debts already paid being handed over or invoice details missing, and these errors become complaints and disputes. A good platform imports claims through an integration with the creditor's system, including invoice copies, contract references and the reminders already sent, and sends status updates back. Payments must be reconciled precisely. Debtors pay through payment links, bank transfers with or without the right reference, direct debits and sometimes directly to the creditor. Each payment must be matched to the right claim, allocated to principal, interest and costs according to the legal order of allocation and reported to the creditor. Unmatched payments need a work queue. When a debtor pays the creditor directly, the platform must hear about it quickly, or collection continues on a debt that no longer exists, which is one of the fastest ways to generate a justified complaint.
 
-### (Scenario: founder wondering why this gap isn't caught earlier) Why is recovery infrastructure easy to underweight during MVP scoping?
+## Give Creditors Clear Reporting
 
-None of this infrastructure is visible in a launch demo, since it has nothing to show before real debtors and post-launch data exist, making it easy to deprioritize at exactly the stage when the relevant architecture decisions are actually being made.
+Creditors want to know what happens with their claims: amounts recovered, arrangements, disputes, costs and expected outcomes. Provide dashboards and exports per portfolio, with case-level detail available. Transparency builds trust and helps creditors improve their own processes, such as invoicing and early reminders, which prevents debts from reaching collection at all. Reports that show which products, customer segments or invoice types generate the most collection cases are often more valuable to a creditor than the recovery figures themselves.
+
+## Measure Outcomes, Not Just Collections
+
+Track from launch:
+
+- Recovery rate and time to payment by stage and channel.
+- Share of debtors who self-serve: paying or arranging without calls.
+- Arrangement success rate and reasons for failure.
+- Disputes and complaints, and their handling times.
+- Cases referred to debt assistance.
+- Cost per recovered euro.
+
+## Plan for Change
+
+App updates are rarely the bottleneck; Apple typically reviews at least half of submissions within 24 hours and 90 percent within 48 hours. The bottleneck is regulation and client policies embedded in code. Keep templates, cost scales, contact rules and arrangement limits configurable and versioned.
+
+## What to Build First
+
+For a platform serving creditors and agencies in the Netherlands:
+
+1. Case management with claim details, documents and a full audit trail.
+2. Workflow rules for statutory reminders, cost calculation and escalation.
+3. A debtor portal with clear information, payment and arrangements.
+4. Dispute and complaint handling.
+5. Communication templates approved by compliance, with channel preferences.
+6. Vulnerability signals and links to debt assistance.
+7. Creditor reporting and secure, role-based access.
+
+## Common Mistakes
+
+- Adding consumer collection costs without the statutory reminder.
+- Threatening language that reduces engagement and invites complaints.
+- Arrangement rules so strict that most fail.
+- Continuing collection during disputes.
+- Storing vulnerability information without access controls.
+- Hardcoding one country's rules.
+
+## How Manifera Helps Fintech and Collections Founders
+
+Manifera builds platforms for creditors, collection agencies and financial services: case management, rule-based workflows, debtor portals with payments and arrangements, communication engines with approved templates, secure data handling and reporting. Our project leads in Amsterdam, at Herengracht 420, work with you on scope and Dutch and EU requirements, while our engineering teams in Ho Chi Minh City build and test the platform. Since 2014 we have delivered more than 160 projects for over 120 clients. Explore our [mobile app development services](https://www.manifera.com/services/mobile-app-development/) or [talk to our team](https://www.manifera.com/contact-us/).
+
+## Frequently Asked Questions (FAQ)
+
+### (Scenario: founder starting a collection service in the Netherlands) Do I need to register?
+
+Yes, collection service providers, including those that buy and collect debts, must be registered in the register managed by Justis under the Wki, in force since 1 April 2024. Collection costs may not be charged by unregistered providers.
+
+### (Scenario: product team designing reminders) When can collection costs be added for consumers?
+
+Only after the consumer has received a written reminder giving at least fourteen days to pay without costs, and only up to the statutory scale. Build this sequence into the workflow.
+
+### (Scenario: debtor who cannot pay in full) How should the app handle payment arrangements?
+
+Let debtors choose or propose arrangements within creditor rules, check affordability, offer direct debit and allow adjustments before an arrangement is cancelled.
+
+### (Scenario: lender preparing for new EU rules) What does the Consumer Credit Directive require before enforcement?
+
+From 20 November 2026, creditors must exercise reasonable forbearance before enforcement proceedings under consumer credit agreements and have policies for this, which the workflow should support.
+
+### (Scenario: founder adding predictive scoring) Can we automate decisions about escalation?
+
+Be careful. The GDPR restricts significant decisions based solely on automated processing, and AI rules add obligations in some credit contexts. Keep human review for escalation and document your models.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder scoping a debt recovery app) Why does recovery infrastructure matter more than the launch payment-plan UI for a debt recovery app's success?", "acceptedAnswer": { "@type": "Answer", "text": "Success depends considerably more on responding to real post-launch debtor behavior than on launch UI quality alone." } },
-    { "@type": "Question", "name": "(Scenario: founder tracking only aggregate metrics) Why isn't tracking overall recovered balance or plan-completion percentage enough to improve a debt recovery app?", "acceptedAnswer": { "@type": "Answer", "text": "Aggregate metrics confirm a problem exists but don't explain where or why, unlike granular event data that enables diagnosis." } },
-    { "@type": "Question", "name": "(Scenario: founder with hardcoded payment-plan terms) Why does remote configuration matter more than it initially appears?", "acceptedAnswer": { "@type": "Answer", "text": "Hardcoded plan parameters require a full app store cycle for adjustment, while remote configuration enables immediate response." } },
-    { "@type": "Question", "name": "(Scenario: founder relying on intuition for messaging design decisions) Should a debt recovery app founder rely on intuition or structured testing for reminder-messaging decisions?", "acceptedAnswer": { "@type": "Answer", "text": "Structured A/B testing against real debtor segments is more reliable than intuition or generic industry benchmarks." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why this gap isn't caught earlier) Why is recovery infrastructure easy to underweight during MVP scoping?", "acceptedAnswer": { "@type": "Answer", "text": "It has nothing to show in a launch demo before real debtors exist, making it easy to deprioritize during initial scoping." } }
+    {"@type": "Question", "name": "(Scenario: founder starting a collection service in the Netherlands) Do I need to register?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, under the Wki since 1 April 2024, in the register managed by Justis."}},
+    {"@type": "Question", "name": "(Scenario: product team designing reminders) When can collection costs be added for consumers?", "acceptedAnswer": {"@type": "Answer", "text": "Only after a written reminder with at least fourteen days to pay without costs, and within the statutory scale."}},
+    {"@type": "Question", "name": "(Scenario: debtor who cannot pay in full) How should the app handle payment arrangements?", "acceptedAnswer": {"@type": "Answer", "text": "Self-service arrangements within creditor rules, affordability checks, direct debit and easy adjustments."}},
+    {"@type": "Question", "name": "(Scenario: lender preparing for new EU rules) What does the Consumer Credit Directive require before enforcement?", "acceptedAnswer": {"@type": "Answer", "text": "Reasonable forbearance before enforcement and policies for it, from 20 November 2026."}},
+    {"@type": "Question", "name": "(Scenario: founder adding predictive scoring) Can we automate decisions about escalation?", "acceptedAnswer": {"@type": "Answer", "text": "Keep human review for significant decisions and document models, given GDPR and AI rules."}}
   ]
 }
 </script>

@@ -45,16 +45,15 @@ The risk compounds over time in a way that's easy to underestimate at the start:
 
 This is Dutch Management × Vietnamese Mastery: coordination internalized inside the delivery unit instead of pushed onto your own leadership's calendar. Learn how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) are structured as accountable pods rather than a roster of independent contractors.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nijmegen Edtech Platform's Coordination Overload
 
-Leerbron Edtech, a Nijmegen-based education technology platform, had sourced five freelancers from a marketplace to build out a new assessment engine under time pressure. Within ten weeks, the VP of Engineering was spending an estimated 15 hours a week personally reconciling inconsistent architectural approaches between contractors, chasing two who had gone unresponsive mid-task, and manually testing code that arrived with no shared quality bar. The assessment engine shipped six weeks late and needed a significant internal rework pass before it was production-stable.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Nijmegen-based education technology platform had sourced five freelancers from a marketplace to build out a new assessment engine under time pressure. Within ten weeks, the VP of Engineering was spending an estimated 15 hours a week personally reconciling inconsistent architectural approaches between contractors, chasing two who had gone unresponsive mid-task, and manually testing code that arrived with no shared quality bar. The assessment engine shipped six weeks late and needed a significant internal rework pass before it was production-stable.
 
 Manifera replaced the marketplace arrangement with a five-person dedicated pod under a single tech lead. The Amsterdam team defined the shared process standards - code review, testing coverage, documentation discipline - before the pod's first sprint; the Vietnam pod executed as one coordinated unit, ramping up on the existing (partially rebuilt) codebase in three weeks. The VP of Engineering's coordination time dropped to under two hours a week, spent on sprint reviews rather than firefighting, and the next major feature shipped on schedule.
-
-> *"I went from managing five separate relationships to managing one accountable team. That's most of my week back."*
-> - **VP of Engineering, Leerbron Edtech**
 
 ## Legacy Agency vs. Manifera Pod
 

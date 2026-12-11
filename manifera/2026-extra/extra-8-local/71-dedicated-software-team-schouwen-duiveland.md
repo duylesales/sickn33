@@ -64,16 +64,15 @@ Schouwen-Duiveland's economy is unusually concentrated around this exact rhythm:
 
 This is European project governance paired with Southeast Asian engineering talent, applied specifically to a business with a hard seasonal clock. Read more about how we structure standing teams on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Aviation MRO Platform That Stopped Rebuilding Its Team Every Quarter
 
-Nordholm Flight Systems AB, an aircraft-maintenance scheduling software provider based in Gothenburg, Sweden, faced a related version of the same problem: unpredictable demand spikes tied to airline fleet maintenance cycles left their four-person core team either idle or overwhelmed, and a revolving door of contractors meant every quarter started with re-explaining the same regulatory compliance logic to someone new.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An aircraft-maintenance scheduling software provider based in Gothenburg, Sweden faced a related version of the same problem: unpredictable demand spikes tied to airline fleet maintenance cycles left their four-person core team either idle or overwhelmed, and a revolving door of contractors meant every quarter started with re-explaining the same regulatory compliance logic to someone new.
 
 Manifera embedded a dedicated Autonomous Pod that stayed with the platform across six consecutive quarters, decoupling the maintenance-scheduling engine from the reporting and compliance-documentation modules so each could scale independently. The pod built up deep domain knowledge of EASA maintenance-interval rules that no rotating contractor ever had time to acquire, cutting the time to ship a new compliance rule change from six weeks to eight days. Just as importantly, the same two senior engineers who scoped the original service split in month one were still the ones reviewing pull requests eighteen months later - a level of continuity Nordholm's previous contractor-based model had never once achieved across three years of trying.
-
-> *"We stopped losing the first three weeks of every engagement to re-explaining our own domain. The team that shipped last quarter's feature is the same team shipping this quarter's - that continuity alone changed what we could commit to on our own roadmap."*
-> - **VP of Engineering, Nordholm Flight Systems AB, Sweden**
 
 ## Freelancer Rotation vs. Manifera Dedicated Pod
 

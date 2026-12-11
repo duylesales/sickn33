@@ -55,16 +55,15 @@ Midden-Drenthe sits in one of the Netherlands' more concentrated agri-food produ
 
 Combining Scrum discipline from the Netherlands with Vietnam's deep technical talent pool turns "outsourcing IT projects" from a euphemism for handing off risk into a genuinely lower-risk delivery model. More detail on the approach is on the [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Loire Valley Agri-Cooperative That Rescoped Its Way to Success
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A dairy and produce cooperative operating across the Loire Valley region of France had spent eight months and a significant six-figure budget on a monolithic traceability platform meant to satisfy new EU reporting requirements, only to discover at UAT that the integration with its 15-year-old ERP couldn't support the real-time data the compliance module needed. The entire delivery was at risk of missing its regulatory deadline.
 
 Manifera's team re-scoped the remaining work into four two-week increments, starting with the highest-risk integration boundary first rather than saving it for last, and delivered a working traceability module that met the compliance deadline using a middleware layer that read from the ERP's existing batch exports instead of waiting for a full ERP upgrade that wasn't in scope or budget.
-
-> *"We'd been building for eight months without ever testing the one integration that actually mattered. Manifera tested it first, in week one, and that changed everything about how the rest of the project went."*
-> - **Head of IT, Agricultural Cooperative, France**
 
 ## Monolithic Delivery vs. Incremental Outsourced Delivery
 

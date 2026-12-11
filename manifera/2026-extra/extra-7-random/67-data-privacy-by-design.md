@@ -45,16 +45,15 @@ A privacy policy is a promise; an architecture is a constraint. A company can pr
 
 This is Dutch Management × Vietnamese Mastery: European privacy engineering discipline defining what genuine structural privacy requires, paired with execution capacity that builds it into the system rather than the policy binder. Learn more about [Manifera's web application development](https://www.manifera.com/services/web-app-develop/) and how privacy by design turns a promise into a property the architecture actually enforces.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Tampere Health-Tech Platform's Logging Leak
 
-Tampereen Ohjelmistotalo Oy, a Tampere-based health-tech scheduling platform, discovered during an internal review that its error-tracking service had been silently capturing full API request payloads - including patient names and appointment details - in plaintext for over a year, sent directly to a third-party logging vendor with no data processing agreement covering that specific data category. No breach had occurred, but the exposure had existed the entire time, invisible to the engineering team.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Tampere-based health-tech scheduling platform discovered during an internal review that its error-tracking service had been silently capturing full API request payloads - including patient names and appointment details - in plaintext for over a year, sent directly to a third-party logging vendor with no data processing agreement covering that specific data category. No breach had occurred, but the exposure had existed the entire time, invisible to the engineering team.
 
 Manifera's team audited every logging and observability integration across the platform, implemented framework-level redaction for sensitive fields before any log left the application, and rebuilt the analytics layer to use pseudonymized identifiers by default. The company now runs a lightweight privacy impact assessment on every feature touching patient data before it ships.
-
-> *"We'd been leaking real patient data into a third-party tool for over a year and had no idea, because nobody was looking at the architecture - everyone was looking at the privacy policy. That's the gap Manifera actually closed."*
-> - **CTO, Tampereen Ohjelmistotalo Oy, Finland**
 
 ## Policy-Level Privacy vs. Manifera's Privacy Engineering
 

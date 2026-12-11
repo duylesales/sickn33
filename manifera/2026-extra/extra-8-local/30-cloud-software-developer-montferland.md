@@ -73,16 +73,15 @@ Montferland sits along the Achterhoek and Liemers border region directly against
 
 This structure lets the migration proceed now, on a defined timeline, rather than remaining hostage to a single unfilled local role in a genuinely thin cross-border labor market. See the model in full on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Logistics Firm That Stopped Waiting for One Perfect Hire
 
-Peeters Logistiek Solutions NV, a Belgian freight and warehouse-logistics technology company operating close to the Dutch-German border, had an open senior cloud engineering role sitting unfilled for five months while its route-optimization platform continued running on manually resized, fixed-capacity infrastructure through two consecutive peak shipping seasons. The CTO had begun to accept that the cloud migration might simply not happen until the hiring market improved.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Belgian freight and warehouse-logistics technology company operating close to the Dutch-German border had an open senior cloud engineering role sitting unfilled for five months while its route-optimization platform continued running on manually resized, fixed-capacity infrastructure through two consecutive peak shipping seasons. The CTO had begun to accept that the cloud migration might simply not happen until the hiring market improved.
 
 Manifera's Autonomous Pod took on the containerization and auto-scaling migration directly, building the target architecture in Terraform with cost governance controls from day one, and tuning auto-scaling policies against two years of historical peak-season traffic data. The platform cut over to elastic infrastructure five weeks before the next peak season, handled that season's traffic without a single manual capacity intervention, and left full documentation ready for the local hire who eventually joined the team four months later.
-
-> *"We had accepted that this project was just stuck until we found the right person locally. It turned out we didn't need to wait - we needed a different way to get the work done while that search continued."*
-> - **CTO, Peeters Logistiek Solutions NV, Belgium**
 
 ## Stalled Local Hiring vs. Manifera's Parallel Capacity Model
 

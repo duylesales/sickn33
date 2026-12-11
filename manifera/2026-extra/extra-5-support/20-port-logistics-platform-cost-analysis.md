@@ -62,16 +62,15 @@ An operator weighing whether to budget for this kind of pre-rollout simulated lo
 
 This is Dutch Management × Vietnamese Mastery applied to port logistics platform cost estimation itself: governance that scopes the full, realistic cost picture including scheduling, data ingestion, and documentation requirements before a project begins, paired with execution capable of building genuinely production-ready, multi-port platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for port operators and multi-port logistics companies.
 
-## Case Study: A Duisburg Operator's Corrected Platform Budget
+## Illustrative Scenario: A Duisburg Operator's Corrected Platform Budget
 
-Binnenhafen Logistik Duisburg, a Duisburg-based inland port and freight logistics operator, had received an initial platform quote from a previous vendor validated against a single-berth pilot with a small number of test vessels, without a corresponding cost model for the operator's actual planned expansion to coordinate scheduling and customs documentation across several additional inland and coastal ports serving a considerably wider set of destination countries.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Duisburg-based inland port and freight logistics operator had received an initial platform quote from a previous vendor validated against a single-berth pilot with a small number of test vessels, without a corresponding cost model for the operator's actual planned expansion to coordinate scheduling and customs documentation across several additional inland and coastal ports serving a considerably wider set of destination countries.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling scheduling concurrency, AIS ingestion reliability, multi-country documentation complexity, and multi-port infrastructure against the operator's realistic expansion plan, revealing that scheduling engineering and customs documentation alone represented a substantially larger investment than the original pilot-validated quote had suggested.
 
-> *"Our single-berth pilot looked completely manageable. It wasn't until we modeled what actually happens once we're coordinating scheduling and customs paperwork across several ports and a much wider set of destination countries that the real engineering picture looked meaningfully different, but it was the number we needed before committing to an expansion timeline."*
-> - **CTO, Binnenhafen Logistik Duisburg**
-
-Binnenhafen Logistik Duisburg proceeded with a realistically scoped platform build meeting its actual multi-port and multi-country requirements, avoiding an expansion-stage scheduling and customs-documentation crisis its original pilot-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual multi-port and multi-country requirements, avoiding an expansion-stage scheduling and customs-documentation crisis its original pilot-validated estimate would have risked.
 
 ## Pilot-Validated Estimate vs. Realistic Scoped Estimate
 

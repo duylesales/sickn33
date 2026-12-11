@@ -47,16 +47,15 @@ None of this replaces evaluating delivery quality and cost - it sits underneath 
 
 This is Dutch Management × Vietnamese Mastery in practice - an EU-domiciled contracting layer that makes offshore execution legally and financially clean for a Netherlands-based buyer. Review the contracting structure on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Logistics Group's Legal Due Diligence Finding
 
-Scheldt Logistics Group, an Antwerp-based freight and warehousing software provider, had contracted directly with a non-EU offshore vendor to outsource developers for its warehouse-management platform. During due diligence ahead of a planned acquisition, the buyer's legal team flagged that the vendor contract named a jurisdiction outside the EU with no local entity, that no GDPR-compliant DPA existed covering the vendor's staging-environment access to customer shipment data, and that VAT treatment on the invoices had been handled incorrectly for eighteen months.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Antwerp-based freight and warehousing software provider had contracted directly with a non-EU offshore vendor to outsource developers for its warehouse-management platform. During due diligence ahead of a planned acquisition, the buyer's legal team flagged that the vendor contract named a jurisdiction outside the EU with no local entity, that no GDPR-compliant DPA existed covering the vendor's staging-environment access to customer shipment data, and that VAT treatment on the invoices had been handled incorrectly for eighteen months.
 
 Manifera restructured the engagement under its Amsterdam entity as contracting party, executed a proper DPA covering the Vietnam pod's data access scope, and corrected the invoicing structure to standard intra-EU VAT treatment - resolving all three findings before the acquisition's legal review closed. The CFO reported the restructuring added no material delay to the transaction timeline, where the original vendor relationship, left unresolved, would have been a documented deal risk.
-
-> *"We found out during due diligence that our vendor contract was essentially unenforceable. Restructuring it under an EU entity was the fastest legal fix we've ever executed."*
-> - **CFO, Scheldt Logistics Group, Antwerp**
 
 ## Non-EU Contracting Entity vs. Manifera's Amsterdam Structure
 

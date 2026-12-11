@@ -43,16 +43,15 @@ The fourth mandate is ongoing automated license scanning integrated into the CI/
 
 This is Dutch Management × Vietnamese Mastery: European legal-commercial judgment applied to a risk that's invisible until an external party looks for it, paired with execution capacity that closes the gap before that external party is a due-diligence team on a deal clock. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proactive license compliance protects a funding round or acquisition from a preventable, last-minute complication.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Athens SaaS Company's Series B Diligence Flag
 
-Ψηφιακές Λύσεις Α.Ε., an Athens-based SaaS company mid-way through Series B due diligence, had its investors' legal team flag three transitively-included AGPL-licensed dependencies buried in the codebase's node_modules tree, creating genuine uncertainty about whether portions of the proprietary platform were subject to copyleft disclosure obligations. The deal timeline paused for two weeks while the finding was assessed.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Athens-based SaaS company mid-way through Series B due diligence had its investors' legal team flag three transitively-included AGPL-licensed dependencies buried in the codebase's node_modules tree, creating genuine uncertainty about whether portions of the proprietary platform were subject to copyleft disclosure obligations. The deal timeline paused for two weeks while the finding was assessed.
 
 Manifera ran a full license audit, confirmed the AGPL packages could be replaced with permissively-licensed alternatives without functional impact, completed the replacement within one week, and integrated automated license scanning into the CI/CD pipeline to prevent recurrence. The Series B closed on a revised but acceptable timeline, and the company's subsequent Series C due diligence process, eighteen months later, cleared the license review with zero findings.
-
-> *"We lost two weeks of deal momentum to packages nobody at the company had ever consciously chosen to include. The second time, the scan came back clean before the investors even asked, because we'd already been checking continuously for eighteen months."*
-> - **CFO, Ψηφιακές Λύσεις Α.Ε., Greece**
 
 ## Unaudited Dependency Tree vs. Manifera's Governed License Compliance
 

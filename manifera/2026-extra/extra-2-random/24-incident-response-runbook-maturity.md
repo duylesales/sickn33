@@ -45,16 +45,15 @@ The fourth pillar is chaos engineering or, at minimum, structured incident simul
 
 This is Dutch Management × Vietnamese Mastery: governance that pre-authorizes response authority, paired with a team that executes recovery procedures at speed instead of improvising them. Review how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure genuine round-the-clock incident coverage.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lisbon Payments Processor's Settlement Outage
 
-Cortexa Pay, a Lisbon-based payments processor, suffered a settlement-service outage that took ninety minutes to resolve because the on-call engineer, a recent hire, had no documented failover procedure and had to wake the original architect to walk through the fix by phone. The postmortem - the first one the company had ever formally run - surfaced that not a single production system had a tested runbook, despite two years of continuous operation.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Lisbon-based payments processor suffered a settlement-service outage that took ninety minutes to resolve because the on-call engineer, a recent hire, had no documented failover procedure and had to wake the original architect to walk through the fix by phone. The postmortem - the first one the company had ever formally run - surfaced that not a single production system had a tested runbook, despite two years of continuous operation.
 
 Manifera was engaged to build a full incident-response framework: failure-mode-mapped runbooks for every production system, a pre-authorized escalation matrix naming who could act without waking a VP, and a quarterly simulated-incident exercise to stress-test the procedures before a real outage did. Within four months, Cortexa ran its first fully self-resolved 3 a.m. incident - a database failover completed in eighteen minutes by an on-call engineer who had rehearsed the exact scenario six weeks earlier.
-
-> *"The difference wasn't that incidents stopped happening. It's that they stopped being emergencies."*
-> - **VP of Engineering, Cortexa Pay**
 
 ## Legacy Agency vs. Manifera Pod
 

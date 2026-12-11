@@ -47,7 +47,7 @@ This is exactly why a legaltech platform build benefits disproportionately from 
 
 ## Why Smaller Firms Face This Risk More Acutely, Not Less
 
-It's worth naming directly that this isn't primarily a large-firm or large-enterprise problem despite the scale of the case study above. A smaller law firm or a legaltech startup building its first internal or client-facing platform often has less internal litigation support technology expertise to catch this gap during scoping than a large firm with a dedicated legal technology function would, while facing exactly the same real procedural and defensibility stakes the moment a matter is actually contested. This makes external expertise specifically covering both the engineering and legal procedural dimensions of the build disproportionately valuable for exactly the organizations least likely to already have it in-house, rather than a consideration that only matters once a firm reaches a certain size.
+It's worth naming directly that this isn't primarily a large-firm or large-enterprise problem despite the scale of the scenario above. A smaller law firm or a legaltech startup building its first internal or client-facing platform often has less internal litigation support technology expertise to catch this gap during scoping than a large firm with a dedicated legal technology function would, while facing exactly the same real procedural and defensibility stakes the moment a matter is actually contested. This makes external expertise specifically covering both the engineering and legal procedural dimensions of the build disproportionately valuable for exactly the organizations least likely to already have it in-house, rather than a consideration that only matters once a firm reaches a certain size.
 
 ## Manifera's Approach: Building Legal Data Platforms Aligned With Real Procedural Requirements
 
@@ -56,16 +56,15 @@ It's worth naming directly that this isn't primarily a large-firm or large-enter
 
 This is Dutch Management × Vietnamese Mastery applied to legaltech platform development itself: governance that scopes data architecture around genuine legal procedural requirements from the start, paired with execution capable of building the auditable, defensible data structures those requirements actually demand. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for legaltech and e-discovery platforms.
 
-## Case Study: A Liège Law Firm's Corrected Platform Architecture
+## Illustrative Scenario: A Liège Law Firm's Corrected Platform Architecture
 
-Meuse Avocats, a Liège-based law firm building a custom internal e-discovery tool for a specific ongoing regulatory investigation, had commissioned a previous vendor to build a document review platform focused primarily on search speed and reviewer interface usability, with legal hold tracking implemented as a simple status field on each document rather than an auditable, structured process.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Liège-based law firm building a custom internal e-discovery tool for a specific ongoing regulatory investigation had commissioned a previous vendor to build a document review platform focused primarily on search speed and reviewer interface usability, with legal hold tracking implemented as a simple status field on each document rather than an auditable, structured process.
 
 Manifera's Amsterdam team, engaged after the firm's litigation support counsel raised concerns about the platform's defensibility ahead of a document production deadline, rebuilt the legal hold and chain of custody tracking around EDRM-aligned stages, implementing an auditable record of exactly when each custodian's data was placed on hold, collected, and processed, with every subsequent action logged in a reconstructable, defensible sequence.
 
-> *"The review interface was genuinely fast and pleasant to use. What we actually needed to survive scrutiny was proof of exactly what happened to every document at every stage, and that had never been built in from the start."*
-> - **Litigation Support Director, Meuse Avocats**
-
-Meuse Avocats now requires explicit EDRM-stage alignment review for any legal technology platform before it's used on a live matter, treating defensibility architecture as a non-negotiable requirement distinct from and prior to any interface or search functionality evaluation.
+The company now requires explicit EDRM-stage alignment review for any legal technology platform before it's used on a live matter, treating defensibility architecture as a non-negotiable requirement distinct from and prior to any interface or search functionality evaluation.
 
 ## Generic Document Management vs. EDRM-Aligned Architecture
 

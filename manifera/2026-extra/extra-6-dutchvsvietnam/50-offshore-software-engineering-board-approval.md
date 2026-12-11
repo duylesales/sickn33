@@ -49,16 +49,15 @@ A CFO who can answer all five with specifics - not reassurances - gets budget ap
 
 This is Dutch Management × Vietnamese Mastery applied to board-level accountability itself: governance built to survive board scrutiny, paired with execution capable of delivering against it. Review the governance model on Manifera's [offshore software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Logistics Firm's Second Board Attempt
 
-Scheldekaai Logistiek Systemen, an Antwerp-based logistics technology firm, had its first offshore software engineering budget proposal rejected by the board after the CFO couldn't answer questions about IP assignment timing and delivery accountability beyond "the vendor has a good reputation." The board specifically flagged the lack of an independent governance layer and asked for a restructured proposal before reconsidering.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Antwerp-based logistics technology firm had its first offshore software engineering budget proposal rejected by the board after the CFO couldn't answer questions about IP assignment timing and delivery accountability beyond "the vendor has a good reputation." The board specifically flagged the lack of an independent governance layer and asked for a restructured proposal before reconsidering.
 
 Manifera was engaged to restructure the engagement around Amsterdam-held governance with day-one IP assignment, independently verified delivery milestones, and a documented pod-continuity structure. The CFO returned to the board with specific, contractual answers to each of the five accountability questions, and the revised proposal was approved in a single meeting.
-
-> *"The first time, we had a great cost case and nothing else. The second time, we had answers to every question the board actually cared about, and that's what got it approved."*
-> - **CFO, Scheldekaai Logistiek Systemen**
 
 ## Cost-Only Proposal vs. Board-Ready Governance Proposal
 

@@ -43,16 +43,15 @@ Observability has to scale alongside the decomposition - distributed tracing bec
 
 Think of it as a bridge between European business standards and APAC development velocity - the governance stays in Amsterdam, the build speed lives in Vietnam. See how this fits your platform on our [web app development page](https://www.manifera.com/services/web-app-develop/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Lyon SaaS Platform That Outgrew Its Own Architecture
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A consumer productivity SaaS company based in Lyon, France, had built its entire platform as a single Rails monolith that served it well through its first 50,000 users. Past that point, a viral feature launch drove a signup surge that repeatedly took the platform offline, with root-cause analysis each time pointing to a different module starving shared database connections under load.
 
 Manifera mapped the monolith's bounded contexts and extracted the three highest-risk modules - notifications, file processing, and the analytics pipeline - into independently deployed services with dedicated resource limits, using the strangler fig pattern over a ten-week engagement. The next growth campaign drove a similar signup surge with zero platform-wide outages; the analytics pipeline alone slowed under load, isolated from every other function.
-
-> *"We used to hold our breath every time marketing planned a campaign. Now a spike in one part of the system just... stays in that part of the system."*
-> - **VP of Engineering, Consumer SaaS Platform, France**
 
 ## Monolith-First Agency vs. Manifera Microservices Pod
 

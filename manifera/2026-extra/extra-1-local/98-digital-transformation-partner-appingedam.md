@@ -43,16 +43,15 @@ The third is realistic disaster-recovery testing - actually rehearsing a recover
 
 This is Dutch Management × Vietnamese Mastery - digital transformation engineered for genuine operational resilience, not just feature velocity. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Chilean Regional-Infrastructure Firm's Untested Recovery Plan
 
-Infraestructura Regional Andina S.A., a regional-infrastructure technology company based in Concepción, Chile - itself in a seismically active region - had a documented disaster-recovery plan that had never been actually rehearsed, and when a regional network disruption occurred, the recovery process took over eleven hours because several assumptions in the untested plan turned out to be wrong under real conditions.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A regional-infrastructure technology company based in Concepción, Chile - itself in a seismically active region - had a documented disaster-recovery plan that had never been actually rehearsed, and when a regional network disruption occurred, the recovery process took over eleven hours because several assumptions in the untested plan turned out to be wrong under real conditions.
 
 Manifera rebuilt the platform's architecture with geographic redundancy and graceful degradation, and instituted a quarterly disaster-recovery rehearsal as standard practice. The next comparable regional disruption was handled with under forty minutes of critical-function downtime, with the rehearsed recovery plan performing exactly as tested.
-
-> *"We had a plan. We'd just never actually run it, and it turned out a plan that's only been read, not rehearsed, is closer to a hope than a plan. Now we know exactly how long recovery actually takes, because we've done it for real, on purpose, before we ever needed to."*
-> - **CTO, Infraestructura Regional Andina S.A., Chile**
 
 ## Feature-Focused Delivery vs. Manifera's Resilience-Engineered Platform
 

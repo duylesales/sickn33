@@ -51,7 +51,7 @@ A consistent pattern across EV fleet platform cost underestimation: an initial d
 
 ## Why Phasing the Fleet Transition Manages This Cost More Realistically
 
-A practical budgeting lever specifically relevant to the constrained optimization complexity this article describes, illustrated by Nordlogistik's situation below: rather than transitioning an entire fleet to electric simultaneously, a phased transition that grows the electric fleet gradually relative to available charging infrastructure lets an organization validate its charging orchestration and range prediction systems under genuinely manageable early conditions, correcting scoping assumptions before the full fleet's charging demand actually exceeds what a smaller-scale validation phase would reveal as constrained.
+A practical budgeting lever specifically relevant to the constrained optimization complexity this article describes, illustrated by the company's situation below: rather than transitioning an entire fleet to electric simultaneously, a phased transition that grows the electric fleet gradually relative to available charging infrastructure lets an organization validate its charging orchestration and range prediction systems under genuinely manageable early conditions, correcting scoping assumptions before the full fleet's charging demand actually exceeds what a smaller-scale validation phase would reveal as constrained.
 
 This phasing approach doesn't change the total eventual engineering investment a full fleet transition requires, but it meaningfully reduces the risk of discovering a genuine charging capacity or optimization gap only once the full fleet is already electric and actively competing for constrained charging infrastructure - a considerably more disruptive and costly discovery than encountering the same gap during an earlier, smaller-scale phase where charging infrastructure can still be adjusted or expanded before it becomes an active operational constraint on daily fleet operations.
 
@@ -62,16 +62,15 @@ This phasing approach doesn't change the total eventual engineering investment a
 
 This is Dutch Management × Vietnamese Mastery applied to EV fleet platform cost estimation itself: governance that scopes the full, realistic cost picture including charging infrastructure complexity before a project begins, paired with execution capable of building genuinely constrained-optimization-capable fleet infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for EV fleet management platforms.
 
-## Case Study: A Umeå Logistics Company's Corrected EV Fleet Budget
+## Illustrative Scenario: A Umeå Logistics Company's Corrected EV Fleet Budget
 
-Nordlogistik, an Umeå-based logistics company transitioning its delivery fleet to electric vehicles, had received an initial fleet management platform quote from a previous vendor based on a small pilot fleet with ample dedicated charging capacity, without a corresponding cost model for the company's planned full fleet transition, which would require genuine charging schedule optimization across a depot with meaningfully constrained charging point capacity relative to planned fleet size.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Umeå-based logistics company transitioning its delivery fleet to electric vehicles had received an initial fleet management platform quote from a previous vendor based on a small pilot fleet with ample dedicated charging capacity, without a corresponding cost model for the company's planned full fleet transition, which would require genuine charging schedule optimization across a depot with meaningfully constrained charging point capacity relative to planned fleet size.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling charging optimization complexity, multi-vendor vehicle and charging network integration, and demand charge management against the company's full planned fleet transition, revealing that charging orchestration and grid impact management alone represented a substantially larger engineering investment than the original pilot-scale quote had suggested.
 
-> *"Our pilot ran great because we had way more charging capacity than vehicles at that small scale. The real picture, once we modeled our actual full fleet against our actual depot's charging capacity, was a genuinely harder optimization problem than the pilot ever let us see."*
-> - **CTO, Nordlogistik**
-
-Nordlogistik proceeded with a realistically scoped platform build including genuine constrained charging optimization and demand charge management, avoiding the significant utility demand charges an unmanaged full-fleet charging rollout would otherwise have triggered.
+The company proceeded with a realistically scoped platform build including genuine constrained charging optimization and demand charge management, avoiding the significant utility demand charges an unmanaged full-fleet charging rollout would otherwise have triggered.
 
 ## Demo-Based Estimate vs. Realistic Scoped Estimate
 

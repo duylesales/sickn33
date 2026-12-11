@@ -43,16 +43,15 @@ The fourth mandate is honest cost modeling: before committing to multi-cloud, ca
 
 This is Dutch Management × Vietnamese Mastery: European governance pragmatism that refuses to let a board-driven buzzword drive architecture decisions without honest cost-benefit analysis, paired with execution capacity that can build whichever cloud strategy the analysis recommends. Learn more about [Manifera's cloud migration services](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/) and how cloud-strategy decisions are made on economics rather than anxiety.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna InsurTech's Expensive Lesson in Cloud Diversification
 
-Kaspar Re, a Vienna-based insurance-technology platform, was directed by their board to implement a multi-cloud strategy after a competitor experienced a prolonged AWS outage. The engineering team spent ten months building parallel infrastructure on GCP for their claims-processing workload. The result: claims processing ran on GCP, but it depended on the customer database, the notification service, and the document-storage system - all of which remained on AWS. A GCP-specific outage would have no effect on most customers. An AWS outage would take down everything, including the claims processing running on GCP, because the cross-cloud data dependencies were never addressed. The monthly cloud spend had increased from €38,000 to €71,000, and the team now needed GCP expertise in addition to AWS expertise.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-Manifera was brought in to assess whether the multi-cloud architecture was delivering the resilience the board expected. The assessment revealed that a multi-region AWS deployment (eu-west-1 primary, eu-central-1 failover) would deliver higher effective uptime than the current multi-cloud setup, at roughly 40% lower cost, because it eliminated cross-cloud data-transfer latency, unified the tooling and operational expertise, and could use AWS-native managed services rather than their more expensive cloud-portable equivalents. Kaspar Re migrated the GCP workloads back to AWS, implemented multi-region failover for the critical path, and reduced their monthly cloud spend to €52,000 while improving their actual resilience posture.
+A Vienna-based insurance-technology platform was directed by their board to implement a multi-cloud strategy after a competitor experienced a prolonged AWS outage. The engineering team spent ten months building parallel infrastructure on GCP for their claims-processing workload. The result: claims processing ran on GCP, but it depended on the customer database, the notification service, and the document-storage system - all of which remained on AWS. A GCP-specific outage would have no effect on most customers. An AWS outage would take down everything, including the claims processing running on GCP, because the cross-cloud data dependencies were never addressed. The monthly cloud spend had increased from €38,000 to €71,000, and the team now needed GCP expertise in addition to AWS expertise.
 
-> *"The board wanted multi-cloud because it sounded safer. The math showed that multi-region on a single provider was cheaper, simpler, and actually more resilient for our specific risk profile."*
-> - **CTO, Kaspar Re**
+Manifera was brought in to assess whether the multi-cloud architecture was delivering the resilience the board expected. The assessment revealed that a multi-region AWS deployment (eu-west-1 primary, eu-central-1 failover) would deliver higher effective uptime than the current multi-cloud setup, at roughly 40% lower cost, because it eliminated cross-cloud data-transfer latency, unified the tooling and operational expertise, and could use AWS-native managed services rather than their more expensive cloud-portable equivalents. The company migrated the GCP workloads back to AWS, implemented multi-region failover for the critical path, and reduced their monthly cloud spend to €52,000 while improving their actual resilience posture.
 
 ## Multi-Cloud vs. Multi-Region vs. Single-Region
 

@@ -45,16 +45,15 @@ The economic mandate follows directly: infrastructure complexity has an ongoing 
 
 This is Dutch Management × Vietnamese Mastery: architecture decisions grounded in what the organization actually needs, executed by a team that can rebuild the infrastructure layer without disrupting what's currently shipping. Explore how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) approach infrastructure right-sizing for growth-stage companies.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A The Hague Insurtech's Platform Team Overhead
 
-Zeker Verzekeringen, a The Hague-based insurtech platform, had built out a full Kubernetes and service-mesh infrastructure two years earlier, anticipating rapid scale that hadn't materialized at the pace projected. Twelve "microservices" shared one Postgres instance and deployed together via a coordinated release train every two weeks - functionally a monolith, but with a four-person platform team required just to keep the cluster, mesh, and CI pipelines running, consuming nearly a third of total engineering headcount for infrastructure that delivered no independent-deploy benefit.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A The Hague-based insurtech platform had built out a full Kubernetes and service-mesh infrastructure two years earlier, anticipating rapid scale that hadn't materialized at the pace projected. Twelve "microservices" shared one Postgres instance and deployed together via a coordinated release train every two weeks - functionally a monolith, but with a four-person platform team required just to keep the cluster, mesh, and CI pipelines running, consuming nearly a third of total engineering headcount for infrastructure that delivered no independent-deploy benefit.
 
 Manifera's pod audited the actual coupling between services and found none of the three independence criteria - independent scaling, independent deployment, independent failure - were being met. The Amsterdam team defined a consolidation plan: collapsing the distributed monolith into a well-modularized single deployable with clean internal boundaries, while preserving the option to re-extract services later if team growth justified it. The Vietnam pod executed the consolidation over eight weeks, reducing the platform team's operational burden enough to reassign two engineers back to product work, and cutting cloud infrastructure spend by 40%.
-
-> *"We were paying microservices tax on a monolith. Getting that back let us put two engineers back on the roadmap."*
-> - **CTO, Zeker Verzekeringen**
 
 ## Legacy Agency vs. Manifera Pod
 

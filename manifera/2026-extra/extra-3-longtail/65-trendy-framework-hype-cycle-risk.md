@@ -56,16 +56,15 @@ This is precisely why waiting even twelve to eighteen months longer than the ear
 
 This is Dutch Management × Vietnamese Mastery applied to technology selection itself: governance that resists hype-driven decisions in favor of fit-driven ones, paired with execution built on a foundation of proven, well-understood tools. Explore Manifera's [technology stack](https://www.manifera.com/about-us/manifera-technologies/) and how it's chosen per project.
 
-## Case Study: A Leipzig Retailer's Reconsidered Stack
+## Illustrative Scenario: A Leipzig Retailer's Reconsidered Stack
 
-Sachsenkauf, a Leipzig-based retail platform, had been strongly urged by an internal engineering hire to rebuild its checkout system on a newly popular framework still near its hype peak, based largely on its prominence in recent conference talks and job listings. A closer evaluation with Manifera's Amsterdam team found the framework's ecosystem for payment processing integrations, specifically relevant to Sachsenkauf's checkout rebuild, was still immature, with several teams publicly documenting exactly the kind of production issues the hype cycle's "trough of disillusionment" stage would predict.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Leipzig-based retail platform had been strongly urged by an internal engineering hire to rebuild its checkout system on a newly popular framework still near its hype peak, based largely on its prominence in recent conference talks and job listings. A closer evaluation with Manifera's Amsterdam team found the framework's ecosystem for payment processing integrations, specifically relevant to the company's checkout rebuild, was still immature, with several teams publicly documenting exactly the kind of production issues the hype cycle's "trough of disillusionment" stage would predict.
 
 The team instead chose a more established stack with a mature, well-documented payment integration ecosystem, accepting a less exciting technology choice in exchange for meaningfully lower delivery risk. The checkout rebuild shipped on schedule, without the integration issues other early adopters of the trendier framework were actively reporting in public forums at the same time.
 
-> *"Choosing the boring option felt like it needed defending internally. Six months later, watching other teams debug the exact problems we'd avoided, it didn't need defending anymore."*
-> - **CTO, Sachsenkauf**
-
-Sachsenkauf's engineering team now explicitly and consistently discusses where a candidate technology sits on the hype cycle as a standard part of any stack decision, treating "not yet on the plateau of productivity" as a genuine, real risk factor to weigh consciously rather than an unstated afterthought left implicit.
+The company's engineering team now explicitly and consistently discusses where a candidate technology sits on the hype cycle as a standard part of any stack decision, treating "not yet on the plateau of productivity" as a genuine, real risk factor to weigh consciously rather than an unstated afterthought left implicit.
 
 ## Choosing by Hype Stage vs. Choosing by Fit
 

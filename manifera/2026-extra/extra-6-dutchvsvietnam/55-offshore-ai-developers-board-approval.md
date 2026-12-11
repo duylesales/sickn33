@@ -47,16 +47,15 @@ Having sat across the table for these conversations repeatedly, the questions a 
 
 This is Dutch Management × Vietnamese Mastery: an approval-ready governance structure wrapped around execution that makes the ROI case defend itself. See how the model is structured on Manifera's [AI development](https://www.manifera.com/services/ai-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Insurer's Second-Attempt Approval
 
-Alpenrock Insurance AG, a Vienna-based mid-market insurer, had a first board proposal for an offshore AI claims-triage engagement rejected - not on cost or technical merit, but because the CFO couldn't answer the board's data-residency and IP-ownership questions in the room, and the vendor under consideration at the time had no EU-jurisdiction entity to point to. The proposal was tabled for two months while the CFO rebuilt the risk case from scratch.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Vienna-based mid-market insurer had a first board proposal for an offshore AI claims-triage engagement rejected - not on cost or technical merit, but because the CFO couldn't answer the board's data-residency and IP-ownership questions in the room, and the vendor under consideration at the time had no EU-jurisdiction entity to point to. The proposal was tabled for two months while the CFO rebuilt the risk case from scratch.
 
 The second proposal, built around Manifera's Amsterdam-governed structure, pre-answered every question from the first meeting: a named Netherlands entity for the Data Processing Agreement, explicit IP transfer terms, and a six-week pilot phase with defined success criteria before full budget release. The board approved it in a single meeting.
-
-> *"The second pitch wasn't a better business case. It was the same business case with the risk questions already answered instead of promised."*
-> - **CFO, Alpenrock Insurance AG, Vienna**
 
 ## Unprepared Board Pitch vs. Manifera-Backed Proposal
 

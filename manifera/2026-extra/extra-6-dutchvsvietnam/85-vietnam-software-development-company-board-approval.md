@@ -49,16 +49,15 @@ A CFO who walks in with evidence-backed answers to all five - not reassurance, a
 
 This is Dutch Management × Vietnamese Mastery - a structure built specifically to answer the five questions an experienced European board asks before approving offshore spend. CFOs preparing a board proposal can pull structural detail from Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Frankfurt Fintech's Second Board Presentation
 
-Rheinbrücke Capital Systems GmbH, a Frankfurt-based regtech platform, had its first board proposal to engage a Vietnam-based offshore vendor rejected outright - a board member had previously sat on the board of a company that lost six months to an offshore IP dispute, and the CFO's original proposal had no answer for jurisdictional accountability beyond "the vendor has good references." The rejection cost the roadmap a full quarter while the CFO rebuilt the case.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Frankfurt-based regtech platform had its first board proposal to engage a Vietnam-based offshore vendor rejected outright - a board member had previously sat on the board of a company that lost six months to an offshore IP dispute, and the CFO's original proposal had no answer for jurisdictional accountability beyond "the vendor has good references." The rejection cost the roadmap a full quarter while the CFO rebuilt the case.
 
 Manifera worked with the CFO to rebuild the proposal around the five-question framework directly: an Amsterdam-governed contracting entity, a documented IP assignment structure with individual engineer NDAs, a named continuity-contracted pod, transparent seniority reporting, and explicit transition-out provisions written into the master agreement. The second board presentation was approved in a single session, with the board member who'd raised the original objection specifically noting that the structural answers, not the cost savings, were what changed his position.
-
-> *"The first proposal sold us on price. The second one answered the actual question the board was asking, which was never really about price at all."*
-> - **CFO, Rheinbrücke Capital Systems GmbH**
 
 ## Cost-Led Board Proposal vs. Manifera Structural Proposal
 

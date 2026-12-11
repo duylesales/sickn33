@@ -47,16 +47,15 @@ The pattern across a real performance optimization engagement is diagnostic disc
 
 This is Dutch Management × Vietnamese Mastery: diagnostic rigor that finds the genuine bottleneck, paired with execution capacity that fixes it and proves the improvement. Learn more about [Manifera's software maintenance and support](https://www.manifera.com/services/custom-software-development/) and how a real performance audit replaces guesswork with measured, prioritized fixes.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Retail Platform's Checkout Slowdown
 
-Digitale Handel Gent BV, a Ghent-based e-commerce platform, had responded to worsening checkout page load times by upgrading its database instance twice over eight months, with each upgrade producing only temporary relief before response times crept back up.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Ghent-based e-commerce platform had responded to worsening checkout page load times by upgrading its database instance twice over eight months, with each upgrade producing only temporary relief before response times crept back up.
 
 Manifera's performance audit profiled production traffic and found an N+1 query pattern in the checkout flow's inventory-check step, firing over 200 individual queries per checkout on high-cart-count orders, along with several missing indexes on the orders table. Fixing the query pattern and adding the missing indexes cut checkout page load time by 68%, and the company was able to downgrade its database instance back to its original, cheaper tier.
-
-> *"We kept scaling the database up because that's the lever we had. It turned out we didn't have a capacity problem at all - we had two hundred unnecessary queries firing on every single checkout."*
-> - **CTO, Digitale Handel Gent BV, Belgium**
 
 ## Scale-First Troubleshooting vs. Manifera's Diagnostic-Led Performance Tuning
 

@@ -1,8 +1,8 @@
 ---
 title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Wealth Management App"
-keywords: "mobile app development, mobile application development, build a software, custom software development"
+keywords: "wealth management app development, investment app MiFID II, robo advisor platform, DORA compliance fintech app, mobile app development"
 buyer_stage: "Awareness"
-target_persona: "D"
+target_persona: "Non-Technical Founder"
 ---
 
 # What a Non-Technical Founder Should Know About Mobile App Development Before Building a Wealth Management App
@@ -10,109 +10,194 @@ target_persona: "D"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Building a Wealth Management App MVP as a Non-Technical Founder",
-  "description": "A step-by-step guide for a non-technical founder scoping a wealth management app MVP, covering why post-launch engagement data architecture matters more than the initial dashboard itself.",
-  "step": [
-    { "@type": "HowToStep", "name": "Understand why engagement and asset-growth data, not the launch dashboard, determines a wealth app's fate", "text": "Recognize that a wealth management app's long-term success depends on post-launch data-driven iteration, not the initial build alone." },
-    { "@type": "HowToStep", "name": "Decide on your event tracking and analytics architecture from the start", "text": "Choose a data model capturing granular user behavior events, not just aggregate metrics." },
-    { "@type": "HowToStep", "name": "Plan for remote configuration of fee schedules and product offerings", "text": "Build the ability to adjust fee structures and product availability without requiring an app store update cycle." },
-    { "@type": "HowToStep", "name": "Scope A/B testing infrastructure as a core capability, not an afterthought", "text": "Design the ability to test variations of onboarding flow friction with real users." }
+  "@type": "Article",
+  "headline": "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Wealth Management App",
+  "description": "A founder's guide to building a wealth management app in the EU: licensing and partner models, suitability assessments under MiFID II, client onboarding, portfolio data and custody integrations, reporting and costs disclosure, record keeping, operational resilience under DORA, security and what to build first.",
+  "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "inLanguage": "en",
+  "about": [{"@type": "Thing", "name": "Wealth management app"}, {"@type": "Thing", "name": "Mobile app development"}],
+  "citation": [
+    {"@type": "CreativeWork", "name": "Markets in Financial Instruments Directive 2014/65/EU (MiFID II)", "url": "https://eur-lex.europa.eu/eli/dir/2014/65/oj"},
+    {"@type": "CreativeWork", "name": "Digital Operational Resilience Act, Regulation (EU) 2022/2554", "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"},
+    {"@type": "CreativeWork", "name": "Dutch Authority for the Financial Markets (AFM)", "url": "https://www.afm.nl/en"},
+    {"@type": "CreativeWork", "name": "General Data Protection Regulation (EU) 2016/679", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"},
+    {"@type": "CreativeWork", "name": "OWASP Mobile Application Security Verification Standard", "url": "https://mas.owasp.org/MASVS/"},
+    {"@type": "CreativeWork", "name": "EU Artificial Intelligence Act, Regulation (EU) 2024/1689", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"}
   ]
 }
 </script>
 
-A first-time founder building a wealth management app typically scopes the MVP around the launch dashboard - portfolio visualization, account linking, initial onboarding flow - treating the launch build as the product to get right before shipping. For the overwhelming majority of successful wealth management apps, the launch build is genuinely just the starting point: the actual determinant of whether an app succeeds long-term is how well the founder can observe real user engagement and asset-growth behavior after launch and iterate quickly in response, a capability that depends entirely on data and configuration architecture decisions made before launch, not on the launch dashboard itself.
+A wealth management app promises clients a clear view of their money and a simple way to invest it well. Behind that promise sits one of the most regulated activities in European finance. Advising on investments, managing portfolios and handling client assets require licences, suitability assessments, detailed record keeping, cost transparency and, since January 2025, demanding rules on digital operational resilience. The app is the visible tip; the regulated processes underneath are the product.
 
-## Step 1: Understand Why Engagement and Asset-Growth Data, Not the Launch Dashboard, Determines a Wealth App's Fate
+For a non-technical founder, this means the first questions are not about charts and colours. They are about your licence or partner structure, how you assess what is suitable for each client, where portfolio data and assets come from, what you must report and record, and how your systems keep running and secure. Getting these wrong does not lead to a slow app; it leads to supervisory action. This guide explains the decisions in plain language so you can work productively with legal advisers and a development partner.
 
-Wealth management apps with any meaningful post-launch lifecycle depend on ongoing engagement and asset-growth operations - onboarding adjustments, fee-schedule tuning, and product-offering iteration driven by observing how real users actually behave and invest, not how the founding team assumed they would behave during development. A founder who treats launch as the finish line, without building the data infrastructure needed to observe and respond to real post-launch user behavior, is optimizing for exactly the wrong milestone: launch dashboard quality matters, but a wealth app's actual commercial success is determined considerably more by how effectively the founder can identify and fix the specific reasons users abandon onboarding or fail to fund an account after their first session, information that's invisible without genuine, granular behavioral data captured from day one.
+## Key Takeaways
 
-## Step 2: Decide on Your Event Tracking and Analytics Architecture From the Start
+- **Decide your regulatory model first**: your own licence, a partner's licence or a technology-only role.
+- **Suitability is the heart of advice and portfolio management** under MiFID II, and your onboarding must capture what it requires.
+- **Portfolio data comes from custodians and brokers**; integration quality determines the client experience.
+- **Costs, reporting and record keeping are legal obligations** that shape your data model.
+- **DORA requires financial entities to manage ICT risk**, including the risk from their technology providers.
+- **Security and trust** are as important as features in a product that shows people their savings.
 
-A common early-stage mistake tracks only aggregate metrics - total registered users, aggregate assets under management, overall onboarding completion percentage - without capturing the granular, specific user behavior events (which onboarding screen a user abandoned, how long they spent on a specific risk-questionnaire step before dropping off, whether they linked a funding account but never completed a first deposit) that actually explain why aggregate numbers look the way they do. Aggregate metrics tell a founder that onboarding completion or funding conversion is a problem; granular event data is what tells a founder specifically where and why users are dropping off, information that's directly actionable for iteration in a way aggregate numbers alone aren't. Building genuine, granular event tracking from the MVP stage, even if the initial analytics dashboard displaying this data is simple, preserves the ability to diagnose specific conversion problems as they emerge, rather than having only aggregate numbers that confirm a problem exists without explaining what it actually is.
+## Choose a Regulatory Model
 
-## Step 3: Plan for Remote Configuration of Fee Schedules and Product Offerings
+There are several ways to enter wealth management:
 
-A wealth management app whose fee schedules, tiered pricing, and product offerings are hardcoded into the app binary requires a full app store submission and review cycle for even a minor pricing adjustment, a process that typically takes days and directly limits how quickly a founder can respond to real competitive or regulatory pressure. Building remote configuration capability from the start - letting fee schedules, product availability, and promotional pricing be adjusted server-side without requiring a new app build - is a foundational architecture decision that directly determines how quickly a founder can actually act on market signals and the retention insights Step 2's data infrastructure surfaces, and retrofitting genuine remote configuration onto an app architected around hardcoded fee parameters is a considerably larger undertaking than building this capability in from the start.
+1. **Licensed investment firm.** You obtain an authorisation from the national supervisor, in the Netherlands the Authority for the Financial Markets (AFM), for activities such as investment advice or portfolio management. You carry full regulatory responsibility and need compliance, risk management and capital.
+2. **Tied agent or partnership with a licensed firm.** You build the client experience while a licensed partner provides the regulated services. Faster to market, but you depend on the partner and must work within their processes.
+3. **Technology provider for wealth managers.** You build software for licensed firms: client portals, onboarding, reporting, advisor tools. Your clients carry the regulatory responsibility, but they will require you to support their obligations.
+4. **Information-only tools.** Apps that aggregate accounts and show insights without advising or executing. Lighter regulation, but a fine line exists between information and advice.
 
-## Step 4: Scope A/B Testing Infrastructure as a Core Capability, Not an Afterthought
+The choice determines what the app is allowed to do, who must approve features, which data flows you need and which contracts you sign. Make it before development begins, with legal advice. A product built as "information only" that gradually starts recommending specific funds may cross into regulated advice without anyone noticing.
 
-Beyond simply observing user behavior and making configuration adjustments based on aggregate judgment, genuinely effective engagement operations depends on the ability to test specific hypotheses directly against real user segments - does a specific onboarding-flow simplification actually improve funding conversion, does a specific risk-questionnaire redesign actually reduce abandonment - through structured A/B testing rather than intuition-based, sequential trial and error. Building even basic A/B testing infrastructure (the ability to serve different onboarding-flow variants to different user segments and measure the resulting conversion difference) from a reasonably early stage lets a founder make engagement decisions based on genuine evidence specific to its own actual user base, rather than intuition or generic fintech industry benchmarks that may not accurately reflect how this specific app's specific users actually respond.
+## Build Suitability Into Onboarding
 
-## Why This Foundation Is Easy to Underweight at MVP Stage
+The Markets in Financial Instruments Directive (MiFID II) requires firms providing investment advice or portfolio management to obtain information about the client's knowledge and experience, financial situation, including the ability to bear losses, and investment objectives, including risk tolerance, so that they can recommend or make investments that are suitable. ESMA, the European securities regulator, has published guidelines on how suitability assessments should be done, including on the use of automated tools.
 
-A specific reason engagement data, remote configuration, and A/B testing infrastructure are easy to deprioritize early: none of these capabilities are visible in a launch demo, since a demo naturally showcases the app's dashboard and portfolio visualization rather than its post-launch operational infrastructure, which by definition has nothing to show before real users and real post-launch data exist. This is precisely the trap - the infrastructure that actually determines a wealth app's long-term success is invisible at exactly the stage when a founder is making the architecture decisions that determine whether that infrastructure will exist when it's actually needed, immediately after launch when early onboarding and funding data starts arriving and the founder needs to be able to act on it quickly.
+For your app, onboarding is therefore a regulated process, not a sign-up form:
 
-## Why Investor Conversations Often Ask for This Data Specifically
+- **Questions must be designed to produce reliable answers**, not just tick boxes. Clients often overestimate their knowledge and risk appetite; questionnaires should check consistency.
+- **The logic that turns answers into a risk profile and a portfolio** must be documented, tested and approved by compliance.
+- **Changes in circumstances** must lead to updated profiles, so clients need an easy way to report changes and periodic prompts to review them.
+- **Suitability reports** explaining why a recommendation fits the client must be produced and stored.
+- **Product governance**: products offered must match their target market, which the system should check against the client's profile.
 
-A specific, practical reason this infrastructure deserves early investment beyond its direct product value: investors evaluating a wealth management app for further funding typically ask specifically for granular onboarding-funnel and funding-conversion data broken down by cohort and drop-off point, not just headline aggregate AUM numbers, since this granular data is what actually lets a sophisticated evaluator distinguish an app with a genuinely fixable conversion problem from one with a more fundamental product-market fit issue. A founder without this granular data available when these conversations happen is at a real, avoidable disadvantage, unable to make the kind of specific, evidence-based case for the app's potential that a founder with genuine engagement infrastructure and data can make confidently.
+Ask your development partner to keep questionnaires, scoring rules and model portfolios configurable and versioned, so that compliance can update them and you can always show which version applied to a client at a given time.
 
-This is a specific, practical reason to treat the data infrastructure described in this article as valuable independent of its role in the founder's own internal iteration process - it's also frequently the specific evidence a founder needs to have ready when pursuing the additional funding many wealth management apps require to reach their full commercial potential beyond what a small founding team's own initial resources can sustain alone.
+## Complete Identity and Anti-Money-Laundering Checks
 
-## Manifera's Approach: Building Wealth Management Apps With Genuine Engagement Infrastructure
+Like any financial service, wealth management requires customer due diligence under anti-money-laundering rules: verifying identity, identifying beneficial owners for companies and trusts, understanding the source of funds and screening against sanctions and politically exposed person lists. Many firms use specialised providers for identity verification and screening. Your system must store the results, trigger reviews for higher-risk clients and support ongoing monitoring. For wealthy clients, source-of-wealth checks can be detailed and involve documents, so design a flow that allows uploads and follow-up questions rather than a single automated step.
 
-- **Amsterdam (Governance/Engagement-Informed Product Scoping):** Dutch project leads scope wealth management app architecture around genuine post-launch data, configuration, and testing infrastructure from the initial design phase, rather than a launch-dashboard-first framing.
-- **Vietnam (Execution/Granular Analytics and Remote Configuration Engineering):** The engineering pod builds granular event tracking, remote configuration, and A/B testing infrastructure designed to support genuine data-driven engagement operations from day one.
+## Get Portfolio Data From the Right Sources
 
-This is Dutch Management × Vietnamese Mastery applied to wealth management app development itself: governance that scopes the app around its genuine long-term success determinant rather than its most visible launch dashboard, paired with execution capable of building robust engagement infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for wealth management app founders.
+Clients want to see their holdings, performance and transactions accurately and up to date. That data usually lives at custodians, banks and brokers, not in your app. Integration options vary:
 
-## Case Study: A Pärnu Founder's Engagement Infrastructure Rebuild
+- **Direct custodian or broker integrations** through APIs or data files, typically daily.
+- **Portfolio management systems** used by the wealth manager, which consolidate data from several custodians.
+- **Account aggregation** through open banking for bank accounts, which covers payment accounts but not every investment account.
 
-A non-technical founder at Pärnu-based startup Investeerimisrakendus Pärnu had built an initial wealth management app MVP with a freelance developer, tracking only aggregate onboarding metrics with hardcoded fee schedules requiring a full app store update for any adjustment. Post-launch, the founder could see funding conversion dropping sharply after the risk-questionnaire step but had no granular data explaining why, and correcting even a suspected fee-schedule friction issue required a multi-day app store review cycle each time.
+Accuracy matters more than speed. Performance figures must be calculated with a clear, consistent method, accounting for deposits, withdrawals, fees and corporate actions such as dividends and splits. Clients notice when numbers differ from their bank statement. Decide which system is the source of truth for each figure, and show the date and time of the data clearly.
 
-Manifera's Amsterdam team, engaged for the rebuild, implemented granular event tracking capturing specific onboarding drop-off points and funding-flow behavior patterns, built remote configuration for fee schedules and product offerings, and added basic A/B testing infrastructure letting the founder test specific conversion hypotheses directly against real user segments.
+## Show Costs and Reports the Way Rules Require
 
-> *"We knew funding conversion was bad but had absolutely no way to know why, and even our best guesses took days to actually test because everything was baked into the app itself. Once we could see specifically where users dropped off and adjust our fee display live without an app store cycle, we finally started actually fixing the real problem instead of guessing at it."*
-> - **Founder, Investeerimisrakendus Pärnu**
+MiFID II requires firms to disclose costs and charges, both before a service is provided and periodically afterwards, including the cumulative effect of costs on returns. Clients must also receive periodic reports on their portfolios and, for portfolio management, specific information such as notifications when the portfolio value drops by set thresholds.
 
-Investeerimisrakendus Pärnu identified and corrected a specific risk-questionnaire friction point causing the observed drop-off within weeks of the rebuild, measurably improving funding conversion, and the founder now treats engagement infrastructure as a core, ongoing product investment rather than a one-time launch consideration.
+Your data model must therefore record all cost components: management fees, transaction costs, product costs inside funds and any third-party payments. Reports must be generated accurately, delivered on time and stored. In an app, reports should be readable on a phone, but the formal documents must also be available in durable form. Packaged products may come with key information documents under EU rules that must be provided before the client invests.
 
-## Launch-Dashboard-First MVP vs. Engagement-Ready Architecture
+## Keep the Records Regulators Expect
 
-| Factor | Launch-Dashboard-First MVP | Engagement-Ready Architecture |
-|---|---|---|
-| Post-launch data | Aggregate metrics only | Granular, diagnosable event data |
-| Fee and product updates | Requires app store review cycle | Server-side, immediate remote configuration |
-| Hypothesis testing | Intuition-based, sequential guessing | Structured A/B testing against real segments |
-| Ability to respond to conversion problems | Slow, limited diagnosis | Fast, evidence-based iteration |
+Investment firms must keep records of services, transactions and certain communications. MiFID II includes requirements to record telephone conversations and electronic communications relating to transactions. For your platform this affects chat features, video calls with advisers and messaging. If clients can message an adviser in the app, determine with compliance which conversations must be recorded and retained, and build retention and retrieval into the design. Audit trails showing who changed what, from risk profiles to model portfolios, are essential.
 
-## Scoping Your Own Wealth Management App's Engagement Foundation Correctly
+## Meet DORA's Operational Resilience Requirements
 
-Before building a wealth management app MVP, invest in granular event tracking, remote configuration, and basic A/B testing infrastructure from the start - an app's long-term success depends considerably more on this post-launch iteration capability than on the launch dashboard itself. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) about scoping a wealth management app MVP with genuine engagement readiness.
+The Digital Operational Resilience Act, Regulation (EU) 2022/2554, has applied since 17 January 2025 to a wide range of financial entities, including investment firms. It requires an ICT risk management framework, incident management and reporting of major ICT-related incidents, resilience testing and management of risk from ICT third-party service providers, including contractual requirements.
 
-## Frequently Asked Questions
+For a founder building on cloud services and external providers, DORA has concrete consequences:
 
-### (Scenario: non-technical founder scoping a wealth management app) Why does engagement infrastructure matter more than the launch dashboard for a wealth app's success?
+- **Know your dependencies**: maintain a register of ICT providers and the functions they support.
+- **Contracts** with critical providers must include specific provisions on service levels, security, audit and exit.
+- **Incident processes** must detect, classify and report major incidents within defined timeframes.
+- **Testing** of backups, recovery and security must be regular and documented.
+- **Exit strategies** for critical providers must be realistic.
 
-An app's actual commercial success depends considerably more on effectively observing and responding to real post-launch user behavior than on launch dashboard quality alone, making engagement infrastructure the more decisive investment.
+If you are a technology provider to licensed firms, expect them to require DORA-compliant contracts and evidence from you. Design for observability, documented recovery and secure operations from the beginning.
 
-### (Scenario: founder tracking only aggregate metrics) Why isn't tracking overall AUM or onboarding completion percentage enough to improve a wealth app?
+## Use Automation and AI Carefully
 
-Aggregate metrics confirm a conversion problem exists but don't explain where or why users are dropping off, while granular event data provides the specific, actionable information needed to diagnose and fix the actual cause.
+Automated portfolio management, often called robo-advice, is common and subject to the same suitability duties as human advice. ESMA's suitability guidelines address the use of automated tools, including the need for firms to monitor and test the algorithms. If you use machine learning for client profiling, recommendations or communication, ensure that results are explainable to compliance and clients, test for errors and bias and keep humans responsible. The EU Artificial Intelligence Act adds obligations for certain AI systems and for providers and deployers of AI more broadly, so assess where your use falls.
 
-### (Scenario: founder with hardcoded fee schedules) Why does remote configuration matter more than it initially appears?
+## Protect Clients and Their Data
 
-Hardcoded fee parameters require a full app store review cycle for any adjustment, directly limiting how quickly a founder can respond to competitive or regulatory pressure, while remote configuration enables immediate, server-side adjustments.
+A wealth app shows sensitive financial information and may allow transactions. Security expectations are high:
 
-### (Scenario: founder relying on intuition for onboarding design decisions) Should a wealth app founder rely on intuition or structured testing for onboarding decisions?
+- **Strong authentication**, with biometrics and device binding, and step-up authentication for sensitive actions such as changing bank accounts.
+- **Secure mobile development**, following a standard such as the OWASP Mobile Application Security Verification Standard.
+- **Fraud controls** around withdrawals and changes of personal details.
+- **Privacy by design** under the General Data Protection Regulation, with clear purposes, retention periods and access controls for staff.
+- **Transparent communication** about security incidents.
 
-Structured A/B testing against real user segments provides genuine evidence specific to an app's actual user base, more reliable than intuition or generic fintech industry benchmarks that may not reflect how this specific app's users actually respond.
+## Handle Sustainability Preferences
 
-### (Scenario: founder wondering why this gap isn't caught earlier) Why is engagement infrastructure easy to underweight during MVP scoping?
+Since amendments to the MiFID II framework in 2022, firms providing advice or portfolio management must also ask clients about their sustainability preferences as part of the suitability assessment and take them into account. For your app, that means additional questions in onboarding and reviews, product data that classifies investments by their sustainability characteristics and logic that matches portfolios to preferences without overriding the client's risk profile. Product data from fund providers is not always complete or comparable, so design for gaps: record where information is missing and how the recommendation dealt with it. Clients increasingly ask how their money is invested, so clear explanations here also build trust.
 
-None of this infrastructure is visible in a launch demo, since it has nothing to show before real users and post-launch data exist, making it easy to deprioritize at exactly the stage when the relevant architecture decisions are actually being made.
+## Design for Advisers as Well as Clients
+
+Many wealth businesses combine digital tools with human advisers. Advisers need a view of each client's profile, portfolio, communications and tasks, plus tools to prepare reviews and document advice. A client app without good adviser tools often fails, because advisers continue to work in spreadsheets and email.
+
+## Measure What Matters
+
+Track from launch:
+
+- Onboarding completion rate and drop-off points.
+- Time from application to funded account.
+- Profile review completion.
+- Data discrepancies between your platform and custodians.
+- Client contacts per account and their reasons.
+- Incidents, uptime and recovery times.
+
+## Plan for Change
+
+Mobile app updates are rarely held up long by app stores; Apple typically reviews at least half of submissions within 24 hours and 90 percent within 48 hours. In a regulated product, the bigger constraint is change control: questionnaires, model portfolios, disclosures and texts must be versioned and approved. Keep them in a governed configuration with audit trails.
+
+## What to Build First
+
+For a firm with a licensed partner:
+
+1. Onboarding with identity checks, AML screening and a suitability questionnaire approved by compliance.
+2. Risk profiling and model portfolio assignment with versioned rules and suitability reports.
+3. Integration with one custodian for holdings, transactions and cash.
+4. Portfolio overview and performance with a documented calculation method.
+5. Cost disclosures and periodic reports.
+6. Secure messaging with retention rules, and an adviser dashboard.
+7. Security, monitoring and incident processes aligned with DORA.
+
+## Common Mistakes
+
+- Starting development before choosing a regulatory model.
+- Treating the suitability questionnaire as a marketing form.
+- Inaccurate performance figures that do not match statements.
+- Missing cost components in disclosures.
+- Chat features without record-keeping rules.
+- Ignoring DORA requirements for providers and contracts.
+
+## How Manifera Helps Fintech Founders
+
+Manifera builds platforms for wealth managers and fintech founders: client apps and portals, onboarding with identity and suitability flows, custodian integrations, performance and cost reporting, adviser tools and secure, observable infrastructure designed for regulated environments. Our project leads in Amsterdam, at Herengracht 420, work with you and your compliance advisers on scope, while our engineering teams in Ho Chi Minh City build and test the platform. Since 2014 we have delivered more than 160 projects for over 120 clients. Explore our [mobile app development services](https://www.manifera.com/services/mobile-app-development/) or [talk to our team](https://www.manifera.com/contact-us/).
+
+## Frequently Asked Questions (FAQ)
+
+### (Scenario: founder without a licence) Can I launch a wealth app without my own licence?
+
+Yes, by partnering with a licensed firm as a tied agent or technology provider, or by offering information-only tools. Each model limits what the app may do, so get legal advice before building features.
+
+### (Scenario: product team designing onboarding) What must a suitability questionnaire cover?
+
+Under MiFID II, the client's knowledge and experience, financial situation including ability to bear losses, and investment objectives including risk tolerance, with logic that is documented, tested and versioned.
+
+### (Scenario: CTO reviewing cloud providers) How does DORA affect our technology choices?
+
+DORA requires ICT risk management, incident reporting, resilience testing and management of third-party providers, including specific contract terms and exit strategies for critical services.
+
+### (Scenario: founder adding adviser chat) Do chat messages with clients need to be recorded?
+
+MiFID II requires recording of communications relating to transactions. Decide with compliance which conversations must be recorded and how long they are kept, and build that into the feature.
+
+### (Scenario: founder planning robo-advice) Does automated advice have lighter rules?
+
+No. Automated portfolio management has the same suitability duties as human advice, and firms must monitor and test their algorithms.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder scoping a wealth management app) Why does engagement infrastructure matter more than the launch dashboard for a wealth app's success?", "acceptedAnswer": { "@type": "Answer", "text": "Success depends considerably more on responding to real post-launch user behavior than on launch dashboard quality alone." } },
-    { "@type": "Question", "name": "(Scenario: founder tracking only aggregate metrics) Why isn't tracking overall AUM or onboarding completion percentage enough to improve a wealth app?", "acceptedAnswer": { "@type": "Answer", "text": "Aggregate metrics confirm a problem exists but don't explain where or why, unlike granular event data that enables diagnosis." } },
-    { "@type": "Question", "name": "(Scenario: founder with hardcoded fee schedules) Why does remote configuration matter more than it initially appears?", "acceptedAnswer": { "@type": "Answer", "text": "Hardcoded fee parameters require a full app store cycle for adjustment, while remote configuration enables immediate response." } },
-    { "@type": "Question", "name": "(Scenario: founder relying on intuition for onboarding design decisions) Should a wealth app founder rely on intuition or structured testing for onboarding decisions?", "acceptedAnswer": { "@type": "Answer", "text": "Structured A/B testing against real user segments is more reliable than intuition or generic industry benchmarks." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why this gap isn't caught earlier) Why is engagement infrastructure easy to underweight during MVP scoping?", "acceptedAnswer": { "@type": "Answer", "text": "It has nothing to show in a launch demo before real users exist, making it easy to deprioritize during initial scoping." } }
+    {"@type": "Question", "name": "(Scenario: founder without a licence) Can I launch a wealth app without my own licence?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, through a licensed partner or as an information-only tool, with limits on what the app may do."}},
+    {"@type": "Question", "name": "(Scenario: product team designing onboarding) What must a suitability questionnaire cover?", "acceptedAnswer": {"@type": "Answer", "text": "Knowledge and experience, financial situation and ability to bear losses, and objectives including risk tolerance."}},
+    {"@type": "Question", "name": "(Scenario: CTO reviewing cloud providers) How does DORA affect our technology choices?", "acceptedAnswer": {"@type": "Answer", "text": "It requires ICT risk management, incident reporting, resilience testing and third-party provider management with specific contract terms."}},
+    {"@type": "Question", "name": "(Scenario: founder adding adviser chat) Do chat messages with clients need to be recorded?", "acceptedAnswer": {"@type": "Answer", "text": "Communications relating to transactions must be recorded under MiFID II; agree scope and retention with compliance."}},
+    {"@type": "Question", "name": "(Scenario: founder planning robo-advice) Does automated advice have lighter rules?", "acceptedAnswer": {"@type": "Answer", "text": "No, the same suitability duties apply, plus monitoring and testing of algorithms."}}
   ]
 }
 </script>

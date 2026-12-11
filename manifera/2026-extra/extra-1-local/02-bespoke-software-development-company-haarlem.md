@@ -45,16 +45,15 @@ The teams that get this right treat the sprint backlog as a living document revi
 
 We describe this as a bridge between European business standards and APAC development velocity - a Haarlem VP of Engineering keeps Scrum discipline and architectural accountability on the Dutch side, while the execution layer in Vietnam absorbs the volume of actual coding work at a sustainable cost base. See how we structure engagements on our [custom software development page](https://www.manifera.com/services/custom-software-development/) or read more on our [way of working](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Antwerp Freight Platform That Couldn't Say Yes to Its Own Customers
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A mid-sized freight forwarding company based in Antwerp, Belgium had commissioned a bespoke customer portal from a regional agency. The build was technically competent but architecturally rigid - a single Ruby on Rails monolith with no internal service boundaries, meaning every new customer-requested feature (a customs-document upload flow, a live tracking widget, a rate-calculation API) required touching the same core files, with no automated test suite to catch regressions. Sales was routinely quoting six-to-eight week turnarounds for integration requests that should have taken days.
 
 Manifera restructured the monolith into bounded contexts without a disruptive rewrite - extracting document handling and tracking into independently deployable services behind a shared API gateway, then layering in Playwright end-to-end tests across the critical customer flows. Within one quarter, the sales team could commit to two-week integration turnarounds instead of two-month ones.
-
-> *"Our platform used to be the reason we lost deals mid-negotiation. Now our sales team quotes integration timelines with confidence, because Manifera actually engineered the system to bend without breaking."*
-> - **VP of Engineering, Freight Forwarding Company, Belgium**
 
 ## Rigid Vendor vs. Manifera Pod
 

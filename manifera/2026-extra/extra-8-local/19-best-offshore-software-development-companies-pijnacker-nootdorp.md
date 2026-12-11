@@ -71,16 +71,15 @@ Pijnacker-Nootdorp sits in the Randstad corridor between Delft and Zoetermeer, h
 
 This structure exists specifically so the vendor evaluation process and the delivery relationship are run by the same accountable organization, rather than a sales team you vet and a delivery team you've never met. Review how the model works on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Vendor Search That Stopped Trusting Rankings
 
-Dhondt Software Groep NV, a Belgian enterprise software firm expanding its platform engineering capacity, had spent nearly a month working through a list of "top offshore development companies" pulled from search results, booking sales calls that all sounded identical and produced no differentiating information. The VP of Engineering leading the search had a shortlist built entirely on marketing copy and no way to defend the eventual choice to the leadership team.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Belgian enterprise software firm expanding its platform engineering capacity had spent nearly a month working through a list of "top offshore development companies" pulled from search results, booking sales calls that all sounded identical and produced no differentiating information. The VP of Engineering leading the search had a shortlist built entirely on marketing copy and no way to defend the eventual choice to the leadership team.
 
 Manifera was evaluated through a structured technical assessment - a paid pilot task against a real service extraction from Dhondt's platform, a live pairing session with the actual proposed engineers, and reference checks built around specific questions about difficult moments in past engagements. The VP selected Manifera based on pilot output and verified references rather than proposal polish, and the team integrated into existing sprint ceremonies within the first two weeks of the full engagement.
-
-> *"Every vendor's proposal sounded the same. The pilot task was the first time we actually saw a difference, and it wasn't close."*
-> - **VP of Engineering, Dhondt Software Groep NV, Belgium**
 
 ## Ranking-Based Vendor Search vs. Manifera's Evidence-Based Shortlisting
 

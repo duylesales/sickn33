@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated testi
 
 This is Dutch Management × Vietnamese Mastery applied to mobility-as-a-service platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and multi-agency requirements before a project begins, paired with execution capable of building genuinely production-ready MaaS infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for mobility-as-a-service platforms.
 
-## Case Study: A Plovdiv Company's Corrected Platform Budget
+## Illustrative Scenario: A Plovdiv Company's Corrected Platform Budget
 
-Градска Мобилност Пловдив, a Plovdiv-based mobility-as-a-service company, had received an initial platform quote from a previous vendor validated against internal testing with a single, well-resourced local bus operator, without a corresponding cost model for the company's actual ambition to integrate several additional regional agencies and expand into neighboring cities.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Plovdiv-based mobility-as-a-service company had received an initial platform quote from a previous vendor validated against internal testing with a single, well-resourced local bus operator, without a corresponding cost model for the company's actual ambition to integrate several additional regional agencies and expand into neighboring cities.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling vehicle-tracking ingestion across a realistic multi-agency feed mix, fare reconciliation across agencies with genuinely different cap and concession structures, and regional infrastructure for the company's actual expansion targets, revealing that fare integration and regional infrastructure alone represented a substantially larger investment than the original single-agency-validated quote had suggested.
 
-> *"Our testing with our one home-city operator looked completely fine. It wasn't until we modeled what actually happens once we add agencies with genuinely different feed quality and fare rules, across the cities we actually wanted to expand into, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to an expansion timeline."*
-> - **CTO, Градска Мобилност Пловдив**
-
-Градска Мобилност Пловдив proceeded with a realistically scoped platform build meeting its actual multi-agency and regional expansion requirements, avoiding a launch-period fare-accuracy and reliability crisis its original single-agency-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual multi-agency and regional expansion requirements, avoiding a launch-period fare-accuracy and reliability crisis its original single-agency-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

@@ -47,16 +47,15 @@ None of this is an argument against offshore delivery - the cost arbitrage is re
 
 This is Dutch Management × Vietnamese Mastery in practice - EU-jurisdiction risk transfer wrapped around Southeast Asian delivery economics. Review the structure on Manifera's [offshore software development company](https://www.manifera.com/services/offshore-software-development/) page before your next vendor risk review.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Cloud-Infrastructure Company's Vendor Risk Audit
 
-Wisła Cloud Systems, a Kraków-based cloud-infrastructure software company, had contracted a Vietnam-based execution entity directly for a multi-year platform development engagement. During an annual vendor risk audit, the CFO's team flagged that the contract had no EU-jurisdiction counterparty, the data processing agreement predated the company's current GDPR compliance program and hadn't been updated, and there was no independent verification step confirming delivered code matched the contracted scope before invoices were approved.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Kraków-based cloud-infrastructure software company had contracted a Vietnam-based execution entity directly for a multi-year platform development engagement. During an annual vendor risk audit, the CFO's team flagged that the contract had no EU-jurisdiction counterparty, the data processing agreement predated the company's current GDPR compliance program and hadn't been updated, and there was no independent verification step confirming delivered code matched the contracted scope before invoices were approved.
 
 Manifera restructured the engagement under an Amsterdam-headquartered contracting entity, refreshed the data processing agreement to current GDPR standards with the Vietnam team documented as a named subprocessor, and introduced an independent Amsterdam sign-off step before each milestone invoice was approved. The restructuring cleared the audit's flagged items within the quarter and became the template the CFO's team now requires for all subsequent offshore vendor contracts.
-
-> *"The audit wasn't about whether the code was good - it clearly was. It was about whether we had any real recourse if it stopped being good. Now we do."*
-> - **CFO, Wisła Cloud Systems**
 
 ## Direct Offshore Contract vs. Manifera Governed Structure
 

@@ -43,16 +43,15 @@ The third mandate is governance over who can modify the shared library versus wh
 
 This is Dutch Management × Vietnamese Mastery: European brand-governance rigor paired with execution velocity that can turn a fifty-page guidelines PDF into an enforced, executable component system. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how design-system implementation pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich Fintech's Fragmented Front End
 
-Alpinbank Digital, a Zurich-based fintech operating across four European markets, had a polished, well-documented brand guideline system that every market's front-end team independently reimplemented from scratch in their own codebase. A brand audit found fourteen distinct shades of the "primary blue" in active use across web and app surfaces, and every quarterly brand refresh required manually chasing down and fixing the same drift across four separate codebases.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Zurich-based fintech operating across four European markets had a polished, well-documented brand guideline system that every market's front-end team independently reimplemented from scratch in their own codebase. A brand audit found fourteen distinct shades of the "primary blue" in active use across web and app surfaces, and every quarterly brand refresh required manually chasing down and fixing the same drift across four separate codebases.
 
 Manifera consolidated the brand primitives into a single versioned component library published as a shared package, integrated across all four markets' front ends, with automated visual-regression testing gating any pull request touching a shared component. Within two release cycles, the fourteen shades of blue became one, and the quarterly brand-audit fix cycle that used to consume three weeks of design and engineering time across four teams was eliminated entirely.
-
-> *"We kept blaming the design team for inconsistency that was actually four codebases independently reinventing our own components. Fixing the architecture fixed the brand."*
-> - **CMO, Alpinbank Digital**
 
 ## Legacy Agency vs. Manifera Pod
 

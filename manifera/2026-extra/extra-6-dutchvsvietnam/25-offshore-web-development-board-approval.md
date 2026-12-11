@@ -49,16 +49,15 @@ A CFO who walks in with prepared, specific answers to these five questions - not
 
 This is Dutch Management × Vietnamese Mastery - a governance structure built specifically to survive board scrutiny, wrapped around Southeast Asian delivery economics. CFOs preparing a board case can review the structure on Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Industrial Software Company's Board Presentation
 
-Dietrich Industrial Systems, a Hamburg-based industrial software provider, had a CFO preparing to present an offshore web development budget for a customer portal rebuild. Her first draft of the board deck led entirely with cost savings - a 45% reduction versus local development - and a colleague who'd sat through a failed board pitch elsewhere warned her the savings number alone wouldn't survive the room.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Hamburg-based industrial software provider had a CFO preparing to present an offshore web development budget for a customer portal rebuild. Her first draft of the board deck led entirely with cost savings - a 45% reduction versus local development - and a colleague who'd sat through a failed board pitch elsewhere warned her the savings number alone wouldn't survive the room.
 
 She restructured the presentation around the five accountability questions, naming Manifera's Amsterdam entity as the contractually accountable party, walking through the IP assignment structure, and proposing a six-week pilot before full commitment rather than asking for the full annual budget upfront. The board approved the pilot in the same meeting, with the full engagement approved six weeks later once the pilot's deliverables confirmed the structure worked as presented.
-
-> *"The savings number got their attention. The accountability answers got their signature. I wouldn't have known to prepare those without walking through it first."*
-> - **CFO, Dietrich Industrial Systems**
 
 ## Unprepared Board Pitch vs. Structured Accountability Case
 

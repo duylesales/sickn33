@@ -43,16 +43,15 @@ The fourth mandate is prioritizing parity work for any feature that's about to b
 
 This is Dutch Management × Vietnamese Mastery: European cross-functional coordination that connects marketing timing to actual platform reality, paired with execution capacity that closes the highest-visibility parity gaps first. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how coordinated cross-platform delivery protects marketing credibility and customer trust simultaneously.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia Retail App's Announcement Backlash
 
-Comercio Digital Valencia S.L., a Valencia-based retail platform, sent a customer-wide email announcing a new loyalty-rewards dashboard, only to discover the mobile app - used by roughly 65% of the active customer base - wouldn't have the feature for another six weeks, information the marketing team hadn't had visibility into before scheduling the campaign. The resulting support volume and visible social media complaints forced an awkward follow-up communication.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Valencia-based retail platform sent a customer-wide email announcing a new loyalty-rewards dashboard, only to discover the mobile app - used by roughly 65% of the active customer base - wouldn't have the feature for another six weeks, information the marketing team hadn't had visibility into before scheduling the campaign. The resulting support volume and visible social media complaints forced an awkward follow-up communication.
 
 Manifera built a shared feature-parity tracker integrated into the product roadmap tooling both teams already used, established a mandatory marketing sign-off checkpoint before any feature-based campaign, and prioritized closing the mobile parity gap for the loyalty dashboard specifically within two weeks rather than the originally planned six. The company's next major feature announcement, coordinated properly against the parity tracker, generated zero platform-gap-related support tickets.
-
-> *"We promoted something two-thirds of our customers couldn't actually use yet, and found out from the complaints instead of from anyone internally who could have told us first. The tracker meant the second launch just didn't have that problem."*
-> - **CMO, Comercio Digital Valencia S.L., Spain**
 
 ## Uncoordinated Platform Rollout vs. Manifera's Parity-Governed Launches
 

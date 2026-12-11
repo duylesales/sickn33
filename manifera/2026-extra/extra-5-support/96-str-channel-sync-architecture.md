@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale di
 
 This is Dutch Management × Vietnamese Mastery applied to short-term rental platform development itself: governance that scopes availability architecture around genuine reliability requirements from the start, paired with execution capable of building sophisticated, high-concurrency channel-sync infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for short-term rental technology platforms.
 
-## Case Study: A Košice Platform's Channel-Sync Architecture Correction
+## Illustrative Scenario: A Košice Platform's Channel-Sync Architecture Correction
 
-Rezervačný Systém Košice, a Košice-based short-term rental property management platform, had built an initial channel-sync system around periodic polling on a fixed interval, sufficient to demonstrate core functionality during early internal testing with a handful of test properties booked one at a time by team members. Once the platform onboarded property managers listing across multiple third-party channels simultaneously, guest complaints and property-manager escalations consistently cited overlapping bookings appearing on the same dates across different channels.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Košice-based short-term rental property management platform had built an initial channel-sync system around periodic polling on a fixed interval, sufficient to demonstrate core functionality during early internal testing with a handful of test properties booked one at a time by team members. Once the platform onboarded property managers listing across multiple third-party channels simultaneously, guest complaints and property-manager escalations consistently cited overlapping bookings appearing on the same dates across different channels.
 
 Manifera's Amsterdam team rebuilt the platform's core availability architecture around a single, centrally locked availability resource with event-driven propagation to every connected channel the moment a booking was confirmed anywhere, restructuring every existing channel integration to acquire and respect that shared lock, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing we never actually booked the same property from two channels at the same time, so everything looked fine. It wasn't until real guests across real channels were genuinely competing for the same dates that we understood our polling interval wasn't a minor delay, it was a real window where two different guests could both walk away thinking they'd booked the same room."*
-> - **CTO, Rezervačný Systém Košice**
-
-Rezervačný Systém Košice's rebuilt platform has processed its subsequent high-demand periods without a single cross-channel double-booking, and the platform now load-tests every new channel integration against genuinely simulated simultaneous booking attempts before enabling it for live property managers, not just orderly internal walkthroughs.
+The company's rebuilt platform has processed its subsequent high-demand periods without a single cross-channel double-booking, and the platform now load-tests every new channel integration against genuinely simulated simultaneous booking attempts before enabling it for live property managers, not just orderly internal walkthroughs.
 
 ## Naive Periodic Polling Sync vs. Real-Time, Locked Channel-Sync Architecture
 

@@ -43,16 +43,15 @@ The third element is architectural review cadence. Reserved-instance planning, r
 
 This is Dutch Management × Vietnamese Mastery applied to cloud economics - European financial discipline wrapped around execution capacity that keeps infrastructure lean without slowing delivery. See how this structure works across engagements on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Platform's Invisible Infrastructure Bill
 
-Havenlink Digital, a Rotterdam-based logistics-tech platform, had grown its cloud footprint organically for three years with no formal cost review process. By the time the finance director escalated the issue, monthly AWS spend had reached €48,000 against a budget model that assumed €30,000 - and nobody could point to which services were driving the excess.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based logistics-tech platform had grown its cloud footprint organically for three years with no formal cost review process. By the time the finance director escalated the issue, monthly AWS spend had reached €48,000 against a budget model that assumed €30,000 - and nobody could point to which services were driving the excess.
 
 Manifera's Amsterdam governance layer ran a two-week cost audit before touching a single line of code, tagging every resource to a product owner and surfacing €14,000 a month in idle staging environments, over-provisioned RDS instances, and an autoscaling misconfiguration left over from a since-abandoned feature. The Vietnam pod implemented the fix set within three weeks, and monthly spend settled at €31,500 - within 5% of the original budget model, with a dashboard the finance director could read without an engineering translator.
-
-> *"For the first time, I can look at the cloud bill and understand it without asking someone to explain it to me."*
-> - **Finance Director, Havenlink Digital**
 
 ## Legacy Agency vs. Manifera Pod
 

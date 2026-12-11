@@ -47,16 +47,15 @@ Continuity and knowledge retention is the fifth variable, and it cuts differentl
 
 This is Dutch Management × Vietnamese Mastery in practice - the cost and speed advantage of Vietnam execution with the risk profile of a Netherlands-governed engagement. Compare the full model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Fintech's Side-by-Side Pilot
 
-Meridiaan Betalingen NV, an Antwerp-based fintech processing SEPA payment flows, ran a genuine side-by-side comparison: a local Belgian hiring campaign for two senior engineers alongside a scoped four-week pilot with a Manifera Vietnam pod, both targeting the same reconciliation-engine workstream. The local hiring campaign had filled zero of the two roles by the pilot's end date, four months in; the pilot pod had delivered a working reconciliation module prototype, reviewed and approved by Manifera's Amsterdam architecture team, with full source ownership transferred to Meridiaan.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Antwerp-based fintech processing SEPA payment flows ran a genuine side-by-side comparison: a local Belgian hiring campaign for two senior engineers alongside a scoped four-week pilot with a Manifera Vietnam pod, both targeting the same reconciliation-engine workstream. The local hiring campaign had filled zero of the two roles by the pilot's end date, four months in; the pilot pod had delivered a working reconciliation module prototype, reviewed and approved by Manifera's Amsterdam architecture team, with full source ownership transferred to Meridiaan.
 
 The CTO extended the pod engagement to full production scope while keeping the local hiring search open for a specialized payments-compliance role that genuinely needed on-site regulatory context. The side-by-side data made the board conversation straightforward - no debate about whether offshore "could work," only a clear-eyed decision about which workstreams needed which structure.
-
-> *"We stopped arguing about whether offshore could work in the abstract. We ran both paths for four weeks and let the data make the call."*
-> - **CTO, Meridiaan Betalingen NV, Antwerp**
 
 ## Netherlands Local Hire vs. Manifera Vietnam Pod
 
@@ -96,7 +95,7 @@ Roles requiring daily on-site regulatory, client, or stakeholder context are gen
 
 ### (Scenario: CTO wanting to test both paths before committing) Can we run a genuine side-by-side comparison before choosing a structure?
 
-Yes - running a scoped pilot pod alongside an active local hiring search on a comparable workstream, as in the case study above, is a practical way to generate real comparative data rather than deciding on assumptions.
+Yes - running a scoped pilot pod alongside an active local hiring search on a comparable workstream, as in the scenario above, is a practical way to generate real comparative data rather than deciding on assumptions.
 
 ### (Scenario: CTO concerned about scaling down if plans change) How easily can a Vietnam pod scale down if our roadmap changes?
 

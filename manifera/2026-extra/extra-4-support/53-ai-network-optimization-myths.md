@@ -60,16 +60,15 @@ This reframing matters directly for how a founder should think about the supervi
 
 This is Dutch Management × Vietnamese Mastery applied to network optimization product development itself: governance that scopes optimization around genuine network operations risk tolerance and domain safety requirements, paired with execution capable of building constrained, trust-appropriate automation systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for telecom and network technology products.
 
-## Case Study: A Alytus Startup's Recalibrated Approach
+## Illustrative Scenario: A Alytus Startup's Recalibrated Approach
 
-Tinklo Sprendimai, an Alytus-based network technology startup, had built an initial network optimization product designed for full autonomous action from launch, marketed to telecom operator prospects with confident claims about hands-off automated optimization. Early pilot conversations consistently stalled at the same objection: network operations teams were unwilling to grant full autonomous action authority to a system without an established track record, regardless of how strong the product's backtested prediction accuracy looked.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Alytus-based network technology startup had built an initial network optimization product designed for full autonomous action from launch, marketed to telecom operator prospects with confident claims about hands-off automated optimization. Early pilot conversations consistently stalled at the same objection: network operations teams were unwilling to grant full autonomous action authority to a system without an established track record, regardless of how strong the product's backtested prediction accuracy looked.
 
 Manifera's Amsterdam team, engaged to rework the go-to-market and product approach alongside a network engineering consultant, redesigned the product around an explicit human-supervised recommendation phase, with the system's action space constrained by network engineering domain rules from the start, and built an honest confidence and out-of-distribution signaling layer that flagged genuinely novel network conditions rather than acting confidently outside its validated range.
 
-> *"We'd built the pitch around full automation because that sounded like the most impressive thing to offer. What network operations teams actually needed to see first was a system that knew what it didn't know and was honest about it, before they'd ever consider handing over real autonomous control."*
-> - **Co-Founder, Tinklo Sprendimai**
-
-Tinklo Sprendimai's redesigned, trust-appropriate product converted meaningfully more pilot conversations into signed deployments, with several pilot customers subsequently expanding the system's autonomous action scope after building genuine confidence through the supervised recommendation phase.
+The company's redesigned, trust-appropriate product converted meaningfully more pilot conversations into signed deployments, with several pilot customers subsequently expanding the system's autonomous action scope after building genuine confidence through the supervised recommendation phase.
 
 ## Common Assumption vs. What Reliable Network Optimization Actually Requires
 

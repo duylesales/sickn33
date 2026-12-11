@@ -43,16 +43,15 @@ The mistake CMOs make is assuming "custom software" means replacing their entire
 
 Think of it as Amsterdam-headquartered strategic thinking paired with a Ho Chi Minh City engineering hub built to move fast on exactly this kind of integration work. Explore our approach on the [web app development page](https://www.manifera.com/services/web-app-develop/) or browse examples on our [portfolio](https://www.manifera.com/portfolio/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Vienna Agency Network That Couldn't See Its Own Customers
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A regional marketing and media agency network based in Vienna, Austria managed client loyalty programs across six off-the-shelf tools - a CRM, an email platform, a loyalty points system, and three client-specific e-commerce integrations - with no unified customer view. Campaign reporting took a full-time analyst three days per month to manually reconcile, and attribution was frequently wrong because customer records existed as duplicates across systems.
 
 Manifera built a custom integration hub - a Python-based API layer ingesting webhooks from every connected system, normalizing customer identity, and exposing a unified profile API back to each tool. Manual reconciliation dropped from three days a month to zero; campaign attribution became automated and accurate for the first time in the network's four-year history.
-
-> *"We spent years thinking we needed better marketing tools. What we actually needed was software that made the tools we already had tell the truth about our customers."*
-> - **CMO, Marketing and Media Agency Network, Austria**
 
 ## Off-the-Shelf Stack vs. Manifera Integration Hub
 

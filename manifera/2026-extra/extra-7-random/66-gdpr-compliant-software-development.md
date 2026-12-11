@@ -45,16 +45,15 @@ GDPR fines under Article 83 can reach up to 4% of a company's global annual turn
 
 This is Dutch Management × Vietnamese Mastery: EU-based governance that understands GDPR's practical enforcement reality, paired with execution capacity that builds compliance into the architecture itself. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how data protection by design reduces both regulatory exposure and the long-term cost of compliance.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia SaaS Platform's Erasure Request Wake-Up Call
 
-Datos Protegidos Valencia S.L., a Valencia-based HR software provider, received a formal erasure request from a former customer's employee and discovered that fulfilling it meant manually tracing the individual's data across six microservices, three years of log archives, and an analytics vendor with no deletion API - a process that took the engineering team over three weeks and left the CFO uncertain whether every copy had actually been found.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valencia-based HR software provider received a formal erasure request from a former customer's employee and discovered that fulfilling it meant manually tracing the individual's data across six microservices, three years of log archives, and an analytics vendor with no deletion API - a process that took the engineering team over three weeks and left the CFO uncertain whether every copy had actually been found.
 
 Manifera's team mapped the company's full data flow, redesigned the core services with a centralized erasure mechanism keyed to a single subject identifier, and renegotiated the analytics vendor relationship to one with a proper deletion API. The next erasure request, six months later, was fulfilled in under a day with full audit confidence.
-
-> *"Three weeks and we still weren't sure we'd found everything. That's not a position a CFO wants to explain to a regulator. Now a deletion request is a solved problem instead of a fire drill."*
-> - **CFO, Datos Protegidos Valencia S.L., Spain**
 
 ## Compliance on Paper vs. Manifera's Data Protection by Design
 

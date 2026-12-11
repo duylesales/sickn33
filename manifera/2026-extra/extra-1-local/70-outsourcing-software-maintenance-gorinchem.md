@@ -43,16 +43,15 @@ The third is ongoing documentation as an explicit deliverable of the maintenance
 
 This is Dutch Management × Vietnamese Mastery - a maintenance structure built for continuity, not just hourly coverage. Review Manifera's maintenance model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Maritime-Tech Firm's Undocumented Legacy System
 
-Fjordspor Maritime AS, a vessel-tracking technology company based in Bergen, Norway, had a legacy tracking system built by developers who had long since left the company, with almost no documentation. A prior maintenance vendor, chosen on hourly rate alone, took eleven hours to resolve a critical incident because the assigned support engineer had never actually built an understanding of the system before the incident occurred.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A vessel-tracking technology company based in Bergen, Norway had a legacy tracking system built by developers who had long since left the company, with almost no documentation. A prior maintenance vendor, chosen on hourly rate alone, took eleven hours to resolve a critical incident because the assigned support engineer had never actually built an understanding of the system before the incident occurred.
 
 Manifera ran a structured four-week knowledge-transfer phase before the maintenance contract formally began, documenting the system's core logic as part of the process, and established a defined incident-response SLA with named escalation. The next comparable incident was resolved in under ninety minutes, with the root cause fully documented afterward.
-
-> *"We were paying for maintenance and getting improvisation every time something broke. The knowledge-transfer phase upfront is what actually changed that."*
-> - **VP of Engineering, Fjordspor Maritime AS, Norway**
 
 ## Hourly-Rate-Only Maintenance vs. Manifera's Continuity Structure
 

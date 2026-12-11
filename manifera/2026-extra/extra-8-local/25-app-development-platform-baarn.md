@@ -57,16 +57,15 @@ Businesses based in and around Baarn sit inside a region - anchored by Hilversum
 
 This is Dutch-managed platform governance paired with Vietnam-built execution - an architecture where app number two is genuinely faster and cheaper than app number one, not just a hopeful assumption. Explore Manifera's approach on the [web app development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Portuguese Manufacturer's Second-App Turnaround
 
-Serralves Industrial Systems Lda, a mid-sized manufacturing company based in Porto, Portugal, had built its first internal operations app as a standalone project, with authentication, user management, and notifications all built specifically for that one app. When the company needed a second app for its quality-control team eighteen months later, the original vendor quoted nearly the same cost and timeline as the first build - because nothing from the first app had been built to be reused.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized manufacturing company based in Porto, Portugal had built its first internal operations app as a standalone project, with authentication, user management, and notifications all built specifically for that one app. When the company needed a second app for its quality-control team eighteen months later, the original vendor quoted nearly the same cost and timeline as the first build - because nothing from the first app had been built to be reused.
 
 Manifera extracted the operations app's core services into a shared backend layer and a reusable design system before starting the quality-control app, adding modest upfront cost to the retrofit. The quality-control app itself was then delivered in roughly half the time of the original build, and a third app commissioned the following year came in faster still.
-
-> *"We paid almost full price to build our second app the first time around, in every way that mattered. The extraction cost real money upfront, but app three made that decision look obvious in hindsight."*
-> - **CTO, Serralves Industrial Systems Lda, Portugal**
 
 ## One-Off App Builds vs. Manifera's Platform-First Approach
 

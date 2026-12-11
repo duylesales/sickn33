@@ -45,16 +45,15 @@ The economics genuinely favor custom software when the differentiation test pass
 
 This is Dutch Management × Vietnamese Mastery: European honesty about when custom software actually earns its cost, paired with execution capacity that builds exactly what's differentiating, nothing more. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how the differentiation test prevents expensive custom software for a process that never needed it.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ljubljana Distributor's Unnecessary Custom Build
 
-Distribucijski Sistemi Slovenija d.o.o., a Ljubljana-based distribution company, had commissioned custom inventory-management software believing its warehouse process was unique, only for an honest assessment to reveal the process was fundamentally similar to what most mid-sized distributors do, with a handful of workflow preferences that a configurable off-the-shelf platform could accommodate at roughly a quarter of the custom build's projected cost.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Ljubljana-based distribution company had commissioned custom inventory-management software believing its warehouse process was unique, only for an honest assessment to reveal the process was fundamentally similar to what most mid-sized distributors do, with a handful of workflow preferences that a configurable off-the-shelf platform could accommodate at roughly a quarter of the custom build's projected cost.
 
 Manifera helped the company implement and configure an off-the-shelf platform for the non-differentiating inventory process, while identifying the company's actual differentiating capability - a proprietary route-optimization approach genuinely unlike competitors' methods - as the one area worth custom software investment. The combined approach delivered both pieces at roughly 35% of the original all-custom budget.
-
-> *"We thought our whole warehouse process was special. It turned out one specific piece of it actually was, and everything else was just how we'd always done it, not how we needed to keep doing it. Once we saw that difference, most of the budget didn't need to go to custom software at all."*
-> - **CEO, Distribucijski Sistemi Slovenija d.o.o., Slovenia**
 
 ## Unexamined Custom Software Decision vs. Manifera's Differentiation-Tested Approach
 

@@ -54,16 +54,15 @@ A related, less obvious risk compounds the longer a firm waits to formalize its 
 
 This is Dutch Management × Vietnamese Mastery applied to legal case management migration itself: governance that treats ethical wall integrity as a non-negotiable migration gate, paired with execution capable of verifying fine-grained access control transferred correctly before real data is at risk. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach for legal technology migrations.
 
-## Case Study: A Strasbourg Law Firm's Verified Migration
+## Illustrative Scenario: A Strasbourg Law Firm's Verified Migration
 
-Cabinet Juridique Alsacien, a Strasbourg-based law firm with several dozen active ethical walls accumulated over years of practice, needed to migrate from an aging, vendor-discontinued case management system to a modern platform, with the firm's managing partner specifically concerned that the ethical wall configuration - built up incrementally by multiple staff members over a decade with no single current document listing every restriction - might not transfer completely or accurately.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Strasbourg-based law firm with several dozen active ethical walls accumulated over years of practice needed to migrate from an aging, vendor-discontinued case management system to a modern platform, with the firm's managing partner specifically concerned that the ethical wall configuration - built up incrementally by multiple staff members over a decade with no single current document listing every restriction - might not transfer completely or accurately.
 
 Manifera's Amsterdam team began the project with a comprehensive ethical wall audit, working directly with the firm's conflicts counsel to reconstruct and document every active restriction from a combination of the existing system's configuration and direct staff interviews, since the existing configuration alone wasn't fully trusted to be complete or current. Each ethical wall was then explicitly recreated in the new system and verified individually - confirming the specific excluded attorney genuinely could not access the specific matter - before any client data for that matter was migrated.
 
-> *"We genuinely didn't have full confidence that even our old system's ethical walls were completely accurate anymore, let alone that a migration would preserve them. Rebuilding and verifying each one individually, rather than trusting an automated transfer, is what actually gave us confidence to move forward."*
-> - **Managing Partner, Cabinet Juridique Alsacien**
-
-Cabinet Juridique Alsacien completed its migration with zero ethical wall failures identified in subsequent use, and the firm now maintains the reconstructed, documented ethical wall list as a standing, actively maintained record rather than implicit system configuration nobody has full visibility into.
+The company completed its migration with zero ethical wall failures identified in subsequent use, and the firm now maintains the reconstructed, documented ethical wall list as a standing, actively maintained record rather than implicit system configuration nobody has full visibility into.
 
 ## Standard Migration vs. Ethical-Wall-Verified Migration
 

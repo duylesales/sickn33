@@ -64,16 +64,15 @@ Uithoorn sits inside one of the densest logistics and horticulture clusters in t
 
 That's Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool, applied to exactly the integration and automation problem most COOs in the Uithoorn area are facing. See how this maps to a full build via [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swiss Agri-Tech Firm's Greenhouse Supply Chain Fix
 
-AlpFrisch AgroTech, a greenhouse produce operator based in the Swiss canton of Thurgau, was running separate systems for greenhouse climate monitoring, harvest scheduling, and distributor order management, reconciled manually by a two-person operations team every evening. A harvest-scheduling error caused by stale distributor data cost the company a spoiled shipment worth several weeks of margin on one product line.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A greenhouse produce operator based in the Swiss canton of Thurgau was running separate systems for greenhouse climate monitoring, harvest scheduling, and distributor order management, reconciled manually by a two-person operations team every evening. A harvest-scheduling error caused by stale distributor data cost the company a spoiled shipment worth several weeks of margin on one product line.
 
 Manifera's Amsterdam architect spent three weeks mapping the three systems and designing a middleware layer that made harvest-scheduling data the authoritative source, feeding distributor order management automatically instead of via nightly manual export. The Vietnam pod built the integration and a workflow engine that flags scheduling conflicts before they become shipping errors, going live on the highest-friction workflow within fourteen weeks.
-
-> *"We stopped finding out about problems the next morning. Now the system tells us before the truck leaves."*
-> - **COO, AlpFrisch AgroTech**
 
 ## Off-the-Shelf Platform Replacement vs. Manifera Integration Layer
 

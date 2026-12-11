@@ -43,16 +43,15 @@ The third is a documented onboarding plan. A vendor who can produce a specific r
 
 This is Dutch Management × Vietnamese Mastery - structure a first-time buyer can trust before they've learned to evaluate it themselves. See how pods are governed on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Irish Agtech Firm's First Offshore Engagement
 
-Greenfield Agrisystems Ltd, an agtech company based near Cork, Ireland, was buying IT outsourcing services for the first time to build a soil-sensor data platform. The CTO had no prior framework for evaluating vendors and nearly signed with a provider that could not name who would own architectural decisions once work began.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An agtech company based near Cork, Ireland was buying IT outsourcing services for the first time to build a soil-sensor data platform. The CTO had no prior framework for evaluating vendors and nearly signed with a provider that could not name who would own architectural decisions once work began.
 
 Manifera walked the CTO through a structured first-engagement framework - named technical leadership, an Amsterdam-based independent quality check, and a documented 30/60/90-day ramp plan - before a single line of code was written. The platform's first module shipped within the planned six-week window, and the CTO reported the structural clarity mattered more to the team's confidence than the technical stack discussion ever had.
-
-> *"We almost hired the vendor with the best demo. The one that actually explained how the engagement would run turned out to be the one worth trusting."*
-> - **CTO, Greenfield Agrisystems Ltd, Ireland**
 
 ## First-Time Buyer Without a Framework vs. Manifera's Structured Onboarding
 

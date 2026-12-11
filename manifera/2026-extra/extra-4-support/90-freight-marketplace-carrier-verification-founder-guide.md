@@ -48,7 +48,7 @@ A specific reason carrier verification, structured load data, and shipment visib
 
 ## Why Credential Verification Needs to Be an Ongoing Process, Not a One-Time Check
 
-A specific, practical detail worth naming directly, illustrated by the Transport Połączony incident below: carrier insurance coverage and operating authority aren't permanently fixed facts established once at carrier onboarding - insurance can lapse, operating authority can be suspended, and a carrier's actual compliance status can change at any point after initial verification. A platform that verifies carrier credentials only once at signup, without any ongoing revalidation process, risks displaying an outdated, no-longer-accurate compliance status to shippers long after the underlying facts have actually changed, precisely the gap that caused real harm in the incident described below.
+A specific, practical detail worth naming directly, illustrated by the company incident below: carrier insurance coverage and operating authority aren't permanently fixed facts established once at carrier onboarding - insurance can lapse, operating authority can be suspended, and a carrier's actual compliance status can change at any point after initial verification. A platform that verifies carrier credentials only once at signup, without any ongoing revalidation process, risks displaying an outdated, no-longer-accurate compliance status to shippers long after the underlying facts have actually changed, precisely the gap that caused real harm in the incident described below.
 
 Building periodic credential revalidation into the platform's carrier management workflow from the start, even with a comparatively generous initial revalidation interval, is considerably easier to establish as a standard operating discipline from the platform's earliest days than retrofitting this ongoing verification habit onto a platform that only ever built for a one-time initial check. This distinction directly determines the platform's actual, sustained trust proposition to shippers over time, not just at the specific moment a carrier first joins the platform, and a founder building specifically for freight should treat this ongoing verification discipline as core trust infrastructure from the outset, not a refinement to add once the initial verification workflow is otherwise functioning, since the cost of retrofitting this discipline after a real incident is considerably higher than the modest cost of building it correctly the first time.
 
@@ -59,16 +59,15 @@ Building periodic credential revalidation into the platform's carrier management
 
 This is Dutch Management × Vietnamese Mastery applied to freight marketplace platform development itself: governance that scopes the platform around genuine freight industry trust and payment requirements rather than a generic marketplace template, paired with execution capable of building verified, visible, appropriately-structured marketplace infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for freight and logistics marketplace founders.
 
-## Case Study: A Bydgoszcz Founder's Trust Infrastructure Rebuild
+## Illustrative Scenario: A Bydgoszcz Founder's Trust Infrastructure Rebuild
 
-A non-technical founder at Bydgoszcz-based startup Transport Połączony had built an initial freight marketplace MVP with a freelance developer, based closely on a general marketplace template with unverified carrier credential fields, free-text load descriptions, and no shipment tracking capability. Following a specific incident where a shipper discovered a matched carrier's insurance coverage had actually lapsed prior to a completed shipment, the founder recognized the platform's trust and visibility infrastructure needed fundamental rework before continuing to actively market the platform.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Bydgoszcz-based startup had built an initial freight marketplace MVP with a freelance developer, based closely on a general marketplace template with unverified carrier credential fields, free-text load descriptions, and no shipment tracking capability. Following a specific incident where a shipper discovered a matched carrier's insurance coverage had actually lapsed prior to a completed shipment, the founder recognized the platform's trust and visibility infrastructure needed fundamental rework before continuing to actively market the platform.
 
 Manifera's Amsterdam team, engaged for the rebuild, implemented genuine carrier credential verification requiring documented, periodically revalidated proof of operating authority and insurance before a carrier could accept loads, restructured load posting around specific, structured weight and equipment fields, built real-time shipment tracking, and added a quick-pay option for carriers integrated with a factoring partner.
 
-> *"We'd basically copied a general marketplace model and assumed freight would just slot into the same structure. The insurance lapse incident made it very clear that assumption was wrong in a way that mattered a lot more for what we were actually trying to build."*
-> - **Founder, Transport Połączony**
-
-Transport Połączony's rebuilt platform now requires verified, periodically revalidated carrier credentials for all loads, and carrier adoption increased measurably following the introduction of the quick-pay option, directly addressing a real competitive gap against established freight marketplace alternatives.
+The company's rebuilt platform now requires verified, periodically revalidated carrier credentials for all loads, and carrier adoption increased measurably following the introduction of the quick-pay option, directly addressing a real competitive gap against established freight marketplace alternatives.
 
 ## Generic Marketplace Model vs. Freight-Specific Trust Architecture
 

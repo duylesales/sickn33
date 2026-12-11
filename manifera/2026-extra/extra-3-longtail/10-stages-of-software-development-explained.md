@@ -61,16 +61,15 @@ Understanding this curve reframes why compressing a stage under deadline pressur
 
 This is Dutch Management × Vietnamese Mastery applied to process itself: European structural discipline across all five stages, paired with delivery speed that doesn't come from quietly skipping the ones a founder can't see. Learn about [Manifera's way of working](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study: A Prague Marketplace's Compressed Timeline
+## Illustrative Scenario: A Prague Marketplace's Compressed Timeline
 
-Trhovna, a Prague-based marketplace startup, had previously worked with an agency that compressed QA from a planned two weeks to three days to hit a launch date - resulting in a payment bug that affected 8% of first-week transactions and required an emergency two-week fix cycle immediately after launch.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Prague-based marketplace startup had previously worked with an agency that compressed QA from a planned two weeks to three days to hit a launch date - resulting in a payment bug that affected 8% of first-week transactions and required an emergency two-week fix cycle immediately after launch.
 
 For their next major feature, Manifera's Amsterdam team held the full five-stage timeline, including the originally-planned QA window, even under similar deadline pressure. The feature launched on schedule with zero payment-related incidents in the first month.
 
-> *"The agency that skipped QA to hit our date actually cost us more time in the end - the emergency fix cycle took longer than the QA window they cut would have."*
-> - **Founder, Trhovna**
-
-Trhovna's engineering team now tracks, informally, which stage any newly discovered bug would have been cheapest to catch in - a habit borrowed directly from the cost-of-change research, used less as a blame exercise and more as a way of deciding where to invest process improvement next.
+The company's engineering team now tracks, informally, which stage any newly discovered bug would have been cheapest to catch in - a habit borrowed directly from the cost-of-change research, used less as a blame exercise and more as a way of deciding where to invest process improvement next.
 
 ## The Five Stages at a Glance
 

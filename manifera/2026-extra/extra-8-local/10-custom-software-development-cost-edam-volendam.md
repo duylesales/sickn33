@@ -51,16 +51,15 @@ Edam-Volendam sits in the Zaanstreek-Waterland economic zone, a region built on 
 
 That's Dutch-managed, Vietnam-built - the best of both continents, applied specifically to giving a CFO a number they can defend to the board and then actually hit. For a look at completed builds and their scope, see [Manifera's portfolio of custom software projects](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Municipal Agency's Procurement-Ready Cost Model
 
-Nordkyst Kommunetjenester, a Norwegian municipal services agency responsible for public facility scheduling, needed a custom booking and resource-allocation platform but faced a public procurement process requiring a defensible, itemized cost justification before any contract could be approved - a rule-of-thumb estimate wouldn't clear the agency's own internal audit requirements.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Norwegian municipal services agency responsible for public facility scheduling needed a custom booking and resource-allocation platform but faced a public procurement process requiring a defensible, itemized cost justification before any contract could be approved - a rule-of-thumb estimate wouldn't clear the agency's own internal audit requirements.
 
 Manifera's Amsterdam lead built a five-category cost model - architecture, development, QA, DevOps, and a first-year maintenance allocation - that the agency's finance team could present directly to its procurement board without modification. The Vietnam pod delivered the platform within 6% of the original itemized estimate, and the maintenance line item, budgeted upfront, meant the agency's second-year IT budget request required no emergency addendum.
-
-> *"Our procurement board doesn't approve vague numbers. This was the first vendor estimate that survived their questions without a single revision."*
-> - **Finance Director, Nordkyst Kommunetjenester**
 
 ## Rule-of-Thumb Budgeting vs. Manifera's Itemized Model
 

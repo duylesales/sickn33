@@ -43,16 +43,15 @@ The fourth mandate is the testing pyramid enforcement: E2E tests should be the s
 
 This is Dutch Management × Vietnamese Mastery: European quality governance that refuses to let a test suite decay into theater, paired with execution capacity that builds the testing infrastructure to keep it fast, reliable, and useful. Learn more about [Manifera's approach to software quality](https://www.manifera.com/about-us/our-way-of-working/) and how testing architecture is a first-class engineering deliverable in every engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lisbon FinTech's Abandoned Safety Net
 
-Clearway Payments, a Lisbon-based payment-processing platform, had built an E2E test suite of 120 tests over their first two years. By year three, the suite took fifty-three minutes to run, eighteen tests were flaky (failing 10-30% of the time without product changes), and the CI pipeline had been reconfigured to treat E2E failures as warnings rather than blockers. The team stopped running the suite entirely after a sprint where three legitimate merges were blocked by flaky test failures that cost half a day each to investigate and dismiss. Two months later, a broken API contract between the payment-initiation service and the settlement service reached production, causing €340,000 in misrouted transactions - a bug that the E2E suite, had it been running, was specifically designed to catch.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Lisbon-based payment-processing platform had built an E2E test suite of 120 tests over their first two years. By year three, the suite took fifty-three minutes to run, eighteen tests were flaky (failing 10-30% of the time without product changes), and the CI pipeline had been reconfigured to treat E2E failures as warnings rather than blockers. The team stopped running the suite entirely after a sprint where three legitimate merges were blocked by flaky test failures that cost half a day each to investigate and dismiss. Two months later, a broken API contract between the payment-initiation service and the settlement service reached production, causing €340,000 in misrouted transactions - a bug that the E2E suite, had it been running, was specifically designed to catch.
 
 Manifera was brought in to rebuild the testing architecture. The team reduced the E2E suite from 120 tests to 34 critical-path tests (moving the rest to contract tests and unit tests), parallelized execution across containerized environments to complete the suite in seven minutes, quarantined and fixed all flaky tests, and implemented test ownership mapped to service teams. The suite has run on every merge for fourteen months with zero false-positive failures and a mean execution time of six minutes and forty seconds.
-
-> *"We didn't stop running the tests because we didn't care about quality. We stopped because the suite was too slow and too flaky to trust, and fixing it was never more urgent than the next feature. The €340,000 incident made it more urgent."*
-> - **VP of Engineering, Clearway Payments**
 
 ## Abandoned E2E Suite vs. Sustainable Testing Architecture
 

@@ -49,16 +49,15 @@ A VP running a rigorous evaluation across these five signals will find the pool 
 
 This is Dutch Management × Vietnamese Mastery in practice - the governance signal that most RFP processes miss, built into the structure rather than left to the client to verify alone. Review the evaluation framework on Manifera's [offshore software development company](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German SaaS Company's RFP Reset
 
-Elbmarsch Digital, a Hamburg-based B2B SaaS company, ran an RFP process across six Vietnam-based vendors for a customer-data platform rebuild, initially shortlisting based on proposal quality and quoted rate alone. After a VP-led technical interview round applying a structured evaluation against verifiable signals rather than proposal language, four of the six vendors were eliminated - two couldn't produce a named tech lead for a technical interview, and two had no auditable code review artifact to show.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Hamburg-based B2B SaaS company ran an RFP process across six Vietnam-based vendors for a customer-data platform rebuild, initially shortlisting based on proposal quality and quoted rate alone. After a VP-led technical interview round applying a structured evaluation against verifiable signals rather than proposal language, four of the six vendors were eliminated - two couldn't produce a named tech lead for a technical interview, and two had no auditable code review artifact to show.
 
 Manifera's proposal included a technical interview with the actual assigned tech lead, a sample architecture decision document from a comparable prior engagement, and Amsterdam-based governance sign-off structured into the contract from day one. The rebuild shipped on schedule with zero major rework required in the following two quarters' audit - a first for the company's offshore engagements.
-
-> *"Every proposal sounded the same on paper. The technical interview and the actual writing samples were what separated the real companies from the ones just responding well to an RFP template."*
-> - **VP of Engineering, Elbmarsch Digital**
 
 ## Unverified Vietnam RFP Response vs. Manifera Verified Structure
 

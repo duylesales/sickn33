@@ -45,16 +45,15 @@ Finally, the mandate includes an explicit rollback plan for every phase, not jus
 
 This is Dutch Management × Vietnamese Mastery: a modernization sequence engineered by architects who've owned this risk before, executed by a team that can move through each phase without the business ever noticing the ground shifting underneath it. Learn how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure phased legacy modernization engagements.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Manufacturing ERP's Eighteen-Month Freeze
 
-Vezelwerk Industrial, a Ghent-based industrial components manufacturer, had commissioned a big-bang rewrite of their 15-year-old order management system from a previous vendor. Fourteen months in, with the roadmap frozen the entire time and two "final" cutover dates already missed, the CTO was fielding weekly questions from the sales team about why competitor quotes were coming in faster. The legacy system, meanwhile, had accumulated a quarter's worth of unaddressed bug reports because "the new system will fix it."
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Ghent-based industrial components manufacturer had commissioned a big-bang rewrite of their 15-year-old order management system from a previous vendor. Fourteen months in, with the roadmap frozen the entire time and two "final" cutover dates already missed, the CTO was fielding weekly questions from the sales team about why competitor quotes were coming in faster. The legacy system, meanwhile, had accumulated a quarter's worth of unaddressed bug reports because "the new system will fix it."
 
 Manifera restructured the engagement around a Strangler Fig sequence: a routing facade in front of the legacy order system, with the highest-risk, most-decoupled capability - freight quoting - extracted first as a proof point. The Amsterdam team defined the phase sequence and data-ownership rules given the ERP's tight coupling to inventory; the Vietnam pod built the routing seam and executed the first three phases within ten weeks, each shippable and rollback-capable independently. Sales resumed getting feature updates within the first phase, six months before the previous vendor's rewrite would have delivered anything.
-
-> *"We stopped waiting for a big-bang launch date that kept moving, and started shipping again within weeks."*
-> - **CTO, Vezelwerk Industrial**
 
 ## Legacy Agency vs. Manifera Pod
 

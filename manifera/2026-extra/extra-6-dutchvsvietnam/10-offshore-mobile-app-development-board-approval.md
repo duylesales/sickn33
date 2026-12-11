@@ -49,16 +49,15 @@ A CFO who arrives with specific, pre-built answers to these five mobile-specific
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance structure built specifically to answer the mobile-specific questions a European board raises, not just the general offshore questions an engineering team anticipates. CFOs preparing board materials can review the model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm Fintech's Second Board Attempt
 
-Norrmalm Fintech Mobile, a Stockholm-based personal finance app company, had a mobile app development budget rejected at its first board presentation - the cost case was accepted, but a board member with prior outsourcing experience pressed on app-store account ownership and post-launch maintenance continuity, questions the CFO couldn't answer on the spot.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Stockholm-based personal finance app company had a mobile app development budget rejected at its first board presentation - the cost case was accepted, but a board member with prior outsourcing experience pressed on app-store account ownership and post-launch maintenance continuity, questions the CFO couldn't answer on the spot.
 
 Manifera worked with the CFO to rebuild the board materials around the governance structure specifically: confirmed client-owned Apple Developer and Google Play accounts from engagement start, a named Amsterdam-based SDK and data-handling review process given the app's financial-data sensitivity, and a defined post-launch maintenance SLA covering annual OS updates. The revised proposal cleared the board in a single session on its second attempt.
-
-> *"The board wasn't worried about the cost. They were worried we'd lose control of our own app. Once that fear had a specific answer, the vote was easy."*
-> - **CFO, Norrmalm Fintech Mobile, Stockholm**
 
 ## Unprepared Mobile Board Pitch vs. Manifera-Backed Board Pitch
 

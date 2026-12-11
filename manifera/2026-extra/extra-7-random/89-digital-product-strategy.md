@@ -47,16 +47,15 @@ A CEO who can't produce these five elements from memory for their own product do
 
 This is Dutch Management × Vietnamese Mastery: strategic clarity on what to build and why, paired with the execution capacity to build it in sequence. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a genuine product strategy turns a busy roadmap into a coherent bet a CEO can actually defend.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Fintech's Roadmap Reset
 
-Alpen Digitalwerke GmbH, a Vienna-based B2B payments platform, had a roadmap with over thirty open items and a product team shipping continuously, yet retention among its core mid-market customer segment had been flat for three straight quarters despite the release pace. The CEO could not articulate, in one sentence, which customer the product was actually being built for.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-based B2B payments platform had a roadmap with over thirty open items and a product team shipping continuously, yet retention among its core mid-market customer segment had been flat for three straight quarters despite the release pace. The CEO could not articulate, in one sentence, which customer the product was actually being built for.
 
 Manifera ran a four-week strategy engagement that produced a single named bet - winning mid-market treasury teams specifically, not enterprise or SMB - an explicit won't-build list that cut the open roadmap by more than half, and outcome metrics tied to each remaining item. Within two quarters of executing the resequenced roadmap, retention in the target segment moved from 84% to 91%.
-
-> *"We were shipping constantly and moving nowhere. The strategy work didn't add ideas to our roadmap - it removed two-thirds of them, and the third that was left is the reason our numbers finally moved."*
-> - **CEO, Alpen Digitalwerke GmbH, Austria**
 
 ## Feature-List Roadmapping vs. Manifera's Strategy-Led Roadmapping
 

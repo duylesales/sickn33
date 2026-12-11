@@ -45,16 +45,15 @@ The fourth discipline, and the one most directly tied to business risk, is desig
 
 This is Dutch Management × Vietnamese Mastery: European engineering discipline applied consistently, paired with execution capacity that treats software engineering as a craft, not just a race to working code. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuine engineering discipline keeps velocity high well past the first few sprints.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Logistics Platform's Velocity Collapse
 
-Frachtlogistik Wien GmbH, a Vienna-based logistics-technology company, had a codebase built fast by a small, capable team over eighteen months, shipping working features consistently at first, until velocity began dropping sharply - the same size of feature that took a week in month three took nearly a month by month sixteen, despite the team growing, not shrinking.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-based logistics-technology company had a codebase built fast by a small, capable team over eighteen months, shipping working features consistently at first, until velocity began dropping sharply - the same size of feature that took a week in month three took nearly a month by month sixteen, despite the team growing, not shrinking.
 
 Manifera's audit found the codebase had no separation of concerns in its core modules, near-zero test coverage, and years of undocumented shortcuts nobody remembered the reasoning behind. Rather than a full rewrite, Manifera restructured the highest-traffic modules incrementally, introduced test coverage on critical paths, and documented the remaining technical debt with an explicit remediation plan. Feature velocity recovered to within 20% of the original pace within four months, without a disruptive full rewrite.
-
-> *"The code always worked. That was never the problem. The problem was that nobody had engineered it to still work well a year and a half later, and we paid for that gap in velocity every single sprint until someone actually fixed the foundation."*
-> - **CTO, Frachtlogistik Wien GmbH, Austria**
 
 ## Working Code vs. Manifera's Engineered Discipline
 

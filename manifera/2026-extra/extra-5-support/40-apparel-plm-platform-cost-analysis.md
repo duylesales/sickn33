@@ -62,16 +62,15 @@ A brand weighing whether to budget for this kind of pre-season simulated load te
 
 This is Dutch Management × Vietnamese Mastery applied to apparel PLM platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for fashion brands and apparel PLM platform operators.
 
-## Case Study: A Lucerne Brand's Corrected Platform Budget
+## Illustrative Scenario: A Lucerne Brand's Corrected Platform Budget
 
-Modeentwicklung Luzern, a Lucerne-based fashion brand, had received an initial PLM platform quote from a previous vendor validated against a small, co-located design team working through a limited test catalog sequentially, without a corresponding cost model for the brand's actual distributed design, sourcing, and QA teams or its multi-country distribution across Switzerland, Germany, and Austria.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Lucerne-based fashion brand had received an initial PLM platform quote from a previous vendor validated against a small, co-located design team working through a limited test catalog sequentially, without a corresponding cost model for the brand's actual distributed design, sourcing, and QA teams or its multi-country distribution across Switzerland, Germany, and Austria.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling versioning behavior under real concurrent-edit volume, supplier and factory integration, and multi-country labeling compliance against the brand's realistic development-season projections, revealing that versioning engineering and multi-region infrastructure alone represented a substantially larger investment than the original small-team-validated quote had suggested.
 
-> *"Our small internal test catalog looked completely fine on its own. It wasn't until we modeled what actually happens once our whole design, sourcing, and QA teams across different countries are all revising the same season's styles at once that the real engineering picture looked meaningfully different, but it was the number we needed before committing to our next development calendar."*
-> - **CTO, Modeentwicklung Luzern**
-
-Modeentwicklung Luzern proceeded with a realistically scoped platform build meeting its actual team distribution and multi-country compliance requirements, avoiding a development-season-wide versioning and compliance crisis its original small-team-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual team distribution and multi-country compliance requirements, avoiding a development-season-wide versioning and compliance crisis its original small-team-validated estimate would have risked.
 
 ## Small-Team Validated Estimate vs. Realistic Scoped Estimate
 

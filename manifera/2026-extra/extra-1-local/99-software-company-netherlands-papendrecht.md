@@ -43,16 +43,15 @@ The third is around long-term maintainability - maritime equipment is built and 
 
 This is Dutch Management × Vietnamese Mastery - a software company held to the same rigor your own industry has always demanded of itself. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Maritime Engineering Firm's Standard Mismatch
 
-Nordkyst Marinteknikk AS, a maritime engineering company based in Bergen, Norway, had selected a software vendor evaluated on generic portfolio and reference criteria, only to discover the delivered vessel-systems platform lacked the documentation traceability and failure-mode analysis the company's own maritime engineering culture would have required from any shipyard partner - a mismatch that surfaced as costly ambiguity during a later systems audit.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A maritime engineering company based in Bergen, Norway had selected a software vendor evaluated on generic portfolio and reference criteria, only to discover the delivered vessel-systems platform lacked the documentation traceability and failure-mode analysis the company's own maritime engineering culture would have required from any shipyard partner - a mismatch that surfaced as costly ambiguity during a later systems audit.
 
 Manifera rebuilt the platform's documentation and architecture around explicit failure-mode analysis and full traceability, matched deliberately to the client's own engineering culture rather than a generic software standard. The subsequent systems audit passed cleanly, with the client's own engineering leadership specifically noting the documentation matched the rigor they expected from any vendor in their industry.
-
-> *"We'd have never accepted 'it mostly works' from a shipyard. We almost accepted it from a software vendor, because we evaluated them on the wrong standard entirely. Once we applied our own standard, the difference was obvious immediately."*
-> - **CFO, Nordkyst Marinteknikk AS, Norway**
 
 ## Generic Software-Vendor Standard vs. Manifera's Industry-Matched Rigor
 

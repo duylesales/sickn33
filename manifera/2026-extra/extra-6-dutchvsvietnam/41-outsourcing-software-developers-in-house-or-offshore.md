@@ -45,16 +45,15 @@ The variable that actually separates a good offshore engagement from a bad one i
 
 This is Dutch Management × Vietnamese Mastery in practice - a Netherlands-based contracting layer wrapped around a Ho Chi Minh City team that ships code while a comparable freelance-market search is still recycling CVs. CTOs evaluating sourcing models can review how pods are staffed and contracted on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Robotics Scale-Up's Freelancer Problem
 
-Veldkamp Robotics, an Eindhoven-based industrial automation scale-up, needed three additional developers to build an IoT monitoring dashboard for its factory-floor hardware within a quarter. Its CTO had contracted four ZZP freelancers directly through a Dutch platform to move fast - until the company's finance director flagged, during a routine review, that all four worked exclusively for Veldkamp, used company laptops, and sat in daily standups indistinguishable from employees, a pattern squarely inside Wet DBA's requalification criteria.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based industrial automation scale-up needed three additional developers to build an IoT monitoring dashboard for its factory-floor hardware within a quarter. Its CTO had contracted four ZZP freelancers directly through a Dutch platform to move fast - until the company's finance director flagged, during a routine review, that all four worked exclusively for Veldkamp, used company laptops, and sat in daily standups indistinguishable from employees, a pattern squarely inside Wet DBA's requalification criteria.
 
 Manifera replaced the arrangement with a three-engineer, one-tech-lead pod in Ho Chi Minh City, contracted as a single vendor engagement with Amsterdam holding architecture sign-off against Veldkamp's existing hardware-integration layer. The pod was ramped and committing code within three weeks, at roughly 55% of the blended cost of the freelancer arrangement it replaced, with the compliance exposure eliminated entirely since Manifera, not Veldkamp, is the pod engineers' legal employer.
-
-> *"We didn't realize we'd built a tax liability, not a team. The pod solved both problems at once."*
-> - **CTO, Veldkamp Robotics, Eindhoven**
 
 ## Dutch Freelance/Detachering Market vs. Manifera Pod
 

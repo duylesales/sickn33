@@ -43,16 +43,15 @@ The third is a named technical lead on the remote team with genuine decision-mak
 
 This is Dutch Management × Vietnamese Mastery - accountability that scales without consuming your calendar. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Czech Industrial-Tech Firm's Burnout Cycle
 
-Průmyslová Automatizace s.r.o., an industrial-automation technology company based in Brno, Czech Republic, had a VP of Engineering trying to manage a remote development team through daily real-time check-ins, a habit carried over from in-office management. Within two months, the VP was spending more hours in oversight meetings than the remote arrangement had been meant to save, and problems still surfaced late because the check-ins covered only what happened to come up.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An industrial-automation technology company based in Brno, Czech Republic had a VP of Engineering trying to manage a remote development team through daily real-time check-ins, a habit carried over from in-office management. Within two months, the VP was spending more hours in oversight meetings than the remote arrangement had been meant to save, and problems still surfaced late because the check-ins covered only what happened to come up.
 
 Manifera restructured the engagement around specific written async progress reports, automated quality gates, and a named technical lead empowered to resolve ambiguity without escalation. The VP's oversight time dropped by more than half within a month, while issue-detection speed improved because the structural checks caught problems the real-time meetings had been missing.
-
-> *"I was trying to manage remotely the way I'd managed in person, and it was exhausting and still not working. The fix wasn't more meetings - it was different structure entirely."*
-> - **VP of Engineering, Průmyslová Automatizace s.r.o., Czech Republic**
 
 ## Proximity-Based Oversight vs. Manifera's Structural Accountability
 

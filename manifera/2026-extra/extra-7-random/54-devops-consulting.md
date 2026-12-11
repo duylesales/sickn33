@@ -45,16 +45,15 @@ A VP of Engineering scoping DevOps consulting should insist these three cultural
 
 This is Dutch Management × Vietnamese Mastery: European rigor in addressing DevOps' genuine cultural requirements, paired with execution capacity that implements tooling inside a collaborative, blameless operating model rather than a technical upgrade alone. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how genuine DevOps consulting delivers the cultural change tooling alone can't provide.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Aalborg Insurer's Tooling-Only DevOps Attempt
 
-Forsikringsteknologi Aalborg A/S, a Aalborg-based insurance-technology company, had implemented a full modern CI/CD pipeline and infrastructure automation as its DevOps initiative, only to find deployment incidents still generated the same blame-seeking dynamic between development and operations as before, since the underlying incident-review culture and cross-functional collaboration process had never actually changed alongside the tooling.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Aalborg-based insurance-technology company had implemented a full modern CI/CD pipeline and infrastructure automation as its DevOps initiative, only to find deployment incidents still generated the same blame-seeking dynamic between development and operations as before, since the underlying incident-review culture and cross-functional collaboration process had never actually changed alongside the tooling.
 
 Manifera helped establish an explicit blameless incident-review practice and restructured deployment decision-making to involve both development and operations collaboratively before shipping, alongside the existing tooling. Repeat incidents, tracked through the company's existing incident log, dropped by roughly 50% within the following two quarters, a change the tooling alone had never produced.
-
-> *"We had all the modern tools and none of the actual DevOps culture, and it turned out the tools alone didn't fix anything about how we treated each other after something broke. Once we actually changed how incidents got reviewed and who got a say in deployment decisions, things started genuinely improving."*
-> - **VP of Engineering, Forsikringsteknologi Aalborg A/S, Denmark**
 
 ## Tooling-Only DevOps vs. Manifera's Culture-and-Tooling DevOps Consulting
 

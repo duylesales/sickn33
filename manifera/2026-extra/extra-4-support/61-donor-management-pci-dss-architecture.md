@@ -57,16 +57,15 @@ It's worth naming directly that this architectural decision carries genuinely ou
 
 This is Dutch Management × Vietnamese Mastery applied to donor management platform development itself: governance that scopes payment architecture around genuine, sustainable compliance given real nonprofit resource constraints, paired with execution capable of building minimized-scope, tokenized payment infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for nonprofit and donor management technology.
 
-## Case Study: A Alba Iulia Nonprofit's Payment Architecture Correction
+## Illustrative Scenario: A Alba Iulia Nonprofit's Payment Architecture Correction
 
-Fundația Speranța Alba, an Alba Iulia-based nonprofit, had built an initial donor management platform with a previous vendor whose donation form processed and briefly stored raw card data directly within the platform's own database before forwarding it to a payment processor, creating a full PCI DSS compliance burden the small organization's limited technical staff struggled to maintain reliably.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Alba Iulia-based nonprofit had built an initial donor management platform with a previous vendor whose donation form processed and briefly stored raw card data directly within the platform's own database before forwarding it to a payment processor, creating a full PCI DSS compliance burden the small organization's limited technical staff struggled to maintain reliably.
 
 Manifera's Amsterdam team rebuilt the platform's donation processing around a compliant payment processor's hosted payment fields, ensuring raw card data never touched the platform's own infrastructure, and restructured the donor and recurring giving data model around payment tokens rather than any direct card data reference.
 
-> *"We genuinely didn't understand how much compliance burden we'd taken on just by how our old donation form was built. Once we moved to a design where our own systems never actually touched card numbers at all, that whole category of risk and ongoing compliance work essentially disappeared for us."*
-> - **Technical Lead, Fundația Speranța Alba**
-
-Fundația Speranța Alba's rebuilt platform carries a substantially lighter PCI DSS compliance scope, sustainable for the organization's actual technical staffing level, and the nonprofit now evaluates any new payment-related feature specifically against whether it introduces direct cardholder data handling before approving it.
+The company's rebuilt platform carries a substantially lighter PCI DSS compliance scope, sustainable for the organization's actual technical staffing level, and the nonprofit now evaluates any new payment-related feature specifically against whether it introduces direct cardholder data handling before approving it.
 
 ## Direct Card Data Handling vs. Minimized-Scope Tokenized Architecture
 

@@ -59,16 +59,15 @@ Smallingerland's engineering identity runs deeper than most Friesland municipali
 
 This is Dutch-managed process discipline paired with Vietnam-built execution - a structure suited exactly to rolling out a powerful but risky new development practice without losing quality control along the way. See the approach on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Public-Sector Agency's Unmanaged AI Rollout
 
-Ostkust Digitalförvaltning, a public-sector digital services provider based in Sweden, had let AI-assisted development tools spread across its engineering team without a shared policy, and six months later a security review flagged three separate instances of AI-generated code handling citizen data with inconsistent input validation - none individually catastrophic, but collectively a pattern nobody had been watching for because review standards had quietly relaxed for anything "the AI mostly wrote."
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A public-sector digital services provider based in Sweden had let AI-assisted development tools spread across its engineering team without a shared policy, and six months later a security review flagged three separate instances of AI-generated code handling citizen data with inconsistent input validation - none individually catastrophic, but collectively a pattern nobody had been watching for because review standards had quietly relaxed for anything "the AI mostly wrote."
 
 Manifera helped the agency draft a governed adoption policy, configure repository-specific AI tooling context aligned with the agency's public-sector security requirements, and add AI-pattern-aware scanning to the CI pipeline. A follow-up security review eight months later found zero instances of the input-validation pattern that had triggered the original flag, while the team's shipped feature velocity remained higher than its pre-AI baseline.
-
-> *"We had all the speed and none of the discipline. The policy didn't slow us back down to where we started - it just made sure the speed we'd gained wasn't quietly costing us something else."*
-> - **Engineering Director, Ostkust Digitalförvaltning, Sweden**
 
 ## Unmanaged AI Adoption vs. Manifera's Governed Rollout
 

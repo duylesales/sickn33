@@ -45,16 +45,15 @@ This validation-first approach doesn't slow down building an application from sc
 
 This is Dutch Management × Vietnamese Mastery: European rigor in testing an idea honestly before building it, paired with execution capacity that builds a focused, evidence-based first version once validation confirms demand is real. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuine validation prevents the most expensive mistake in building an application from scratch.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nantes Founder's Skipped Validation
 
-Solutions Numériques Nantes SAS, a Nantes-based startup, had a founder convinced of an application idea for small-business scheduling, ready to commit to a full technical build based on personal conviction alone, without testing the assumption against the actual target audience.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Nantes-based startup had a founder convinced of an application idea for small-business scheduling, ready to commit to a full technical build based on personal conviction alone, without testing the assumption against the actual target audience.
 
 Manifera ran a two-week validation phase first - a landing page and direct conversations with 40 target small-business owners - revealing that the specific problem the founder assumed was painful was actually a minor annoyance for most of the sample, while a genuinely painful adjacent problem emerged repeatedly in the conversations instead. The application was re-scoped around the validated problem before any technical build began.
-
-> *"I was ready to spend six figures building the application I had in my head. Two weeks of actually talking to the people I thought needed it showed me I had the wrong problem. That was the cheapest six figures I never spent."*
-> - **CEO, Solutions Numériques Nantes SAS, France**
 
 ## Build-First Approach vs. Manifera's Validation-First Approach
 

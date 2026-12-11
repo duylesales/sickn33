@@ -62,16 +62,15 @@ This is a specific reason a CTO planning for significant future scale should wei
 
 This is Dutch Management × Vietnamese Mastery applied to streaming platform cost estimation itself: governance that scopes the full, realistic cost picture including delivery infrastructure scale before a project begins, paired with execution capable of building genuinely scalable streaming infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for video streaming platforms.
 
-## Case Study: A Reims Media Company's Corrected Budget
+## Illustrative Scenario: A Reims Media Company's Corrected Budget
 
-Diffusion Champenoise, a Reims-based media company, had received an initial streaming platform quote from a previous vendor based on projected costs at its planned beta launch scale, without a corresponding cost model for the company's actual multi-year viewership growth targets, which its business plan depended on for eventual profitability.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Reims-based media company had received an initial streaming platform quote from a previous vendor based on projected costs at its planned beta launch scale, without a corresponding cost model for the company's actual multi-year viewership growth targets, which its business plan depended on for eventual profitability.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling encoding, CDN, and DRM costs against the company's projected growth trajectory rather than beta-stage volume, revealing that CDN bandwidth cost alone at the company's target scale would represent a substantially larger ongoing operating cost than the original quote's development-focused estimate had suggested.
 
-> *"The original numbers looked completely reasonable for where we were at launch. What we actually needed was to see what those same cost categories looked like at the scale we were actually planning to reach, and that picture changed our whole approach to CDN vendor selection and pricing negotiation."*
-> - **CTO, Diffusion Champenoise**
-
-Diffusion Champenoise used the realistic, scale-modeled cost analysis to negotiate a volume-tiered CDN contract structured around its actual growth trajectory, and now models infrastructure cost against projected scale as a standard part of any major platform decision.
+The company used the realistic, scale-modeled cost analysis to negotiate a volume-tiered CDN contract structured around its actual growth trajectory, and now models infrastructure cost against projected scale as a standard part of any major platform decision.
 
 ## Development-Stage Estimate vs. Scale-Modeled Estimate
 

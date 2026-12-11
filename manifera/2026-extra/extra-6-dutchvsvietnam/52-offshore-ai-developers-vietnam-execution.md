@@ -47,16 +47,15 @@ Fifth, and most often missing: a code-review discipline calibrated specifically 
 
 This is Dutch Management × Vietnamese Mastery: rigorous European quality standards applied to execution built at Vietnamese engineering depth and velocity. Review the delivery model on Manifera's [AI development](https://www.manifera.com/services/ai-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Analytics Firm's Failed First Attempt
 
-Nordwell Analytics GmbH, a Hamburg-based data and reporting platform, had spent four months and roughly €55,000 building an internal RAG-based query assistant with a freelance contractor network before shelving it - the assistant answered demo questions correctly but hallucinated on real customer queries often enough that internal teams stopped trusting it within weeks of rollout.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based data and reporting platform had spent four months and roughly €55,000 building an internal RAG-based query assistant with a freelance contractor network before shelving it - the assistant answered demo questions correctly but hallucinated on real customer queries often enough that internal teams stopped trusting it within weeks of rollout.
 
 Manifera rebuilt the system from the evaluation harness up: a 400-query labeled test set drawn from actual support tickets, a re-ranking layer added to the retrieval pipeline, and full source-attribution so every answer traced back to a specific document. The Amsterdam team signed off on the evaluation methodology before the Vietnam pod began implementation. The rebuilt assistant launched with a measured 94% accuracy against the evaluation set and stayed above that threshold through three subsequent data-source changes, each caught and corrected by the harness before reaching users.
-
-> *"The first version failed quietly. This one fails loudly, in a test suite, before a user ever sees it."*
-> - **VP of Engineering, Nordwell Analytics GmbH, Hamburg**
 
 ## Demo-Quality Vendor vs. Manifera Production-Grade Pod
 

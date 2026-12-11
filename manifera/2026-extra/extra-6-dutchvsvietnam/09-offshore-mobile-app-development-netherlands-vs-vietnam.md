@@ -47,16 +47,15 @@ Put together, a fair mobile-specific comparison isn't just "Dutch salary versus 
 
 This is Dutch Management × Vietnamese Mastery in practice - the cost structure of Southeast Asian mobile execution with the accountability and compliance discipline of a Netherlands-headquartered governance layer. CTOs finalizing this decision can review the full model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels Logistics Company's Normalized Comparison
 
-Zennepoort Fleet Mobility, a Brussels-based logistics company, needed a driver-facing native mobile app and had two proposals: a Belgian/Dutch local hiring plan and a Vietnam-based offshore pod. The CTO couldn't get either vendor's numbers onto comparable terms, and the board wanted a recommendation within two weeks.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Brussels-based logistics company needed a driver-facing native mobile app and had two proposals: a Belgian/Dutch local hiring plan and a Vietnam-based offshore pod. The CTO couldn't get either vendor's numbers onto comparable terms, and the board wanted a recommendation within two weeks.
 
 Manifera normalized both proposals to cost-per-shipped-feature over a seven-month build, factoring in local iOS hiring timeline risk (an open req at eight weeks with no viable candidates), established-pod velocity, and first-year maintenance cost for both options. The offshore pod came in at roughly 50% of projected in-house total cost across the same period, with a documented four-week ramp against an open-ended local search. The CTO recommended the pod with the full comparison attached; the board approved within the week.
-
-> *"The Vietnam proposal wasn't cheaper because it was worse - it was cheaper and faster, and I finally had the numbers to show both."*
-> - **CTO, Zennepoort Fleet Mobility, Brussels**
 
 ## Local Mobile Team vs. Amsterdam-Governed Vietnam Pod
 

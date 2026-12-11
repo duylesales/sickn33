@@ -43,16 +43,15 @@ The fourth mandate is abstracting critical third-party dependencies behind an in
 
 This is Dutch Management × Vietnamese Mastery: European governance discipline that ensures a deprecation notice never again lands in a dead inbox, paired with execution capacity that migrates vendor dependencies as planned engineering work, not fire drills. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how proper vendor dependency governance turns API sunsets into scheduled projects instead of production incidents.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin Fintech's Payment API Sunset Scare
 
-Ceannach Digiteach Ltd, a Dublin-based fintech platform, discovered its core payment-processing integration had stopped working entirely on a Monday morning, only to learn the vendor had sent a deprecation notice with sixty days' notice five months earlier - to an engineer who had left the company nine months before the notice was even sent, with no team distribution list ever set up to receive it. Revenue processing was down for six hours during the emergency migration to the new API version.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Dublin-based fintech platform discovered its core payment-processing integration had stopped working entirely on a Monday morning, only to learn the vendor had sent a deprecation notice with sixty days' notice five months earlier - to an engineer who had left the company nine months before the notice was even sent, with no team distribution list ever set up to receive it. Revenue processing was down for six hours during the emergency migration to the new API version.
 
 Manifera built a complete vendor-dependency inventory across all of Ceannach's third-party integrations, established team-routed notification subscriptions for every vendor's changelog and deprecation channel, and abstracted the payment integration behind an internal interface layer. When the same vendor announced a subsequent API version sunset fourteen months later, the notification reached the team automatically, and the migration was completed calmly over three weeks, well ahead of the deadline, with zero production impact.
-
-> *"The first time, we found out our payment processing was dead because it actually stopped processing payments. The second time, we found out from an email that went to the right list, five months before we needed to care."*
-> - **CTO, Ceannach Digiteach Ltd, Ireland**
 
 ## Untracked Vendor Dependencies vs. Manifera's Governed Inventory
 

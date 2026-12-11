@@ -55,16 +55,15 @@ Vught's own economy leans on its proximity to 's-Hertogenbosch's logistics, crea
 
 This is Dutch-managed, Vietnam-built - dedicated software developers who are actually dedicated, structurally as well as in name. Review the model on Manifera's [offshore dedicated teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Maritime Software Firm's Second Attempt
 
-Seefracht Systeme GmbH, a maritime logistics-software company based in Bremen, Germany, had tried a previous vendor's dedicated-developer model that left them managing what turned out to be a shared contractor, with slow response times and no meaningful ownership of any roadmap area - the CTO nearly ruled out the model entirely.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A maritime logistics-software company based in Bremen, Germany had tried a previous vendor's dedicated-developer model that left them managing what turned out to be a shared contractor, with slow response times and no meaningful ownership of any roadmap area - the CTO nearly ruled out the model entirely.
 
 Manifera restructured the engagement around explicit exclusivity and access-parity contract terms, plus a four-week structured onboarding plan pairing the dedicated developer with an internal mentor on the vessel-tracking module. The developer reached independent ownership of that module by week five, and the CTO's team extended the engagement to two additional developers within the following quarter.
-
-> *"The first vendor sold us the word 'dedicated.' Manifera wrote it into the contract as access parity and exclusivity, and then actually onboarded the developer like a hire, not a contractor. That structural difference was the whole story."*
-> - **CTO, Seefracht Systeme GmbH, Germany**
 
 ## Undefined "Dedicated" Model vs. Manifera's Structured Model
 

@@ -55,16 +55,15 @@ Underneath all four corrections is the same underlying discipline W. Edwards Dem
 
 This is a bridge between European business standards and APAC development velocity, delivered as one accountable engagement rather than a consulting report you have to implement yourselves. See how we approach this on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Energy Platform That Found Its Missing 40 Percent
 
-Chartreux Énergie SAS, a mid-sized energy-monitoring software provider based in Lyon, France, had watched its AWS spend climb for nearly two years with no clear explanation beyond "we're growing." An internal attempt at cost-cutting had trimmed a few obviously oversized instances but made no lasting dent, because nothing was automated and the same drift returned within a quarter.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-sized energy-monitoring software provider based in Lyon, France had watched its AWS spend climb for nearly two years with no clear explanation beyond "we're growing." An internal attempt at cost-cutting had trimmed a few obviously oversized instances but made no lasting dent, because nothing was automated and the same drift returned within a quarter.
 
 Manifera's Autonomous Pod ran a full infrastructure-as-code rebuild: consistent tagging by service and environment, autoscaling tied to real demand signals from Chartreux's own monitoring data, and a scheduled scale-down policy for every non-production environment outside business hours. Within five weeks, Chartreux had, for the first time, a dashboard showing exactly which service was driving spend - and a bill that reflected actual usage instead of worst-case provisioning from two years earlier.
-
-> *"We spent two years assuming growth explained our cloud bill. It took five weeks to discover that growth explained less than half of it."*
-> - **CTO, Chartreux Énergie SAS, France**
 
 ## Legacy Infrastructure Ops vs. Manifera DevOps
 

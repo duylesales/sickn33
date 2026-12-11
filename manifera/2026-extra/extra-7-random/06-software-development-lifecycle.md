@@ -45,16 +45,15 @@ The maintenance stage isn't so much compressed as ignored entirely by many compa
 
 This is Dutch Management × Vietnamese Mastery: European discipline protecting the lifecycle stages most vulnerable to deadline pressure, paired with execution capacity that treats every stage as real, not optional. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how honoring the full lifecycle prevents the delayed bill that comes from skipping it.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Proptech's Deferred Testing Bill
 
-Vastgoed Platform Rotterdam B.V., a Rotterdam-based proptech company, had shipped a property-listing feature ahead of a partner-integration deadline by compressing the testing stage to a quick manual click-through, and within three weeks of launch, an edge case in the listing-sync logic had silently duplicated listings across the partner's platform, requiring an emergency data cleanup and an apology to the partner.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based proptech company had shipped a property-listing feature ahead of a partner-integration deadline by compressing the testing stage to a quick manual click-through, and within three weeks of launch, an edge case in the listing-sync logic had silently duplicated listings across the partner's platform, requiring an emergency data cleanup and an apology to the partner.
 
 Manifera rebuilt the testing discipline around the sync logic specifically, with automated coverage for the edge cases the original rushed testing had missed, and instituted a hard rule that the testing stage couldn't be compressed below a defined coverage threshold regardless of deadline pressure. The next comparable integration shipped on schedule with zero post-launch incidents.
-
-> *"We saved maybe four days by rushing testing. We spent three times that cleaning up the mess and rebuilding trust with a partner who'd seen duplicated data on their own platform because of us."*
-> - **CTO, Vastgoed Platform Rotterdam B.V., Netherlands**
 
 ## Compressed Lifecycle vs. Manifera's Honored Lifecycle
 

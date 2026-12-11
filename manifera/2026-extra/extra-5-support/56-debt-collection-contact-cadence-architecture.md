@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to debt collection platform development itself: governance that scopes contact-management architecture around genuine compliance and reliability requirements from the start, paired with execution capable of building sophisticated, regulation-aware contact infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for debt collection and receivables management platforms.
 
-## Case Study: A Daugavpils Agency's Contact Architecture Correction
+## Illustrative Scenario: A Daugavpils Agency's Contact Architecture Correction
 
-Parādu Piedziņa Daugavpils, a Daugavpils-based debt collection agency, had built an initial contact-management system around simple, log-after-the-fact call and message tracking, sufficient to demonstrate core account-management functionality during internal review with a small sample of accounts checked manually by a compliance officer. Once the agency scaled its actively worked portfolio and began operating across additional jurisdictions with materially different permitted-contact rules, a routine compliance audit uncovered a pattern of accounts that had received more contact attempts within a given week than the applicable jurisdiction actually permitted.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Daugavpils-based debt collection agency had built an initial contact-management system around simple, log-after-the-fact call and message tracking, sufficient to demonstrate core account-management functionality during internal review with a small sample of accounts checked manually by a compliance officer. Once the agency scaled its actively worked portfolio and began operating across additional jurisdictions with materially different permitted-contact rules, a routine compliance audit uncovered a pattern of accounts that had received more contact attempts within a given week than the applicable jurisdiction actually permitted.
 
 Manifera's Amsterdam team rebuilt the agency's core contact-workflow architecture around a real-time, pre-attempt eligibility check and reliable jurisdiction determination integrated into every contact channel, restructuring agent-facing tools to block or flag a non-compliant attempt before it could be placed, a substantial rework of dialing and messaging systems that had been built without this architecture in mind.
 
-> *"Our manual sampling review always looked fine because we were only ever checking a handful of accounts by hand. It wasn't until we scaled up and started operating across more jurisdictions that we understood our logging system was never actually built to stop a violation, it was only ever built to record one after it already happened."*
-> - **CTO, Parādu Piedziņa Daugavpils**
-
-Parādu Piedziņa Daugavpils's rebuilt platform has operated across its expanded jurisdiction footprint without a single cadence violation flagged in subsequent audits, and the agency now treats real-time compliance enforcement testing, not manual post-hoc sampling, as a standard part of every new jurisdiction rollout.
+The company's rebuilt platform has operated across its expanded jurisdiction footprint without a single cadence violation flagged in subsequent audits, and the agency now treats real-time compliance enforcement testing, not manual post-hoc sampling, as a standard part of every new jurisdiction rollout.
 
 ## Naive Log-After-Contact Handling vs. Real-Time, Jurisdiction-Aware Enforcement Architecture
 

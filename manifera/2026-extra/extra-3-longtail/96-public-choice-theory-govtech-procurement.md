@@ -56,14 +56,13 @@ This distinction matters practically because it points toward the right fix: not
 
 This is Dutch Management × Vietnamese Mastery applied to public sector procurement itself: governance that provides genuinely defensible documentation of real capability, paired with execution capable of generating the concrete evidence a well-structured procurement process actually needs. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for public sector engagements.
 
-## Case Study: A Kaunas Municipality's Restructured Tender
+## Illustrative Scenario: A Kaunas Municipality's Restructured Tender
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 Kaunas municipal government's IT department had, in a previous tender cycle, selected a large, internationally known vendor for a citizen services platform, largely on the strength of the vendor's brand recognition and extensive documentation, over a smaller vendor's more technically tailored proposal - a decision that later proved genuinely difficult to defend once the platform shipped significantly over budget and behind schedule, with several citizen-facing features never fully delivered at all.
 
 For a subsequent tender, the department's procurement lead restructured the evaluation criteria explicitly to weight a paid technical pilot and verified reference calls as heavily as documented process compliance, specifically to close the gap Buchanan's framework identifies. Manifera participated in the pilot stage directly, and the resulting procurement record included concrete, verifiable technical evidence alongside the standard process documentation, giving the eventual selection a genuinely defensible record grounded in demonstrated capability rather than brand recognition alone.
-
-> *"The first time, I could defend the decision to an auditor perfectly. I couldn't defend it to the citizens actually waiting for a working platform. The second process let me defend both at once."*
-> - **Procurement Lead, Kaunas Municipal IT Department**
 
 Kaunas municipal IT now requires a technical pilot stage as standard practice for any software procurement above a defined value, treating verified delivery evidence as a core, scored part of the defensible record rather than an informal supplement to it - a change the procurement lead describes explicitly as redesigning what "defensible" means, not asking colleagues to simply care more.
 

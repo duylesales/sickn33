@@ -57,16 +57,15 @@ This is a specific reason a founder should treat dunning infrastructure quality 
 
 This is Dutch Management × Vietnamese Mastery applied to subscription commerce app development itself: governance that scopes the platform around its genuine long-term revenue determinant rather than its most visible sign-up flow, paired with execution capable of building robust, revenue-retention-focused billing infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for subscription commerce founders.
 
-## Case Study: A Aalborg Founder's Dunning Infrastructure Rebuild
+## Illustrative Scenario: A Aalborg Founder's Dunning Infrastructure Rebuild
 
-A non-technical founder at Aalborg-based startup Abonnement Nu had built an initial subscription box app MVP with a freelance developer, relying entirely on the default retry behavior of the platform's payment processor with no deliberate dunning communication strategy and a simplified active-or-cancelled subscriber data model. As the subscriber base grew, the founder noticed a meaningful, unexplained gap between reported voluntary cancellations and actual subscriber loss, eventually tracing the difference to failed payments that were quietly lapsing into cancellation without effective recovery attempts or clear customer communication.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Aalborg-based startup had built an initial subscription box app MVP with a freelance developer, relying entirely on the default retry behavior of the platform's payment processor with no deliberate dunning communication strategy and a simplified active-or-cancelled subscriber data model. As the subscriber base grew, the founder noticed a meaningful, unexplained gap between reported voluntary cancellations and actual subscriber loss, eventually tracing the difference to failed payments that were quietly lapsing into cancellation without effective recovery attempts or clear customer communication.
 
 Manifera's Amsterdam team, engaged for the rebuild, implemented deliberately tuned retry logic with specific timing informed by the company's actual customer payment patterns, built proactive email and in-app communication at each dunning stage, and redesigned the subscriber data model around genuine lifecycle states including pause, plan change, and grace period.
 
-> *"We thought our cancellation rate was our whole churn story and couldn't figure out why our numbers still didn't add up. It turned out a meaningful chunk of subscribers we'd counted as 'just cancelled' had actually just had a card expire and gotten no real chance or clear communication to fix it before we quietly lost them."*
-> - **Founder, Abonnement Nu**
-
-Abonnement Nu's rebuilt dunning infrastructure recovered a substantial share of previously lost failed-payment subscribers, directly and measurably improving retained revenue without any change to the company's actual acquisition spending or storefront experience.
+The company's rebuilt dunning infrastructure recovered a substantial share of previously lost failed-payment subscribers, directly and measurably improving retained revenue without any change to the company's actual acquisition spending or storefront experience.
 
 ## Default Processor Behavior vs. Deliberate Dunning Infrastructure
 

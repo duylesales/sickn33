@@ -65,16 +65,15 @@ Running this checklist before signing turns an outsourcing decision from a rate 
 
 This is European project governance paired with Southeast Asian engineering talent, structured so the incentives point at your system's long-term health, not just this sprint's invoice. Details are on Manifera's [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A UK Retailer's Rescue From a Rotating-Staff Vendor
 
-A mid-market home-goods retailer based in Manchester, the UK, had engaged a low-cost outsourcing vendor to modernize its inventory and fulfillment system ahead of a peak trading season. Three different lead engineers rotated through the account in five months, each inheriting undocumented decisions from the last, and a critical stock-sync bug between the online store and warehouse system went unresolved through two "engineer handovers."
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-market the company based in Manchester, the UK, had engaged a low-cost outsourcing vendor to modernize its inventory and fulfillment system ahead of a peak trading season. Three different lead engineers rotated through the account in five months, each inheriting undocumented decisions from the last, and a critical stock-sync bug between the online store and warehouse system went unresolved through two "engineer handovers."
 
 Manifera's Autonomous Pod took over with a single named technical lead assigned for the engagement's duration, documented the existing system's architecture in the first two weeks, and resolved the stock-sync issue within that same window by tracing it to a race condition the previous vendor's rotating staff had never had continuity to properly diagnose. The retailer's peak season launched on the rebuilt system with zero stock-sync incidents.
-
-> *"We'd had three different engineers tell us three different things about our own system. The first thing Manifera did was write down what was actually true - and then it stayed true, because the same people were still there to keep it that way."*
-> - **CTO, home-goods retailer, Manchester, UK**
 
 ## Transactional Vendor vs. Manifera Partner Model
 

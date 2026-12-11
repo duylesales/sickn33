@@ -47,7 +47,7 @@ A vendor treating a manufacturing client's caution as simple resistance to overc
 
 Rogers's own terminology is worth addressing directly, because "laggard" carries an unfortunate connotation of backwardness or resistance to progress that doesn't actually match what his research found was driving late adoption in high-stakes contexts. Rogers's later work and subsequent research applying his framework specifically distinguished between laggard behavior driven by genuine resource constraints or resistance to change, and late adoption driven by a rational, well-founded risk calculation given a specific context's actual stakes - the latter isn't a failure to keep pace with progress, it's an appropriately calibrated response to a genuinely different cost-benefit equation than the one facing an early-adopting industry.
 
-A manufacturing operations director who insists on a parallel-running pilot before trusting new software with a physical production line isn't behaving like Rogers's stereotypical laggard, resistant to change on principle - they're behaving exactly as a rational actor should when the downside of a failed adoption includes a stopped production line or a safety incident, not just an inconvenient bug. Understanding this distinction is precisely what separates a vendor who works productively with a manufacturing client's caution, as Orobie Meccanica's engagement did, from one who reads the same caution as an obstacle to be overcome through more aggressive persuasion, and predictably encounters more resistance as a direct result of that misreading.
+A manufacturing operations director who insists on a parallel-running pilot before trusting new software with a physical production line isn't behaving like Rogers's stereotypical laggard, resistant to change on principle - they're behaving exactly as a rational actor should when the downside of a failed adoption includes a stopped production line or a safety incident, not just an inconvenient bug. Understanding this distinction is precisely what separates a vendor who works productively with a manufacturing client's caution, as the company's engagement did, from one who reads the same caution as an obstacle to be overcome through more aggressive persuasion, and predictably encounters more resistance as a direct result of that misreading.
 
 ## Manifera's Approach: Building for Manufacturing's Actual Risk Profile, Not Around It
 
@@ -56,16 +56,15 @@ A manufacturing operations director who insists on a parallel-running pilot befo
 
 This is Dutch Management × Vietnamese Mastery applied to industrial software adoption itself: governance that respects and plans around a manufacturing client's genuinely different risk profile, paired with execution engineered with the safety margins that profile actually requires. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for industrial and manufacturing clients.
 
-## Case Study: A Bergamo Manufacturer's Incremental Adoption
+## Illustrative Scenario: A Bergamo Manufacturer's Incremental Adoption
 
-Orobie Meccanica, a Bergamo-based industrial manufacturer, had been approached by several software vendors over the years proposing a full replacement of its aging production tracking system, each pitch emphasizing the new system's superior capability while offering little concrete de-risking beyond general reassurance - proposals the company had consistently declined despite acknowledging the existing system's real limitations.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bergamo-based industrial manufacturer had been approached by several software vendors over the years proposing a full replacement of its aging production tracking system, each pitch emphasizing the new system's superior capability while offering little concrete de-risking beyond general reassurance - proposals the company had consistently declined despite acknowledging the existing system's real limitations.
 
 Manifera's Amsterdam team proposed a structurally different rollout: a parallel-running pilot on a single, lower-risk production line for three months, with the legacy system remaining the system of record throughout, before any broader cutover was even discussed. The pilot's concrete, comparable results - from Orobie's own production line, not an external case study - gave the company's leadership genuine, situation-specific evidence to evaluate, rather than a general sales pitch asking them to accept the vendor's risk assessment on faith.
 
-> *"Every previous pitch asked us to trust that it would work. This one let us actually watch it work, on our own floor, with the old system still running underneath it as a safety net, before asking us to commit to anything bigger."*
-> - **Operations Director, Orobie Meccanica**
-
-Orobie Meccanica has since expanded the system to two additional production lines, each following the same incremental, parallel-running pattern the initial pilot established, rather than a full-scale cutover following the first line's success - a pace the operations director explicitly describes as rational risk management, not reluctance to modernize.
+The company has since expanded the system to two additional production lines, each following the same incremental, parallel-running pattern the initial pilot established, rather than a full-scale cutover following the first line's success - a pace the operations director explicitly describes as rational risk management, not reluctance to modernize.
 
 ## Where Different Industries Sit on the Adoption Curve
 

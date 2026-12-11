@@ -45,16 +45,15 @@ There's a fourth consideration specific to a Netherlands-Vietnam structure: whic
 
 This is Dutch Management × Vietnamese Mastery - engineering velocity from Vietnam, IP protection structured under a legal framework a European CFO's own counsel can evaluate directly. Details on how engagements are structured are available on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Biotech's Pre-Acquisition IP Audit
 
-Solvara Biotech S.L., a Barcelona-based lab-automation software company, had built its core scheduling and compliance-tracking platform using a Vietnam-based development team engaged through a standard offshore contract that assigned IP only at the vendor-entity level, with no individual engineer NDAs on file. When a strategic acquirer began due diligence, the acquirer's legal team flagged the gap immediately - three of the platform's core modules had been substantially written by engineers who had since left the vendor company, with no individual assignment documentation tying their specific contribution to the client's IP chain.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Barcelona-based lab-automation software company had built its core scheduling and compliance-tracking platform using a Vietnam-based development team engaged through a standard offshore contract that assigned IP only at the vendor-entity level, with no individual engineer NDAs on file. When a strategic acquirer began due diligence, the acquirer's legal team flagged the gap immediately - three of the platform's core modules had been substantially written by engineers who had since left the vendor company, with no individual assignment documentation tying their specific contribution to the client's IP chain.
 
 Manifera was engaged to run a retroactive IP assignment audit: tracing contribution history through commit records, executing retroactive assignment and confidentiality acknowledgments with the identifiable former engineers, and restructuring the ongoing engagement under a Dutch-governed master agreement with individual NDAs required before any future code was written. The audit closed the gap within four weeks, ahead of the acquirer's due diligence deadline.
-
-> *"We assumed 'the vendor owns it, so we own it through the vendor' was enough. It's not - due diligence wants the chain traced to the individual, and we didn't have that until Manifera rebuilt it."*
-> - **CFO, Solvara Biotech S.L.**
 
 ## Vendor-Entity-Only Assignment vs. Manifera Layered IP Structure
 

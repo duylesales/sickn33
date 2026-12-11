@@ -50,16 +50,15 @@ The iceberg of ignorance pattern doesn't require anyone to be dishonest or withh
 
 This is Dutch Management × Vietnamese Mastery applied to information visibility itself: governance that proactively surfaces technical reality rather than waiting to be asked, paired with execution that keeps a founder genuinely close to the engineering team rather than several filtered layers removed. Explore how Manifera provides [transparent technical reporting](https://www.manifera.com/about-us/our-way-of-working/) to non-technical founders.
 
-## Case Study: A Podgorica Founder's Surfaced Iceberg
+## Illustrative Scenario: A Podgorica Founder's Surfaced Iceberg
 
-A non-technical founder at Podgorica-based startup Zeta Digital had received consistently reassuring updates from a previous development team for over a year, with no major issues ever escalated to her directly. An independent technical review, commissioned after a routine curiosity check rather than any specific concern, found a substantial backlog of known but unescalated issues - including a specific architectural shortcut the internal team had been aware of and quietly working around for months without ever framing it as a business risk worth the founder's attention.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Podgorica-based startup had received consistently reassuring updates from a previous development team for over a year, with no major issues ever escalated to her directly. An independent technical review, commissioned after a routine curiosity check rather than any specific concern, found a substantial backlog of known but unescalated issues - including a specific architectural shortcut the internal team had been aware of and quietly working around for months without ever framing it as a business risk worth the founder's attention.
 
 Manifera's Amsterdam team, engaged for the subsequent rebuild, restructured reporting to include direct, plain-language technical updates and gave the founder direct access to engineering conversations rather than a filtered management summary, specifically to reduce the number of hierarchy layers her information about the codebase's real state had to pass through.
 
-> *"Nobody had lied to me. Everyone along the way had made a completely reasonable decision not to bother me with something that felt manageable at their level. It just meant I'd been looking at maybe 5% of the actual picture the whole time."*
-> - **Founder, Zeta Digital**
-
-Zeta Digital's founder now commissions an independent technical review annually, specifically and deliberately to surface the parts of the iceberg her own team's normal reporting structure would otherwise filter out, regardless of how genuinely honest and well-intentioned that team actually is.
+The company's founder now commissions an independent technical review annually, specifically and deliberately to surface the parts of the iceberg her own team's normal reporting structure would otherwise filter out, regardless of how genuinely honest and well-intentioned that team actually is.
 
 ## Why the 4% Figure Shouldn't Be Taken Too Literally, but the Pattern Should
 

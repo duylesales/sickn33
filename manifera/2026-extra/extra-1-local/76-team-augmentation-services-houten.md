@@ -43,16 +43,15 @@ The third is what "break-even" actually measures - not just the point where outp
 
 This is Dutch Management × Vietnamese Mastery - a break-even timeline a CFO can actually defend to the board. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Healthtech Firm's Board Credibility Gap
 
-Gesundheitsdigital GmbH, a healthtech company based in Munich, Germany, had budgeted a team augmentation engagement against a vendor's one-month ramp-up promise, and when actual full productivity arrived closer to nine weeks in, the CFO had to explain the variance to a board that had approved the faster projection.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A healthtech company based in Munich, Germany had budgeted a team augmentation engagement against a vendor's one-month ramp-up promise, and when actual full productivity arrived closer to nine weeks in, the CFO had to explain the variance to a board that had approved the faster projection.
 
 Manifera rebuilt the CFO's model around a documented, realistic ramp curve from the outset, with domain-relevant engineers reducing the compliance-context onboarding time specifically. The revised timeline matched actual delivery within one week of the projection, and the CFO reported the board's confidence in the next augmentation request was materially higher having seen an honest number hold.
-
-> *"The first vendor's number made the board meeting easy and the second board meeting hard. The honest number made both meetings straightforward, because it was actually true."*
-> - **CFO, Gesundheitsdigital GmbH, Germany**
 
 ## Optimistic Ramp-Up Promise vs. Manifera's Documented Curve
 

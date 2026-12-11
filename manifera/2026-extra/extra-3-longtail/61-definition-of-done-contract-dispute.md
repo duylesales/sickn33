@@ -56,14 +56,13 @@ A specific, testable definition of done doesn't eliminate incompleteness - Hart'
 
 This is Dutch Management × Vietnamese Mastery applied to contractual clarity itself: governance that resolves ambiguity before it can become a dispute, paired with execution that's verifiably measured against what was actually agreed. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) engagement process.
 
-## Case Study: An Oslo Manufacturer's Costly Ambiguity
+## Illustrative Scenario: An Oslo Manufacturer's Costly Ambiguity
 
-Fjordvekst Industrial, an Oslo-based manufacturing software buyer, had signed a fixed-price contract with a previous vendor that promised a "fully functional inventory management system" with no further specification. At the final milestone, the vendor considered the system complete; Fjordvekst's operations team considered several workflows non-functional in practice, though technically present. Neither side had a shared, pre-agreed standard to point to, and the resulting dispute delayed final payment and system rollout by nine weeks while both sides argued past each other.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Oslo-based manufacturing software buyer had signed a fixed-price contract with a previous vendor that promised a "fully functional inventory management system" with no further specification. At the final milestone, the vendor considered the system complete; Fjordvekst's operations team considered several workflows non-functional in practice, though technically present. Neither side had a shared, pre-agreed standard to point to, and the resulting dispute delayed final payment and system rollout by nine weeks while both sides argued past each other.
 
 For the replacement engagement, Manifera's Amsterdam team wrote a specific, line-item acceptance criteria list into the statement of work, tied to a defined test suite the client's operations team helped shape during discovery. The final milestone sign-off took one afternoon, not nine weeks, because both sides had already agreed, in writing, what "done" would look like.
-
-> *"We'd argued for two months about whether the software was finished. The actual argument should have been a fifteen-minute conversation before we signed anything, about what 'finished' meant in the first place."*
-> - **Head of Operations, Fjordvekst Industrial**
 
 Fjordvekst's procurement team now requires a specific, testable definition-of-done section in every vendor contract above a defined value, treating its absence as a red flag worth raising before signing rather than a detail to sort out later.
 

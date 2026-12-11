@@ -47,16 +47,15 @@ Product and engineering leadership - architects, staff engineers who set technic
 
 This is Dutch Management × Vietnamese Mastery in practice - a role-level comparison, not a geography-level one, deciding where each part of your team should actually sit. Review role-by-role staffing options on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Retail-Tech Company's Role-by-Role Rebuild
 
-Vetrina Digitale SpA, a Milan-based retail-tech company, had a flat policy of hiring locally across its entire sixteen-person engineering team, resulting in three DevOps vacancies sitting unfilled for over five months and a backend team that was consistently the roadmap bottleneck despite being fully staffed, since local salary constraints meant the team was smaller than the workload required.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Milan-based retail-tech company had a flat policy of hiring locally across its entire sixteen-person engineering team, resulting in three DevOps vacancies sitting unfilled for over five months and a backend team that was consistently the roadmap bottleneck despite being fully staffed, since local salary constraints meant the team was smaller than the workload required.
 
 Manifera worked with the CTO to map the org chart role-by-role: backend and DevOps roles moved to a governed Vietnam pod, while product leadership, a staff architect role, and a specialized payments-compliance engineering position stayed local in Milan. The DevOps vacancies were filled within three weeks through the pod, and backend throughput roughly doubled without an increase in the Milan-based headcount budget.
-
-> *"We were applying one hiring policy to sixteen completely different problems. Once we split it by role instead of by geography, the bottlenecks we'd had for a year disappeared in a month."*
-> - **CTO, Vetrina Digitale SpA, Milan**
 
 ## Flat Geography Comparison vs. Manifera Role-Level Mapping
 

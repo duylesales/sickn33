@@ -57,16 +57,15 @@ This distinction matters directly for the platform's actual trust proposition ov
 
 This is Dutch Management × Vietnamese Mastery applied to professional services marketplace development itself: governance that scopes the platform around genuine professional services trust and liability requirements rather than a generic freelance marketplace template, paired with execution capable of building verified, structured, dispute-resilient marketplace infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for professional services marketplace founders.
 
-## Case Study: A Dax Founder's Trust Infrastructure Rebuild
+## Illustrative Scenario: A Dax Founder's Trust Infrastructure Rebuild
 
-A non-technical founder at Dax-based startup Experts Connectés had built an initial professional consulting marketplace MVP with a freelance developer, based closely on a general freelance marketplace template with unverified credential fields and free-text project descriptions. Following a specific incident where a client discovered a provider's claimed professional certification was inaccurate after a completed, disputed engagement, the founder recognized the platform's trust and scope infrastructure needed fundamental rework before continuing to actively market the platform to professional services clients.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Dax-based startup had built an initial professional consulting marketplace MVP with a freelance developer, based closely on a general freelance marketplace template with unverified credential fields and free-text project descriptions. Following a specific incident where a client discovered a provider's claimed professional certification was inaccurate after a completed, disputed engagement, the founder recognized the platform's trust and scope infrastructure needed fundamental rework before continuing to actively market the platform to professional services clients.
 
 Manifera's Amsterdam team, engaged for the rebuild, implemented a genuine credential verification workflow requiring documented proof before a professional credential could be displayed on a provider's profile, restructured engagement scope definition around specific, structured deliverable and milestone fields, and built a structured dispute resolution process referencing this scope data directly, alongside legal guidance shaping the platform's liability positioning and provider insurance requirements.
 
-> *"We'd basically copied a general freelance marketplace model and assumed professional services would just slot into the same structure. The credential incident made it very clear that assumption was wrong in a way that mattered a lot more for what we were actually trying to build."*
-> - **Founder, Experts Connectés**
-
-Experts Connectés's rebuilt platform now requires verified credentials for all professional listings and has handled subsequent scope disputes through its structured resolution process without the kind of unresolved, reputation-damaging conflict the original incident created.
+The company's rebuilt platform now requires verified credentials for all professional listings and has handled subsequent scope disputes through its structured resolution process without the kind of unresolved, reputation-damaging conflict the original incident created.
 
 ## Generic Freelance Marketplace Model vs. Professional Services Trust Architecture
 

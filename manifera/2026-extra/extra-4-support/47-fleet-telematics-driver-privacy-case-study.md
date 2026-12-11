@@ -43,7 +43,7 @@ A fleet telematics deployment that doesn't adequately address driver data privac
 
 A specific, practical detail worth naming directly: many commercial fleet telematics platforms are configured by default toward comprehensive data collection and broad internal access, since these defaults maximize the platform's apparent feature richness in a sales demonstration and minimize the vendor's own product configuration complexity. A logistics company evaluating and deploying a telematics platform without deliberately reviewing and adjusting these defaults against its own actual operational needs and privacy obligations risks inheriting a data collection and access posture shaped by the vendor's product design incentives rather than by the deploying company's genuine requirements and legal obligations specifically.
 
-This is a specific, practical reason an IT manager scoping a telematics deployment should treat data minimization and access control configuration as an active, deliberate customization step during deployment planning, not an assumption that a reputable vendor's default configuration is already appropriately scoped for the deploying company's specific context. A vendor's default settings reflect what showcases the product most impressively in a sales process, not necessarily what a specific deploying organization's actual operational needs and legal obligations require, and the gap between these two things is precisely where risk like Spedition Saale's works council objection tends to originate.
+This is a specific, practical reason an IT manager scoping a telematics deployment should treat data minimization and access control configuration as an active, deliberate customization step during deployment planning, not an assumption that a reputable vendor's default configuration is already appropriately scoped for the deploying company's specific context. A vendor's default settings reflect what showcases the product most impressively in a sales process, not necessarily what a specific deploying organization's actual operational needs and legal obligations require, and the gap between these two things is precisely where risk like the company's works council objection tends to originate.
 
 ## Why This Consideration Extends Beyond Europe, Even If the Legal Framework Differs
 
@@ -56,16 +56,15 @@ While GDPR and works council co-determination requirements are specifically Euro
 
 This is Dutch Management × Vietnamese Mastery applied to fleet telematics platform development itself: governance with direct, practical familiarity with European driver data privacy and labor consultation requirements, paired with execution capable of building genuinely privacy-conscious monitoring infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for fleet telematics and logistics technology.
 
-## Case Study: A Halle Logistics Company's Deployment Correction
+## Illustrative Scenario: A Halle Logistics Company's Deployment Correction
 
-Spedition Saale, a Halle-based logistics company, had begun deploying a comprehensive fleet telematics system tracking detailed, individual-level driving behavior data across its delivery fleet, without early works council consultation, reasoning that the deployment's clear operational safety and efficiency benefits would make formal consultation a straightforward, quick step to complete later. The company's works council formally objected once the deployment became visible to drivers, specifically citing the system's comprehensive individual-level tracking and the absence of prior consultation, threatening to significantly delay the rollout.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Halle-based logistics company had begun deploying a comprehensive fleet telematics system tracking detailed, individual-level driving behavior data across its delivery fleet, without early works council consultation, reasoning that the deployment's clear operational safety and efficiency benefits would make formal consultation a straightforward, quick step to complete later. The company's works council formally objected once the deployment became visible to drivers, specifically citing the system's comprehensive individual-level tracking and the absence of prior consultation, threatening to significantly delay the rollout.
 
 Manifera's Amsterdam team, engaged to help resolve the dispute and correct the deployment approach, redesigned the platform's data access model to default to aggregated fleet-level reporting for general management visibility, with individual-level data access restricted and specifically justified only for genuine safety-related review cases, and worked directly with the works council to establish an agreed monitoring scope before completing the rollout.
 
-> *"We genuinely believed the safety case was so obvious that consultation would be a formality. What we learned is that how the system actually handles individual driver data, not just why we wanted to deploy it, is exactly what our works council needed to see and agree to first."*
-> - **IT Manager, Spedition Saale**
-
-Spedition Saale completed its telematics rollout with formal works council agreement on the specific monitoring scope, and now treats early, substantive employee representative consultation as a standard first step for any new monitoring-capable system, rather than a step to complete once deployment is otherwise ready.
+The company completed its telematics rollout with formal works council agreement on the specific monitoring scope, and now treats early, substantive employee representative consultation as a standard first step for any new monitoring-capable system, rather than a step to complete once deployment is otherwise ready.
 
 ## Comprehensive Tracking Deployment vs. Privacy-Conscious Deployment
 

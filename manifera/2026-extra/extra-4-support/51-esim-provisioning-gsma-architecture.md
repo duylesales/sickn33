@@ -42,7 +42,7 @@ For IoT connectivity providers specifically, GSMA maintains a related but distin
 
 ## Why This Gap Often Isn't Visible Until Real Launch Volume Is Reached
 
-A specific reason simplified, non-certified provisioning implementations like Mobilnost Nova's below tend to pass internal testing convincingly: a development team's internal test device set is naturally limited, both in raw device count and in how representative it is of the actual device diversity a real, launched customer base brings. A provisioning flow that works correctly across a team's own limited test devices provides a genuinely reassuring, but ultimately incomplete, signal, since the specific edge cases in eSIM implementation that vary meaningfully between device manufacturers and even between different models from the same manufacturer are precisely the cases a small, non-representative test set is least likely to happen to include. This is a specific instance of a broader testing principle worth naming directly: a testing approach that validates the common, expected path thoroughly can still miss a meaningful share of real-world failure modes that only exist in the specific diversity a small internal test set structurally can't represent, no matter how carefully that limited set is tested against.
+A specific reason simplified, non-certified provisioning implementations like the company's below tend to pass internal testing convincingly: a development team's internal test device set is naturally limited, both in raw device count and in how representative it is of the actual device diversity a real, launched customer base brings. A provisioning flow that works correctly across a team's own limited test devices provides a genuinely reassuring, but ultimately incomplete, signal, since the specific edge cases in eSIM implementation that vary meaningfully between device manufacturers and even between different models from the same manufacturer are precisely the cases a small, non-representative test set is least likely to happen to include. This is a specific instance of a broader testing principle worth naming directly: a testing approach that validates the common, expected path thoroughly can still miss a meaningful share of real-world failure modes that only exist in the specific diversity a small internal test set structurally can't represent, no matter how carefully that limited set is tested against.
 
 This is precisely the gap formal GSMA compliance certification is designed to close, since certification testing is specifically built around the standard's full range of defined behaviors and edge cases, informed by the broader industry's collective experience with where real interoperability problems tend to occur, rather than being limited to whatever specific device diversity a single development team happens to have direct access to internally.
 
@@ -57,16 +57,15 @@ A related, practical business consideration worth naming directly: as device man
 
 This is Dutch Management × Vietnamese Mastery applied to eSIM provisioning platform development itself: governance that scopes provisioning architecture around genuine industry standards compliance, paired with execution capable of building certified, broadly compatible provisioning infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for MVNO and IoT connectivity platforms.
 
-## Case Study: A Maribor MVNO's Provisioning Platform Correction
+## Illustrative Scenario: A Maribor MVNO's Provisioning Platform Correction
 
-Mobilnost Nova, a Maribor-based MVNO, had launched its eSIM provisioning platform with a simplified implementation that handled the most common device provisioning scenarios adequately during initial testing but hadn't undergone formal GSMA compliance certification. Following launch, customer support began receiving a meaningful volume of provisioning failures specifically from certain device models whose particular implementation of the eSIM standard exposed edge cases the simplified platform hadn't correctly handled.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Maribor-based MVNO had launched its eSIM provisioning platform with a simplified implementation that handled the most common device provisioning scenarios adequately during initial testing but hadn't undergone formal GSMA compliance certification. Following launch, customer support began receiving a meaningful volume of provisioning failures specifically from certain device models whose particular implementation of the eSIM standard exposed edge cases the simplified platform hadn't correctly handled.
 
 Manifera's Amsterdam team rebuilt the platform's SM-DP+ implementation to genuine GSMA SGP.22 compliance, guided the platform through formal GSMA compliance certification, and rebuilt profile lifecycle management to handle the full range of standard-defined lifecycle events robustly.
 
-> *"We'd tested against the devices we had in the office and things looked fine. It turned out real customers had a much wider range of devices than our test set, and 'mostly compliant' wasn't actually good enough once we saw the real failure pattern across our actual customer base."*
-> - **CTO, Mobilnost Nova**
-
-Mobilnost Nova's provisioning failure rate dropped substantially following certification and the platform rebuild, and the company now treats formal GSMA compliance certification as a non-negotiable requirement for any provisioning platform change, rather than relying on internal testing against a limited device set.
+The company's provisioning failure rate dropped substantially following certification and the platform rebuild, and the company now treats formal GSMA compliance certification as a non-negotiable requirement for any provisioning platform change, rather than relying on internal testing against a limited device set.
 
 ## Simplified Provisioning Implementation vs. Certified, Standards-Compliant Architecture
 

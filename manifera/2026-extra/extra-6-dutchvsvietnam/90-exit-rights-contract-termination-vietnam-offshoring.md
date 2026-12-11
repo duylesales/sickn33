@@ -47,16 +47,15 @@ None of these four provisions cost meaningfully more to negotiate into a contrac
 
 This is Dutch Management × Vietnamese Mastery applied to how an engagement can end, not just how it runs: governance that protects a client's exit rights from day one, paired with execution that keeps the documentation those rights depend on genuinely current. Review contract structure on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Helsinki Retailer's Undocumented Handover
 
-Pohjoinen Vähittäiskauppa Oy, a Helsinki-based retail technology company, terminated a two-year offshore engagement after a strategic pivot, only to discover the vendor's standard contract had no defined transition period and no ongoing documentation obligation. The incoming internal team spent eleven weeks reconstructing architecture decisions and undocumented business logic from the codebase itself, at an estimated cost of €95,000 in delayed roadmap work and duplicated effort.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Helsinki-based retail technology company terminated a two-year offshore engagement after a strategic pivot, only to discover the vendor's standard contract had no defined transition period and no ongoing documentation obligation. The incoming internal team spent eleven weeks reconstructing architecture decisions and undocumented business logic from the codebase itself, at an estimated cost of €95,000 in delayed roadmap work and duplicated effort.
 
 When Pohjoinen engaged Manifera for the replacement engagement, the contract was structured from the outset with a defined 60-day transition provision, ongoing documentation as a verified sprint deliverable, and infrastructure access permanently under Pohjoinen's own ownership. The CFO now treats exit terms as a standard negotiation item for every vendor contract, offshore or otherwise.
-
-> *"We'd never once thought about how the relationship would end when we signed the first contract. The second time, we negotiated the exit before we negotiated anything else, because we'd learned exactly what it costs not to."*
-> - **CFO, Pohjoinen Vähittäiskauppa Oy**
 
 ## Standard Offshore Contract vs. Exit-Negotiated Contract
 

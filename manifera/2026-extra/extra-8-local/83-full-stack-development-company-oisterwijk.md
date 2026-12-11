@@ -62,16 +62,15 @@ The third mandate is deployment ownership. A team is not genuinely full-stack if
 
 This is a bridge between European business standards and APAC development velocity - a full-stack claim backed by actual team structure, not a label. See real project structures on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Aviation MRO Provider's Integration Bottleneck
 
-Nordvinge Aviation Services ApS, a maintenance-repair-and-overhaul (MRO) parts-logistics provider based near Billund, Denmark, had commissioned a customer portal rebuild from a vendor marketing itself as full-stack, only to discover the vendor had assigned frontend and backend work to two separately managed teams that coordinated through a shared specification document - producing an API that matched the spec technically while forcing the frontend team into repeated workarounds for data shapes that didn't fit the actual UI, adding roughly six weeks to the original timeline.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A maintenance-repair-and-overhaul (MRO) parts-logistics provider based near Billund, Denmark had commissioned a customer portal rebuild from a vendor marketing itself as full-stack, only to discover the vendor had assigned frontend and backend work to two separately managed teams that coordinated through a shared specification document - producing an API that matched the spec technically while forcing the frontend team into repeated workarounds for data shapes that didn't fit the actual UI, adding roughly six weeks to the original timeline.
 
 Manifera restructured the remaining work around a single cross-functional pod with joint ownership of the API contract, cutting the specification-to-implementation handoff entirely for the remaining feature set. The rebuilt portal launched nine weeks after the restructure, with a post-launch defect rate in cross-cutting features roughly a third of what the original split-team phase had produced.
-
-> *"We paid for 'full-stack' and got two teams passing a document back and forth. Once it was actually one team owning the whole feature, the same kind of work that had taken six extra weeks stopped happening at all."*
-> - **CTO, Nordvinge Aviation Services ApS, Denmark**
 
 ## Labeled "Full-Stack" Agency vs. Manifera's Genuinely Integrated Pod
 

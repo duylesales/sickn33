@@ -59,14 +59,13 @@ Search and matching friction also explains why hiring plans that assume linear, 
 
 This has a direct, practical implication for sequencing: a dedicated team engagement isn't necessarily a permanent alternative to in-house hiring, it can be the tool that absorbs immediate capacity needs while a slower, more selective in-house search runs in parallel without the pressure of an empty roadmap forcing a rushed hire. Treating the two as sequential rather than mutually exclusive options resolves a false choice many CTOs feel they're facing.
 
-## Case Study: A Brussels SaaS Company's Rebuilt Hiring Plan
+## Illustrative Scenario: A Brussels SaaS Company's Rebuilt Hiring Plan
 
-Delacroix Systems, a Brussels-based SaaS company, had budgeted for three in-house senior hires to build a new reporting module - a plan that stalled at month four with only one offer accepted, after 40+ candidate screens and two declined offers due to competing counteroffers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Brussels-based SaaS company had budgeted for three in-house senior hires to build a new reporting module - a plan that stalled at month four with only one offer accepted, after 40+ candidate screens and two declined offers due to competing counteroffers.
 
 Manifera assembled a three-engineer dedicated pod within three weeks. The Amsterdam team integrated the pod into Delacroix's existing Jira workflow and sprint cadence within the first sprint. The reporting module shipped in eleven weeks - faster than the original in-house plan would have even finished recruiting for two of the three planned roles.
-
-> *"We weren't trying to avoid hiring. We just hadn't accounted for how long good engineers actually take to find, hire, and ramp up in this market."*
-> - **CTO, Delacroix Systems**
 
 Delacroix has since kept the dedicated pod engaged alongside two in-house hires who did eventually close, using the pod for roadmap capacity while the internal search ran at its own pace rather than treating the two as a strict either-or decision.
 

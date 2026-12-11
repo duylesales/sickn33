@@ -43,16 +43,15 @@ This produces a third category most binary framings miss entirely: a configured 
 
 This is Dutch Management × Vietnamese Mastery: European rigor in investigating the actually correct middle ground, paired with execution capacity that builds exactly the custom extension needed, no more. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how the configured-platform-plus-targeted-extension approach beats both binary extremes.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Wrocław Retailer's False Binary
 
-Platforma Handlowa Wrocław Sp. z o.o., a Wrocław-based retailer, had framed its inventory-management decision as a strict choice between a rigid off-the-shelf platform and a full custom build, without investigating whether the platform's configuration layer could close most of the gap.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Wrocław-based retailer had framed its inventory-management decision as a strict choice between a rigid off-the-shelf platform and a full custom build, without investigating whether the platform's configuration layer could close most of the gap.
 
 Manifera's assessment found the platform's low-code extension layer could handle roughly 80% of the company's requirements through configuration, with only its proprietary demand-forecasting logic genuinely requiring custom development. The hybrid approach delivered the full capability at approximately 45% of the full custom build's projected cost.
-
-> *"We were choosing between two extremes that both felt wrong. Nobody had told us there was a real middle option where the platform did most of the work and we only had to build the one piece that was actually ours."*
-> - **CEO, Platforma Handlowa Wrocław Sp. z o.o., Poland**
 
 ## Binary Framing vs. Manifera's Configured-Platform-Plus-Extension Approach
 

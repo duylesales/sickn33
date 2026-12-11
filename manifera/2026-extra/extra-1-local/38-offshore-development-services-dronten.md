@@ -43,16 +43,15 @@ For a Dronten agri-tech platform in particular, where seasonal harvest and suppl
 
 Scrum discipline from the Netherlands combined with Vietnam's technical talent pool, structured so debt paydown gets a permanent budget line instead of being the thing that never gets prioritized. Learn how we structure sprints on our [Way of Working page](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Vienna Insurtech Platform That Reclaimed Its Own Velocity
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 An insurtech company in Vienna, Austria, had spent five years shipping regulatory-driven feature requests on tight compliance deadlines, with refactoring perpetually deprioritized behind the next mandatory filing requirement. Sprint velocity had declined steadily, and the engineering team estimated nearly half of every sprint was going to workarounds inside the claims-processing module alone.
 
 Manifera ran a complexity assessment across the platform, identified the claims module as responsible for the majority of the slowdown, and established a protected 20% sprint allocation for a parallel paydown track - characterization tests first, then incremental refactoring, running alongside the in-house team's continued feature delivery. Within two quarters, sprint velocity on new features had recovered by roughly a third, with the claims module cited as the single biggest contributor to the improvement.
-
-> *"We'd tried 'debt sprints' twice before and watched them get cancelled both times the moment a deadline got tight. Running the paydown as a separate, protected track was the only thing that actually stuck."*
-> - **CTO, Insurtech Platform, Austria**
 
 ## Feature-Factory Vendor vs. Manifera Technical-Debt-Aware Pod
 

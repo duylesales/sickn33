@@ -43,16 +43,15 @@ The third is that a small engagement's flexibility matters disproportionately - 
 
 This is Dutch Management × Vietnamese Mastery - an ROI model that actually reflects a small engagement's real economics. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dutch Food-Processing Firm's Two-Person Pod Decision
 
-Rivierdal Voedselverwerking B.V., a small food-processing company based near Wageningen, had been running its production planning on a fragile spreadsheet system for years, unable to justify an enterprise-scale outsourcing engagement against the company's modest budget. The CFO had dismissed dedicated developers as a large-company option until seeing a small-team ROI model built specifically around a two-person engagement.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A small food-processing company based near Wageningen had been running its production planning on a fragile spreadsheet system for years, unable to justify an enterprise-scale outsourcing engagement against the company's modest budget. The CFO had dismissed dedicated developers as a large-company option until seeing a small-team ROI model built specifically around a two-person engagement.
 
 Manifera structured a two-developer pod with proportional governance oversight and the flexibility to add a third developer temporarily for a peak planning-season initiative. The production-planning tool replaced the spreadsheet process within four months, and the CFO reported the real comparison had never been "hire locally versus outsource" but "build this at all versus keep losing hours to manual planning errors."
-
-> *"Every case study we found was about companies ten times our size. We needed the math for two people, not twenty, and once we had that, the decision was actually simple."*
-> - **CFO, Rivierdal Voedselverwerking B.V., Netherlands**
 
 ## Enterprise-Scale ROI Assumptions vs. Manifera's Small-Team Model
 

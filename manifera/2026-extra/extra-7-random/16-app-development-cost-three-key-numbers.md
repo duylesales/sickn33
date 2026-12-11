@@ -45,16 +45,15 @@ A CFO who asks every vendor to break down their quote against these three variab
 
 This is Dutch Management × Vietnamese Mastery: European transparency in what actually drives app development cost, paired with execution capacity that delivers the quality the quote actually promised. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly normalized comparison prevents the change order that erases your apparent savings.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bucharest Logistics Startup's Underscoped Integration
 
-Platformă Logistică România S.R.L., a Bucharest-based logistics startup, had selected the lowest of three app development quotes, only to discover during development that the vendor's number had assumed a single, simple data integration when the project actually required reconciling data from three separate carrier APIs with inconsistent formats - a gap that surfaced as a substantial change order once the real integration complexity became unavoidable.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bucharest-based logistics startup had selected the lowest of three app development quotes, only to discover during development that the vendor's number had assumed a single, simple data integration when the project actually required reconciling data from three separate carrier APIs with inconsistent formats - a gap that surfaced as a substantial change order once the real integration complexity became unavoidable.
 
 Manifera's subsequent engagement broke down the quote explicitly against complexity, integration scope, and quality bar before signing, giving the founder full visibility into what was being paid for and why, with the integration complexity priced accurately from the start.
-
-> *"The first quote looked like a bargain because it had quietly assumed the easy version of a problem that was never actually easy. The second time, we knew exactly what we were paying for before we signed, and the final number matched what we'd budgeted."*
-> - **Founder, Platformă Logistică România S.R.L., Romania**
 
 ## Unnormalized Quote Comparison vs. Manifera's Three-Variable Breakdown
 

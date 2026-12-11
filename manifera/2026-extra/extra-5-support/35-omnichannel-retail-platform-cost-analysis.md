@@ -62,16 +62,15 @@ A chain weighing whether to budget for this kind of pre-rollout simulated load t
 
 This is Dutch Management × Vietnamese Mastery applied to omnichannel retail platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and cross-channel reconciliation requirements before a project begins, paired with execution capable of building genuinely production-ready platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for omnichannel retail chains and platform operators.
 
-## Case Study: A Cluj-Napoca Chain's Corrected Platform Budget
+## Illustrative Scenario: A Cluj-Napoca Chain's Corrected Platform Budget
 
-Comerț Multicanal Cluj, a Cluj-Napoca-based retail chain, had received an initial omnichannel platform quote from a previous vendor validated against a single pilot store, without a corresponding cost model for the chain's actual planned rollout across dozens of stores throughout Romania or its cross-channel returns and payment reconciliation requirements.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cluj-Napoca-based retail chain had received an initial omnichannel platform quote from a previous vendor validated against a single pilot store, without a corresponding cost model for the chain's actual planned rollout across dozens of stores throughout Romania or its cross-channel returns and payment reconciliation requirements.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling inventory sync behavior, cross-channel payment integration, and multi-store infrastructure against the chain's realistic rollout projections, revealing that inventory sync engineering and multi-store infrastructure alone represented a substantially larger investment than the original pilot-validated quote had suggested.
 
-> *"Our single pilot store looked completely fine on its own. It wasn't until we modeled what actually happens once dozens of stores and our online channel are all transacting against the same inventory at once that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a full rollout timeline."*
-> - **CTO, Comerț Multicanal Cluj**
-
-Comerț Multicanal Cluj proceeded with a realistically scoped platform build meeting its actual store count and cross-channel reconciliation requirements, avoiding a rollout-wide inventory and payment crisis its original pilot-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual store count and cross-channel reconciliation requirements, avoiding a rollout-wide inventory and payment crisis its original pilot-validated estimate would have risked.
 
 ## Pilot-Validated Estimate vs. Realistic Scoped Estimate
 

@@ -45,16 +45,15 @@ Across all three models, the governance layer does the same underlying financial
 
 This is Dutch Management × Vietnamese Mastery: EU-enforceable accountability wrapped around cost-efficient execution, regardless of which structural model the engineering need calls for. Review the governance model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm Payments Company's Unenforceable Contract
 
-Nordisk Betalning AB, a Stockholm-based payments company, had a project-based contract with an offshore vendor for a settlement-reconciliation module that stalled after a scope dispute six weeks before the agreed delivery date. The vendor's entity was registered in a jurisdiction with no meaningful enforcement mechanism the company's Swedish legal counsel could act on, and the CFO faced a choice between absorbing a total loss on the contract or funding an expensive, unlikely-to-succeed cross-border dispute.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Stockholm-based payments company had a project-based contract with an offshore vendor for a settlement-reconciliation module that stalled after a scope dispute six weeks before the agreed delivery date. The vendor's entity was registered in a jurisdiction with no meaningful enforcement mechanism the company's Swedish legal counsel could act on, and the CFO faced a choice between absorbing a total loss on the contract or funding an expensive, unlikely-to-succeed cross-border dispute.
 
 Manifera took over the remaining scope under an Amsterdam-governed contract structure, with the Netherlands entity holding accountability for the completed deliverable and a defined dispute-resolution path under Dutch commercial law from the outset. The reconciliation module shipped eight weeks later, and the CFO's legal review of the new contract took a fraction of the time the original vendor review had, because the accountability structure was unambiguous from the first page.
-
-> *"The first contract read fine until something went wrong. The second one was written assuming something eventually would."*
-> - **CFO, Nordisk Betalning AB, Stockholm**
 
 ## Ungoverned Offshore Contract vs. Manifera Amsterdam-Governed Contract
 

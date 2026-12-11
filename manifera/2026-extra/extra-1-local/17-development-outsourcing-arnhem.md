@@ -43,16 +43,15 @@ For a company in Arnhem - a city with a strong base in financial services, insur
 
 This is a bridge between European business standards and APAC development speed - the financial predictability of a Dutch-managed contract with the cost structure of Vietnam-based delivery. CFOs building the business case can review Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page for a fuller cost breakdown.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Manufacturer's Fixed-Price Contract That Wasn't
 
-Verhoeven Industrial, an Antwerp-based manufacturer of industrial equipment, signed a fixed-price contract with an outsourcing vendor to modernize its internal production-scheduling software. What looked like a capped €90,000 project turned into €140,000 after six rounds of change orders for requirements the vendor claimed were "out of scope" despite being implied by the original specification - plus a three-month delay that pushed the software live during their busiest production season instead of before it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Antwerp-based manufacturer of industrial equipment signed a fixed-price contract with an outsourcing vendor to modernize its internal production-scheduling software. What looked like a capped €90,000 project turned into €140,000 after six rounds of change orders for requirements the vendor claimed were "out of scope" despite being implied by the original specification - plus a three-month delay that pushed the software live during their busiest production season instead of before it.
 
 Manifera was brought in to finish the remaining 40% of the build under a dedicated pod model with a transparent monthly retainer instead of a fixed-price structure. The Amsterdam team renegotiated scope clarity into a shared specification document reviewed jointly each sprint, eliminating the change-order pattern entirely. The Vietnam pod delivered the remaining scope in nine weeks with zero additional charges beyond the agreed retainer.
-
-> *"We thought fixed-price meant fixed-cost. It meant fixed-price for whatever the vendor decided was in scope. Manifera's model was the first one where the number we budgeted was the number we paid."*
-> - **CFO, Verhoeven Industrial**
 
 ## Fixed-Price Contract vs. Manifera Dedicated Pod Retainer
 

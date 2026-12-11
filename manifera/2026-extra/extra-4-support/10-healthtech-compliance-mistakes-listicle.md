@@ -56,7 +56,7 @@ Each of these gaps shares the same underlying shape: a reasonable decision made 
 
 ## Why a Checklist Alone Doesn't Prevent These Mistakes From Recurring
 
-It's worth being explicit about a limitation of the seven-item list above: reading it and confirming each item is currently fine doesn't guarantee the same seven areas stay fine six months later, because the underlying cause of each mistake is drift over time, not a one-time error. A team that fixes all seven gaps today and doesn't build a recurring review cadence around them is, in a meaningful sense, back where it started the moment the next role change, vendor contract renewal, or feature launch quietly reintroduces one of the same seven patterns. This is precisely why Loire Santé Digital's actual fix wasn't just closing the four specific gaps found during their pre-audit review - it was establishing a standing semi-annual review cadence that treats the same seven-point check as a recurring operational habit, not a one-time remediation project completed once and considered permanently resolved.
+It's worth being explicit about a limitation of the seven-item list above: reading it and confirming each item is currently fine doesn't guarantee the same seven areas stay fine six months later, because the underlying cause of each mistake is drift over time, not a one-time error. A team that fixes all seven gaps today and doesn't build a recurring review cadence around them is, in a meaningful sense, back where it started the moment the next role change, vendor contract renewal, or feature launch quietly reintroduces one of the same seven patterns. This is precisely why the company's actual fix wasn't just closing the four specific gaps found during their pre-audit review - it was establishing a standing semi-annual review cadence that treats the same seven-point check as a recurring operational habit, not a one-time remediation project completed once and considered permanently resolved.
 
 A useful mental model: each of these seven items should have an explicit owner and an explicit review frequency written down somewhere a team actually checks, not just a shared understanding that "someone" is presumably handling it. Compliance gaps in healthtech software rarely fail loudly and immediately - they fail quietly, discovered months or years later by an auditor specifically looking for them, which is exactly the failure mode a scheduled, owned review process is designed to catch before an external party does.
 
@@ -67,16 +67,15 @@ A useful mental model: each of these seven items should have an explicit owner a
 
 This is Dutch Management × Vietnamese Mastery applied to healthtech compliance operations itself: governance that treats compliance as an ongoing review discipline, paired with execution that enforces policy technically rather than leaving it as a document alone. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for regulated healthtech platforms.
 
-## Case Study: A Nantes Healthtech Company's Pre-Audit Cleanup
+## Illustrative Scenario: A Nantes Healthtech Company's Pre-Audit Cleanup
 
-Loire Santé Digital, a Nantes-based healthtech company, was preparing for a hospital system's vendor security review and commissioned an internal readiness check ahead of the formal audit. The check found four of the seven mistakes above present in the platform: access logs without justification capture, an unsigned DPA with an analytics vendor whose contract had quietly lapsed a year earlier, no periodic access review process, and a written retention policy the database's actual configuration didn't enforce.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Nantes-based healthtech company was preparing for a hospital system's vendor security review and commissioned an internal readiness check ahead of the formal audit. The check found four of the seven mistakes above present in the platform: access logs without justification capture, an unsigned DPA with an analytics vendor whose contract had quietly lapsed a year earlier, no periodic access review process, and a written retention policy the database's actual configuration didn't enforce.
 
 Manifera's Amsterdam team addressed each gap directly - adding justification fields to the access logging system, re-executing the lapsed DPA, establishing a quarterly access review process, and implementing automated data archival matching the stated retention policy - over six weeks ahead of the scheduled audit.
 
-> *"We'd built a genuinely secure system technically. What we hadn't built was the ongoing discipline that proves it stayed that way - the four gaps found were all things that had drifted quietly since launch, not things we'd ever gotten wrong on purpose."*
-> - **IT Director, Loire Santé Digital**
-
-Loire Santé Digital passed the hospital system's audit on the first submission and now runs the same seven-point internal check semi-annually, rather than only ahead of a known external review.
+The company passed the hospital system's audit on the first submission and now runs the same seven-point internal check semi-annually, rather than only ahead of a known external review.
 
 ## The Seven Mistakes at a Glance
 

@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to salon booking platform development itself: governance that scopes scheduling architecture around genuine concurrency and reliability requirements from the start, paired with execution capable of building sophisticated, high-concurrency reservation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for salon and spa booking platforms.
 
-## Case Study: A Ghent Platform's Slot Architecture Correction
+## Illustrative Scenario: A Ghent Platform's Slot Architecture Correction
 
-Kapsalon Boeking Gent, a Ghent-based salon booking software company, had built an initial scheduling system around naive, check-then-book slot handling, sufficient to demonstrate core booking functionality during early internal testing where team members booked test appointments one at a time. Once the platform launched with its first genuinely popular salon client - a well-reviewed stylist whose Saturday slots routinely filled within the first hour of becoming visible - client complaints began arriving describing confirmed bookings that the salon's front desk later called to cancel, since the same slot had somehow been confirmed for two different clients.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Ghent-based salon booking software company had built an initial scheduling system around naive, check-then-book slot handling, sufficient to demonstrate core booking functionality during early internal testing where team members booked test appointments one at a time. Once the platform launched with its first genuinely popular salon client - a well-reviewed stylist whose Saturday slots routinely filled within the first hour of becoming visible - client complaints began arriving describing confirmed bookings that the salon's front desk later called to cancel, since the same slot had somehow been confirmed for two different clients.
 
 Manifera's Amsterdam team rebuilt the platform's core scheduling architecture around atomic, short-lived slot locks, restructuring the checkout flow to separate lock acquisition from payment confirmation and building reliable lock-expiry reconciliation, a substantial rework of booking-flow systems that had been built without this architecture in mind.
 
-> *"In our own testing we were always booking one at a time, taking turns without even thinking about it. It wasn't until real clients were all trying to grab the same stylist's same slot at the same moment that we understood our booking flow was never actually built to handle that kind of contention."*
-> - **CTO, Kapsalon Boeking Gent**
-
-Kapsalon Boeking Gent's rebuilt platform has processed several subsequent high-demand availability releases without a single double-booked slot, and the platform now load-tests every new salon client's launch against genuinely simulated concurrent booking attempts before going live, not just orderly internal walkthroughs.
+The company's rebuilt platform has processed several subsequent high-demand availability releases without a single double-booked slot, and the platform now load-tests every new salon client's launch against genuinely simulated concurrent booking attempts before going live, not just orderly internal walkthroughs.
 
 ## Naive Check-Then-Book Handling vs. Locked, Real-Time Scheduling Architecture
 

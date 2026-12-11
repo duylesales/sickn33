@@ -45,16 +45,15 @@ A VP of Engineering kicking off an ETL pipeline project often gets pulled into a
 
 This is Dutch Management × Vietnamese Mastery: European rigor in matching pipeline architecture to genuine technical requirements, paired with execution capacity that implements and maintains both patterns competently, side by side, where each is the right call. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a well-matched pipeline architecture avoids the expensive symptoms of a one-size-fits-all approach.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Tampere Logistics Firm's One-Pattern-Fits-All Pipeline
 
-Putkisto Data Oy, a Tampere-based logistics technology company, had standardized on ELT across every data source as a matter of team policy, including a source carrying customer payment metadata that, under the load-then-transform pattern, briefly landed unmasked in the warehouse before a scheduled transformation job redacted it - a compliance gap the security team flagged during an audit.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Tampere-based logistics technology company had standardized on ELT across every data source as a matter of team policy, including a source carrying customer payment metadata that, under the load-then-transform pattern, briefly landed unmasked in the warehouse before a scheduled transformation job redacted it - a compliance gap the security team flagged during an audit.
 
 Manifera restructured the company's pipeline architecture per source rather than as a blanket policy, applying ETL specifically to the payment-adjacent source to mask sensitive fields before load, while keeping ELT for the majority of lower-sensitivity sources feeding the cloud warehouse. The audit finding was closed, and overall pipeline compute cost dropped because the majority of sources kept using the warehouse's more efficient elastic compute.
-
-> *"We'd picked ELT because it was the modern choice and applied it everywhere without asking whether every source actually fit it. The one source that didn't fit was the one carrying payment data, which is exactly the source where getting it wrong mattered most."*
-> - **VP of Engineering, Putkisto Data Oy, Finland**
 
 ## Dogmatic Single-Pattern Pipelines vs. Manifera's Per-Source Hybrid Architecture
 

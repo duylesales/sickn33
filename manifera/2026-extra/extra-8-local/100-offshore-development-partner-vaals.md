@@ -70,16 +70,15 @@ Vaals occupies a genuinely singular position on the map - the southernmost munic
 
 Manifera's own structure is built for exactly this checklist. Amsterdam-based architects hold the written governance role - architectural decisions, migration-risk ownership, and cross-border compliance judgment - directly accountable to your CFO, while the Ho Chi Minh City Autonomous Pod delivers the execution: the build, the seasonal capacity scaling, and the day-to-day velocity a fixed in-house team could not match without carrying idle cost through the off-season. This is the same governance-and-execution split described throughout this series, applied here to a business that, like Manifera itself, was built to work across borders rather than around them. Review the full model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Travel-Tech Company's Seasonal Capacity Problem, Finally Solved
 
-Fjällresor AB, a travel-technology company based near Åre, Sweden, operated a booking and visitor-management platform serving a ski-tourism season with a demand curve almost as extreme as any border-crossing summer season - intense for four months, quiet for the rest of the year. The CFO had spent three years sizing an in-house development team for peak season, absorbing the cost of underutilized capacity every off-season, and still watching the platform strain during the exact weeks bookings mattered most.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A travel-technology company based near Åre, Sweden operated a booking and visitor-management platform serving a ski-tourism season with a demand curve almost as extreme as any border-crossing summer season - intense for four months, quiet for the rest of the year. The CFO had spent three years sizing an in-house development team for peak season, absorbing the cost of underutilized capacity every off-season, and still watching the platform strain during the exact weeks bookings mattered most.
 
 Manifera proposed an Autonomous Pod with an elastic seasonal-scaling agreement, ramping capacity up six weeks ahead of the booking season and back down once it ended, with the governance structure and IP terms settled in writing before the first sprint and a two-week pilot engagement preceding the full commitment. The following peak season ran without a single capacity-related incident, and the CFO reported the seasonal pod model cost meaningfully less across the full year than the fixed in-house team it replaced, while performing better during the season that actually mattered.
-
-> *"We'd been paying for a full-time team to handle four months of real pressure. Once we stopped doing that and started scaling deliberately, both the cost and the reliability finally moved in the direction we wanted."*
-> - **CFO, Travel Technology Company, Sweden**
 
 ## Standard Fixed-Team Vendor vs. Manifera Seasonal-Elastic Pod
 

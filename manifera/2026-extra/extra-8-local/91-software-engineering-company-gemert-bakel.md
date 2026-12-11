@@ -51,16 +51,15 @@ None of this is exotic engineering. It is the difference between a codebase that
 
 This is Scrum discipline from the Netherlands paired with Vietnam's deep technical talent pool, applied specifically to the bus-factor problem that most Peelland SMEs never get around to solving until it becomes an emergency. See how a full pod is structured on the [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Gdańsk Maritime Equipment Maker Running on Two People's Memory
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A mid-sized manufacturer of vessel-tracking and port-logistics equipment based in Gdańsk, Poland had built its fleet-monitoring software around a two-person internal team, both of whom had joined the company more than eight years earlier and had, between them, never fully documented how the vessel-telemetry ingestion pipeline handled edge cases from older hardware still in service on client vessels. When one of the two developers left for a role in Warsaw, the remaining engineer was suddenly the sole person capable of safely deploying changes to a system monitoring active maritime assets - a risk the leadership team only fully understood once they tried to quantify it.
 
 Manifera assembled a four-person Autonomous Pod within four weeks: a backend engineer to reverse-engineer and document the telemetry pipeline, a QA engineer to build automated regression coverage around the previously untested edge cases, a frontend engineer to modernize the fleet dashboard, and a DevOps engineer to build a CI/CD pipeline replacing manual deployment. Within the first quarter, deployment frequency rose from once every six weeks to twice weekly, and the bus-factor risk that had kept leadership awake was reduced to something a documented, tested, multi-person system could absorb.
-
-> *"We didn't know how much of our operation depended on two people's memory until we tried to write it down. Now it's just code - tested, documented, and nobody has to remember anything."*
-> - **Head of Engineering, Maritime Equipment Manufacturer, Poland**
 
 ## Local Freelance Network vs. Manifera Engineering Pod
 

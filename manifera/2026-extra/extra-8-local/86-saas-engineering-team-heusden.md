@@ -64,18 +64,17 @@ Industry data on engineering team structure consistently shows a few patterns th
 
 This is a bridge between European business standards and APAC development velocity, applied specifically to how the team itself is structured, not just where it's located. Review the delivery model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swiss Fintech's Bottlenecked Payments Team
 
-Alpenrand Zahlungssysteme AG, a fintech SaaS company based in Zurich, Switzerland, had grown its payments platform team by adding contractors from three different staffing vendors over eighteen months, without ever redefining who owned what. By the time the CTO called Manifera, feature delivery on the core payment-orchestration service had slowed to roughly a third of its pace two years earlier, despite the engineering headcount having nearly doubled, and on-call incidents were routinely escalating to whichever engineer happened to be online rather than the person who actually understood the code that broke.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A fintech SaaS company based in Zurich, Switzerland had grown its payments platform team by adding contractors from three different staffing vendors over eighteen months, without ever redefining who owned what. By the time the CTO called Manifera, feature delivery on the core payment-orchestration service had slowed to roughly a third of its pace two years earlier, despite the engineering headcount having nearly doubled, and on-call incidents were routinely escalating to whichever engineer happened to be online rather than the person who actually understood the code that broke.
 
 Manifera assessed the existing service boundaries, found three overlapping ownership zones around payment orchestration, and proposed an Autonomous Pod structure that consolidated the domain under one team with a clean API contract to the surrounding services. The pod took over payment orchestration end-to-end - including its own deployment pipeline and on-call rotation - within the first month of engagement.
 
 Within one quarter, deployment frequency on that service increased more than threefold, and repeat incidents on the same root cause dropped to near zero because the team fixing the bug was now permanently the team that had to live with the fix. Six months in, the same pod had absorbed a second adjacent capability - automated reconciliation - without adding headcount, simply because the ownership boundary and API contract discipline established for the first domain made absorbing the second a matter of extending an existing pattern rather than inventing a new one.
-
-> *"We kept hiring to fix a velocity problem that hiring alone was never going to fix. What actually worked was giving one team real ownership of one thing, end to end."*
-> - **CTO, Alpenrand Zahlungssysteme AG, Switzerland**
 
 ## Generic Staffing Augmentation vs. Manifera Autonomous Pod
 

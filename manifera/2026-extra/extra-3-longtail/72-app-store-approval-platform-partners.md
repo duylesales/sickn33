@@ -52,16 +52,15 @@ Understanding this doesn't make a sudden policy change less disruptive when it h
 
 This is Dutch Management × Vietnamese Mastery applied to the platform relationship itself: governance that plans realistically around a dependency a founder doesn't control, paired with execution that reduces the risk of avoidable rejection. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) process, including platform submission.
 
-## Case Study: A Aalborg Founder's Buffer-Free Timeline
+## Illustrative Scenario: A Aalborg Founder's Buffer-Free Timeline
 
-A founder at Aalborg-based startup Limfjord Wellness had scheduled a product launch event tied precisely to an assumed App Store approval date, with no buffer built in for a possible rejection or extended review time. The app's first submission was rejected over a data privacy disclosure gap unrelated to its core functionality - a compliance detail the previous freelancer's team hadn't reviewed against current App Store guidelines before submitting.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A founder at a Aalborg-based startup had scheduled a product launch event tied precisely to an assumed App Store approval date, with no buffer built in for a possible rejection or extended review time. The app's first submission was rejected over a data privacy disclosure gap unrelated to its core functionality - a compliance detail the previous freelancer's team hadn't reviewed against current App Store guidelines before submitting.
 
 Manifera's Amsterdam team, engaged for the app's next major update, built a compliance review directly into the pre-submission process and added a two-week buffer between anticipated approval and any externally scheduled launch event, treating the review process explicitly as a two-sided platform dependency rather than a formality to schedule around tightly.
 
-> *"We'd planned the launch party before we'd actually gotten approval, like approval was a formality. It very much wasn't, and we found that out in the worst possible way, a week before the event."*
-> - **Founder, Limfjord Wellness**
-
-Limfjord Wellness now builds a minimum two-week review buffer into every platform submission and schedules any public launch event after approval is confirmed, not before - and has separately set aside a small standing portion of its annual roadmap capacity specifically for policy-driven updates neither platform gives developers much advance notice of.
+The company now builds a minimum two-week review buffer into every platform submission and schedules any public launch event after approval is confirmed, not before - and has separately set aside a small standing portion of its annual roadmap capacity specifically for policy-driven updates neither platform gives developers much advance notice of.
 
 ## Reading Platform Documentation as a Standing Habit, Not a One-Time Check
 

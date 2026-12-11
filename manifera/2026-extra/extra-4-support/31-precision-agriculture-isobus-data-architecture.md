@@ -55,16 +55,15 @@ The practical consequence is that a software-first agritech team can build a gen
 
 This is Dutch Management × Vietnamese Mastery applied to precision agriculture platform development itself: governance that scopes equipment communication standards compliance as a foundational architecture decision, paired with execution capable of building genuinely protocol-native data structures. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for agritech and precision agriculture platforms.
 
-## Case Study: A Coimbra Agritech Startup's Architecture Correction
+## Illustrative Scenario: A Coimbra Agritech Startup's Architecture Correction
 
-Terra Precisa, a Coimbra-based agritech startup, had built an initial variable-rate application platform with prescription data modeled around its own internal mapping and analytics format, generating ISOBUS-compliant output through a translation layer added after the core platform was already built. As the company expanded to support multi-product prescriptions for larger commercial farm customers, the translation layer increasingly failed to represent the full complexity of what the platform's analytics engine was actually calculating, producing simplified, less precise instructions than the underlying analysis supported.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Coimbra-based agritech startup had built an initial variable-rate application platform with prescription data modeled around its own internal mapping and analytics format, generating ISOBUS-compliant output through a translation layer added after the core platform was already built. As the company expanded to support multi-product prescriptions for larger commercial farm customers, the translation layer increasingly failed to represent the full complexity of what the platform's analytics engine was actually calculating, producing simplified, less precise instructions than the underlying analysis supported.
 
 Manifera's Amsterdam team rebuilt the platform's core prescription data model to map directly to ISOBUS Task Controller data structures, eliminating the lossy translation layer and adding bidirectional data flow to ingest actual as-applied data back from compatible equipment for outcome verification against planned prescriptions.
 
-> *"We'd built a great analytics engine and then discovered our own translation layer was quietly throwing away precision before it ever reached the tractor. Rebuilding around the actual equipment standard from the data model up was what let our analytics work actually reach the field intact."*
-> - **CTO, Terra Precisa**
-
-Terra Precisa now supports genuine multi-brand, multi-product variable-rate prescriptions across its commercial farm customer base, with as-applied data feeding back into its analytics for continuous prescription accuracy improvement.
+The company now supports genuine multi-brand, multi-product variable-rate prescriptions across its commercial farm customer base, with as-applied data feeding back into its analytics for continuous prescription accuracy improvement.
 
 ## Translation-Layer Architecture vs. Native ISOBUS Architecture
 

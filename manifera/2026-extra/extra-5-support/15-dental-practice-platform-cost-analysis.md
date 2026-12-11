@@ -62,16 +62,15 @@ A DSO weighing whether to budget for this kind of pre-rollout simulated load tes
 
 This is Dutch Management × Vietnamese Mastery applied to dental practice platform cost estimation itself: governance that scopes the full, realistic cost picture including claims, imaging, and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready, multi-location platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for dental service organizations and multi-location practice platforms.
 
-## Case Study: An Aarhus DSO's Corrected Platform Budget
+## Illustrative Scenario: An Aarhus DSO's Corrected Platform Budget
 
-Tandlægeplatform Aarhus, an Aarhus-based dental service organization, had received an initial practice-management platform quote from a previous vendor validated against a single pilot location with a narrow, familiar payer mix, without a corresponding cost model for the organization's actual planned expansion to twenty-two locations across a considerably wider payer and jurisdiction mix.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Aarhus-based dental service organization had received an initial practice-management platform quote from a previous vendor validated against a single pilot location with a narrow, familiar payer mix, without a corresponding cost model for the organization's actual planned expansion to twenty-two locations across a considerably wider payer and jurisdiction mix.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling claims complexity, imaging infrastructure, credentialing synchronization, and multi-jurisdiction compliance auditing against the organization's realistic expansion plan, revealing that claims engineering and compliance auditing alone represented a substantially larger investment than the original pilot-validated quote had suggested.
 
-> *"Our single-location pilot looked completely manageable. It wasn't until we modeled what actually happens across twenty-two locations and the real payer and jurisdiction mix we were expanding into that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a rollout timeline."*
-> - **CTO, Tandlægeplatform Aarhus**
-
-Tandlægeplatform Aarhus proceeded with a realistically scoped platform build meeting its actual multi-location and multi-jurisdiction requirements, avoiding a rollout-stage claims and compliance crisis its original pilot-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual multi-location and multi-jurisdiction requirements, avoiding a rollout-stage claims and compliance crisis its original pilot-validated estimate would have risked.
 
 ## Pilot-Validated Estimate vs. Realistic Scoped Estimate
 

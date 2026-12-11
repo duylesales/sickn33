@@ -43,16 +43,15 @@ The optimize phase is where the financial case actually gets proven: right-sizin
 
 For a Deventer CFO, this is European regulatory fluency paired with Southeast Asian engineering capacity - a structure built specifically so the finance function gets a defensible, auditable cost model instead of a vague engineering estimate. Read more on our [cloud migration page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Rotterdam Insurance Back-Office That Cut Infrastructure Spend by a Third
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A Rotterdam, Netherlands-based insurance back-office processing claims for several regional insurers was operating on leased on-prem servers with a disaster recovery plan that had never actually been tested under real conditions. The CFO commissioned an independent cost review that found infrastructure spend had grown every year for five years without a matching increase in processing capacity.
 
 Manifera ran a full assessment, migrated the claims-processing platform to Azure West Europe with Terraform-managed infrastructure, and rebuilt the disaster recovery process as a documented, testable, infrastructure-as-code procedure. Total infrastructure spend dropped 34% in the first year post-migration, and the firm passed its next DNB-aligned outsourcing audit without a single infrastructure-related finding.
-
-> *"I finally had a number I could defend to the board. Not an estimate - an actual, auditable cost model that matched what we spent."*
-> - **CFO, Regional Insurance Back-Office, Netherlands**
 
 ## On-Prem Renewal Cycle vs. Manifera Cloud Migration
 

@@ -47,16 +47,15 @@ None of these four factors are unique to Vietnam as a geography - they're what s
 
 This is Dutch Management × Vietnamese Mastery in practice - European governance discipline verifying exactly the reliability factors that separate a mature delivery partner from an anonymous staffing pool. See how pods are structured and vetted on Manifera's [offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg E-Commerce Platform's Rotation Problem
 
-Nordwaren Logistik GmbH, a Hamburg-based e-commerce fulfillment platform, had engaged a Vietnam-based outsourcing shop directly, without an EU-side governance layer, to build a warehouse-routing module. Within four months, the original tech lead had rotated to a different client account, two junior engineers had been swapped in without notice, and the VP of Engineering discovered that sprint velocity reports had been overstating actual completed work by roughly 30% for two consecutive sprints.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based e-commerce fulfillment platform had engaged a Vietnam-based outsourcing shop directly, without an EU-side governance layer, to build a warehouse-routing module. Within four months, the original tech lead had rotated to a different client account, two junior engineers had been swapped in without notice, and the VP of Engineering discovered that sprint velocity reports had been overstating actual completed work by roughly 30% for two consecutive sprints.
 
 Manifera restructured the engagement as a persistent pod with named, retention-incentivized team members, Amsterdam-based architecture sign-off, and a QA function structurally separated from development. Sprint velocity reporting became independently verifiable against actual merged code, and the original tech lead - retained through the restructuring - remained on the account through the module's full delivery six months later.
-
-> *"The problem was never Vietnam. It was that nobody was verifying what we were being told about our own project until Manifera put a governance layer in between."*
-> - **VP of Engineering, Nordwaren Logistik GmbH, Hamburg**
 
 ## Unverified Vietnam Vendor vs. Manifera Pod
 

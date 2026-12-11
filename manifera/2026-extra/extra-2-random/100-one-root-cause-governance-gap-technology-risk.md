@@ -43,16 +43,15 @@ The fourth mandate is recognizing that this governance function doesn't have to 
 
 This is Dutch Management × Vietnamese Mastery, and it's the answer to the question this entire series has been implicitly asking, one specific problem at a time: not "how do we fix this one thing," but "who is structurally accountable for noticing the next hundred things before they become the next hundred incidents." Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how a genuine governance-plus-execution structure closes the root cause, not just the ninety-ninth symptom.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin SaaS Company's Pattern Recognition
 
-Sonraí Feidhmeanna Teoranta, a Dublin-based SaaS company, had independently addressed four separate incidents over eighteen months - a silent background job failure, a discovered PCI compliance scope gap, a failed first SOC 2 attempt, and a founder-dependency bottleneck slowing the roadmap - each fixed individually by whichever team or consultant happened to be brought in for that specific problem, with no one asking whether the four incidents shared a common cause.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Dublin-based SaaS company had independently addressed four separate incidents over eighteen months - a silent background job failure, a discovered PCI compliance scope gap, a failed first SOC 2 attempt, and a founder-dependency bottleneck slowing the roadmap - each fixed individually by whichever team or consultant happened to be brought in for that specific problem, with no one asking whether the four incidents shared a common cause.
 
 Manifera's engagement began with a structural assessment that identified the same root pattern across all four incidents: no independent governance function existed anywhere in the organization to catch drift before it became a crisis, only feature-delivery pressure with nothing counterbalancing it. Manifera established an ongoing Amsterdam-based governance function paired with a dedicated Vietnam execution pod, and over the following year, the company had zero comparable incidents - not because the specific problem categories couldn't recur, but because something was now structurally watching for exactly that kind of drift before it compounded.
-
-> *"We'd fixed four fires with four different specialists and never once asked why we kept having fires. The fifth conversation was the first one that actually asked that question, and the answer changed how we structured engineering entirely, not just what we built next."*
-> - **CEO, Sonraí Feidhmeanna Teoranta, Ireland**
 
 ## Reactive, Symptom-by-Symptom Fixes vs. Manifera's Governance-First Structure
 

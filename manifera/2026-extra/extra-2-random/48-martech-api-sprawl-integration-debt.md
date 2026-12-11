@@ -43,16 +43,15 @@ Ownership matters as much as architecture. A CMO needs one team - internal or a 
 
 This is Dutch Management × Vietnamese Mastery - a martech stack that's finally owned by one team instead of scattered across every agency that ever touched it. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how integration architecture engagements are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich SaaS Company's Launch-Day Data Gap
 
-Feldmann Analytics, a Zurich-based B2B SaaS company, discovered during a major product launch that leads from their paid campaigns weren't syncing correctly into Salesforce - a connector built two years earlier by an agency that no longer supported the account had silently started failing after a CRM field update, and nobody had monitoring in place to catch it. By the time the CMO noticed the pipeline numbers didn't add up, three weeks of launch-window leads had incomplete or missing attribution data.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Zurich-based B2B SaaS company discovered during a major product launch that leads from their paid campaigns weren't syncing correctly into Salesforce - a connector built two years earlier by an agency that no longer supported the account had silently started failing after a CRM field update, and nobody had monitoring in place to catch it. By the time the CMO noticed the pipeline numbers didn't add up, three weeks of launch-window leads had incomplete or missing attribution data.
 
 Manifera mapped the entire martech data flow - eleven tools, fourteen point-to-point integrations, most undocumented - and the Amsterdam team designed a centralized integration layer to replace the fragile web of direct connections. The Vietnam pod built the new pipeline with active monitoring and alerting within eight weeks, and Feldmann's next campaign launch ran with full attribution integrity and an alert system that caught a minor connector issue within twenty minutes instead of three weeks.
-
-> *"We'd been debugging the same kind of failure for years without realizing it was systemic. Once we had one team that actually owned the whole data flow, launches stopped being a gamble."*
-> - **CMO, Feldmann Analytics**
 
 ## Point-to-Point Martech Stack vs. Manifera Integration Layer
 
@@ -76,7 +75,7 @@ A martech stack audit doesn't require deep engineering knowledge to run at a fir
 2. **Ask who gets paged when a sync fails.** If the honest answer is "nobody, we notice when the report looks wrong," there is no active monitoring - only after-the-fact discovery, which is the exact pattern behind attribution gaps found weeks into a campaign.
 3. **Check how many integrations were built by agencies no longer under contract.** Each one represents undocumented logic with no current owner who can explain its failure modes.
 4. **Request a data-flow diagram dated within the last quarter.** A diagram from the original stack setup two or three tools ago is not a current map - it's a historical artifact.
-5. **Verify field-mapping changes trigger an alert.** The most common silent-failure pattern is a CRM or ad-platform field rename breaking a connector that was never told the schema changed, exactly what happened in Feldmann Analytics' case above.
+5. **Verify field-mapping changes trigger an alert.** The most common silent-failure pattern is a CRM or ad-platform field rename breaking a connector that was never told the schema changed, exactly what happened in the company' case above.
 
 Score fewer than four of five "yes" answers, and integration debt is very likely already corrupting data on the current campaign, not just a future one.
 

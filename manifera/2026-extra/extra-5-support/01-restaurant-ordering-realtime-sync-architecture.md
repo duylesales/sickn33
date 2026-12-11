@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to restaurant ordering platform development itself: governance that scopes order ingestion architecture around genuine reliability requirements from the start, paired with execution capable of building sophisticated, multi-source ingestion infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for multi-channel restaurant ordering platforms.
 
-## Case Study: A Linz Chain's Order Ingestion Correction
+## Illustrative Scenario: A Linz Chain's Order Ingestion Correction
 
-Digitale Bestellplattform Linz, a Linz-based restaurant ordering platform, had built an initial ingestion pipeline pushing orders directly from each channel into its kitchen display system, sufficient to demonstrate core functionality during early internal testing with staff submitting one test order at a time through a single channel. Once the platform onboarded its first multi-location chain client running web, in-app, and two simultaneous delivery marketplace integrations, kitchen staff at busier locations consistently reported duplicate tickets printing for the same order during peak service, alongside a smaller number of orders that appeared to vanish entirely after a customer reported a missing meal.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Linz-based restaurant ordering platform had built an initial ingestion pipeline pushing orders directly from each channel into its kitchen display system, sufficient to demonstrate core functionality during early internal testing with staff submitting one test order at a time through a single channel. Once the platform onboarded its first multi-location chain client running web, in-app, and two simultaneous delivery marketplace integrations, kitchen staff at busier locations consistently reported duplicate tickets printing for the same order during peak service, alongside a smaller number of orders that appeared to vanish entirely after a customer reported a missing meal.
 
 Manifera's Amsterdam team rebuilt the platform's core ingestion architecture around a shared idempotency-key store and per-channel key normalization logic, restructuring order-update handling to reconcile modifications and marketplace status changes against the same idempotent pipeline, a substantial rework of channel integrations that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we only ever sent one order through one channel at a time. It wasn't until a real chain client had four channels firing at once during a Friday rush that we understood the problem wasn't any single integration, it was that our ingestion layer was never built to handle the same order arriving twice from different directions."*
-> - **CTO, Digitale Bestellplattform Linz**
-
-Digitale Bestellplattform Linz's rebuilt platform ran its next several weeks of multi-channel peak service without a single duplicate or dropped kitchen ticket, and the platform now load-tests every new multi-channel client configuration against genuinely simulated concurrent, multi-source order bursts before go-live, not just orderly single-channel walkthroughs.
+The company's rebuilt platform ran its next several weeks of multi-channel peak service without a single duplicate or dropped kitchen ticket, and the platform now load-tests every new multi-channel client configuration against genuinely simulated concurrent, multi-source order bursts before go-live, not just orderly single-channel walkthroughs.
 
 ## Naive Per-Channel Ingestion vs. Idempotent, Deduplicated Order Pipeline
 

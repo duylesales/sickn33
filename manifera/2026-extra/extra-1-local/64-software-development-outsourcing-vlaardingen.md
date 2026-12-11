@@ -43,16 +43,15 @@ The third is production readiness baked in from the start - load testing for a s
 
 This is Dutch Management × Vietnamese Mastery - speed a marketing calendar can rely on, without sacrificing the reliability a launch day demands. See the delivery model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Seafood Brand's Ten-Week Sprint
 
-Kystfangst Seafood A/S, a seafood brand based in Aarhus, Denmark, needed a customer loyalty platform live before a six-week seasonal promotion, with an internal engineering team fully committed to a core product migration. The CMO had eight weeks from decision to launch and no internal capacity to spare.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A seafood brand based in Aarhus, Denmark needed a customer loyalty platform live before a six-week seasonal promotion, with an internal engineering team fully committed to a core product migration. The CMO had eight weeks from decision to launch and no internal capacity to spare.
 
 Manifera stood up a four-person pod within two weeks, with an Amsterdam-based contact giving the CMO direct, twice-weekly progress visibility and load-testing the platform against projected campaign traffic before launch. The platform went live on schedule and held through the full promotional period without a single stability incident.
-
-> *"We didn't have time for a normal vendor onboarding. We got working software in two weeks and someone who actually answered 'will this be ready' honestly every time we asked."*
-> - **CMO, Kystfangst Seafood A/S, Denmark**
 
 ## Internal-Capacity-Only Plan vs. Manifera's Outsourced Sprint
 

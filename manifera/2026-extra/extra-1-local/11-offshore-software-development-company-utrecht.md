@@ -47,16 +47,15 @@ Timezone-overlap engineering matters more than most RFPs acknowledge. A four-hou
 
 This is Dutch Management × Vietnamese Mastery in practice - European governance discipline wrapped around a team that executes at Southeast Asian velocity and cost. For CTOs evaluating structure over sales pitch, the starting point is Manifera's [offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page, which breaks down exactly how pods are staffed and governed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Munich Fintech's Two-Vendor Problem
 
-Kettner Zahlungssysteme, a Munich-based payments infrastructure provider, had been running a staff-augmentation model with a Eastern European agency for eighteen months. The arrangement looked cheap on the invoice but hid the real cost: engineers rotated every few months, none of them owned the payment-reconciliation module end-to-end, and two production incidents traced back to undocumented tribal knowledge that left with departing contractors. Their CTO estimated 40% of every sprint went to re-explaining context that should never have needed re-explaining.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Munich-based payments infrastructure provider had been running a staff-augmentation model with a Eastern European agency for eighteen months. The arrangement looked cheap on the invoice but hid the real cost: engineers rotated every few months, none of them owned the payment-reconciliation module end-to-end, and two production incidents traced back to undocumented tribal knowledge that left with departing contractors. Their CTO estimated 40% of every sprint went to re-explaining context that should never have needed re-explaining.
 
 Manifera replaced the staffing arrangement with a dedicated pod: four engineers, one tech lead, and a QA specialist, all assigned permanently to the reconciliation and settlement systems. The Amsterdam team ran architecture review and compliance sign-off given the PSD2 exposure; the Vietnam pod took ownership of the codebase with a documented four-week ramp, source control fully assigned to Kettner from day one. Sprint velocity stabilized within six weeks, and the reconciliation module shipped its first major refactor in the pod's third month - something the previous arrangement hadn't managed in a year and a half.
-
-> *"We stopped losing institutional knowledge every quarter. The pod that started the project is the pod still running it."*
-> - **CTO, Kettner Zahlungssysteme**
 
 ## Legacy Staffing Agency vs. Manifera Pod
 

@@ -43,16 +43,15 @@ The fourth mandate is a designated escalation path for contract disagreements th
 
 This is Dutch Management × Vietnamese Mastery: European program-level governance that catches the gridlock two internally-productive teams can't see from inside their own sprints, paired with execution discipline that builds against stable contracts rather than moving targets. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how program-level ownership breaks cross-team stalls before they cost a quarter.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Proptech's Quarter-Long Feature Stall
 
-Habitatge Digital S.L., a Barcelona-based proptech platform, had a listings squad and a search-and-discovery squad both hitting their individual sprint commitments for two full months while a promised property-matching feature never shipped, because the two teams kept independently revising an API contract neither had explicit authority to finalize, discovering new requirements from each other roughly every sprint.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Barcelona-based proptech platform had a listings squad and a search-and-discovery squad both hitting their individual sprint commitments for two full months while a promised property-matching feature never shipped, because the two teams kept independently revising an API contract neither had explicit authority to finalize, discovering new requirements from each other roughly every sprint.
 
 Manifera introduced a named interface-contract owner with program-level authority, moved both teams to a contract-first workflow with a versioned, reviewed specification and mocked interfaces for parallel development, and instituted program-level dependency tracking that flagged blocking dependencies explicitly. The matching feature shipped within five weeks of the new process starting, compared to the eight-plus weeks already spent stalled under the old structure.
-
-> *"Every retro for two months said we'd hit our sprint goals. Nobody's retro said the feature still wasn't live, because from inside either team, it looked like the other team's problem. The fix wasn't more velocity - it was someone actually owning the seam between us."*
-> - **VP of Engineering, Habitatge Digital S.L., Spain**
 
 ## Implicit Cross-Team Coordination vs. Manifera's Contract-First Governance
 

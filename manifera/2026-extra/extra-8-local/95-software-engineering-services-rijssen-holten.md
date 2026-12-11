@@ -70,16 +70,15 @@ Rijssen-Holten earned its "meubelstad" reputation honestly - it is genuinely the
 
 Amsterdam-based Manifera architects own the cutover-risk discipline itself - the go/no-go criteria, the rollback rehearsal, and the phased sequencing plan - working directly with your CTO and operations leadership to agree these decisions in writing before a cutover date is ever set. The Ho Chi Minh City Autonomous Pod builds the new system, runs the dual-run shadow comparison, and executes each phased cutover against the rehearsed runbook, sprint by sprint and line by line. Learn more about the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Furniture Maker's Cutover That Never Stopped a Single Machine
 
-Möbelform AB, a mid-sized furniture manufacturer based near Älmhult, Sweden, had scheduled a company-wide, single-weekend cutover to a new production-scheduling system, planned by a previous vendor with no dual-run period and no rehearsed rollback procedure. When the new system's cutting-line schedules didn't match actual machine capacity on the first Monday morning, production stalled for most of a shift while engineers debated whether to attempt a fix or revert, with no clear answer for how reverting would even work.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A mid-sized furniture manufacturer based near Älmhult, Sweden had scheduled a company-wide, single-weekend cutover to a new production-scheduling system, planned by a previous vendor with no dual-run period and no rehearsed rollback procedure. When the new system's cutting-line schedules didn't match actual machine capacity on the first Monday morning, production stalled for most of a shift while engineers debated whether to attempt a fix or revert, with no clear answer for how reverting would even work.
 
 Manifera was brought in to replan the remaining rollout across the company's other three production lines, starting with a four-week dual-run shadow period comparing the new system's output against the legacy system's live schedules, followed by a rehearsed runbook dry run and a phased, line-by-line cutover with a named rollback decision-maker for each one. All three remaining lines cut over without a single stopped shift, and the CTO reported the rehearsal exercise alone caught two scheduling discrepancies that would otherwise have reached the factory floor.
-
-> *"The first cutover cost us most of a production day figuring out what had gone wrong. The rehearsed ones, we could tell within twenty minutes whether it was working - because we'd already seen what 'working' looked like in the dry run."*
-> - **CTO, Furniture Manufacturing Company, Sweden**
 
 ## Undisciplined Cutover Vendor vs. Manifera Phased Migration Pod
 

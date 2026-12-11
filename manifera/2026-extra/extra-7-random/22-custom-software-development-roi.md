@@ -47,16 +47,15 @@ A complete ROI calculation - full lifetime cost including maintenance, opportuni
 
 This is Dutch Management × Vietnamese Mastery: European rigor in calculating a genuine ROI number, paired with execution capacity that builds for the compounding value the calculation counts on. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a complete ROI calculation supports a decision you can actually defend to the board.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia Manufacturer's Incomplete Business Case
 
-Sistemas Industriales Valencia S.A., a Valencia-based manufacturer, had built an initial custom software business case comparing build cost against the value of solving one specific production-scheduling inefficiency, without accounting for ongoing maintenance cost or the reusable scheduling-logic capability the software would create for future production lines.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valencia-based manufacturer had built an initial custom software business case comparing build cost against the value of solving one specific production-scheduling inefficiency, without accounting for ongoing maintenance cost or the reusable scheduling-logic capability the software would create for future production lines.
 
 Manifera helped the CFO rebuild the ROI calculation completely - full lifetime cost including a realistic maintenance estimate, and the compounding value of the scheduling logic being reusable across three additional production lines within eighteen months. The complete calculation showed an ROI nearly double the original narrow estimate, giving the board a materially stronger and more accurate basis for the investment decision.
-
-> *"Our first number only counted the build cost and the one problem it solved. Once we counted what it actually cost to keep running and what it turned out to be worth across three more production lines, the real number was almost double what we'd originally presented to the board."*
-> - **CFO, Sistemas Industriales Valencia S.A., Spain**
 
 ## Incomplete ROI Calculation vs. Manifera's Complete ROI Model
 

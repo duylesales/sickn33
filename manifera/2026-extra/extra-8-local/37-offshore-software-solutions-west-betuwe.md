@@ -75,16 +75,16 @@ West Betuwe's own economic identity is exactly why this talent gap exists and ex
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub - recruiting reach a rural municipality can't match, without giving up the accountability a local partner provides. See the model in detail on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Proof From the Field
+## Illustrative Scenario
 
 ### The Finnish Manufacturer That Stopped Losing Quarters to Open Requisitions
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A precision-parts manufacturer based outside Tampere, Finland, needed to build a predictive-maintenance module for its industrial clients but had two senior IoT-integration roles open for over six months with no viable local candidates. The delay was costing the company a contract renewal with its largest client, who wanted the feature as a condition of the next agreement.
 
 Manifera assembled an Autonomous Pod around the specific predictive-maintenance slice - sensor integration, a rules engine, and a client-facing alerting dashboard - with a communication contract established in the first week covering daily standups with four hours of overlap and a shared architecture decision log. The feature shipped in eleven weeks, and the client renewal was signed the following month.
 
-> *"We stopped trying to out-recruit companies three times our size for the same five candidates. The pod just had the people we needed, already working together."*
-> - **CTO, Precision Manufacturing Firm, Finland**
 
 What made the difference, according to the CTO, wasn't just headcount - it was that the pod arrived as a functioning unit with backend, integration, and QA already used to working together, rather than four separate people who happened to be hired around the same time. The client renewal that followed was worth more to the manufacturer over its multi-year term than the entire engineering budget for the predictive-maintenance module, which reframed the whole conversation about "offshore cost" internally from an expense line to a revenue-protection decision.
 

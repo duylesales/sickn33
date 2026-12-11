@@ -43,16 +43,15 @@ This reframing also changes vendor selection. A vendor who can't articulate how 
 
 This is Dutch Management × Vietnamese Mastery - financial rigor applied to infrastructure decisions, executed by engineers who treat uptime as an architected outcome, not an accident. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how resilience engagements are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Retailer's Six-Figure Blind Spot
 
-Verhoeven Retail Group, an Antwerp-based multi-brand e-commerce retailer, had suffered four unplanned checkout outages in eighteen months, each treated as an isolated engineering incident with no financial framework attached. Their CFO had no way to argue for infrastructure investment against competing budget priorities because nobody could put a euro figure on what the outages had actually cost.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Antwerp-based multi-brand e-commerce retailer had suffered four unplanned checkout outages in eighteen months, each treated as an isolated engineering incident with no financial framework attached. Their CFO had no way to argue for infrastructure investment against competing budget priorities because nobody could put a euro figure on what the outages had actually cost.
 
 Manifera's Amsterdam team built a revenue-per-minute model calibrated to Verhoeven's actual trading patterns, including peak-season multipliers for their Q4 campaigns, and used it to prioritize a failover architecture rebuild. The Vietnam pod delivered a redundant payment-gateway integration and automated rollback pipeline within ten weeks. The following peak season, a similar infrastructure fault that would previously have caused a 40-minute outage was contained and rerouted in under ninety seconds.
-
-> *"We finally had a number the board couldn't argue with. The infrastructure budget stopped being a fight once we could show what an outage actually cost."*
-> - **CFO, Verhoeven Retail Group**
 
 ## Legacy Vendor Approach vs. Manifera Pod
 

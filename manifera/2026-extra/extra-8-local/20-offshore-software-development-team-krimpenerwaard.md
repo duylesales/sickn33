@@ -73,16 +73,15 @@ The Krimpenerwaard sits in the rural heart of Zuid-Holland between Gouda and Rot
 
 This structure gives finance a predictable, elastic cost model backed by European-governed accountability, rather than the recruiting-cost volatility and attrition risk built into permanent in-house hiring for a project-shaped need. See how the model is structured on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Dairy-Tech Firm That Stopped Re-Hiring the Same Role
 
-Van Acker Zuivel NV, a Belgian dairy-supply-chain technology company, had hired and lost two mid-level engineers within fourteen months while trying to build a farm-traceability platform in-house, each departure costing a fresh recruiting cycle and roughly four months of reduced delivery output. The CFO, tired of explaining recurring recruiting costs to the board as one-off events, commissioned a full total-cost-of-ownership comparison against a dedicated offshore team.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Belgian dairy-supply-chain technology company had hired and lost two mid-level engineers within fourteen months while trying to build a farm-traceability platform in-house, each departure costing a fresh recruiting cycle and roughly four months of reduced delivery output. The CFO, tired of explaining recurring recruiting costs to the board as one-off events, commissioned a full total-cost-of-ownership comparison against a dedicated offshore team.
 
 Manifera's model showed that a dedicated Autonomous Pod, priced against the platform's actual staffing curve across build and maintenance phases, cost less over an eighteen-month horizon than the in-house path even before factoring in attrition risk, and eliminated the recurring recruiting cycle entirely. The CFO presented the comparison to the board with both paths priced on equivalent, fully loaded terms, and the offshore team was fully onboarded within five weeks of approval.
-
-> *"We kept treating each departure as bad luck instead of a pattern. Once we actually modeled the real cost of that pattern against a dedicated team, the decision made itself."*
-> - **CFO, Van Acker Zuivel NV, Belgium**
 
 ## In-House Hiring vs. Manifera Dedicated Team Model
 

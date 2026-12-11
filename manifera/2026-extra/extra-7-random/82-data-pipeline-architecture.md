@@ -45,16 +45,15 @@ A VP of Engineering reviewing pipeline architecture after an incident postmortem
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing for the failure modes that haven't happened yet, paired with execution capacity that builds the reliability discipline in from the start rather than retrofitting it incident by incident. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proactive pipeline architecture reduces the operational firefighting load on a data platform team.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Gothenburg Retailer's Duplicate-Order Pipeline
 
-Dataflöde Göteborg AB, a Gothenburg-based e-commerce analytics company, had a real-time order pipeline that had never designed for duplicate delivery, having only ever hardened the system against failures already experienced, and discovered during a routine consumer redeployment that a burst of replayed events had double-counted a meaningful share of orders in that day's revenue reporting before anyone noticed the discrepancy.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Gothenburg-based e-commerce analytics company had a real-time order pipeline that had never designed for duplicate delivery, having only ever hardened the system against failures already experienced, and discovered during a routine consumer redeployment that a burst of replayed events had double-counted a meaningful share of orders in that day's revenue reporting before anyone noticed the discrepancy.
 
 Manifera rearchitected the pipeline's downstream processing to be idempotent by design, using deterministic event identifiers and deduplication logic that made replays safe regardless of cause, and added pattern-agnostic observability that would flag volume anomalies like the one that had gone unnoticed. The next consumer redeployment, months later, triggered a similar replay event with zero downstream impact.
-
-> *"We'd built a pipeline that was very well defended against every incident we'd already had and completely undefended against the ones we hadn't. Duplicate events weren't an edge case, they were something that was always going to happen eventually - we just hadn't designed for it yet when it did."*
-> - **VP of Engineering, Dataflöde Göteborg AB, Sweden**
 
 ## Reactive Pipeline Hardening vs. Manifera's Proactive Pipeline Architecture
 

@@ -45,16 +45,15 @@ A CEO who brings in product design consulting after the product requirements doc
 
 This is Dutch Management × Vietnamese Mastery: European rigor in testing problem-fit before committing to a solution, paired with execution capacity that moves from validated concept to working product fast enough that strategic design doesn't cost the schedule it protects. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how product design consulting engaged early prevents building the wrong thing well.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Prague SaaS Company's Fully-Built, Under-Adopted Feature
 
-Produktový Design Praha s.r.o., a Prague-based B2B SaaS company, had fully built and shipped a major new workflow feature based on a requirements document written entirely from internal assumptions about what customers needed, only to see adoption come in far below projections, with post-launch user interviews revealing that customers' actual friction point was one step earlier in their workflow than what the new feature addressed.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Prague-based B2B SaaS company had fully built and shipped a major new workflow feature based on a requirements document written entirely from internal assumptions about what customers needed, only to see adoption come in far below projections, with post-launch user interviews revealing that customers' actual friction point was one step earlier in their workflow than what the new feature addressed.
 
 Manifera was engaged for the company's next major initiative from the concept stage, running structured user research before any requirements were finalized and validating three divergent concept directions with clickable prototypes against real customers before committing to a build. The direction that shipped differed substantially from what an internally-written requirements document would have specified, and adoption in the first quarter after launch outperformed the company's typical new-feature benchmark.
-
-> *"We built the previous feature exactly to spec and customers barely touched it, because the spec was based on what we assumed, not what we'd actually tested. The second time, design work happened before the spec existed, not after, and that's the part that actually changed the outcome."*
-> - **CEO, Produktový Design Praha s.r.o., Czech Republic**
 
 ## Design-as-Decoration vs. Manifera's Design-as-Strategy
 

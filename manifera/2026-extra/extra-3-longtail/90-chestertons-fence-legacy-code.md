@@ -50,16 +50,15 @@ Legacy code accumulates exactly the conditions that make Chesterton's Fence viol
 
 This is Dutch Management × Vietnamese Mastery applied to legacy code discipline itself: governance that budgets real time for investigation before cleanup, paired with execution disciplined enough to actually do the investigation rather than skip it under pressure. Explore Manifera's approach to [custom software development](https://www.manifera.com/services/custom-software-development/) and legacy code modernization.
 
-## Case Study: A Constanța Retailer's Reintroduced Bug
+## Illustrative Scenario: A Constanța Retailer's Reintroduced Bug
 
-Marea Neagră Retail, a Constanța-based e-commerce retailer, had a new engineer remove what appeared to be a redundant, confusing currency-rounding check during a routine code cleanup, reasoning that the platform's newer, more comprehensive currency handling logic elsewhere in the codebase had made the old check unnecessary. Within two weeks, a specific edge case involving a currency conversion during a promotional pricing event caused a rounding discrepancy in customer refunds - the exact problem the removed check had been silently preventing for the three years since it was originally added, following what a buried support ticket later confirmed was a nearly identical incident.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Constanța-based e-commerce retailer had a new engineer remove what appeared to be a redundant, confusing currency-rounding check during a routine code cleanup, reasoning that the platform's newer, more comprehensive currency handling logic elsewhere in the codebase had made the old check unnecessary. Within two weeks, a specific edge case involving a currency conversion during a promotional pricing event caused a rounding discrepancy in customer refunds - the exact problem the removed check had been silently preventing for the three years since it was originally added, following what a buried support ticket later confirmed was a nearly identical incident.
 
 Manifera's Amsterdam team, engaged for the subsequent cleanup and incident review, restored the check and added a clear, explanatory comment along with a linked reference to the original incident, and established a standing practice of checking version control history and issue trackers before removing any legacy code whose purpose wasn't immediately obvious.
 
-> *"The check looked exactly like something a less careful engineer three years ago had left in by accident. It turned out a very careful engineer three years ago had put it there on purpose, for a reason nobody had bothered to write down where the next person could find it."*
-> - **Engineering Director, Marea Neagră Retail**
-
-Marea Neagră Retail now requires a documented investigation step - checking history, searching for related incidents - before any legacy code deemed "confusing or unnecessary" can be removed, formalizing Chesterton's Fence directly into its code review checklist, alongside a new standard requiring every non-obvious fix to include a comment explaining why it exists, specifically so the next engineer never has to repeat the same investigation from scratch.
+The company now requires a documented investigation step - checking history, searching for related incidents - before any legacy code deemed "confusing or unnecessary" can be removed, formalizing Chesterton's Fence directly into its code review checklist, alongside a new standard requiring every non-obvious fix to include a comment explaining why it exists, specifically so the next engineer never has to repeat the same investigation from scratch.
 
 ## Why Writing the Reason Down Is the Cheapest Long-Term Fix
 

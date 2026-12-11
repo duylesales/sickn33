@@ -43,16 +43,15 @@ The exposure compounds specifically with contractor rotation. Every new engineer
 
 This is Dutch Management × Vietnamese Mastery - European contractual rigor wrapped around execution capacity, so the codebase a client owns today is provably, legally theirs. Review how IP protection is structured on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Logistics-Tech Company's Due Diligence Scare
 
-Merelbeke Freight Solutions, an Antwerp-based logistics-tech company, was six weeks from closing an €18 million acquisition when the buyer's counsel flagged that the target's primary outsourcing vendor of four years had never executed individual IP assignment agreements - only a vendor-entity-level clause with no traceable chain to the dozens of contractors who had rotated through the project.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Antwerp-based logistics-tech company was six weeks from closing an €18 million acquisition when the buyer's counsel flagged that the target's primary outsourcing vendor of four years had never executed individual IP assignment agreements - only a vendor-entity-level clause with no traceable chain to the dozens of contractors who had rotated through the project.
 
 Manifera was engaged to remediate the gap under time pressure: reconstructing the contribution history, identifying every individual who had touched the codebase, and executing retroactive assignment agreements with the ones who could still be located, while Amsterdam's governance layer worked directly with the buyer's counsel to document the remaining risk and structure an appropriate holdback. The deal closed with a reduced escrow holdback of 4% rather than the initially proposed 12%, and Manifera restructured the ongoing outsourcing relationship going forward with individual assignment as a precondition of any repository access.
-
-> *"We came within six weeks of losing a third of our deal value to a clause nobody thought to check three years earlier. It should never have been a scramble."*
-> - **CFO, Merelbeke Freight Solutions**
 
 ## Legacy Agency vs. Manifera Pod
 

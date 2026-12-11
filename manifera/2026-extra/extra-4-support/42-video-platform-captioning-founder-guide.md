@@ -57,16 +57,15 @@ This is a specific instance of a broader theme running through this article: the
 
 This is Dutch Management × Vietnamese Mastery applied to video and podcast platform development itself: governance that scopes caption architecture around its full future value rather than minimum accessibility compliance, paired with execution capable of building genuinely structured, reusable transcript infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for media and content platform founders.
 
-## Case Study: A Bergen Founder's Caption Data Rebuild
+## Illustrative Scenario: A Bergen Founder's Caption Data Rebuild
 
-A non-technical founder at Bergen-based startup Lydspor had built an initial podcast platform MVP with a freelance developer, storing captions and transcripts as simple flat text blocks per episode, sufficient for basic on-screen display. A year in, with strong user interest in a planned transcript-search feature letting listeners find specific discussed topics across the full episode library, the founder discovered the existing flat-text caption data lacked the time-alignment structure the search feature genuinely required, and retroactively re-aligning captions across the platform's full historical episode library was a substantial, costly undertaking.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Bergen-based startup had built an initial podcast platform MVP with a freelance developer, storing captions and transcripts as simple flat text blocks per episode, sufficient for basic on-screen display. A year in, with strong user interest in a planned transcript-search feature letting listeners find specific discussed topics across the full episode library, the founder discovered the existing flat-text caption data lacked the time-alignment structure the search feature genuinely required, and retroactively re-aligning captions across the platform's full historical episode library was a substantial, costly undertaking.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the caption data model around time-aligned, structured segments supporting genuine transcript search, and built the search infrastructure to index this structured data directly, while accepting that older episodes required a dedicated re-alignment pass to bring their existing flat-text captions up to the new structured standard.
 
-> *"We thought captions were basically done once they displayed correctly on screen. It turned out the thing our users actually wanted most, being able to search across everything we'd ever published, needed captions to be a genuinely different, more structured kind of data than what we'd been storing all along."*
-> - **Founder, Lydspor**
-
-Lydspor now captures fully time-aligned, structured caption data for every new episode by default, and its transcript search feature has become one of the platform's most-used discovery tools since launch.
+The company now captures fully time-aligned, structured caption data for every new episode by default, and its transcript search feature has become one of the platform's most-used discovery tools since launch.
 
 ## Flat-Text Captions vs. Structured, Time-Aligned Caption Architecture
 

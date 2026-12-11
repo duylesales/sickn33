@@ -43,16 +43,15 @@ The fourth mandate is monitoring and alerting specifically tuned to per-client t
 
 This is Dutch Management × Vietnamese Mastery: European risk judgment applied to where throttling infrastructure actually matters, paired with execution capacity that builds it correctly the first time. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how resilience engineering prevents one partner's bad day from becoming every customer's bad day.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Platform's Partner-Triggered Outage
 
-Havenkoppeling B.V., a Rotterdam-based logistics-integration platform, suffered a full 47-minute outage when a freight partner's newly deployed sync service entered a retry loop with no backoff, sending over 2 million requests in under fifteen minutes against an API with no rate limiting. The shared database connection pool exhausted completely, taking down every customer on the platform simultaneously, including several enterprise accounts mid-shipment.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based logistics-integration platform suffered a full 47-minute outage when a freight partner's newly deployed sync service entered a retry loop with no backoff, sending over 2 million requests in under fifteen minutes against an API with no rate limiting. The shared database connection pool exhausted completely, taking down every customer on the platform simultaneously, including several enterprise accounts mid-shipment.
 
 Manifera implemented gateway-level per-client rate limiting, backpressure-aware 429 responses, circuit breakers isolating the database connection pool, and per-client traffic anomaly alerting. Three months later, an unrelated partner's misconfigured integration triggered the same retry-loop pattern - the rate limiter contained it entirely to that single client, with zero impact on any other customer and an alert firing to the on-call engineer within ninety seconds.
-
-> *"The first time, one partner's bug became everyone's outage. The second time, it was a single line in a dashboard that our on-call engineer handled before most of the team even knew it happened."*
-> - **CTO, Havenkoppeling B.V.**
 
 ## No Rate Limiting vs. Gateway-Enforced Throttling
 

@@ -51,16 +51,15 @@ A CFO who answers all six with specifics, rather than reassurance, isn't just im
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance layer built specifically to answer the questions a European board asks before approving offshore spend. Review the structure boards are evaluating on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Biotech Firm's Board Presentation
 
-Rhône Biotech Solutions, a Lyon-based biotech data platform provider, had a CFO prepare an offshore developer proposal for board approval, only to have the first presentation deferred when a board member asked, unprepared for, what would happen to the company's proprietary data-pipeline code if the vendor relationship dissolved. The deferral cost six weeks before the next scheduled board session.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based biotech data platform provider had a CFO prepare an offshore developer proposal for board approval, only to have the first presentation deferred when a board member asked, unprepared for, what would happen to the company's proprietary data-pipeline code if the vendor relationship dissolved. The deferral cost six weeks before the next scheduled board session.
 
 Working with Manifera ahead of the second presentation, the CFO returned with the specific answers the board had asked for: source-controlled repositories client-owned from commit one, a signed DPA naming Manifera's Amsterdam entity as the accountable data processor, cross-trained pod structure eliminating key-person risk, and defined exit terms capping transition cost. The proposal was approved unanimously in that second session, with one board member specifically noting the continuity answer as what changed his position.
-
-> *"The first deck sold the savings. The second deck answered the risk questions the board actually cared about - and that's the one that got approved."*
-> - **CFO, Rhône Biotech Solutions, Lyon**
 
 ## Unprepared Proposal vs. Board-Ready Manifera Framework
 

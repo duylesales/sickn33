@@ -73,16 +73,15 @@ Weststellingwerf, whose main town is Wolvega, sits on the border between Friesla
 
 This structure gives a CFO an independently verified, documented resolution to a key-person risk finding, backed by Dutch-based accountability and delivered through a cost-efficient offshore execution pod. Review the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Logistics-Software Company's Due Diligence Wake-Up Call
 
-Moorland Logistiksoftware GmbH, a mid-size logistics-software company based in Lower Saxony, discovered during early due diligence conversations for a growth investment round that its entire deployment process depended on one co-founder who had never taken more than three consecutive days off in six years. The investor's technical review flagged it as a material risk, and the CFO realized the company had never actually priced or planned around that exposure.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-size logistics-software company based in Lower Saxony discovered during early due diligence conversations for a growth investment round that its entire deployment process depended on one co-founder who had never taken more than three consecutive days off in six years. The investor's technical review flagged it as a material risk, and the CFO realized the company had never actually priced or planned around that exposure.
 
 Manifera conducted a full knowledge audit, codified the company's infrastructure into Terraform, rebuilt the deployment pipeline as a fully automated CI/CD process, and validated the result by having a different, more junior engineer execute a complete deployment and simulated incident response without the co-founder's involvement. The finding was closed before the investment round's final technical review, and the co-founder took a two-week vacation for the first time in years without a single production issue arising in their absence.
-
-> *"An investor's technical review told us in one sentence what we should have known for years: our whole company depended on one person's memory. Fixing that turned out to be more straightforward than we feared, once we treated it as an engineering project instead of a personnel problem."*
-> - **CFO, Moorland Logistiksoftware GmbH, Germany**
 
 ## Undocumented Tribal Knowledge vs. Manifera's Codified, Validated Architecture
 

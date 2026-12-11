@@ -41,16 +41,15 @@ For a Roermond retailer specifically, GDPR-compliant EU cloud region hosting isn
 
 This reflects European project governance paired with Southeast Asian engineering talent - a Roermond retailer gets Dutch-level accountability for a peak weekend that cannot fail, backed by a Vietnam-based team executing the migration fast enough to be ready before the next one arrives. Learn about our approach on our [cloud migration services page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/) and our broader [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Stockholm Fashion Retailer That Rebuilt Before Its Next Sale Event
 
-A Stockholm-based online fashion retailer had suffered two consecutive seasonal sale outages on self-hosted infrastructure, the second one severe enough that a key logistics partner integration failed silently for six hours, causing a backlog of unfulfilled orders that took a week to clear. The CTO brought Manifera in with eleven weeks until the next major sale event.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Stockholm-based had suffered two consecutive seasonal sale outages on self-hosted infrastructure, the second one severe enough that a key logistics partner integration failed silently for six hours, causing a backlog of unfulfilled orders that took a week to clear. The CTO brought Manifera in with eleven weeks until the next major sale event.
 
 We ran a dependency audit, separated the stateless web tier from the stateful checkout and inventory services, migrated the database to a managed service with automated read-replica scaling, and containerized the application behind an autoscaling group on Azure West Europe with a CDN layer for static assets. The next sale event - with 2.8x the traffic of the previous failed one - ran without a single manual intervention.
-
-> *"We used to staff a war room for every sale event, watching dashboards and praying. This time nobody had to be in the room."*
-> - **CTO, online fashion retailer, Stockholm, Sweden**
 
 ## Self-Hosted Server Farm vs. Manifera Cloud Pod
 

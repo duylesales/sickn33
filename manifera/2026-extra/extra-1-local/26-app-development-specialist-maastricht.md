@@ -41,16 +41,15 @@ Offline-first design matters more in a border city like Maastricht than most CMO
 
 Manifera is Amsterdam-headquartered with a Ho Chi Minh City engineering hub - European campaign discipline paired with a mobile-specialist bench that treats App Store review-readiness as a starting constraint, not an afterthought. Explore how we scope consumer app builds on our [mobile app development page](https://www.manifera.com/services/mobile-app-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Cologne Retail Chain That Missed Black Friday Over a Rejected Build
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A Cologne-based fashion retail chain with stores across the German-Belgian-Dutch border region had its Black Friday loyalty app rejected twice by Apple in the two weeks before launch - once for a data collection disclosure gap, once for a broken account deletion flow the review team specifically tests for. Their original agency, a digital marketing shop with no dedicated mobile developers, had no clear path to a fix under deadline pressure.
 
 Manifera was brought in nine days before Black Friday. We rebuilt the consent and account deletion flows to spec, corrected the App Store privacy labels, and resubmitted with a full pre-check against Apple's most commonly cited rejection reasons. The app cleared review on the next submission, three days before the campaign's paid media went live.
-
-> *"Nine days felt impossible until Manifera showed us exactly which three things were going to get us rejected again. We launched on time for the first time in three years of trying."*
-> - **CMO, retail fashion chain, Cologne, Germany**
 
 ## Generalist Web Agency vs. Manifera Mobile Specialist Pod
 

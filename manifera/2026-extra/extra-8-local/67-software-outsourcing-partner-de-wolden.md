@@ -63,16 +63,15 @@ Finally, a genuine partner - as opposed to a resourcing vendor - should be willi
 
 This is the bridge between European business standards and APAC development velocity, applied specifically to partner structure rather than left implicit. Full scope is on the [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Antwerp Port-Logistics Platform That Outgrew Its Freelance Network
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A maritime logistics coordination platform serving operators around the Port of Antwerp, Belgium, had been built over three years by a rotating cast of freelancers sourced through a marketplace, each contributing services with little shared architecture standard. By year three, the platform had six different authentication patterns across its microservices and no single person who could explain how the vessel-scheduling module talked to the customs-documentation module.
 
 Manifera's Amsterdam architecture team spent the first sprint mapping the existing service boundaries and establishing a single authentication and API-versioning standard going forward, then assigned a dedicated Autonomous Pod to own the platform's evolution under that standard. Eighteen months of freelancer-driven drift stopped accumulating within the first quarter.
-
-> *"We didn't need more developers. We needed one team that would actually own the architecture instead of just completing tickets."*
-> - **Director of Technology, Maritime Logistics Platform, Belgium**
 
 ## The Economics
 

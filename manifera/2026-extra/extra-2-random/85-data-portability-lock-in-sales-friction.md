@@ -43,16 +43,15 @@ The fourth mandate is transparent, proactive communication about data ownership 
 
 This is Dutch Management × Vietnamese Mastery: European commercial judgment applied to a procurement objection most engineering teams never realize is costing deals, paired with execution capacity that builds genuine, enterprise-grade data portability. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper data portability removes a silent, unexplained blocker from your enterprise sales pipeline.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels HR-Tech Platform's Silent Procurement Loss
 
-Ressources Digitales SA, a Brussels-based HR-technology platform, lost a six-figure annual contract to a competitor after the prospect's procurement team flagged the absence of a complete, standard-format data export as a risk during vendor evaluation - feedback the sales team only learned about weeks later, informally, through a contact at the prospect company, since the formal rejection cited only "did not proceed with vendor."
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Brussels-based HR-technology platform lost a six-figure annual contract to a competitor after the prospect's procurement team flagged the absence of a complete, standard-format data export as a risk during vendor evaluation - feedback the sales team only learned about weeks later, informally, through a contact at the prospect company, since the formal rejection cited only "did not proceed with vendor."
 
 Manifera built a comprehensive, API-accessible data export covering the full customer dataset in a documented, standard format, and worked with the sales and legal teams to build data portability into the standard procurement response package for future enterprise deals. The next comparable enterprise deal, facing the same procurement scrutiny, closed successfully, with the buyer's IT team specifically citing the clear export documentation as having resolved their primary vendor-lock-in concern during evaluation.
-
-> *"We lost a deal to a question we didn't even know was being asked, and only found out the real reason by accident. Once we could actually answer it clearly, the next comparable deal with the same kind of buyer just closed."*
-> - **CFO, Ressources Digitales SA, Belgium**
 
 ## Incomplete Export Capability vs. Manifera's Enterprise-Grade Data Portability
 

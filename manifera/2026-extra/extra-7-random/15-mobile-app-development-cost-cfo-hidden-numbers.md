@@ -45,16 +45,15 @@ The fourth cost driver, and the one most consistently missing from initial budge
 
 This is Dutch Management × Vietnamese Mastery: European cost transparency in what actually drives the number, paired with execution capacity that delivers real value at a lower absolute cost. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and how a realistic cost model prevents the budget surprise a generic range guarantees.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Athens Marketplace's Backend Blind Spot
 
-Ελληνική Ψηφιακή Αγορά Α.Ε., an Athens-based marketplace startup, had budgeted mobile app development cost based on a generic online estimate focused entirely on the visible mobile app, only to discover during vendor scoping that the real-time inventory synchronization and multi-vendor backend logic the app depended on cost nearly as much as the mobile app itself - a category the original budget hadn't accounted for at all.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Athens-based marketplace startup had budgeted mobile app development cost based on a generic online estimate focused entirely on the visible mobile app, only to discover during vendor scoping that the real-time inventory synchronization and multi-vendor backend logic the app depended on cost nearly as much as the mobile app itself - a category the original budget hadn't accounted for at all.
 
 Manifera built a full cost model covering both the mobile app and its backend dependencies explicitly before the engagement began, giving the founder a realistic total budget upfront rather than a partial number that would have required an uncomfortable mid-project renegotiation.
-
-> *"We budgeted for 'the app' and it turned out the app was maybe half the actual cost. The backend it depended on was the other half, and nobody's generic cost estimate online had mentioned that at all."*
-> - **Founder, Ελληνική Ψηφιακή Αγορά Α.Ε., Greece**
 
 ## Generic Cost Range vs. Manifera's Realistic Cost Model
 

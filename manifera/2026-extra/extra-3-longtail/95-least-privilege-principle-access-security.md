@@ -56,16 +56,15 @@ This generality is exactly why the principle keeps getting rediscovered and re-c
 
 This is Dutch Management × Vietnamese Mastery applied to access control architecture itself: governance that treats least privilege as a standing discipline connected directly to compliance requirements, paired with execution that implements genuinely scoped, auditable access as standard practice. Explore Manifera's approach to secure [custom software development](https://www.manifera.com/services/custom-software-development/) for regulated industries.
 
-## Case Study: A Patras Insurer's Access Audit Discovery
+## Illustrative Scenario: A Patras Insurer's Access Audit Discovery
 
-Achaïki Asfaleies, a Patras-based insurer, commissioned a routine security audit ahead of a scheduled GDPR compliance review and found forty-three active accounts and service integrations with access to customer personal data considerably broader than their current function actually required, including credentials belonging to two former contractors whose engagements had ended over a year earlier, and an analytics integration retaining full database read access from an initial setup task completed eighteen months prior.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Patras-based insurer commissioned a routine security audit ahead of a scheduled GDPR compliance review and found forty-three active accounts and service integrations with access to customer personal data considerably broader than their current function actually required, including credentials belonging to two former contractors whose engagements had ended over a year earlier, and an analytics integration retaining full database read access from an initial setup task completed eighteen months prior.
 
 Manifera's Amsterdam team, engaged for the subsequent remediation, implemented a least-privilege access architecture with scoped permissions tied to specific current roles, along with an automated review process triggered by contract end dates and role changes, closing the specific gap that had allowed access to accumulate silently over several years without anyone deliberately deciding it should.
 
-> *"Nobody had granted any of this maliciously. Every single one of the forty-three was a reasonable decision at the time it was made. The problem was that revoking access was never anyone's job the way granting it had been."*
-> - **CISO, Achaïki Asfaleies**
-
-Achaïki Asfaleies now runs a formal quarterly access review as standard practice and has automated revocation tied to contract and role-change events, directly addressing the structural asymmetry between easy granting and neglected revoking that had allowed the original gap to accumulate over several years without anyone noticing.
+The company now runs a formal quarterly access review as standard practice and has automated revocation tied to contract and role-change events, directly addressing the structural asymmetry between easy granting and neglected revoking that had allowed the original gap to accumulate over several years without anyone noticing.
 
 ## Access Granting vs. Access Revocation Discipline
 

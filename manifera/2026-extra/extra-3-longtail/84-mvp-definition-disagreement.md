@@ -56,16 +56,15 @@ This is different from, and harder to catch than, a disagreement over an explici
 
 This is Dutch Management × Vietnamese Mastery applied to scoping language itself: governance that replaces an ambiguous term with specific, written agreement, paired with execution that builds precisely to that agreed scope. Explore Manifera's [MVP and custom software development](https://www.manifera.com/services/custom-software-development/) scoping approach.
 
-## Case Study: A Skopje Founder's Scope Mismatch, Caught Early
+## Illustrative Scenario: A Skopje Founder's Scope Mismatch, Caught Early
 
-A founder at Skopje-based startup Vardar Ventures had briefed a previous freelancer to "build an MVP," envisioning a lean hypothesis-testing tool for a handful of early users, while the freelancer, working from a different implicit definition, delivered a considerably more polished, feature-complete first version well past the original timeline and budget - technically an MVP by one legitimate definition, but not the one the founder had actually meant.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A founder at a Skopje-based startup had briefed a previous freelancer to "build an MVP," envisioning a lean hypothesis-testing tool for a handful of early users, while the freelancer, working from a different implicit definition, delivered a considerably more polished, feature-complete first version well past the original timeline and budget - technically an MVP by one legitimate definition, but not the one the founder had actually meant.
 
 For a subsequent project, Manifera's Amsterdam team asked directly, during the first scoping conversation, which specific definition the founder had in mind, then translated the answer into a written feature list and an explicit statement of the hypothesis the build existed to test. The resulting scope matched what the founder had actually pictured, avoiding the mismatch that had derailed the previous engagement.
 
-> *"I'd said the word 'MVP' to two different people and gotten two completely different products. The word had never actually been specific enough to do the job I thought it was doing."*
-> - **Founder, Vardar Ventures**
-
-Vardar Ventures' founder now avoids the term "MVP" entirely in scoping conversations, replacing it with a specific written feature list and an explicit statement of what the build is meant to test or accomplish.
+The company' founder now avoids the term "MVP" entirely in scoping conversations, replacing it with a specific written feature list and an explicit statement of what the build is meant to test or accomplish.
 
 ## Four Common "MVP" Definitions in Practice
 

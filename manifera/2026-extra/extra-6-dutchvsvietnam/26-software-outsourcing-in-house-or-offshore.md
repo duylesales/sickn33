@@ -47,16 +47,15 @@ The mistake most first-time buyers make is treating this as a single company-wid
 
 This is Dutch Management × Vietnamese Mastery - the sustained-capacity option in a three-way sourcing decision, without the governance risk that makes offshore intimidating to a first-time buyer. Explore how engagements are structured on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Retail-Tech Company's Blended Model
 
-Maasstad Retail Group, a Rotterdam-based retail-tech company, initially planned to solve its entire 2026 roadmap through local outsourcing, until the CTO ran the numbers on a 12-month engagement and found the local day rate would consume nearly 70% of the year's engineering budget for a fraction of the planned scope. The company restructured to a blended model: one in-house principal engineer owning core architecture, and an Amsterdam-governed Vietnam pod handling the bulk of feature build.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Rotterdam-based retail-tech company initially planned to solve its entire 2026 roadmap through local outsourcing, until the CTO ran the numbers on a 12-month engagement and found the local day rate would consume nearly 70% of the year's engineering budget for a fraction of the planned scope. The company restructured to a blended model: one in-house principal engineer owning core architecture, and an Amsterdam-governed Vietnam pod handling the bulk of feature build.
 
 The pod, assembled within ten days of signing, delivered the full year-one roadmap at roughly 45% of what the original all-local-outsourcing plan would have cost, freeing budget the company redirected into a second product line that hadn't originally had funding.
-
-> *"We almost outsourced our entire budget to one local vendor before running the actual comparison. The blended model gave us twice the roadmap for the same spend."*
-> - **CTO, Maasstad Retail Group**
 
 ## Local Outsourcing vs. Manifera Offshore Pod
 

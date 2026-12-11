@@ -43,16 +43,15 @@ The fourth mandate is an ongoing procurement governance process going forward, n
 
 This is Dutch Management × Vietnamese Mastery: European financial discipline applied to a budget category that accumulates invisibly, paired with execution capacity that handles the technical consolidation work migration and deprovisioning actually require. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a proper SaaS audit typically pays for itself many times over in its first year.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Logistics Company's Sprawl Discovery
 
-Vlaamse Logistiek Diensten NV, a Ghent-based logistics-technology company, ran its first comprehensive SaaS audit after a routine finance review noticed software subscription costs had grown substantially faster than headcount over three years. The audit identified forty-seven active subscriptions, including three overlapping project management tools across different departments and eleven subscriptions with no login activity in over six months, some dating back to employees who had left the company over a year earlier.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Ghent-based logistics-technology company ran its first comprehensive SaaS audit after a routine finance review noticed software subscription costs had grown substantially faster than headcount over three years. The audit identified forty-seven active subscriptions, including three overlapping project management tools across different departments and eleven subscriptions with no login activity in over six months, some dating back to employees who had left the company over a year earlier.
 
 Manifera consolidated the three project management tools into one company-wide platform, migrated the relevant data, and deprovisioned all confirmed-unused subscriptions, while establishing a lightweight procurement approval process requiring finance visibility before any new SaaS subscription is activated going forward. Annual software spend dropped by 31%, and the CFO reported the ongoing governance process had already caught and prevented two redundant tool purchases in the following two quarters.
-
-> *"We had no idea we were paying for eleven tools nobody could explain until we actually looked, all at once, comprehensively. The bigger win wasn't even the cleanup - it's that sprawl stopped quietly rebuilding itself afterward."*
-> - **CFO, Vlaamse Logistiek Diensten NV, Belgium**
 
 ## Unmanaged SaaS Sprawl vs. Manifera's Governed Subscription Portfolio
 

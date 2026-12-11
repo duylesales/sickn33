@@ -44,7 +44,7 @@ A common early-stage sequencing mistake treats content creation and progress-mea
 
 ## Why This Lesson Is Easy to Miss Precisely Because the App "Works" Without It
 
-A specific reason this gap tends to go unnoticed until a founder is already deep into a product's life, as happened at Ria Learning, is that a completion-tracking-only learning app genuinely functions as a usable product in every visible way - lessons load, progress bars fill up, users can move through content in a logical sequence. Nothing about the visible product experience signals that anything important is missing, which is exactly why the gap tends to surface only once a founder tries to build the next, more sophisticated feature and discovers the foundation underneath doesn't support it. This is a subtler, slower-burning version of a pattern that shows up across many categories of software: a system that works for its current, limited feature set can quietly be missing the data foundation a more ambitious future feature set will need, with no visible symptom until that future feature is actually attempted.
+A specific reason this gap tends to go unnoticed until a founder is already deep into a product's life, as happened at the company, is that a completion-tracking-only learning app genuinely functions as a usable product in every visible way - lessons load, progress bars fill up, users can move through content in a logical sequence. Nothing about the visible product experience signals that anything important is missing, which is exactly why the gap tends to surface only once a founder tries to build the next, more sophisticated feature and discovers the foundation underneath doesn't support it. This is a subtler, slower-burning version of a pattern that shows up across many categories of software: a system that works for its current, limited feature set can quietly be missing the data foundation a more ambitious future feature set will need, with no visible symptom until that future feature is actually attempted.
 
 This is precisely why a founder scoping a first learning app MVP benefits from asking a specific, deliberately forward-looking question before development begins, even if the MVP itself will deliberately launch with a minimal feature set: not "what do we need to launch," but "what data would we regret not having captured, six months from now, once we understand our users well enough to know what the actually valuable next feature is." For a learning app specifically, retention and mastery data is very likely to be near the top of that list, given how central genuine learning outcomes - not just content consumption - eventually become to any serious educational product's actual value proposition to both learners and any institution that might eventually pay for it.
 
@@ -57,16 +57,15 @@ A useful practical habit: even an intentionally minimal MVP can capture richer u
 
 This is Dutch Management × Vietnamese Mastery applied to edtech MVP development itself: governance that scopes learning data architecture around genuine learning science rather than simple content delivery, paired with execution capable of building interoperable, future-ready learning data structures. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for edtech founders.
 
-## Case Study: A Aveiro Founder's Rebuilt Learning Data Model
+## Illustrative Scenario: A Aveiro Founder's Rebuilt Learning Data Model
 
-A non-technical founder at Aveiro-based startup Ria Learning had built an initial language-learning app MVP with a previous freelance developer that tracked only lesson completion, without any deeper progress or retention data. Six months in, with real user engagement data showing many learners completing lessons but reporting low confidence retaining material weeks later, the founder wanted to add a spaced repetition review feature - and discovered the existing data model had never captured the specific information (when a concept was first encountered, how confidently) that a genuine spaced repetition system needs to function.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Aveiro-based startup had built an initial language-learning app MVP with a previous freelance developer that tracked only lesson completion, without any deeper progress or retention data. Six months in, with real user engagement data showing many learners completing lessons but reporting low confidence retaining material weeks later, the founder wanted to add a spaced repetition review feature - and discovered the existing data model had never captured the specific information (when a concept was first encountered, how confidently) that a genuine spaced repetition system needs to function.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the learning data model around concept-level mastery tracking and Ebbinghaus-informed spaced repetition scheduling, structured with xAPI-style activity statements for future interoperability. Because existing users' historical data couldn't be retroactively reconstructed to the needed granularity, the team implemented the new tracking going forward and used available proxy signals to make a reasonable initial estimate of existing users' likely retention state.
 
-> *"We'd built a really nice-looking lesson completion tracker and thought that was the product. It turned out the actual product - understanding what people actually still remembered - needed data we'd never been capturing at all."*
-> - **Founder, Ria Learning**
-
-Ria Learning's founder now treats learning data architecture as a first-phase design question for any new feature, asking explicitly what the feature needs to measure before any content or interface work begins.
+The company's founder now treats learning data architecture as a first-phase design question for any new feature, asking explicitly what the feature needs to measure before any content or interface work begins.
 
 ## Completion-Tracking vs. Mastery-Tracking Learning Apps
 

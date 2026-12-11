@@ -43,16 +43,15 @@ The fourth mandate is deployment-level performance tracking that makes it possib
 
 This is Dutch Management × Vietnamese Mastery: European commercial framing that makes performance a business priority, paired with execution capacity that builds the observability infrastructure to actually catch regressions before customers do. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how real user monitoring turns "the app feels slow" from a mystery into a solved problem within one deploy cycle.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bucharest Marketplace's Six-Week Performance Drift
 
-Piața Digitală Română S.A., a Bucharest-based online marketplace, saw a gradual rise in "the site feels slow" support tickets over six weeks, with no single dramatic incident to investigate - just a slowly building pattern support couldn't tie to any specific change, because the team had no real user monitoring and no deploy-correlated performance data to check against.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Bucharest-based online marketplace saw a gradual rise in "the site feels slow" support tickets over six weeks, with no single dramatic incident to investigate - just a slowly building pattern support couldn't tie to any specific change, because the team had no real user monitoring and no deploy-correlated performance data to check against.
 
 Manifera implemented RUM across the platform along with CI/CD-integrated performance budgets, and a retrospective bisection using deployment-correlated historical data (built as part of the new monitoring rollout) traced the original drift to a combination of three separate dependency updates that had each modestly increased bundle size. Within the following quarter, two new performance-budget-triggered CI failures caught regressions before they ever reached production, and the vague support-ticket pattern didn't recur.
-
-> *"Six weeks of 'it feels slow' complaints with no way to point at why. Once we actually had the data, the fix was straightforward - the hard part had only ever been not knowing where to look."*
-> - **VP of Engineering, Piața Digitală Română S.A., Romania**
 
 ## No Production Performance Visibility vs. Manifera's Real User Monitoring
 

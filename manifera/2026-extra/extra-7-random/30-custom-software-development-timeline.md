@@ -47,16 +47,15 @@ A custom software development timeline built and communicated this way - with an
 
 This is Dutch Management × Vietnamese Mastery: European honesty about timeline uncertainty, paired with execution capacity that delivers reliably against a realistic, most-likely estimate. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how honest timeline estimation prevents the cascading cost of a delay nobody planned for.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Reykjavik Fintech's Cascading Delay
 
-Fjártækni Reykjavík ehf, a Reykjavik-based fintech company, had committed a product launch date and two dependent marketing initiatives to a vendor's best-case custom software development timeline, without an explicit most-likely range - and absorbed a cascading four-month delay across all three commitments when the inevitable unknowns emerged during the build.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Reykjavik-based fintech company had committed a product launch date and two dependent marketing initiatives to a vendor's best-case custom software development timeline, without an explicit most-likely range - and absorbed a cascading four-month delay across all three commitments when the inevitable unknowns emerged during the build.
 
 Manifera's subsequent engagement provided an explicit best-case and most-likely range upfront, with the CFO building all downstream commitments against the more conservative most-likely number. The project delivered within two weeks of the most-likely estimate, and no downstream commitment needed to be revised.
-
-> *"The first vendor gave us one number and we built our whole launch plan around it. It was the best case dressed up as the plan. The second time, we got two numbers and built around the honest one, and for the first time, our launch date actually held."*
-> - **CFO, Fjártækni Reykjavík ehf, Iceland**
 
 ## Best-Case-as-Prediction Estimating vs. Manifera's Honest Range Estimating
 

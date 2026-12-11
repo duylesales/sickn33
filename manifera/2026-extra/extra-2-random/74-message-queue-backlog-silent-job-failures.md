@@ -43,16 +43,15 @@ The fourth mandate is designing critical job types for idempotent, safe replay f
 
 This is Dutch Management × Vietnamese Mastery: European judgment on what actually matters to monitor, paired with execution capacity that closes the observability gap before the next silent failure becomes a support ticket. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how proper queue observability catches failures before customers do.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Warsaw Insurtech's Six-Day Silent Failure
 
-Ubezpieczenia Cyfrowe S.A., a Warsaw-based insurtech platform, discovered that a policy-document generation job had been silently failing for six days after a downstream PDF-rendering service changed its response format without warning. Over 340 customers had requested policy documents that never generated, with the platform showing no error to the customer and no alert to the engineering team - the queue itself reported healthy throughout.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Warsaw-based insurtech platform discovered that a policy-document generation job had been silently failing for six days after a downstream PDF-rendering service changed its response format without warning. Over 340 customers had requested policy documents that never generated, with the platform showing no error to the customer and no alert to the engineering team - the queue itself reported healthy throughout.
 
 Manifera implemented dead-letter queue alerting, per-job-type failure-rate monitoring with a 2% threshold trigger, and backlog-depth tracking across all critical async job types, along with idempotent replay logic for document generation specifically. Two months later, an unrelated downstream API change triggered a similar failure pattern - the failure-rate alert fired within four minutes, affecting eleven customers before the on-call engineer resolved it and safely replayed the failed jobs.
-
-> *"Six days and 340 customers the first time. Four minutes and eleven customers the second time. The difference wasn't luck - it was that someone was finally actually watching."*
-> - **CTO, Ubezpieczenia Cyfrowe S.A., Poland**
 
 ## Unmonitored Queue vs. Manifera's Observable Job Infrastructure
 

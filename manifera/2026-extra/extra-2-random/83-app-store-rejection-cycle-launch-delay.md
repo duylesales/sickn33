@@ -43,16 +43,15 @@ The fourth mandate is submitting a build for review well before the actual targe
 
 This is Dutch Management × Vietnamese Mastery: European launch-planning discipline that treats App Store review timing as a known, planned-for variable rather than an unpredictable risk, paired with execution capacity that gets submissions right the first time. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how a structured pre-submission process protects a marketing launch date from a preventable rejection cycle.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Prague Fintech's Three-Time Rejection Cascade
 
-Finanční Aplikace a.s., a Prague-based consumer fintech, had a mobile app launch tied to a paid media campaign with a fixed public date, and the app was rejected three separate times over three weeks - first for a privacy-disclosure gap, then for an in-app purchase flow issue, then for a UI pattern flagged as potentially misleading - forcing the marketing team to quietly reschedule the campaign twice.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Prague-based consumer fintech had a mobile app launch tied to a paid media campaign with a fixed public date, and the app was rejected three separate times over three weeks - first for a privacy-disclosure gap, then for an in-app purchase flow issue, then for a UI pattern flagged as potentially misleading - forcing the marketing team to quietly reschedule the campaign twice.
 
 Manifera ran a comprehensive pre-submission compliance review against the full current App Store Review Guidelines before the next submission, resolving five additional latent issues that hadn't yet caused a rejection but likely would have in future submissions, and built a two-review-cycle buffer into all future launch timeline communications to marketing. The next major feature release passed App Store review on the first submission, and the CMO reported the launch date communicated externally held without a single rescheduling.
-
-> *"Three rejections in three weeks made it look like we couldn't ship. The real problem was nobody had ever actually read the guidelines end to end before hitting submit. Once someone did, submission stopped being a coin flip."*
-> - **CMO, Finanční Aplikace a.s., Czech Republic**
 
 ## Reactive Submission Cycle vs. Manifera's Structured Pre-Review Process
 

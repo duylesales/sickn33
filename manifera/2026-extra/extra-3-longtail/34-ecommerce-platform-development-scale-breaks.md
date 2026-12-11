@@ -47,7 +47,7 @@ Sociologist Charles Perrow's 1984 book "Normal Accidents," written after studyin
 
 An e-commerce platform under peak traffic is a close software analogue to Perrow's high-complexity, tight-coupling systems. Inventory checks, checkout processing, payment gateway calls, and shipping calculations are all interactively complex - each can affect the others in ways that aren't obvious from looking at any single component in isolation, especially under the specific concurrency patterns a real sales spike produces. And they're tightly coupled in exactly Perrow's sense: a slow payment gateway response doesn't stay contained to the payment step, it holds open database connections and cascades into checkout failures elsewhere in the same tightly-linked chain, with little to no slack absorbing the delay before it propagates.
 
-This reframes the four common failure points not as separate, unrelated bugs but as instances of the same underlying structural pattern Perrow's research identified: a system with enough interactive complexity and tight enough coupling will find its own way to fail under stress, regardless of how carefully any single component was engineered. Perrow's own prescription - reduce coupling where possible (circuit breakers, timeouts, graceful degradation) and reduce unnecessary complexity where possible (read replicas separating concerns, atomic operations replacing implicit assumptions) - maps almost exactly onto the architectural fixes Solerose's platform needed, because the underlying diagnosis is the same one Perrow's framework was built to make.
+This reframes the four common failure points not as separate, unrelated bugs but as instances of the same underlying structural pattern Perrow's research identified: a system with enough interactive complexity and tight enough coupling will find its own way to fail under stress, regardless of how carefully any single component was engineered. Perrow's own prescription - reduce coupling where possible (circuit breakers, timeouts, graceful degradation) and reduce unnecessary complexity where possible (read replicas separating concerns, atomic operations replacing implicit assumptions) - maps almost exactly onto the architectural fixes the company's platform needed, because the underlying diagnosis is the same one Perrow's framework was built to make.
 
 ## Manifera's Approach: Architecture Tested Against Real Peak Patterns, Not Just Averages
 
@@ -56,16 +56,15 @@ This reframes the four common failure points not as separate, unrelated bugs but
 
 This is Dutch Management × Vietnamese Mastery applied to e-commerce scale itself: architectural foresight for the specific failure patterns e-commerce platforms face, paired with execution-level load testing that models real peak conditions. Explore [webshop and e-commerce development](https://www.manifera.com/services/webshop-development/) at Manifera.
 
-## Case Study: A Nice Fashion Retailer's Pre-Peak Audit
+## Illustrative Scenario: A Nice Fashion Retailer's Pre-Peak Audit
 
-Solerose, a Nice-based fashion retailer, had a near-catastrophic Black Friday the previous year - overselling three genuinely popular items and a checkout flow that timed out for roughly 12% of attempted purchases during the traffic peak, based on the platform's own detailed error logs afterward.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Nice-based fashion retailer had a near-catastrophic Black Friday the previous year - overselling three genuinely popular items and a checkout flow that timed out for roughly 12% of attempted purchases during the traffic peak, based on the platform's own detailed error logs afterward.
 
 Manifera's Amsterdam team ran an architecture audit specifically targeting the four common failure points ahead of the next peak season, and the Vietnam pod implemented atomic inventory operations, read replicas for the product catalog, and circuit breakers for the payment integration. Load testing modeled against the previous year's actual peak concurrency data. The following Black Friday ran with zero overselling incidents whatsoever and a checkout completion rate comfortably above 99%.
 
-> *"We'd load-tested before, but against average traffic, not against what a real sales spike actually looks like. That gap was exactly where we'd failed the year before."*
-> - **CTO, Solerose**
-
-Solerose's engineering team now runs a Perrow-style review before every major peak event, explicitly mapping which components are tightly coupled to which others and asking, for each coupling, whether a circuit breaker or timeout could convert it into a looser, more failure-tolerant connection instead.
+The company's engineering team now runs a Perrow-style review before every major peak event, explicitly mapping which components are tightly coupled to which others and asking, for each coupling, whether a circuit breaker or timeout could convert it into a looser, more failure-tolerant connection instead.
 
 ## Reducing Coupling Without Reducing Functionality
 

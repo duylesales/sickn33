@@ -43,16 +43,15 @@ The fourth mandate is staffing the rebuild as a dedicated workstream with its ow
 
 This is Dutch Management × Vietnamese Mastery: European architectural judgment that distinguishes "working prototype" from "production-grade system" and plans the transition between them, paired with execution capacity that can run the rebuild in parallel with ongoing feature delivery. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how second-build engagements are structured to protect revenue while replacing the foundation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Berlin PropTech's Ticking Clock
 
-Quartier Digital, a Berlin-based property-management platform, had grown from a two-person prototype to €2.8M ARR on a codebase originally built as a four-week proof of concept. The system was a Rails monolith with no test suite, a single PostgreSQL database handling both transactional and analytical queries, and deployment through a manual process known only to the original engineer - who had since been promoted to VP of Engineering and no longer had time to maintain the system he'd built. Feature velocity had slowed to a crawl because every change risked breaking something in the untested codebase, and two enterprise prospects had declined to proceed after their technical review flagged the lack of automated testing, access controls, and disaster-recovery procedures.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Berlin-based property-management platform had grown from a two-person prototype to €2.8M ARR on a codebase originally built as a four-week proof of concept. The system was a Rails monolith with no test suite, a single PostgreSQL database handling both transactional and analytical queries, and deployment through a manual process known only to the original engineer - who had since been promoted to VP of Engineering and no longer had time to maintain the system he'd built. Feature velocity had slowed to a crawl because every change risked breaking something in the untested codebase, and two enterprise prospects had declined to proceed after their technical review flagged the lack of automated testing, access controls, and disaster-recovery procedures.
 
 Manifera was brought in to plan and execute the second build. The team designed a new architecture based on what the MVP had revealed about the actual domain: a modular monolith (not microservices - the domain complexity didn't warrant it) with a proper test suite, a separated analytics database, automated deployment pipelines, and the access controls and audit logging enterprise customers required. The migration was executed over twenty weeks using a strangler-fig approach, replacing modules one at a time while the platform continued serving customers. Feature velocity doubled in the quarter following the rebuild, and both enterprise prospects re-entered the pipeline after a follow-up technical review.
-
-> *"We built the MVP to see if anyone would pay. They paid. And then we spent two years adding floors to a building with no foundation. The second build should have happened eighteen months earlier."*
-> - **CEO, Quartier Digital**
 
 ## MVP Architecture vs. Production-Grade System
 

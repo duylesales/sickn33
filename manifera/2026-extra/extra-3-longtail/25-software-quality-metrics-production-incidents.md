@@ -42,7 +42,7 @@ These metrics measure real outcomes - did the change actually work, how fast did
 
 Management researchers have a name for the specific error of over-relying on the easiest-to-measure number available: the McNamara fallacy, named after U.S. Secretary of Defense Robert McNamara, whose Vietnam-era reliance on quantifiable metrics like enemy body counts - chosen because they were measurable, not because they were the metrics that actually predicted the war's outcome - became a widely cited management cautionary tale. The fallacy, as later articulated by social scientist Daniel Yankelovich, unfolds in a specific, recognizable sequence: first, measure whatever can be easily measured; then treat that measurement as if it's the whole picture; then, over time, start disregarding whatever can't be easily quantified as if it doesn't matter, simply because it doesn't fit neatly into the metric already being tracked.
 
-Test coverage percentage is a close engineering analogue to McNamara's body counts: it's genuinely easy to measure, automatically calculated by tooling with no human judgment required, and it produces a single clean number that looks authoritative on a dashboard. None of that makes it the metric that actually predicts what a team cares about - production reliability - the same way a body count, however precisely tallied, never actually measured progress toward the war's stated objectives. A team that optimizes for coverage percentage because it's measurable, the way McNamara's fallacy predicts, ends up in exactly the position Kwarcyt found itself in below: a reassuring number on a dashboard and a production incident every two weeks, with no one having noticed the gap because the easy metric was quietly standing in for the hard, more meaningful question.
+Test coverage percentage is a close engineering analogue to McNamara's body counts: it's genuinely easy to measure, automatically calculated by tooling with no human judgment required, and it produces a single clean number that looks authoritative on a dashboard. None of that makes it the metric that actually predicts what a team cares about - production reliability - the same way a body count, however precisely tallied, never actually measured progress toward the war's stated objectives. A team that optimizes for coverage percentage because it's measurable, the way McNamara's fallacy predicts, ends up in exactly the position the company found itself in below: a reassuring number on a dashboard and a production incident every two weeks, with no one having noticed the gap because the easy metric was quietly standing in for the hard, more meaningful question.
 
 Avoiding the McNamara fallacy doesn't mean abandoning measurement - it means resisting the temptation to let ease of measurement determine what gets measured, and instead doing the harder work of finding proxies, like change failure rate and MTTR, that track closer to the outcome that actually matters, even when they require more deliberate tracking infrastructure than a coverage tool that ships built into most testing frameworks by default.
 
@@ -53,16 +53,15 @@ Avoiding the McNamara fallacy doesn't mean abandoning measurement - it means res
 
 This is Dutch Management × Vietnamese Mastery applied to quality measurement itself: metrics strategy that reflects what genuinely predicts incidents, paired with execution discipline that improves the metrics that matter rather than optimizing the ones that don't. Dashboards built for client visibility surface change failure rate and MTTR trends alongside coverage, specifically so a non-technical stakeholder reviewing engineering health sees the same outcome-based picture the engineering team is actually managing against, rather than a single number that can look reassuring while masking real risk. Learn about Manifera's [QA and testing](https://www.manifera.com/about-us/manifera-technologies/) practices.
 
-## Case Study: A Wrocław SaaS Company's Metric Correction
+## Illustrative Scenario: A Wrocław SaaS Company's Metric Correction
 
-Kwarcyt, a Wrocław-based SaaS company, had prided itself on 88% test coverage while still experiencing a production incident roughly every two weeks - a disconnect that puzzled the engineering team until an audit found the coverage was concentrated in simple, low-risk utility functions while the complex, frequently changed business logic modules had minimal meaningful test assertions.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Wrocław-based SaaS company had prided itself on 88% test coverage while still experiencing a production incident roughly every two weeks - a disconnect that puzzled the engineering team until an audit found the coverage was concentrated in simple, low-risk utility functions while the complex, frequently changed business logic modules had minimal meaningful test assertions.
 
 Manifera's Amsterdam team introduced change failure rate and code churn tracking alongside coverage, redirecting testing effort toward the specific modules the new metrics flagged as high-risk. Within four months, change failure rate dropped by 60%, even as overall coverage percentage stayed roughly flat.
 
-> *"Our coverage number had made us feel safe. It took a different set of metrics to show us we'd been testing the wrong things the whole time."*
-> - **Engineering Manager, Kwarcyt**
-
-Kwarcyt's engineering manager now opens every quarterly review by explicitly naming the McNamara fallacy by name to new team members, treating it as a standing reminder that whatever metric is easiest to pull from a dashboard is not automatically the metric that matters most.
+The company's engineering manager now opens every quarterly review by explicitly naming the McNamara fallacy by name to new team members, treating it as a standing reminder that whatever metric is easiest to pull from a dashboard is not automatically the metric that matters most.
 
 ## Asking What's Being Missed, Not Just What's Being Measured
 

@@ -45,16 +45,15 @@ For a Hoogezand manufacturing-software provider whose clients depend on producti
 
 This is European business standards meeting APAC development velocity: Amsterdam sets the architecture, Ho Chi Minh City builds and maintains it at speed. See how this fits into our broader approach on the [cloud migration services page](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Healthtech Platform Where Staging Finally Told the Truth
 
-Lindqvist Health, a clinical-workflow software provider based in Malmö, Sweden, had a staging environment that had drifted so far from production that engineers privately called it "the museum" - it ran a database version three major releases behind and lacked two of production's caching layers entirely. A compliance-critical patient-record update passed staging cleanly and then failed silently in production for eleven days before a client noticed inconsistent records.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A clinical-workflow software provider based in Malmö, Sweden had a staging environment that had drifted so far from production that engineers privately called it "the museum" - it ran a database version three major releases behind and lacked two of production's caching layers entirely. A compliance-critical patient-record update passed staging cleanly and then failed silently in production for eleven days before a client noticed inconsistent records.
 
 Manifera's Autonomous Pod spent seven weeks migrating Lindqvist's infrastructure into Terraform, containerizing the application with Docker, and rebuilding staging from the same declarative definition as production. A weekly automated drift check was added to catch any future divergence within days rather than months. Since the migration, every staging-passed release has behaved identically in production.
-
-> *"We used to joke that staging was a museum piece. Now it's not a joke that a compliance issue sat undetected for eleven days - and it won't happen again."*
-> - **VP of Engineering, Lindqvist Health, Malmö**
 
 ## Environment Drift vs. Manifera Parity
 

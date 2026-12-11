@@ -49,7 +49,7 @@ These assumptions aren't unreasonable - general forecasting intuition, reasonabl
 
 ## Why This Gap Between Accuracy and Value Is Especially Easy to Miss in a Sales Process
 
-A specific, practical reason the myth around pure accuracy optimization persists longer than it should: a demand forecasting product's accuracy metrics are genuinely easy to present compellingly in a sales conversation - a clean, quantified statistic comparing forecast accuracy against a customer's existing approach - while the harder, more important question of genuine downstream planning integration is considerably less crisp and quantifiable to demonstrate in an initial sales pitch, even though it's the dimension that actually determines whether a prospective customer realizes real value after purchase. This asymmetry in how easy each dimension is to showcase persuasively creates a natural pull toward over-indexing product development effort on the more demoable accuracy dimension, precisely the dynamic Logistiki Provlepsi Chania experienced before customer feedback surfaced the actual gap.
+A specific, practical reason the myth around pure accuracy optimization persists longer than it should: a demand forecasting product's accuracy metrics are genuinely easy to present compellingly in a sales conversation - a clean, quantified statistic comparing forecast accuracy against a customer's existing approach - while the harder, more important question of genuine downstream planning integration is considerably less crisp and quantifiable to demonstrate in an initial sales pitch, even though it's the dimension that actually determines whether a prospective customer realizes real value after purchase. This asymmetry in how easy each dimension is to showcase persuasively creates a natural pull toward over-indexing product development effort on the more demoable accuracy dimension, precisely the dynamic the company experienced before customer feedback surfaced the actual gap.
 
 This is a specific, practical reason a founder building in this category should deliberately guard against over-investing in the more easily demoable accuracy dimension relative to the harder, less flashy integration and communication work that this article argues actually determines customer value - a founder who catches this imbalance proactively, before it shows up as a retention or expansion revenue problem following initial sales success, is in a considerably better position than one who discovers the gap only after a wave of technically satisfied but practically unengaged early customers.
 
@@ -60,16 +60,15 @@ This is a specific, practical reason a founder building in this category should 
 
 This is Dutch Management × Vietnamese Mastery applied to logistics demand forecasting product development itself: governance that scopes forecasting around genuine supply chain complexity rather than a generic time-series framing, paired with execution capable of building regime-aware, genuinely actionable forecasting systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for logistics and supply chain technology products.
 
-## Case Study: A Chania Startup's Recalibrated Forecasting Approach
+## Illustrative Scenario: A Chania Startup's Recalibrated Forecasting Approach
 
-Logistiki Provlepsi Chania, a Chania-based logistics technology startup, had built an initial demand forecasting product using a single uniform model applied across its customers' full, genuinely diverse product portfolios, optimized primarily for aggregate statistical accuracy without deliberate attention to downstream planning integration. Customer feedback consistently noted that despite generally strong accuracy metrics, customers weren't actually changing their planning decisions based on the forecasts, since the forecasts arrived without clear uncertainty communication or integration into customers' actual ordering workflows.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Chania-based logistics technology startup had built an initial demand forecasting product using a single uniform model applied across its customers' full, genuinely diverse product portfolios, optimized primarily for aggregate statistical accuracy without deliberate attention to downstream planning integration. Customer feedback consistently noted that despite generally strong accuracy metrics, customers weren't actually changing their planning decisions based on the forecasts, since the forecasts arrived without clear uncertainty communication or integration into customers' actual ordering workflows.
 
 Manifera's Amsterdam team, engaged to rework the product, rebuilt forecasting around product-category-specific tuning, added explicit regime-shift detection to appropriately weight recent versus older historical data, and redesigned forecast delivery around genuine integration with customers' actual planning workflows, including clear uncertainty communication supporting more informed downstream decisions.
 
-> *"Our accuracy numbers looked genuinely strong and we were proud of them. It took direct customer feedback to show us that accurate forecasts sitting disconnected from how people actually made planning decisions weren't creating the real value we thought they were."*
-> - **Co-Founder, Logistiki Provlepsi Chania**
-
-Logistiki Provlepsi Chania's recalibrated product saw measurably increased customer engagement with forecast-driven planning decisions following the rebuild, and the company now evaluates product success against genuine downstream planning behavior change, not accuracy metrics in isolation.
+The company's recalibrated product saw measurably increased customer engagement with forecast-driven planning decisions following the rebuild, and the company now evaluates product success against genuine downstream planning behavior change, not accuracy metrics in isolation.
 
 ## Common Assumption vs. What Genuine Logistics Demand Forecasting Requires
 

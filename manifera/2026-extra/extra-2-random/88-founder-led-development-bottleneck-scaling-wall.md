@@ -43,16 +43,15 @@ The fourth mandate is a structural test of the fix's success: the founder delibe
 
 This is Dutch Management × Vietnamese Mastery: European organizational judgment applied to a scaling constraint most technical founders don't recognize until it's acute, paired with execution capacity that reduces both the codebase complexity and the founder's personal bottleneck simultaneously. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how properly addressing founder dependency raises a company's actual growth ceiling.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Gothenburg Fintech Founder's Vacation Stress Test
 
-Nordisk Betalningsteknik AB, a Gothenburg-based fintech, had a technical founder-CEO who was still personally reviewing every change to the company's core transaction-processing logic, despite having grown the engineering team to eight people over eighteen months. A planned two-week vacation became a genuine business risk the founder seriously considered canceling, because no one else on the team felt confident approving changes to that part of the system alone.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Gothenburg-based fintech had a technical founder-CEO who was still personally reviewing every change to the company's core transaction-processing logic, despite having grown the engineering team to eight people over eighteen months. A planned two-week vacation became a genuine business risk the founder seriously considered canceling, because no one else on the team felt confident approving changes to that part of the system alone.
 
 Manifera worked directly with the founder to document the transaction-processing system's undocumented decision logic, refactored its most tangled sections into clearer, better-tested modules, and paired two senior engineers through the codebase's critical paths over six weeks. The founder took the vacation as planned; the team shipped three changes to the transaction system during that period without any founder involvement, and reported no quality regressions.
-
-> *"I didn't realize how much of the roadmap was actually gated by my calendar until I forced a real test of what would happen without me for two weeks. It turned out the team was ready. I just hadn't actually let them be."*
-> - **CEO, Nordisk Betalningsteknik AB, Sweden**
 
 ## Founder-Bottlenecked Development vs. Manifera's Distributed Ownership Model
 

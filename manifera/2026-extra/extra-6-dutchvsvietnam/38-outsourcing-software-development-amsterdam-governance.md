@@ -47,16 +47,15 @@ Together, these four components don't just prevent budget overruns - they change
 
 This is Dutch Management × Vietnamese Mastery in practice - financial governance discipline applied with the same rigor a CFO expects from any Netherlands-based vendor relationship. See how engagements are structured financially on Manifera's [outsourcing software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin SaaS Company's Retroactive Budget Discovery
 
-Cluain Cloud Technologies Ltd, a Dublin-based martech SaaS provider, discovered during a quarterly finance review that its offshore development spend had drifted 28% above the original contracted budget over five months, with no single invoice flagging the overage clearly enough to catch it in real time - the drift had accumulated through a series of individually small, unapproved scope additions.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Dublin-based martech SaaS provider discovered during a quarterly finance review that its offshore development spend had drifted 28% above the original contracted budget over five months, with no single invoice flagging the overage clearly enough to catch it in real time - the drift had accumulated through a series of individually small, unapproved scope additions.
 
 Manifera restructured the engagement around milestone-gated payments with acceptance criteria the CFO's own finance team could verify without technical input, a change-control threshold requiring explicit sign-off above €5,000 per addition, and euro-denominated invoicing under Dutch contract law. Within the first quarter under the new structure, budget variance stayed within 3% of the approved figure, and the CFO's team could trace every euro of spend to a specific, approved decision.
-
-> *"We weren't being overcharged - we just had no way to see spend drifting until it was already spent. The gating structure gave us the visibility we should have had from day one."*
-> - **CFO, Cluain Cloud Technologies Ltd, Dublin**
 
 ## Lump-Sum Offshore Invoicing vs. Manifera Financial Governance
 

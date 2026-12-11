@@ -4132,3 +4132,10 @@
   - Tuân thủ quy định: không sử dụng pollinations.ai, không chỉnh sửa file inventory, báo cáo người dùng.
 
 ... [truncated for diff preview]
+
+## 11/12/2026 - Manifera: Xoá 40 bài rỗng trong extra-5-support
+- Sau đợt đánh giá chất lượng, xác định 2 khuôn bài trong `2026-extra/extra-5-support/` không mang kiến thức cho người đọc: chỉ một ý chung ("cấu hình quy định theo vùng" / "AI chỉ là công cụ hỗ trợ") lặp lại cho mọi ngành, không nêu quy định, chuẩn, kỹ thuật hay số liệu cụ thể.
+- Đã xoá 40 bài + 40 bài social: compliance case study (02, 07, 12, ..., 97) và AI myths (03, 08, 13, ..., 98). Không có ảnh đi kèm, không bài nào link tới, chưa từng đăng WP.
+- `extra-content_inventory.md`: 40 dòng gạch ngang, ghi [ĐÃ XOÁ]; `seo_geo_plan_vendor_keywords.md`: extra-5 còn 60 bài.
+- Giữ lại: kiến trúc (x1/x6), cost analysis (x0/x5, mỏng nhưng có hạng mục riêng ngành), founder guide (x4/x9, đã viết lại).
+- Chưa commit.

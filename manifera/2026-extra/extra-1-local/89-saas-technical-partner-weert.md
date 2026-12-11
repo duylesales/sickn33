@@ -43,16 +43,15 @@ The third is ongoing maintenance cost - a dual-jurisdiction system requires moni
 
 This is Dutch Management × Vietnamese Mastery - a cross-border SaaS cost model priced against real divergence, not assumed similarity. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German-Dutch Manufacturer's Mid-Build Scope Surprise
 
-Grenzland Fertigungssysteme GmbH, a manufacturing-technology company based near Aachen, Germany, serving customers across the German-Dutch border, had budgeted its SaaS platform as a single-market build with light localization, only to discover midway through development that German and Dutch invoicing compliance requirements diverged enough to require genuinely separate logic, triggering a scope renegotiation that added both cost and delay mid-project.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A manufacturing-technology company based near Aachen, Germany, serving customers across the German-Dutch border had budgeted its SaaS platform as a single-market build with light localization, only to discover midway through development that German and Dutch invoicing compliance requirements diverged enough to require genuinely separate logic, triggering a scope renegotiation that added both cost and delay mid-project.
 
 Manifera rebuilt the remaining scope with correctly separated jurisdiction-specific logic paths, priced explicitly from the outset for the remaining work, avoiding any further scope surprises. The CFO reported the revised total cost, while higher than the original naive estimate, matched the initial revised projection closely with no further mid-build surprises.
-
-> *"We budgeted for a translation layer and needed two actually different systems wearing one interface. The second estimate was honest about that from the start, and honest cost, even when it's higher, beats a surprise renegotiation every time."*
-> - **CFO, Grenzland Fertigungssysteme GmbH, Germany**
 
 ## Single-Market Cost Estimate vs. Manifera's Dual-Jurisdiction Model
 

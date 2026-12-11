@@ -47,7 +47,7 @@ Headless commerce isn't universally the right investment - a small catalog with 
 
 A specific misconception worth correcting directly: MACH-aligned, composable architecture is often marketed as more cost-efficient than a bundled platform, and over a long enough time horizon with the right scale, it genuinely can be - but the transition cost and the ongoing coordination cost of integrating multiple independent services are both real, and a business evaluating headless commerce purely on a promise of lower cost is setting up an unrealistic comparison. The actual value proposition is flexibility and the ability to replace individual components without a full platform migration each time, not a guaranteed lower total cost of ownership from day one.
 
-This distinction matters because it changes what a realistic evaluation should actually measure. Rather than asking "will headless commerce cost less than our current platform," a more honest question is "will the flexibility to choose and replace individual best-in-class components - search, checkout, content - be worth the additional integration and coordination overhead for our specific situation." For Nord Textile Wholesale, the answer was yes for search specifically, where a dedicated service solved a real, costly customer complaint, but the founder explicitly didn't extend the same reasoning to checkout or content management, where the existing bundled platform's components remained genuinely adequate for the business's actual needs.
+This distinction matters because it changes what a realistic evaluation should actually measure. Rather than asking "will headless commerce cost less than our current platform," a more honest question is "will the flexibility to choose and replace individual best-in-class components - search, checkout, content - be worth the additional integration and coordination overhead for our specific situation." For the company, the answer was yes for search specifically, where a dedicated service solved a real, costly customer complaint, but the founder explicitly didn't extend the same reasoning to checkout or content management, where the existing bundled platform's components remained genuinely adequate for the business's actual needs.
 
 ## Manifera's Approach: Scoping Headless Commerce Against Real Business Triggers, Not Trend-Following
 
@@ -56,16 +56,15 @@ This distinction matters because it changes what a realistic evaluation should a
 
 This is Dutch Management × Vietnamese Mastery applied to ecommerce architecture decisions themselves: governance that scopes headless investment against real, named business needs, paired with execution that integrates precisely the composable components those needs actually require. Explore Manifera's [ecommerce and webshop development](https://www.manifera.com/services/webshop-development/) approach to headless and composable commerce.
 
-## Case Study: A Lille B2B Retailer's Scoped Migration
+## Illustrative Scenario: A Lille B2B Retailer's Scoped Migration
 
-Nord Textile Wholesale, a Lille-based B2B textile distributor, had received a headless commerce proposal from a previous vendor quoting a full-stack rebuild - new frontend, new backend commerce engine, new search, new CMS - as a single bundled project, with a price that made the founder assume headless commerce simply wasn't viable at the company's current scale.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Lille-based B2B textile distributor had received a headless commerce proposal from a previous vendor quoting a full-stack rebuild - new frontend, new backend commerce engine, new search, new CMS - as a single bundled project, with a price that made the founder assume headless commerce simply wasn't viable at the company's current scale.
 
 Manifera's Amsterdam team reviewed the company's actual pain points directly: search relevance for a large, highly specific technical product catalog was the dominant customer complaint, while the existing platform's checkout and content management were functioning adequately. The team scoped a narrower migration - decoupling only the search and product discovery layer into a dedicated headless search service integrated with the existing platform via API, rather than a full-stack rebuild - at a fraction of the original quoted cost.
 
-> *"The first quote treated headless as one big all-or-nothing purchase. Once someone actually asked what was broken versus what was fine, it turned out we needed maybe a fifth of what we'd been quoted."*
-> - **Founder, Nord Textile Wholesale**
-
-Nord Textile Wholesale's search-relevance complaints dropped substantially within the first quarter after the scoped migration, and the founder now evaluates any further headless investment against the same "what's actually broken" framework rather than a full-platform-replacement default.
+The company's search-relevance complaints dropped substantially within the first quarter after the scoped migration, and the founder now evaluates any further headless investment against the same "what's actually broken" framework rather than a full-platform-replacement default.
 
 ## Template Platform vs. Headless Commerce Cost Drivers
 

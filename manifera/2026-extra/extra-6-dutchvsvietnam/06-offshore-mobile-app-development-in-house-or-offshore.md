@@ -47,16 +47,15 @@ The governance question matters just as much here as with any offshore engagemen
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based oversight wrapped around a Ho Chi Minh City mobile engineering team built specifically around the scarce iOS and Android specializations. CTOs comparing build paths for the first time can review the model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven IoT Company's Missing iOS Team
 
-Lichtstad IoT Ventures, an Eindhoven-based smart-building startup, needed a companion mobile app for its IoT hardware line and had budgeted for two in-house iOS and two Android hires. Eight weeks into the search, the iOS req had zero viable local candidates, and the Android hire was still in negotiation over a counteroffer.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Eindhoven-based smart-building startup needed a companion mobile app for its IoT hardware line and had budgeted for two in-house iOS and two Android hires. Eight weeks into the search, the iOS req had zero viable local candidates, and the Android hire was still in negotiation over a counteroffer.
 
 Manifera assembled a four-person mobile pod - two iOS, two Android - in Ho Chi Minh City within three weeks, with the Amsterdam team reviewing the app's Bluetooth-pairing architecture and data-handling design against the company's IoT hardware requirements. The pod shipped a working beta compatible with both platforms in ten weeks, and Lichtstad's original six-month deadline was met with three weeks to spare.
-
-> *"We couldn't find one iOS engineer locally. Manifera had two, plus two Android engineers, writing code inside a month."*
-> - **CTO, Lichtstad IoT Ventures, Eindhoven**
 
 ## In-House Mobile Team vs. Amsterdam-Governed Vietnam Pod
 

@@ -59,16 +59,15 @@ Melvin Conway's observation that organizations design systems that mirror their 
 
 This is Dutch Management × Vietnamese Mastery - a way to solve a labor-supply problem Zeeland's local market cannot solve on its own. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Finnish Logistics Operator's Staffing Bottleneck
 
-Rantatie Logistiikka Oy, a freight and terminal-operations company based in Turku, Finland, needed to scale its route-optimization and warehouse-telemetry engineering team to support a new automated terminal rollout, but the local Finnish market for senior backend and data engineers was as thin as Zeeland's, with competing logistics and shipping firms drawing from the same small pool.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A freight and terminal-operations company based in Turku, Finland needed to scale its route-optimization and warehouse-telemetry engineering team to support a new automated terminal rollout, but the local Finnish market for senior backend and data engineers was as thin as Zeeland's, with competing logistics and shipping firms drawing from the same small pool.
 
 Manifera staffed an Autonomous Pod of four engineers against a clearly scoped telemetry-ingestion and route-optimization service, onboarded onto Rantatie's existing observability stack within the first week. Within three weeks the pod was closing tickets independently, and the terminal rollout's software-readiness milestone shipped on the original schedule rather than the six-month slip the CTO had been quietly budgeting for.
-
-> *"We'd priced in a six-month delay because we genuinely didn't think we could hire fast enough. The pod was closing independent tickets inside a month. That's not a staffing trick - that's a different supply of engineers we simply didn't have access to before."*
-> - **CTO, Rantatie Logistiikka Oy, Finland**
 
 ## Local-Only Hiring vs. Manifera Team Augmentation
 

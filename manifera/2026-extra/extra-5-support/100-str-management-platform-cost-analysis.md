@@ -62,16 +62,15 @@ A manager weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to short-term rental management platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready rental infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for short-term rental and property management platforms.
 
-## Case Study: A Thessaloniki Manager's Corrected Backend Budget
+## Illustrative Scenario: A Thessaloniki Manager's Corrected Backend Budget
 
-Diakopes Thessaloniki, a Thessaloniki-based short-term rental property manager, had received an initial platform quote from a previous vendor validated against internal testing with a small, single-channel test portfolio, without a corresponding cost model for the manager's actual multi-channel, multi-city portfolio spanning several Greek and neighboring markets.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Thessaloniki-based short-term rental property manager had received an initial platform quote from a previous vendor validated against internal testing with a small, single-channel test portfolio, without a corresponding cost model for the manager's actual multi-channel, multi-city portfolio spanning several Greek and neighboring markets.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling channel-sync accuracy, dynamic-pricing integration, and multi-city compliance against the manager's realistic operating footprint, revealing that the channel-sync engine and compliance-reporting infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our test portfolio on one channel looked completely fine. It wasn't until we modeled what actually happens across every channel and every city we actually operate in, with each city's own registration and tax rules, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a rollout timeline."*
-> - **CTO, Diakopes Thessaloniki**
-
-Diakopes Thessaloniki proceeded with a realistically scoped platform build meeting its actual scale and multi-city compliance requirements, avoiding a double-booking and compliance-reporting crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and multi-city compliance requirements, avoiding a double-booking and compliance-reporting crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

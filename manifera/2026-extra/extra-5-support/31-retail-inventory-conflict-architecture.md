@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale wi
 
 This is Dutch Management × Vietnamese Mastery applied to omnichannel retail platform development itself: governance that scopes inventory architecture around genuine cross-channel concurrency requirements from the start, paired with execution capable of building sophisticated, real-time inventory infrastructure across disparate channel systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for omnichannel retail platforms.
 
-## Case Study: A Ghent Chain's Inventory Architecture Correction
+## Illustrative Scenario: A Ghent Chain's Inventory Architecture Correction
 
-Voorraadbeheer Gent, a Ghent-based retail chain, had built its online storefront and in-store point-of-sale systems independently, reconciling shared stock counts through a batch sync running every few minutes, sufficient to pass internal testing where a small team deliberately avoided testing the same SKUs simultaneously across channels. Once the chain ran its first major seasonal promotion, customer service began fielding a steady stream of cancellation complaints for online orders placed on items a store associate had already sold minutes earlier, well within the existing sync window.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Ghent-based retail chain had built its online storefront and in-store point-of-sale systems independently, reconciling shared stock counts through a batch sync running every few minutes, sufficient to pass internal testing where a small team deliberately avoided testing the same SKUs simultaneously across channels. Once the chain ran its first major seasonal promotion, customer service began fielding a steady stream of cancellation complaints for online orders placed on items a store associate had already sold minutes earlier, well within the existing sync window.
 
 Manifera's Amsterdam team rebuilt the chain's inventory architecture around a single real-time authoritative record, integrating both the storefront checkout flow and the in-store POS terminals directly against it, and building explicit conflict-handling logic for the moment two channels genuinely compete for the same unit, a substantial rework of point-of-sale integrations that had been built independently of the online platform.
 
-> *"We tested our storefront and our stores separately and both looked fine on their own. It wasn't until real customers were buying the same popular items online and in our shops at the same time that we understood the problem was never either system individually, it was that they never actually knew about each other in real time."*
-> - **CTO, Voorraadbeheer Gent**
-
-Voorraadbeheer Gent ran its next seasonal promotion without a single oversold item traced back to cross-channel conflict, and the chain now load-tests every new promotional catalog against genuinely simulated concurrent cross-channel demand before launch, not just channel-by-channel internal walkthroughs.
+The company ran its next seasonal promotion without a single oversold item traced back to cross-channel conflict, and the chain now load-tests every new promotional catalog against genuinely simulated concurrent cross-channel demand before launch, not just channel-by-channel internal walkthroughs.
 
 ## Batch-Synchronized Inventory vs. Real-Time Conflict Resolution Architecture
 

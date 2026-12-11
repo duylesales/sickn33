@@ -56,7 +56,7 @@ Surgeon and researcher Atul Gawande's 2009 book "The Checklist Manifesto" docume
 
 Cloud migration sits squarely in the category of work this research describes: genuinely complex, involving multiple specialized domains (data governance, networking, compliance, cost modeling) that no single team member holds complete expertise in simultaneously, and frequently executed under real time pressure. This is precisely the combination - complexity plus pressure - where Gawande's research shows unaided expert judgment degrades most predictably, and where a followed-without-exception checklist earns back the most safety relative to its cost.
 
-This also explains why the discipline of following the checklist in order matters more than it might seem to for a team confident in their technical skill. Gawande's research specifically found that experts who felt confident enough to skip checklist items under time pressure were the ones most likely to have a genuine miss - not because they lacked skill, but because confidence and time pressure are exactly the conditions under which memory-dependent processes fail silently. Ferrovia Pay's instinct to skip the dependency-mapping step under deadline pressure, described below, is a close real-world echo of the exact failure pattern Gawande's research identified and that a followed checklist is specifically designed to prevent.
+This also explains why the discipline of following the checklist in order matters more than it might seem to for a team confident in their technical skill. Gawande's research specifically found that experts who felt confident enough to skip checklist items under time pressure were the ones most likely to have a genuine miss - not because they lacked skill, but because confidence and time pressure are exactly the conditions under which memory-dependent processes fail silently. The company's instinct to skip the dependency-mapping step under deadline pressure, described below, is a close real-world echo of the exact failure pattern Gawande's research identified and that a followed checklist is specifically designed to prevent.
 
 ## Manifera's Approach: Migration as a Structured Process, Not an Event
 
@@ -65,14 +65,13 @@ This also explains why the discipline of following the checklist in order matter
 
 This is Dutch Management × Vietnamese Mastery applied to cloud migration itself: European compliance rigor paired with disciplined, staged execution that manages risk deliberately. Explore Manifera's [Euro Cloud migration](https://www.manifera.com/services/migration-to-nl-euro-cloud-en/) services.
 
-## Case Study: A Turin Fintech's Compliant Migration
+## Illustrative Scenario: A Turin Fintech's Compliant Migration
 
-Ferrovia Pay, a Turin-based fintech, urgently needed to migrate off a US-hosted infrastructure provider to satisfy a new institutional client's EU data residency requirement, on a compressed timeline that left, on paper, little room for a discovery-heavy process.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Turin-based fintech urgently needed to migrate off a US-hosted infrastructure provider to satisfy a new institutional client's EU data residency requirement, on a compressed timeline that left, on paper, little room for a discovery-heavy process.
 
 Manifera's Amsterdam team insisted on running an accelerated but genuinely complete dependency mapping and compliance verification in the first two weeks, identifying three genuinely undocumented integrations that would have broken silently and unpredictably in a rushed migration. The Vietnam pod executed a genuinely staged migration starting with a reporting workload, then moved core transaction processing only once a tested, rehearsed rollback plan was firmly in place. The full migration completed exactly on the client's original deadline with zero unplanned downtime anywhere along the way.
-
-> *"We were under real time pressure, and the instinct was to skip the mapping step to move faster. That step is exactly what caught the three integrations that would have broken everything."*
-> - **CTO, Ferrovia Pay**
 
 Ferrovia's CTO has since introduced a version of the same checklist discipline for other high-stakes engineering work beyond migrations - production deployment sign-offs, incident response - having directly experienced how much a followed checklist recovers under exactly the deadline pressure that makes skipping steps feel most tempting.
 

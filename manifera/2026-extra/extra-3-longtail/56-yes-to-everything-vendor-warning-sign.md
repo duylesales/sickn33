@@ -56,20 +56,19 @@ The same dynamic explains why a vendor's total absence of pushback is a warning 
 
 This is Dutch Management × Vietnamese Mastery applied to honesty itself: governance that expects and protects proactive pushback, paired with an execution culture that surfaces concerns rather than silently managing around them. Learn about [Manifera's way of working](https://www.manifera.com/about-us/our-way-of-working/) with clients.
 
-## Case Study: A Nuremberg Retailer's Near-Miss
+## Illustrative Scenario: A Nuremberg Retailer's Near-Miss
 
-Frankenware, a Nuremberg-based retailer, had requested an aggressive two-week timeline for a payment feature ahead of a seasonal sales event, and a previous freelancer had agreed readily without qualification - only for the founder to later discover, after a near-miss production incident, that the freelancer had privately skipped several QA steps to hit the deadline without ever raising the trade-off.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Nuremberg-based retailer had requested an aggressive two-week timeline for a payment feature ahead of a seasonal sales event, and a previous freelancer had agreed readily without qualification - only for the founder to later discover, after a near-miss production incident, that the freelancer had privately skipped several QA steps to hit the deadline without ever raising the trade-off.
 
 For a subsequent feature, Manifera's Amsterdam team pushed back explicitly on a similarly tight timeline request, explaining specifically which QA steps couldn't be safely compressed and proposing a two-week extension instead. The founder, having learned from the near-miss, accepted the extension, and the feature shipped without incident.
-
-> *"The first vendor said yes to everything, and I thought that meant they were great to work with. What it actually meant was that I never found out what they were quietly cutting to make that 'yes' possible."*
-> - **Founder, Frankenware**
 
 The founder now explicitly tells every new vendor, during kickoff, that pushback is expected and welcomed, treating that statement itself as a deliberate attempt to build the psychological safety a vendor relationship needs before problems arise, rather than waiting to discover after the fact whether that safety existed.
 
 ## Building Psychological Safety Into a Vendor Relationship Deliberately
 
-Edmondson's later work identified specific, replicable behaviors that build psychological safety rather than leaving it to chance: framing work explicitly as a joint problem to solve rather than a simple execution task, actively inviting disagreement rather than merely tolerating it when it occurs, and responding to raised concerns with curiosity rather than defensiveness, especially the first few times a concern is raised. A client can apply the same behaviors deliberately toward a vendor relationship - explicitly stating that pushback is wanted, responding well the first time a vendor does push back, and treating a flagged risk as valuable information rather than an inconvenience - which is precisely the mechanism by which Frankenware's founder built a different, more transparent dynamic with the second vendor engagement.
+Edmondson's later work identified specific, replicable behaviors that build psychological safety rather than leaving it to chance: framing work explicitly as a joint problem to solve rather than a simple execution task, actively inviting disagreement rather than merely tolerating it when it occurs, and responding to raised concerns with curiosity rather than defensiveness, especially the first few times a concern is raised. A client can apply the same behaviors deliberately toward a vendor relationship - explicitly stating that pushback is wanted, responding well the first time a vendor does push back, and treating a flagged risk as valuable information rather than an inconvenience - which is precisely the mechanism by which the company's founder built a different, more transparent dynamic with the second vendor engagement.
 
 ## Agreeable Vendor vs. Genuine Partner
 

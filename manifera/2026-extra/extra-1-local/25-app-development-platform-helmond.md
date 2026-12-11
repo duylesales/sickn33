@@ -43,16 +43,15 @@ CI/CD for mobile is where platform choice pays or costs the most, long-term. A u
 
 This is Dutch Management × Vietnamese Mastery in practice: the platform decision gets made with European engineering rigor, then executed by a Vietnam-based bench that has shipped this exact native-vs-cross-platform tradeoff dozens of times before. See how we structure mobile engagements on our [mobile app development services page](https://www.manifera.com/services/mobile-app-development/), and the specific frameworks we run on our [technology stack page](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Antwerp Logistics Platform Running Two Apps for the Price of Half of One
 
-Verhaeghe Fleet Solutions, an Antwerp-based road logistics company, had commissioned separate native iOS and Android driver apps from two different freelance developers who never coordinated. By the time Manifera was engaged, the Android app was missing route-optimization features the iOS version had shipped four months earlier, and neither dev was still available for support.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Antwerp-based road logistics company had commissioned separate native iOS and Android driver apps from two different freelance developers who never coordinated. By the time Manifera was engaged, the Android app was missing route-optimization features the iOS version had shipped four months earlier, and neither dev was still available for support.
 
 We audited both codebases, found no capability that genuinely required native-only APIs, and rebuilt the driver app in Flutter with a single backend-for-frontend layer and offline-first route caching for depots with poor signal coverage. The unified app shipped in nine weeks, feature parity became automatic by construction, and the client's ongoing mobile engineering cost dropped by roughly 45%.
-
-> *"We were paying for two apps and getting neither one finished on time. One codebase later, our drivers finally have the same app whether they're on an iPhone or a Samsung."*
-> - **Head of Operations, Verhaeghe Fleet Solutions, Belgium**
 
 ## Native-First by Default vs. Manifera Platform-Fit Pod
 

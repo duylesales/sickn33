@@ -43,16 +43,15 @@ The fourth mandate is a quarterly post-mortem review - not of individual inciden
 
 This is Dutch Management × Vietnamese Mastery: European process discipline that refuses to let post-mortems become shelf documents, paired with execution capacity that builds the tooling to make accountability automatic rather than aspirational. Learn more about [Manifera's way of working](https://www.manifera.com/about-us/our-way-of-working/) and how structured incident learning is built into every engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich InsurTech's Groundhog Day Outages
 
-Polaris InsurTech, a Zurich-based insurance platform, had experienced the same category of database connection-pool exhaustion outage four times in eighteen months. Each time, a post-mortem was written. Each time, action items were identified - implement connection pooling limits, add circuit breakers, create automated alerts for pool saturation. Each time, the action items were deprioritized in favor of the next product sprint, because the outage had been resolved and the pressure to ship features was immediate.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Zurich-based insurance platform had experienced the same category of database connection-pool exhaustion outage four times in eighteen months. Each time, a post-mortem was written. Each time, action items were identified - implement connection pooling limits, add circuit breakers, create automated alerts for pool saturation. Each time, the action items were deprioritized in favor of the next product sprint, because the outage had been resolved and the pressure to ship features was immediate.
 
 Manifera was brought in to overhaul the incident-review process. The team integrated post-mortem action items directly into the sprint backlog as non-negotiable engineering work, implemented a categorization system that flagged recurring failure modes, and built a quarterly review dashboard that reported action-item completion rates to the VP of Engineering and the CEO. Within two quarters, action-item completion rates rose from 28% to 91%, and the connection-pool exhaustion outage category was permanently resolved - not because anyone discovered a new fix, but because the fix that had been identified eighteen months earlier was finally implemented.
-
-> *"We didn't need better post-mortems. We needed a system that forced us to actually do what the post-mortems told us to do."*
-> - **VP of Engineering, Polaris InsurTech**
 
 ## Document-Only Post-Mortems vs. Accountable Incident Learning
 

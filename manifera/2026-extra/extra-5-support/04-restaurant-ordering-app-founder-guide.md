@@ -1,8 +1,8 @@
 ---
 title: "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Restaurant Ordering App"
-keywords: "mobile app development, mobile application development, build a software, custom software development"
+keywords: "restaurant ordering app development, food ordering app MVP, POS integration, allergen information online ordering, mobile app development"
 buyer_stage: "Awareness"
-target_persona: "D"
+target_persona: "Non-Technical Founder"
 ---
 
 # What a Non-Technical Founder Should Know About Mobile App Development Before Building a Restaurant Ordering App
@@ -10,109 +10,205 @@ target_persona: "D"
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Building a Restaurant Ordering App MVP as a Non-Technical Founder",
-  "description": "A step-by-step guide for a non-technical founder scoping a restaurant ordering app MVP, covering why post-launch order-funnel data and live configuration architecture matter more than the initial ordering UI itself.",
-  "step": [
-    { "@type": "HowToStep", "name": "Understand why order-funnel data, not launch menu design, determines a restaurant ordering app's fate", "text": "Recognize that a restaurant ordering app's long-term success depends on post-launch data-driven iteration, not the initial build alone." },
-    { "@type": "HowToStep", "name": "Decide on your cart-abandonment and order-funnel analytics architecture from the start", "text": "Choose a data model capturing granular checkout behavior events, not just aggregate order counts." },
-    { "@type": "HowToStep", "name": "Plan for remote menu and pricing configuration", "text": "Build the ability to adjust menu items, pricing, and store hours without requiring an app store update cycle." },
-    { "@type": "HowToStep", "name": "Scope A/B testing infrastructure for checkout flow and upsell placement as a core capability", "text": "Design the ability to test variations of checkout and upsell design with real customers." }
+  "@type": "Article",
+  "headline": "What a Non-Technical Founder Should Know About Mobile App Development Before Building a Restaurant Ordering App",
+  "description": "A founder's guide to building a restaurant ordering app: choosing between marketplace and direct ordering, POS and kitchen integration, menu modelling and modifiers, allergen information rules, peak-hour load, payments, delivery logistics, accessibility and what to build first.",
+  "author": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "publisher": {"@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com/"},
+  "inLanguage": "en",
+  "about": [{"@type": "Thing", "name": "Restaurant ordering app"}, {"@type": "Thing", "name": "Mobile app development"}],
+  "citation": [
+    {"@type": "CreativeWork", "name": "Regulation (EU) No 1169/2011 on the provision of food information to consumers", "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"},
+    {"@type": "CreativeWork", "name": "Baymard Institute: cart abandonment rate statistics", "url": "https://baymard.com/lists/cart-abandonment-rate"},
+    {"@type": "CreativeWork", "name": "Payment Services Directive (EU) 2015/2366", "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"},
+    {"@type": "CreativeWork", "name": "European Accessibility Act, Directive (EU) 2019/882", "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"},
+    {"@type": "CreativeWork", "name": "Web Content Accessibility Guidelines 2.2", "url": "https://www.w3.org/TR/WCAG22/"},
+    {"@type": "CreativeWork", "name": "General Data Protection Regulation (EU) 2016/679", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"}
   ]
 }
 </script>
 
-A first-time restaurant-tech founder building an ordering app typically scopes the MVP around menu design and the ordering interface - item photography, category layout, a clean checkout screen - treating the launch build as the product to get right before shipping. For the overwhelming majority of successful restaurant ordering apps, the launch build is genuinely just the starting point: the actual determinant of whether an app succeeds long-term is how well the founder can observe real order-funnel behavior after launch and iterate quickly in response, a capability that depends entirely on data and configuration architecture decisions made before launch, not on the launch menu design itself.
+Every restaurant ordering app demo looks good: appetising photos, a menu, a basket, a pay button and an order tracker. The trouble starts on a Friday at 19:00, when the kitchen is full, the app keeps accepting orders, the menu says a dish is available that ran out an hour ago, a customer with a nut allergy cannot see what is in the sauce, and the courier waits outside while the tablet behind the counter beeps unnoticed.
 
-## Step 1: Understand Why Order-Funnel Data, Not Launch Menu Design, Determines a Restaurant Ordering App's Fate
+A restaurant ordering app is a bridge between the customer's phone and a busy kitchen. For a non-technical founder, the most valuable decisions are about that bridge: how orders reach the kitchen, how the menu is modelled, how the system behaves under peak load, how payments and refunds work and how legal duties such as allergen information are met. This guide explains those decisions in plain language so that you can scope a first release that survives its first busy weekend.
 
-Restaurant ordering apps with any meaningful post-launch lifecycle depend on ongoing checkout operations - pricing adjustments, menu updates, and cart-abandonment tuning driven by observing how real customers actually behave, not how the founding team assumed they would behave during development. A founder who treats launch as the finish line, without building the data infrastructure needed to observe and respond to real post-launch order-funnel behavior, is optimizing for exactly the wrong milestone: menu design quality matters, but a restaurant ordering app's actual commercial success is determined considerably more by how effectively the founder can identify and fix the specific reasons customers abandon their cart before completing checkout, information that's invisible without genuine, granular funnel data captured from day one.
+## Key Takeaways
 
-## Step 2: Decide on Your Cart-Abandonment and Order-Funnel Analytics Architecture From the Start
+- **Decide whose app it is.** A marketplace for many restaurants and a direct ordering app for one brand are very different businesses.
+- **The kitchen integration is the core.** Orders must reach the point-of-sale system or kitchen display reliably, or the app creates chaos.
+- **Menus are harder than they look.** Modifiers, combinations, time-based availability and stock-outs need a careful data model.
+- **Allergen information is a legal requirement** in the EU for food sold at a distance.
+- **Peak hours define your architecture.** The system must slow down or pause intake when the kitchen cannot keep up.
+- **Refunds and missing items are part of the product**, not exceptions.
 
-A common early-stage mistake tracks only aggregate metrics - total orders placed, daily revenue, overall conversion rate - without capturing the granular, specific checkout events (which item a customer added then removed, which checkout step they abandoned on, how long they hesitated on a delivery-fee or tip screen before leaving) that actually explain why aggregate conversion numbers look the way they do. Aggregate metrics tell a founder that cart abandonment is a problem; granular funnel data is what tells a founder specifically where and why customers are abandoning, information that's directly actionable for iteration in a way aggregate numbers alone aren't. Building genuine, granular funnel tracking from the MVP stage, even if the initial analytics dashboard displaying this data is simple, preserves the ability to diagnose specific abandonment problems as they emerge, rather than having only aggregate numbers that confirm a problem exists without explaining what it actually is.
+## Choose Your Model: Marketplace or Direct Ordering
 
-## Step 3: Plan for Remote Menu and Pricing Configuration
+There are two main ways to build a restaurant ordering business, and the technical work differs a lot.
 
-A restaurant ordering app whose menu items, pricing, and store hours are hardcoded into the app binary requires a full app store submission and review cycle for even a minor price correction or a temporarily out-of-stock item, a process that typically takes days and directly limits how quickly a founder can respond to real operational needs - a mispriced item discovered on launch day, or a location temporarily closing for a holiday. Building remote configuration capability from the start - letting menu items, pricing, availability, and store hours be adjusted server-side without requiring a new app build - is a foundational architecture decision that directly determines how quickly a founder can actually act on both operational necessities and the funnel insights Step 2's data infrastructure surfaces, and retrofitting genuine remote configuration onto an app architected around hardcoded menu data is a considerably larger undertaking than building this capability in from the start.
+1. **Marketplace.** Customers browse many restaurants in one app. You handle restaurant onboarding, menus from many sources, commissions, payouts and often delivery. Your challenges are supply, logistics and keeping hundreds of menus accurate.
+2. **Direct ordering for one brand or group.** The restaurant offers its own app or web ordering, often to avoid marketplace commissions and own the customer relationship. Your challenges are POS integration, loyalty and getting customers to use your channel rather than the marketplace they already have.
 
-## Step 4: Scope A/B Testing Infrastructure for Checkout Flow and Upsell Placement as a Core Capability
+There are also hybrids: software platforms that give many independent restaurants their own branded ordering channel, or apps that combine dine-in ordering from the table with takeaway. Be clear about which one you are building, because it determines whether you need multi-restaurant menus, commission billing and payouts, or deep integration with a single POS.
 
-Beyond simply observing customer behavior and making configuration adjustments based on aggregate judgment, genuinely effective order-funnel optimization depends on the ability to test specific hypotheses directly against real customer segments - does a specific checkout step reordering actually improve completion rate, does a specific upsell placement actually increase average order value - through structured A/B testing rather than intuition-based, sequential trial and error. Building even basic A/B testing infrastructure (the ability to serve different checkout or upsell variants to different customer segments and measure the resulting outcome difference) from a reasonably early stage lets a founder make funnel optimization decisions based on genuine evidence specific to its own actual customer base, rather than intuition or generic e-commerce benchmarks that may not accurately reflect how this specific restaurant's specific customers actually order.
+Many direct ordering products work better as a mobile-friendly website first, with a native app added for loyal regulars. Customers rarely install an app to order from a restaurant once. Ask your development partner to design the back end so both channels share the same menu, orders and customer accounts.
 
-## Why This Foundation Is Easy to Underweight at MVP Stage
+## Get Orders Into the Kitchen Reliably
 
-A specific reason order-funnel data, remote configuration, and A/B testing infrastructure are easy to deprioritize early: none of these capabilities are visible in a launch demo, since a demo naturally showcases the app's menu design and ordering interface rather than its post-launch operational infrastructure, which by definition has nothing to show before real customers and real post-launch order data exist. This is precisely the trap - the infrastructure that actually determines a restaurant ordering app's long-term success is invisible at exactly the stage when a founder is making the architecture decisions that determine whether that infrastructure will exist when it's actually needed, immediately after launch when early order-funnel data starts arriving and the founder needs to be able to act on it quickly.
+The most important technical question is not the app. It is how an order gets from your system into the kitchen and how its status comes back.
 
-## Why Investor Conversations Often Ask for This Data Specifically
+| Integration method | How it works | Risks |
+| --- | --- | --- |
+| Tablet in the restaurant | Staff accept orders on a separate tablet and re-enter or print them | Missed alerts, re-keying errors, extra device on the counter |
+| Printer integration | Orders print directly on a kitchen printer | No status back to the customer, printer jams |
+| POS integration | Orders flow into the restaurant's point-of-sale system | Each POS vendor has its own API and limitations |
+| Kitchen display system | Orders appear on kitchen screens with preparation status | Requires restaurant hardware and setup |
 
-A specific, practical reason this infrastructure deserves early investment beyond its direct product value: investors evaluating a restaurant ordering app for further funding typically ask specifically for granular order-funnel and cart-abandonment data broken down by checkout step and customer segment, not just headline aggregate order counts, since this granular data is what actually lets a sophisticated evaluator distinguish an app with a genuinely fixable conversion problem from one with a more fundamental product-market fit issue. A founder without this granular data available when these conversations happen is at a real, avoidable disadvantage, unable to make the kind of specific, evidence-based case for the app's potential that a founder with genuine order-funnel infrastructure and data can make confidently.
+A tablet is the fastest way to start and the most error-prone at scale. POS integration gives the best result but takes time, because each POS has its own interface, menu format and quirks, and some charge for access. If you plan to serve many restaurants, budget for several integrations and for the support work they bring.
 
-This is a specific, practical reason to treat the data infrastructure described in this article as valuable independent of its role in the founder's own internal iteration process - it's also frequently the specific evidence a founder needs to have ready when pursuing the additional funding many restaurant ordering apps require to reach their full commercial potential beyond what a small founding team's own initial resources can sustain alone.
+Whatever the method, design for failure. What happens if the tablet loses Wi-Fi, the POS rejects an order or nobody accepts the order within three minutes? A good system alerts staff loudly, escalates to a phone call or notification to the manager, informs the customer and, after a timeout, cancels and refunds automatically. These rules should be configurable per restaurant.
 
-## Manifera's Approach: Building Restaurant Ordering Apps With Genuine Funnel Infrastructure
+## Model the Menu Properly
 
-- **Amsterdam (Governance/Funnel-Informed Product Scoping):** Dutch project leads scope restaurant ordering app architecture around genuine post-launch order-funnel data, configuration, and testing infrastructure from the initial design phase, rather than a launch-menu-first framing.
-- **Vietnam (Execution/Granular Analytics and Remote Configuration Engineering):** The engineering pod builds granular funnel event tracking, remote menu configuration, and A/B testing infrastructure designed to support genuine data-driven order-funnel operations from day one.
+A menu looks like a list of dishes with prices. In reality it is a set of rules:
 
-This is Dutch Management × Vietnamese Mastery applied to restaurant ordering app development itself: governance that scopes the app around its genuine long-term success determinant rather than its most visible launch menu design, paired with execution capable of building robust order-funnel infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for restaurant ordering app founders.
+- **Modifiers and options**: size, sauce, side, extra toppings, cooking preference, each with its own price and limits.
+- **Combinations and meal deals**: a burger, a side and a drink at a fixed price, with substitutions.
+- **Availability by time**: breakfast until 11:00, lunch specials on weekdays, a late-night menu.
+- **Availability by channel**: some dishes not available for delivery because they travel badly.
+- **Stock-outs**: a dish that sold out tonight must disappear from the app immediately.
+- **Prices by channel or location**: delivery prices that differ from dine-in, or branches with different prices.
 
-## Case Study: A Bratislava Founder's Order-Funnel Infrastructure Rebuild
+If the data model cannot express these rules, restaurants work around it with fake dishes and notes, and orders arrive in the kitchen in a confusing form. Ask your development partner to show how the menu model handles modifiers, combos and time-based availability before building screens.
 
-A non-technical founder at Bratislava-based startup Objednávková Aplikácia had built an initial restaurant ordering app MVP with a freelance developer, tracking only aggregate order and revenue metrics with a hardcoded menu requiring a full app store update for any pricing or availability adjustment. Post-launch, the founder could see checkout conversion dropping sharply during the tip and delivery-fee screen but had no granular data explaining why, and correcting even a suspected mispriced item required a multi-day app store review cycle each time.
+Equally important: who updates the menu? If the restaurant manages it in their POS, your system should synchronise from there. If it is managed in your back office, it must be fast and simple for restaurant staff to mark items sold out during service. A stock-out that takes five clicks will not be updated on a busy night.
 
-Manifera's Amsterdam team, engaged for the rebuild, implemented granular funnel event tracking capturing specific checkout drop-off points and item-level cart behavior, built remote configuration for menu items, pricing, and store hours, and added basic A/B testing infrastructure letting the founder test specific checkout and upsell hypotheses directly against real customer segments.
+## Meet Allergen and Food Information Duties
 
-> *"We knew conversion was bad but had absolutely no way to know why, and even our best guesses took days to actually test because everything was baked into the app itself. Once we could see specifically where customers dropped off and adjust our menu live without an app store cycle, we finally started actually fixing the real problem instead of guessing at it."*
-> - **Founder, Objednávková Aplikácia**
+In the European Union, Regulation (EU) No 1169/2011 on the provision of food information to consumers sets rules on the information food businesses must give, including information about the 14 major allergens. For food sold through distance communication, such as online and app ordering, the regulation requires mandatory food information to be available to the customer before the purchase is concluded, with specific provisions for food that is not prepacked. National authorities can add further rules on how allergen information for non-prepacked food is provided.
 
-Objednávková Aplikácia identified and corrected a specific fee-transparency issue causing the observed checkout drop-off within weeks of the rebuild, measurably improving conversion, and the founder now treats order-funnel infrastructure as a core, ongoing product investment rather than a one-time launch consideration.
+In practice, your app should:
 
-## Launch-Menu-First MVP vs. Funnel-Ready Architecture
+- **Store allergen information per dish and per modifier**, because a sauce or topping can change the allergen profile.
+- **Show it before checkout**, in a clear and accessible way, not only in a downloadable document.
+- **Make updates easy** when recipes change, with an audit trail of who changed what.
+- **Include a way for customers to contact the restaurant** with specific questions, since cross-contamination and kitchen practices cannot be fully captured in data.
 
-| Factor | Launch-Menu-First MVP | Funnel-Ready Architecture |
-|---|---|---|
-| Post-launch data | Aggregate order counts only | Granular, diagnosable funnel data |
-| Menu and pricing updates | Requires app store review cycle | Server-side, immediate remote configuration |
-| Hypothesis testing | Intuition-based, sequential guessing | Structured A/B testing against real segments |
-| Ability to respond to conversion problems | Slow, limited diagnosis | Fast, evidence-based iteration |
+This is a legal and safety matter, not a nice-to-have. Treat allergen data as core menu data from the first release.
 
-## Scoping Your Own Restaurant Ordering App's Funnel Foundation Correctly
+## Design for the Friday Night Peak
 
-Before building a restaurant ordering app MVP, invest in granular funnel event tracking, remote menu configuration, and basic A/B testing infrastructure from the start - an app's long-term success depends considerably more on this post-launch iteration capability than on the launch menu design itself. [Schedule a free consultation with our Amsterdam team](https://www.manifera.com/contact-us/) about scoping a restaurant ordering app MVP with genuine funnel readiness.
+Restaurant ordering has extreme peaks. Most orders arrive in a few hours on a few days. Two kinds of capacity matter:
 
-## Frequently Asked Questions
+- **System capacity**: the app, back end and payment flow must handle many simultaneous users and orders without slowing down. Load testing before launch and before big promotions is essential.
+- **Kitchen capacity**: even if your servers can handle a thousand orders a minute, the kitchen cannot. A system that accepts every order produces long waits, cold food, angry customers and refunds.
 
-### (Scenario: non-technical founder scoping a restaurant ordering app) Why does order-funnel infrastructure matter more than menu design for a restaurant app's success?
+Good ordering platforms include throttling controls for kitchens:
 
-An app's actual commercial success depends considerably more on effectively observing and responding to real post-launch checkout behavior than on menu design quality alone, making funnel infrastructure the more decisive investment.
+- **Preparation time estimates** that rise automatically as the queue grows.
+- **Order limits per time slot** for pickup and delivery.
+- **A pause button** that stops new orders temporarily, with a message to customers.
+- **Scheduled orders** spread across available slots.
 
-### (Scenario: founder tracking only aggregate metrics) Why isn't tracking overall order count enough to improve a restaurant ordering app?
+These controls are often missing from first versions because they are not visible in a demo. They are what restaurants value most after a bad Friday.
 
-Aggregate metrics confirm a conversion problem exists but don't explain where or why customers are abandoning checkout, while granular funnel data provides the specific, actionable information needed to diagnose and fix the actual cause.
+## Make Payments and Refunds Simple
 
-### (Scenario: founder with a hardcoded menu) Why does remote menu configuration matter more than it initially appears?
+Checkout is where many orders are lost. The Baymard Institute, which collects studies on online checkout behaviour, reports an average documented cart abandonment rate of around 70 percent across the studies it tracks. Restaurant orders are often impulsive and time-sensitive, so every unnecessary step costs sales.
 
-Hardcoded menu data requires a full app store review cycle for any adjustment, directly limiting how quickly a founder can correct pricing or availability issues, while remote configuration enables immediate, server-side adjustments.
+- **Offer the payment methods your market uses**: in the Netherlands, iDEAL is widely used alongside cards and wallets such as Apple Pay and Google Pay.
+- **Allow guest checkout**, with an optional account for repeat customers.
+- **Handle tips, service charges and delivery fees transparently**, showing the total before payment.
+- **Prepare for strong customer authentication**, which the revised Payment Services Directive requires for many online payments, and use payment providers that handle it smoothly.
 
-### (Scenario: founder relying on intuition for checkout design decisions) Should a restaurant ordering app founder rely on intuition or structured testing for checkout and upsell decisions?
+Refunds are a daily reality: missing items, wrong orders, late deliveries, cancellations by the restaurant. Your back office needs partial refunds per item, reason codes, limits by staff role and reports showing which restaurants or dishes cause the most refunds. For marketplaces, refunds also affect commissions and payouts, so the accounting must be correct.
 
-Structured A/B testing against real customer segments provides genuine evidence specific to an app's actual customer base, more reliable than intuition or generic e-commerce benchmarks that may not reflect how this specific app's customers actually order.
+## Plan the Delivery Model
 
-### (Scenario: founder wondering why this gap isn't caught earlier) Why is order-funnel infrastructure easy to underweight during MVP scoping?
+If you offer delivery, decide who delivers:
 
-None of this infrastructure is visible in a launch demo, since it has nothing to show before real customers and post-launch order data exist, making it easy to deprioritize at exactly the stage when the relevant architecture decisions are actually being made.
+- **Restaurant's own drivers**: you need driver apps or at least status updates and delivery zones per restaurant.
+- **Your own courier fleet**: you become a logistics company with dispatch, routing, courier apps, shifts and payment for couriers, and you must consider the employment status of couriers carefully under evolving EU and national rules.
+- **Third-party delivery partners**: you integrate with their APIs and depend on their availability and pricing.
+
+Delivery zones, minimum order values, fees by distance and estimated delivery times all need to be configurable. The customer's order tracker is only as good as the status updates from the kitchen and courier.
+
+## Remember Accessibility
+
+From 28 June 2025, the European Accessibility Act applies accessibility requirements to a range of products and services, including e-commerce services, with an exemption for microenterprises providing services. Whether or not your business is in scope, making your app usable with screen readers, sufficient contrast and clear labels for allergen information broadens your customer base. The Web Content Accessibility Guidelines are the common reference for what accessible digital content means in practice.
+
+## Measure What Matters
+
+From launch, track:
+
+- Conversion from menu view to completed order, with the steps where customers drop off.
+- Orders not accepted by restaurants within the target time.
+- Preparation time against estimate, by restaurant and time of day.
+- Refunds and complaints per 100 orders, by reason.
+- Sold-out items ordered, which shows stock updates failing.
+- Repeat order rate within 30 days.
+
+These numbers help you fix operations and show restaurants the value of your channel.
+
+## Plan for Change Without Waiting on Releases
+
+Apple states that it typically reviews at least half of submissions within 24 hours and 90 percent within 48 hours, so app updates are rarely the bottleneck. What slows restaurants down is menus, prices, opening hours, delivery zones and promotions stored in the wrong place. Keep all of them on the server and editable from the back office.
+
+## What to Build First
+
+A realistic first release for a direct ordering product:
+
+1. A mobile-friendly web ordering flow, with an app later if regulars ask for it.
+2. A menu model with modifiers, time-based availability, stock-outs and allergen data.
+3. One reliable kitchen integration, with alerts and automatic cancellation on timeout.
+4. Checkout with local payment methods, guest ordering and clear totals.
+5. Pickup first, delivery once operations are stable.
+6. A back office for menus, orders, refunds and throttling controls.
+
+## Common Mistakes
+
+- Building a native app first when customers order once.
+- Re-keying orders from a tablet into the POS at scale.
+- A menu model that cannot express modifiers or time-based availability.
+- Allergen information missing or not shown before checkout.
+- No kitchen throttling, so peaks produce long waits and refunds.
+- Refund processes that require a developer.
+
+## How Manifera Helps Restaurant Founders
+
+Manifera builds ordering platforms for restaurant groups and hospitality founders: web and mobile ordering, POS and kitchen integrations, menu models with modifiers and allergens, payment flows with local methods and refunds, delivery logistics and back offices built for busy services. Our project leads in Amsterdam, at Herengracht 420, work with you on scope and European requirements, while our engineering teams in Ho Chi Minh City build and test the platform. Since 2014 we have delivered more than 160 projects for over 120 clients. Explore our [mobile app development services](https://www.manifera.com/services/mobile-app-development/) or [talk to our team](https://www.manifera.com/contact-us/).
+
+## Frequently Asked Questions (FAQ)
+
+### (Scenario: founder of a restaurant group) Should we build a native app or start with web ordering?
+
+Most customers will not install an app to order once, so a fast mobile web ordering flow usually comes first. Add a native app for regulars and loyalty once the shared back end works.
+
+### (Scenario: founder choosing kitchen integration) Is a tablet in the restaurant good enough?
+
+It is a fast way to start, but re-keying orders causes errors and missed alerts at volume. Plan for POS or kitchen display integration, with alerts and automatic cancellation if an order is not accepted in time.
+
+### (Scenario: founder reviewing legal duties) Do we have to show allergen information in the app?
+
+In the EU, Regulation 1169/2011 requires mandatory food information, including allergens, to be available before an order is concluded at a distance. Store it per dish and modifier and show it before checkout.
+
+### (Scenario: restaurant overwhelmed on Friday nights) How can the app stop us from receiving more orders than we can cook?
+
+Use throttling controls: dynamic preparation times, order limits per time slot, scheduled orders and a pause button with a customer message.
+
+### (Scenario: founder planning delivery) Should we run our own couriers?
+
+Only if logistics is your strategy. Own couriers mean dispatch, courier apps, shifts and employment questions. Restaurant drivers or third-party delivery partners are simpler starting points.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "(Scenario: non-technical founder scoping a restaurant ordering app) Why does order-funnel infrastructure matter more than menu design for a restaurant app's success?", "acceptedAnswer": { "@type": "Answer", "text": "Success depends considerably more on responding to real post-launch checkout behavior than on menu design quality alone." } },
-    { "@type": "Question", "name": "(Scenario: founder tracking only aggregate metrics) Why isn't tracking overall order count enough to improve a restaurant ordering app?", "acceptedAnswer": { "@type": "Answer", "text": "Aggregate metrics confirm a problem exists but don't explain where or why, unlike granular funnel data that enables diagnosis." } },
-    { "@type": "Question", "name": "(Scenario: founder with a hardcoded menu) Why does remote menu configuration matter more than it initially appears?", "acceptedAnswer": { "@type": "Answer", "text": "Hardcoded menu data requires a full app store cycle for adjustment, while remote configuration enables immediate response." } },
-    { "@type": "Question", "name": "(Scenario: founder relying on intuition for checkout design decisions) Should a restaurant ordering app founder rely on intuition or structured testing for checkout and upsell decisions?", "acceptedAnswer": { "@type": "Answer", "text": "Structured A/B testing against real customer segments is more reliable than intuition or generic e-commerce benchmarks." } },
-    { "@type": "Question", "name": "(Scenario: founder wondering why this gap isn't caught earlier) Why is order-funnel infrastructure easy to underweight during MVP scoping?", "acceptedAnswer": { "@type": "Answer", "text": "It has nothing to show in a launch demo before real customers exist, making it easy to deprioritize during initial scoping." } }
+    {"@type": "Question", "name": "(Scenario: founder of a restaurant group) Should we build a native app or start with web ordering?", "acceptedAnswer": {"@type": "Answer", "text": "Start with fast mobile web ordering and add a native app for regulars once the shared back end works."}},
+    {"@type": "Question", "name": "(Scenario: founder choosing kitchen integration) Is a tablet in the restaurant good enough?", "acceptedAnswer": {"@type": "Answer", "text": "It is fine to start, but plan for POS or kitchen display integration with alerts and automatic cancellation."}},
+    {"@type": "Question", "name": "(Scenario: founder reviewing legal duties) Do we have to show allergen information in the app?", "acceptedAnswer": {"@type": "Answer", "text": "In the EU, mandatory food information including allergens must be available before a distance order is concluded."}},
+    {"@type": "Question", "name": "(Scenario: restaurant overwhelmed on Friday nights) How can the app stop us from receiving more orders than we can cook?", "acceptedAnswer": {"@type": "Answer", "text": "Use dynamic preparation times, slot limits, scheduled orders and a pause button."}},
+    {"@type": "Question", "name": "(Scenario: founder planning delivery) Should we run our own couriers?", "acceptedAnswer": {"@type": "Answer", "text": "Only if logistics is your strategy; restaurant drivers or delivery partners are simpler starting points."}}
   ]
 }
 </script>

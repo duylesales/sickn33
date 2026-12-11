@@ -65,16 +65,15 @@ Moerdijk's industrial estate is a genuinely dense integration environment by Dut
 
 This combines European project governance with Southeast Asian engineering talent, applied to the unglamorous but decisive integration work that determines whether a logistics platform actually works. Review the approach on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Irish Healthtech Firm's Fragmented Data Layer
 
-Fiontar Sláinte Teoranta, a healthtech company based in Cork, Ireland, faced a structurally similar problem in a different industry: a patient-monitoring platform needed to present a unified view of data arriving from hospital electronic health record systems, home monitoring devices, and a legacy scheduling system, none of which were built to reconcile with each other. An earlier outsourced rebuild had focused entirely on the patient-facing interface and treated data integration as a follow-on phase, and the result was a polished app showing inconsistent, sometimes contradictory information pulled from sources that disagreed.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A healthtech company based in Cork, Ireland faced a structurally similar problem in a different industry: a patient-monitoring platform needed to present a unified view of data arriving from hospital electronic health record systems, home monitoring devices, and a legacy scheduling system, none of which were built to reconcile with each other. An earlier outsourced rebuild had focused entirely on the patient-facing interface and treated data integration as a follow-on phase, and the result was a polished app showing inconsistent, sometimes contradictory information pulled from sources that disagreed.
 
 Manifera was brought in to rebuild the integration layer first, running a full data-authority audit across the three source systems and implementing an event-driven architecture with explicit per-source freshness indicators, before touching the patient-facing interface at all. Data consistency complaints from clinical staff dropped by more than 90% within the first two months post-launch, and the platform's monitoring-alert reliability - previously undermined by conflicting source data - became trustworthy enough that clinical staff began relying on it as a primary source rather than a secondary check.
-
-> *"We'd already paid for a beautiful interface once. What we actually needed was for the data underneath it to agree with itself, and that's the part nobody had actually solved."*
-> - **Head of Digital Health, Fiontar Sláinte Teoranta, Ireland**
 
 ## Greenfield Rebuild vs. Manifera's Integration-First Outsourcing
 

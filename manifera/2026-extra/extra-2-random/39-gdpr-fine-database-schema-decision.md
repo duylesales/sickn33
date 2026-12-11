@@ -43,16 +43,15 @@ The compounding factor specific to Article 25 exposure is that regulators increa
 
 This is Dutch Management × Vietnamese Mastery - regulatory-grade governance applied at the architecture layer where compliance debt actually originates. Review how governance is structured on [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cologne Retail Platform's Deletion-Request Crisis
 
-Rheinfeld Commerce, a Cologne-based e-commerce platform, received a regulatory inquiry after failing to fully action a customer's data deletion request within the required timeframe - the customer's data existed in the primary database, two analytics replicas, and an email marketing integration, none of which were connected by a documented deletion pathway. The CFO faced a potential fine and an urgent remediation timeline dictated by the regulator, not the company.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cologne-based e-commerce platform received a regulatory inquiry after failing to fully action a customer's data deletion request within the required timeframe - the customer's data existed in the primary database, two analytics replicas, and an email marketing integration, none of which were connected by a documented deletion pathway. The CFO faced a potential fine and an urgent remediation timeline dictated by the regulator, not the company.
 
 Manifera was engaged to conduct an emergency schema audit, mapping every location where personal data was replicated and building a unified deletion and access-request pathway across all systems within six weeks. The Amsterdam governance layer worked directly with Rheinfeld's legal counsel to document the remediation for the regulator, which contributed to a reduced administrative fine rather than a maximum-tier penalty, and Manifera subsequently implemented data-protection-by-design review as a standing requirement for all future schema changes.
-
-> *"We found out the hard way that 'the data is somewhere in the system' isn't an answer a regulator accepts. Now we can answer a deletion request in days instead of scrambling for weeks."*
-> - **CFO, Rheinfeld Commerce**
 
 ## Legacy Agency vs. Manifera Pod
 

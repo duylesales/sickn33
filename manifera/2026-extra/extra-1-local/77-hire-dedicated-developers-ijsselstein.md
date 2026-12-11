@@ -43,16 +43,15 @@ The third is a reference check focused specifically on sustained performance ove
 
 This is Dutch Management × Vietnamese Mastery - a hiring bar built to predict month eight, not just week one. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swiss Business-Services Firm's Communication Gap
 
-Alpina Business Solutions AG, a business-services technology company based in Zurich, Switzerland, had hired a dedicated developer who passed a strong technical coding test but struggled badly with ambiguous requirements, frequently guessing at intent rather than asking clarifying questions, producing rework the standard screening process never surfaced.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A business-services technology company based in Zurich, Switzerland had hired a dedicated developer who passed a strong technical coding test but struggled badly with ambiguous requirements, frequently guessing at intent rather than asking clarifying questions, producing rework the standard screening process never surfaced.
 
 Manifera restructured the client's hiring process around a live communication assessment and an ownership-scored take-home exercise, in addition to the technical screen. The next two developers hired under the new process both demonstrated strong clarifying-question behavior from week one, and the VP of Engineering reported measurably less rework tied to misunderstood requirements.
-
-> *"He could absolutely code. What he couldn't do was tell us when something didn't make sense, and that gap cost us more than a coding mistake ever would have."*
-> - **VP of Engineering, Alpina Business Solutions AG, Switzerland**
 
 ## Resume-Plus-Coding-Test vs. Manifera's Long-Term-Fit Screening
 

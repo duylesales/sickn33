@@ -41,16 +41,15 @@ The other decision a CFO needs visibility into is technology stack selection for
 
 This is a bridge between European business standards and APAC development velocity, built specifically so a Den Haag CFO gets predictable, phase-by-phase cost control instead of a single opaque number. Learn more about how engagements are structured on our [way of working page](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Belgian Legal-Tech Platform That Discovered Its Compliance Gap During a Client Audit
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A legal-tech company based in Brussels, Belgium had commissioned a bespoke case-management platform from a regional development shop under a single fixed-price contract with no phased milestones. The vendor delivered functional software, but during a client security audit eight months post-launch, the company discovered access control was enforced only in the application's UI layer - any user with direct database access could bypass permissions entirely, and there was no audit log of who had viewed which case files.
 
 Manifera was brought in to remediate the architecture, rebuilding access control and audit logging at the data layer using row-level security policies that can't be bypassed regardless of entry point, and migrating the platform onto EU-based infrastructure with explicit data residency guarantees. The company passed its next compliance audit with no findings, and the remediation was delivered across three fixed-scope phases with cost visibility at each stage.
-
-> *"The original vendor gave us a price. Manifera gave us a price we could actually defend to an auditor and to our board. That distinction turned out to matter enormously."*
-> - **CFO, Legal-Tech Company, Belgium**
 
 ## Fixed-Bid Agency Contract vs. Manifera Pod
 

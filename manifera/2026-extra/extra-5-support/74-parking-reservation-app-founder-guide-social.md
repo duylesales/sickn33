@@ -1,17 +1,23 @@
-🚨 You spent 3 months perfecting your parking reservation app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Myth vs fact: building a parking reservation app 🅿️
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+❌ **Myth:** The map and the booking flow are the product.
+✅ **Fact:** The arrival is the product. A paid booking in front of a closed barrier, with a queue behind it, is the most damaging moment your app can produce. Design the access method and its fallback first.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+❌ **Myth:** Your inventory is yours.
+✅ **Fact:** You sell spaces that belong to operators. Start with a fixed quota per operator, move to periodic or real-time availability later, and model capacity per facility per time slot rather than numbered bays.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+❌ **Myth:** App store review makes price changes slow.
+✅ **Fact:** Apple says it typically reviews at least half of submissions within 24 hours and 90 percent within 48 hours. Prices, quotas and grace periods should come from your server anyway.
 
-👉 Read the non-technical founder's guide to building a parking reservation app app: https://www.manifera.com/blog/parking-reservation-app-founder-guide
+❌ **Myth:** A license plate is just a field.
+✅ **Fact:** Linked to a person or account, it is personal data under the GDPR. Decide purpose, retention and sharing before launch.
 
-#PropTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+❌ **Myth:** Overstay fees are easy to charge later.
+✅ **Fact:** Charges after the driver has left need the card saved correctly for merchant-initiated transactions at booking.
+
+❌ **Myth:** Street parking is the same product with a different map.
+✅ **Fact:** In the Netherlands, parking rights are typically registered through the Nationaal Parkeer Register so enforcement can check them. An outage can mean fines for your customers.
+
+👉 Read the guide: https://www.manifera.com/blog/parking-reservation-app-founder-guide
+
+#ParkingTech #Mobility #MobileAppDevelopment #SmartCity #Manifera

@@ -1,17 +1,23 @@
-🚨 You spent 3 months perfecting your carsharing app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+One car-sharing trip, minute by minute, and the system behind each step. 🚗
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+**T-3 days** A new member signs up. Identity, driving licence and payment method are verified in a few minutes on the phone. Rules come from the insurer and are configurable.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**T-0, 08:00** The member finds a car nearby. The model supports the operating style chosen on day one: round-trip, one-way, free-floating or peer-to-peer.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+**08:02** Unlock in an underground garage with no signal. It works, because a Bluetooth key was delivered to the phone in advance. Keys expire and can be revoked.
 
-👉 Read the non-technical founder's guide to building a carsharing app app: https://www.manifera.com/blog/carsharing-app-founder-guide
+**08:04** Pre-trip photos from set angles. Existing scratches recorded with time and location.
 
-#MobilityTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+**08:05 to 09:10** Trip. Telematics records fuel or charge and mileage. Location is collected for clear purposes, in line with EDPB guidance on connected vehicles.
+
+**09:12** End of trip. Post-trip photos, parking position, lights off. The final amount is charged without the member present, which only works if the card was saved for later charges.
+
+**Three weeks later** A parking fine arrives, addressed to the vehicle owner. The trip history matches the time and place to the member, and the fine is transferred or recharged according to the terms.
+
+**Every day in between** Operations staff clean, charge, repair and relocate cars from a live fleet view with tasks and remote commands.
+
+The app is a small part of this timeline.
+
+👉 Read the guide: https://www.manifera.com/blog/carsharing-app-founder-guide
+
+#CarSharing #MobilityTech #ConnectedCar #MobileAppDevelopment #Manifera

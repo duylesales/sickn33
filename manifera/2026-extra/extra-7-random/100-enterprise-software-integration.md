@@ -47,16 +47,15 @@ A CTO evaluating an integration proposal should look specifically for how much o
 
 This is Dutch Management × Vietnamese Mastery: architectural discipline that scopes the real complexity of an integration correctly upfront, paired with execution capacity that builds it to survive real operating conditions. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper API integration services turn a fragile point-to-point connection into durable infrastructure.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Nicosia Distributor's Silent Data Drift
 
-Ενοποιημένη Διανομή Λευκωσίας ΑΕ, a Nicosia-based industrial distribution company, had integrated its legacy inventory system with a new order-management platform two years earlier using a straightforward, happy-path API sync, and discovered during a routine audit that inventory counts had been silently drifting out of sync for months due to unhandled timeout errors during peak load.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Nicosia-based industrial distribution company had integrated its legacy inventory system with a new order-management platform two years earlier using a straightforward, happy-path API sync, and discovered during a routine audit that inventory counts had been silently drifting out of sync for months due to unhandled timeout errors during peak load.
 
 Manifera rebuilt the integration with idempotency keys, explicit retry logic, and monitoring on the sync process itself, along with a clear data-ownership model specifying the legacy system as authoritative for on-hand inventory and the order-management platform as authoritative for reservations. Sync failures now trigger alerts within minutes rather than being discovered months later during an audit, and inventory drift has been eliminated.
-
-> *"We didn't know we had a problem until an audit found six months of drift between two systems that were supposedly in sync the whole time. The fix wasn't a better API call - it was actually deciding which system was allowed to be right about what."*
-> - **CTO, Ενοποιημένη Διανομή Λευκωσίας ΑΕ, Cyprus**
 
 ## Happy-Path API Connections vs. Manifera's Durable Integration Architecture
 

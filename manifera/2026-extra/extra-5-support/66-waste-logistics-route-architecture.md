@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale wi
 
 This is Dutch Management × Vietnamese Mastery applied to waste logistics platform development itself: governance that scopes routing architecture around genuine field-data reliability requirements from the start, paired with execution capable of building sophisticated, real-time reconciliation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for waste logistics and collection-fleet platforms.
 
-## Case Study: A Lucerne Operator's Routing Architecture Correction
+## Illustrative Scenario: A Lucerne Operator's Routing Architecture Correction
 
-Abfalllogistik Luzern, a Lucerne-based waste collection logistics operator, had built an initial routing platform around a static, pre-planned daily route generated each morning from available sensor data, sufficient to demonstrate efficient routing during early pilot testing across a small, predictable set of bins reporting on a consistent schedule. Once the platform expanded to its first full service area with genuinely variable sensor reporting intervals and fill rates, drivers and dispatchers began reporting recurring overflow complaints alongside wasted stops at bins that turned out to be nearly empty.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Lucerne-based waste collection logistics operator had built an initial routing platform around a static, pre-planned daily route generated each morning from available sensor data, sufficient to demonstrate efficient routing during early pilot testing across a small, predictable set of bins reporting on a consistent schedule. Once the platform expanded to its first full service area with genuinely variable sensor reporting intervals and fill rates, drivers and dispatchers began reporting recurring overflow complaints alongside wasted stops at bins that turned out to be nearly empty.
 
 Manifera's Amsterdam team rebuilt the platform's core routing architecture around a mutable, continuously reconciled route representation, adding cost-aware reconciliation logic and live dispatch update capability for drivers already mid-shift, alongside the operational tooling needed for dispatchers to review and confirm reconciliation decisions when needed.
 
-> *"Our pilot bins reported like clockwork every morning, so a route generated once a day looked perfectly efficient. It wasn't until we had a real service area with sensors reporting at all different times that we understood the problem wasn't our route-planning algorithm, it was that our system had no way to update a route once a truck was already out on it."*
-> - **CTO, Abfalllogistik Luzern**
-
-Abfalllogistik Luzern's rebuilt platform reduced both overflow complaints and wasted stops measurably within its first full reconciliation-enabled service cycle, and the platform now validates every new routing change against simulated intermittent sensor-reporting conditions before deployment, not just predictable morning-batch test data.
+The company's rebuilt platform reduced both overflow complaints and wasted stops measurably within its first full reconciliation-enabled service cycle, and the platform now validates every new routing change against simulated intermittent sensor-reporting conditions before deployment, not just predictable morning-batch test data.
 
 ## Static, Pre-Planned Routing vs. Real-Time Reconciliation Architecture
 

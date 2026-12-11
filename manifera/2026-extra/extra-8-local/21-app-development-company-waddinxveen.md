@@ -62,16 +62,15 @@ Industry experience across custom app engagements consistently shows a few patte
 
 This is Dutch-managed governance paired with Vietnam-built engineering velocity - a structure designed so the process discipline that actually determines project outcomes is visible before you commit, not discovered in month three. Learn more about how Manifera structures a build on the [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swiss SaaS Company's Scope-Creep Rescue
 
-Alptrace Workflows AG, a workflow-automation SaaS company based in Zurich, Switzerland, had signed a fixed-price contract with a boutique app development company for a companion mobile app, with no defined process for handling scope changes. By month three, an accumulation of "small" feature requests had pushed the actual build nearly 50% beyond the original quote, with the vendor and the product team disputing which changes counted as "in scope."
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A workflow-automation SaaS company based in Zurich, Switzerland had signed a fixed-price contract with a boutique app development company for a companion mobile app, with no defined process for handling scope changes. By month three, an accumulation of "small" feature requests had pushed the actual build nearly 50% beyond the original quote, with the vendor and the product team disputing which changes counted as "in scope."
 
 Manifera took over the remaining build, first producing a proper technical specification with an explicit change-request mechanism, then staffing a dedicated pod against it. The rebuilt scope process let the product team keep iterating on real feedback without triggering a renegotiation every sprint, and the app shipped nine weeks later than originally planned but with a contract structure that made every subsequent change transparent and priced upfront.
-
-> *"We didn't need a vendor who never changed scope - no real product avoids that. We needed one where a scope change didn't turn into an argument about the invoice."*
-> - **Head of Product, Alptrace Workflows AG, Switzerland**
 
 ## Boutique Local Agency vs. Manifera Pod
 

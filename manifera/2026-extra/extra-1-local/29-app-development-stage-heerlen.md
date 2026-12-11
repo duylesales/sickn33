@@ -41,16 +41,15 @@ The correct staged architecture treats each stage transition as a gate with defi
 
 Manifera is Dutch-managed, Vietnam-built: the governance layer ensures no stage gets quietly skipped under deadline pressure, while the execution layer keeps velocity high enough that proper staging never feels like it's slowing the roadmap down. Learn more about our staged approach on our [mobile app development page](https://www.manifera.com/services/mobile-app-development/) and our broader [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Warsaw Insurtech That Rebuilt Its Security Layer Mid-Launch
 
-A Warsaw-based insurtech startup had its "MVP" - really a rushed prototype relabeled - already live and processing real policyholder data when a prospective enterprise partner's due diligence team flagged the absence of any documented security testing. The original development team had moved straight from concept to what they called launch in under ten weeks, with no formal MVP-stage security or load-testing gate.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Warsaw-based had its "MVP" - really a rushed prototype relabeled - already live and processing real policyholder data when a prospective enterprise partner's due diligence team flagged the absence of any documented security testing. The original development team had moved straight from concept to what they called launch in under ten weeks, with no formal MVP-stage security or load-testing gate.
 
 Manifera was engaged to close the gap without taking the app offline. We ran a full OWASP mobile security assessment in parallel with live operations, restructured the authentication and data-handling layers to pass a documented audit, and built a load-testing baseline the partner's due diligence team could review. The partnership integration closed six weeks later, backed by documentation that hadn't existed before.
-
-> *"We thought we'd already launched. What we'd actually done was skip the stage that would have caught this before a partner's lawyers did."*
-> - **VP of Engineering, insurtech startup, Warsaw, Poland**
 
 ## Skip-the-Stages Vendor vs. Manifera Stage-Gated Pod
 

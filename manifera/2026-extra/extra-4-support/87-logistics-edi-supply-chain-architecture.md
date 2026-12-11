@@ -42,7 +42,7 @@ A platform without genuine EDI capability faces a direct, practical business con
 
 ## Why This Gap Recurs Specifically Among Newer, Technically Modern Engineering Teams
 
-A specific reason this architectural mismatch shows up repeatedly among logistics technology startups specifically, as it did at Logistyka Cyfrowa Bydgoszcz below: a strong, technically modern engineering team naturally gravitates toward the integration approach they find most technically elegant and maintainable, and REST APIs genuinely are, from a pure engineering craftsmanship perspective, a more modern, more pleasant technology to build and maintain than EDI's older, more idiosyncratic format conventions. This is a genuinely reasonable engineering preference in isolation, but it can quietly substitute the team's own technical preference for a deliberate, market-informed decision about what the platform's actual target trading partners genuinely require, precisely the kind of substitution that's invisible until a real trading partner relationship surfaces the gap between engineering preference and market reality.
+A specific reason this architectural mismatch shows up repeatedly among logistics technology startups specifically, as it did at the company below: a strong, technically modern engineering team naturally gravitates toward the integration approach they find most technically elegant and maintainable, and REST APIs genuinely are, from a pure engineering craftsmanship perspective, a more modern, more pleasant technology to build and maintain than EDI's older, more idiosyncratic format conventions. This is a genuinely reasonable engineering preference in isolation, but it can quietly substitute the team's own technical preference for a deliberate, market-informed decision about what the platform's actual target trading partners genuinely require, precisely the kind of substitution that's invisible until a real trading partner relationship surfaces the gap between engineering preference and market reality.
 
 This is a specific instance of a broader pattern worth naming directly across several of the technical architecture case studies in this collection: a team's own genuine technical preferences and a market's actual, sometimes less technically elegant real-world requirements aren't automatically aligned, and a founding team benefits from deliberately and explicitly separating "what technology do we personally prefer to build" from "what does our actual target market genuinely require," rather than assuming the two questions have the same answer by default.
 
@@ -59,16 +59,15 @@ This is a specific, practical reason a logistics technology company with genuine
 
 This is Dutch Management × Vietnamese Mastery applied to logistics platform development itself: governance that scopes integration architecture around genuine real-world trading partner technology realities, paired with execution capable of building both EDI and modern API infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for logistics and supply chain technology platforms.
 
-## Case Study: A Bydgoszcz Logistics Startup's Integration Correction
+## Illustrative Scenario: A Bydgoszcz Logistics Startup's Integration Correction
 
-Logistyka Cyfrowa Bydgoszcz, a Bydgoszcz-based logistics technology startup, had built its platform's integration layer around a modern REST API approach exclusively, assuming trading partners would readily adopt this integration method. Pursuing a partnership with a large, established retail chain, the company discovered the retailer's own systems were built entirely around EDI, with no organizational flexibility to accommodate the startup's API-only integration preference, threatening to lose the partnership opportunity entirely.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Bydgoszcz-based logistics technology startup had built its platform's integration layer around a modern REST API approach exclusively, assuming trading partners would readily adopt this integration method. Pursuing a partnership with a large, established retail chain, the company discovered the retailer's own systems were built entirely around EDI, with no organizational flexibility to accommodate the startup's API-only integration preference, threatening to lose the partnership opportunity entirely.
 
 Manifera's Amsterdam team built genuine EDI transaction set support into the platform, including trading-partner-specific mapping capability, while retaining the existing modern API infrastructure for partners preferring that integration method, positioning the platform to serve both integration approaches within the same underlying system.
 
-> *"We'd assumed our API-first approach was simply the modern, better way to integrate, and didn't realize how much of our actual target market was going to need EDI regardless of our own preference. Losing that first big retail partnership almost happened before we understood we needed to meet trading partners where they actually were, not where we wished they were."*
-> - **CTO, Logistyka Cyfrowa Bydgoszcz**
-
-Logistyka Cyfrowa Bydgoszcz completed its retail partnership following the EDI capability build, and the company has since onboarded several additional established trading partners that specifically required EDI integration, directly expanding its addressable market beyond what its original API-only architecture would have supported.
+The company completed its retail partnership following the EDI capability build, and the company has since onboarded several additional established trading partners that specifically required EDI integration, directly expanding its addressable market beyond what its original API-only architecture would have supported.
 
 ## API-Only Architecture vs. Dual-Standard Integration Architecture
 

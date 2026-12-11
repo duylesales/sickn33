@@ -43,16 +43,15 @@ The third is comprehensive audit logging specifically designed to support incide
 
 This is Dutch Management × Vietnamese Mastery - SaaS engineering rigor matched to genuine process-safety stakes. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Chemical-Sector Firm's Data Integrity Gap
 
-Chimie Process Occitanie SAS, a chemical-process technology company based near Toulouse, France, had outsourced a process-monitoring SaaS platform to a team applying standard CRUD-application data-handling practices, and a subtle unvalidated sensor-data ingestion bug produced inaccurate readings for several hours before being caught manually, an incident that could have had operational safety consequences under different conditions.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A chemical-process technology company based near Toulouse, France had outsourced a process-monitoring SaaS platform to a team applying standard CRUD-application data-handling practices, and a subtle unvalidated sensor-data ingestion bug produced inaccurate readings for several hours before being caught manually, an incident that could have had operational safety consequences under different conditions.
 
 Manifera rebuilt the ingestion pipeline with end-to-end validation, redundant verification for safety-relevant thresholds, and comprehensive audit logging designed specifically for incident reconstruction. The following twelve months of operation produced zero data-integrity incidents, with the audit logging specifically credited by the client's safety team as meeting their internal investigation standards.
-
-> *"The bug wasn't dramatic. It just quietly showed the wrong number for a few hours, and in our world, the wrong number is not a cosmetic issue. That distinction had to be built into the engineering standard, not assumed."*
-> - **VP of Engineering, Chimie Process Occitanie SAS, France**
 
 ## Default CRUD-App Rigor vs. Manifera's Process-Safety Standard
 

@@ -64,16 +64,15 @@ This is precisely why founders who've built consumer or B2B SaaS products before
 
 This is Dutch Management × Vietnamese Mastery applied to telehealth platform development itself: governance that closes the gap between healthcare compliance requirements and actual system architecture, paired with execution that builds the underlying data model correctly from the start. Explore Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) approach for healthtech platforms.
 
-## Case Study: A Groningen Founder's Platform Correction
+## Illustrative Scenario: A Groningen Founder's Platform Correction
 
-A non-technical founder at Groningen-based startup Martinitoren Health had built an initial telehealth platform prototype using a generic video conferencing SDK and a basic booking calendar, believing the "healthcare part" could be layered on once the platform had early user traction. A conversation with a prospective healthcare insurance partner, who asked directly about NEN 7510 alignment and structured care-episode data for reimbursement purposes, revealed that neither existed in any retrofittable form in the current build.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Groningen-based startup had built an initial telehealth platform prototype using a generic video conferencing SDK and a basic booking calendar, believing the "healthcare part" could be layered on once the platform had early user traction. A conversation with a prospective healthcare insurance partner, who asked directly about NEN 7510 alignment and structured care-episode data for reimbursement purposes, revealed that neither existed in any retrofittable form in the current build.
 
 Manifera's Amsterdam team, engaged for a platform rebuild, replaced the video infrastructure with a healthcare-appropriate provider offering the necessary security documentation, restructured the data model around auditable care episodes rather than generic call logs, and built jurisdiction-aware licensing checks directly into the booking flow. The rebuilt platform passed the insurance partner's technical review on the first submission.
 
-> *"I'd genuinely thought healthcare was a checkbox we'd add later, like a terms-of-service page. It turned out to be the actual architecture, and building it in from the start the second time took less time than the first prototype had, because we weren't fighting the data model we'd already built."*
-> - **Founder, Martinitoren Health**
-
-Martinitoren Health's founder now involves engineering directly in every compliance and partnership conversation, rather than treating legal and technical planning as separate tracks that only reconcile at the end.
+The company's founder now involves engineering directly in every compliance and partnership conversation, rather than treating legal and technical planning as separate tracks that only reconcile at the end.
 
 ## Generic Video App vs. Compliant Telehealth Platform
 

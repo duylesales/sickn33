@@ -70,16 +70,15 @@ Manifera structures software development outsourcing around a clear division of 
 
 This is Dutch-governed accountability paired with Southeast Asian delivery velocity, purpose-built for teams whose product deadlines are set by a marketing calendar rather than an engineering one. Read more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Outdoor-Recreation Retailer's Festival-Season Launch
 
-Lacustre Sports SAS, an outdoor and watersports retail company based in Annecy, France, faced a near-identical problem: a summer lake-festival sponsorship campaign was booked months in advance, but the mobile booking feature the campaign was meant to promote kept slipping against an internal engineering team stretched across three simultaneous priorities.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An outdoor and watersports retail company based in Annecy, France faced a near-identical problem: a summer lake-festival sponsorship campaign was booked months in advance, but the mobile booking feature the campaign was meant to promote kept slipping against an internal engineering team stretched across three simultaneous priorities.
 
 Manifera's Amsterdam architects triaged the feature scope against the fixed festival date within the first two weeks, splitting off two enhancement items that were not launch-critical, while the Ho Chi Minh City pod built the core booking flow on a weekly demo cadence visible to the marketing team throughout. Load testing two weeks before the festival caught a booking-concurrency limit that would have failed under real festival-day traffic, and the feature launched on schedule with no incidents during the festival's peak weekend.
-
-> *"We had missed two campaign dates in the previous year before working with Manifera. Having marketing and engineering looking at the same weekly demo, instead of finding out about delays after the fact, was the actual fix - not just more engineers."*
-> - **CMO, Lacustre Sports SAS, France**
 
 ## In-House-Only Delivery vs. Manifera Outsourced Pod
 

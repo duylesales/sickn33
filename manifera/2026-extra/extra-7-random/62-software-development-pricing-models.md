@@ -45,16 +45,15 @@ A CFO evaluating pricing model options should specifically ask, honestly, how we
 
 This is Dutch Management × Vietnamese Mastery: European honesty about matching pricing structure to genuine project uncertainty, paired with execution capacity that delivers transparently under whichever model actually fits. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how genuinely matched pricing models deliver real budget certainty instead of illusory certainty that relocates to change orders later.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Debrecen Manufacturer's Padded Fixed Price
 
-Ipari Rendszerek Debrecen Kft., a Debrecen-based manufacturer, had insisted on fixed-price pricing for a project with genuinely unclear, still-evolving requirements around a new production-planning module, and received a quote padded substantially above what the actual, eventually-clarified work turned out to require, since the vendor had priced in protection against the genuine uncertainty the CFO's fixed-price preference had forced into the number.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Debrecen-based manufacturer had insisted on fixed-price pricing for a project with genuinely unclear, still-evolving requirements around a new production-planning module, and received a quote padded substantially above what the actual, eventually-clarified work turned out to require, since the vendor had priced in protection against the genuine uncertainty the CFO's fixed-price preference had forced into the number.
 
 Manifera's subsequent engagement for the company's next project proposed a hybrid structure - fixed-price for the well-understood integration components, time-and-materials with weekly budget transparency for the genuinely exploratory planning-logic components. The final cost came in below the padded fixed-price quote's amount, while the CFO retained accurate, ongoing visibility into the uncertain portion throughout.
-
-> *"We wanted budget certainty so badly we paid for a fixed number on something nobody could have actually specified in detail yet. The quote was padded to cover exactly that uncertainty, and we paid for it whether or not it ever showed up. The hybrid approach the second time actually cost us less and gave us more real visibility."*
-> - **CFO, Ipari Rendszerek Debrecen Kft., Hungary**
 
 ## Default Fixed-Price Selection vs. Manifera's Requirements-Matched Pricing
 

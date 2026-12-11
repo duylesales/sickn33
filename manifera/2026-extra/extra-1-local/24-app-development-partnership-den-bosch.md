@@ -41,16 +41,15 @@ For a CFO, the financial signal to look for in a proposal isn't the lowest headl
 
 This is the Dutch-managed, Vietnam-built model applied to the full lifecycle of an app, not just its first release. Review the ongoing engagement structure via [Manifera's way of working](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Field-Service App That Cost More to Maintain Than to Build
 
-Alpen Praezisionsteile AG, an Austrian precision-manufacturing company with a growing Benelux service network based near Den Bosch, had paid a fixed-price vendor to build a field-technician app for job scheduling and parts inventory. The build shipped on time and on budget - but every subsequent change request over the following year, including a mandatory iOS update after Apple deprecated an API the app relied on, came back at rates the CFO described as "a different company than the one we hired."
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Austrian precision-manufacturing company with a growing Benelux service network based near Den Bosch had paid a fixed-price vendor to build a field-technician app for job scheduling and parts inventory. The build shipped on time and on budget - but every subsequent change request over the following year, including a mandatory iOS update after Apple deprecated an API the app relied on, came back at rates the CFO described as "a different company than the one we hired."
 
 Manifera's team conducted a full architecture audit, found the original build had hardcoded backend calls throughout the UI layer with no BFF separation, and restructured the integration layer during a planned feature update rather than as a standalone remediation project - keeping the cost inside the existing budget envelope. The Amsterdam team then built a three-year maintenance and update cost model the CFO could actually put in a budget forecast.
-
-> *"For the first time, I had a number for what this app would cost us next year instead of a surprise invoice."*
-> - **CFO, Alpen Praezisionsteile AG**
 
 ## One-Off Vendor vs. Manifera Partnership
 

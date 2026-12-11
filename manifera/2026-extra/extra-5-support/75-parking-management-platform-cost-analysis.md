@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-rollout simulated load
 
 This is Dutch Management × Vietnamese Mastery applied to parking management platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and compliance requirements before a project begins, paired with execution capable of building genuinely production-ready platform infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for parking technology companies.
 
-## Case Study: A Bergen Company's Corrected Platform Budget
+## Illustrative Scenario: A Bergen Company's Corrected Platform Budget
 
-Parkeringsplattform Bergen, a Bergen-based parking technology company, had received an initial platform quote from a previous vendor validated against a single pilot facility, without a corresponding cost model for the company's actual projected multi-facility rollout or its ambition for expansion across multiple Norwegian and Swedish cities.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Bergen-based parking technology company had received an initial platform quote from a previous vendor validated against a single pilot facility, without a corresponding cost model for the company's actual projected multi-facility rollout or its ambition for expansion across multiple Norwegian and Swedish cities.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling availability-engine behavior, hardware integration diversity, and multi-city compliance requirements against the company's realistic rollout projections, revealing that the availability engine and compliance-rules engine alone represented a substantially larger investment than the original single-facility-validated quote had suggested.
 
-> *"Our pilot facility looked completely fine on its own. It wasn't until we modeled what actually happens across the dozens of facilities and different cities we actually wanted to serve that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a rollout date."*
-> - **CTO, Parkeringsplattform Bergen**
-
-Parkeringsplattform Bergen proceeded with a realistically scoped platform build meeting its actual scale and regulatory reach requirements, avoiding a rollout-day availability and compliance crisis its original single-facility-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and regulatory reach requirements, avoiding a rollout-day availability and compliance crisis its original single-facility-validated estimate would have risked.
 
 ## Single-Facility Validated Estimate vs. Realistic Scoped Estimate
 

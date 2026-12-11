@@ -1,17 +1,25 @@
-🚨 You spent 3 months perfecting your waste pickup app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+🧪 Lab notes: what decides whether a waste pickup app works on the street
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+**Observation 1:** The most common complaint is "my bin was not emptied". Without proof of service, every complaint becomes a return trip.
+**Finding:** Record every stop in the driver app with time and location, plus exception codes and a photo when a bin was not presented, blocked or contaminated. Compare resident reports with those records automatically.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**Observation 2:** Collection calendars kept in a separate spreadsheet drift away from the real routes.
+**Finding:** Generate calendars from the same planning system that drives the trucks.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+**Observation 3:** Separate collection keeps expanding. Under the EU Waste Framework Directive, bio-waste had to be collected separately by the end of 2023 and textiles from 1 January 2025.
+**Finding:** Model several waste streams per address, each with its own container, schedule and reporting.
 
-👉 Read the non-technical founder's guide to building a waste pickup app app: https://www.manifera.com/blog/waste-pickup-app-founder-guide
+**Observation 4:** Fill-level sensors are not always worth it.
+**Finding:** Pilot them on large public or commercial containers with irregular volumes and measure trips saved first.
 
-#Cleantech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+**Observation 5:** On-demand bulky pickup attracts unregistered collectors.
+**Finding:** In the Netherlands, check that partners are on the VIHB list and generate waste documentation from collection data.
+
+**Observation 6:** A working washing machine is not waste.
+**Finding:** Offer reuse options during booking, in line with the waste hierarchy.
+
+**Conclusion:** the driver app with offline support is the core product. Everything else depends on its data.
+
+👉 Read the guide: https://www.manifera.com/blog/waste-pickup-app-founder-guide
+
+#Cleantech #WasteManagement #CircularEconomy #MobileAppDevelopment #Manifera

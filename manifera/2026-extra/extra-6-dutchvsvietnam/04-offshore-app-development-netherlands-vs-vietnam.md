@@ -47,16 +47,15 @@ Finally, factor in governance overhead honestly, because a fair comparison doesn
 
 This is Dutch Management × Vietnamese Mastery in practice - the cost structure of Southeast Asian execution with the accountability structure of a Netherlands-headquartered technical governance layer. CTOs finalizing this decision can review the full model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Retail-Tech Company's Side-by-Side Decision
 
-Costa Retail Analytics, a Barcelona-based retail-tech company, had a signed budget for a customer loyalty app and two proposals in hand: a local Spanish/Dutch hybrid hiring plan and a Vietnam-based offshore pod. Their CTO couldn't get either vendor to lay out costs on comparable terms, and the board wanted a decision within three weeks.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Barcelona-based retail-tech company had a signed budget for a customer loyalty app and two proposals in hand: a local Spanish/Dutch hybrid hiring plan and a Vietnam-based offshore pod. Their CTO couldn't get either vendor to lay out costs on comparable terms, and the board wanted a decision within three weeks.
 
 Manifera built a direct, line-item comparison - fully-loaded engineer cost, ramp-up timeline, governance overhead, and attrition risk - against Costa's actual hiring market data. The offshore pod option came in at roughly 55% of the projected in-house cost over a nine-month build, with a four-week ramp versus an estimated five-month local hiring cycle. The CTO presented both numbers to the board directly; the offshore pod was approved within the week.
-
-> *"I didn't need to be sold on offshore. I needed the two numbers on the same page so the board could actually see the decision."*
-> - **CTO, Costa Retail Analytics, Barcelona**
 
 ## Netherlands In-House vs. Amsterdam-Governed Vietnam Pod
 

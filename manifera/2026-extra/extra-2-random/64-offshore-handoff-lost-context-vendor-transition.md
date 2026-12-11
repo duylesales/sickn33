@@ -43,16 +43,15 @@ The fourth mandate is infrastructure documentation-as-code: every infrastructure
 
 This is Dutch Management × Vietnamese Mastery: European governance discipline that treats knowledge transfer as a contractual requirement rather than a courtesy, paired with execution teams experienced at both building transferable codebases and taking over non-transferable ones from previous vendors. Learn more about [Manifera's approach to setting up offshore teams](https://www.manifera.com/about-us/setting-up-your-offshore-team/) and how transition risk is managed from the first sprint.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Geneva FinTech's Eighteen-Week Vacuum
 
-Altara Payments, a Geneva-based payment-processing platform, terminated their offshore vendor after eighteen months due to declining code quality and missed sprint commitments. A new vendor was selected and onboarded. The transition was expected to take six weeks. It took eighteen. The previous vendor's codebase had no architecture documentation, no runbooks, infrastructure managed through manual SSH configurations, and a deployment process involving a custom bash script that referenced environment variables stored in a local `.env` file on the previous DevOps engineer's laptop - a laptop that had been returned and wiped when the contract ended.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Geneva-based payment-processing platform terminated their offshore vendor after eighteen months due to declining code quality and missed sprint commitments. A new vendor was selected and onboarded. The transition was expected to take six weeks. It took eighteen. The previous vendor's codebase had no architecture documentation, no runbooks, infrastructure managed through manual SSH configurations, and a deployment process involving a custom bash script that referenced environment variables stored in a local `.env` file on the previous DevOps engineer's laptop - a laptop that had been returned and wiped when the contract ended.
 
 When Manifera was subsequently brought in as the third vendor, the team approached the engagement differently. Rather than attempting to reverse-engineer the full system before shipping, the pod ran a two-week architectural triage - mapping the most critical flows, the most dangerous code paths, and the infrastructure dependencies - then began shipping fixes and features against those mapped areas while continuing to document the rest of the system in parallel. The team was productive within four weeks rather than eighteen, because the context recovery was done selectively and in parallel with delivery rather than as a sequential blocking phase.
-
-> *"We lost eighteen weeks between our second and third vendor because nobody documented anything. With Manifera, the documentation started on day one - and they built it for the team that comes after them, not just for themselves."*
-> - **VP of Engineering, Altara Payments**
 
 ## Undocumented Vendor Transition vs. Governed Transition
 

@@ -45,16 +45,15 @@ A CEO greenlighting expansion into a new market often budgets localization as a 
 
 This is Dutch Management × Vietnamese Mastery: European rigor in architecting a product for genuine multi-market readiness, paired with execution capacity that delivers new-language launches quickly once that foundation exists. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and [mobile app development](https://www.manifera.com/services/mobile-app-development/) and how proper internationalization turns each new market launch into a translation task instead of an engineering project.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich SaaS Company's Market-by-Market Layout Fires
 
-Sprachen Software Zürich AG, a Zurich-based B2B SaaS company, had expanded into three European markets by translating its interface strings directly, only to face a recurring pattern with each launch - German text overflowing fixed-width buttons, incorrectly formatted dates confusing customers in a fourth planned market, and a growing backlog of layout bug fixes that made every new market launch slower than the one before it, not faster.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Zurich-based B2B SaaS company had expanded into three European markets by translating its interface strings directly, only to face a recurring pattern with each launch - German text overflowing fixed-width buttons, incorrectly formatted dates confusing customers in a fourth planned market, and a growing backlog of layout bug fixes that made every new market launch slower than the one before it, not faster.
 
 Manifera ran a full internationalization pass on the company's codebase - externalizing all user-facing strings, rebuilding layout components with flexible, content-driven sizing, and implementing locale-aware date, currency, and pluralization logic - before the company's next three planned market launches. Those subsequent launches shipped without the recurring layout and formatting fixes that had plagued every prior expansion, with each new market taking a fraction of the engineering time the earlier ones had required.
-
-> *"Every new market used to mean weeks of layout bug fixes we hadn't planned for, and it never got easier no matter how many languages we'd already shipped, because we were still translating into a codebase that fought us every time. Once the foundation was actually built for it, a new language became something our team could ship in days, not weeks."*
-> - **CEO, Sprachen Software Zürich AG, Switzerland**
 
 ## Translation-Only Localization vs. Manifera's Internationalization-First Localization
 

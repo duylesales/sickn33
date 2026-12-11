@@ -43,16 +43,15 @@ The governance question is what actually keeps CTOs up at night about offshore A
 
 This is Dutch Management × Vietnamese Mastery: European governance and accountability wrapped around a team built specifically for production AI work, not a generalist hire stretched across five disciplines. See how the model is structured on Manifera's [AI development](https://www.manifera.com/services/ai-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Platform's Six-Month Vacancy
 
-Havenlogic B.V., a port-logistics software provider based in Rotterdam, had a board-approved mandate to build an AI-driven container-routing optimization feature. The CTO opened a vacancy for a senior AI/ML engineer and spent six months screening candidates, losing two finalists to counter-offers from larger Randstad employers. Meanwhile the routing feature - meant to be a differentiator against a fast-moving competitor - sat untouched on the roadmap, and the board's patience with the "AI initiative" line item was visibly thinning.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A port-logistics software provider based in Rotterdam had a board-approved mandate to build an AI-driven container-routing optimization feature. The CTO opened a vacancy for a senior AI/ML engineer and spent six months screening candidates, losing two finalists to counter-offers from larger Randstad employers. Meanwhile the routing feature - meant to be a differentiator against a fast-moving competitor - sat untouched on the roadmap, and the board's patience with the "AI initiative" line item was visibly thinning.
 
 Manifera assembled an Autonomous Pod combining an MLOps engineer, a retrieval-architecture specialist, and an evaluation engineer, with Amsterdam-based leadership signing off on data handling given the sensitivity of shipment and customs data involved. The routing optimization feature - grounded in a hybrid model-plus-heuristics architecture with a proper evaluation harness - reached a production pilot in ten weeks, roughly a quarter of the time the unsuccessful local search had already consumed.
-
-> *"We spent six months trying to hire the one person who could do everything. We got the actual feature shipped in ten weeks once we stopped looking for that person."*
-> - **CTO, Havenlogic B.V., Rotterdam**
 
 ## In-House AI Hire vs. Manifera Offshore AI Pod
 

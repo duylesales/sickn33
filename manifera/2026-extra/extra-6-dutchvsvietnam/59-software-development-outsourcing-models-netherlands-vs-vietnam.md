@@ -47,16 +47,15 @@ Governance and oversight quality. This is where CTOs sometimes assume local hiri
 
 This is Dutch Management × Vietnamese Mastery: the oversight quality of a local hire with the cost and speed advantages a local search structurally can't match. Compare the full model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lisbon Insurtech's Parallel Hiring Test
 
-Atlântico Seguros Lda, a Lisbon-based insurtech, opened two local backend engineering vacancies at the same time it started a contained pilot with a Manifera Vietnam pod, deliberately running both paths to compare results directly. Twelve weeks later, one of the two local vacancies remained unfilled, and the filled one was still four weeks from independent productivity. The Manifera pod had been shipping production code since week four of the engagement, with the Amsterdam team having signed off on architecture alignment before the pod's first sprint.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Lisbon-based insurtech opened two local backend engineering vacancies at the same time it started a contained pilot with a Manifera Vietnam pod, deliberately running both paths to compare results directly. Twelve weeks later, one of the two local vacancies remained unfilled, and the filled one was still four weeks from independent productivity. The Manifera pod had been shipping production code since week four of the engagement, with the Amsterdam team having signed off on architecture alignment before the pod's first sprint.
 
 The CTO closed the second local vacancy and expanded the Manifera engagement to cover the capacity gap it was meant to fill, retaining the one successful local hire for a role requiring deep in-person stakeholder work the pod model wasn't designed for.
-
-> *"We didn't choose offshore because local hiring failed. We choose it now because we ran both and the comparison wasn't close."*
-> - **CTO, Atlântico Seguros Lda, Lisbon**
 
 ## Local Netherlands Hiring vs. Amsterdam-Governed Vietnam Pod
 

@@ -45,7 +45,7 @@ The phrase "technical debt" traces back to a specific origin worth revisiting, b
 
 The part of Cunningham's original metaphor that tends to get lost is the interest payment - his point wasn't just that shortcuts exist, it's that every shortcut left unpaid continues accruing a cost on every subsequent change to that code, exactly like unpaid financial debt accruing interest. A team that takes on debt deliberately and pays it down promptly, once the uncertainty it was hedging against resolves, uses debt the way Cunningham intended. A team that takes on debt and never revisits the decision is doing something meaningfully different from what the metaphor describes - not managing debt, but accumulating a permanent, compounding tax on every future sprint, without ever having consciously decided to carry that tax indefinitely.
 
-This distinction matters directly for the "innovate faster" conversation, because it reframes what leadership is actually asking for. A board asking for faster innovation isn't asking a team to take on more debt - teams generally already do that reflexively under any deadline pressure. They're implicitly asking whether the debt already on the books, much of it taken on without anyone consciously deciding to, has ever actually been paid down the way Cunningham's original metaphor assumed it eventually would be. Verlain Retail's checkout-module bottleneck, described below, is precisely this pattern: debt taken on at some point, for reasons that made sense at the time, that nobody had gone back to service since - exactly the failure mode Cunningham's interest-payment framing was meant to warn against.
+This distinction matters directly for the "innovate faster" conversation, because it reframes what leadership is actually asking for. A board asking for faster innovation isn't asking a team to take on more debt - teams generally already do that reflexively under any deadline pressure. They're implicitly asking whether the debt already on the books, much of it taken on without anyone consciously deciding to, has ever actually been paid down the way Cunningham's original metaphor assumed it eventually would be. The company's checkout-module bottleneck, described below, is precisely this pattern: debt taken on at some point, for reasons that made sense at the time, that nobody had gone back to service since - exactly the failure mode Cunningham's interest-payment framing was meant to warn against.
 
 ## Manifera's Approach: Making the Debt-to-Velocity Connection Explicit
 
@@ -54,14 +54,13 @@ This distinction matters directly for the "innovate faster" conversation, becaus
 
 This is Dutch Management × Vietnamese Mastery applied to the innovation-velocity question itself: business translation that reframes the real problem accurately, paired with execution that measurably restores the velocity leadership is actually asking for. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) practice.
 
-## Case Study: A Bordeaux Retailer's Reframed Roadmap Conversation
+## Illustrative Scenario: A Bordeaux Retailer's Reframed Roadmap Conversation
 
-Verlain Retail, a Bordeaux-based e-commerce company, had a board pushing for faster feature releases after two consecutive quarters of slipping roadmap commitments - a pressure the engineering team initially absorbed as a demand to simply work harder, without addressing why velocity had actually been declining.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bordeaux-based e-commerce company had a board pushing for faster feature releases after two consecutive quarters of slipping roadmap commitments - a pressure the engineering team initially absorbed as a demand to simply work harder, without addressing why velocity had actually been declining.
 
 Manifera's Amsterdam team ran a velocity audit, quantifying that features touching the checkout module took, on average, three times longer to ship than comparable features elsewhere in the codebase, tracing the gap to a specific tightly coupled, undocumented section of legacy code. The Vietnam pod spent six weeks refactoring that module into a more modular structure with proper test coverage. Subsequent checkout-related features shipped in line with the rest of the codebase's velocity.
-
-> *"The board wanted faster innovation. What they actually needed to hear was that one specific part of our codebase was quietly taxing every feature that touched it - and that's a fixable problem, not a motivation problem."*
-> - **CTO, Verlain Retail**
 
 Verlain's CTO now explicitly logs every deliberate shortcut against a named "interest payment" - a documented, scheduled point at which that specific piece of debt is revisited - rather than allowing shortcuts to accumulate as untracked, indefinite obligations the way the checkout module's debt had.
 

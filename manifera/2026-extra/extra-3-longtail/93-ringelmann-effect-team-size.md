@@ -47,7 +47,7 @@ A software engineering context can make individual contribution more visible tha
 
 A natural objection to applying century-old rope-pulling research to a modern, professional engineering team is that software developers are generally intrinsically motivated, career-invested professionals, not conscripted participants in a physical exertion experiment, and might reasonably be expected to be immune to the effect Ringelmann documented. Subsequent social loafing research addressed this objection directly, finding the effect persists, in a measurably reduced but still real form, even among motivated professionals and even on cognitively engaging tasks, not just physically effortful or tedious ones. The mechanism isn't primarily about laziness or lack of commitment - it's about diffusion of perceived responsibility, which operates to some degree regardless of how genuinely motivated an individual is, simply because the psychological sense of "my specific contribution matters and is visible" naturally weakens as the group around a person grows larger, independent of that person's underlying work ethic.
 
-This is precisely why the mitigation strategy that actually works isn't "hire more motivated people" - Makedonia Systems' team was already skilled and professionally invested, and the shortfall still occurred - but structural: rebuilding the conditions under which individual contribution remains visible and attributable, restoring the psychological mechanism the research identifies as the actual lever, rather than assuming the problem is a motivation deficit that better hiring or more inspiring leadership alone could solve.
+This is precisely why the mitigation strategy that actually works isn't "hire more motivated people" - the company' team was already skilled and professionally invested, and the shortfall still occurred - but structural: rebuilding the conditions under which individual contribution remains visible and attributable, restoring the psychological mechanism the research identifies as the actual lever, rather than assuming the problem is a motivation deficit that better hiring or more inspiring leadership alone could solve.
 
 ## Manifera's Approach: Structuring Teams to Preserve Individual Accountability at Scale
 
@@ -56,16 +56,15 @@ This is precisely why the mitigation strategy that actually works isn't "hire mo
 
 This is Dutch Management × Vietnamese Mastery applied to team-scaling dynamics itself: governance that structures growing teams to preserve individual accountability, paired with execution that maintains attributable ownership rather than diffusing responsibility as headcount increases. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) to scale without losing individual accountability.
 
-## Case Study: A Thessaloniki Company's Scaling Shortfall
+## Illustrative Scenario: A Thessaloniki Company's Scaling Shortfall
 
-Makedonia Systems, a Thessaloniki-based enterprise software company, had scaled its development team from seven to sixteen over a year, expecting roughly proportional output growth, but found feature delivery had increased by less than 40%, considerably below the expectation even after accounting for typical onboarding and coordination overhead.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Thessaloniki-based enterprise software company had scaled its development team from seven to sixteen over a year, expecting roughly proportional output growth, but found feature delivery had increased by less than 40%, considerably below the expectation even after accounting for typical onboarding and coordination overhead.
 
 Manifera's Amsterdam team, engaged to review the scaling shortfall, found that the larger team's structure had drifted toward a less individually attributable model - code review had become inconsistent and diffuse, with reviewers assuming someone else would catch issues, and feature ownership had become blurred across overlapping responsibilities. The team restructured around clearly attributable module ownership and individually accountable review responsibilities, restoring much of the missing output without any further headcount change.
 
-> *"We'd assumed the shortfall was pure coordination overhead, the Brooks's Law problem everyone already knows about. Restructuring for individual accountability, not just better communication tools, is what actually closed most of the remaining gap."*
-> - **VP of Engineering, Makedonia Systems**
-
-Makedonia Systems now explicitly evaluates individual attribution and ownership clarity whenever team size grows, treating motivation-loss risk as a distinct planning factor alongside the more commonly discussed coordination overhead, and specifically resists the instinct to treat the gap as a hiring or motivation problem rather than a structural one.
+The company now explicitly evaluates individual attribution and ownership clarity whenever team size grows, treating motivation-loss risk as a distinct planning factor alongside the more commonly discussed coordination overhead, and specifically resists the instinct to treat the gap as a hiring or motivation problem rather than a structural one.
 
 ## Coordination Loss vs. Motivation Loss in Growing Teams
 

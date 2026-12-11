@@ -43,16 +43,15 @@ For companies evaluating software development outsourcing services to close this
 
 This is Dutch Management × Vietnamese Mastery: disciplined DevOps governance paired with a team that ships robust automation fast. Review [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how CI/CD remediation engagements are delivered.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Namur Edtech's Release-Day Dread
 
-Scolara, a Namur-based edtech SaaS provider, had one senior engineer who owned the entire manual deployment process - a fifteen-step checklist built over four years, undocumented beyond his own memory. He'd been quietly planning to leave for another opportunity, and the CTO realized deploys would essentially stop the day he did.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
-Manifera's Amsterdam team designed a CI/CD pipeline with automated test gates, infrastructure as code, and canary deployment with automated rollback triggers. The Vietnam pod built and validated it against six months of Scolara's actual release history to make sure edge cases in their process were covered, not just the happy path. Deploy frequency rose from twice a month to several times a week, change-failure rate dropped by more than half, and when the senior engineer did leave two months later, releases continued without disruption.
+A Namur-based edtech SaaS provider had one senior engineer who owned the entire manual deployment process - a fifteen-step checklist built over four years, undocumented beyond his own memory. He'd been quietly planning to leave for another opportunity, and the CTO realized deploys would essentially stop the day he did.
 
-> *"We stopped being one resignation away from not being able to ship our own product."*
-> - **CTO, Scolara**
+Manifera's Amsterdam team designed a CI/CD pipeline with automated test gates, infrastructure as code, and canary deployment with automated rollback triggers. The Vietnam pod built and validated it against six months of the company's actual release history to make sure edge cases in their process were covered, not just the happy path. Deploy frequency rose from twice a month to several times a week, change-failure rate dropped by more than half, and when the senior engineer did leave two months later, releases continued without disruption.
 
 ## Legacy Agency vs. Manifera Pod
 

@@ -47,16 +47,15 @@ A CFO who examines these four factors specifically for a given system - evolutio
 
 This is Dutch Management × Vietnamese Mastery: European rigor in forecasting genuine ongoing costs, paired with execution capacity that builds systems with the code quality that keeps maintenance costs predictable. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how accurately calibrated maintenance budgeting prevents a recurring, compounding budget shortfall.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bydgoszcz Manufacturer's Underbudgeted Maintenance
 
-Systemy Produkcyjne Bydgoszcz S.A., a Bydgoszcz-based manufacturer, had budgeted software maintenance at 15% of development cost annually based on the standard industry rule of thumb, without accounting for the system's active ongoing feature development and its integration with six external supplier systems, and found actual annual maintenance cost running closer to 30% once both factors were fully counted, a recurring gap that compounded over three years before being addressed.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Bydgoszcz-based manufacturer had budgeted software maintenance at 15% of development cost annually based on the standard industry rule of thumb, without accounting for the system's active ongoing feature development and its integration with six external supplier systems, and found actual annual maintenance cost running closer to 30% once both factors were fully counted, a recurring gap that compounded over three years before being addressed.
 
 Manifera helped rebuild the maintenance budget using the four-factor framework, separating active development cost from pure maintenance and accounting explicitly for the integration surface's ongoing cost. The revised budget matched actual costs within 10% over the following two years, eliminating the recurring shortfall.
-
-> *"We budgeted off a rule of thumb that had nothing to do with our actual system. We had active development and six external integrations, and the generic percentage didn't know either of those things existed. Once we budgeted for what we actually had instead of a generic average, the surprises stopped."*
-> - **CFO, Systemy Produkcyjne Bydgoszcz S.A., Poland**
 
 ## Rule-of-Thumb Maintenance Budgeting vs. Manifera's Factor-Calibrated Budgeting
 

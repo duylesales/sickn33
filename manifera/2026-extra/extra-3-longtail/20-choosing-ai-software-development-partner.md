@@ -60,14 +60,13 @@ Akerlof's own paper, and the broader signaling and screening literature that fol
 
 This is Dutch Management × Vietnamese Mastery applied to AI capability itself: evaluation rigor paired with genuine production shipping experience. Explore Manifera's approach to [software development](https://www.manifera.com/about-us/manifera-technologies/) incorporating AI capabilities responsibly.
 
-## Case Study: A Zagreb Insurer's Vendor Re-Selection
+## Illustrative Scenario: A Zagreb Insurer's Vendor Re-Selection
 
-Drava Assurance, a Zagreb-based insurer, had shortlisted a vendor whose pitch heavily featured "AI-powered claims processing" - until a technical Q&A revealed the vendor's only AI experience was an unfinished pilot that had never handled real claims data, with no answer for accuracy evaluation or failure-mode handling.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Zagreb-based insurer had shortlisted a vendor whose pitch heavily featured "AI-powered claims processing" - until a technical Q&A revealed the vendor's only AI experience was an unfinished pilot that had never handled real claims data, with no answer for accuracy evaluation or failure-mode handling.
 
 Manifera was engaged instead, having previously shipped a document-classification AI feature into production for a comparable client. The Amsterdam team built an evaluation framework specific to Drava's claims categories before development began, and the Vietnam pod implemented cost controls that kept the feature's API spend within Drava's budget at full claims volume - details the previous shortlisted vendor had never been asked to demonstrate.
-
-> *"The pitch decks all looked the same. The technical Q&A is where the real difference showed up, and it showed up fast."*
-> - **Head of Claims Technology, Drava Assurance**
 
 Drava's technology team now runs the same technical Q&A structure for every vendor evaluation involving an "AI-powered" claim, regardless of category, having found that the screening mechanism generalizes well beyond claims-processing software specifically.
 

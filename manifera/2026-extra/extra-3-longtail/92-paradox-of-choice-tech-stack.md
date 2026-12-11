@@ -56,16 +56,15 @@ This distinction maps directly onto the two postures a team can take toward a st
 
 This is Dutch Management × Vietnamese Mastery applied to technology decision-making itself: governance that deliberately constrains the option set to manage decision cost, paired with execution that moves forward efficiently once a good, sufficient choice has been reached. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to technology stack decisions.
 
-## Case Study: A Maribor Company's Stalled Decision
+## Illustrative Scenario: A Maribor Company's Stalled Decision
 
-Štajerska Softver, a Maribor-based logistics software company, had spent nearly six weeks internally debating a database choice for a new platform, with engineering team members repeatedly surfacing new candidate options from ongoing industry discussion, each triggering another round of comparison and a fresh wave of uncertainty about whether the team's current leading choice was actually correct.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Maribor-based logistics software company had spent nearly six weeks internally debating a database choice for a new platform, with engineering team members repeatedly surfacing new candidate options from ongoing industry discussion, each triggering another round of comparison and a fresh wave of uncertainty about whether the team's current leading choice was actually correct.
 
 Manifera's Amsterdam team, engaged partway through the stalled decision, introduced an explicit constraint: narrowing to the three candidates that actually met the project's hard technical requirements, setting a one-week firm deadline for the final decision, and explicitly naming the paradox of choice dynamic to the team as the reason the process had stalled. The team reached a decision within the new deadline, choosing an option that had actually been under serious consideration since roughly week two.
 
-> *"We'd spent four extra weeks essentially confirming a choice we'd already been leaning toward in week two. Naming the pattern out loud is what actually let us stop and commit."*
-> - **Engineering Director, Štajerska Softver**
-
-Štajerska Softver now sets an explicit option-count constraint and a firm decision deadline for any future stack choice, treating both as standard practice rather than allowing an unconstrained comparison process to run indefinitely - explicitly adopting Schwartz's satisficing posture as the team's default rather than the maximizing instinct that had extended the original decision by a full month.
+The company now sets an explicit option-count constraint and a firm decision deadline for any future stack choice, treating both as standard practice rather than allowing an unconstrained comparison process to run indefinitely - explicitly adopting Schwartz's satisficing posture as the team's default rather than the maximizing instinct that had extended the original decision by a full month.
 
 ## Managing the Paradox of Choice in Stack Decisions
 

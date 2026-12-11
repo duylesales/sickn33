@@ -68,16 +68,15 @@ The standard corrections auction theory suggests translate reasonably directly i
 
 None of this requires distrust of any individual vendor's intentions, and it isn't a case against competitive bidding as a practice. It requires recognizing that a competitive multi-vendor process has a structural bias built into how it selects a "winner," the same way a well-run auction house corrects for the winner's curse not because bidders are dishonest, but because the format itself systematically rewards optimism over accuracy unless someone actively corrects for it.
 
-## Case Study: A Vienna Retailer's Second Vendor
+## Illustrative Scenario: A Vienna Retailer's Second Vendor
 
-Kranzhof, a Vienna-based specialty retailer, signed with the lowest of four bids for an inventory-management rebuild - 35% below the next lowest quote. Four months in, the vendor had delivered roughly 60% of the agreed scope and requested a 45% budget increase to finish, citing "unforeseen complexity" that had, in fact, been visible in the original brief.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
-Manifera was brought in to complete the project. The Amsterdam team's assessment took two weeks just to document what had actually been built versus what was specified, before any new code could be written. The completed rebuild ultimately cost Kranzhof 78% more than the original "cheapest" bid, once the abandoned vendor's partial payment was counted.
+A Vienna-based specialty retailer signed with the lowest of four bids for an inventory-management rebuild - 35% below the next lowest quote. Four months in, the vendor had delivered roughly 60% of the agreed scope and requested a 45% budget increase to finish, citing "unforeseen complexity" that had, in fact, been visible in the original brief.
 
-> *"We picked the lowest number in the room. We should have asked why it was the lowest, not just been glad it was."*
-> - **Operations Director, Kranzhof**
+Manifera was brought in to complete the project. The Amsterdam team's assessment took two weeks just to document what had actually been built versus what was specified, before any new code could be written. The completed rebuild ultimately cost the company 78% more than the original "cheapest" bid, once the abandoned vendor's partial payment was counted.
 
-Kranzhof has since restructured its vendor selection process to require itemized bids and a mandatory discovery conversation before any quote is finalized, specifically to prevent an unusually low number from being accepted at face value again.
+The company has since restructured its vendor selection process to require itemized bids and a mandatory discovery conversation before any quote is finalized, specifically to prevent an unusually low number from being accepted at face value again.
 
 ## Reading a Quote Like a Buyer, Not Like a Bargain Hunter
 

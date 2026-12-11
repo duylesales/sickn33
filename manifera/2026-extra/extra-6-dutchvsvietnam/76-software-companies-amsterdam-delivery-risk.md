@@ -45,16 +45,15 @@ The fourth signal, and the most reliable single predictor, is reference-checking
 
 This is Dutch Management × Vietnamese Mastery: Amsterdam accountability applied to a delivery structure a CTO can actually verify, rather than a portfolio slide. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Scheldt Digital NV, Antwerp
+### An Illustrative Antwerp Engagement
 
-Scheldt Digital, an Antwerp-based logistics software provider, had shortlisted three Amsterdam software companies for a platform rebuild, choosing the one with the most polished case study deck and the most senior-looking team in the sales presentation. Eight weeks into delivery, the CTO discovered the promised senior architect had been reassigned to a new client pitch and the actual delivery team included two engineers with under two years of experience - never disclosed during scoping.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Antwerp-based logistics software provider had shortlisted three Amsterdam software companies for a platform rebuild, choosing the one with the most polished case study deck and the most senior-looking team in the sales presentation. Eight weeks into delivery, the CTO discovered the promised senior architect had been reassigned to a new client pitch and the actual delivery team included two engineers with under two years of experience - never disclosed during scoping.
 
 Manifera was brought in to complete the rebuild after the original engagement was terminated. The Amsterdam team provided a named, contractually locked delivery pod before the contract was signed, with continuity commitments and a documented remediation clause if any named engineer left mid-project. The rebuild completed nine weeks later than originally planned overall, but with zero further staffing surprises across the remainder of the engagement.
-
-> *"We evaluated the wrong thing the first time. The deck told us who they wanted us to think would do the work. The contract should have told us who actually would."*
-> - **CTO, Scheldt Digital NV, Antwerp**
 
 ## Portfolio-First Evaluation vs. Manifera Verified Team Structure
 

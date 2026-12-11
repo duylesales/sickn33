@@ -45,16 +45,15 @@ The practical discipline this produces is simple to state and hard to execute un
 
 This is Dutch Management × Vietnamese Mastery: European judgment on where design deliberation actually matters, paired with execution capacity that moves fast on what's genuinely low-stakes. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper design triage prevents both wasted deliberation and expensive, avoidable rework.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Warsaw Marketplace's Vendor-Entangled Data Model
 
-Platforma Handlowa Warszawa Sp. z o.o., a Warsaw-based marketplace platform, had quickly chosen a third-party payment provider early in development, and over eighteen months, the system's core order data model had grown entangled with that provider's specific data shape - assumptions about transaction states and refund structures baked directly into the platform's own schema rather than abstracted behind a clean interface.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Warsaw-based marketplace platform had quickly chosen a third-party payment provider early in development, and over eighteen months, the system's core order data model had grown entangled with that provider's specific data shape - assumptions about transaction states and refund structures baked directly into the platform's own schema rather than abstracted behind a clean interface.
 
 When a better-priced payment provider became available, switching required a six-week migration project untangling the payment provider's assumptions from the core data model, a cost that a clean abstraction layer, decided in an extra day of design deliberation at the start, would have avoided entirely.
-
-> *"Picking the payment provider felt like the easy decision in the room - we deliberated for twenty minutes and moved on. It turned out to be one of the three decisions in the whole project that actually mattered that much, and we didn't know it at the time."*
-> - **CTO, Platforma Handlowa Warszawa Sp. z o.o., Poland**
 
 ## Undifferentiated Design Deliberation vs. Manifera's Reversibility Triage
 

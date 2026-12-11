@@ -47,14 +47,13 @@ A Netherlands legal registration is, in North's sense, an institutional fact rat
 
 This is Dutch Management × Vietnamese Mastery presented honestly: real EU legal standing that genuinely verifies what it claims to, combined with delivery capability that invites the same scrutiny any vendor's technical claims deserve. Prospective clients are actively encouraged to complete both checks independently rather than take either on faith - the Chamber of Commerce registration is a matter of public record, and the reference calls are arranged directly, with no vetting of which past clients get made available to speak candidly. Learn about [Manifera's legal entity and offices](https://www.manifera.com/about-us/).
 
-## Case Study: A Frankfurt Insurer's Due Diligence Process
+## Illustrative Scenario: A Frankfurt Insurer's Due Diligence Process
 
-Mainturm Assurance, a Frankfurt-based insurer, needed both genuine EU legal standing for a project involving customer data and verified technical delivery quality for a moderately complex claims tool - two requirements the procurement team initially assumed a "Netherlands software company" label would satisfy together automatically.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Frankfurt-based insurer needed both genuine EU legal standing for a project involving customer data and verified technical delivery quality for a moderately complex claims tool - two requirements the procurement team initially assumed a "Netherlands software company" label would satisfy together automatically.
 
 During vendor due diligence, Mainturm's procurement team separately verified Manifera's actual Dutch legal registration (confirmed through the Netherlands Chamber of Commerce registry) and requested a technical reference call independent of that registration status. Both checks passed, giving the procurement team confidence based on verified facts rather than an assumption bundled into the "Netherlands" label.
-
-> *"We'd almost treated 'Netherlands company' as a single checkbox. Splitting it into 'is the legal entity real' and 'is the technical work actually good' was a better process, and it happened to confirm both anyway."*
-> - **Head of Procurement, Mainturm Assurance**
 
 Mainturm has since adopted the same two-part verification as standard procedure for every technology vendor evaluation above a defined contract value, regardless of what claims a vendor's marketing materials make about their location or credentials.
 

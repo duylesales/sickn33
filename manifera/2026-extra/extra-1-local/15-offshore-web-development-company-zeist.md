@@ -47,16 +47,15 @@ The fourth requirement, often overlooked, is post-launch iteration capacity. A c
 
 The result is the discipline of a Dutch delivery office running the sprint cadence of a Ho Chi Minh City engineering floor - fast enough for marketing timelines, careful enough to protect brand integrity. CMOs exploring this model can start with Manifera's [web app development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dutch Wellness Brand's Missed Black Friday Launch - Recovered
 
-Groenveld Living, a home-and-wellness lifestyle brand based in the Utrecht region, had a website relaunch scheduled to support its biggest campaign of the year. Their prior offshore vendor, primarily focused on enterprise software clients, had deprioritized the marketing site behind other client deadlines, and eight weeks before launch, the build was barely 30% complete with no working checkout flow.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A home-and-wellness lifestyle brand based in the Utrecht region had a website relaunch scheduled to support its biggest campaign of the year. Their prior offshore vendor, primarily focused on enterprise software clients, had deprioritized the marketing site behind other client deadlines, and eight weeks before launch, the build was barely 30% complete with no working checkout flow.
 
 Manifera stepped in with a compressed six-week rebuild, running daily standups directly with the CMO's team rather than through an account layer, and prioritizing the checkout and analytics integration first so campaign tracking would be functional from day one regardless of what design polish was still in progress. The Amsterdam team managed the brand and copy review process to keep changes from derailing the build timeline, while the Vietnam pod shipped in two-day iteration cycles during the final three weeks. The site launched four days ahead of the campaign start date, with full conversion tracking live from hour one.
-
-> *"We went from watching our biggest campaign at risk to launching early with data we could actually trust. That turnaround changed how I think about outsourcing marketing infrastructure."*
-> - **CMO, Groenveld Living**
 
 ## Enterprise-Focused Vendor vs. Manifera Campaign-Ready Pod
 

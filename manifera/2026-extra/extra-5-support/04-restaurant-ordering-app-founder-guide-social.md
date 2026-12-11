@@ -1,17 +1,25 @@
-🚨 You spent 3 months building a gorgeous restaurant app. On launch day, an out-of-stock item or price typo requires a 4-day App Store review cycle to fix. Your burn rate spikes while orders fail. 📱🍔
+🚨 INCIDENT REPORT: Friday, 19:00, ordering platform
 
-**The Pain Points:**
-❌ **Hardcoded Menus & Pricing:** Storing menu data in the app binary locks operational changes behind App Store / Google Play release queues.
-❌ **Aggregate Metric Blindness:** Tracking only total orders placed hides the exact checkout step where 65% of hungry diners abandon their carts.
-❌ **Zero Experimentation Capability:** Guessing checkout flow improvements instead of running data-driven A/B tests on upsell placements and delivery fees.
+**Timeline**
+19:02 Kitchen is full. The app keeps accepting orders.
+19:15 A dish that sold out an hour ago is still orderable. Three orders include it.
+19:21 A customer with a nut allergy cannot see what is in the sauce and calls the restaurant.
+19:30 The order tablet behind the counter beeps unnoticed. The courier waits outside.
+19:55 Refunds start.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update menu items, prices, operating hours, and 86'd status in real time without shipping a new mobile build.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions (item adds/removals, delivery fee hesitation, tip screen drop-offs) so you can fix leaks instantly.
-✅ **Native A/B Testing Infrastructure:** Experiment with checkout layouts, minimum order thresholds, and combo upsells with live segmentation.
+**Root cause**
+Nothing was wrong with the app screens. The bridge between the phone and the kitchen was missing.
 
-Build your restaurant ordering app for long-term growth, not just launch day! 🚀
+**Fixes we recommend**
+✅ Orders flow into the POS or kitchen display, with loud alerts and automatic cancellation and refund if nobody accepts within the set time.
+✅ A menu model that handles modifiers, time-based availability and a one-tap sold-out switch staff will actually use mid-service.
+✅ Allergen data per dish and per modifier, shown before checkout. In the EU, Regulation 1169/2011 requires mandatory food information to be available before a distance order is concluded.
+✅ Kitchen throttling: preparation times that rise with the queue, order limits per time slot and a pause button.
+✅ Partial refunds per item with reason codes, without asking a developer.
 
-👉 Read the non-technical founder's guide to building a restaurant ordering app: https://www.manifera.com/blog/restaurant-ordering-app-founder-guide
+**Lesson**
+Design for the Friday peak, not the Tuesday demo. Many restaurants should start with mobile web ordering and add an app for regulars later.
 
-#RestaurantApp #MobileAppDevelopment #StartupFounders #OrderFunnel #FoodTech #Manifera
+👉 Read the founder's guide: https://www.manifera.com/blog/restaurant-ordering-app-founder-guide
+
+#RestaurantApp #FoodTech #MobileAppDevelopment #StartupFounders #Manifera

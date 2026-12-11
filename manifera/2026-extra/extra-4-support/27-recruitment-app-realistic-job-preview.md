@@ -59,16 +59,15 @@ This means a recruitment app's onboarding and listing-creation flow itself needs
 
 This is Dutch Management × Vietnamese Mastery applied to recruitment app MVP development itself: governance that scopes matching design around genuine, research-backed retention drivers, paired with execution capable of building the structured data architecture those drivers actually require. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for recruitment and job-matching founders.
 
-## Case Study: A Bilbao Founder's Retention-Focused Rebuild
+## Illustrative Scenario: A Bilbao Founder's Retention-Focused Rebuild
 
-A non-technical founder at Bilbao-based startup Enlace Laboral had built an initial job-matching app MVP with a freelance developer, structured entirely around qualification matching with marketing-style job listings. Six months in, employer clients using the app began reporting placements were leaving roles unusually quickly, and the founder had no data pipeline connecting placements to any retention signal to even quantify the problem, let alone diagnose its cause.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Bilbao-based startup had built an initial job-matching app MVP with a freelance developer, structured entirely around qualification matching with marketing-style job listings. Six months in, employer clients using the app began reporting placements were leaving roles unusually quickly, and the founder had no data pipeline connecting placements to any retention signal to even quantify the problem, let alone diagnose its cause.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the listing schema to include structured realistic job preview fields, added candidate expectation preferences to the matching logic, and built a 90-day retention check-in pipeline connecting each placement to a simple, ongoing retention signal.
 
-> *"We thought we had a matching quality problem, but we actually had a matching design problem - we'd never given employers or candidates a structural way to be honest about what the job or the expectation actually was."*
-> - **Founder, Enlace Laboral**
-
-Enlace Laboral now tracks 90-day retention as a core product metric alongside placement volume, and uses measurably improved retention outcomes as a direct differentiator in conversations with prospective employer clients.
+The company now tracks 90-day retention as a core product metric alongside placement volume, and uses measurably improved retention outcomes as a direct differentiator in conversations with prospective employer clients.
 
 ## Qualification-Only Matching vs. Realistic-Preview-Informed Matching
 

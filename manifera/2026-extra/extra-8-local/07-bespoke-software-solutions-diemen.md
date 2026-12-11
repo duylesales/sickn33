@@ -55,16 +55,15 @@ None of these four moves require hiring your way out of the problem. They requir
 
 That's Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub, structured specifically so a growing SaaS team's roadmap doesn't have to slow down while its architecture catches up. For a closer look at how this pod model is staffed, see [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Danube Logistics SaaS That Outran Its Own Codebase
 
-Donaufracht Systeme, a Vienna-based SaaS platform serving inland waterway shipping operators along the Danube, had grown from six to forty logistics customers in eighteen months. Every new customer wanted custom cargo-manifest rules and port-specific compliance fields, and each request meant a code branch that made the next deploy riskier than the last. The four-person engineering team was spending 70% of its sprint capacity on one-off client configuration instead of the vessel-tracking features that were actually winning new deals.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Vienna-based SaaS platform serving inland waterway shipping operators along the Danube had grown from six to forty logistics customers in eighteen months. Every new customer wanted custom cargo-manifest rules and port-specific compliance fields, and each request meant a code branch that made the next deploy riskier than the last. The four-person engineering team was spending 70% of its sprint capacity on one-off client configuration instead of the vessel-tracking features that were actually winning new deals.
 
 Manifera's Amsterdam lead ran a two-week audit and identified the manifest-configuration domain as the single highest-friction area. A four-person Vietnam pod extracted it into a standalone module with a proper flag-driven configuration layer, built on the existing Node.js backend, over a ten-week engagement. New customer configurations that used to take a sprint and a deploy now take a product manager an afternoon in an admin panel - no engineering ticket required.
-
-> *"Our own engineers got their roadmap back. That's the part nobody warns you you're missing until you get it back."*
-> - **Head of Product, Donaufracht Systeme**
 
 ## In-House-Only Team vs. Manifera Pod
 

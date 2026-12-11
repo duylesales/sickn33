@@ -47,16 +47,15 @@ None of these four dimensions are visible in a sales conversation about team qua
 
 This is Dutch Management × Vietnamese Mastery - engineering delivery from Vietnam, contractual liability and dispute resolution held under a legal framework a European CTO's own counsel can actually navigate. Details on contract structure are available on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Insurer's Unenforceable SLA Discovery
 
-Lombardia Assicurazioni Digitali S.p.A., a Milan-based digital insurance platform, had engaged an offshore development company whose contract specified a 99.5% uptime SLA with the remedy defined only as "vendor will use commercially reasonable efforts to address breaches." When a data pipeline failure caused a four-day claims-processing outage, the CTO discovered the SLA had no quantified service credit and the vendor's total liability was capped at one month's fees - roughly €22,000 against an incident that cost Lombardia an estimated €180,000 in regulatory reporting delays and customer compensation obligations, with the Vietnam-incorporated contracting entity as the sole counterparty, requiring Milan-based counsel to engage Vietnamese legal representation just to evaluate options.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Milan-based digital insurance platform had engaged an offshore development company whose contract specified a 99.5% uptime SLA with the remedy defined only as "vendor will use commercially reasonable efforts to address breaches." When a data pipeline failure caused a four-day claims-processing outage, the CTO discovered the SLA had no quantified service credit and the vendor's total liability was capped at one month's fees - roughly €22,000 against an incident that cost Lombardia an estimated €180,000 in regulatory reporting delays and customer compensation obligations, with the Vietnam-incorporated contracting entity as the sole counterparty, requiring Milan-based counsel to engage Vietnamese legal representation just to evaluate options.
 
 Manifera was engaged to restructure the ongoing relationship: an Amsterdam entity became the primary contracting counterparty, the SLA was rebuilt with quantified service credits and a termination-for-repeated-breach clause, liability carve-outs were added for data incidents specifically, and dispute resolution was re-seated under a Netherlands-recognized arbitration framework. The restructured contract gave Lombardia's legal team a jurisdiction and remedy structure they could actually evaluate and enforce going forward.
-
-> *"We'd read the SLA and thought we were protected. We weren't - 'commercially reasonable efforts' isn't a number, and by the time we needed the protection, that was the only thing in writing."*
-> - **CTO, Lombardia Assicurazioni Digitali S.p.A.**
 
 ## Standard Offshore Liability Terms vs. Manifera Negotiated Structure
 

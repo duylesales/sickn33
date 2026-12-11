@@ -43,16 +43,15 @@ Third, the retrieval-generation integration itself: prompt design that correctly
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub that has done this exact work repeatedly - not a first attempt at your expense. Learn how we structure embedded delivery pods on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Clinical Search Tool Stuck for Five Months
 
-MedaSanté SAS, a mid-sized healthtech company in France, tasked two internal engineers with building an AI search tool over clinical documentation for hospital staff. Five months in, the vector index returned inconsistent results, there was no way to measure retrieval quality, and leadership was seriously considering shelving the project entirely rather than continuing to fund an open-ended effort.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A mid-sized healthtech company in France tasked two internal engineers with building an AI search tool over clinical documentation for hospital staff. Five months in, the vector index returned inconsistent results, there was no way to measure retrieval quality, and leadership was seriously considering shelving the project entirely rather than continuing to fund an open-ended effort.
 
 Manifera's Autonomous Pod joined the existing team rather than replacing it, rebuilt the chunking and indexing strategy around document structure specific to clinical records, and stood up an evaluation pipeline using a 150-query golden test set built from real staff questions. The project moved from stalled to production pilot in seven weeks, with the original internal engineers now trained on the patterns they'd been missing.
-
-> *"We weren't short on smart engineers. We were short on people who'd actually built this specific kind of system before. Once that gap closed, everything else moved fast."*
-> - **CTO, MedaSanté SAS, France**
 
 ## Stalled AI Project vs. Manifera AI Pod
 

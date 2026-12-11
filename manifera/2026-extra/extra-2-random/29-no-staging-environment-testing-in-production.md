@@ -45,16 +45,15 @@ The fourth requirement is an explicit staging refresh cadence treated as infrast
 
 This is Dutch Management × Vietnamese Mastery: governance that treats staging fidelity as non-negotiable infrastructure, paired with a delivery team that builds and maintains it as a first-class deliverable. Learn how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build environments engineers can actually rely on.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Krakow Marketplace's Staging Rebuild
 
-Marketa Exchange, a Krakow-based B2B marketplace platform, had a staging environment its offshore programming team had effectively abandoned in practice - the last meaningful refresh was seven months old, and payment-flow validation had quietly shifted to small-percentage production rollouts because staging's payment sandbox had been broken for months without anyone prioritizing the fix. A production incident from an unvalidated matching-algorithm change cost the company an estimated €48,000 in transaction remediation and manual customer outreach.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Krakow-based B2B marketplace platform had a staging environment its offshore programming team had effectively abandoned in practice - the last meaningful refresh was seven months old, and payment-flow validation had quietly shifted to small-percentage production rollouts because staging's payment sandbox had been broken for months without anyone prioritizing the fix. A production incident from an unvalidated matching-algorithm change cost the company an estimated €48,000 in transaction remediation and manual customer outreach.
 
 Manifera rebuilt the staging environment around automated weekly data refreshes using anonymized production snapshots, restored full payment-sandbox integration parity, and instituted staleness tracking as a visible metric on the engineering dashboard. Within two months, the team's production-rollout-as-validation habit disappeared entirely, replaced by genuine staging confidence, and the next matching-algorithm change of comparable risk was caught in staging before it ever reached a real customer.
-
-> *"We didn't realize how much we'd normalized testing in production until we had a staging environment we could actually trust again."*
-> - **VP of Engineering, Marketa Exchange**
 
 ## Legacy Agency vs. Manifera Pod
 

@@ -45,16 +45,15 @@ The fourth principle is runbook coverage for every production incident category 
 
 This is Dutch Management × Vietnamese Mastery: governance that refuses to let documentation slide, paired with a delivery team that treats it as core work rather than overhead. Explore how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) build institutional knowledge that survives personnel changes.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Insurtech's Bus-Factor Crisis
 
-Assurel Digital, a Ghent-based insurtech underwriting platform, discovered its policy-rating engine had a bus factor of exactly one when its architect resigned with four weeks' notice. No ADRs existed explaining why the rating engine used a rules-based approach over the machine-learning model the rest of the platform had migrated to, and the only runbook for a rating-engine failure was in the departing architect's head.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Ghent-based insurtech underwriting platform discovered its policy-rating engine had a bus factor of exactly one when its architect resigned with four weeks' notice. No ADRs existed explaining why the rating engine used a rules-based approach over the machine-learning model the rest of the platform had migrated to, and the only runbook for a rating-engine failure was in the departing architect's head.
 
 Manifera was engaged during the notice period to run intensive knowledge-transfer sessions, reverse-document the architecture into ADRs, and build a tested rollback runbook before the handoff clock ran out. A dedicated pod then took ownership of the rating engine going forward, with documentation-as-code enforced as a merge requirement for every subsequent change. When a rating-logic bug surfaced eight months later, the on-call engineer resolved it from the runbook in under two hours - a scenario that, under the old bus-factor-one structure, would have meant paging the departed architect as a consultant at emergency rates.
-
-> *"We went from one person holding the entire system in their head to a documented, teachable architecture in under a month."*
-> - **VP of Engineering, Assurel Digital**
 
 ## Legacy Agency vs. Manifera Pod
 

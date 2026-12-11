@@ -43,16 +43,15 @@ A CEO's specific role in this process is holding the written boundary against pr
 
 This is Dutch Management × Vietnamese Mastery: European discipline in defining and defending a genuine MVP boundary, paired with execution capacity that builds fast specifically because scope stays minimum. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a defended MVP boundary preserves the speed and clarity an MVP exists to deliver.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bergen Startup's Scope-Crept MVP
 
-Digitale Løsninger Bergen AS, a Bergen-based startup, had commissioned an MVP intended to test whether small fishing-fleet operators would adopt a digital maintenance-scheduling tool, only to watch the build absorb a steady stream of individually-reasonable feature requests from stakeholders until the "MVP" had grown into a nine-month build testing no single clear hypothesis.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bergen-based startup had commissioned an MVP intended to test whether small fishing-fleet operators would adopt a digital maintenance-scheduling tool, only to watch the build absorb a steady stream of individually-reasonable feature requests from stakeholders until the "MVP" had grown into a nine-month build testing no single clear hypothesis.
 
 Manifera's subsequent MVP for the company's next hypothesis established a specific written boundary upfront - testing exclusively whether operators would log a single maintenance event through the tool weekly - and deferred fourteen individually-reasonable feature requests to a documented post-MVP backlog during the six-week build. The MVP shipped in six weeks instead of nine months and delivered a clear, unambiguous answer to the specific hypothesis it was built to test.
-
-> *"The first MVP took nine months and we still couldn't say clearly what we'd learned, because it had become too many things at once. The second one took six weeks and gave us an answer we could actually act on, because we said no to fourteen good ideas that weren't the point of that build."*
-> - **CEO, Digitale Løsninger Bergen AS, Norway**
 
 ## Undefended MVP Scope vs. Manifera's Written-Boundary Discipline
 

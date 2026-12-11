@@ -43,16 +43,15 @@ The third is direct collaboration with design and product, not a request-and-del
 
 This is Dutch Management × Vietnamese Mastery - extended capacity that ships fast without diluting the brand experience. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Retail-Tech Brand's Consistency Recovery
 
-Boutique Digitale SAS, a retail-technology company based in Lyon, France, had extended its development team to clear a customer-facing backlog, but the new team built outside the existing design system, producing a checkout flow with visibly inconsistent styling and slower performance than the rest of the site - a regression the CMO didn't notice until conversion data flagged it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A retail-technology company based in Lyon, France had extended its development team to clear a customer-facing backlog, but the new team built outside the existing design system, producing a checkout flow with visibly inconsistent styling and slower performance than the rest of the site - a regression the CMO didn't notice until conversion data flagged it.
 
 Manifera rebuilt the extended engagement around the existing design system and a shared, explicit quality bar for performance and visual consistency, with direct collaboration between the pod and the in-house product team. The next three shipped features matched brand consistency exactly, and conversion recovered to baseline within the following release cycle.
-
-> *"We hit our velocity target and quietly broke the thing we were trying to protect. The fix wasn't slowing down - it was making the quality bar explicit instead of assumed."*
-> - **CMO, Boutique Digitale SAS, France**
 
 ## Unstructured Extended Team vs. Manifera's Design-Consistent Pod
 

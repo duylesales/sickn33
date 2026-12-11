@@ -52,14 +52,13 @@ Bezos's framework explains directly why the intuitive instinct - spend the most 
 
 This is Dutch Management × Vietnamese Mastery applied to the founder-trust relationship itself: transparent, plain-language technical governance paired with execution quality that earns and justifies that trust. Weekly plain-language progress updates are standard practice specifically for non-technical founders, summarizing what was built, why a given trade-off was made, and what's coming next - giving a founder an ongoing, evaluable record of the reasoning behind decisions, rather than a black box that only becomes visible again at the next milestone demo. Explore how Manifera works with [non-technical founders](https://www.manifera.com/services/custom-software-development/) building their first product.
 
-## Case Study: A Vilnius Founder's Second Attempt
+## Illustrative Scenario: A Vilnius Founder's Second Attempt
 
-Aistė Petrauskienė, a non-technical founder in Vilnius, had built her first product's initial version with a freelancer chosen primarily on price, only to discover eight months in that core architectural shortcuts - no real data validation, a monolithic codebase with no separation between concerns - made every subsequent feature progressively slower and riskier to add.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
-For her second product, she engaged Manifera specifically after a discovery call where the Amsterdam team explained, in plain terms she could evaluate, the trade-offs behind several architectural recommendations. The Vietnam pod built with documented decisions and sound foundational architecture, and eighteen months later, feature velocity has stayed consistent rather than declining as the codebase grew.
+A non-technical founder in Vilnius had built her first product's initial version with a freelancer chosen primarily on price, only to discover eight months in that core architectural shortcuts - no real data validation, a monolithic codebase with no separation between concerns - made every subsequent feature progressively slower and riskier to add.
 
-> *"The first time, I picked based on price because I had no other way to evaluate anyone. The second time, I picked based on who could actually explain their thinking to me - and that turned out to be the far better filter."*
-> - **Founder, second product**
+For her the company, she engaged Manifera specifically after a discovery call where the Amsterdam team explained, in plain terms she could evaluate, the trade-offs behind several architectural recommendations. The Vietnam pod built with documented decisions and sound foundational architecture, and eighteen months later, feature velocity has stayed consistent rather than declining as the codebase grew.
 
 Aistė now explicitly labels every early-stage decision as a one-way or two-way door before committing time to deliberating over it, having found that the label alone changes how much scrutiny a decision naturally receives from her and her team.
 

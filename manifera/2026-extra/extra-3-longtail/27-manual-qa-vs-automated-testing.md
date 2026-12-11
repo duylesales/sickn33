@@ -53,22 +53,21 @@ Manual exploratory testing has the reverse error profile. A skilled tester pokin
 
 This is Dutch Management × Vietnamese Mastery applied to QA strategy itself: strategic clarity about where each testing approach fits, paired with execution discipline in both. New features are held to a standing rule that they don't ship without a manual exploratory pass regardless of how strong automated coverage already is elsewhere in the codebase, since a passing regression suite says nothing about whether the newly built flow makes sense to an actual user encountering it for the first time. Explore Manifera's [QA and testing practices](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study: A Bergen Logistics Platform's Balanced QA Rebuild
+## Illustrative Scenario: A Bergen Logistics Platform's Balanced QA Rebuild
 
-Fjordlast, a Bergen-based logistics platform, had previously invested heavily in a "100% automated testing" initiative that left the team confident in regression coverage while a subtle UX issue in a new route-planning feature - confusing enough to cause real dispatcher errors - went undetected for six weeks, since no automated test was designed to evaluate whether the flow was intuitive.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Bergen-based logistics platform had previously invested heavily in a "100% automated testing" initiative that left the team confident in regression coverage while a subtle UX issue in a new route-planning feature - confusing enough to cause real dispatcher errors - went undetected for six weeks, since no automated test was designed to evaluate whether the flow was intuitive.
 
 Manifera's Amsterdam team restructured the QA process to pair the existing automated regression suite with dedicated manual exploratory testing for every new feature before release. The Vietnam pod caught two similar UX issues in subsequent features during pre-release manual testing, before they reached dispatchers.
 
-> *"Automation had made us confident about the wrong kind of correctness. It could tell us the code worked. It couldn't tell us whether a human would understand it."*
-> - **Head of Product, Fjordlast**
-
-Fjordlast has since formalized manual exploratory testing as a required sign-off before any new feature reaches dispatchers, a step now documented in the same release checklist as the automated regression suite rather than treated as an optional extra when time allows.
+The company has since formalized manual exploratory testing as a required sign-off before any new feature reaches dispatchers, a step now documented in the same release checklist as the automated regression suite rather than treated as an optional extra when time allows.
 
 ## Deciding Which Error Type You Can Least Afford Right Now
 
 The Type I versus Type II framing gives teams a sharper way to prioritize QA investment than a general sense of "we should test more." A payment or authentication feature, where a missed false negative could mean a genuine security or financial incident, justifies weighting investment toward whichever testing approach reduces false negatives most for that specific feature - often meaning deliberate, structured manual exploratory testing focused on adversarial and unusual inputs, layered on top of automated coverage rather than instead of it. A high-frequency, low-stakes internal tool, by contrast, can often tolerate a higher Type II error rate in exchange for faster, cheaper automated-only coverage, since the cost of an occasional missed edge case is genuinely lower there.
 
-This reframing also clarifies why "how much QA is enough" doesn't have a single universal answer - it depends on which error type a specific feature's failure mode actually punishes more severely. Fjordlast's route-planning feature failure was a Type II miss with a real, if not catastrophic, business cost: confusing UX causing dispatcher errors for six weeks. A payment feature's Type II miss can be dramatically more costly, which is exactly why the right QA investment for one feature is not automatically the right investment for another, even within the same codebase and the same overall product.
+This reframing also clarifies why "how much QA is enough" doesn't have a single universal answer - it depends on which error type a specific feature's failure mode actually punishes more severely. The company's route-planning feature failure was a Type II miss with a real, if not catastrophic, business cost: confusing UX causing dispatcher errors for six weeks. A payment feature's Type II miss can be dramatically more costly, which is exactly why the right QA investment for one feature is not automatically the right investment for another, even within the same codebase and the same overall product.
 
 ## Manual QA vs. Automated Testing
 

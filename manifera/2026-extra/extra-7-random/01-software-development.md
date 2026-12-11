@@ -45,16 +45,15 @@ The fourth, and the one most companies get wrong first, is treating software dev
 
 This is Dutch Management × Vietnamese Mastery: European governance applied to the structural decisions that determine outcome, paired with execution capacity that builds correctly the first time. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper structure turns software development from a recurring crisis into a predictable capability.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lisbon Logistics Startup's Scope Drift
 
-Rota Inteligente Lda, a Lisbon-based logistics-technology startup, had spent five months on a software development effort with no formally agreed specification, discovering during a customer demo that the engineering team's interpretation of "real-time tracking" diverged sharply from what the sales team had already promised prospective customers.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Lisbon-based logistics-technology startup had spent five months on a software development effort with no formally agreed specification, discovering during a customer demo that the engineering team's interpretation of "real-time tracking" diverged sharply from what the sales team had already promised prospective customers.
 
 Manifera ran a structured discovery phase that converted the vague product vision into a specification precise enough for both product and engineering to build against the same understanding, then delivered the corrected version with automated testing covering the core tracking logic. The rebuilt platform shipped within nine weeks, and the founder reported the specification document itself became the company's standard practice for every subsequent feature.
-
-> *"We'd spent five months building 'real-time tracking' and it turned out three different people in the company had three different definitions of what that meant. The fix wasn't more engineering - it was agreeing on the words before anyone touched a keyboard."*
-> - **Founder, Rota Inteligente Lda, Portugal**
 
 ## Ambiguous Software Development vs. Manifera's Structured Approach
 

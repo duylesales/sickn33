@@ -47,16 +47,15 @@ A CFO who addresses all four areas with specific, verifiable answers - not gener
 
 This is Dutch Management × Vietnamese Mastery applied to exactly what a board is evaluating: governance structured to answer continuity and ownership questions directly, paired with execution that doesn't create the dependency risk boards are specifically trained to look for. Review the governance structure on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valencia Manufacturer's Board Turnaround
 
-Mediterráneo Sistemas Industriales, a Valencia-based industrial software company, had an offshore development partner proposal tabled by the board pending further information after the CFO couldn't answer specific questions about what would happen to the engagement if the vendor's key account lead departed - the entire relationship had been built around one person's involvement, with no documented pod structure behind them.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Valencia-based industrial software company had an offshore development partner proposal tabled by the board pending further information after the CFO couldn't answer specific questions about what would happen to the engagement if the vendor's key account lead departed - the entire relationship had been built around one person's involvement, with no documented pod structure behind them.
 
 Manifera was engaged to restructure the proposal around a documented pod with client-owned infrastructure access, Amsterdam-based governance independent of any single individual, and explicit continuity provisions addressing exactly the dependency risk the board had flagged. The CFO returned with specific answers to each of the board's four concern areas, and the revised proposal was approved without further delay.
-
-> *"The board wasn't wrong to table it the first time - we genuinely hadn't thought about what happens if one person leaves. Once we had a real answer to that, everything else in the proposal was already solid."*
-> - **CFO, Mediterráneo Sistemas Industriales**
 
 ## Financial-Case-Only Proposal vs. Board-Ready Dependency-Risk Proposal
 

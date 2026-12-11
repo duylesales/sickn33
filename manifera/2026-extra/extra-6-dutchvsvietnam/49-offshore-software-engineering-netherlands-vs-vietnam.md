@@ -45,16 +45,15 @@ The governance layer changes this calculation meaningfully on the Vietnam side. 
 
 This is Dutch Management × Vietnamese Mastery in practice - European industry-pattern recognition applied to a broad, flexible Southeast Asian engineering bench. Compare the model against a specialized boutique firm on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Krakow Data Systems Firm's Scope Expansion
 
-Wawel Data Systems, a Krakow-based industrial data platform provider, initially engaged a boutique Netherlands software firm specializing in backend architecture for a platform rebuild. Four months in, the project's scope genuinely expanded to require dedicated data-pipeline engineering and DevOps automation the original firm's small, specialized team didn't have bench capacity to absorb without a six-week sourcing delay and a substantial rate increase for the added specialists.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Krakow-based industrial data platform provider initially engaged a boutique Netherlands software firm specializing in backend architecture for a platform rebuild. Four months in, the project's scope genuinely expanded to require dedicated data-pipeline engineering and DevOps automation the original firm's small, specialized team didn't have bench capacity to absorb without a six-week sourcing delay and a substantial rate increase for the added specialists.
 
 The CTO brought in Manifera to run the data-pipeline and DevOps workstreams as a parallel pod, with Amsterdam coordinating architecture alignment between the original Dutch firm's backend work and the new Vietnam-based specialists to avoid integration drift. The expanded scope was fully staffed within three weeks rather than the original firm's six-week estimate, at roughly 45% of what expanding the Dutch firm's team would have cost.
-
-> *"Our original firm was excellent at what they specialized in - they just couldn't flex fast enough when our scope grew. Manifera could, and Amsterdam kept both teams pointed at the same architecture."*
-> - **CTO, Wawel Data Systems, Krakow**
 
 ## Boutique Netherlands Firm vs. Manifera Vietnam Pod
 

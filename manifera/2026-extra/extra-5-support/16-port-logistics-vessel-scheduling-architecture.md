@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to port logistics platform development itself: governance that scopes scheduling architecture around genuine reliability and reconciliation requirements from the start, paired with execution capable of building sophisticated, event-sourced maritime infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for port operators and terminal logistics platforms.
 
-## Case Study: A Gdynia Terminal's Scheduling Architecture Correction
+## Illustrative Scenario: A Gdynia Terminal's Scheduling Architecture Correction
 
-Terminal Kontenerowy Gdynia, a Gdynia-based container terminal operator, had built its initial vessel-scheduling platform around a current-state data model, sufficient during early testing with a small number of vessels tracked manually by an operations team that already knew the expected arrival order. Once the terminal's traffic volume grew to dozens of simultaneously tracked vessels across genuinely volatile winter shipping schedules, its operations team began encountering berth assignments that reflected outdated AIS data, with a handful of visible near-conflicts where two vessels were both shown as assigned to the same berth window due to an out-of-order update overwriting a more recent, more accurate one.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Gdynia-based container terminal operator had built its initial vessel-scheduling platform around a current-state data model, sufficient during early testing with a small number of vessels tracked manually by an operations team that already knew the expected arrival order. Once the terminal's traffic volume grew to dozens of simultaneously tracked vessels across genuinely volatile winter shipping schedules, its operations team began encountering berth assignments that reflected outdated AIS data, with a handful of visible near-conflicts where two vessels were both shown as assigned to the same berth window due to an out-of-order update overwriting a more recent, more accurate one.
 
 Manifera's Amsterdam team rebuilt the terminal's core scheduling architecture around an immutable event log with AIS-specific conflict-resolution logic, restructuring berth-allocation and reporting features to read from correctly derived state rather than a directly-mutable table, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our early testing everything looked fine because we were the ones controlling the schedule and we always knew what was actually true. Once real AIS data started arriving out of order during a busy, volatile week, we understood the problem wasn't our berth-allocation logic itself, it was that our scheduling data had no real memory of what had actually happened and when."*
-> - **CTO, Terminal Kontenerowy Gdynia**
-
-Terminal Kontenerowy Gdynia's rebuilt platform handled its next high-volatility winter shipping period without a single berth-assignment conflict, and the terminal now validates every new scheduling feature against genuinely simulated out-of-order AIS event sequences before deployment, not just orderly internal test scenarios.
+The company's rebuilt platform handled its next high-volatility winter shipping period without a single berth-assignment conflict, and the terminal now validates every new scheduling feature against genuinely simulated out-of-order AIS event sequences before deployment, not just orderly internal test scenarios.
 
 ## Naive Current-State Model vs. Event-Sourced Scheduling Architecture
 

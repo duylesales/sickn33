@@ -45,16 +45,15 @@ A CTO scoping AI integration services should allocate planning effort accordingl
 
 This is Dutch Management × Vietnamese Mastery: European rigor in scoping where AI integration effort genuinely belongs, paired with execution capacity that builds the data and workflow foundation the AI capability actually depends on. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly scoped AI integration services avoid the mid-project surprises a model-focused plan misses.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Timișoara Logistics Firm's Model-First Mistake
 
-Soluții Logistice Timișoara S.R.L., a Timișoara-based logistics-technology company, had spent the majority of its AI integration planning time evaluating and benchmarking different AI models for a shipment-delay prediction feature, only to discover during implementation that the relevant shipment data was scattered across four systems with inconsistent formats, requiring a data-integration effort several times larger than the model-evaluation phase had been.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Timișoara-based logistics-technology company had spent the majority of its AI integration planning time evaluating and benchmarking different AI models for a shipment-delay prediction feature, only to discover during implementation that the relevant shipment data was scattered across four systems with inconsistent formats, requiring a data-integration effort several times larger than the model-evaluation phase had been.
 
 Manifera's subsequent scoping process for the company's next AI initiative allocated the bulk of planning time to data access and workflow integration analysis upfront, with model selection treated as a smaller, later decision. The project's actual implementation effort matched its planning estimate within 15%, a marked improvement over the earlier model-first approach.
-
-> *"We spent weeks comparing AI models and about two days thinking about our own data. It should have been the other way around. Once we actually mapped out how fragmented our own systems were before picking a model, the whole project became predictable instead of a series of surprises."*
-> - **CTO, Soluții Logistice Timișoara S.R.L., Romania**
 
 ## Model-First Planning vs. Manifera's Integration-First Scoping
 

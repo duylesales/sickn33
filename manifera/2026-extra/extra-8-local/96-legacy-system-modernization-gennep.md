@@ -54,16 +54,15 @@ Gennep is not simply a small Limburg town on a map - it sits at a genuine rail a
 
 This is Combining Scrum discipline from the Netherlands with Vietnam's deep technical talent pool - an approach purpose-built for a modernization program that has to keep the legacy system alive right up until the moment each piece of it is finally, safely retired. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Insurance Administrator's Cutover That Never Had to Happen
 
-Nordlys Forsikring A/S, a mid-sized insurance administration firm based in Odense, Denmark, had been quoted a fourteen-month full rewrite of its policy administration system by two previous vendors, both of whom insisted a single cutover date was the only responsible way to retire twelve years of accumulated business logic safely. The CIO, wary after watching a sister company's rewrite run eight months over its own cutover date the year before, asked Manifera for a genuine alternative rather than a cheaper version of the same plan.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A mid-sized insurance administration firm based in Odense, Denmark had been quoted a fourteen-month full rewrite of its policy administration system by two previous vendors, both of whom insisted a single cutover date was the only responsible way to retire twelve years of accumulated business logic safely. The CIO, wary after watching a sister company's rewrite run eight months over its own cutover date the year before, asked Manifera for a genuine alternative rather than a cheaper version of the same plan.
 
 Manifera's Amsterdam-based architects proposed a strangler-fig migration instead: an API facade in front of the existing policy database within the first three weeks, followed by an eleven-module migration sequence, starting with claims reporting and ending with premium calculation and renewal logic. Each module went live in production before work began on the next one. The full migration completed in ten months - four months faster than the original rewrite quote - with zero unplanned downtime across any single release, because there was never one single cutover carrying the fate of the whole system.
-
-> *"We'd budgeted for a frightening weekend where everything switches over at once. It never happened, because nothing ever switched over all at once - the old system just got smaller, piece by piece, until one day it simply wasn't running anymore."*
-> - **CIO, Insurance Administration Firm, Denmark**
 
 ## Full-Rewrite Vendor vs. Manifera's Incremental Pod
 

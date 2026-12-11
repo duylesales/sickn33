@@ -62,16 +62,15 @@ This is a genuinely low-cost planning decision - it mostly requires deliberate s
 
 This is Dutch Management × Vietnamese Mastery applied to payroll migration cost estimation itself: governance that scopes the full, realistic cost picture including validation rigor before a project begins, paired with execution capable of the precise verification work a payroll migration genuinely demands. Explore Manifera's [cloud migration](https://www.manifera.com/services/cloud-migration/) approach for payroll and HR systems.
 
-## Case Study: A Ghent Company's Corrected Payroll Migration Budget
+## Illustrative Scenario: A Ghent Company's Corrected Payroll Migration Budget
 
-Vlaamse Diensten Groep, a Ghent-based company operating across Belgium, the Netherlands, and Germany, had received an initial payroll cloud migration quote from a previous vendor based on a single parallel run cycle and a jurisdiction-agnostic configuration estimate, despite the company's genuinely complex three-country tax and statutory compliance requirements.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Ghent-based company operating across Belgium, the Netherlands, and Germany had received an initial payroll cloud migration quote from a previous vendor based on a single parallel run cycle and a jurisdiction-agnostic configuration estimate, despite the company's genuinely complex three-country tax and statutory compliance requirements.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping before finalizing the project, budgeting two full parallel run cycles and jurisdiction-specific configuration validation for each of the three countries individually, which revealed the original estimate had underweighted compliance configuration cost by a meaningful margin once actual jurisdictional complexity was properly accounted for.
 
-> *"The original quote treated our three countries as basically one migration times three. Once we actually validated Belgian, Dutch, and German requirements individually against real payroll data, it became clear that assumption was where the real risk - and the real cost - was hiding."*
-> - **CTO, Vlaamse Diensten Groep**
-
-Vlaamse Diensten Groep completed its migration with zero payroll discrepancies discovered post-cutover across all three countries, crediting the second parallel run cycle specifically with catching a Belgian statutory benefit calculation error the first cycle had surfaced but not yet fully resolved.
+The company completed its migration with zero payroll discrepancies discovered post-cutover across all three countries, crediting the second parallel run cycle specifically with catching a Belgian statutory benefit calculation error the first cycle had surfaced but not yet fully resolved.
 
 ## Initial Estimate vs. Realistically Scoped Payroll Migration Cost
 
@@ -88,7 +87,7 @@ Before committing to a payroll cloud migration budget, insist on cost estimates 
 
 ## By the Numbers: Where a Realistic Payroll Migration Strategy Allocates Budget
 
-For a mid-sized company operating in two to three jurisdictions, a realistic payroll cloud migration cost model allocates roughly: platform migration and configuration, 30-35% of total cost; parallel run verification across a minimum two cycles, 20-25% (rising toward 30% for a three-plus jurisdiction company, since each additional jurisdiction needs its own reconciliation pass); jurisdiction-specific tax and compliance configuration, 15-20% per the complexity described above; historical data migration for statutory reporting, 10-15%; and time tracking/benefits integration validation, 10-12% upfront plus an ongoing 5-8% annually as connected systems evolve. A useful diagnostic when comparing quotes from different cloud migration companies: if parallel run verification is quoted as a flat fee regardless of jurisdiction count, the vendor likely hasn't scoped reconciliation effort per country individually, which is exactly the gap that cost Vlaamse Diensten Groep's original estimate its credibility. As a rough anchor, a two-to-three-country payroll migration with genuine jurisdictional complexity typically runs €80,000-€180,000 total when scoped realistically across all five categories; quotes materially below that range for the same scope usually mean parallel run cycles or jurisdiction-specific validation were compressed to hit a lower number, not that the underlying work actually costs less.
+For a mid-sized company operating in two to three jurisdictions, a realistic payroll cloud migration cost model allocates roughly: platform migration and configuration, 30-35% of total cost; parallel run verification across a minimum two cycles, 20-25% (rising toward 30% for a three-plus jurisdiction company, since each additional jurisdiction needs its own reconciliation pass); jurisdiction-specific tax and compliance configuration, 15-20% per the complexity described above; historical data migration for statutory reporting, 10-15%; and time tracking/benefits integration validation, 10-12% upfront plus an ongoing 5-8% annually as connected systems evolve. A useful diagnostic when comparing quotes from different cloud migration companies: if parallel run verification is quoted as a flat fee regardless of jurisdiction count, the vendor likely hasn't scoped reconciliation effort per country individually, which is exactly the gap that cost the company's original estimate its credibility. As a rough anchor, a two-to-three-country payroll migration with genuine jurisdictional complexity typically runs €80,000-€180,000 total when scoped realistically across all five categories; quotes materially below that range for the same scope usually mean parallel run cycles or jurisdiction-specific validation were compressed to hit a lower number, not that the underlying work actually costs less.
 
 ## Frequently Asked Questions
 

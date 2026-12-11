@@ -43,16 +43,15 @@ Finally, App Store and Play Store review readiness for a financial app includes 
 
 This is what a genuine bridge between European regulatory standards and APAC development capacity looks like in practice - governance where the compliance risk lives, execution where the throughput is. See the full service scope at [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Payments App That Failed Its First Security Audit
 
-Maasstad Pay B.V., a Rotterdam-based payments fintech expanding services into the Breda business corridor, had commissioned a mobile app from a generalist agency that connected directly from the app to their core ledger API with a long-lived static token embedded in the client. An internal security audit ahead of a DNB review flagged the architecture as a critical finding, with a remediation deadline of six weeks before the audit.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Rotterdam-based payments fintech expanding services into the Breda business corridor had commissioned a mobile app from a generalist agency that connected directly from the app to their core ledger API with a long-lived static token embedded in the client. An internal security audit ahead of a DNB review flagged the architecture as a critical finding, with a remediation deadline of six weeks before the audit.
 
 Manifera's team rebuilt the integration layer around a proper BFF service with short-lived, scoped tokens and request-level audit logging, migrated offline transaction handling to an idempotency-key model that eliminated double-processing risk, and re-submitted both store listings with corrected financial-category compliance disclosures. The Amsterdam architecture lead worked directly with the client's compliance officer to produce audit documentation alongside the code, not after it.
-
-> *"Our previous vendor built an app. Manifera built an app that could survive an audit - and gave us the paper trail to prove it."*
-> - **CTO, Maasstad Pay B.V.**
 
 ## Generalist Agency vs. Manifera Pod
 

@@ -47,16 +47,15 @@ Quantified, a properly governed offshore structure typically costs a small premi
 
 This is Dutch Management × Vietnamese Mastery - an EU-enforceable accountability layer wrapped around a Southeast Asian delivery cost base. CFOs modeling this risk can review the structure on Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm Fintech's GDPR Accountability Gap
 
-Lindqvist Capital Software, a Stockholm-based wealth management technology firm, had received an attractive offshore proposal for a client-facing portfolio dashboard directly from a Vietnam-based execution shop, with the contract naming only the offshore entity and no EU-based accountable party for data handling. Their CFO flagged the gap before signing: if there were ever a GDPR incident involving client financial data, resolving liability would mean pursuing a claim through a foreign legal system with no local counterparty.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Stockholm-based wealth management technology firm had received an attractive offshore proposal for a client-facing portfolio dashboard directly from a Vietnam-based execution shop, with the contract naming only the offshore entity and no EU-based accountable party for data handling. Their CFO flagged the gap before signing: if there were ever a GDPR incident involving client financial data, resolving liability would mean pursuing a claim through a foreign legal system with no local counterparty.
 
 Manifera restructured the engagement with the Amsterdam entity holding explicit contractual accountability for GDPR compliance across the dashboard's client data flows, while the Vietnam pod handled execution against that compliance scope. The total cost increased by roughly 11% over the original offshore-only quote, and the CFO approved it without further escalation, citing the enforceable accountability structure as the deciding factor.
-
-> *"An 11% premium to have someone I could actually hold accountable under Dutch law wasn't a hard decision once I saw the alternative in writing."*
-> - **CFO, Lindqvist Capital Software**
 
 ## Ungoverned Offshore Contract vs. Manifera's Governed Structure
 

@@ -47,16 +47,15 @@ The honest conclusion for a CTO: Netherlands-based development isn't overpriced 
 
 This is Dutch Management × Vietnamese Mastery in practice - the architecture discipline of a Netherlands-based team at the cost structure of a Vietnam-based one. CTOs comparing outsourcing app development options can review the model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Retail-Tech Platform's Head-to-Head Bid
 
-Scheldeplatform NV, an Antwerp-based retail-tech company, ran a formal bid process for a customer loyalty app between a Netherlands-based agency and Manifera's Amsterdam-governed Vietnam pod. The Dutch agency quoted €385,000 for a seven-month, four-person build. Manifera quoted €175,000 for the same scope, with named engineers and a documented architecture review cadence attached to the proposal rather than described verbally.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Antwerp-based retail-tech company ran a formal bid process for a customer loyalty app between a Netherlands-based agency and Manifera's Amsterdam-governed Vietnam pod. The Dutch agency quoted €385,000 for a seven-month, four-person build. Manifera quoted €175,000 for the same scope, with named engineers and a documented architecture review cadence attached to the proposal rather than described verbally.
 
 The CTO ran a two-week paid discovery sprint with both vendors before deciding. Manifera's Amsterdam team produced a clearer architecture document and a more specific ramp-up plan than the Dutch agency's proposal, which tipped the decision alongside the cost gap. The app shipped on schedule at month seven, with the Amsterdam-reviewed architecture requiring zero major rework during the build.
-
-> *"We ran a genuine bake-off, not a rate comparison. Manifera's proposal was more specific about architecture ownership than the Dutch agency's was - that mattered as much as the price."*
-> - **CTO, Scheldeplatform NV, Antwerp**
 
 ## Netherlands-Based Agency vs. Amsterdam-Governed Vietnam Pod
 

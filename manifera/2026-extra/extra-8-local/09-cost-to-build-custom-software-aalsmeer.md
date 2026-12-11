@@ -57,16 +57,15 @@ A CFO evaluating any vendor quote should ask for these five categories broken ou
 
 This is a bridge between European business standards and APAC development velocity - applied specifically to cost predictability, which is what a CFO is actually buying when they sign an outsourcing contract. For a detailed look at what's included, see [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Irish SaaS Company's Fixed-Price Quote That Wasn't
 
-Kilbrennan Analytics, a Dublin-based B2B SaaS company, had signed a fixed-price contract with a European boutique agency for a reporting platform rebuild. By month three, the invoice had grown 35% past the original quote through a stream of "necessary" change orders the CFO hadn't budgeted for, none of which had been flagged as risks during the original estimate.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Dublin-based B2B SaaS company had signed a fixed-price contract with a European boutique agency for a reporting platform rebuild. By month three, the invoice had grown 35% past the original quote through a stream of "necessary" change orders the CFO hadn't budgeted for, none of which had been flagged as risks during the original estimate.
 
 Manifera was brought in to complete the remaining scope under a transparent cost model: a two-week architecture reset to re-baseline the actual remaining work, followed by a sprint-by-sprint cost tracked against the original business case, with the Amsterdam lead reporting velocity-to-budget every two weeks. The remaining 60% of the platform was delivered within 4% of the re-baselined estimate - the first cost predictability the CFO had seen on the project since it started.
-
-> *"I stopped dreading the monthly invoice. For the first time, the number on it matched the number I'd budgeted for two weeks earlier."*
-> - **CFO, Kilbrennan Analytics**
 
 ## Fixed-Price Agency Quote vs. Manifera Transparent Cost Model
 

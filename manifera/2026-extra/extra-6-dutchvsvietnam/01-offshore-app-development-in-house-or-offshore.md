@@ -45,16 +45,15 @@ The variable most first-time CTOs miss is that "offshore" and "unmanaged" are no
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam-based oversight wrapped around a Ho Chi Minh City engineering team that starts shipping while a comparable in-house search is still screening CVs. CTOs comparing build paths for the first time can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Startup's Six-Month Deadline
 
-Havendijk Cargo Systems, a Rotterdam-based logistics-tech startup, had raised a seed round with a board-mandated deadline: a driver-facing route optimization app live within six months, or the next funding conversation would be a difficult one. Their first-time CTO had spent five weeks trying to hire two senior mobile engineers locally, with one candidate lost to a counteroffer and the second still in final-round interviews.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based logistics-tech startup had raised a seed round with a board-mandated deadline: a driver-facing route optimization app live within six months, or the next funding conversation would be a difficult one. Their first-time CTO had spent five weeks trying to hire two senior mobile engineers locally, with one candidate lost to a counteroffer and the second still in final-round interviews.
 
 Manifera assembled a three-engineer, one-tech-lead pod in Ho Chi Minh City within three weeks of contract signing, with the Amsterdam team handling architecture review against Havendijk's existing logistics backend and sign-off on the mobile app's offline-sync design - a requirement born from drivers frequently losing signal in port areas. The pod shipped a working beta in month four and a production release one week ahead of the board deadline.
-
-> *"We spent five weeks trying to hire two people. Manifera had a full pod writing code in three."*
-> - **CTO, Havendijk Cargo Systems, Rotterdam**
 
 ## In-House Build vs. Amsterdam-Governed Vietnam Pod
 

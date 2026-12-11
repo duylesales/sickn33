@@ -43,16 +43,15 @@ The third, and the one that most directly affects total cost, is the blended day
 
 This is Dutch Management × Vietnamese Mastery - governance quality that makes the geography question secondary to the cost and capability question. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Beverage Manufacturer's Nearshore Premium
 
-Alpenquell Getränke GmbH, a beverage manufacturer based near Salzburg, Austria, had paid a nearshore premium for a production-scheduling vendor in the assumption that proximity alone would guarantee smooth communication. The vendor had no independent quality verification layer, and the engagement drifted for four months with unclear architectural ownership - the exact failure mode the nearshore choice was meant to prevent.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A beverage manufacturer based near Salzburg, Austria had paid a nearshore premium for a production-scheduling vendor in the assumption that proximity alone would guarantee smooth communication. The vendor had no independent quality verification layer, and the engagement drifted for four months with unclear architectural ownership - the exact failure mode the nearshore choice was meant to prevent.
 
 Manifera replaced the engagement with a governed offshore pod, structured overlap windows, and Amsterdam-based architectural accountability. The CFO reported communication quality improved relative to the nearshore engagement, at a 30% lower blended rate, once governance - not geography - was the variable actually being optimized.
-
-> *"We paid extra for proximity and got the same governance gap anyway. The offshore pod with real structure communicated better than the nearshore vendor ever did."*
-> - **CFO, Alpenquell Getränke GmbH, Austria**
 
 ## Geography-Led Decision vs. Manifera's Governance-Led Comparison
 

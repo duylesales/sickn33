@@ -58,14 +58,13 @@ Goodhart's Law doesn't mean every metric is useless - it means every metric need
 
 This is Dutch Management × Vietnamese Mastery applied to trust itself: transparent access to real references, paired with an execution track record long enough to speak for itself. That track record spans 160+ delivered projects and 120+ clients across more than a decade - a history a founder can independently probe through reference calls, not a ranking position that resets or gets purchased anew each quarter. See [Manifera's portfolio](https://www.manifera.com/portfolio/) directly, rather than a third-party ranking of it.
 
-## Case Study: A Rotterdam Retailer's Directory Lesson
+## Illustrative Scenario: A Rotterdam Retailer's Directory Lesson
 
-Havendijk Retail, based in Rotterdam, selected a vendor ranked #3 on a popular "best custom software development companies" directory for an inventory platform rebuild. Three months in, the project had missed two milestones, and the retailer discovered the vendor's directory ranking had been purchased as part of a "featured partner" package - a detail buried in the directory's own terms of service.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+The company, based in Rotterdam, selected a vendor ranked #3 on a popular "best custom software development companies" directory for an inventory platform rebuild. Three months in, the project had missed two milestones, and the retailer discovered the vendor's directory ranking had been purchased as part of a "featured partner" package - a detail buried in the directory's own terms of service.
 
 Manifera was engaged to complete the rebuild after a direct reference call with a past client whose project closely matched Havendijk's complexity - a conversation the original vendor's marketing materials had never offered. The completed platform shipped nine weeks later with the milestones the original vendor had missed.
-
-> *"We picked a directory ranking over a phone call with an actual past client. We won't make that trade again."*
-> - **IT Director, Havendijk Retail**
 
 Havendijk has since built the reference call into its standard procurement checklist for any vendor engagement above a defined budget threshold, regardless of how the vendor is ranked anywhere online.
 

@@ -47,16 +47,15 @@ The fifth is post-launch support structure - what actually happens after release
 
 This is Dutch Management × Vietnamese Mastery in practice - European governance discipline over mobile-specific compliance risk, layered on a Ho Chi Minh City team with genuine native platform depth. VPs of Engineering doing real vendor diligence can review the model on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Mobile Banking Company's Crash-Rate Problem
 
-Donaupark Mobility Bank, a Vienna-based challenger bank, had launched its mobile app through a different Vietnam-based vendor and watched crash rates spike to nearly 4% after an Android OS update the vendor hadn't tested against - a serious problem for a banking app where trust is the entire product. Their VP of Engineering needed a reset that wouldn't repeat the mistake.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Vienna-based challenger bank had launched its mobile app through a different Vietnam-based vendor and watched crash rates spike to nearly 4% after an Android OS update the vendor hadn't tested against - a serious problem for a banking app where trust is the entire product. Their VP of Engineering needed a reset that wouldn't repeat the mistake.
 
 Manifera's mobile pod audited the existing codebase, rebuilt the QA process around a defined device and OS-version test matrix, and took over ongoing platform maintenance with the Amsterdam team reviewing each release for compliance before submission. Crash rates dropped below 0.3% within the first maintenance cycle, and the pod has since carried the app through four consecutive OS version updates without a repeat incident.
-
-> *"The previous vendor built a good-looking app that broke every time Android updated. This one actually stayed with us."*
-> - **VP of Engineering, Donaupark Mobility Bank, Vienna**
 
 ## Portfolio-Only Vendor vs. Manifera Mobile Pod
 

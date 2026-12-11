@@ -43,16 +43,15 @@ The deeper architectural principle: any dependency you cannot inspect, version-c
 
 This is Dutch Management × Vietnamese Mastery: European risk governance wrapped around a team that can rebuild fast without breaking production. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how migrations like this are structured and staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics Platform's Exit From a Closed Runtime
 
-Havenlogix, a Rotterdam-based freight visibility startup, had built its entire customer portal and carrier-matching engine on a no-code automation platform to hit a six-week investor deadline. It worked - until the Series B due diligence team flagged the platform as a single-vendor dependency with no export path, threatening the round. The founders had eleven weeks to show a credible exit plan before the term sheet expired.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Rotterdam-based freight visibility startup had built its entire customer portal and carrier-matching engine on a no-code automation platform to hit a six-week investor deadline. It worked - until the Series B due diligence team flagged the platform as a single-vendor dependency with no export path, threatening the round. The founders had eleven weeks to show a credible exit plan before the term sheet expired.
 
 Manifera's Amsterdam team mapped the entire proprietary workflow graph and reverse-engineered it into a normalized owned schema within two weeks, while the Vietnam pod began extracting the carrier-matching logic into a standalone Node service behind an API gateway. The legacy platform kept running for non-critical workflows during the transition, and the core matching engine went fully owned and portable within ten weeks - inside the due diligence window.
-
-> *"We went from a going-concern flag in our data room to a clean architecture slide in the same quarter. That never happens without a team that's done this exact extraction before."*
-> - **CTO, Havenlogix**
 
 ## Legacy Agency vs. Manifera Pod
 

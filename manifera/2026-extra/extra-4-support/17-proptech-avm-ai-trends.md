@@ -58,16 +58,15 @@ This is precisely the reasoning that should inform how much diligence a proptech
 
 This is Dutch Management × Vietnamese Mastery applied to proptech AI development itself: governance that scopes AVM capability honestly against real data and validation requirements, paired with execution capable of building genuinely sophisticated, explainable valuation models. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for proptech and AI-driven valuation platforms.
 
-## Case Study: A Porto PropTech Founder's Model Validation
+## Illustrative Scenario: A Porto PropTech Founder's Model Validation
 
-A founder at Porto-based proptech startup Ribeira Valuations had licensed an AVM component from a third-party AI vendor for the platform's core valuation feature, marketed as broadly applicable across European residential markets, without independently validating its actual accuracy for the specific Portuguese regional markets the platform intended to serve.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A founder at a Porto-based proptech startup had licensed an AVM component from a third-party AI vendor for the platform's core valuation feature, marketed as broadly applicable across European residential markets, without independently validating its actual accuracy for the specific Portuguese regional markets the platform intended to serve.
 
 Manifera's Amsterdam team, engaged for platform development, ran an independent validation of the licensed model against real recent transactions in the founder's target markets and found meaningfully degraded accuracy outside a handful of major urban areas the vendor's training data had actually concentrated on - a gap the vendor's general marketing materials hadn't disclosed. The team worked with the founder to supplement the licensed model with additional local market data and implement explicit confidence intervals, so the platform's valuations honestly reflected where the model's confidence was genuinely strong versus where it was weaker.
 
-> *"We'd licensed something marketed as pan-European and just trusted the label. Testing it specifically against our own actual markets is what showed us where it was genuinely strong and where we needed to be honest with users about real uncertainty."*
-> - **Founder, Ribeira Valuations**
-
-Ribeira Valuations now validates any third-party AI component against its own specific target market data before launch, rather than trusting a vendor's general accuracy claims at face value.
+The company now validates any third-party AI component against its own specific target market data before launch, rather than trusting a vendor's general accuracy claims at face value.
 
 ## AVM Sophistication Signals
 

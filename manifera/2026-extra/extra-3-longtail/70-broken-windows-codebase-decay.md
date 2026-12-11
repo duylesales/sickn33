@@ -56,16 +56,15 @@ This means the cost of a lingering, unaddressed quality issue compounds specific
 
 This is Dutch Management × Vietnamese Mastery applied to code quality culture itself: governance that treats small visible lapses as worth addressing promptly, paired with execution that maintains a consistently high baseline as the norm new code is measured against. Learn about Manifera's approach to [software quality and engineering discipline](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study: A Turku Platform's Quality Reset
+## Illustrative Scenario: A Turku Platform's Quality Reset
 
-Saaristo Digital, a Turku-based logistics platform, had watched its codebase's overall quality decline steadily over roughly two years despite no single dramatic incident explaining it, and no formal change to its stated code quality standards during that period. A review commissioned with Manifera's Amsterdam team traced the decline's origin to a handful of specific, unaddressed shortcuts from an early deadline-driven sprint - hacky workarounds that had never been cleaned up, and had visibly signaled, to every engineer who encountered them afterward, that the team's actual enforced standard was lower than its documented one.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Turku-based logistics platform had watched its codebase's overall quality decline steadily over roughly two years despite no single dramatic incident explaining it, and no formal change to its stated code quality standards during that period. A review commissioned with Manifera's Amsterdam team traced the decline's origin to a handful of specific, unaddressed shortcuts from an early deadline-driven sprint - hacky workarounds that had never been cleaned up, and had visibly signaled, to every engineer who encountered them afterward, that the team's actual enforced standard was lower than its documented one.
 
 The Vietnam pod prioritized cleaning up those specific original instances first, rather than starting with the largest or most recently added quality problems, on the reasoning that the earliest unaddressed signals were doing the most ongoing damage to the team's calibrated sense of acceptable quality.
 
-> *"We kept trying to fix the newest messy code, assuming that's where the problem was concentrated. It turned out the actual source was a few small things from two years ago that had just been sitting there the whole time, quietly setting the tone for everything after."*
-> - **Engineering Director, Saaristo Digital**
-
-Saaristo Digital now runs a standing quarterly review specifically looking for new, small, unaddressed quality lapses, treating early intervention on visible issues as a higher priority than the size of any individual problem alone would otherwise suggest - timed deliberately to run before each hiring push, precisely because new engineers calibrate fastest against whatever standard they actually encounter first.
+The company now runs a standing quarterly review specifically looking for new, small, unaddressed quality lapses, treating early intervention on visible issues as a higher priority than the size of any individual problem alone would otherwise suggest - timed deliberately to run before each hiring push, precisely because new engineers calibrate fastest against whatever standard they actually encounter first.
 
 ## Where Broken Windows Theory Applies in a Codebase
 

@@ -47,16 +47,15 @@ A European VP of Engineering who pressure-tests these four process elements befo
 
 This is Dutch Management × Vietnamese Mastery - European process discipline applied to a Southeast Asian delivery engine. European VPs of Engineering evaluating structure over sales copy can start with Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page for a full breakdown of how pods are governed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Logistics Platform's Escalation Gap
 
-Meridian Logistics NV, an Antwerp-based freight visibility platform, had engaged an IT outsourcing company in Vietnam for two years under a standard staff-augmentation arrangement. The relationship worked acceptably until a routing-engine deployment caused a partial outage on a Friday evening - and the VP of Engineering discovered, in the middle of the incident, that no one on the vendor side had rollback authority without a client sign-off that took four hours to obtain because nobody had defined who to call. The outage lasted six hours and triggered SLA penalty clauses with two of Meridian's own enterprise customers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Antwerp-based freight visibility platform had engaged an IT outsourcing company in Vietnam for two years under a standard staff-augmentation arrangement. The relationship worked acceptably until a routing-engine deployment caused a partial outage on a Friday evening - and the VP of Engineering discovered, in the middle of the incident, that no one on the vendor side had rollback authority without a client sign-off that took four hours to obtain because nobody had defined who to call. The outage lasted six hours and triggered SLA penalty clauses with two of Meridian's own enterprise customers.
 
 Manifera restructured the engagement with a written escalation matrix - named on-call engineers, a defined rollback authority threshold, and an Amsterdam-based technical governance contact reachable during Vietnam's off-hours for genuine emergencies. QA was separated organizationally from the development pod, reporting independently on defect rates each sprint. The next comparable incident, four months later, was contained in under forty minutes.
-
-> *"The difference wasn't the engineers - the engineers were always capable. It was that nobody had ever written down who was allowed to pull the trigger during an emergency."*
-> - **VP of Engineering, Meridian Logistics NV**
 
 ## Standard Outsourcing Vendor vs. Manifera Governed Pod
 

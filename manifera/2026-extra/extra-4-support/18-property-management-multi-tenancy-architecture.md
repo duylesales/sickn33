@@ -48,7 +48,7 @@ This is precisely why the shared-schema, tenant-ID-filtered approach, while oper
 
 A specific reason this architecture decision deserves more upfront deliberation than it typically receives from an early-stage proptech team: the shared-schema, tenant-ID-filtered approach is genuinely the fastest to build initially, which makes it the natural default for a small team under real pressure to ship a working product quickly and land the first few paying property management company clients. This isn't an unreasonable instinct in isolation - early speed genuinely matters, and a startup that spends months perfecting tenant isolation architecture before having any real clients to protect is arguably over-engineering for a problem it doesn't have yet.
 
-The genuine risk isn't choosing the faster approach early - it's failing to pair that choice with the specific discipline (structural tenant-scoping, automated isolation testing) that makes the faster approach actually safe to operate, rather than simply hoping the team remembers to filter correctly as the codebase and team both grow past the size where informal discipline alone reliably holds. Mole Property Systems' near-miss wasn't caused by choosing the shared-schema model - plenty of successful, secure multi-tenant platforms use exactly this model. It was caused by choosing that model without also building the structural safeguards the model specifically requires to be genuinely safe at any meaningful scale, treating a legitimate speed-versus-rigor trade-off as though only the speed half of it actually needed a decision.
+The genuine risk isn't choosing the faster approach early - it's failing to pair that choice with the specific discipline (structural tenant-scoping, automated isolation testing) that makes the faster approach actually safe to operate, rather than simply hoping the team remembers to filter correctly as the codebase and team both grow past the size where informal discipline alone reliably holds. The company' near-miss wasn't caused by choosing the shared-schema model - plenty of successful, secure multi-tenant platforms use exactly this model. It was caused by choosing that model without also building the structural safeguards the model specifically requires to be genuinely safe at any meaningful scale, treating a legitimate speed-versus-rigor trade-off as though only the speed half of it actually needed a decision.
 
 This is precisely the distinction a CTO evaluating an offshore or in-house team's proposal should listen for directly: not simply which multi-tenancy model a team proposes, but whether they proactively raise the specific safeguards that model requires to be genuinely safe, or present the model alone as though the isolation guarantee comes for free just by choosing it.
 
@@ -59,16 +59,15 @@ This is precisely the distinction a CTO evaluating an offshore or in-house team'
 
 This is Dutch Management × Vietnamese Mastery applied to multi-tenant proptech architecture itself: governance that scopes the isolation model deliberately against real growth and sensitivity requirements, paired with execution capable of building genuinely structural, testable tenant isolation. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) for multi-tenant SaaS platforms.
 
-## Case Study: A Turin PropTech Founder's Architecture Correction
+## Illustrative Scenario: A Turin PropTech Founder's Architecture Correction
 
-A founder at Turin-based proptech startup Mole Property Systems had built an initial property management platform with a previous freelance team using a shared-schema, tenant-ID-filtered approach, without dedicated automated testing specifically verifying tenant isolation on every code change. A routine security review ahead of signing a larger property management client found two instances in the existing codebase where a query had, in fact, missed the tenant ID filter - a real, if not yet exploited, data isolation gap that could have exposed one client's tenant and pricing data to another.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Turin-based proptech startup had built an initial property management platform with a previous freelance team using a shared-schema, tenant-ID-filtered approach, without dedicated automated testing specifically verifying tenant isolation on every code change. A routine security review ahead of signing a larger property management client found two instances in the existing codebase where a query had, in fact, missed the tenant ID filter - a real, if not yet exploited, data isolation gap that could have exposed one client's tenant and pricing data to another.
 
 Manifera's Amsterdam team, engaged for a platform hardening project, implemented a mandatory tenant-scoping data access layer that every database query had to pass through structurally, making it architecturally difficult to write a query that accidentally skipped tenant filtering, alongside automated tests specifically verifying isolation across the full application on every deployment.
 
-> *"We'd been trusting that everyone on the team would remember to add the tenant filter every single time, forever. That's not a real safety guarantee, it's a hope - the actual fix was making it structurally impossible to forget."*
-> - **Founder, Mole Property Systems**
-
-Mole Property Systems passed its next client's security review without findings, and now treats the structural tenant-scoping pattern as a non-negotiable architectural requirement for any new feature touching tenant data.
+The company passed its next client's security review without findings, and now treats the structural tenant-scoping pattern as a non-negotiable architectural requirement for any new feature touching tenant data.
 
 ## Multi-Tenancy Models Compared
 

@@ -47,16 +47,15 @@ None of this requires the governance layer to be large or expensive - it require
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance layer with real authority sitting between a European CFO and offshore execution, closing the oversight gap a flat contract leaves open. Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page details exactly how governance and execution are separated.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Insurtech's Contract With No One Accountable
 
-Alpenschutz Digital GmbH, a Vienna-based insurtech building a claims-automation platform, had contracted directly with a Vietnam-based development firm for eighteen months with no independent oversight layer. A data-model decision made early in the engagement - never reviewed by anyone outside the delivery team - turned out to be incompatible with a regulatory reporting requirement the CFO's compliance team discovered only during an external audit. Remediation required a six-week rebuild of the affected module and a delayed regulatory filing.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-based insurtech building a claims-automation platform had contracted directly with a Vietnam-based development firm for eighteen months with no independent oversight layer. A data-model decision made early in the engagement - never reviewed by anyone outside the delivery team - turned out to be incompatible with a regulatory reporting requirement the CFO's compliance team discovered only during an external audit. Remediation required a six-week rebuild of the affected module and a delayed regulatory filing.
 
 Manifera restructured the engagement with Amsterdam-based architecture sign-off preceding every significant technical decision and a formal change-control gate reviewing scope variance monthly against the original contract. The rebuilt claims module passed its next compliance review without incident, and the CFO's team gained a documented, audit-ready trail of every architecture decision made across the engagement.
-
-> *"We didn't need a bigger vendor. We needed someone independent of the delivery team who could actually say no before a bad decision became six weeks of rework."*
-> - **CFO, Alpenschutz Digital GmbH, Vienna**
 
 ## Flat Offshore Contract vs. Manifera Governed Pod
 

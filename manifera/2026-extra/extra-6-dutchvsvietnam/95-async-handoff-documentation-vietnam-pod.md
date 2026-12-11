@@ -41,16 +41,15 @@ The failure mode worth naming explicitly is what happens when a pod treats these
 
 This is Dutch Management × Vietnamese Mastery in practice - governance that makes async discipline a measured deliverable, executed by a team that treats documentation as part of the job rather than a burden layered on top of it. See how Manifera structures delivery process on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lille Retailer's Overnight Guesswork Problem
 
-Nord Commerce Group, a Lille-based e-commerce retailer, had a Vietnam offshore software engineering pod building a new inventory-sync service through a previous vendor. Without any enforced handoff discipline, engineers routinely made judgment calls overnight on ambiguous requirements rather than waiting a full day for clarification - one such guess led to a three-week rebuild of a currency-conversion logic module after the assumption made overnight turned out to conflict with a business rule nobody had written down.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Lille-based e-commerce retailer had a Vietnam offshore software engineering pod building a new inventory-sync service through a previous vendor. Without any enforced handoff discipline, engineers routinely made judgment calls overnight on ambiguous requirements rather than waiting a full day for clarification - one such guess led to a three-week rebuild of a currency-conversion logic module after the assumption made overnight turned out to conflict with a business rule nobody had written down.
 
 Manifera rebuilt the engagement's process around a mandatory decision log tied to every non-mechanical ticket, a templated end-of-day handoff note reviewed each morning by the Netherlands-based product owner, and a defined escalation channel for genuine blockers. Over the following quarter, the VP of Engineering's team logged zero instances of overnight guesswork causing rework, compared to three such incidents in the prior six months.
-
-> *"The engineers were never the problem. Nobody had ever told them what 'write it down' actually meant in practice, so they made their best guess instead - which is exactly what I'd have done too."*
-> - **VP of Engineering, Nord Commerce Group**
 
 ## Informal Handoff vs. Manifera's Enforced Async Discipline
 

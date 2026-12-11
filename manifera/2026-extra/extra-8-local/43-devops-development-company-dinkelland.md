@@ -73,16 +73,15 @@ Dinkelland sits in the Twente region of Overijssel, a rural municipality built a
 
 This pairs Dutch-led architectural accountability with Southeast Asian engineering execution, so a lean Dinkelland-based team gets senior-grade pipeline design without carrying a full in-house platform team. Learn more about the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Agricultural-Equipment Software Vendor's Deployment Turnaround
 
-Dornfeld Agrarsysteme GmbH, a software vendor based in Lower Saxony serving agricultural-equipment dealers across northern Germany, had spent over a year absorbing recurring outages in its dealer-ordering platform, each one traced back to the same manually executed deployment script that only one remaining engineer fully understood. The VP of Engineering had tried adding a second on-call rotation to catch problems faster, but the underlying deployment risk never actually shrank.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A software vendor based in Lower Saxony serving agricultural-equipment dealers across northern Germany had spent over a year absorbing recurring outages in its dealer-ordering platform, each one traced back to the same manually executed deployment script that only one remaining engineer fully understood. The VP of Engineering had tried adding a second on-call rotation to catch problems faster, but the underlying deployment risk never actually shrank.
 
 Manifera rebuilt the deployment pipeline around Terraform-managed infrastructure and a gated CI/CD process with blue-green deployment, replacing the single-engineer script with an automated, tested release path that any team member could safely trigger. The automated rollback contract, tied directly to order-processing health checks, meant that a release with elevated error rates reverted itself within two minutes rather than requiring someone to notice and intervene. Within the first quarter under the new pipeline, the dealer-ordering platform recorded zero deployment-related incidents, and the team began shipping features weekly instead of once a month.
-
-> *"We used to plan releases around one engineer's calendar. Now releases happen whenever the code is ready, and nobody has to hold their breath."*
-> - **VP of Engineering, Dornfeld Agrarsysteme GmbH, Germany**
 
 ## Manual Deployment vs. Manifera's Architected DevOps Pipeline
 

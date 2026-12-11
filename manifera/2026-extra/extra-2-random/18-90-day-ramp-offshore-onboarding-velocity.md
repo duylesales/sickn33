@@ -45,16 +45,15 @@ Finally, ramp velocity should be a measured, contractually visible metric - firs
 
 This is Dutch Management × Vietnamese Mastery: a ramp designed by architects who've engineered this transition before, executed by a pod built to hit the milestones rather than drift through them. Explore how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) structure onboarding as a committed, measured process.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Arnhem Proptech Company's Compressed Ramp
 
-Vastgoedbron Digital, an Arnhem-based proptech platform, had previously run an offshore engagement with a different vendor that took over four months to reach meaningful shipping velocity, largely because onboarding consisted of "read the codebase" with no structured milestones or supervised practice. When the VP of Engineering brought in Manifera for a subsequent expansion, the mandate was explicit: prove a faster ramp or don't bother starting.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Arnhem-based proptech platform had previously run an offshore engagement with a different vendor that took over four months to reach meaningful shipping velocity, largely because onboarding consisted of "read the codebase" with no structured milestones or supervised practice. When the VP of Engineering brought in Manifera for a subsequent expansion, the mandate was explicit: prove a faster ramp or don't bother starting.
 
 The Amsterdam team reviewed Vastgoedbron's architecture and identified documentation gaps in the property-valuation module before kickoff, closing the worst of them in a pre-engagement audit. The Vietnam pod then ran a structured four-week ramp: environment and first trivial PR in week one, supervised real tickets with a paired architecture-aware lead in weeks two and three, and independent standard-ticket ownership by week four. The pod shipped its first meaningful feature - a redesigned valuation-comparison view - in week five, a timeline the previous vendor hadn't matched even by month three.
-
-> *"We went from four months of 'getting familiar' with the last vendor to a shipped feature in five weeks with Manifera."*
-> - **VP of Engineering, Vastgoedbron Digital**
 
 ## Legacy Agency vs. Manifera Pod
 

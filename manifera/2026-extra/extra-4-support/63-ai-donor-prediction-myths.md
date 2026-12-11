@@ -47,7 +47,7 @@ These assumptions aren't unreasonable - AI's genuine success in commercial marke
 
 ## Why This Risk Is Easy to Miss Precisely Because Aggregate Metrics Look Good
 
-A specific reason the pattern Asociația Speranță Neamț experienced tends to go unnoticed until real damage has already occurred: aggregate fundraising efficiency metrics, the numbers most likely to be reviewed regularly at a leadership or board level, can genuinely improve even while a serious problem develops specifically within the major donor segment, since major donors typically represent a small fraction of total donor count even while representing a disproportionate share of total revenue. A dashboard showing improved overall donor engagement rates or reduced outreach cost per donor can look like unambiguous success while masking a real, slow-building erosion happening specifically among the numerically small but financially disproportionate major donor segment, precisely because that segment's decline doesn't move the aggregate numbers as visibly as it moves the organization's actual underlying financial health.
+A specific reason the pattern the company experienced tends to go unnoticed until real damage has already occurred: aggregate fundraising efficiency metrics, the numbers most likely to be reviewed regularly at a leadership or board level, can genuinely improve even while a serious problem develops specifically within the major donor segment, since major donors typically represent a small fraction of total donor count even while representing a disproportionate share of total revenue. A dashboard showing improved overall donor engagement rates or reduced outreach cost per donor can look like unambiguous success while masking a real, slow-building erosion happening specifically among the numerically small but financially disproportionate major donor segment, precisely because that segment's decline doesn't move the aggregate numbers as visibly as it moves the organization's actual underlying financial health.
 
 This is a specific, practical reason nonprofit leadership should insist on reviewing donor relationship health metrics broken out by donor tier specifically, not just aggregate fundraising efficiency numbers, when evaluating any new prediction or automation technology's actual impact - the aggregate view is precisely the view most likely to obscure exactly the kind of high-stakes, low-volume segment risk this article describes until the damage has compounded considerably further than an earlier, tier-specific view would have allowed the organization to catch.
 
@@ -58,16 +58,15 @@ This is a specific, practical reason nonprofit leadership should insist on revie
 
 This is Dutch Management × Vietnamese Mastery applied to nonprofit donor prediction tool development itself: governance that scopes prediction around genuine donor relationship dynamics rather than commercial marketing assumptions, paired with execution capable of building trust-preserving, relationship-appropriate prediction systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for nonprofit fundraising technology.
 
-## Case Study: A Piatra Neamț Nonprofit's Recalibrated Approach
+## Illustrative Scenario: A Piatra Neamț Nonprofit's Recalibrated Approach
 
-Asociația Speranță Neamț, a Piatra Neamț-based nonprofit, had adopted a donor prediction tool built on commercial marketing prediction principles, applying automated segmentation and outreach uniformly across its full donor base including its major donor segment. Within a year, the organization noticed a meaningful decline in major donor retention, coinciding with the reduced personal outreach these donors had previously received before the automated system took over broader outreach responsibilities.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Piatra Neamț-based nonprofit had adopted a donor prediction tool built on commercial marketing prediction principles, applying automated segmentation and outreach uniformly across its full donor base including its major donor segment. Within a year, the organization noticed a meaningful decline in major donor retention, coinciding with the reduced personal outreach these donors had previously received before the automated system took over broader outreach responsibilities.
 
 Manifera's Amsterdam team, engaged to rework the approach alongside a fundraising consultant, rebuilt the prediction model with fundraising-specific psychological drivers weighted appropriately, and restructured the outreach strategy to explicitly preserve dedicated personal relationship management for major and long-term donors, reserving automated segmentation specifically for lower-tier donor segments where it was genuinely appropriate.
 
-> *"We'd optimized our overall fundraising efficiency numbers and felt good about it, right up until we realized our major donors, the ones actually driving most of our real revenue, were quietly drifting away because they'd stopped hearing from an actual person. Fixing that meant deliberately pulling automation back specifically where it had never actually belonged."*
-> - **Executive Director, Asociația Speranță Neamț**
-
-Asociația Speranță Neamț's major donor retention recovered following the recalibration, and the organization now evaluates any new fundraising technology explicitly against its effect on major donor relationship health, not just aggregate efficiency metrics alone.
+The company's major donor retention recovered following the recalibration, and the organization now evaluates any new fundraising technology explicitly against its effect on major donor relationship health, not just aggregate efficiency metrics alone.
 
 ## Common Assumption vs. What Genuine Donor Prediction Requires
 

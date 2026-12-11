@@ -59,16 +59,15 @@ This is a specific reason a founder building specifically for the multi-organiza
 
 This is Dutch Management × Vietnamese Mastery applied to volunteer coordination platform development itself: governance that scopes the platform around genuine matching and reliability requirements rather than a simple listing model, paired with execution capable of building trust-preserving, reliability-focused matching infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for nonprofit and civic technology founders.
 
-## Case Study: A Karlovac Founder's Matching System Rebuild
+## Illustrative Scenario: A Karlovac Founder's Matching System Rebuild
 
-A non-technical founder at Karlovac-based startup Volonteri Povezani had built an initial volunteer matching app MVP with a freelance developer, using free-text availability and skills fields with a simple listing-and-signup flow. Organizations using the platform reported a high rate of poor matches and volunteer no-shows, with no structured data or reliability signals to help either side make better matching decisions or improve accountability.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A non-technical founder at a Karlovac-based startup had built an initial volunteer matching app MVP with a freelance developer, using free-text availability and skills fields with a simple listing-and-signup flow. Organizations using the platform reported a high rate of poor matches and volunteer no-shows, with no structured data or reliability signals to help either side make better matching decisions or improve accountability.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the data model around structured availability windows and a consistent skill taxonomy matched against organization opportunity postings, added volunteer reliability history visible to organizations, and built a structured, multi-touchpoint reminder sequence leading up to each committed opportunity.
 
-> *"We thought the hard part was just getting volunteers and organizations onto the same platform. It turned out the actual hard part, and the actual reason organizations kept getting frustrated, was that we'd never given anyone the structured information needed to actually match well or show up reliably."*
-> - **Founder, Volonteri Povezani**
-
-Volonteri Povezani's no-show rate dropped substantially following the rebuild, and organizations using the platform report meaningfully better match quality, directly improving the platform's retention among the organization side of its marketplace.
+The company's no-show rate dropped substantially following the rebuild, and organizations using the platform report meaningfully better match quality, directly improving the platform's retention among the organization side of its marketplace.
 
 ## Simple Listing Model vs. Structured Matching and Reliability Architecture
 

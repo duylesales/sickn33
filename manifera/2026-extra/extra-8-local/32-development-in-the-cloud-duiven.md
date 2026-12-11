@@ -76,18 +76,17 @@ Most of these pitfalls share a root cause: they're the natural result of a small
 
 This is Amsterdam-headquartered with a Ho Chi Minh City engineering hub, applied to a decision most CTOs only make once every few years and can't afford to get wrong. Read more about how the model works on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Agri-Tech Platform That Chose Outsourcing Over an 8-Month Hiring Search
 
-Fältdata, an agri-tech company based near Lund, Sweden, building sensor-data platforms for precision farming, had budgeted eight months to hire an in-house cloud team of three before migrating its core data-ingestion pipeline off a single overloaded server. Two hiring rounds in, they had one offer accepted and two roles still open, while the existing infrastructure kept failing under peak-season sensor load exactly when farmers needed the data most.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
-Manifera stepped in as an outsourced cloud pod instead, starting the migration within three weeks of contract signature. The team redesigned the ingestion pipeline as containerized, independently scalable services, migrated infrastructure to Terraform, and had the new architecture handling double the previous peak load within the first growing season - all before Fältdata would have finished its original hiring plan.
+An agri-tech company based near Lund, Sweden, building sensor-data platforms for precision farming had budgeted eight months to hire an in-house cloud team of three before migrating its core data-ingestion pipeline off a single overloaded server. Two hiring rounds in, they had one offer accepted and two roles still open, while the existing infrastructure kept failing under peak-season sensor load exactly when farmers needed the data most.
 
-> *"We were about to spend eight months hiring people to solve a problem we needed solved in eight weeks. Manifera's pod was productive in three weeks and never had a resignation slow us down."*
-> - **CTO, Agri-Tech Sensor Platform, Sweden**
+Manifera stepped in as an outsourced cloud pod instead, starting the migration within three weeks of contract signature. The team redesigned the ingestion pipeline as containerized, independently scalable services, migrated infrastructure to Terraform, and had the new architecture handling double the previous peak load within the first growing season - all before the company would have finished its original hiring plan.
 
-What made the difference wasn't just speed - it was that the pod stayed on past the migration itself. Six months later, when Fältdata needed to add a second sensor-hardware vendor's data format to the ingestion pipeline, the same engineers who built the original architecture extended it in under two weeks, because nothing about the system was undocumented tribal knowledge sitting in a departed contractor's head.
+What made the difference wasn't just speed - it was that the pod stayed on past the migration itself. Six months later, when the company needed to add a second sensor-hardware vendor's data format to the ingestion pipeline, the same engineers who built the original architecture extended it in under two weeks, because nothing about the system was undocumented tribal knowledge sitting in a departed contractor's head.
 
 ## The Economics
 

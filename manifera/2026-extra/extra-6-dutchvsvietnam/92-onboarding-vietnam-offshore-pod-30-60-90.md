@@ -43,16 +43,15 @@ Days 61-90 is the point at which a well-onboarded offshore dedicated development
 
 This is Dutch Management × Vietnamese Mastery in practice - a governed ramp-up plan wrapped around a team that executes it on schedule rather than discovering it as they go. Review how Manifera structures pod onboarding on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven Hardware Firm's Twelve-Week Wake-Up Call
 
-Lumentech Sensorics, an Eindhoven-based industrial IoT company, had onboarded an offshore developers team through a previous vendor with no documented ramp plan. By week twelve, the pod had shipped one minor bug fix and was still asking clarifying questions about domain terminology the VP of Engineering had explained in the kickoff call. The vendor's response to the delay was to add a sixth engineer "to catch up" - which only diluted context further and slowed the pod down.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Eindhoven-based industrial IoT company had onboarded an offshore developers team through a previous vendor with no documented ramp plan. By week twelve, the pod had shipped one minor bug fix and was still asking clarifying questions about domain terminology the VP of Engineering had explained in the kickoff call. The vendor's response to the delay was to add a sixth engineer "to catch up" - which only diluted context further and slowed the pod down.
 
 Manifera restructured the engagement from scratch around a documented 30/60/90 plan: architecture and domain documentation delivered before day one, a validated end-to-end commit in week one, a full sprint cycle by day 30 measured against an agreed velocity forecast, and defined ownership of the sensor-calibration module by day 75. The pod reached steady-state velocity six weeks faster than the previous engagement had managed in three months.
-
-> *"We finally saw a curve instead of a promise. Every week had a number attached to it, and every number was hit or explained."*
-> - **VP of Engineering, Lumentech Sensorics**
 
 ## Unstructured Vendor Ramp-Up vs. Manifera's 30/60/90 Plan
 

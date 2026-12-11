@@ -43,16 +43,15 @@ The mandate for a CMO is to demand load-time performance as a named KPI in every
 
 This is Dutch Management × Vietnamese Mastery - marketing-grade performance engineering that treats conversion, not just uptime, as the metric that matters. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how performance-first marketing infrastructure is built.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen D2C Brand's Invisible Leak
 
-Nordvik Home, a Copenhagen-based direct-to-consumer home goods brand, had been running paid campaigns for over a year with steadily rising CPCs and stagnant conversion rates, and the marketing team had exhausted every creative and targeting lever they could think of. A performance audit found their campaign landing pages, built on a heavily plugin-laden CMS, were averaging 6.2 seconds to become interactive on mobile - well past the point where conversion research predicted serious drop-off.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based direct-to-consumer home goods brand had been running paid campaigns for over a year with steadily rising CPCs and stagnant conversion rates, and the marketing team had exhausted every creative and targeting lever they could think of. A performance audit found their campaign landing pages, built on a heavily plugin-laden CMS, were averaging 6.2 seconds to become interactive on mobile - well past the point where conversion research predicted serious drop-off.
 
 Manifera rebuilt the campaign landing page infrastructure as a lean, purpose-built system separate from the bloated core CMS, with the Amsterdam team setting a sub-2-second interactive target and the Vietnam pod delivering an optimized front-end, asynchronous tag loading, and automated image pipeline within six weeks. Mobile load time dropped to 1.8 seconds, and the next campaign cycle saw conversion rates improve by over 30% with zero change to creative, targeting, or offer.
-
-> *"We spent a year optimizing creative for a problem that was actually architecture. The moment the pages got fast, the same campaigns started converting like we'd always hoped they would."*
-> - **CMO, Nordvik Home**
 
 ## Legacy CMS Bloat vs. Manifera Performance Architecture
 

@@ -45,16 +45,15 @@ The fourth is bus factor and team continuity risk specifically framed for an acq
 
 This is Dutch Management × Vietnamese Mastery: governance built around airtight IP structure from the outset, paired with a delivery team that executes remediation fast enough to matter before a deal timeline forces the issue. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) are structured with clean IP assignment built in from day one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Amsterdam SaaS Company's Pre-Exit Cleanup
 
-Kolder Systems, an Amsterdam-based vertical SaaS company preparing for a strategic acquisition, engaged Manifera four months before opening its data room after a preliminary buyer conversation raised concerns about years of code written by rotating freelance contractors with no individual IP assignment on file. The company's core billing engine also had a bus factor of one, resting entirely with a co-founder who wasn't planning to stay past a one-year earnout.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Amsterdam-based vertical SaaS company preparing for a strategic acquisition engaged Manifera four months before opening its data room after a preliminary buyer conversation raised concerns about years of code written by rotating freelance contractors with no individual IP assignment on file. The company's core billing engine also had a bus factor of one, resting entirely with a co-founder who wasn't planning to stay past a one-year earnout.
 
 Manifera ran a readiness audit that identified eleven modules with unclear IP provenance, reconstructed assignment documentation where possible, and rewrote three modules outright where the original contractor couldn't be located and the IP risk was too high to leave unresolved. A dedicated pod also documented the billing engine's architecture and cross-trained two engineers to eliminate the bus-factor risk before the acquirer's technical diligence team ever saw the codebase. When diligence began, the buyer's engineering team found a clean, documented, well-distributed codebase - and the eventual deal closed with no valuation discount attributable to technical risk.
-
-> *"We found out what the buyer would have found, four months before they looked, and fixed it before it ever became a negotiating point."*
-> - **VP of Engineering, Kolder Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

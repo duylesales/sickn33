@@ -45,16 +45,15 @@ The fourth diagnostic is opportunity cost against the actual roadmap. Every seni
 
 This is Dutch Management × Vietnamese Mastery: governance that tells a client "not yet" when that's the honest answer, backed by a delivery team ready to execute either direction. Learn more about how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) scale engineering capacity to match actual organizational need.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven SaaS Company's Platform Reality Check
 
-Vireon Analytics, an Eindhoven-based B2B SaaS analytics company with twenty-two engineers across three product teams, had approved a six-month platform engineering roadmap based on a pitch from two senior engineers who'd previously worked at a two-hundred-person scale-up. Manifera was brought in mid-planning to run a scale diagnostic before the investment was locked in.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Eindhoven-based B2B SaaS analytics company with twenty-two engineers across three product teams had approved a six-month platform engineering roadmap based on a pitch from two senior engineers who'd previously worked at a two-hundred-person scale-up. Manifera was brought in mid-planning to run a scale diagnostic before the investment was locked in.
 
 The diagnostic found that with only three product teams and no measured cognitive-load friction - time-to-first-deploy was already under a day - the proposed platform work would consume 40% of senior engineering capacity for two quarters to solve a duplication problem that, at three teams, was costing roughly one engineer-week per quarter, not the six months proposed. Manifera recommended a scoped alternative: two shared golden-path templates addressing the actual observed friction, built in three weeks, with a formal platform-investment trigger defined for when the company reached six product teams. Vireon redirected the freed capacity into two customer-facing releases that quarter.
-
-> *"We were about to build a platform for a company we weren't yet. Manifera showed us the number where it would actually make sense, and it wasn't now."*
-> - **VP of Engineering, Vireon Analytics**
 
 ## Legacy Agency vs. Manifera Pod
 

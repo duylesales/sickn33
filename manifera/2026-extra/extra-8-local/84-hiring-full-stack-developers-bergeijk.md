@@ -70,16 +70,15 @@ Manifera's hiring and staffing approach for offshore Autonomous Pods applies exa
 
 This structure means a CTO evaluating Manifera isn't just outsourcing hiring risk - the same depth-first standard this article describes is already built into how Manifera staffs its own pods. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Precision-Tooling Software Vendor's Hiring Reset
 
-Outillage Numérique SAS, a software vendor serving precision-tooling manufacturers based in Saint-Étienne, France, had hired two full-stack developers in a year who interviewed well on breadth but produced database and sensor-integration work that required significant rework within months of starting.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A software vendor serving precision-tooling manufacturers based in Saint-Étienne, France had hired two full-stack developers in a year who interviewed well on breadth but produced database and sensor-integration work that required significant rework within months of starting.
 
 Manifera helped redesign Outillage Numérique's hiring process around a depth-first assessment targeting real-time sensor data reliability, the specific highest-risk area for their product, replacing a generic algorithm-focused interview with a paid working session built around a representative data-reliability problem. The next two hires made under the new process required no comparable rework within their first year, and one candidate's explicit acknowledgment during the working session that they'd want senior review on a specific indexing decision - rather than a confidently wrong answer - became exactly the kind of signal the old process had never surfaced.
-
-> *"We used to hire for how many buzzwords someone could speak fluently. Now we hire for whether they can reason through the one hard problem our product actually has, and it has completely changed who gets an offer."*
-> - **CTO, Outillage Numérique SAS, France**
 
 ## Generic Breadth Interview vs. Manifera's Depth-First Test
 

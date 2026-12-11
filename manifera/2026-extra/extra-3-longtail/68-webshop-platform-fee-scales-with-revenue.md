@@ -58,16 +58,15 @@ Custom ecommerce development is a fixed-cost structure in Marshall's precise sen
 
 This is Dutch Management × Vietnamese Mastery applied to ecommerce cost strategy itself: governance that gives founders a specific number to plan around, paired with execution that resolves both the cost and functionality gap in a single custom platform. Explore Manifera's [ecommerce and webshop development](https://www.manifera.com/services/webshop-development/) approach.
 
-## Case Study: A Málaga Distributor's Threshold Moment
+## Illustrative Scenario: A Málaga Distributor's Threshold Moment
 
-Andalucía Suministros, a Málaga-based B2B distributor, had launched on a popular off-the-shelf ecommerce platform three years earlier, when its transaction volume made the platform's 2.5% fee negligible in absolute terms. By the time monthly revenue reached €1.8 million, that same percentage had become the single largest line item in the company's operating costs, larger than its entire warehouse staffing budget, without anyone having deliberately decided that trade-off was worth continuing to accept.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
-Manifera's Amsterdam team calculated the specific crossover point during discovery and found Andalucía Suministros had already been well past it for over a year. The Vietnam pod built a custom B2B platform with negotiated pricing tiers and bulk order workflows the original platform had never supported well, and the transaction fee, converted into a fixed annual maintenance cost, dropped to a fraction of what the platform fee alone had cost in a single quarter.
+A Málaga-based B2B distributor had launched on a popular off-the-shelf ecommerce platform three years earlier, when its transaction volume made the platform's 2.5% fee negligible in absolute terms. By the time monthly revenue reached €1.8 million, that same percentage had become the single largest line item in the company's operating costs, larger than its entire warehouse staffing budget, without anyone having deliberately decided that trade-off was worth continuing to accept.
 
-> *"We knew the percentage felt bigger every year. Nobody had actually calculated the specific number where it stopped making sense to keep paying it - once we saw the number, the decision made itself."*
-> - **CFO, Andalucía Suministros**
+Manifera's Amsterdam team calculated the specific crossover point during discovery and found the company had already been well past it for over a year. The Vietnam pod built a custom B2B platform with negotiated pricing tiers and bulk order workflows the original platform had never supported well, and the transaction fee, converted into a fixed annual maintenance cost, dropped to a fraction of what the platform fee alone had cost in a single quarter.
 
-Andalucía Suministros now recalculates its platform-versus-custom crossover threshold annually as a standing finance review item, rather than only revisiting the decision when the cost had already become impossible to ignore. The CFO describes the exercise explicitly in Marshall's terms now - asking each year which parts of the cost structure are genuinely fixed and which are still scaling with volume, rather than treating the original platform choice as a permanent fact about the business.
+The company now recalculates its platform-versus-custom crossover threshold annually as a standing finance review item, rather than only revisiting the decision when the cost had already become impossible to ignore. The CFO describes the exercise explicitly in Marshall's terms now - asking each year which parts of the cost structure are genuinely fixed and which are still scaling with volume, rather than treating the original platform choice as a permanent fact about the business.
 
 ## The Two Cost Curves
 

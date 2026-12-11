@@ -70,16 +70,15 @@ Rucphen is not a single town but a patchwork of villages threaded through the ag
 
 Manifera splits this kind of engagement deliberately. Amsterdam-based architects own the integration strategy and the risk decisions - which legacy systems get wrapped first, how the adapter layer is structured, and where feature flags sit - working directly with your VP of Engineering before a single line of production code is written. The Ho Chi Minh City Autonomous Pod then builds the adapters, the BFF layer, and the customer-facing application itself, sprint by sprint, at a pace and cost that a small regional engineering team competing for scarce full-stack talent in the wider Breda labor market cannot easily match on its own. Read more about how the model is structured on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Feed Cooperative's Integration Layer That Finally Held
 
-Fjordkorn AS, a regional animal feed and agricultural supply cooperative based outside Trondheim, Norway, had commissioned a mobile ordering app from a local frontend agency the year before approaching Manifera. The app looked polished in the demo, but in production it called the cooperative's on-premise ERP directly for every price lookup, and every ERP maintenance window took the ordering app down with it - a pattern that had already cost the cooperative several days of lost online orders during the previous quarter's peak season.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A regional animal feed and agricultural supply cooperative based outside Trondheim, Norway had commissioned a mobile ordering app from a local frontend agency the year before approaching Manifera. The app looked polished in the demo, but in production it called the cooperative's on-premise ERP directly for every price lookup, and every ERP maintenance window took the ordering app down with it - a pattern that had already cost the cooperative several days of lost online orders during the previous quarter's peak season.
 
 Manifera's team rebuilt the integration layer around an anti-corruption adapter and an asynchronous order queue, so the mobile app kept accepting orders even when the ERP was briefly unreachable, syncing them the moment the connection returned. Order-processing errors tied to ERP downtime dropped to near zero within the first full quarter after launch, and the cooperative's own IT staff were able to maintain the ERP on its normal schedule without coordinating around the ordering app's uptime for the first time since it launched.
-
-> *"Our old app was only as reliable as our oldest server. Now the ordering system just keeps working and catches up later - our farmers never even notice when we're doing maintenance."*
-> - **VP of Engineering, Agricultural Supply Cooperative, Norway**
 
 ## Frontend-First Agency vs. Manifera Full-Stack Pod
 

@@ -43,16 +43,15 @@ Sharding - horizontally partitioning data across multiple database instances by 
 
 This is Dutch Management × Vietnamese Mastery: precise architectural diagnosis paired with a team that can execute database remediation safely under live traffic. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how scaling engagements like this are delivered.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Groningen Marketplace's Peak-Season Near-Miss
 
-Handelshof, a Groningen-based B2B marketplace platform, watched checkout latency spike during a product launch campaign that tripled normal traffic for four days. The previous engineering lead's plan was to shard the database before the next peak season - a six-month project the board was reluctant to fund without more certainty it would actually solve the problem.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Groningen-based B2B marketplace platform watched checkout latency spike during a product launch campaign that tripled normal traffic for four days. The previous engineering lead's plan was to shard the database before the next peak season - a six-month project the board was reluctant to fund without more certainty it would actually solve the problem.
 
 Manifera's Amsterdam team ran a two-week query and access-pattern audit and found that 70% of the load during peak windows came from three unoptimized queries doing full table scans on the orders table, combined with an N+1 pattern in the checkout service. The Vietnam pod added targeted indexes, fixed the N+1 pattern, and implemented read replicas for the catalog browsing traffic - all without sharding. The platform handled the following peak season, twice the traffic of the near-miss event, with p95 latency staying under 150ms.
-
-> *"We were about to fund a six-month sharding project for a problem three bad queries were causing. That audit probably saved us half a million euros and a year of engineering focus."*
-> - **CTO, Handelshof**
 
 ## Legacy Agency vs. Manifera Pod
 

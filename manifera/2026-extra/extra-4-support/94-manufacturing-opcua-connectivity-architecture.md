@@ -44,7 +44,7 @@ A specific, concrete business consequence of this architectural choice: a manufa
 
 ## Why This Gap Is Especially Common Among Startups Built Around a First Factory Customer
 
-A specific reason this architectural mismatch shows up repeatedly among manufacturing technology startups specifically, as it did at Gyári Adatrendszerek Miskolc below: building efficiently and specifically for a first factory customer's actual equipment is a genuinely reasonable early-stage priority, and the risk isn't in that initial pragmatic choice - it's in not recognizing explicitly that the resulting architecture reflects that specific customer's particular equipment mix rather than a deliberate, generalizable connectivity strategy. A founding team can reasonably feel confident their platform "handles PLC connectivity" based on strong results with their first customer, without recognizing that this confidence rests on a genuinely narrow equipment mix sample that may not represent the broader diversity their eventual target market actually presents.
+A specific reason this architectural mismatch shows up repeatedly among manufacturing technology startups specifically, as it did at the company below: building efficiently and specifically for a first factory customer's actual equipment is a genuinely reasonable early-stage priority, and the risk isn't in that initial pragmatic choice - it's in not recognizing explicitly that the resulting architecture reflects that specific customer's particular equipment mix rather than a deliberate, generalizable connectivity strategy. A founding team can reasonably feel confident their platform "handles PLC connectivity" based on strong results with their first customer, without recognizing that this confidence rests on a genuinely narrow equipment mix sample that may not represent the broader diversity their eventual target market actually presents.
 
 This is a specific instance of a broader pattern worth naming directly across several of the technical case studies in this collection: an architecture decision that's genuinely correct and efficient for a startup's first customer can quietly become an unexamined default that doesn't actually generalize, and a founding team benefits from periodically and deliberately asking whether foundational architecture decisions reflect genuine, considered choices about the platform's target market's actual equipment diversity, or simply reflect whatever happened to work for the specific circumstances of the earliest customer relationship that shaped the product's initial build.
 
@@ -61,16 +61,15 @@ This is a specific reason a manufacturing technology company should treat genuin
 
 This is Dutch Management × Vietnamese Mastery applied to manufacturing data platform development itself: governance that scopes equipment connectivity around genuine real-world factory diversity, paired with execution capable of building standards-native, multi-vendor-compatible industrial connectivity infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for manufacturing and industrial data platforms.
 
-## Case Study: A Miskolc Manufacturing Tech Company's Architecture Correction
+## Illustrative Scenario: A Miskolc Manufacturing Tech Company's Architecture Correction
 
-Gyári Adatrendszerek Miskolc, a Miskolc-based manufacturing technology company, had built its data platform's connectivity layer around a single major PLC vendor's proprietary protocol, adequate for its first several factory customers who happened to operate primarily that vendor's equipment. Pursuing a larger prospective customer with a genuinely mixed equipment fleet spanning three different PLC vendors, the company discovered its proprietary-protocol architecture couldn't connect to two of the three vendor's equipment without a substantial, custom integration project for each.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Miskolc-based manufacturing technology company had built its data platform's connectivity layer around a single major PLC vendor's proprietary protocol, adequate for its first several factory customers who happened to operate primarily that vendor's equipment. Pursuing a larger prospective customer with a genuinely mixed equipment fleet spanning three different PLC vendors, the company discovered its proprietary-protocol architecture couldn't connect to two of the three vendor's equipment without a substantial, custom integration project for each.
 
 Manifera's Amsterdam team rebuilt the platform's connectivity layer around genuine OPC-UA client capability, tested against real equipment from multiple vendors, and added a legacy equipment bridging capability for the prospective customer's older equipment that predated OPC-UA adoption.
 
-> *"We'd built for our first customer's specific equipment and just assumed that was close enough to a general solution. The mixed-fleet prospect showed us how narrow that assumption actually was, and rebuilding around the actual open standard was what let us serve a genuinely mixed factory floor instead of just factories that happened to match our first customer."*
-> - **CTO, Gyári Adatrendszerek Miskolc**
-
-Gyári Adatrendszerek Miskolc successfully deployed at the mixed-fleet prospect following the rebuild and has since onboarded several additional factories with genuinely diverse equipment vendor mixes, directly expanding the platform's addressable market beyond its original single-vendor assumption.
+The company successfully deployed at the mixed-fleet prospect following the rebuild and has since onboarded several additional factories with genuinely diverse equipment vendor mixes, directly expanding the platform's addressable market beyond its original single-vendor assumption.
 
 ## Proprietary Protocol Architecture vs. OPC-UA-Native Architecture
 

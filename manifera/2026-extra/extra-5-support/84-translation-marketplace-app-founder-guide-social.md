@@ -1,17 +1,20 @@
-🚨 You spent 3 months perfecting your translation marketplace app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Unpopular opinion: the matching algorithm is the least important part of a translation marketplace. 🌍
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+Clients usually cannot judge a translation in a language they do not read. They trust the platform. So quality, confidentiality and fair work are the product.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**The 2-minute self-test:**
+☐ Translators pass tests assessed by experienced reviewers, and specialisations like legal or medical come with proof.
+☐ Important content is revised by a second linguist, as the ISO 17100 standard for translation services requires.
+☐ You keep translation memories and glossaries per client, and quotes give fair discounts for repetitions.
+☐ Files move through standard formats such as XLIFF, so translators can use their own tools.
+☐ Clients choose a service level from raw machine output to full post-editing, and can forbid external engines for confidential content.
+☐ Documents never travel as email attachments, and files are deleted after an agreed period.
+☐ You collect seller information for DAC7 reporting at onboarding, not at the deadline.
+☐ Job allocation and account deactivation are transparent, with human review. The Platform Work Directive had to be transposed by 2 December 2026.
+☐ Certified translations are only assigned to translators authorised for that language and country.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+Fewer than six ticks? Fix the foundations before adding more languages.
 
-👉 Read the non-technical founder's guide to building a translation marketplace app app: https://www.manifera.com/blog/translation-marketplace-app-founder-guide
+👉 Read the guide: https://www.manifera.com/blog/translation-marketplace-app-founder-guide
 
-#Localization #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+#Localization #TranslationServices #Marketplace #PlatformEconomy #Manifera

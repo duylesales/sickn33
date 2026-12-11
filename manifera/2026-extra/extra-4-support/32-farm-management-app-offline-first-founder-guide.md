@@ -57,16 +57,15 @@ This makes recruiting actual working farmers into the testing process specifical
 
 This is Dutch Management × Vietnamese Mastery applied to farm management app development itself: governance that scopes the app around genuine field usability requirements rather than typical connected-app assumptions, paired with execution capable of building robust, genuinely offline-first architecture. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for agritech founders.
 
-## Case Study: A Debrecen Founder's Offline-First Rebuild
+## Illustrative Scenario: A Debrecen Founder's Offline-First Rebuild
 
-A non-technical founder at Debrecen-based startup Mezőgazda had built an initial farm activity tracking app MVP with a freelance developer, built with a typical connected-app architecture and offline support added as a fallback feature late in development. Early pilot users on real farms reported frequent data loss, with activity logs recorded while offline sometimes disappearing entirely once the app reconnected and synced.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A non-technical founder at a Debrecen-based startup had built an initial farm activity tracking app MVP with a freelance developer, built with a typical connected-app architecture and offline support added as a fallback feature late in development. Early pilot users on real farms reported frequent data loss, with activity logs recorded while offline sometimes disappearing entirely once the app reconnected and synced.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the app's core data architecture around genuine offline-first principles, with local-first storage and an explicit, non-destructive conflict resolution strategy that preserved all offline entries from multiple users rather than allowing later syncs to silently overwrite earlier ones, and retested the interface specifically under outdoor, gloved-hand conditions on an active pilot farm.
 
-> *"Every demo in our office looked flawless. It wasn't until real users in a real field with real spotty signal started using it that we found out our 'offline support' wasn't actually reliable at all - it just looked fine because we'd never really tested it under the conditions it actually needed to work in."*
-> - **Founder, Mezőgazda**
-
-Mezőgazda's rebuilt app maintained zero reported data loss across its full pilot farm rollout, and the founder now requires all new features to be tested under realistic field connectivity and physical conditions before being considered complete, not just validated in office conditions.
+The company's rebuilt app maintained zero reported data loss across its full pilot farm rollout, and the founder now requires all new features to be tested under realistic field connectivity and physical conditions before being considered complete, not just validated in office conditions.
 
 ## Connected-App Assumptions vs. Field-Condition-Native Design
 

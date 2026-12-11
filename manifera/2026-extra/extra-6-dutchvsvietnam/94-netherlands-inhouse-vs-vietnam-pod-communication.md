@@ -41,16 +41,15 @@ Where the two models genuinely diverge, and where a CTO needs an honest answer r
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure that keeps novel, judgment-heavy decisions close and pushes well-defined execution to where it's most cost-effective. Compare structures on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cologne Mobility Firm's Communication Audit
 
-Rheinlogix Mobility, a Cologne-based fleet-software company, ran a six-week internal audit comparing its in-house engineering communication load against a proposed Vietnam offshore pod structure before committing budget. The audit found the in-house team was spending roughly 11 hours per engineer per week in meetings, much of it unstructured cross-functional syncs, with critical architectural decisions frequently undocumented beyond a Slack thread that became unsearchable within weeks.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Cologne-based fleet-software company ran a six-week internal audit comparing its in-house engineering communication load against a proposed Vietnam offshore pod structure before committing budget. The audit found the in-house team was spending roughly 11 hours per engineer per week in meetings, much of it unstructured cross-functional syncs, with critical architectural decisions frequently undocumented beyond a Slack thread that became unsearchable within weeks.
 
 Manifera proposed a structure where the offshore dedicated development team ran a tightly scoped 20-minute daily standup plus a weekly sprint review, with every architectural decision above a defined threshold routed to Amsterdam and documented as a formal decision record. Measured against the same metric six months later, the combined team's average meeting load per engineer had dropped to roughly 7 hours per week, while decision traceability - the ability to find why a past decision was made - improved measurably according to the CTO's own internal review.
-
-> *"We expected communication to get harder. It actually got more structured, and structured turned out to mean less total time in meetings, not more."*
-> - **CTO, Rheinlogix Mobility**
 
 ## All-Netherlands In-House Team vs. Manifera's Amsterdam-Governed Pod
 

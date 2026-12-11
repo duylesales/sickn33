@@ -49,16 +49,15 @@ A CFO who walks into the board meeting with pre-built, specific answers to all f
 
 This is Dutch Management × Vietnamese Mastery in practice - a structure built to survive exactly the scrutiny a European board applies to an outsourcing budget line. Review the governance model in detail on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page before your next board presentation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Cleantech's Second Attempt at Board Approval
 
-Nordisk Energiplatform ApS, a Copenhagen-based cleantech company building grid-monitoring software, had its first offshore outsourcing budget proposal tabled by the board after a director asked a direct question about IP jurisdiction that the CFO couldn't answer with a specific contract clause. The delay cost the company a full quarter on a roadmap item tied to a utility-partner integration deadline.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Copenhagen-based cleantech company building grid-monitoring software had its first offshore outsourcing budget proposal tabled by the board after a director asked a direct question about IP jurisdiction that the CFO couldn't answer with a specific contract clause. The delay cost the company a full quarter on a roadmap item tied to a utility-partner integration deadline.
 
 For the resubmission, Manifera's Amsterdam team worked directly with the CFO to pre-build answers to all five board-level questions - a named governance entity under Dutch law, documented IP assignment, a persistent pod structure with retention terms, a team-composition-based cost model instead of a single headline percentage, and explicit data-residency terms for the grid-monitoring data involved. The revised proposal was approved in a single board cycle.
-
-> *"The second time, we didn't present a vendor. We presented a structure with every question already answered. That's the difference the board actually responded to."*
-> - **CFO, Nordisk Energiplatform ApS, Copenhagen**
 
 ## Vendor Pitch Deck vs. Manifera Board-Ready Structure
 

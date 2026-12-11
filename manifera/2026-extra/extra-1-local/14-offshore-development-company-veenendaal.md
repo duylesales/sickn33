@@ -47,16 +47,15 @@ None of these four criteria show up on a standard RFP checklist built around log
 
 This is Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool, sized to fit a mid-market engineering org rather than forcing one into an enterprise-shaped contract. CTOs evaluating vendor fit can review Manifera's approach on the [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Manufacturer's Oversized Vendor Contract
 
-Fontaine Industrielle, a mid-sized industrial IoT company outside Lyon, had signed with a large offshore development company recommended by a board member's network. The vendor's minimum engagement was a nine-person pod with a dedicated account director - more structure than Fontaine's 35-person engineering org needed or could effectively direct. Six months in, the CTO found himself spending more time managing the vendor's internal process than the actual technical work required, and the pod's size meant idle capacity on weeks when the roadmap didn't have enough scoped work to fill nine engineers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-sized industrial IoT company outside Lyon had signed with a large offshore development company recommended by a board member's network. The vendor's minimum engagement was a nine-person pod with a dedicated account director - more structure than Fontaine's 35-person engineering org needed or could effectively direct. Six months in, the CTO found himself spending more time managing the vendor's internal process than the actual technical work required, and the pod's size meant idle capacity on weeks when the roadmap didn't have enough scoped work to fill nine engineers.
 
 Manifera restructured the engagement around a right-sized pod: three engineers plus a tech lead, directly accessible to Fontaine's CTO, with contractual flexibility to scale to five engineers during a planned sensor-integration push and back down afterward. The Amsterdam team ran a two-week discovery phase mapping Fontaine's existing embedded systems architecture before any new development began. Within the first quarter, the CTO reported spending roughly a quarter of the time on vendor management compared to the previous arrangement.
-
-> *"We didn't need an account department. We needed four people who understood our system and one person we could call directly."*
-> - **CTO, Fontaine Industrielle**
 
 ## Enterprise-Sized Vendor vs. Manifera Right-Sized Pod
 

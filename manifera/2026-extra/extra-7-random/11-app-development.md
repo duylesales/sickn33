@@ -45,16 +45,15 @@ Answering these three questions doesn't slow app development down - it prevents 
 
 This is Dutch Management × Vietnamese Mastery: European strategic clarity applied before a single feature is specified, paired with execution capacity that builds for the real possibility of a pivot. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how answering the right questions first prevents the delay that comes from building on an unexamined assumption.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin Wellness Startup's Unexamined Assumption
 
-Sláinte Digital Ltd, a Dublin-based wellness startup, had specified a full-featured app development effort based on an assumed target user - busy professionals wanting quick check-ins - without ever validating that assumption, and four months into development, early user testing revealed the actual engaged audience was older users wanting longer, more detailed sessions, a fundamentally different interaction pattern than what had been built.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Dublin-based wellness startup had specified a full-featured app development effort based on an assumed target user - busy professionals wanting quick check-ins - without ever validating that assumption, and four months into development, early user testing revealed the actual engaged audience was older users wanting longer, more detailed sessions, a fundamentally different interaction pattern than what had been built.
 
 Manifera helped the founder reframe the three foundational questions explicitly before restarting the build, this time with a specific, falsifiable hypothesis about the actual target user and instrumentation built in to validate it early. The revised version launched within eight weeks and confirmed the corrected assumption within the first month of real usage.
-
-> *"We'd built four months of features for a user who barely existed. The fix wasn't more features - it was going back and actually answering who we were building for, which we'd skipped the first time because it felt obvious."*
-> - **Founder, Sláinte Digital Ltd, Ireland**
 
 ## Unexamined App Development vs. Manifera's Question-First Approach
 

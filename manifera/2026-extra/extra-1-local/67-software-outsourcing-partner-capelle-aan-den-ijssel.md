@@ -43,16 +43,15 @@ The third is whether governance evolves with the relationship's maturity. A part
 
 This is Dutch Management × Vietnamese Mastery - a structure designed for a multi-year relationship, not just a single deliverable. Review Manifera's long-term engagement model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Fulfillment-Tech Firm's Vendor Transition
 
-Logistyka Cyfrowa Sp. z o.o., a fulfillment-technology company based in Wrocław, Poland, had selected a software outsourcing partner based on strong single-project delivery, only to discover eighteen months later that the vendor's engineer turnover on the account had reset institutional knowledge three times, and the vendor's governance structure hadn't scaled as the engagement grew from four engineers to fourteen.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A fulfillment-technology company based in Wrocław, Poland had selected a software outsourcing partner based on strong single-project delivery, only to discover eighteen months later that the vendor's engineer turnover on the account had reset institutional knowledge three times, and the vendor's governance structure hadn't scaled as the engagement grew from four engineers to fourteen.
 
 Manifera took over the relationship, built around long-tenure engineer assignment and a governance structure designed to scale with the engagement, including a documented escalation path that evolved as the team grew. Institutional knowledge retention improved measurably, and the platform's third major initiative shipped without the onboarding reset that had plagued the first two under the previous partner.
-
-> *"The first vendor was great at the one project we hired them for. They were never built for the relationship we actually needed over three years, and by year two that difference was costing us badly."*
-> - **VP of Engineering, Logistyka Cyfrowa Sp. z o.o., Poland**
 
 ## Single-Project Vendor Fit vs. Manifera's Long-Term Partner Model
 

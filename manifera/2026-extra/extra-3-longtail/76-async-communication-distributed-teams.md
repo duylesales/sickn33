@@ -52,16 +52,15 @@ A colocated team defaults to rich, synchronous channels for almost everything no
 
 This is Dutch Management × Vietnamese Mastery applied to distributed communication itself: governance that deliberately matches communication channel to message type, paired with execution built on strong written communication as a real, developed competency. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) for effective distributed collaboration.
 
-## Case Study: A Trondheim Company's Meeting Reduction
+## Illustrative Scenario: A Trondheim Company's Meeting Reduction
 
-Trøndersk Teknologi, a Trondheim-based logistics software company, had structured its relationship with a previous offshore team around daily status call meetings, assuming frequent real-time contact was the best way to stay aligned across the time difference - a pattern that consumed a meaningful share of each day's limited overlap window without noticeably improving project clarity.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Trondheim-based logistics software company had structured its relationship with a previous offshore team around daily status call meetings, assuming frequent real-time contact was the best way to stay aligned across the time difference - a pattern that consumed a meaningful share of each day's limited overlap window without noticeably improving project clarity.
 
 Manifera's Amsterdam team proposed restructuring communication around Daft and Lengel's framework directly: daily status updates moved to written, asynchronous documentation, reserving the shared overlap window specifically for genuinely ambiguous discussions that actually needed real-time back-and-forth. The change freed a significant portion of the overlap window for higher-value synchronous conversation, while the written status updates proved more useful as a reference than the verbal updates they replaced had ever been.
 
-> *"We'd assumed more live contact meant better alignment. It turned out most of what we were saying live didn't need to be live at all, and writing it down forced a clarity the calls had never actually produced."*
-> - **Engineering Director, Trøndersk Teknologi**
-
-Trøndersk Teknologi now explicitly evaluates any new recurring meeting against the question of whether its content is genuinely ambiguous enough to need real-time discussion, defaulting to written async communication whenever the answer is no - a discipline the engineering director admits their previous colocated-style habits had never actually forced them to develop before the distributed arrangement made the old default impractical.
+The company now explicitly evaluates any new recurring meeting against the question of whether its content is genuinely ambiguous enough to need real-time discussion, defaulting to written async communication whenever the answer is no - a discipline the engineering director admits their previous colocated-style habits had never actually forced them to develop before the distributed arrangement made the old default impractical.
 
 ## Matching Communication Channel to Message Type
 

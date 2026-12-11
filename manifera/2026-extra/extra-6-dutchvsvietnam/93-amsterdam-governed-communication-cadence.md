@@ -41,16 +41,15 @@ The reason this matters more for a CFO than it might first appear is that commun
 
 This is Dutch Management × Vietnamese Mastery in practice - Amsterdam governance ensuring the CFO's visibility into the engagement is accurate, not just reassuring. Review Manifera's delivery model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Insurer's Filtered Status Reports
 
-Scheldeplein Verzekeringen, an Antwerp-based insurance technology firm, had run an offshore development services engagement for a claims-processing platform through a vendor whose only client-facing contact was a single account manager. Weekly status reports consistently read "on track." In week nine, the CFO learned - through a delayed release, not through the reporting - that the engineering team had been quietly stuck on a data-migration approach disagreement for three weeks, unresolved because no one with commercial authority had visibility into it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Antwerp-based insurance technology firm had run an offshore development services engagement for a claims-processing platform through a vendor whose only client-facing contact was a single account manager. Weekly status reports consistently read "on track." In week nine, the CFO learned - through a delayed release, not through the reporting - that the engineering team had been quietly stuck on a data-migration approach disagreement for three weeks, unresolved because no one with commercial authority had visibility into it.
 
 Manifera restructured the cadence around a daily standup the Netherlands-based product owner attended directly with the actual Vietnam engineers, plus an Amsterdam-based delivery lead who reviewed sprint-boundary commit activity independently of what engineers self-reported. The claims-migration disagreement, replicated under the new structure, would have surfaced on day two instead of week three, based on the team's own retrospective analysis of the timeline.
-
-> *"We didn't need prettier reports. We needed to actually hear from the engineers instead of a summary of what someone thought we wanted to hear."*
-> - **CFO, Scheldeplein Verzekeringen**
 
 ## Filtered Account-Manager Cadence vs. Manifera's Amsterdam-Governed Cadence
 

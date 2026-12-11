@@ -47,16 +47,15 @@ A VP of Engineering doesn't need to build a dedicated research team to get these
 
 This is Dutch Management × Vietnamese Mastery: research discipline that produces evidence engineering can actually use, paired with execution speed that keeps testing inside the sprint rather than after it. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how continuous, lightweight research keeps engineering capacity pointed at features that get adopted.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Porto Marketplace's Rework Problem
 
-Loja Conectada Porto Lda, a Porto-based B2B marketplace platform, had shipped a major seller-dashboard redesign based entirely on product management's interpretation of support tickets, only to see seller engagement with the new dashboard drop after launch, forcing a costly second redesign within the same year.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Porto-based B2B marketplace platform had shipped a major seller-dashboard redesign based entirely on product management's interpretation of support tickets, only to see seller engagement with the new dashboard drop after launch, forcing a costly second redesign within the same year.
 
 Manifera introduced a standing research cadence ahead of the platform's next major initiative - discovery interviews before scoping and usability testing on a prototype before a single production ticket was written - which surfaced and corrected two incorrect assumptions before engineering time was spent on them. The subsequent redesign shipped once, with seller engagement up 22% within the first month.
-
-> *"We'd shipped the wrong dashboard once already and couldn't afford to do it twice. Five user conversations before we scoped anything caught the exact assumption that had sunk us the first time."*
-> - **VP of Engineering, Loja Conectada Porto Lda, Portugal**
 
 ## Assumption-Driven Building vs. Manifera's Research-Embedded Delivery
 

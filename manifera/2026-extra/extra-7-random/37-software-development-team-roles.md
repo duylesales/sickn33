@@ -43,16 +43,15 @@ A CTO auditing team composition should specifically look for this connective rol
 
 This is Dutch Management × Vietnamese Mastery: European clarity on identifying and assigning the connective role most teams miss, paired with execution capacity that carries genuine end-to-end ownership. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how explicit connective ownership prevents the diffuse friction an unowned gap creates.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Valletta Insurer's Unowned Gap
 
-Servizzi Diġitali tal-Assigurazzjoni Valletta Ltd, a Valletta-based insurance-technology company, had every standard software development team role filled - engineers, a product manager, a designer, QA - yet consistently experienced requirements getting reinterpreted differently by different engineers on the same feature, and technical constraints surfacing only after product had already committed timelines externally.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Valletta-based insurance-technology company had every standard software development team role filled - engineers, a product manager, a designer, QA - yet consistently experienced requirements getting reinterpreted differently by different engineers on the same feature, and technical constraints surfacing only after product had already committed timelines externally.
 
 Manifera's assessment identified the missing connective role explicitly, and restructured significant initiatives around one identified technical owner per initiative, carrying context and coherence across its full lifecycle. Rework attributable to misaligned requirements dropped noticeably within the following two quarters, tracked through the company's existing rework-logging practice.
-
-> *"We had every role on paper. What we didn't have was anyone whose job was making sure the thread stayed connected from the first conversation about a feature to the last line of code. Once we named that job and gave it to someone, things stopped falling through cracks we didn't even know we had."*
-> - **CTO, Servizzi Diġitali tal-Assigurazzjoni Valletta Ltd, Malta**
 
 ## Standard Role Checklist vs. Manifera's Connective Ownership Model
 

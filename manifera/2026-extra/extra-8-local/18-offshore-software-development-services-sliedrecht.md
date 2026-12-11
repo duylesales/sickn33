@@ -69,16 +69,15 @@ Sliedrecht sits at the center of what the dredging industry itself calls "Dredgi
 
 This is what a bridge between European engineering governance and APAC development velocity looks like in practice: your in-house team keeps the lights on, while a dedicated offshore pod builds the replacement underneath it. Details are on Manifera's [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Offshore Wind Operator's Real-Time Monitoring Rebuild
 
-Nordvind Energiteknik, an offshore wind maintenance contractor based in Esbjerg, Denmark, ran turbine-condition monitoring on an architecture strikingly similar to the scenario above - a single-server polling system that had outgrown its original ten-turbine design and was now serving data for over sixty turbines across three wind farms, with dashboard lag regularly exceeding ninety seconds during peak reporting windows.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An the company based in Esbjerg, Denmark ran turbine-condition monitoring on an architecture strikingly similar to the scenario above - a single-server polling system that had outgrown its original ten-turbine design and was now serving data for over sixty turbines across three wind farms, with dashboard lag regularly exceeding ninety seconds during peak reporting windows.
 
 Manifera's Autonomous Pod rebuilt the ingestion layer around Kafka-based event streaming and migrated turbine sensor history into a dedicated time-series store, decomposing the alerting engine into an independent service subscribing directly to the live data stream. The rebuild ran in parallel with the existing system, cutting over turbine-by-turbine over five weeks. Dashboard lag dropped from ninety seconds to under two, and the alerting engine caught a bearing-temperature anomaly during the cutover period itself, before it reached a threshold that would have required an emergency maintenance dispatch.
-
-> *"We were monitoring turbines in the North Sea with a system that couldn't keep up with sixty of them, let alone the hundred we're adding next year. The rebuild didn't just fix the lag - it caught a real fault during the first month, which is the whole point of the system existing."*
-> - **VP of Engineering, offshore wind maintenance contractor, Esbjerg, Denmark**
 
 ## In-House Rebuild vs. Manifera Offshore Pod
 

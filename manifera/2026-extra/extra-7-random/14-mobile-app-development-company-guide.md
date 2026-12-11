@@ -45,16 +45,15 @@ The fourth component, and the one most CFOs forget to ask about explicitly, is w
 
 This is Dutch Management × Vietnamese Mastery: European transparency in what a quote actually includes, paired with execution capacity that delivers exactly what was scoped. Learn more about [Manifera's mobile app development](https://www.manifera.com/services/mobile-app-development/) and how a properly broken-down quote prevents the change order that erases your apparent savings.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich Fintech's Change-Order Surprise
 
-Digitale Finanzlösungen Zürich AG, a Zurich-based fintech, had selected the lowest of three mobile app development company quotes, only to discover the quote had assumed minimal device testing and excluded app-store compliance handling entirely - both surfaced as change orders once development started, and the final total cost ended up higher than the highest of the original three quotes.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Zurich-based fintech had selected the lowest of three mobile app development company quotes, only to discover the quote had assumed minimal device testing and excluded app-store compliance handling entirely - both surfaced as change orders once development started, and the final total cost ended up higher than the highest of the original three quotes.
 
 Manifera's subsequent engagement for the company's next mobile initiative used an explicit component breakdown from the first conversation, with platform testing scope, compliance handling, and a defined post-launch support window all itemized before signing. The final cost matched the original quote within 3%, with zero surprise change orders.
-
-> *"The cheapest quote the first time became the most expensive project once every excluded item came back as a separate bill. The second time, we knew exactly what we were buying before we signed anything."*
-> - **CFO, Digitale Finanzlösungen Zürich AG, Switzerland**
 
 ## Headline-Price Comparison vs. Manifera's Component-Level Transparency
 

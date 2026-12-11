@@ -70,16 +70,15 @@ The fourth, and the one CEOs most often skip evaluating, is a defined off-ramp. 
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub built for continuity - a partnership structured to survive the eighteen-month mark, not just the pitch. Review Manifera's model on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Finnish Insurtech CEO's Governance Gap
 
-Kuusiranta Insurance Technologies Oy, a claims-automation insurtech based in Helsinki, Finland, had signed with a vendor who described the relationship as a "strategic partnership" but provided no recurring governance cadence and no architecture decision records. When the CEO wanted to understand why a core claims-routing decision had been made a year earlier, no one - vendor or internal team - could reconstruct the original reasoning, and the company ended up re-litigating a decision that had already been made once.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A claims-automation insurtech based in Helsinki, Finland had signed with a vendor who described the relationship as a "strategic partnership" but provided no recurring governance cadence and no architecture decision records. When the CEO wanted to understand why a core claims-routing decision had been made a year earlier, no one - vendor or internal team - could reconstruct the original reasoning, and the company ended up re-litigating a decision that had already been made once.
 
 Manifera took over the engagement with a monthly governance review and a maintained architecture decision log from week one. Eight months in, when the company needed to revisit a related routing decision, the reasoning behind the original choice was documented and searchable, cutting what would have been a multi-week rediscovery process down to a single afternoon.
-
-> *"We'd been paying for a 'partnership' that couldn't tell us why our own system worked the way it did. That's not a partnership. That's a project with better marketing."*
-> - **CEO, Kuusiranta Insurance Technologies Oy, Finland**
 
 ## Vendor Relationship vs. True Development Partnership
 

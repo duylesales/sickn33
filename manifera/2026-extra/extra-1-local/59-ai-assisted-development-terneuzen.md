@@ -43,16 +43,15 @@ It also means training reviewers on the specific failure modes AI assistants act
 
 This pairs Dutch quality assurance discipline with a Vietnam-based engineering bench that is genuinely fluent in AI-assisted workflows, so speed and correctness stop being a trade-off. See how we structure delivery quality on our [Way of Working page](https://www.manifera.com/about-us/our-way-of-working/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Dosing Calculation That Was Off by a Factor of a Thousand
 
-Meccanica Process Controls S.p.A., an industrial automation software company in Italy, had engineers using AI coding assistants extensively to accelerate development on a client-facing dosing and monitoring platform. An AI-generated unit conversion function containing a milligram-versus-gram error passed through a review process that had quietly become a formality, and ran undetected in a client's production monitoring system for nearly two weeks before a manual audit caught it.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An industrial automation software company in Italy had engineers using AI coding assistants extensively to accelerate development on a client-facing dosing and monitoring platform. An AI-generated unit conversion function containing a milligram-versus-gram error passed through a review process that had quietly become a formality, and ran undetected in a client's production monitoring system for nearly two weeks before a manual audit caught it.
 
 Manifera's Autonomous Pod was brought in to rebuild the review process from the ground up: mandatory business-logic verification against reference calculations for anything numeric or safety-adjacent, explicit tagging of AI-generated code sections in pull requests, and an expanded test suite specifically targeting unit-conversion and edge-case logic. Review time per pull request increased modestly, but the team caught two further AI-introduced logic errors in the following month before either reached production.
-
-> *"We'd let 'the AI probably got it right' quietly replace actual review. It took one incident to learn that fluent code and correct code are not the same thing."*
-> - **CTO, Meccanica Process Controls S.p.A., Italy**
 
 ## Unreviewed AI-Assisted Code vs. Manifera's Review Discipline
 

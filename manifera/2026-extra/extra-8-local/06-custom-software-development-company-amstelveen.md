@@ -55,16 +55,15 @@ None of these four factors require a desk in the Zuidas. They require a vendor s
 
 That's European project governance paired with Southeast Asian engineering talent, applied to exactly the four structural decisions above rather than to a sales pitch about proximity. For CTOs comparing this model against a traditional Amsterdam-area shortlist, [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) page lays out how discovery, architecture, and delivery are actually staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Swedish Energy Firm's Dashboard That Outgrew Its Vendor
 
-Nordvind Energilösningar, a mid-sized renewable energy operator based outside Gothenburg, had commissioned a custom monitoring dashboard for its wind and solar assets from a boutique local agency two years earlier. The build worked for the original eight sites. By the time the company had grown to thirty-one, the dashboard was timing out under real-time data load, the original agency's lead engineer had left, and no one remaining understood the database schema well enough to safely extend it.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized renewable energy operator based outside Gothenburg had commissioned a custom monitoring dashboard for its wind and solar assets from a boutique local agency two years earlier. The build worked for the original eight sites. By the time the company had grown to thirty-one, the dashboard was timing out under real-time data load, the original agency's lead engineer had left, and no one remaining understood the database schema well enough to safely extend it.
 
 Manifera's Amsterdam team ran a two-week architecture audit before writing a single line of new code, mapping exactly where the original schema broke down under scale and where the real-time ingestion pipeline needed to move to an event-driven model instead of the polling approach it had started with. The Vietnam pod rebuilt the ingestion layer on a message-queue architecture and re-platformed the dashboard's backend onto containerized services on AWS, cutting average query response time from 4.2 seconds to under 400 milliseconds at triple the original site count.
-
-> *"The first vendor built us something that worked for the company we were. Manifera built us something that works for the company we're becoming."*
-> - **VP of Operations, Nordvind Energilösningar**
 
 ## Local Amsterdam Agency vs. Manifera Pod
 

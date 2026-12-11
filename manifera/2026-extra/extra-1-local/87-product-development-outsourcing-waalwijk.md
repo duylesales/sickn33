@@ -43,16 +43,15 @@ The third is a clean, documented chain of custody - repository access logs, comm
 
 This is Dutch Management × Vietnamese Mastery - IP protection specific enough to actually survive due diligence. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brazilian Footwear-Tech Firm's Diligence Scare
 
-Passo Digital Calçados Ltda, a footwear-technology company based in São Paulo, Brazil, had outsourced its fit-optimization algorithm development under a standard vendor-entity NDA, only to have a prospective acquirer's due-diligence team flag the lack of individual engineer NDAs and ambiguous post-termination IP language as a material risk during acquisition talks, stalling the deal for six weeks while the gap was renegotiated retroactively.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A footwear-technology company based in São Paulo, Brazil had outsourced its fit-optimization algorithm development under a standard vendor-entity NDA, only to have a prospective acquirer's due-diligence team flag the lack of individual engineer NDAs and ambiguous post-termination IP language as a material risk during acquisition talks, stalling the deal for six weeks while the gap was renegotiated retroactively.
 
 Manifera restructured the IP agreement to include individual engineer NDAs, explicit post-termination survival language, and a documented chain-of-custody record for the proprietary codebase going forward. The acquisition ultimately closed, with the diligence team specifically noting the restructured IP terms as having resolved their earlier concern.
-
-> *"We thought an NDA was an NDA. The acquirer's lawyers thought otherwise, and the six weeks we lost renegotiating it under deal pressure is exactly what we should have fixed before we ever signed the original contract."*
-> - **CTO, Passo Digital Calçados Ltda, Brazil**
 
 ## Generic NDA Protection vs. Manifera's Diligence-Ready IP Standard
 

@@ -65,16 +65,15 @@ Geldrop-Mierlo's own position inside the Metropoolregio Eindhoven adds a practic
 
 This is Dutch-managed, Vietnam-built product development - a roadmap filter enforced structurally, not offered as a courtesy. See how it fits into Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) service.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A UK Public-Sector SaaS Vendor's Backlog Reset
 
-Civitas Digital Services Ltd, a SaaS vendor based in Leeds, United Kingdom, supplying case-management software to local-government housing departments, had a backlog dominated by one-off feature requests from its three largest council customers, each built without a usage-evidence check, and had reached a point where over a third of engineering time went to maintaining low-adoption features while core case-management workflows - the actual product every customer used daily - hadn't seen meaningful investment in over a year.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A SaaS vendor based in Leeds United Kingdom, supplying case-management software to local-government housing departments, had a backlog dominated by one-off feature requests from its three largest council customers, each built without a usage-evidence check, and had reached a point where over a third of engineering time went to maintaining low-adoption features while core case-management workflows - the actual product every customer used daily - hadn't seen meaningful investment in over a year.
 
 Manifera introduced an evidence-brief requirement and a lightweight validation step for every new roadmap item, and used the build-vs-buy filter to replace two custom-built integrations with existing commodity APIs, freeing capacity for the core workflow investment that had been deferred. Within two quarters, engineering time on core-workflow improvements rose from roughly a fifth of capacity to over half, and support-ticket volume on the previously under-invested core workflows dropped by 30%.
-
-> *"We had been saying yes to whichever council shouted loudest and calling it a roadmap. Once we required evidence before committing engineering time, half the backlog just disappeared, and the product got noticeably better for everyone, not just the loudest customer."*
-> - **Head of Product, Civitas Digital Services Ltd, United Kingdom**
 
 ## Execution-Only Agency vs. Manifera's Roadmap-Filtered Pod
 

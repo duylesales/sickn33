@@ -49,16 +49,15 @@ None of these five variables makes the decision automatically. A CTO with a well
 
 This is Dutch Management × Vietnamese Mastery - the governance overhead of local hiring, without the cost or hiring-timeline penalty. CTOs building their comparison model can review the pod structure on Manifera's [web application development](https://www.manifera.com/services/web-app-develop/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Tilburg Mobility Company's Side-by-Side Decision
 
-Brabant Mobility Systems, a Tilburg-based fleet and mobility software provider, ran a genuine side-by-side comparison before committing budget: a formal local-hiring plan for three web developers costed against an Amsterdam-governed Vietnam pod of equivalent seniority. The local plan priced out at roughly €280,000 in year-one fully-loaded cost with a projected four-month ramp to full capacity across three hires; the Vietnam pod priced at roughly €135,000 for the same seniority and headcount, assembled within two weeks.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Tilburg-based fleet and mobility software provider ran a genuine side-by-side comparison before committing budget: a formal local-hiring plan for three web developers costed against an Amsterdam-governed Vietnam pod of equivalent seniority. The local plan priced out at roughly €280,000 in year-one fully-loaded cost with a projected four-month ramp to full capacity across three hires; the Vietnam pod priced at roughly €135,000 for the same seniority and headcount, assembled within two weeks.
 
 The CTO chose the pod model, retaining one local hire for a senior architecture-liaison role and routing the rest of the build through the Amsterdam-governed Vietnam pod. The mobility platform's routing-optimization module shipped in ten weeks, and the year-one cost differential funded an additional product initiative that wouldn't otherwise have had budget.
-
-> *"Running the actual numbers side by side, instead of assuming offshore meant a quality trade-off, was what changed the board's mind - not a sales pitch."*
-> - **CTO, Brabant Mobility Systems**
 
 ## Local Netherlands Hire vs. Amsterdam-Governed Vietnam Pod
 
@@ -94,7 +93,7 @@ You delegate day-to-day engineering management to Amsterdam governance rather th
 
 ### (Scenario: CTO deciding whether to keep any roles local) Should we keep any roles local even if we choose the pod model?
 
-Many CTOs retain a senior architecture-liaison or product-owner role locally to maintain direct product context, while routing build capacity through the governed pod - a hybrid that Brabant Mobility Systems used successfully.
+Many CTOs retain a senior architecture-liaison or product-owner role locally to maintain direct product context, while routing build capacity through the governed pod - a hybrid that the company used successfully.
 
 ### (Scenario: CTO comparing scalability for future growth) Which model scales faster if we need to double capacity next year?
 

@@ -68,16 +68,15 @@ For a Zevenaar company competing on service reliability with logistics and indus
 
 This is European project governance paired with Southeast Asian engineering talent, applied specifically to cloud architecture: the accountability Werner Vogels describes stays intact because the same pod owns a service from its first deploy through its production incidents, rather than handing it off between disconnected contractors. Explore how this works on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Danish Maritime Logistics Platform That Couldn't Explain Its Own Cloud Bill
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A mid-sized maritime logistics coordinator based in Aarhus, Denmark, had built its vessel-scheduling and port-integration platform on AWS through a rotating cast of freelance contractors, each provisioning infrastructure manually through the console as needed. Nobody owned the architecture holistically. The monthly AWS bill had crept from €9,000 to over €27,000 in eighteen months with no corresponding growth in transaction volume, and a production outage during a port congestion event took nine hours to resolve because the on-call freelancer didn't recognize the manually-configured load balancer setup left behind by a predecessor.
 
 Manifera assigned a dedicated cloud pod that spent the first three weeks migrating the entire environment to Terraform-managed infrastructure as code, containerizing the three largest services, and building cost-per-service dashboards the client's own team could read without a support ticket. Within four months, the AWS bill dropped to €16,500/month despite handling 20% more transaction volume, and the same incident type that once took nine hours to resolve now averages under 40 minutes because the architecture is documented, version-controlled, and owned by engineers who built it.
-
-> *"We didn't know what we were paying for until Manifera showed us. Now every service on our platform has an owner, a cost line, and a runbook - and our port partners have stopped noticing our outages, because there mostly aren't any."*
-> - **VP of Engineering, Maritime Logistics Platform, Denmark**
 
 ## Freelance Cloud Contractor vs. Manifera Cloud Pod
 

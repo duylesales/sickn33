@@ -59,14 +59,13 @@ Foundation elements - security, error handling, data integrity - don't follow th
 
 This is Dutch Management × Vietnamese Mastery applied to MVP scoping itself: honest guidance about what's actually safe to cut, paired with execution that protects the foundation even under real budget constraints. Explore Manifera's [MVP and custom software development](https://www.manifera.com/services/custom-software-development/) approach.
 
-## Case Study: A Tallinn Founder's Rescoped MVP
+## Illustrative Scenario: A Tallinn Founder's Rescoped MVP
 
-Kadaka Health, a Tallinn-based wellness startup, arrived at Manifera with a feature list scoped by a previous freelancer that included several secondary flows but had skipped basic input validation and error handling to fit a tight budget - a trade-off the founder hadn't realized had been made.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Tallinn-based wellness startup arrived at Manifera with a feature list scoped by a previous freelancer that included several secondary flows but had skipped basic input validation and error handling to fit a tight budget - a trade-off the founder hadn't realized had been made.
 
 Manifera's Amsterdam team rescoped the same budget, cutting two secondary features (a referral program, advanced filtering) while restoring proper validation, error handling, and a basic QA pass. The Vietnam pod delivered a smaller feature set that, in the founder's words, "actually worked" during the subsequent user testing phase, surfacing real product feedback instead of bug reports.
-
-> *"The original scope had more features and less product. Cutting two features to fix the foundation gave us something we could actually learn from."*
-> - **Founder, Kadaka Health**
 
 Kadaka's founder now describes MVP scoping conversations explicitly in Simon's terms, asking of every proposed feature whether it's needed to satisfy the specific hypothesis being tested this round, rather than whether it would make the product objectively better in some open-ended sense.
 
@@ -96,7 +95,7 @@ Before finalizing an MVP scope under real budget pressure, explicitly separate y
 
 Before any team starts to build software against your MVP scope, run these five questions past the proposal and confirm each has a specific, non-hand-wavy answer. First: how is authentication implemented - a named, standard approach (OAuth, a managed auth provider, salted password hashing) rather than "we'll handle login." Second: what happens on a failed payment or signup submission - a specific error message and retry path, not a silent failure. Third: what input validation exists on every form that writes to the database - naming the fields, not a general assurance. Fourth: is sensitive data (passwords, personal information, payment details) encrypted at rest and in transit, by name of the mechanism used. Fifth: what does the minimal pre-launch QA pass actually cover, and who performs it independent of the person who wrote the code.
 
-A vendor proposing to build software who answers all five specifically, typically within the same conversation, has genuinely internalized the features-versus-foundation distinction. A vendor who answers with "don't worry, we've got that covered" to more than one of the five hasn't scoped foundation as a distinct, protected category - which means it's the first thing likely to get quietly compressed if the project runs over on time or budget, exactly the failure mode Kadaka Health's original freelancer engagement fell into before Manifera rescoped it.
+A vendor proposing to build software who answers all five specifically, typically within the same conversation, has genuinely internalized the features-versus-foundation distinction. A vendor who answers with "don't worry, we've got that covered" to more than one of the five hasn't scoped foundation as a distinct, protected category - which means it's the first thing likely to get quietly compressed if the project runs over on time or budget, exactly the failure mode the company's original freelancer engagement fell into before Manifera rescoped it.
 
 ## Frequently Asked Questions
 

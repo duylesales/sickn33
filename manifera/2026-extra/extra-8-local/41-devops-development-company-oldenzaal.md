@@ -77,16 +77,15 @@ Oldenzaal sits inside the broader Twente technology and manufacturing corridor, 
 
 This is European project governance paired with Southeast Asian engineering talent, working as a single accountable team rather than a tool vendor and a systems integrator you have to coordinate yourself. See how we structure this work on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Retailer That Stopped Dreading Fridays
 
-Vandermolen Retail Group NV, a mid-sized retail chain operating across Flanders and Wallonia, ran its e-commerce and in-store inventory platform on a release process nearly identical to the Oldenzaal scenario above: monthly deployments, a manual checklist, and a standing rule that nobody took Friday afternoon meetings during release week because someone might need to jump on an emergency call. Two consecutive holiday-season releases had gone wrong, both traced back to untested database migrations, both costing real revenue during the company's highest-traffic weeks of the year.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized retail chain operating across Flanders and Wallonia ran its e-commerce and in-store inventory platform on a release process nearly identical to the Oldenzaal scenario above: monthly deployments, a manual checklist, and a standing rule that nobody took Friday afternoon meetings during release week because someone might need to jump on an emergency call. Two consecutive holiday-season releases had gone wrong, both traced back to untested database migrations, both costing real revenue during the company's highest-traffic weeks of the year.
 
 Manifera's Autonomous Pod rebuilt the pipeline around trunk-based development, an expanded automated test suite, Terraform-managed staging environments that mirrored production exactly, and canary releases with automated rollback triggers. Within seven weeks, Vandermolen moved from monthly to weekly releases, with each release touching a fraction of the codebase and rolling back automatically within minutes whenever error rates spiked past a defined threshold.
-
-> *"We used to schedule our lives around deployment weekends. Now deployment is Tuesday, it's boring, and nobody outside engineering even notices it happened."*
-> - **VP of Engineering, Vandermolen Retail Group NV, Belgium**
 
 ## Manual Release Process vs. Manifera DevOps Pipeline
 

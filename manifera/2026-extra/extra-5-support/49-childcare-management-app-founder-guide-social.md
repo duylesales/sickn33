@@ -1,17 +1,26 @@
-🚨 You spent 3 months perfecting your childcare management app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+Building software for childcare in the Netherlands? A do and don't list from the group floor. 👶
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+✅ **Do** design the group app for a professional with a toddler on one arm. Large buttons, quick actions, the whole group at a glance.
+❌ **Don't** give staff an office application on a tablet.
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+✅ **Do** calculate the child-to-staff ratio (BKR) from the ages and number of children, per group and part of the day, and test it against the government's 1Ratio calculator.
+❌ **Don't** hardcode ratio rules. They change.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+✅ **Do** block rostering of anyone not linked in the Personenregister kinderopvang.
+❌ **Don't** rely on someone remembering to check.
 
-👉 Read the non-technical founder's guide to building a childcare management app app: https://www.manifera.com/blog/childcare-management-app-founder-guide
+✅ **Do** record authorised pickup persons, let parents add a temporary one for today and show restrictions to staff.
+❌ **Don't** keep pickup lists on paper.
 
-#ChildcareTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+✅ **Do** enforce photo consent per child, including in group photos sent to other parents.
+❌ **Don't** assume one consent covers every use.
+
+✅ **Do** keep daily school pickup lists for out-of-school care available offline.
+❌ **Don't** let a network failure decide whether a child is collected.
+
+✅ **Do** make invoices, contracted hours and annual statements accurate, because parents depend on them for kinderopvangtoeslag.
+❌ **Don't** treat billing errors as small. For families they are not.
+
+👉 Read the full guide: https://www.manifera.com/blog/childcare-management-app-founder-guide
+
+#ChildcareTech #Kinderopvang #EdTech #MobileAppDevelopment #Manifera

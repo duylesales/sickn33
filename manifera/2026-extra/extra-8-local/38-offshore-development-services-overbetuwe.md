@@ -62,16 +62,16 @@ Overbetuwe sits in the corridor between Arnhem and Nijmegen, home to some of Gel
 
 This is European project governance paired with Southeast Asian engineering talent - control stays where the VP of Engineering needs it, execution capacity comes from where it's actually available. See how this fits your platform on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Real-World Results
+## Illustrative Scenario
 
 ### The Lisbon Payments Platform That Rebuilt Trust in Offshore Delivery
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A mid-sized payments and fintech platform based in Lisbon, Portugal, had a near-identical history: a prior offshore engagement with an unstructured contractor bench had produced a fraud-detection module riddled with untested edge cases, and the VP of Engineering had personally vetoed offshore work for eighteen months afterward. A regulatory deadline for real-time transaction monitoring eventually forced the question back open.
 
 Manifera structured the engagement around a single bounded service - the transaction-monitoring module - with a named Amsterdam-based architect reviewing every pull request and a documented communication contract covering the full sprint cycle. The module shipped on schedule ahead of the regulatory deadline, with a defect rate the client's own QA lead described as lower than the platform's existing in-house modules.
 
-> *"I walked in expecting to manage another disappointment. I walked out asking why we hadn't structured our first attempt this way."*
-> - **VP of Engineering, Payments Platform, Portugal**
 
 ## Local Contractor Bench vs. Manifera Offshore Pod
 

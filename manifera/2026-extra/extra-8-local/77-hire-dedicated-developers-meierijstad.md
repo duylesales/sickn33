@@ -53,16 +53,15 @@ Fred Brooks's observation from *The Mythical Man-Month* is directly relevant her
 
 This is a bridge between European business standards and APAC development velocity - a way to hire dedicated developers without waiting out a thin regional market. Review the model on Manifera's [offshore dedicated teams](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Portuguese Retail Platform's Stalled Hiring Search
 
-Loja Conectada Lda, an e-commerce and retail-platform company based in Porto, Portugal, had two senior backend roles open for four months, competing directly against Lisbon's larger fintech and SaaS employers for the same small pool of candidates. Two accepted offers fell through in the final week over counteroffers.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An e-commerce and retail-platform company based in Porto, Portugal had two senior backend roles open for four months, competing directly against Lisbon's larger fintech and SaaS employers for the same small pool of candidates. Two accepted offers fell through in the final week over counteroffers.
 
 Manifera matched two dedicated developers against the company's defined checkout and inventory-sync roadmap slice, with full repository and CI/CD access granted in the first week and a structured onboarding sprint pairing each developer with an internal mentor. Both were closing independent tickets by week four, and the roadmap items that had been stalled for a full quarter shipped within six weeks of engagement start.
-
-> *"We'd stopped believing we'd fill those roles locally at all. The dedicated developers were reviewing our own team's pull requests within a month. At that point the label 'contractor' stopped meaning anything - they were just our developers."*
-> - **CTO, Loja Conectada Lda, Portugal**
 
 ## Direct Local Hire vs. Manifera Dedicated Developer
 

@@ -45,16 +45,15 @@ A CEO who commissions a company-wide BI dashboard rollout, attends the enthusias
 
 This is Dutch Management × Vietnamese Mastery: European discipline in designing BI around genuine decisions rather than general visibility, paired with execution capacity that keeps dashboards current and trusted long after launch day. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how business intelligence development can produce dashboards that are still open on someone's second monitor a year later.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Aarhus Retailer's Dashboard Nobody Opened Twice
 
-Nordisk Indsigt ApS, an Aarhus-based retail chain, had commissioned a comprehensive BI rollout covering sales, inventory, and marketing performance across forty dashboards, only to find a year later that usage had concentrated on three of them while the rest sat effectively unused, each built around general departmental visibility rather than a specific recurring decision anyone actually needed to make.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Aarhus-based retail chain had commissioned a comprehensive BI rollout covering sales, inventory, and marketing performance across forty dashboards, only to find a year later that usage had concentrated on three of them while the rest sat effectively unused, each built around general departmental visibility rather than a specific recurring decision anyone actually needed to make.
 
 Manifera audited actual usage against the original decision each dashboard was meant to serve, retired the unused majority, and rebuilt a small set of dashboards explicitly around the CEO's and department heads' actual weekly decisions - reorder timing, at-risk accounts, and campaign spend reallocation - with a reconciliation process run before launch to establish trust in the numbers upfront. Usage across the rebuilt set has held steady well past the original launch honeymoon period.
-
-> *"We had forty dashboards and three that anyone actually opened after the first month. The lesson wasn't that we needed better dashboards, it was that thirty-seven of them were never answering a real question anyone had to act on."*
-> - **CEO, Nordisk Indsigt ApS, Denmark**
 
 ## Broad Dashboard Rollouts vs. Manifera's Decision-Anchored BI
 

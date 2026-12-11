@@ -47,16 +47,15 @@ A properly built TCO model for IT development outsourcing includes: base deliver
 
 This reflects a bridge between European business standards and APAC development velocity - cost efficiency that doesn't require the client to absorb the management risk themselves. CFOs building a TCO model can review real cost structures on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Insurer's Hidden Remediation Bill
 
-Havendijk Assurantiën, a mid-sized insurance administration provider based in Rotterdam, had outsourced a policy-management platform rebuild to a low-cost offshore vendor purely on day-rate comparison. Eleven months and €340,000 in invoices later, the platform was 60% complete, with the finance team discovering - through a code audit triggered by a security concern - that core modules had no automated test coverage and documentation existed only in Slack messages between departed contractors.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A mid-sized insurance administration provider based in Rotterdam had outsourced a policy-management platform rebuild to a low-cost offshore vendor purely on day-rate comparison. Eleven months and €340,000 in invoices later, the platform was 60% complete, with the finance team discovering - through a code audit triggered by a security concern - that core modules had no automated test coverage and documentation existed only in Slack messages between departed contractors.
 
 Manifera was brought in to complete the rebuild under a restructured contract: fixed governance fee covering architecture and quality sign-off, plus a dedicated Vietnam pod billed transparently against sprint output. The Amsterdam team ran an initial two-week audit that gave the CFO, for the first time, an accurate estimate of true remaining cost before any further spend was approved. The platform launched four months later, with the CFO reporting the restructured contract came in within 8% of the revised estimate - the first accurate forecast the project had produced.
-
-> *"We finally had a number we could put in a board deck and trust. That alone was worth the switch."*
-> - **CFO, Havendijk Assurantiën**
 
 ## Day-Rate Vendor vs. Manifera TCO Model
 

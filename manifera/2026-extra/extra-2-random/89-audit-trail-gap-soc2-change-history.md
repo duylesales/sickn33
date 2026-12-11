@@ -43,16 +43,15 @@ The fourth mandate is retention policy alignment with actual compliance requirem
 
 This is Dutch Management × Vietnamese Mastery: European compliance judgment applied to exactly what an auditor will ask, paired with execution capacity that builds the comprehensive logging infrastructure to actually answer it. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper audit logging turns a compliance review from a scramble into a formality.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Fintech's First SOC 2 Attempt
 
-Wiener Zahlungssysteme GmbH, a Vienna-based fintech, failed its first SOC 2 Type I audit attempt when the auditor identified that permission changes and several categories of data modification had no consistent, queryable audit trail - some changes were logged in application logs, others happened through direct database access with no record at all. The failed attempt cost the company a delayed enterprise deal that had made SOC 2 certification a contractual prerequisite.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-based fintech failed its first SOC 2 Type I audit attempt when the auditor identified that permission changes and several categories of data modification had no consistent, queryable audit trail - some changes were logged in application logs, others happened through direct database access with no record at all. The failed attempt cost the company a delayed enterprise deal that had made SOC 2 certification a contractual prerequisite.
 
 Manifera implemented comprehensive, structured audit logging across every state-changing operation, replaced direct database access for support cases with audited administrative tooling, and built a searchable audit interface aligned to SOC 2's specific evidentiary requirements. The subsequent audit attempt, five months later, passed with zero audit-trail-related findings, and the delayed enterprise deal closed within weeks of certification.
-
-> *"Failing the first audit on something this fixable was expensive and embarrassing in equal measure. The second time, when the auditor asked who changed what and when, we actually had an answer instead of an explanation for why we didn't."*
-> - **CTO, Wiener Zahlungssysteme GmbH, Austria**
 
 ## Fragmented Logging vs. Manifera's Comprehensive Audit Infrastructure
 

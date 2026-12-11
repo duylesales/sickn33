@@ -43,16 +43,15 @@ Communication cadence closes the loop: a dedicated pod with a named point of con
 
 This reflects European project governance fused with Southeast Asian technical depth - a cost base built for a company that needs capacity now, with the reporting rigor a CFO can defend to a board. Finance leaders modeling the build-versus-outsource decision can review Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page for a fuller structure comparison.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Austrian Industrial Firm's Six-Month Hiring Freeze, Solved in Five Weeks
 
-Steinmayr Industrietechnik, a family-owned industrial equipment manufacturer based outside Graz, Austria, had an open senior developer requisition for its internal ERP modernization project sitting unfilled for six months. The regional labor market simply didn't have enough senior candidates, and two accepted offers fell through to competing counteroffers before start dates. The ERP project sat frozen, delaying a warehouse automation initiative tied directly to a cost-reduction target the CFO had already committed to the board.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A family-owned industrial equipment manufacturer based outside Graz, Austria had an open senior developer requisition for its internal ERP modernization project sitting unfilled for six months. The regional labor market simply didn't have enough senior candidates, and two accepted offers fell through to competing counteroffers before start dates. The ERP project sat frozen, delaying a warehouse automation initiative tied directly to a cost-reduction target the CFO had already committed to the board.
 
 Manifera assembled a dedicated pod within five weeks of the initial engagement, sized to match the exact skill gap the unfilled requisition represented. The Amsterdam team structured weekly financial and delivery reporting so the CFO could track the engagement with the same rigor as any other budget line, and the Vietnam pod resumed the ERP modernization work immediately, delivering the first production module within the quarter.
-
-> *"We spent six months and two blown offers trying to hire one developer. Manifera gave us a full team faster than we could have hired one person."*
-> - **CFO, Steinmayr Industrietechnik**
 
 ## In-House Local Hiring vs. Manifera Offshore Team
 

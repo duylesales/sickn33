@@ -58,16 +58,15 @@ This isn't an argument that moderation needs to be perfectly comprehensive befor
 
 This is Dutch Management × Vietnamese Mastery applied to content moderation system development itself: governance that scopes moderation around genuine platform-specific and adversarial complexity, paired with execution capable of building rapidly-iterable, appropriately-tuned moderation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for platforms with user-generated content.
 
-## Case Study: A Cluj-Napoca Platform's Moderation Rebuild
+## Illustrative Scenario: A Cluj-Napoca Platform's Moderation Rebuild
 
-Comunitate Digitală, a Cluj-Napoca-based community platform startup, had launched relying entirely on an off-the-shelf AI moderation API for content review, discovering within weeks that coordinated harassment campaigns - individually innocuous-looking messages forming a harmful pattern collectively - were going undetected, while the platform simultaneously experienced user frustration over unrelated legitimate content occasionally being incorrectly flagged by the generic model's contextual limitations.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cluj-Napoca-based community platform startup had launched relying entirely on an off-the-shelf AI moderation API for content review, discovering within weeks that coordinated harassment campaigns - individually innocuous-looking messages forming a harmful pattern collectively - were going undetected, while the platform simultaneously experienced user frustration over unrelated legitimate content occasionally being incorrectly flagged by the generic model's contextual limitations.
 
 Manifera's Amsterdam team, engaged to rework the moderation system, built platform-specific pattern detection for coordinated harassment alongside the existing general-purpose tool, implemented category-specific response speed tuning prioritizing fast automated action for harassment patterns specifically, and built a rapid policy iteration pipeline letting the platform's trust and safety team deploy new detection rules within hours rather than weeks.
 
-> *"We'd assumed buying a good moderation API meant moderation was handled. What we actually needed was our own detection layer for the specific harmful patterns unique to our community, plus the ability to react fast when we saw something new - neither of which an off-the-shelf tool alone was ever going to give us."*
-> - **Co-Founder, Comunitate Digitală**
-
-Comunitate Digitală's coordinated harassment detection has meaningfully reduced reported incidents since the rebuild, and the platform now treats moderation policy and detection logic as a continuously iterating system rather than a fixed pre-launch decision.
+The company's coordinated harassment detection has meaningfully reduced reported incidents since the rebuild, and the platform now treats moderation policy and detection logic as a continuously iterating system rather than a fixed pre-launch decision.
 
 ## Common Assumption vs. What Genuine Moderation Readiness Requires
 

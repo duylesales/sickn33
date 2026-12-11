@@ -49,16 +49,15 @@ For a risk-conscious buyer, the diligence question to ask any offshore vendor is
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance function with genuine independence and authority, not a delivery-team job title dressed up as oversight. Review the framework on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Industrial Systems Firm's Governance Test
 
-Alpenwerk Systems, a Vienna-based industrial control software provider, was evaluating offshore software solutions and specifically asked each shortlisted vendor to describe a real instance where an internal governance function had overruled a delivery decision. Two vendors could only describe preventive process design; neither could produce a concrete example. Manifera provided a specific instance from a prior engagement in which the Amsterdam architecture review had rejected a proposed caching approach that would have introduced a data-consistency risk in a safety-adjacent monitoring feature, requiring a two-week redesign the delivery pod had initially resisted on schedule grounds.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Vienna-based industrial control software provider was evaluating offshore software solutions and specifically asked each shortlisted vendor to describe a real instance where an internal governance function had overruled a delivery decision. Two vendors could only describe preventive process design; neither could produce a concrete example. Manifera provided a specific instance from a prior engagement in which the Amsterdam architecture review had rejected a proposed caching approach that would have introduced a data-consistency risk in a safety-adjacent monitoring feature, requiring a two-week redesign the delivery pod had initially resisted on schedule grounds.
 
 Alpenwerk selected Manifera specifically on the strength of that governance independence, and built a quarterly independent quality audit into the contract from day one. Eighteen months into the engagement, the audit cadence caught a test-coverage regression on a newly added module before it reached production, flagged during a scheduled review rather than after an incident.
-
-> *"Every vendor said they had quality control. Only one could show us a time it actually overruled their own delivery team."*
-> - **CTO, Alpenwerk Systems, Vienna**
 
 ## Self-Governing Vendor vs. Manifera's Independent Governance
 

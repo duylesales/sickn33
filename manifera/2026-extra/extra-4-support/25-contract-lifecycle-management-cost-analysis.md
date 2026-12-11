@@ -51,7 +51,7 @@ A consistent pattern across CLM cost underestimation: the categories above are l
 
 ## Why Phasing the Rollout Changes the Cost Conversation Entirely
 
-A specific budgeting lever worth naming directly, since Śląska Produkcja's case study above relied on it: the four cost categories above don't need to be fully solved at organizational scale on day one to deliver real value. A phased rollout - starting with metadata extraction and workflow support for the highest-value or highest-risk contract subset, rather than attempting a complete migration of every historical contract simultaneously - lets an organization validate the system's approach, correct scoping mistakes on a smaller and less costly data set, and spread the genuinely large metadata extraction cost across a longer timeline rather than absorbing it entirely upfront.
+A specific budgeting lever worth naming directly, since the scenario above relied on it: the four cost categories above don't need to be fully solved at organizational scale on day one to deliver real value. A phased rollout - starting with metadata extraction and workflow support for the highest-value or highest-risk contract subset, rather than attempting a complete migration of every historical contract simultaneously - lets an organization validate the system's approach, correct scoping mistakes on a smaller and less costly data set, and spread the genuinely large metadata extraction cost across a longer timeline rather than absorbing it entirely upfront.
 
 This phasing approach doesn't reduce the total eventual cost of a complete CLM rollout, but it meaningfully changes the risk profile of the investment: an organization discovers scoping problems, format inconsistencies, or workflow mismatches on a contained first phase, at contained cost, rather than discovering them only after committing the full budget to a complete migration. For a CTO or VP Engineering trying to get budget approval for a project whose full cost is, as this analysis has shown, genuinely hard to estimate precisely upfront, proposing a phased approach with an explicit checkpoint for re-scoping after the first phase is often a more fundable, lower-risk pitch than requesting the complete budget in a single upfront ask.
 
@@ -62,16 +62,15 @@ This phasing approach doesn't reduce the total eventual cost of a complete CLM r
 
 This is Dutch Management × Vietnamese Mastery applied to CLM cost estimation itself: governance that scopes the full, realistic cost picture before a project begins, paired with execution capable of building the structural capability a genuinely useful CLM system requires at real organizational scale. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for contract lifecycle management systems.
 
-## Case Study: A Katowice Manufacturer's Corrected CLM Budget
+## Illustrative Scenario: A Katowice Manufacturer's Corrected CLM Budget
 
-Śląska Produkcja, a Katowice-based industrial manufacturer, had received an initial CLM project quote from a previous vendor based primarily on a demo environment using a small set of clean sample contracts, without a realistic assessment of the company's actual contract volume - several thousand supplier and customer contracts accumulated over two decades, in widely inconsistent formats.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Katowice-based industrial manufacturer had received an initial CLM project quote from a previous vendor based primarily on a demo environment using a small set of clean sample contracts, without a realistic assessment of the company's actual contract volume - several thousand supplier and customer contracts accumulated over two decades, in widely inconsistent formats.
 
 Manifera's Amsterdam team conducted a structured cost scoping exercise across all four categories before finalizing the project budget, including a sample-based analysis of actual metadata extraction difficulty across a representative slice of the company's real historical contracts, which revealed the metadata extraction cost alone was likely to exceed the previous vendor's entire original quote.
 
-> *"The original quote looked great until we understood it was based on contracts that looked nothing like the ones we actually had sitting in filing cabinets and shared drives for twenty years. A realistic quote based on our real data was higher, but it was the number we actually needed to plan around."*
-> - **VP Engineering, Śląska Produkcja**
-
-Śląska Produkcja proceeded with a realistically scoped, phased CLM implementation, prioritizing metadata extraction for its highest-value active contracts first rather than attempting a full historical migration in a single phase, and completed the project within its revised, realistic budget.
+The company proceeded with a realistically scoped, phased CLM implementation, prioritizing metadata extraction for its highest-value active contracts first rather than attempting a full historical migration in a single phase, and completed the project within its revised, realistic budget.
 
 ## Demo-Based Estimate vs. Realistic Scoped Estimate
 

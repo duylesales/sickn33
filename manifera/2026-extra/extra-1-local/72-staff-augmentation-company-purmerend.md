@@ -43,16 +43,15 @@ The third is what happens when the engagement needs its own coordination - cross
 
 This is Dutch Management × Vietnamese Mastery - augmented capacity that doesn't quietly consume your internal leadership's calendar. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Belgian Agri-Trade Firm's Management Overhead Surprise
 
-Vlaamse Agrihandel NV, an agricultural trading technology company based in Antwerp, Belgium, had budgeted a staff augmentation engagement purely on the quoted per-engineer rate, only to find its two internal engineering managers spending nearly 40% of their time on task assignment and architectural guidance for the augmented staff within three months.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An agricultural trading technology company based in Antwerp, Belgium had budgeted a staff augmentation engagement purely on the quoted per-engineer rate, only to find its two internal engineering managers spending nearly 40% of their time on task assignment and architectural guidance for the augmented staff within three months.
 
 Manifera restructured the engagement into a pod model with its own internal technical leadership absorbing that coordination load, reducing the internal management time back to a level closer to what the original budget had assumed. The CFO reported the effective total cost, once management time was counted, was materially lower than the original augmentation arrangement despite a comparable per-engineer rate.
-
-> *"The invoice looked fine every month. What it didn't show was our own managers quietly losing half their week to coordination we never budgeted for."*
-> - **CFO, Vlaamse Agrihandel NV, Belgium**
 
 ## Pure Staff Augmentation vs. Manifera's Coordinated Pod
 

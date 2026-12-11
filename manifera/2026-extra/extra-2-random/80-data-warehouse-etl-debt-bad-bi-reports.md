@@ -43,16 +43,15 @@ The fourth mandate is genuine pipeline ownership assigned explicitly to a curren
 
 This is Dutch Management × Vietnamese Mastery: European rigor applied to what the board actually sees, paired with execution capacity that turns an opaque, undocumented pipeline into a governed, trustworthy data foundation. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly governed data pipeline restores confidence in every number a CFO presents.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Zurich SaaS Company's Discrepant Churn Numbers
 
-Datenfluss Schweiz AG, a Zurich-based SaaS company, had a board member flag a churn discrepancy between the quarterly board deck and the finance team's independently maintained tracking spreadsheet, revealing that the BI dashboard's underlying ETL pipeline calculated churn using a definition that silently diverged from finance's own methodology - a divergence nobody had actually decided on, it had simply accumulated through years of undocumented patches by different engineers.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Zurich-based SaaS company had a board member flag a churn discrepancy between the quarterly board deck and the finance team's independently maintained tracking spreadsheet, revealing that the BI dashboard's underlying ETL pipeline calculated churn using a definition that silently diverged from finance's own methodology - a divergence nobody had actually decided on, it had simply accumulated through years of undocumented patches by different engineers.
 
 Manifera audited the full pipeline, documented every transformation and data source, established a single, board-approved definition for every key reported metric, and rebuilt the pipeline with automated data-quality validation alerting on anomalies before they reached any dashboard. The following quarter's board deck included a documented metric-definition appendix for the first time, and the CFO reported the board's confidence in the reported numbers visibly improved, with no further discrepancy questions raised in the two subsequent board meetings.
-
-> *"Once one number was wrong, every number in the deck felt suspect, even the ones that were actually fine. Getting back to a place where I could just say the number and move on, without a mental asterisk, was worth more than the audit cost by itself."*
-> - **CFO, Datenfluss Schweiz AG, Switzerland**
 
 ## Undocumented ETL Pipeline vs. Manifera's Governed Data Foundation
 

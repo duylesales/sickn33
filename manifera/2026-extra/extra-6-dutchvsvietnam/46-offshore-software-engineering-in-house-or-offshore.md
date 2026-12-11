@@ -45,16 +45,15 @@ The variable that determines whether this actually works is, again, governance r
 
 This is Dutch Management × Vietnamese Mastery in practice - mature engineering practices governed from Amsterdam, executed by a Ho Chi Minh City team that has already built this scaffolding dozens of times before. First-time CTOs can review the engineering model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Marketplace's Technical Debt Reset
 
-Mediterrani Software Labs, a Barcelona-based B2B marketplace platform, had built its first six months of product entirely in-house under a first-time CTO focused on shipping features to hit investor milestones. By month seven, deployment had become a manual, error-prone weekly ritual, test coverage on the payments module was effectively zero, and two production incidents in a single month had consumed nearly a third of the engineering team's capacity in firefighting rather than roadmap work.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Barcelona-based B2B marketplace platform had built its first six months of product entirely in-house under a first-time CTO focused on shipping features to hit investor milestones. By month seven, deployment had become a manual, error-prone weekly ritual, test coverage on the payments module was effectively zero, and two production incidents in a single month had consumed nearly a third of the engineering team's capacity in firefighting rather than roadmap work.
 
 Manifera assembled a five-engineer pod in Ho Chi Minh City to both take over feature delivery and rebuild the deployment and testing infrastructure the original build had skipped, with the Amsterdam team auditing the new CI/CD pipeline and payments-module test coverage before sign-off. Automated deployment went from a weekly manual ritual to multiple deploys per day within six weeks, and production incidents dropped by roughly 70% over the following quarter.
-
-> *"We were shipping features on top of a foundation that didn't exist yet. Manifera built the foundation and kept shipping at the same time - something we couldn't do with the team we had."*
-> - **CTO, Mediterrani Software Labs, Barcelona**
 
 ## In-House Build vs. Manifera Offshore Engineering Pod
 

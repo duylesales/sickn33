@@ -45,16 +45,15 @@ The fourth lever is technical debt masquerading as estimation error. If the same
 
 This is Dutch Management × Vietnamese Mastery: European delivery discipline paired with a team incentivized to flag risk early rather than bury it in a burndown chart. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) are structured around throughput ownership, not ticket assignment.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Logistics-Tech Platform's Predictability Reset
 
-Havenlink Systems, a Rotterdam-based logistics-tech platform serving port operators across the Benelux, had missed its last five quarterly release commitments. The VP of Engineering had rotated through three different sprint-estimation frameworks without success - the actual cause was a routing-engine dependency owned by no single team, which every feature team touched but nobody was accountable for stabilizing.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based logistics-tech platform serving port operators across the Benelux had missed its last five quarterly release commitments. The VP of Engineering had rotated through three different sprint-estimation frameworks without success - the actual cause was a routing-engine dependency owned by no single team, which every feature team touched but nobody was accountable for stabilizing.
 
 Manifera's diagnostic engagement mapped six sprints of ticket history and found that 61% of slipped tickets traced back to that one unowned service. A dedicated pod was assigned explicit ownership of the routing engine with its own sprint cadence and SLA to downstream teams, while the Amsterdam governance layer instituted a weekly dependency-risk review visible to the VP before sprint planning, not after the retro. Within two release cycles, sprint commitment accuracy rose from roughly 55% to 92%, and Havenlink signed its first enterprise contract with a hard go-live date in eighteen months.
-
-> *"We stopped guessing why sprints slipped and started seeing it on a dashboard three days before it would have blown up the release."*
-> - **VP of Engineering, Havenlink Systems**
 
 ## Legacy Agency vs. Manifera Pod
 

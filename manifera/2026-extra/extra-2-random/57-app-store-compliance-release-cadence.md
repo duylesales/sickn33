@@ -43,16 +43,15 @@ The fourth mandate is decoupling feature-flag-controlled functionality from the 
 
 This is Dutch Management × Vietnamese Mastery: European release-governance rigor paired with execution velocity that keeps the mobile release cadence predictable enough for marketing to actually plan against. Explore [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how mobile release pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Antwerp Retail App's Launch-Day Scramble
 
-Meerveld Retail, an Antwerp-based omnichannel retailer, had scheduled a major loyalty-program relaunch with email, in-store signage, and paid social all pointing to a specific go-live date for the updated mobile app. The build was submitted to the App Store four days before the announced date with no buffer, and Apple rejected it over an undisclosed third-party SDK data-collection practice the team hadn't flagged in the privacy manifest. The resubmission cycle pushed the actual release six days past the announced date, with in-store signage already printed and distributed.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Antwerp-based omnichannel retailer had scheduled a major loyalty-program relaunch with email, in-store signage, and paid social all pointing to a specific go-live date for the updated mobile app. The build was submitted to the App Store four days before the announced date with no buffer, and Apple rejected it over an undisclosed third-party SDK data-collection practice the team hadn't flagged in the privacy manifest. The resubmission cycle pushed the actual release six days past the announced date, with in-store signage already printed and distributed.
 
 Manifera rebuilt Meerveld's release pipeline with an automated compliance pre-check stage covering privacy manifest accuracy and SDK policy conformance, a mandatory 8-business-day submission buffer ahead of any externally communicated date, and a feature-flag layer decoupling the loyalty program's visibility from the binary release itself. The next major update launched exactly on the announced date, with the actual feature activation controlled by a flag flip rather than dependent on review timing.
-
-> *"We printed in-store signage for a date the app store hadn't approved yet. That never happens again with a submission buffer actually built into the calendar."*
-> - **CMO, Meerveld Retail**
 
 ## Legacy Agency vs. Manifera Pod
 

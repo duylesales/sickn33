@@ -56,14 +56,13 @@ This is precisely why a reference call matters more than portfolio review alone,
 
 This is Dutch Management × Vietnamese Mastery applied to portfolio transparency itself: governance that opens up beyond the curated highlight reel, paired with execution continuity that makes past work a genuine predictor of future work. See [Manifera's portfolio](https://www.manifera.com/portfolio/) and ask us for a reference call to go beyond it.
 
-## Case Study: A Graz Retailer's Reference-Driven Decision
+## Illustrative Scenario: A Graz Retailer's Reference-Driven Decision
 
-Steirerwerk Retail, a Graz-based retailer, had shortlisted a vendor with an impressively polished portfolio, until a reference call with a past client - arranged only after the founder specifically requested it rather than accepting the written testimonials on the vendor's site - revealed the showcased project had shipped four months late and required a difficult renegotiation mid-build.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Graz-based retailer had shortlisted a vendor with an impressively polished portfolio, until a reference call with a past client - arranged only after the founder specifically requested it rather than accepting the written testimonials on the vendor's site - revealed the showcased project had shipped four months late and required a difficult renegotiation mid-build.
 
 The founder chose Manifera instead, after a reference call with a comparably complex past client confirmed both the finished quality and the on-time, collaborative process behind it. The subsequent engagement matched what the reference had described.
-
-> *"The portfolio looked identical on both companies' websites. The reference call is what actually told us apart which one to trust."*
-> - **Founder, Steirerwerk Retail**
 
 The founder now explicitly and consistently asks every prospective vendor, framed directly in these terms, to name a project that didn't survive their portfolio's curation process and explain candidly why - treating a vendor's willingness to answer honestly as itself a meaningful signal separate from whatever the answer turns out to be.
 

@@ -47,7 +47,7 @@ DevOps as a discipline is, at its core, an attempt to change organizational comm
 
 A practical corollary to Conway's Law, developed by practitioners in the years since the original 1967 paper and now widely referenced in software architecture literature, is sometimes called the "inverse Conway maneuver": rather than letting an existing organizational structure passively determine the architecture, a company can deliberately restructure its teams first, specifically to produce the architecture it wants as a natural byproduct of the new communication patterns. If a company wants a more modular, loosely-coupled system, it organizes teams into correspondingly separate, loosely-coupled units first. If it wants a more integrated, cross-cutting system, it organizes teams around shared, end-to-end ownership instead.
 
-This reframes Conway's Law from a passive observation into an active planning tool: instead of asking only "what architecture do we want," a team applying the inverse maneuver also asks "what team structure would naturally produce that architecture, given how coordination cost actually shapes what gets built." This is precisely the sequencing Manifera's Amsterdam team applied at Carpați Digital - restructuring the team deliberately before attempting to rebuild the system, on the reasoning that rebuilding the architecture first, while leaving the original fragmented team structure in place, would likely have pulled the new system back toward the same three-way fragmentation Conway's Law would predict from the unchanged organizational boundaries underneath it.
+This reframes Conway's Law from a passive observation into an active planning tool: instead of asking only "what architecture do we want," a team applying the inverse maneuver also asks "what team structure would naturally produce that architecture, given how coordination cost actually shapes what gets built." This is precisely the sequencing Manifera's Amsterdam team applied at the company - restructuring the team deliberately before attempting to rebuild the system, on the reasoning that rebuilding the architecture first, while leaving the original fragmented team structure in place, would likely have pulled the new system back toward the same three-way fragmentation Conway's Law would predict from the unchanged organizational boundaries underneath it.
 
 ## Manifera's Approach: Structuring Teams and Systems as One Decision
 
@@ -56,14 +56,13 @@ This reframes Conway's Law from a passive observation into an active planning to
 
 This is Dutch Management × Vietnamese Mastery applied to the architecture-organization link itself: governance that designs team boundaries deliberately, paired with execution that treats DevOps as an organizational discipline, not just a tooling upgrade. Explore how Manifera structures [dedicated development teams](https://www.manifera.com/services/offshore-software-development/) around the architecture a project actually needs.
 
-## Case Study: A Bucharest Platform's Architecture Reveal
+## Illustrative Scenario: A Bucharest Platform's Architecture Reveal
 
-Carpați Digital, a Bucharest-based logistics platform, had struggled for over a year with a fragmented system architecture that made cross-cutting features unusually expensive to build, despite a modern, well-regarded tech stack. An architecture review found the fragmentation traced precisely to three historically separate internal teams - each with its own reporting line, its own sprint cadence, and minimal structured communication with the others - whose boundaries were mirrored almost exactly in the system's three poorly-integrated service layers.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bucharest-based logistics platform had struggled for over a year with a fragmented system architecture that made cross-cutting features unusually expensive to build, despite a modern, well-regarded tech stack. An architecture review found the fragmentation traced precisely to three historically separate internal teams - each with its own reporting line, its own sprint cadence, and minimal structured communication with the others - whose boundaries were mirrored almost exactly in the system's three poorly-integrated service layers.
 
 Manifera's Amsterdam team, engaged to help restructure the platform, worked with Carpați's leadership to reorganize around cross-functional, end-to-end feature ownership before beginning any architectural rework, recognizing that rebuilding the system without addressing the underlying team structure would likely just reproduce the same fragmentation in a new form.
-
-> *"We kept trying to fix the architecture with more meetings between the same three separate teams. It turned out the teams themselves were the actual root cause, not a symptom of it."*
-> - **VP of Engineering, Carpați Digital**
 
 Carpați's engineering leadership now explicitly reviews team structure alongside architecture during any major planning cycle, treating the two as a single combined decision rather than two decisions made independently by different parts of the organization.
 

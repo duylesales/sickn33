@@ -45,16 +45,15 @@ For a Winschoten-based team whose customer base straddles the Dutch-German borde
 
 This is Dutch Management × Vietnamese Mastery in practice: European governance setting the standard, Southeast Asian engineering velocity delivering it. Learn more about how we structure delivery on our [offshore software development services page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Manufacturer That Stopped Repeating Its Own Mistakes
 
-Kettler Dynamics, a mid-sized industrial IoT component manufacturer based in Aachen, Germany, had suffered the same category of production incident four times in a single year: a manual deployment step skipped under time pressure, each time taking their customer-facing order portal offline for two to six hours. Their in-house team knew the fix intellectually - automate the process - but never had the bandwidth to build it while also shipping features.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
-Manifera's Autonomous Pod embedded alongside their existing engineers for eight weeks, building a full GitHub Actions pipeline with automated migrations, blue-green deployment, and Terraform-managed infrastructure. The manual runbook was retired entirely. In the following two quarters, Kettler Dynamics recorded zero deployment-related incidents, and their release frequency rose from roughly twice a month to several times a week.
+A mid-sized industrial IoT component manufacturer based in Aachen, Germany had suffered the same category of production incident four times in a single year: a manual deployment step skipped under time pressure, each time taking their customer-facing order portal offline for two to six hours. Their in-house team knew the fix intellectually - automate the process - but never had the bandwidth to build it while also shipping features.
 
-> *"We kept fixing the same fire in a different place every quarter. Manifera didn't just fix the fire - they took away the matches."*
-> - **VP of Engineering, Kettler Dynamics, Aachen**
+Manifera's Autonomous Pod embedded alongside their existing engineers for eight weeks, building a full GitHub Actions pipeline with automated migrations, blue-green deployment, and Terraform-managed infrastructure. The manual runbook was retired entirely. In the following two quarters, the company recorded zero deployment-related incidents, and their release frequency rose from roughly twice a month to several times a week.
 
 ## Manual Deploys vs. Manifera Pipeline
 

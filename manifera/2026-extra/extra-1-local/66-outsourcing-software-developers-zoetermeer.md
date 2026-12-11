@@ -43,16 +43,15 @@ The third is a conversation with the specific proposed team member, not a generi
 
 This is Dutch Management × Vietnamese Mastery - a vetting bar that predicts production performance, not interview performance. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Finnish Insurtech's Interview-Blindspot Hire
 
-Pohjola Riskiratkaisut Oy, an insurtech company based in Helsinki, Finland, had outsourced two developers who performed strongly in a standard whiteboard-style interview and then delivered undertested, poorly documented code once embedded in the real, compliance-sensitive codebase - a gap the interview process had no way to catch.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An insurtech company based in Helsinki, Finland had outsourced two developers who performed strongly in a standard whiteboard-style interview and then delivered undertested, poorly documented code once embedded in the real, compliance-sensitive codebase - a gap the interview process had no way to catch.
 
 Manifera replaced the engagement with a vetting process built around a realistic code exercise using an anonymized excerpt of the client's own codebase and a direct testing-discipline check. Both replacement engineers passed and have maintained the required test-coverage standard consistently for the following eight months.
-
-> *"The whiteboard interview told us they could solve puzzles. It told us nothing about whether they'd write a single test without being asked. That's the part the second vetting process actually checked."*
-> - **CTO, Pohjola Riskiratkaisut Oy, Finland**
 
 ## Whiteboard-Only Vetting vs. Manifera's Production-Realistic Standard
 

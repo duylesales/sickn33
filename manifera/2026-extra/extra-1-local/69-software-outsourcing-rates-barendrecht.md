@@ -43,16 +43,15 @@ The third is what happens to the rate under scope change - whether it's genuinel
 
 This is Dutch Management × Vietnamese Mastery - a rate that discloses what it actually buys. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Greenhouse-Tech Firm's Rate-Parity Mistake
 
-GrünTech Systeme GmbH, a greenhouse-automation company based near Cologne, Germany, had selected an outsourcing vendor based on a day rate nearly identical to a competing quote, only to discover the winning bid's team was junior-heavy and its governance function was billed separately once the first architectural review was needed.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A greenhouse-automation company based near Cologne, Germany had selected an outsourcing vendor based on a day rate nearly identical to a competing quote, only to discover the winning bid's team was junior-heavy and its governance function was billed separately once the first architectural review was needed.
 
 Manifera replaced the engagement with a rate that included named seniority breakdown and governance as a built-in component, not an add-on. The CTO reported the effective total cost came out lower than the original "cheaper" vendor once the hidden governance billing was accounted for.
-
-> *"The rates looked the same on the spreadsheet. They were never the same engagement, and we only found out after we'd already signed."*
-> - **CTO, GrünTech Systeme GmbH, Germany**
 
 ## Rate-Parity Comparison vs. Manifera's Disclosed Rate Structure
 

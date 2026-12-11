@@ -47,16 +47,15 @@ The practical implication for a VP of Engineering: evaluate the three things tha
 
 This is Dutch Management × Vietnamese Mastery: the genuine cost advantage of Vietnam execution, paired with the genuine governance advantage that many Netherlands-only vendors don't formally provide either. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Kilcannon Health Ltd, Dublin
+### An Illustrative Dublin Engagement
 
-Kilcannon Health, a Dublin-based digital health platform provider, had assumed its existing Netherlands-delivered vendor relationship was inherently lower-risk than any offshore alternative, until a project stalled for reasons that turned out to have nothing to do with geography: the vendor had no named architecture governance function, code review was inconsistent across engineers, and two staffing changes mid-project were never proactively disclosed. The VP of Engineering ran a structured comparison against a Vietnam-delivered alternative for the next phase.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Dublin-based digital health platform provider had assumed its existing Netherlands-delivered vendor relationship was inherently lower-risk than any offshore alternative, until a project stalled for reasons that turned out to have nothing to do with geography: the vendor had no named architecture governance function, code review was inconsistent across engineers, and two staffing changes mid-project were never proactively disclosed. The VP of Engineering ran a structured comparison against a Vietnam-delivered alternative for the next phase.
 
 Manifera's proposal made the genuine differences and non-differences explicit rather than leaning on geography as a selling point: a documented overlap cadence, verified engineer seniority, and - critically - an explicit Amsterdam governance function the previous Netherlands-only vendor had lacked entirely. The next phase delivered with zero undisclosed staffing changes and a 43% lower cost base than the original vendor's rate card.
-
-> *"We'd been paying a premium for something we assumed geography guaranteed. It didn't. The governance we actually needed came from a completely different place than we expected."*
-> - **VP of Engineering, Kilcannon Health Ltd, Dublin**
 
 ## Assumed Netherlands Advantage vs. What Actually Determines Risk
 

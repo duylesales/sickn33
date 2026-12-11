@@ -65,16 +65,15 @@ Infrastructure discipline matters equally: a mature IT outsourcing partner shoul
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub, applied to exactly the visibility and continuity concerns a Waadhoeke CIO is right to raise. See the model in more detail on Manifera's [offshore development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Trondheim Fintech That Fixed Its Communication Gap, Not Its Vendor
 
-Nordkred Fintech AS, a Trondheim-based digital lending platform, had engaged a regional IT outsourcing provider for a compliance-reporting module. Requirements were relayed through a single account manager who wasn't technical, and by the second sprint, the delivered feature bore little resemblance to what the product team had actually asked for - a costly rework cycle that repeated twice more before the CTO called a stop.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Trondheim-based digital lending platform had engaged a regional IT outsourcing provider for a compliance-reporting module. Requirements were relayed through a single account manager who wasn't technical, and by the second sprint, the delivered feature bore little resemblance to what the product team had actually asked for - a costly rework cycle that repeated twice more before the CTO called a stop.
 
 Manifera restructured the engagement around a direct-access pod model: the CIO's product lead joined daily standups directly with the engineers building the feature, with no account-manager layer filtering communication. The compliance module was rebuilt and shipped correctly within one six-week cycle, with sprint demos the product team could sign off on in real time rather than discovering gaps after delivery.
-
-> *"The problem was never the engineers - it was that we never actually talked to them. Once that layer was gone, everything else worked the way it should have from the start."*
-> - **CIO, Digital Lending Platform, Norway**
 
 ## Generic IT Outsourcing Shop vs. Manifera Pod
 
@@ -90,7 +89,7 @@ Manifera restructured the engagement around a direct-access pod model: the CIO's
 
 A four-person Manifera pod delivering a mid-complexity IT outsourcing engagement typically runs €38,000 a month, against €66,000 a month for an equivalent team assembled through Dutch or regional IT staffing at prevailing day rates of €680-€780. That's a 42% reduction - roughly €28,000 a month, or €336,000 over a twelve-month engagement - money a CIO can redirect toward a second initiative rather than losing to a wider-than-necessary cost base.
 
-A mid-complexity fintech-adjacent build of the kind described in the case study above typically runs €220,000-€260,000 end to end under a fixed-capacity pod, delivered across a fourteen-to-sixteen-week timeline once the pod is formed. The comparable engagement through a generic outsourcing shop, priced at full regional day rates with looser scope control, routinely lands 30-50% higher for the same delivered functionality - the gap isn't better engineering, it's a different cost structure and a tighter delivery process. If a vendor can't show you the team structure behind a quote, you're pricing a promise, not a project. [Book a call with a senior Manifera architect](https://www.manifera.com/contact-us/) to see the actual pod structure before you commit to anything.
+A mid-complexity fintech-adjacent build of the kind described in the scenario above typically runs €220,000-€260,000 end to end under a fixed-capacity pod, delivered across a fourteen-to-sixteen-week timeline once the pod is formed. The comparable engagement through a generic outsourcing shop, priced at full regional day rates with looser scope control, routinely lands 30-50% higher for the same delivered functionality - the gap isn't better engineering, it's a different cost structure and a tighter delivery process. If a vendor can't show you the team structure behind a quote, you're pricing a promise, not a project. [Book a call with a senior Manifera architect](https://www.manifera.com/contact-us/) to see the actual pod structure before you commit to anything.
 
 ## Frequently Asked Questions
 

@@ -43,16 +43,15 @@ The third is that risk stays distributed and manageable throughout - each increm
 
 This is Dutch Management × Vietnamese Mastery - legacy modernization that reduces risk instead of concentrating it into one high-stakes rewrite. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Turkish Manufacturing Firm's Abandoned Rewrite
 
-Anadolu Üretim Sistemleri A.Ş., a manufacturing company based near Istanbul, Turkey, had begun a full rewrite of its production-control system eighteen months prior, only to have the project stall at 70% completion with the original legacy system still running, unmaintained, and increasingly fragile, while the VP of Engineering faced a difficult choice between abandoning significant sunk investment or pushing forward on an uncertain timeline.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A manufacturing company based near Istanbul, Turkey had begun a full rewrite of its production-control system eighteen months prior, only to have the project stall at 70% completion with the original legacy system still running, unmaintained, and increasingly fragile, while the VP of Engineering faced a difficult choice between abandoning significant sunk investment or pushing forward on an uncertain timeline.
 
 Manifera restructured the effort around a strangler-pattern approach, identifying the three highest-value legacy components and modernizing them incrementally behind compatibility layers, delivering usable value within the first six weeks rather than waiting for full project completion. Eight months later, five of the system's most critical components had been fully modernized and were delivering value, with the remaining legacy components stable and scheduled for the same incremental treatment.
-
-> *"The full rewrite promised a clean ending and gave us a stalled project and a fragile old system we still depended on every day. The incremental approach gave us wins we could actually see within weeks, not a promise eighteen months out."*
-> - **VP of Engineering, Anadolu Üretim Sistemleri A.Ş., Turkey**
 
 ## Full-Rewrite Approach vs. Manifera's Strangler-Pattern Modernization
 

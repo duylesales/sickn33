@@ -43,16 +43,15 @@ The fourth mandate is separating the commercial timeline from the technical time
 
 This is Dutch Management × Vietnamese Mastery: European commercial-technical alignment that prevents a market-entry date from being set before the retrofit cost is known, paired with execution capacity that builds internationalization as reusable infrastructure, not a one-off patch. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a properly scoped internationalization foundation makes every future market expansion faster than the last.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm SaaS Company's German Launch Discovery
 
-Nordisk Affärsplattform AB, a Stockholm-based B2B SaaS company, had announced a German market launch to its board as a two-quarter initiative, only to discover during technical scoping that the entire application had hardcoded English strings, US-style date formatting, and no currency-locale handling anywhere in the codebase - a retrofit that would genuinely require closer to five months of dedicated engineering work before a single translated screen could ship.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Stockholm-based B2B SaaS company had announced a German market launch to its board as a two-quarter initiative, only to discover during technical scoping that the entire application had hardcoded English strings, US-style date formatting, and no currency-locale handling anywhere in the codebase - a retrofit that would genuinely require closer to five months of dedicated engineering work before a single translated screen could ship.
 
 Manifera conducted the internationalization audit within two weeks, then executed the full migration to a proper i18n framework - externalized strings, locale-aware date and currency formatting, and a translation-management workflow - over fourteen weeks. The CEO was able to communicate a revised, accurate timeline to the board early enough to manage expectations, and the company's subsequent French market entry, using the now-reusable i18n infrastructure, took six weeks rather than the original German retrofit's fourteen.
-
-> *"The German launch date moved, and that was an uncomfortable board conversation. But it was one honest conversation instead of a missed deadline nobody saw coming - and by the time France came around, the hard part was already built."*
-> - **CEO, Nordisk Affärsplattform AB, Sweden**
 
 ## Hardcoded English Codebase vs. Manifera's Reusable I18n Foundation
 

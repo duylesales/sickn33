@@ -59,16 +59,15 @@ Het Hogeland sits inside one of the Netherlands' most data-rich agricultural reg
 
 This is a bridge between European business standards and APAC development velocity - applied to separating real agri-tech AI capability from a chatbot in a trench coat. See Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page for how the pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Retail Cooperative's Pest-Prediction Rebuild
 
-Frischland Erzeugergemeinschaft eG, an agricultural retail cooperative based near Münster, Germany, had paid a vendor for an "AI-powered pest prediction" tool that turned out, on inspection, to be a general-purpose chatbot prompted with a static PDF of regional pest guidelines - its predictions were generic advice, not analysis of the cooperative's actual field data, and member farms had already noticed the recommendations didn't reflect their specific plots.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An agricultural retail cooperative based near Münster, Germany had paid a vendor for an "AI-powered pest prediction" tool that turned out, on inspection, to be a general-purpose chatbot prompted with a static PDF of regional pest guidelines - its predictions were generic advice, not analysis of the cooperative's actual field data, and member farms had already noticed the recommendations didn't reflect their specific plots.
 
 Manifera rebuilt the system around the cooperative's actual sensor and harvest-history data, integrated regional weather-station feeds, and built a retraining cadence tied to the growing season's key decision points. The rebuilt model's pest-pressure flags matched field-scout observations closely enough that three member farms adjusted spraying schedules based on its recommendations in the following season.
-
-> *"We'd bought a chatbot with a farming vocabulary, not a farming model. Once we saw the difference, we couldn't unsee it in every other vendor pitch we'd taken seriously before."*
-> - **Head of Agronomy Systems, Frischland Erzeugergemeinschaft eG, Germany**
 
 ## Generic AI Vendor vs. Manifera's Domain-Grounded Pod
 

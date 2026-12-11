@@ -41,7 +41,7 @@ A payment splitting system that handles these dispute and refund scenarios as an
 
 ## Why This Gap Grows Quietly as Order and Dispute Volume Scale
 
-A specific pattern worth naming directly: a manual process for handling refunds and payout holds can genuinely work adequately when a marketplace's order volume and corresponding dispute rate are both small enough that a small operations team can manually review and process each exception individually with real attention and care. This manual approach becomes genuinely dangerous specifically as order volume scales, since the absolute number of disputes and payout hold scenarios requiring manual handling grows proportionally, while the operations team's actual capacity to give each individual case the same careful attention doesn't scale at the same rate, creating exactly the kind of process strain under which a critical gap, like the one that caused Tržiště Plzeň's fraud investigation incident below, becomes considerably more likely to occur.
+A specific pattern worth naming directly: a manual process for handling refunds and payout holds can genuinely work adequately when a marketplace's order volume and corresponding dispute rate are both small enough that a small operations team can manually review and process each exception individually with real attention and care. This manual approach becomes genuinely dangerous specifically as order volume scales, since the absolute number of disputes and payout hold scenarios requiring manual handling grows proportionally, while the operations team's actual capacity to give each individual case the same careful attention doesn't scale at the same rate, creating exactly the kind of process strain under which a critical gap, like the one that caused the company's fraud investigation incident below, becomes considerably more likely to occur.
 
 This means the payment splitting architecture gap this article describes isn't necessarily a sign of poor initial system design given a marketplace's circumstances at launch - a manual process was a genuinely reasonable, resource-efficient choice for handling a small volume of early disputes. It's a sign that the underlying system wasn't revisited and upgraded as the marketplace's actual order and dispute volume outgrew what manual handling could reliably support with consistent care, a mismatch that's easy to miss precisely because the manual process continues technically functioning, just with gradually eroding reliability, until a specific gap causes a real, visible incident.
 
@@ -58,16 +58,15 @@ This is a specific, practical reason marketplace operator leadership, not just t
 
 This is Dutch Management × Vietnamese Mastery applied to marketplace payment platform development itself: governance that scopes payment architecture around genuine dispute complexity, not just successful-order simplicity, paired with execution capable of building accurate, auditable, vendor-trust-preserving payment infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for multi-vendor marketplace platforms.
 
-## Case Study: A Plzeň Marketplace's Payment System Correction
+## Illustrative Scenario: A Plzeň Marketplace's Payment System Correction
 
-Tržiště Plzeň, a Plzeň-based multi-vendor marketplace, had built its payment splitting system around the straightforward successful order scenario, with partial refunds and payout holds handled through manual financial adjustments outside the core system whenever these more complex scenarios arose. As order volume grew, the manual adjustment process became increasingly error-prone and time-consuming, and a specific incident where a vendor's payout wasn't correctly held during an active fraud investigation, due to a manual process gap, resulted in a real financial loss the marketplace operator couldn't fully recover.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Plzeň-based multi-vendor marketplace had built its payment splitting system around the straightforward successful order scenario, with partial refunds and payout holds handled through manual financial adjustments outside the core system whenever these more complex scenarios arose. As order volume grew, the manual adjustment process became increasingly error-prone and time-consuming, and a specific incident where a vendor's payout wasn't correctly held during an active fraud investigation, due to a manual process gap, resulted in a real financial loss the marketplace operator couldn't fully recover.
 
 Manifera's Amsterdam team rebuilt the payment splitting system around genuine line-item-level dispute and refund handling, with explicit commission recalculation logic and structured, auditable payout hold and reversal capability, alongside a vendor-facing dashboard giving vendors clear, accurate visibility into exactly how specific disputes affected their own payouts.
 
-> *"We'd built for the easy case and were handling everything else manually, which worked until it didn't. The fraud investigation incident specifically happened because a manual hold process had a gap our system should have prevented structurally, and rebuilding around genuine dispute handling was what actually closed that gap."*
-> - **IT Manager, Tržiště Plzeň**
-
-Tržiště Plzeň has had zero payout hold failures since the rebuild, and vendor satisfaction with payout transparency has measurably improved, directly supporting the marketplace's ability to attract and retain vendors who value predictable, verifiable payout behavior.
+The company has had zero payout hold failures since the rebuild, and vendor satisfaction with payout transparency has measurably improved, directly supporting the marketplace's ability to attract and retain vendors who value predictable, verifiable payout behavior.
 
 ## Happy-Path-Only Payment System vs. Dispute-Ready Payment Architecture
 

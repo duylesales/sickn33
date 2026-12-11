@@ -41,16 +41,15 @@ Going forward, the architecture that prevents this from recurring is as importan
 
 Dutch-managed, Vietnam-built - a structure designed specifically so no single offshore relationship can hold your source code or your roadmap hostage again. Explore our approach on the [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Copenhagen Medtech Firm That Reclaimed Its Own Algorithm
+
+*This is an illustrative, composite scenario, not an account of a specific named client.*
 
 A medical-device data analytics company in Copenhagen, Denmark, had spent two years building its core diagnostic-scoring algorithm through an offshore vendor whose contract contained vague IP assignment language. When the company sought to bring development in-house, the vendor demanded a substantial release fee and delayed providing source access for months, putting a CE-marking submission deadline at risk.
 
 Manifera was engaged to reverse-engineer the algorithm's observable behavior from the company's own test data and existing outputs, building a clean-room reimplementation validated against thousands of historical cases to confirm functional equivalence before the original code was ever fully released. The rebuilt algorithm passed validation, was hosted entirely in the client's own repository, and the CE submission proceeded on schedule.
-
-> *"We learned the hard way that 'we built your software' and 'you own your software' are not the same sentence. We won't sign a contract again without making sure they mean the same thing."*
-> - **CFO, Medical Device Data Analytics Firm, Denmark**
 
 ## Vendor-Locked Contract vs. Manifera Open-IP Partnership
 

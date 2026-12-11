@@ -43,16 +43,15 @@ The third is that this doesn't mean abandoning the regional relationship model a
 
 This is Dutch Management × Vietnamese Mastery - talent depth a thin regional market can't offer, governed with the accountability a CTO expects locally. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German-Border Manufacturing Firm's Exhausted Search Radius
 
-Grenzregion Fertigungstechnik GmbH, a manufacturing-technology company based in Aachen, Germany, near the Dutch border, had spent eight months searching across both German and Dutch labor markets for two senior embedded-systems engineers, exhausting realistic local options without filling either role, while a critical product roadmap milestone slipped repeatedly.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A manufacturing-technology company based in Aachen, Germany, near the Dutch border had spent eight months searching across both German and Dutch labor markets for two senior embedded-systems engineers, exhausting realistic local options without filling either role, while a critical product roadmap milestone slipped repeatedly.
 
 Manifera provided two senior engineers within three weeks, governed by an Amsterdam-based technical lead who maintained the same communication cadence and accountability the CTO had expected from a regional hire. The roadmap milestone shipped six weeks after the original deadline, a fraction of the delay the continued regional search would likely have caused.
-
-> *"We kept widening the search radius by another twenty kilometers every month and it never mattered, because the constraint was never distance. It was that the people we needed just weren't in that market at all."*
-> - **CTO, Grenzregion Fertigungstechnik GmbH, Germany**
 
 ## Incrementally Widened Regional Search vs. Manifera's Deeper Talent Pool
 

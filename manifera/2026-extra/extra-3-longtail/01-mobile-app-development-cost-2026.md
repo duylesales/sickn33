@@ -64,14 +64,13 @@ Narrowing the cone of uncertainty before quoting means doing real discovery work
 
 This is Dutch Management × Vietnamese Mastery applied to budgeting itself: European estimation rigor paired with delivery economics that make the full four-component scope affordable rather than aspirational. See how Manifera scopes [mobile app development](https://www.manifera.com/services/mobile-app-development/) projects end to end.
 
-## Case Study: A Copenhagen Wellness Startup's Second Quote
+## Illustrative Scenario: A Copenhagen Wellness Startup's Second Quote
 
-Northlight, a Copenhagen-based wellness startup, had already spent €42,000 with a local agency on a booking app that stalled at 70% complete when the original quote turned out to only cover the core build - design revisions, QA, and app store submission were billed as separate change orders that blew past the founder's remaining runway.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Copenhagen-based wellness startup had already spent €42,000 with a local agency on a booking app that stalled at 70% complete when the original quote turned out to only cover the core build - design revisions, QA, and app store submission were billed as separate change orders that blew past the founder's remaining runway.
 
 Manifera's Amsterdam team re-scoped the remaining work as a single four-component budget: €19,000 to complete design polish, QA across 12 device profiles, and a full app store submission and two-week stabilization window. The Vietnam pod delivered against that fixed scope in nine weeks, with the founder able to forecast the exact remaining spend from day one instead of bracing for the next change order.
-
-> *"The first agency's number wasn't wrong, it just wasn't the whole number. Once we saw the real four-part breakdown, we could actually plan our runway around it."*
-> - **Founder, Northlight**
 
 ## What Changes the Number Most
 

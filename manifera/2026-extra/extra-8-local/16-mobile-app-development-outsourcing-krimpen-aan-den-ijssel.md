@@ -71,16 +71,15 @@ None of these are abstract engineering statistics - each one maps directly onto 
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub: strategic control stays close to your roadmap, execution scales to match it. Full detail on the delivery model is on Manifera's [mobile app development services page](https://www.manifera.com/services/mobile-app-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Logistics Operator's Field App, Rebuilt From an Abandoned Freelance Build
 
-Fluvia Transport Solutions, a river-and-road freight logistics operator based in Lyon, France, had spent five months and roughly €38,000 on a freelance-built driver companion app that still couldn't reliably sync delivery confirmations once a driver left cellular range along rural routes. The freelancer had moved on to another contract, and the company's Head of Product inherited a codebase with no documentation and no offline-data strategy.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A river-and-road the company based in Lyon, France had spent five months and roughly €38,000 on a freelance-built driver companion app that still couldn't reliably sync delivery confirmations once a driver left cellular range along rural routes. The freelancer had moved on to another contract, and the company's Head of Product inherited a codebase with no documentation and no offline-data strategy.
 
 Manifera's Autonomous Pod took over the existing codebase, rebuilt the local data layer around a proper offline-first sync protocol, and restructured the backend to be API-first so the company could later add a dispatcher-facing web dashboard without re-touching the mobile app. A staged rollout - 15 drivers first, then the full 140-driver fleet three weeks later - caught two edge-case sync bugs before they reached the whole team.
-
-> *"We'd already paid once for an app that looked finished in a demo and fell apart on a real route with no signal. The difference this time was that someone tested it where our drivers actually work, not just in an office with good wifi."*
-> - **Head of Product, freight logistics operator, Lyon, France**
 
 ## Freelance Build vs. Manifera Autonomous Pod
 

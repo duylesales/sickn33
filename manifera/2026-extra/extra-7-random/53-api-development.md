@@ -45,16 +45,15 @@ A CTO who applies these three principles during initial API development - genuin
 
 This is Dutch Management × Vietnamese Mastery: European discipline in designing for consumers not yet known, paired with execution capacity that ships fast for the first use case without sacrificing future extensibility. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how disciplined API development avoids the disruptive redesign a narrowly-scoped API eventually forces.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Linz Fintech's Second-Consumer Redesign
 
-Digitale Finanzdienste Linz GmbH, a Linz-based fintech company, had built an internal API narrowly scoped around its first consumer, a specific reporting dashboard, combining and formatting fields in exactly the shape that dashboard needed - and faced a disruptive coordinated redesign when a second, mobile-app consumer arrived needing the same underlying data structured completely differently, forcing a breaking change across the now-live dashboard integration.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Linz-based fintech company had built an internal API narrowly scoped around its first consumer, a specific reporting dashboard, combining and formatting fields in exactly the shape that dashboard needed - and faced a disruptive coordinated redesign when a second, mobile-app consumer arrived needing the same underlying data structured completely differently, forcing a breaking change across the now-live dashboard integration.
 
 Manifera helped redesign the API around the underlying data's genuine structure, independent of either consumer's specific display needs, with a versioning scheme allowing the dashboard to migrate to the new structure on its own timeline while the mobile app built against the improved design from the start. A third consumer that arrived eighteen months later integrated without requiring any API changes at all.
-
-> *"We built the API exactly the way our first user needed it, which felt efficient at the time. The second user broke that assumption immediately, and fixing it meant coordinating a change with a team that was already depending on the old shape. The third time we built an API, we designed it to not care who was asking, and it just worked when the next consumer showed up."*
-> - **CTO, Digitale Finanzdienste Linz GmbH, Austria**
 
 ## Single-Consumer API Design vs. Manifera's Consumer-Agnostic API Design
 

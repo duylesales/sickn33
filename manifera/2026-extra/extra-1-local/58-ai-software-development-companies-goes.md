@@ -45,16 +45,15 @@ Fourth: ask what happens after launch. A partner who disappears after go-live, l
 
 This is European project governance paired with Southeast Asian engineering talent, structured specifically so the team that impresses you in the pitch is the same team accountable for what ships. See real delivery outcomes on our [portfolio page](https://www.manifera.com/portfolio/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Logistics Firm That Chose the Better Demo Twice
 
-NordFrakt Logistics A/S, a mid-sized freight logistics company in Denmark, selected an AI vendor for a route-optimization feature based largely on an impressive live demo. The vendor delivered a working prototype quickly, then spent five months unable to stabilize it for real production traffic - the system that handled twenty demo scenarios flawlessly broke down constantly against the volume and edge cases of actual daily freight data.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A mid-sized freight logistics company in Denmark selected an AI vendor for a route-optimization feature based largely on an impressive live demo. The vendor delivered a working prototype quickly, then spent five months unable to stabilize it for real production traffic - the system that handled twenty demo scenarios flawlessly broke down constantly against the volume and edge cases of actual daily freight data.
 
 NordFrakt brought in Manifera to evaluate what had gone wrong and take over delivery. The assessment found no evaluation harness, no load testing beyond the demo scale, and no observability layer - the prototype had simply never been built with production in mind. Manifera's Autonomous Pod rebuilt the system with proper evaluation testing and observability, and it went live within nine weeks, handling full production freight volume without the instability that had stalled the original vendor.
-
-> *"The second vendor's demo was less flashy than the first one's. It's also the one that's still running in production eighteen months later, which turned out to be the only metric that mattered."*
-> - **VP of Engineering, NordFrakt Logistics A/S, Denmark**
 
 ## Demo-Only AI Vendors vs. Manifera Production Partner
 

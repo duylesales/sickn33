@@ -62,16 +62,15 @@ An agency weighing whether to budget for this kind of pre-launch simulated compl
 
 This is Dutch Management × Vietnamese Mastery applied to debt collection platform cost estimation itself: governance that scopes the full, realistic cost picture including compliance and audit requirements before a project begins, paired with execution capable of building genuinely production-ready, defensible collections infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for debt collection and recovery platforms.
 
-## Case Study: A Košice Agency's Corrected Backend Budget
+## Illustrative Scenario: A Košice Agency's Corrected Backend Budget
 
-Vymáhanie Pohľadávok Košice, a Košice-based collection agency, had received an initial platform quote from a previous vendor validated against internal testing with a small, single-jurisdiction test portfolio, without a corresponding cost model for the agency's actual multi-country account portfolio spanning several EU jurisdictions with genuinely different contact-cadence rules.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Košice-based collection agency had received an initial platform quote from a previous vendor validated against internal testing with a small, single-jurisdiction test portfolio, without a corresponding cost model for the agency's actual multi-country account portfolio spanning several EU jurisdictions with genuinely different contact-cadence rules.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling contact-cadence compliance, payment-plan reconciliation, and multi-jurisdiction rule configurability against the agency's realistic operating footprint, revealing that compliance engineering and audit infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our test portfolio only ever involved one jurisdiction's rules, so the quote looked complete. It wasn't until we modeled what actually happens across every country we operate in, with every country's own contact rules, that the real engineering picture looked meaningfully different, but it was the number we needed before committing to a rollout timeline."*
-> - **CTO, Vymáhanie Pohľadávok Košice**
-
-Vymáhanie Pohľadávok Košice proceeded with a realistically scoped platform build meeting its actual multi-jurisdiction compliance requirements, avoiding a regulatory exposure crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual multi-jurisdiction compliance requirements, avoiding a regulatory exposure crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

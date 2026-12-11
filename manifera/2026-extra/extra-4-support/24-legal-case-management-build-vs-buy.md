@@ -59,16 +59,15 @@ This matters directly for the build-vs-buy decision because these concrete, spec
 
 This is Dutch Management × Vietnamese Mastery applied to the legal case management decision itself: governance that runs a genuine structured diagnostic before recommending a direction, paired with execution capable of delivering whichever approach - build, buy, or hybrid - the diagnostic actually points to. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for legal case management systems.
 
-## Case Study: A Bratislava Firm's Hybrid Decision
+## Illustrative Scenario: A Bratislava Firm's Hybrid Decision
 
-Právna Kancelária Dunaj, a Bratislava-based firm with a growing corporate advisory practice, was evaluating case management options under pressure from an expiring vendor contract, initially leaning toward simply renewing with a different established platform to avoid a longer decision process. A structured workflow mapping exercise, however, revealed a specific, genuine deviation: several major clients mandated a specific matter-tracking and reporting format that no evaluated off-the-shelf platform supported natively, requiring either heavy configuration workarounds or a custom solution.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bratislava-based firm with a growing corporate advisory practice was evaluating case management options under pressure from an expiring vendor contract, initially leaning toward simply renewing with a different established platform to avoid a longer decision process. A structured workflow mapping exercise, however, revealed a specific, genuine deviation: several major clients mandated a specific matter-tracking and reporting format that no evaluated off-the-shelf platform supported natively, requiring either heavy configuration workarounds or a custom solution.
 
 Manifera's Amsterdam team recommended and built a hybrid approach - an established platform handling general matter tracking, billing, and document storage, paired with a custom-built reporting integration specifically generating the client-mandated format directly from the platform's underlying data, avoiding both a full custom build and a fragile configuration workaround.
 
-> *"We were about to just renew what we had because deciding felt urgent. Taking one focused week to actually map where our real requirements diverged from standard practice showed us we didn't need a full custom system - just one well-built piece."*
-> - **IT Manager, Právna Kancelária Dunaj**
-
-Právna Kancelária Dunaj's hybrid system has run for over a year without the configuration fragility the firm's previous platform experienced, and the firm now applies the same structured mapping exercise to any significant system decision rather than defaulting to whichever option feels most conventional under time pressure.
+The company's hybrid system has run for over a year without the configuration fragility the firm's previous platform experienced, and the firm now applies the same structured mapping exercise to any significant system decision rather than defaulting to whichever option feels most conventional under time pressure.
 
 ## Build vs. Buy vs. Hybrid Compared
 

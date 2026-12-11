@@ -55,7 +55,7 @@ A consistent pattern across construction management platform cost underestimatio
 
 ## Why Phasing Around the Firm's Next Actual Project Grounds This Budget Realistically
 
-A specific, practical recommendation worth naming directly, illustrated by Costruzioni Generali Foggia's approach below: rather than attempting to scope a construction management platform against an abstract, generalized notion of construction project complexity, grounding the cost scoping exercise against the firm's actual next major project - its real subcontractor mix, its real document control requirements, its real site connectivity conditions - produces a considerably more accurate and actionable cost estimate than a generic, hypothetical-project-based scoping exercise. Construction firms genuinely vary in project scale, subcontractor relationships, and specific operational requirements, and a cost estimate grounded in a specific, real, upcoming project gives both the firm and the development team a concrete, verifiable reference point to scope against, rather than an abstract estimate that may not actually match the complexity of whatever project the platform ends up supporting first.
+A specific, practical recommendation worth naming directly, illustrated by the company's approach below: rather than attempting to scope a construction management platform against an abstract, generalized notion of construction project complexity, grounding the cost scoping exercise against the firm's actual next major project - its real subcontractor mix, its real document control requirements, its real site connectivity conditions - produces a considerably more accurate and actionable cost estimate than a generic, hypothetical-project-based scoping exercise. Construction firms genuinely vary in project scale, subcontractor relationships, and specific operational requirements, and a cost estimate grounded in a specific, real, upcoming project gives both the firm and the development team a concrete, verifiable reference point to scope against, rather than an abstract estimate that may not actually match the complexity of whatever project the platform ends up supporting first.
 
 This approach also gives the firm a natural, low-risk validation checkpoint: if the platform, scoped and built against a specific real project's actual requirements, performs well on that project, the firm has genuine, direct evidence of the platform's real-world readiness before committing to a broader rollout across its full project portfolio, a considerably more grounded validation approach than assuming a platform validated only against a generic, hypothetical use case will perform equally well once real project complexity actually arrives.
 
@@ -66,16 +66,15 @@ This approach also gives the firm a natural, low-risk validation checkpoint: if 
 
 This is Dutch Management × Vietnamese Mastery applied to construction management platform cost estimation itself: governance that scopes the full, realistic cost picture including genuine construction industry complexity before a project begins, paired with execution capable of building genuinely production-ready construction technology infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for construction management platforms.
 
-## Case Study: A Foggia Contractor's Corrected Platform Budget
+## Illustrative Scenario: A Foggia Contractor's Corrected Platform Budget
 
-Costruzioni Generali Foggia, a Foggia-based general contracting firm, had received an initial construction management platform quote from a previous vendor based on a demo using a single clean BIM source, reliable office connectivity, and a simplified access model, without a corresponding cost model for the firm's actual multi-subcontractor project structure, genuine field connectivity challenges, or the real document version control rigor its safety and quality standards required.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Foggia-based general contracting firm had received an initial construction management platform quote from a previous vendor based on a demo using a single clean BIM source, reliable office connectivity, and a simplified access model, without a corresponding cost model for the firm's actual multi-subcontractor project structure, genuine field connectivity challenges, or the real document version control rigor its safety and quality standards required.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling BIM interoperability across the firm's actual mix of subcontractor design tools, genuine offline-first field architecture, rigorous document version control, and multi-party access control against the firm's real project organizational structure, revealing that these categories together represented a substantially larger investment than the original simplified-demo quote had suggested.
 
-> *"The original demo looked great with one clean data source and good office WiFi. Our actual jobsites and our actual mix of subcontractor tools looked nothing like that demo, and once we scoped against our real complexity, the picture was genuinely different, but it was the number we needed before committing to a platform for our next major project."*
-> - **CTO, Costruzioni Generali Foggia**
-
-Costruzioni Generali Foggia proceeded with a realistically scoped platform build meeting its actual multi-party, multi-tool, field-based project requirements, avoiding a costly mid-project discovery of missing document control or field reliability capability its original simplified-demo estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual multi-party, multi-tool, field-based project requirements, avoiding a costly mid-project discovery of missing document control or field reliability capability its original simplified-demo estimate would have risked.
 
 ## Demo-Based Estimate vs. Realistically Scoped Estimate
 

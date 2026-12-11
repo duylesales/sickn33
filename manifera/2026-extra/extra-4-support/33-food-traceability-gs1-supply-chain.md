@@ -42,7 +42,7 @@ Food traceability requirements have moved from a competitive differentiator towa
 
 ## Why Smaller Producers and Cooperatives Face This Decision With Less Margin for Error
 
-It's worth being direct that this architecture decision carries disproportionate stakes for smaller food producers, processors, and agricultural cooperatives specifically, compared to large national or multinational food companies. A large food company typically has the internal technical resources to build and maintain custom translation layers for each major retail partner relationship, absorbing that ongoing integration cost as simply part of doing business at scale. A smaller cooperative or regional producer, like Cooperativa Mariña in the case study below, generally doesn't have this depth of internal technical resource, meaning the ongoing cost of maintaining multiple proprietary-to-standard translation layers falls disproportionately heavily relative to the organization's overall size and technical capacity.
+It's worth being direct that this architecture decision carries disproportionate stakes for smaller food producers, processors, and agricultural cooperatives specifically, compared to large national or multinational food companies. A large food company typically has the internal technical resources to build and maintain custom translation layers for each major retail partner relationship, absorbing that ongoing integration cost as simply part of doing business at scale. A smaller cooperative or regional producer, like the company in the scenario below, generally doesn't have this depth of internal technical resource, meaning the ongoing cost of maintaining multiple proprietary-to-standard translation layers falls disproportionately heavily relative to the organization's overall size and technical capacity.
 
 This is a specific, practical reason a smaller producer evaluating a traceability platform build should weigh the GS1-native architecture decision even more heavily than a larger competitor might, since the compounding integration cost of a proprietary approach is precisely the kind of ongoing technical burden that's hardest for a smaller organization to absorb without diverting resources from its actual core food production or distribution business. A traceability platform genuinely built to interoperate natively with the broader GS1-standard ecosystem lets a smaller producer participate in retail partnerships on more equal technical footing with far larger competitors, without needing to build and maintain the kind of dedicated integration engineering capacity a larger company might take for granted.
 
@@ -57,16 +57,15 @@ A secondary but increasingly relevant consideration: consumer interest in supply
 
 This is Dutch Management × Vietnamese Mastery applied to food traceability platform development itself: governance that scopes traceability architecture around genuine supply chain interoperability requirements, paired with execution capable of building standards-compliant data structures from the ground up. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for food and agricultural supply chain technology.
 
-## Case Study: A Vigo Cooperative's Standards-Based Rebuild
+## Illustrative Scenario: A Vigo Cooperative's Standards-Based Rebuild
 
-Cooperativa Mariña, a Vigo-based seafood processing and distribution cooperative, had built an initial internal traceability system using proprietary batch and facility codes, tracking products adequately within its own operations but unable to exchange traceability data directly with major retail partners, who required GS1-standard identification for their own inventory and recall systems. Each retail partner integration required a custom mapping layer translating the cooperative's internal codes into whatever specific format that particular retailer's systems expected.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vigo-based seafood processing and distribution cooperative had built an initial internal traceability system using proprietary batch and facility codes, tracking products adequately within its own operations but unable to exchange traceability data directly with major retail partners, who required GS1-standard identification for their own inventory and recall systems. Each retail partner integration required a custom mapping layer translating the cooperative's internal codes into whatever specific format that particular retailer's systems expected.
 
 Manifera's Amsterdam team rebuilt the traceability platform's core data model around GTIN and GLN as native identifiers and EPCIS as the traceability event structure, eliminating the need for partner-specific translation layers and enabling the cooperative to exchange traceability data directly with any GS1-compliant retail or regulatory system without custom integration work for each new partner.
 
-> *"We were building a new custom translation layer for every new retail partner, which meant every new relationship came with real integration cost and delay. Once we rebuilt around the actual global standard, new partner onboarding stopped being a development project."*
-> - **IT Manager, Cooperativa Mariña**
-
-Cooperativa Mariña now onboards new retail partners without custom integration work, and completed a food safety traceback exercise requested by a retail partner in under an hour, compared to the multi-day manual reconciliation its previous proprietary system would have required.
+The company now onboards new retail partners without custom integration work, and completed a food safety traceback exercise requested by a retail partner in under an hour, compared to the multi-day manual reconciliation its previous proprietary system would have required.
 
 ## Proprietary Identifier System vs. GS1-Native Architecture
 

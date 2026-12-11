@@ -47,7 +47,7 @@ These assumptions aren't unreasonable - predictive maintenance has genuine, well
 
 ## Why Recovering From Alert Fatigue Is Harder Than Avoiding It
 
-A specific, practical point worth naming directly, illustrated by Kalustoäly's experience below: once fleet operators have genuinely learned to discount a predictive maintenance system's alerts due to a history of false positives, recalibrating the underlying model to a genuinely better false-positive rate doesn't immediately restore operator trust and responsiveness at the same pace the model's actual accuracy improves. Trust, once eroded through direct, repeated negative experience, tends to recover more slowly and cautiously than it was lost, meaning operators may continue under-responding to alerts for a meaningful period even after the system's real reliability has measurably improved, simply because their own learned behavior hasn't yet caught up with the corrected reality.
+A specific, practical point worth naming directly, illustrated by the company's experience below: once fleet operators have genuinely learned to discount a predictive maintenance system's alerts due to a history of false positives, recalibrating the underlying model to a genuinely better false-positive rate doesn't immediately restore operator trust and responsiveness at the same pace the model's actual accuracy improves. Trust, once eroded through direct, repeated negative experience, tends to recover more slowly and cautiously than it was lost, meaning operators may continue under-responding to alerts for a meaningful period even after the system's real reliability has measurably improved, simply because their own learned behavior hasn't yet caught up with the corrected reality.
 
 This asymmetry is a specific, practical reason getting alert calibration right from the earliest deployment matters considerably more than a founder might assume from a purely technical accuracy perspective - the cost of an early calibration mistake isn't just the direct cost of the false positives themselves, it's the compounding cost of a trust deficit that persists and continues suppressing the system's real-world effectiveness even after the underlying technical problem has been fixed. A founder genuinely serious about a predictive maintenance product's long-term effectiveness benefits from treating early alert calibration as a disproportionately high-stakes decision relative to how it might initially appear, precisely because of how asymmetrically difficult it is to correct the trust damage a poorly calibrated early launch can cause.
 
@@ -58,16 +58,15 @@ This asymmetry is a specific, practical reason getting alert calibration right f
 
 This is Dutch Management × Vietnamese Mastery applied to fleet predictive maintenance product development itself: governance that scopes prediction around genuine fleet operating complexity rather than a simplified industrial predictive maintenance framing, paired with execution capable of building individually-calibrated, honestly-tuned prediction systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for fleet and mobility technology products.
 
-## Case Study: A Oulu Startup's Recalibrated Approach
+## Illustrative Scenario: A Oulu Startup's Recalibrated Approach
 
-Kalustoäly, an Oulu-based fleet technology startup, had built an initial predictive maintenance product using a single fleet-wide model trained on aggregate telematics data, tuned toward maximum caution on the assumption that more frequent alerts were strictly the safer default. Early fleet operator customers reported growing frustration with a high rate of maintenance alerts that inspection revealed weren't genuinely necessary, and several operators had begun visibly delaying response to new alerts as a result.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Oulu-based fleet technology startup had built an initial predictive maintenance product using a single fleet-wide model trained on aggregate telematics data, tuned toward maximum caution on the assumption that more frequent alerts were strictly the safer default. Early fleet operator customers reported growing frustration with a high rate of maintenance alerts that inspection revealed weren't genuinely necessary, and several operators had begun visibly delaying response to new alerts as a result.
 
 Manifera's Amsterdam team, engaged to rework the product, rebuilt the prediction model around vehicle usage segments reflecting genuine route and operating pattern differences within customer fleets, incorporated maintenance history data alongside telematics, and explicitly recalibrated the false-positive tradeoff based on real operator feedback about which alert types had eroded trust most.
 
-> *"We thought erring toward more alerts was obviously the cautious, safe choice. It turned out our customers had started tuning us out specifically because of that choice, which meant the alerts that actually mattered were landing on an audience that had already learned not to fully trust us."*
-> - **Co-Founder, Kalustoäly**
-
-Kalustoäly's recalibrated system produced a meaningfully lower false positive rate alongside measurably improved operator response time to genuine alerts, directly addressing the alert fatigue pattern its original maximally-cautious calibration had inadvertently created.
+The company's recalibrated system produced a meaningfully lower false positive rate alongside measurably improved operator response time to genuine alerts, directly addressing the alert fatigue pattern its original maximally-cautious calibration had inadvertently created.
 
 ## Common Assumption vs. What Reliable Fleet Predictive Maintenance Actually Requires
 

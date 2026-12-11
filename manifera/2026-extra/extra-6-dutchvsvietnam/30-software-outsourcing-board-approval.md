@@ -49,16 +49,15 @@ A CFO who walks in with specific, rehearsed answers to these five questions typi
 
 This is Dutch Management × Vietnamese Mastery - a governance structure built to survive board-level scrutiny, wrapped around Southeast Asian delivery economics. CFOs preparing a board case can review the structure on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent Healthcare Software Company's Board Approval
 
-De Bruyne Health Systems, a Ghent-based healthcare software provider, had a CFO preparing to present a software outsourcing budget for a clinical scheduling module rebuild, in a sector where the board was especially sensitive to data governance given the healthcare data involved. Her initial approach was cost-led; a board advisor with outsourcing experience warned her the healthcare-data governance question would dominate the room regardless of the savings number.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Ghent-based healthcare software provider had a CFO preparing to present a software outsourcing budget for a clinical scheduling module rebuild, in a sector where the board was especially sensitive to data governance given the healthcare data involved. Her initial approach was cost-led; a board advisor with outsourcing experience warned her the healthcare-data governance question would dominate the room regardless of the savings number.
 
 She restructured the presentation around accountability first, naming Manifera's Amsterdam entity as explicitly accountable for GDPR and healthcare-data compliance, detailing the IP structure, and proposing a five-week pilot with defined clinical-data-handling success criteria before full commitment. The board approved the pilot without deferral, and the full engagement was approved after the pilot confirmed the compliance structure held up under review.
-
-> *"In a healthcare-adjacent business, the compliance answer was always going to matter more than the savings number. Leading with it instead of burying it was what got us through in one meeting."*
-> - **CFO, De Bruyne Health Systems**
 
 ## Cost-Led Board Pitch vs. Accountability-Led Board Case
 

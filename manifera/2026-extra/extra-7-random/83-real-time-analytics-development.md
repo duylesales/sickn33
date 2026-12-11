@@ -45,16 +45,15 @@ A CTO greenlighting a real-time analytics initiative often does so because "real
 
 This is Dutch Management × Vietnamese Mastery: European rigor in matching architecture to genuine latency requirements rather than the more impressive-sounding default, paired with execution capacity that delivers true streaming reliably when the business case actually warrants it. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how the right latency architecture avoids paying for complexity the business doesn't actually need.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Dublin Fintech's Streaming Platform Nobody Needed That Fast
 
-Live Insight Dublin Ltd, a Dublin-based fintech analytics provider, had built a full Kafka-based streaming platform for its internal risk-reporting dashboards on the assumption that real-time was inherently the right target, only for an internal review eighteen months later to find that every downstream consumer of the risk dashboards checked them at most once every fifteen minutes, with the platform team spending a disproportionate share of its time maintaining streaming infrastructure whose latency advantage no one actually used.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Dublin-based fintech analytics provider had built a full Kafka-based streaming platform for its internal risk-reporting dashboards on the assumption that real-time was inherently the right target, only for an internal review eighteen months later to find that every downstream consumer of the risk dashboards checked them at most once every fifteen minutes, with the platform team spending a disproportionate share of its time maintaining streaming infrastructure whose latency advantage no one actually used.
 
 Manifera reassessed the actual time-sensitivity of each use case and migrated the risk-reporting pipeline to a five-minute micro-batch architecture, retaining true streaming only for the one genuinely time-sensitive use case - real-time transaction fraud scoring - that had been bundled into the same platform. Platform maintenance load dropped substantially, and dashboard freshness remained well within what any downstream consumer actually needed.
-
-> *"We built streaming because it sounded like the obviously better choice, and it took us eighteen months to notice that nobody downstream was checking those dashboards more than once every fifteen minutes. We'd been paying full streaming complexity for a batch-shaped problem."*
-> - **CTO, Live Insight Dublin Ltd, Ireland**
 
 ## Default-to-Streaming Analytics vs. Manifera's Latency-Matched Architecture
 

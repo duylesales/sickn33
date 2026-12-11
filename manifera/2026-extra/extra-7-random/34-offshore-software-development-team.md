@@ -45,16 +45,15 @@ A VP of Engineering who deliberately designs these three elements - larger auton
 
 This is Dutch Management × Vietnamese Mastery: European rigor in designing an offshore engagement's structure for genuine autonomy, paired with execution capacity built specifically to use that autonomy effectively. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how a well-designed handoff structure unlocks an offshore team's actual velocity.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Riga Logistics Company's Bottlenecked Offshore Team
 
-Loģistikas Risinājumi Rīga SIA, a Riga-based logistics-technology company, had structured its offshore engagement around narrow, fully pre-specified tickets with no defined decision rights, resulting in the offshore team escalating nearly every ambiguous situation back to the internal team, with each round trip costing a full business day across the time-zone gap and offshore velocity effectively capped by internal-team availability.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Riga-based logistics-technology company had structured its offshore engagement around narrow, fully pre-specified tickets with no defined decision rights, resulting in the offshore team escalating nearly every ambiguous situation back to the internal team, with each round trip costing a full business day across the time-zone gap and offshore velocity effectively capped by internal-team availability.
 
 Manifera helped redesign the engagement around larger, goal-and-constraint-specified units of work with explicit decision rights defined for common categories of judgment calls, along with thorough asynchronous documentation practices. Blocking escalations dropped by roughly 70%, and the offshore team's effective throughput increased correspondingly without any change to team size.
-
-> *"We thought we had a skills problem because things were moving so slowly. We actually had a decision-rights problem - every judgment call was stuck waiting for us to wake up. Once we defined what they could decide on their own, the same team suddenly moved twice as fast."*
-> - **VP of Engineering, Loģistikas Risinājumi Rīga SIA, Latvia**
 
 ## Narrow-Ticket, No-Autonomy Structure vs. Manifera's Autonomous Handoff Design
 

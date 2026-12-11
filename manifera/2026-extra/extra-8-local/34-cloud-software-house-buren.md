@@ -73,16 +73,15 @@ Buren sits in the Betuwe fruit-growing region of Gelderland, a landscape long de
 
 This structure means the migration strategy decision sits with senior European architects who have seen the lift-and-shift failure mode before, while the build itself moves at the pace a dedicated Vietnam-based Autonomous Pod delivers. Review the approach on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Fruit-Logistics Platform That Avoided the Lift-and-Shift Trap
 
-De Winter Fruitteelt NV, a Belgian fruit-orchard and cold-chain logistics company, had received three lift-and-shift proposals from cloud vendors before approaching Manifera, each essentially offering to relocate its existing on-premises virtual machines into a cloud data center with minimal architectural change. The CTO had already seen a peer company go through exactly this process and end up with a cloud bill nearly matching prior hosting costs, with none of the scalability improvements promised.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Belgian fruit-orchard and cold-chain logistics company had received three lift-and-shift proposals from cloud vendors before approaching Manifera, each essentially offering to relocate its existing on-premises virtual machines into a cloud data center with minimal architectural change. The CTO had already seen a peer company go through exactly this process and end up with a cloud bill nearly matching prior hosting costs, with none of the scalability improvements promised.
 
 Manifera assessed each service in De Winter's produce-tracking and cold-chain-monitoring platform individually, containerized the business-critical services, remediated statefulness issues that had been blocking horizontal scaling, and configured FinOps tooling with autoscaling tuned to the seasonal rhythm of harvest and off-season demand. The migration ran as a phased, workload-by-workload cutover with rollback points at each stage, completing with zero unplanned downtime to active shipment tracking.
-
-> *"Every previous proposal was the same server, different landlord. This was the first one that actually explained what would be different about how the system runs, and it showed up immediately in our cloud bill."*
-> - **CTO, De Winter Fruitteelt NV, Belgium**
 
 ## Lift-and-Shift Migration vs. Manifera's Workload-Specific Cloud-Native Approach
 

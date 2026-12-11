@@ -71,16 +71,15 @@ A milestone badly defined does almost nothing to solve the problem fixed price i
 
 This matters more than it sounds like it should, because the entire value of milestone-based fixed pricing collapses back into T&M-style ambiguity the moment a milestone's definition is vague enough to argue about. The discipline required to write genuinely checkable milestones is, not coincidentally, close to the same discipline required to run good discovery in the first place - which is why the two tend to travel together in vendors who do either one well, and why a vendor unwilling to write specific milestone acceptance criteria is often also the vendor who skipped real discovery to quote quickly.
 
-## Case Study: A Lisbon Marketplace's Hybrid Contract
+## Illustrative Scenario: A Lisbon Marketplace's Hybrid Contract
 
-Ferravo, a Lisbon-based B2B marketplace, had previously signed a fixed-price contract for a seller-dashboard rebuild that collapsed into six months of change-order disputes once real seller feedback started reshaping the requirements mid-build.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Lisbon-based B2B marketplace had previously signed a fixed-price contract for a seller-dashboard rebuild that collapsed into six months of change-order disputes once real seller feedback started reshaping the requirements mid-build.
 
 For the next phase, Manifera structured a two-week T&M discovery engagement with actual sellers, followed by milestone-based fixed pricing for the resulting, now-concrete scope. The Vietnam pod delivered four milestones on schedule with zero change-order disputes, because the fixed price was set only after the requirements had stopped moving.
 
-> *"We'd assumed fixed price meant 'no surprises.' What actually removed the surprises was fixing the price after discovery, not before it."*
-> - **COO, Ferravo**
-
-Ferravo has since applied the same T&M-discovery-then-milestone sequence to two subsequent product initiatives, with each milestone's acceptance criteria written and agreed before development on that phase begins rather than negotiated after the fact.
+The company has since applied the same T&M-discovery-then-milestone sequence to two subsequent product initiatives, with each milestone's acceptance criteria written and agreed before development on that phase begins rather than negotiated after the fact.
 
 ## Choosing the Right Structure for Your Project
 

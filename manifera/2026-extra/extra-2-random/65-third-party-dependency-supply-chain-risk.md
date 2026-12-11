@@ -43,16 +43,15 @@ The fourth mandate is exit-plan testing: for every critical dependency, the engi
 
 This is Dutch Management × Vietnamese Mastery: European risk-management discipline that treats third-party dependencies as supply-chain risk rather than free infrastructure, paired with execution capacity that can build resilience proactively or respond to a forced migration reactively. Learn more about [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) and how dependency resilience is built into every architecture engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Rotterdam Maritime Platform's Ninety-Day Scramble
 
-Nautiq Systems, a Rotterdam-based maritime logistics platform, had built their cargo-tracking feature on a third-party vessel-position API provided by a well-regarded maritime-data startup. The API was integrated in thirty-one places across the codebase - directly into controllers, business-logic services, and background processing jobs - with no abstraction layer. When the API provider was acquired by a competitor who announced the API would be deprecated in ninety days, Nautiq faced a forced migration with no internal interface to swap against.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based maritime logistics platform had built their cargo-tracking feature on a third-party vessel-position API provided by a well-regarded maritime-data startup. The API was integrated in thirty-one places across the codebase - directly into controllers, business-logic services, and background processing jobs - with no abstraction layer. When the API provider was acquired by a competitor who announced the API would be deprecated in ninety days, Nautiq faced a forced migration with no internal interface to swap against.
 
 Manifera was brought in to execute the emergency migration and, simultaneously, to build the abstraction architecture that should have existed from the start. The team created a unified maritime-data adapter, implemented the replacement API behind it, migrated all thirty-one integration points to call the adapter rather than the raw API, and completed the swap with three weeks to spare. The adapter was designed to support multiple underlying providers, so the next time a vendor change is needed - whether forced or voluntary - it will be a configuration change rather than a codebase surgery.
-
-> *"We spent twelve weeks replacing a vendor we could have swapped in twelve hours if we'd built the right abstraction layer when we first integrated. The emergency cost us more than the original integration and the abstraction layer combined would have."*
-> - **CTO, Nautiq Systems**
 
 ## Direct Integration vs. Abstracted Dependency
 

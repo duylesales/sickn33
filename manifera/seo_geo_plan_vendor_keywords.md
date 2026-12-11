@@ -238,7 +238,7 @@ This is the **highest-value page on the site** — it targets the terms with $14
 | `extra-3-longtail` | 100 | Cost, pricing, quote comparison, freelancer vs company | P4 |
 | `extra-6-dutchvsvietnam` | 100 | NL vs Vietnam sourcing, governance, board approval | P5, P1 |
 | `extra-4-support` | 100 | Verticals: fintech, healthtech, telehealth, logistics, warehouse | Service pages |
-| `extra-5-support` | 100 | Vertical: restaurant/hospitality platforms | Service pages |
+| `extra-5-support` | 60 | Vertical: restaurant/hospitality platforms | Service pages |
 | `extra-2-random` | 100 | Technical debt, monolith→microservices, code audits (CTO deep dives) | P2 |
 | `extra-7-random` | 100 | Head terms: `software development`, `devops`, `software development company` | P1, P2 (definitional support) |
 | `2026/july–december` | 360 | Partner selection, NL vs Eastern Europe, in-house vs outsourcing, keyword-targeted pieces | All five pillars |

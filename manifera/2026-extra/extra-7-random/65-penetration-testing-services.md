@@ -45,16 +45,15 @@ An automated vulnerability scanner will tell a CTO that an endpoint is missing a
 
 This is Dutch Management × Vietnamese Mastery: European scoping discipline that targets the risks that actually matter, paired with hands-on execution capacity that finds and verifies the fix for what automated tools alone would miss. Learn more about [Manifera's dedicated teams](https://www.manifera.com/services/dedicated-teams/) and how a properly scoped, retested penetration test produces verified risk reduction rather than a report that sits in a drawer.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Porto Marketplace's Hidden Authorization Flaw
 
-Tecnologia Segura Porto Lda, a Porto-based B2B marketplace platform, had passed every automated security scan for over a year and assumed its authorization model was sound. A penetration test commissioned before a Series B due diligence process found that a seller account could manipulate an order ID parameter to view competing sellers' pricing and order volume - a business-logic flaw no scanner had ever flagged because it wasn't a technical vulnerability at all.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Porto-based B2B marketplace platform had passed every automated security scan for over a year and assumed its authorization model was sound. A penetration test commissioned before a Series B due diligence process found that a seller account could manipulate an order ID parameter to view competing sellers' pricing and order volume - a business-logic flaw no scanner had ever flagged because it wasn't a technical vulnerability at all.
 
 Manifera's testers documented the full exploitation chain, and the Ho Chi Minh City pod worked directly with the client's engineers to redesign the authorization checks at the object level rather than patching the single endpoint, closing the same class of flaw across the platform. The retest confirmed the fix, and the finding was resolved well before due diligence review, avoiding what could have been a serious disclosure issue mid-raise.
-
-> *"Our automated scans had been green for a year. The pentest found, on day two, that any seller on our platform could see every competitor's numbers. That's not a bug an automated tool was ever going to catch - it took someone thinking like an actual attacker."*
-> - **CTO, Tecnologia Segura Porto Lda, Portugal**
 
 ## Automated Scanning Alone vs. Manifera's Manual Penetration Testing
 

@@ -72,16 +72,15 @@ Industry data on legacy modernization consistently shows a few patterns that hol
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub: the risk-sensitive reconciliation work stays close to the client, the build velocity comes from Vietnam. Explore the approach on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Oslo Insurer That Extracted a Decade of Undocumented Rules
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A mid-sized life and pension insurer based in Oslo, Norway, was running its policy administration on a platform whose last full documentation predated a major regulatory overhaul. The one architect who understood the rating engine's edge cases was six months from retirement, and the board had approved a new digital onboarding flow the existing system could not safely support.
 
 Manifera's Autonomous Pod spent the first four weeks purely on domain-model extraction - sitting with the retiring architect, tracing every rate calculation path, and documenting business rules that existed nowhere else. The subsequent rebuild ran an eleven-week parallel-run period, reconciling every policy transaction against the legacy system before cutover. The new onboarding flow launched against a stable API three weeks after go-live, with zero data discrepancies found in the insurer's next regulatory audit.
-
-> *"We thought we were buying new software. What we actually got was the first complete written record of thirty years of pricing decisions - the software was almost secondary."*
-> - **CIO, Life & Pension Insurer, Norway**
 
 The insurer's compliance team, initially skeptical of an offshore-built platform touching regulated policy data, ended up citing the domain-extraction documentation as a model for how the rest of the organization should capture institutional knowledge - a side benefit nobody had asked for at the outset, but one that outlasted the project itself.
 

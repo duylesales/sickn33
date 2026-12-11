@@ -45,16 +45,15 @@ Fourth, a human-in-the-loop feedback channel and a defined retraining or re-embe
 
 This is Scrum discipline from the Netherlands paired with Vietnam's deep technical talent pool, working as one delivery unit rather than two disconnected vendors. See how we structure AI feature delivery on our [custom software development page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Reorder Assistant That Learned to Lie Quietly
 
-Kettelwerk Analytics GmbH, a mid-sized manufacturing-software vendor in the Ruhr region of Germany, added an LLM-powered reorder assistant to their inventory platform much like the scenario above - shipped fast, monitored loosely. When the upstream model provider pushed a routine update, the assistant's recommendations drifted for eleven days before a client caught a costly over-order, and nobody at Kettelwerk could explain why the outputs had changed, because nothing had been versioned or logged.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A mid-sized manufacturing-software vendor in the Ruhr region of Germany added an LLM-powered reorder assistant to their inventory platform much like the scenario above - shipped fast, monitored loosely. When the upstream model provider pushed a routine update, the assistant's recommendations drifted for eleven days before a client caught a costly over-order, and nobody at Kettelwerk could explain why the outputs had changed, because nothing had been versioned or logged.
 
 Manifera's Autonomous Pod rebuilt the feature around a proper MLOps foundation: prompt and model versioning through their existing CI/CD, an evaluation harness built from 200 real historical queries, and an observability layer flagging any output that deviated from expected confidence bands. Within five weeks, Kettelwerk had full visibility into every inference call and an automated alert the moment output patterns shifted.
-
-> *"We used to find out about a bad AI recommendation from a client's angry email. Now we find out from a dashboard alert, hours before it ever reaches a customer."*
-> - **CTO, Kettelwerk Analytics GmbH, Germany**
 
 ## Demo-Ware AI vs. Manifera MLOps
 

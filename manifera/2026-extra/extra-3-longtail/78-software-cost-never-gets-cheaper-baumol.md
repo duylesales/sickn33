@@ -56,16 +56,15 @@ It's worth being explicit that Baumol's cost disease describing a pattern isn't 
 
 This distinction matters practically because a founder who misattributes Baumol-driven cost growth to vendor inefficiency might switch vendors expecting a better outcome, only to encounter the same underlying economic pattern with the new vendor a year or two later. The useful response isn't vendor-switching in search of an exemption from cost disease that doesn't exist - it's selecting a vendor whose efficiency, relative to the market baseline, is genuinely strong, and planning budgets around realistic Baumol-adjusted expectations rather than an assumption that better vendor selection alone can escape an economy-wide pattern entirely.
 
-## Case Study: A Sofia SaaS Company's Multi-Year Budget Reset
+## Illustrative Scenario: A Sofia SaaS Company's Multi-Year Budget Reset
 
-Vitosha Cloud Systems, a Sofia-based SaaS company, had budgeted flat or declining development costs for its three-year product roadmap, extrapolating from the falling costs the founder had observed in cloud infrastructure and consumer hardware over the same period. By year two, actual development costs had risen roughly 12% in real terms despite no change in scope ambition, prompting a leadership review to understand why.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Sofia-based SaaS company had budgeted flat or declining development costs for its three-year product roadmap, extrapolating from the falling costs the founder had observed in cloud infrastructure and consumer hardware over the same period. By year two, actual development costs had risen roughly 12% in real terms despite no change in scope ambition, prompting a leadership review to understand why.
 
 Manifera's Amsterdam team walked the leadership team through Baumol's cost disease directly, explaining that the infrastructure cost trends the original budget had extrapolated from reflected a fundamentally different, more automatable category of cost than the skilled engineering judgment a custom build actually requires. The team helped Vitosha rebuild its three-year budget around realistic Baumol-adjusted cost growth assumptions, while identifying where AI-assisted tooling could genuinely offset part of that growth.
 
-> *"We'd budgeted software costs like they were cloud storage costs. Once we understood why they're actually more like hiring a specialist than buying a commodity, the budget finally made sense."*
-> - **CFO, Vitosha Cloud Systems**
-
-Vitosha Cloud Systems now builds a Baumol-adjusted cost growth assumption directly into every multi-year planning cycle, rather than extrapolating from cost trends in unrelated, more automatable categories of spend entirely.
+The company now builds a Baumol-adjusted cost growth assumption directly into every multi-year planning cycle, rather than extrapolating from cost trends in unrelated, more automatable categories of spend entirely.
 
 ## Manufacturing Cost Trends vs. Custom Software Cost Trends
 

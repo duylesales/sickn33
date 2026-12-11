@@ -30,11 +30,11 @@ The case for multi-cloud usually starts with lock-in avoidance: if you're spread
 
 ## The Complexity Tax Nobody Puts on the Proposal Slide
 
-Running production workloads across two cloud providers doesn't just mean paying two cloud bills - it means maintaining two sets of IAM models, two networking paradigms, two monitoring and logging stacks (or building an abstraction layer that unifies them, which is its own significant engineering investment), and an engineering team with genuine depth in both platforms rather than surface familiarity in one and passing knowledge of the other. In a review of infrastructure staffing plans across 19 DevOps vendor proposals we've assessed for clients over the past two years, multi-cloud architectures required an average of 2.3 times the dedicated infrastructure engineering headcount of comparable single-cloud proposals to reach the same operational maturity - a cost that rarely appears explicitly in the initial pitch, because it's staffing cost rather than cloud spend, and staffing cost is easier to leave implicit.
+Running production workloads across two cloud providers doesn't just mean paying two cloud bills - it means maintaining two sets of IAM models, two networking paradigms, two monitoring and logging stacks (or building an abstraction layer that unifies them, which is its own significant engineering investment), and an engineering team with genuine depth in both platforms rather than surface familiarity in one and passing knowledge of the other. In practice that means a materially larger dedicated infrastructure team to reach the same operational maturity, often close to double for the platform layer - a cost that rarely appears explicitly in the initial pitch, because it's staffing cost rather than cloud spend, and staffing cost is easier to leave implicit.
 
 ## Cost Reality: Multi-Cloud Rarely Means Cheaper
 
-The intuitive assumption is that multi-cloud creates competitive pressure that lowers your total cloud bill, since you can shift workloads to whichever provider is cheaper for a given task. In practice, for companies below a fairly high spend threshold - generally under roughly €80,000 in monthly cloud spend, based on patterns we've seen across client engagements - the savings from cross-provider price arbitrage are consistently smaller than the added cost of duplicated tooling, duplicated on-call coverage, and the lost volume discounts you'd otherwise negotiate by consolidating spend with a single provider. Multi-cloud cost efficiency is a real phenomenon, but it belongs to companies with FinOps teams sophisticated enough to actively manage workload placement across providers in real time - not a default outcome that appears simply because the workloads are spread across two vendors.
+The intuitive assumption is that multi-cloud creates competitive pressure that lowers your total cloud bill, since you can shift workloads to whichever provider is cheaper for a given task. In practice, for companies below a fairly high spend threshold - as a rough planning rule of thumb rather than a measured benchmark, under about €80,000 in monthly cloud spend - the savings from cross-provider price arbitrage are consistently smaller than the added cost of duplicated tooling, duplicated on-call coverage, and the lost volume discounts you'd otherwise negotiate by consolidating spend with a single provider. Multi-cloud cost efficiency is a real phenomenon, but it belongs to companies with FinOps teams sophisticated enough to actively manage workload placement across providers in real time - not a default outcome that appears simply because the workloads are spread across two vendors.
 
 ## When Single-Cloud Is Actually the Safer Bet
 
@@ -69,7 +69,7 @@ If you're comparing DevOps vendor proposals and want an independent read on whet
 
 ## A Scoring Matrix for Your Own Multi-Cloud Case
 
-Run your own numbers against four weighted factors before accepting a vendor's architecture recommendation at face value. **Monthly cloud spend**: below €80,000 scores 0, €80,000-€250,000 scores 1, above €250,000 scores 2 - this is the threshold where cross-provider price arbitrage starts to plausibly offset the 2.3x headcount tax. **Regulatory mandate**: 0 if none, 1 if data residency needs are met by a single provider's regional footprint, 2 if a specific regulator has required a demonstrated multi-provider exit plan. **Existential outage risk**: 0 if a full-day outage would be costly but survivable, 2 if a full-provider outage would be genuinely existential to the business (real-time trading infrastructure, life-safety systems). **FinOps maturity**: 0 if no dedicated function exists to actively manage workload placement, 2 if one does and already operates in near-real time.
+Run your own numbers against four weighted factors before accepting a vendor's architecture recommendation at face value. **Monthly cloud spend**: below €80,000 scores 0, €80,000-€250,000 scores 1, above €250,000 scores 2 - this is the threshold where cross-provider price arbitrage starts to plausibly offset the extra headcount a second platform requires. **Regulatory mandate**: 0 if none, 1 if data residency needs are met by a single provider's regional footprint, 2 if a specific regulator has required a demonstrated multi-provider exit plan. **Existential outage risk**: 0 if a full-day outage would be costly but survivable, 2 if a full-provider outage would be genuinely existential to the business (real-time trading infrastructure, life-safety systems). **FinOps maturity**: 0 if no dedicated function exists to actively manage workload placement, 2 if one does and already operates in near-real time.
 
 A total score of 0-2 out of 8 means multi-cloud is very likely the wrong call regardless of how the vendor pitch frames it - the operational tax will exceed any theoretical benefit. A score of 5-8 is where genuine multi-cloud starts to make sense. Anything in between deserves the three vendor questions above before a decision either way, since the matrix narrows the debate but doesn't replace vendor-specific due diligence.
 
@@ -85,7 +85,7 @@ Rarely, for companies below roughly €80,000 in monthly cloud spend. The cost o
 
 ### How much extra engineering headcount does multi-cloud require?
 
-Based on patterns across client infrastructure staffing plans, multi-cloud architectures have required roughly 2.3 times the dedicated infrastructure engineering headcount of comparable single-cloud setups to reach the same operational maturity, a cost that's often left implicit in vendor proposals.
+Multi-cloud architectures need engineers with genuine depth in two IAM models, two networking paradigms and two observability stacks, so the dedicated infrastructure headcount needed to reach the same operational maturity is materially higher than for a comparable single-cloud setup, a cost that's often left implicit in vendor proposals.
 
 ### What questions should I ask a vendor recommending multi-cloud?
 
@@ -129,7 +129,7 @@ Push for specifics: what exactly failed, how the failure was detected, how long 
     {
       "@type": "Question",
       "name": "How much extra engineering headcount does multi-cloud require?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Based on patterns across client infrastructure staffing plans, multi-cloud architectures have required roughly 2.3 times the dedicated infrastructure engineering headcount of comparable single-cloud setups to reach the same operational maturity." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Multi-cloud architectures need depth in two IAM models, two networking paradigms and two observability stacks, so the dedicated infrastructure headcount needed to reach the same operational maturity is materially higher than for a comparable single-cloud setup." }
     },
     {
       "@type": "Question",

@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to robo-advisory platform development itself: governance that scopes execution architecture around genuine reliability and auditability requirements from the start, paired with execution capable of building sophisticated, failure-resilient order-management infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for robo-advisory and automated portfolio platforms.
 
-## Case Study: An Espoo Platform's Execution Architecture Correction
+## Illustrative Scenario: An Espoo Platform's Execution Architecture Correction
 
-Automaattinen Salkunhoito Espoo, an Espoo-based robo-advisory platform, had built an initial rebalancing engine around simple, fire-and-forget order submission, sufficient to demonstrate core allocation logic during internal testing against a mock execution venue that reliably acknowledged every request on the first attempt. Once the platform onboarded a genuinely larger client base and began routing orders through a real execution venue during a period of network instability, a routine timeout during a rebalancing pass produced two client accounts each showing a trade executed twice, discovered only during a client's own portfolio review.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Espoo-based robo-advisory platform had built an initial rebalancing engine around simple, fire-and-forget order submission, sufficient to demonstrate core allocation logic during internal testing against a mock execution venue that reliably acknowledged every request on the first attempt. Once the platform onboarded a genuinely larger client base and began routing orders through a real execution venue during a period of network instability, a routine timeout during a rebalancing pass produced two client accounts each showing a trade executed twice, discovered only during a client's own portfolio review.
 
 Manifera's Amsterdam team rebuilt the platform's core execution pipeline around deterministic order identifiers and an event-sourced account-state model, restructuring retry and reconciliation logic to check confirmed submission state before ever resubmitting, a substantial rework of order-management and reconciliation systems that had been built without this architecture in mind.
 
-> *"Our mock execution venue in testing basically never failed, so we never actually saw what our retry logic did under a real timeout. The first time it happened for real, it happened on a live client account, and that's exactly the moment you don't want to be learning that your execution layer was never built to handle it."*
-> - **CTO, Automaattinen Salkunhoito Espoo**
-
-Automaattinen Salkunhoito Espoo's rebuilt execution pipeline has processed several subsequent periods of genuine venue instability without a single duplicate or lost trade, and the platform now includes simulated network-failure testing, not just clean mock-venue testing, as a standard part of every execution-pipeline release.
+The company's rebuilt execution pipeline has processed several subsequent periods of genuine venue instability without a single duplicate or lost trade, and the platform now includes simulated network-failure testing, not just clean mock-venue testing, as a standard part of every execution-pipeline release.
 
 ## Naive Fire-and-Forget Submission vs. Idempotent, Auditable Execution Architecture
 

@@ -43,16 +43,15 @@ The fourth mandate is a genuine notification platform or service layer that all 
 
 This is Dutch Management × Vietnamese Mastery: European compliance and customer-experience judgment applied to a risk that accumulates invisibly across independently-built systems, paired with execution capacity that consolidates fragmented notification logic into a single, governed platform. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how unified notification architecture protects both compliance and sender reputation.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ljubljana Marketplace's Unsubscribe Failure
 
-Digitalni Trg d.o.o., a Ljubljana-based online marketplace, faced a rising spam-complaint rate and a formal GDPR complaint after a customer who had unsubscribed from marketing communications continued receiving promotional emails from a separate product-announcement system that had never been connected to the marketing platform's unsubscribe record. Sender reputation had degraded enough that even transactional order-confirmation emails were beginning to land in spam folders for some customers.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Ljubljana-based online marketplace faced a rising spam-complaint rate and a formal GDPR complaint after a customer who had unsubscribed from marketing communications continued receiving promotional emails from a separate product-announcement system that had never been connected to the marketing platform's unsubscribe record. Sender reputation had degraded enough that even transactional order-confirmation emails were beginning to land in spam folders for some customers.
 
 Manifera built a centralized notification service with a single, shared preference and consent record, migrated all six previously independent sending systems onto it, and implemented explicit transactional-versus-promotional categorization with cross-channel volume monitoring. Spam-complaint rate dropped 78% within two months, and transactional email deliverability, tracked separately, recovered to a 99%+ inbox placement rate.
-
-> *"An unsubscribe should mean unsubscribe, everywhere, immediately. It took building one actual system that every team routed through before that simple sentence was actually true for our customers."*
-> - **CMO, Digitalni Trg d.o.o., Slovenia**
 
 ## Fragmented Notification Logic vs. Manifera's Unified Notification Platform
 

@@ -41,16 +41,15 @@ A properly structured app dev team also needs its CI/CD pipeline decided before 
 
 This is the bridge between European engineering standards and Southeast Asian build capacity - a way to get a fully staffed app dev team without a Tilburg-sized talent pool being the ceiling on your roadmap. Explore the model further via [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Logistics App That Outgrew Its Two-Person Team
 
-Vlaamse Logistics NV, a Belgian freight and warehousing company expanding cross-border into the southern Netherlands, had built its driver and warehouse-floor app with two in-house developers who had since become the single point of failure for every release. When one developer left, the VP of Engineering faced a six-month rebuild timeline with a team of one, while the app's offline sync layer - hand-rolled and undocumented - was causing inventory discrepancies at three warehouses.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Belgian freight and warehousing company expanding cross-border into the southern Netherlands had built its driver and warehouse-floor app with two in-house developers who had since become the single point of failure for every release. When one developer left, the VP of Engineering faced a six-month rebuild timeline with a team of one, while the app's offline sync layer - hand-rolled and undocumented - was causing inventory discrepancies at three warehouses.
 
 Manifera's Vietnam pod spent the first two weeks reverse-engineering and documenting the existing sync logic before replacing it with a CRDT-based offline-first architecture that resolved conflicts deterministically across warehouse floors with patchy WiFi. The Amsterdam architect ran weekly technical reviews directly with the VP, aligning the new team structure with the client's existing DevOps conventions rather than forcing a rebuild-from-scratch. Full team capacity - five engineers plus QA - was in place within five weeks.
-
-> *"We went from one developer holding the entire roadmap hostage to a team that could actually absorb someone leaving without the business noticing."*
-> - **VP of Engineering, Vlaamse Logistics NV**
 
 ## Local Hiring vs. Manifera Pod
 

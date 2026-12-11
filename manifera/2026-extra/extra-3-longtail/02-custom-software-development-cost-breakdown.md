@@ -41,7 +41,7 @@ The tendency to underestimate custom software isn't limited to vendors cutting c
 
 Software engineering has its own long history of formal attempts to correct for this. Barry Boehm's COCOMO model, developed in the late 1970s and refined over subsequent decades, was one of the first serious efforts to estimate software cost from measurable inputs - lines of code, team experience, project complexity - rather than intuition alone. Modern estimation practice has moved past COCOMO's specific formulas, but the underlying insight still holds: an estimate grounded in structured analysis of the actual technical inputs is measurably more reliable than one grounded in a vendor's gut feel about how a similar-sounding project usually goes, because gut feel is exactly where the planning fallacy does its damage.
 
-This is also why the discovery-based estimate in the case study below came in significantly higher than the original quote, and why that higher number was the more trustworthy one, not a sign of inflated pricing. A number produced after stakeholder interviews, an integration inventory, and explicit data-migration scoping is correcting for the planning fallacy by design. A number produced from a feature list alone has no such correction built in, regardless of how confidently it's delivered.
+This is also why the discovery-based estimate in the scenario below came in significantly higher than the original quote, and why that higher number was the more trustworthy one, not a sign of inflated pricing. A number produced after stakeholder interviews, an integration inventory, and explicit data-migration scoping is correcting for the planning fallacy by design. A number produced from a feature list alone has no such correction built in, regardless of how confidently it's delivered.
 
 ## Manifera's Approach: Fixed-Scope Discovery, Then a Number You Can Trust
 
@@ -50,16 +50,15 @@ This is also why the discovery-based estimate in the case study below came in si
 
 This is Dutch Management × Vietnamese Mastery in the estimate itself: European discovery discipline setting the true scope, paired with delivery economics that make an accurately scoped project affordable. Learn more about [custom software development](https://www.manifera.com/services/custom-software-development/) at Manifera.
 
-## Case Study: A Geneva Insurtech's Rebuilt Estimate
+## Illustrative Scenario: A Geneva Insurtech's Rebuilt Estimate
 
-Solvane, a Geneva-based insurtech, had received a quote of €48,000 from a regional agency for a claims-processing module - a number based on a feature list alone, with no discovery phase and no mention of the three legacy systems the module needed to integrate with.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Geneva-based insurtech had received a quote of €48,000 from a regional agency for a claims-processing module - a number based on a feature list alone, with no discovery phase and no mention of the three legacy systems the module needed to integrate with.
 
 Manifera's Amsterdam team ran a two-week discovery phase before quoting anything, surfacing the real integration count and a data migration effort the original quote never mentioned. The resulting estimate - €89,000 - was nearly double the first number, but it was the number that held. The Vietnam pod delivered the module on that budget with zero scope-driven change orders, versus the original vendor's typical pattern of 3-4 change orders per project of similar complexity.
 
-> *"The higher number was uncomfortable for about a day. Then we realized it was the only number that was actually true - the other quote was going to become this number anyway, just with worse surprises along the way."*
-> - **VP Engineering, Solvane**
-
-Solvane's engineering team has since adopted the same discovery-first sequencing internally for evaluating any new vendor proposal above a set budget threshold, treating an unscoped quote as a request for more information rather than a number to compare against others, and reporting that the change alone has measurably reduced mid-project scope disputes on subsequent vendor engagements.
+The company's engineering team has since adopted the same discovery-first sequencing internally for evaluating any new vendor proposal above a set budget threshold, treating an unscoped quote as a request for more information rather than a number to compare against others, and reporting that the change alone has measurably reduced mid-project scope disputes on subsequent vendor engagements.
 
 ## What the Discovery Phase Actually Produces
 

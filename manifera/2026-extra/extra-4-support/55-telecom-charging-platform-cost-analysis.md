@@ -62,16 +62,15 @@ This is a specific reason a realistic cost and engineering scoping exercise shou
 
 This is Dutch Management × Vietnamese Mastery applied to telecom charging platform cost estimation itself: governance that scopes the full, realistic cost picture including telecom-grade performance and resilience requirements before a project begins, paired with execution capable of building genuinely production-ready charging infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for telecom and connectivity billing platforms.
 
-## Case Study: A Kalmar Connectivity Provider's Corrected Budget
+## Illustrative Scenario: A Kalmar Connectivity Provider's Corrected Budget
 
-Uppkoppling Kalmar, a Kalmar-based IoT connectivity provider, had received an initial charging system quote from a previous vendor based on light testing with a simplified flat-rate plan and low concurrent transaction volume, without a corresponding cost model for the company's planned complex, tiered IoT data pricing and genuine peak concurrent load expectations at target scale.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Kalmar-based IoT connectivity provider had received an initial charging system quote from a previous vendor based on light testing with a simplified flat-rate plan and low concurrent transaction volume, without a corresponding cost model for the company's planned complex, tiered IoT data pricing and genuine peak concurrent load expectations at target scale.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling authorization performance under realistic peak load, genuine concurrent balance handling, and the company's actual planned tiered pricing complexity, revealing that performance engineering and rating flexibility alone represented a substantially larger investment than the original light-testing-based quote had suggested.
 
-> *"The original demo handled our test plan fine with a handful of simulated transactions. Once we modeled our actual tiered pricing against our actual expected peak concurrent load, the real engineering picture was genuinely different, but it was the number we actually needed to plan around before going live."*
-> - **CTO, Uppkoppling Kalmar**
-
-Uppkoppling Kalmar proceeded with a realistically scoped charging platform build meeting its actual performance and pricing complexity requirements, avoiding a costly post-launch performance crisis its original light-testing-based estimate would have risked.
+The company proceeded with a realistically scoped charging platform build meeting its actual performance and pricing complexity requirements, avoiding a costly post-launch performance crisis its original light-testing-based estimate would have risked.
 
 ## Demo-Based Estimate vs. Realistic Scoped Estimate
 

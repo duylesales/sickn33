@@ -60,7 +60,7 @@ Psychologist James Reason's Swiss cheese model, introduced in his 1990 book "Hum
 
 This maps almost exactly onto the seven testing stages. Unit tests have holes where integration behavior lives - they're not designed to catch cross-component issues by construction, not because anyone did unit testing badly. Integration tests have holes where a real user's full, meandering journey through the product lives. E2E tests have holes where unanticipated edge cases live, because they only test the specific paths someone thought to write a test for. Each stage's holes are different, specific, and largely predictable from what that stage is actually designed to check - which is precisely why stacking multiple stages, each covering the others' blind spots, catches dramatically more than any single stage run twice as thoroughly ever would.
 
-Reason's model also explains, with unusual precision, why Cordovena Pay's authentication vulnerability made it all the way to a security researcher's inbox: the case study describes a process that was effectively a single slice of cheese - unit tests plus a brief manual pass - with no security-testing layer to catch what that combination structurally couldn't. It wasn't that the existing testing was performed badly; it's that a single layer, however carefully executed, has holes by its very nature, and only additional, differently-shaped layers close the gaps a lone layer leaves open by design.
+Reason's model also explains, with unusual precision, why the company's authentication vulnerability made it all the way to a security researcher's inbox: the scenario describes a process that was effectively a single slice of cheese - unit tests plus a brief manual pass - with no security-testing layer to catch what that combination structurally couldn't. It wasn't that the existing testing was performed badly; it's that a single layer, however carefully executed, has holes by its very nature, and only additional, differently-shaped layers close the gaps a lone layer leaves open by design.
 
 ## Manifera's Approach: All Seven Stages, Scoped Into the Timeline From Day One
 
@@ -69,14 +69,13 @@ Reason's model also explains, with unusual precision, why Cordovena Pay's authen
 
 This is Dutch Management × Vietnamese Mastery applied to quality assurance itself: European process discipline that protects testing time, paired with execution rigor across all seven distinct stages. Explore Manifera's [QA and testing practices](https://www.manifera.com/about-us/manifera-technologies/).
 
-## Case Study: A Seville Fintech's Post-Incident Process Overhaul
+## Illustrative Scenario: A Seville Fintech's Post-Incident Process Overhaul
 
-Cordovena Pay, a Seville-based fintech, had a previous vendor whose testing process consisted almost entirely of unit tests and a brief manual pass before launch - no dedicated security testing stage, which resulted in an authentication vulnerability discovered by a security researcher two months after launch, requiring an emergency remediation and disclosure process.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Seville-based fintech had a previous vendor whose testing process consisted almost entirely of unit tests and a brief manual pass before launch - no dedicated security testing stage, which resulted in an authentication vulnerability discovered by a security researcher two months after launch, requiring an emergency remediation and disclosure process.
 
 Manifera's Amsterdam team rebuilt the testing process to include all seven stages, with dedicated security testing before every release involving authentication or payment logic. In the fourteen months since, zero security vulnerabilities have been reported by external researchers or discovered in production.
-
-> *"We'd assumed 'we test everything' meant something specific. It turned out it meant one specific kind of testing, done reasonably well, and nothing else."*
-> - **CTO, Cordovena Pay**
 
 Cordovena's engineering team now explicitly maps each release against the seven stages using language borrowed directly from the Swiss cheese model, asking not "did we test this" but "which specific layers of coverage does this release actually pass through, and where do their holes happen to line up."
 

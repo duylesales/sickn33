@@ -66,16 +66,15 @@ The municipality's own geography reinforces this. Wassenaar sits between Den Haa
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub built specifically to eliminate the five-contributors-in-eighteen-months problem. Exclusivity is written into the contract, not implied by a marketing page - your pod does not get quietly reassigned when a bigger client shows up, because the pod structure and named engineers are the deliverable, not a resourcing convenience. Learn more about how we structure exclusive pods on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Lisbon Insurer That Stopped Losing Institutional Knowledge Every Six Months
+
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
 
 A mid-sized Lisbon-based insurance broker platform had cycled through four different contractor teams in two years building out its claims-processing portal, each one inheriting undocumented business logic and rebuilding parts of it slightly differently. The VP of Engineering estimated the company had effectively paid for the same claims-validation module three times.
 
 Manifera ran a three-week codification sprint to document the existing platform's actual business rules - including compliance-driven edge cases nobody had written down - before assigning a five-person dedicated pod exclusive ownership of the claims and policy-management modules. The pod included a named backend lead, two full-stack engineers, a dedicated QA engineer, and a part-time DevOps resource shared across the client's other services, with clear cross-training so no single person's absence could stall a release. Eight months later, the same five engineers who started the engagement were still on it, and the client had shipped two major features - a broker self-service portal and an automated underwriting rules engine - without a single re-onboarding cycle or a repeat of the module-rebuild problem that had defined the previous two years.
-
-> *"We had paid for the same fix four times because nobody stayed long enough to remember why we'd made a decision. With Manifera, the team that started the project is the team that's still on it. That alone changed how fast we could move."*
-> - **VP of Engineering, Insurance Broker Platform, Portugal**
 
 ## Rotating Contractors vs. Manifera Dedicated Pod
 

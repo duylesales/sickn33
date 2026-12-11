@@ -47,16 +47,15 @@ A VP of Engineering who actively manages this tension - through smaller pull req
 
 This is Dutch Management × Vietnamese Mastery: European discipline in designing code review for genuine value, paired with execution capacity that practices the habits - small changes, automated surface checks - that make both speed and depth achievable together. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how a genuinely effective code review process delivers real quality, not just a healthy-looking turnaround metric.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Wexford SaaS Company's Hollowed-Out Review Culture
 
-Digiteach Loch Garman Teo, a Wexford-based SaaS company, had optimized code review heavily around turnaround time after developer complaints about slow reviews, and watched review turnaround improve while a specific category of architectural and logic bugs that code review was supposed to catch increased noticeably over the following year, discovered only once the reviews had become fast enough that reviewers were clearly no longer engaging deeply.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Wexford-based SaaS company had optimized code review heavily around turnaround time after developer complaints about slow reviews, and watched review turnaround improve while a specific category of architectural and logic bugs that code review was supposed to catch increased noticeably over the following year, discovered only once the reviews had become fast enough that reviewers were clearly no longer engaging deeply.
 
 Manifera helped restructure the process around smaller mandatory pull request sizes, automated surface-level checking, and risk-weighted review depth for higher-risk changes, while setting a reasonable same-business-day response expectation rather than an unrealistic near-instant one. Both review turnaround and the rate of bugs caught during review improved simultaneously over the following two quarters.
-
-> *"We fixed the complaint about slow reviews by making them fast, and it turned out fast reviews were barely reviews at all. Once we made changes smaller and let reviewers actually take reasonable time on the changes that mattered, we got faster and better at the same time, which we hadn't thought was possible."*
-> - **VP of Engineering, Digiteach Loch Garman Teo, Ireland**
 
 ## Speed-Optimized Review vs. Manifera's Depth-and-Speed-Balanced Review
 

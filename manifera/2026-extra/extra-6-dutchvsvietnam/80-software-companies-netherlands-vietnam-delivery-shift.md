@@ -45,16 +45,15 @@ What determines whether a specific vendor's shift toward this model is trustwort
 
 This is Dutch Management × Vietnamese Mastery, structured honestly from the start rather than discovered by a CFO reading a sprint roster. Details on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Lombardia FinTech S.p.A., Milan
+### An Illustrative Milan Engagement
 
-Lombardia FinTech, a Milan-based digital lending platform, had worked with a Netherlands mobile app development company for three years under a purely Dutch-delivery contract. Over the following eighteen months, the CFO noticed the sprint reports increasingly listed Vietnam-based engineers, without any renegotiation of the original Netherlands-delivery pricing or any proactive explanation of what had changed in governance. The relationship soured, not over delivery quality, which had stayed acceptable, but over the lack of disclosure and an invoice that no longer matched the actual delivery structure.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Milan-based digital lending platform had worked with a Netherlands mobile app development company for three years under a purely Dutch-delivery contract. Over the following eighteen months, the CFO noticed the sprint reports increasingly listed Vietnam-based engineers, without any renegotiation of the original Netherlands-delivery pricing or any proactive explanation of what had changed in governance. The relationship soured, not over delivery quality, which had stayed acceptable, but over the lack of disclosure and an invoice that no longer matched the actual delivery structure.
 
 Manifera was brought in for the next contract cycle with the shift made explicit from the proposal stage: a transparent breakdown of Amsterdam governance function and Vietnam execution cost, contract terms renegotiated to reflect the actual delivery structure, and a documented governance cadence the CFO could audit directly. The CFO's finance team reported the transparency itself, independent of the cost savings, was what rebuilt confidence in the vendor relationship model generally.
-
-> *"We weren't upset that delivery had shifted to Vietnam. We were upset we found out from a sprint report instead of a conversation, while still paying like nothing had changed."*
-> - **CFO, Lombardia FinTech S.p.A., Milan**
 
 ## Undisclosed Delivery Shift vs. Manifera Transparent Hybrid Model
 

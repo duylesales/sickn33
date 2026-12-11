@@ -45,16 +45,15 @@ Quality risk is the fourth, and it's structurally about whether QA is independen
 
 This is Dutch Management × Vietnamese Mastery in practice - European process discipline applied directly to the four risk categories that actually determine delivery reliability. See how Manifera structures delivery process on the [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Manufacturing SaaS's Sliding Sprint Problem
 
-Fabrique Numérique SAS, a Lyon-based manufacturing SaaS provider, had outsourced development of a production-scheduling module to a Vietnam-based vendor with no formal calibration period and no independent QA function - developers tested their own code before merging. Four consecutive sprints each slipped by roughly 15%, individually explainable, cumulatively pushing the release two months past its committed date, with a defect-escape rate the VP of Engineering estimated at nearly 25% once the module reached staging.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based manufacturing SaaS provider had outsourced development of a production-scheduling module to a Vietnam-based vendor with no formal calibration period and no independent QA function - developers tested their own code before merging. Four consecutive sprints each slipped by roughly 15%, individually explainable, cumulatively pushing the release two months past its committed date, with a defect-escape rate the VP of Engineering estimated at nearly 25% once the module reached staging.
 
 Manifera restructured delivery around a three-sprint calibration period with tracked estimate-versus-actual data, a CI pipeline blocking merges on test failures, and a QA function structurally separated from the development pod. Within the calibration window, sprint estimates converged to within 8% of actuals, and the defect-escape rate on the next two releases dropped to under 5%, with the production-scheduling module shipping on its revised date without further slippage.
-
-> *"We thought the problem was the timezone. It was that nobody was measuring whether our estimates and their estimates meant the same thing, and nobody was testing the code except the person who wrote it."*
-> - **VP of Engineering, Fabrique Numérique SAS, Lyon**
 
 ## Unstructured Vietnam Delivery vs. Manifera Risk-Controlled Delivery
 

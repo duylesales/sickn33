@@ -43,16 +43,15 @@ The fourth mandate is a defined internal SLA well inside the legal thirty-day wi
 
 This is Dutch Management × Vietnamese Mastery: European regulatory judgment applied to a compliance requirement most companies handle reactively, paired with execution capacity that builds the infrastructure to fulfill it systematically and confidently. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper DSAR infrastructure turns a two-week engineering scramble into a routine, confident response.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Amsterdam Retail Platform's Near-Miss Deadline
 
-Retail Digitaal Nederland B.V., an Amsterdam-based retail platform, nearly missed the thirty-day GDPR response deadline on a deletion request after discovering the manual investigation across their systems was taking longer than anticipated, ultimately finding customer data in a legacy analytics tool that hadn't been actively used in over a year but had never been decommissioned or included in any prior data audit.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+An Amsterdam-based retail platform nearly missed the thirty-day GDPR response deadline on a deletion request after discovering the manual investigation across their systems was taking longer than anticipated, ultimately finding customer data in a legacy analytics tool that hadn't been actively used in over a year but had never been decommissioned or included in any prior data audit.
 
 Manifera built a comprehensive data inventory across all fourteen systems found to store personal data, decommissioned the unused legacy analytics tool entirely after confirming no active business need, and implemented semi-automated DSAR tooling querying the remaining mapped systems directly. The company's next deletion request was fulfilled and confirmed within six business days, with the CFO's team producing a complete audit trail of exactly which systems were checked and what was found.
-
-> *"We came uncomfortably close to missing a legal deadline because nobody actually knew, with confidence, everywhere a customer's data could be. Six days instead of nearly thirty, with an actual audit trail, is what having the map instead of guessing looks like."*
-> - **CFO, Retail Digitaal Nederland B.V., Netherlands**
 
 ## Manual DSAR Investigation vs. Manifera's Systematic Fulfillment Infrastructure
 

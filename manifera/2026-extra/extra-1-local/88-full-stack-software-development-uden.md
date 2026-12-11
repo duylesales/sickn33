@@ -43,16 +43,15 @@ The third is a migration and cutover strategy that doesn't require a risky big-b
 
 This is Dutch Management × Vietnamese Mastery - full-stack development that respects the legacy system it has to live alongside. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A South African Logistics Firm's ERP Integration Failure
 
-Karoo Logistieke Oplossings (Pty) Ltd, a logistics-technology company based in Johannesburg, South Africa, had commissioned a new operations platform built by a team with strong greenfield development skills but no legacy-system discovery process, resulting in an elegant new system that failed to sync correctly with the company's fifteen-year-old ERP roughly twice a week, forcing manual reconciliation each time.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A logistics-technology company based in Johannesburg, South Africa had commissioned a new operations platform built by a team with strong greenfield development skills but no legacy-system discovery process, resulting in an elegant new system that failed to sync correctly with the company's fifteen-year-old ERP roughly twice a week, forcing manual reconciliation each time.
 
 Manifera ran a four-week legacy-discovery phase, documenting the ERP's actual undocumented behavior, then rebuilt the integration layer with retry logic and validation specifically designed around the ERP's real failure patterns. Sync failures dropped to zero over the following six months, with the incremental parallel-run migration strategy avoiding any operational disruption during cutover.
-
-> *"The new system was genuinely well built. It just wasn't built for the fifteen-year-old system it actually had to talk to every single day, and that gap cost us twice a week until someone actually studied the old system properly."*
-> - **VP of Engineering, Karoo Logistieke Oplossings (Pty) Ltd, South Africa**
 
 ## Greenfield-Only Approach vs. Manifera's Legacy-Aware Integration
 

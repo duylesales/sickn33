@@ -45,16 +45,15 @@ The fourth gap, and the one that most directly explains missed sprint commitment
 
 This is Dutch Management × Vietnamese Mastery: European process discipline that closes the gap between what's documented and what's real, paired with execution capacity that operates the process as written, not as convenient. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how a genuinely functioning process makes roadmap commitments something you can actually plan around.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Insurtech's Process Theater
 
-Forsikringsteknik Danmark A/S, a Copenhagen-based insurtech, had a documented agile process that looked exemplary on paper, but sprint commitments were missed roughly 60% of the time, and the VP of Engineering had no clear explanation why, since the team was clearly working hard and the process documentation looked correct.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Copenhagen-based insurtech had a documented agile process that looked exemplary on paper, but sprint commitments were missed roughly 60% of the time, and the VP of Engineering had no clear explanation why, since the team was clearly working hard and the process documentation looked correct.
 
 Manifera's audit found the definition of done had quietly eroded - "tested" had come to mean "the developer clicked through it once," not automated coverage - and retro action items from the prior six months had a near-zero implementation rate. Manifera reset the definition of done to a genuinely enforced standard and instituted retro follow-through tracking. Sprint commitment accuracy improved from roughly 40% to over 85% within three sprints.
-
-> *"Our process looked perfect in the wiki. It just wasn't the process we were actually running, and nobody had checked the difference until someone finally looked at the actual pull requests instead of the policy document."*
-> - **VP of Engineering, Forsikringsteknik Danmark A/S, Denmark**
 
 ## Process Theater vs. Manifera's Verified Process Discipline
 

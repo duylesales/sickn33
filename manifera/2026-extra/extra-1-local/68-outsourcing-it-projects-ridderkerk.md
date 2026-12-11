@@ -43,16 +43,15 @@ The third is independent verification of milestone completion - someone other th
 
 This is Dutch Management × Vietnamese Mastery - a milestone structure that makes a fixed-price quote actually mean something. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Portuguese Distribution Firm's Renegotiation Trap
 
-Distribuição Ibérica Lda, a distribution company based near Porto, Portugal, had signed a fixed-price contract for a warehouse-management integration with no milestone structure underneath it. When an unavoidable scope change surfaced mid-project, the vendor renegotiated the entire remaining price, and the CFO had no independent basis to evaluate whether the new number was fair.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A distribution company based near Porto, Portugal had signed a fixed-price contract for a warehouse-management integration with no milestone structure underneath it. When an unavoidable scope change surfaced mid-project, the vendor renegotiated the entire remaining price, and the CFO had no independent basis to evaluate whether the new number was fair.
 
 Manifera restructured the remaining scope around milestone-gated payment with pre-agreed change-order pricing and independent verification of each deliverable before release of payment. The CFO reported full visibility into cost exposure for the remainder of the project, with no further unplanned renegotiation.
-
-> *"The fixed price wasn't fixed the moment reality touched the plan. What actually fixed our exposure was the milestone structure we should have insisted on from day one."*
-> - **CFO, Distribuição Ibérica Lda, Portugal**
 
 ## Fixed-Price-Only Contract vs. Manifera's Milestone Framework
 

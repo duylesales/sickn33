@@ -59,16 +59,15 @@ This is a specific, practical reason structured documentation infrastructure des
 
 This is Dutch Management × Vietnamese Mastery applied to trades and field service app development itself: governance that scopes the app around genuine field usability and documentation requirements rather than typical office-app assumptions, paired with execution capable of building robust, field-ready infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for trades and field service technology founders.
 
-## Case Study: A Chemnitz Founder's Field-Ready Rebuild
+## Illustrative Scenario: A Chemnitz Founder's Field-Ready Rebuild
 
-A non-technical founder at Chemnitz-based startup Handwerk Digital had built an initial trades coordination app MVP with a freelance developer, built with a typical connected-app architecture, unstructured photo attachments, and a simple static scheduling calendar without conflict detection. Early pilot users reported frequent data loss in areas with poor signal, difficulty locating specific job photos when warranty disputes arose months later, and repeated double-booking incidents damaging client relationships.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A non-technical founder at a Chemnitz-based startup had built an initial trades coordination app MVP with a freelance developer, built with a typical connected-app architecture, unstructured photo attachments, and a simple static scheduling calendar without conflict detection. Early pilot users reported frequent data loss in areas with poor signal, difficulty locating specific job photos when warranty disputes arose months later, and repeated double-booking incidents damaging client relationships.
 
 Manifera's Amsterdam team, engaged for the rebuild, redesigned the app's core data architecture around genuine offline-first principles, restructured photo capture to link each image explicitly to specific jobs and work items with timestamp metadata, and built scheduling conflict detection with clear rescheduling and client notification workflows.
 
-> *"Every demo in our office looked flawless, connectivity and scheduling both. It wasn't until real technicians in real basements with real overlapping emergency calls started using it that we found out how much of what actually mattered we'd never really tested."*
-> - **Founder, Handwerk Digital**
-
-Handwerk Digital's rebuilt app eliminated the reported data loss issues, and technicians now reliably locate specific job documentation for warranty and dispute purposes, directly reducing disputed claims and improving client trust following the platform's rebuild.
+The company's rebuilt app eliminated the reported data loss issues, and technicians now reliably locate specific job documentation for warranty and dispute purposes, directly reducing disputed claims and improving client trust following the platform's rebuild.
 
 ## Connected-App Assumptions vs. Field-Ready Trades App Architecture
 

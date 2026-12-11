@@ -45,16 +45,15 @@ The fourth commitment, and the one that most determines whether an organization 
 
 This is Dutch Management × Vietnamese Mastery: European operational judgment applied to what DevOps actually requires, paired with execution capacity that builds the practice, not just the tooling. Learn more about [Manifera's offshore software development](https://www.manifera.com/services/offshore-software-development/) and how genuine DevOps practice turns deployment from a dreaded event into a routine one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Helsinki Fintech's Nervous Deployment Cycle
 
-Maksujärjestelmä Suomi Oy, a Helsinki-based fintech, had a full DevOps toolchain - CI/CD, containers, a monitoring stack - but still deployed only once every three weeks, and only with a specific senior engineer present, because the team had learned through experience that the pipeline's "passing" status didn't reliably predict a safe deployment.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Helsinki-based fintech had a full DevOps toolchain - CI/CD, containers, a monitoring stack - but still deployed only once every three weeks, and only with a specific senior engineer present, because the team had learned through experience that the pipeline's "passing" status didn't reliably predict a safe deployment.
 
 Manifera audited the pipeline, found the automated test suite covered under 30% of critical payment logic, rebuilt coverage to a level the team could genuinely trust, and documented the deployment process so any engineer could execute it confidently. Deployment frequency increased to several times per week within two months, and the specific-engineer dependency was eliminated entirely.
-
-> *"We had every DevOps tool on the market and still deployed like it was 2015 - nervously, rarely, with one person who had to be in the room. The tools were never the problem. Trusting what they told us was."*
-> - **VP of Engineering, Maksujärjestelmä Suomi Oy, Finland**
 
 ## DevOps Tooling Alone vs. Manifera's Genuine DevOps Practice
 

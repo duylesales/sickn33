@@ -49,16 +49,15 @@ A CFO who walks in with pre-built, specific answers to these five questions - no
 
 This is Dutch Management × Vietnamese Mastery in practice - a governance structure built specifically to answer the questions a European board asks, not just the ones an engineering team anticipates. CFOs preparing board materials can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Healthtech's Second Board Attempt
 
-Havnestad Health Systems, a Copenhagen-based healthtech company, had a strong cost case for an offshore app development engagement rejected at its first board presentation - not on price, but because the CFO couldn't answer specific questions about patient-data handling jurisdiction and IP continuity if the vendor relationship ended.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Copenhagen-based healthtech company had a strong cost case for an offshore app development engagement rejected at its first board presentation - not on price, but because the CFO couldn't answer specific questions about patient-data handling jurisdiction and IP continuity if the vendor relationship ended.
 
 Manifera worked with the CFO to rebuild the proposal around the governance structure directly: a named Amsterdam-based compliance sign-off process for the health-data architecture, documented IP assignment terms, and a defined four-week pilot phase to de-risk the full engagement before committing the entire budget. The revised proposal cleared the board on its second presentation, in a single session, with no follow-up questions left unanswered.
-
-> *"The board didn't need convincing on cost. They needed to see someone had already thought through what happens if it goes wrong."*
-> - **CFO, Havnestad Health Systems, Copenhagen**
 
 ## Unprepared Board Pitch vs. Manifera-Backed Board Pitch
 

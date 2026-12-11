@@ -62,16 +62,15 @@ A company weighing whether to budget for this kind of pre-launch simulated load 
 
 This is Dutch Management × Vietnamese Mastery applied to salon and spa platform cost estimation itself: governance that scopes the full, realistic cost picture including scale and financial-handling requirements before a project begins, paired with execution capable of building genuinely production-ready booking infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for salon and spa booking platforms.
 
-## Case Study: A Bergen Company's Corrected Platform Budget
+## Illustrative Scenario: A Bergen Company's Corrected Platform Budget
 
-Salong Bestilling Bergen, a Bergen-based salon and spa software company, had received an initial platform quote from a previous vendor validated against internal team testing with a single test location and three stylists, without a corresponding cost model for the company's actual projected multi-location expansion across several Norwegian cities.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Bergen-based salon and spa software company had received an initial platform quote from a previous vendor validated against internal team testing with a single test location and three stylists, without a corresponding cost model for the company's actual projected multi-location expansion across several Norwegian cities.
 
 Manifera's Amsterdam team conducted a structured cost re-scoping explicitly modeling concurrent-booking behavior, gratuity attribution requirements, and multi-location sync against the company's realistic expansion projections, revealing that scheduling engineering and multi-location infrastructure alone represented a substantially larger investment than the original small-scale-validated quote had suggested.
 
-> *"Our internal testing with three stylists at one location looked completely fine. It wasn't until we modeled what actually happens across the number of salons and stylists we actually wanted to serve that the real engineering picture looked meaningfully different, but it was the number we needed before committing to our expansion timeline."*
-> - **CTO, Salong Bestilling Bergen**
-
-Salong Bestilling Bergen proceeded with a realistically scoped platform build meeting its actual scale and multi-location requirements, avoiding a launch-day scheduling and payment reliability crisis its original small-scale-validated estimate would have risked.
+The company proceeded with a realistically scoped platform build meeting its actual scale and multi-location requirements, avoiding a launch-day scheduling and payment reliability crisis its original small-scale-validated estimate would have risked.
 
 ## Small-Scale Validated Estimate vs. Realistic Scoped Estimate
 

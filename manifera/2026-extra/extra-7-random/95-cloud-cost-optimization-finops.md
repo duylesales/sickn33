@@ -47,16 +47,15 @@ A CFO doesn't need to become a cloud engineer to drive this - the role is establ
 
 This is Dutch Management × Vietnamese Mastery: financial governance that makes cloud spend accountable, paired with execution capacity that captures the savings quickly. Learn more about [Manifera's DevOps and cloud services via custom software development](https://www.manifera.com/services/custom-software-development/) and how a real FinOps practice closes the gap between usage growth and invoice growth.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Cork SaaS Company's Runaway Cloud Bill
 
-Cloud Dara Teoranta, a Cork-based SaaS company serving the hospitality industry, had seen its cloud infrastructure spend grow 55% year over year against 20% revenue growth, with no team owning the discrepancy and finance unable to attribute spend to specific products.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Cork-based SaaS company serving the hospitality industry had seen its cloud infrastructure spend grow 55% year over year against 20% revenue growth, with no team owning the discrepancy and finance unable to attribute spend to specific products.
 
 Manifera implemented a tagging strategy attributing every resource to a team and product, ran a rightsizing pass across compute and storage, moved predictable baseline workloads to reserved capacity, and automated shutdown scheduling for non-production environments. Cloud spend dropped 34% within the first quarter, with the CFO now receiving a monthly report attributing spend and savings by team.
-
-> *"We were treating the cloud bill like a utility bill - pay it and move on. Once every dollar had a name attached to it, the waste wasn't even hard to find. It had just never been anyone's job to look."*
-> - **CFO, Cloud Dara Teoranta, Ireland**
 
 ## Opaque Cloud Spend vs. Manifera's Governed FinOps Practice
 

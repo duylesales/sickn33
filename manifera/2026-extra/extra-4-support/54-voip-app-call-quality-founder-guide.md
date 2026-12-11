@@ -57,16 +57,15 @@ This makes both decisions a specific example of a broader pattern worth a founde
 
 This is Dutch Management × Vietnamese Mastery applied to VoIP app development itself: governance that scopes the app around genuine real-world network conditions rather than favorable demo conditions, paired with execution capable of building adaptive, diagnosable call infrastructure. Explore Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) approach for VoIP and communications app founders.
 
-## Case Study: A Uppsala Founder's Call Quality Rebuild
+## Illustrative Scenario: A Uppsala Founder's Call Quality Rebuild
 
-A non-technical founder at Uppsala-based startup Ringlinje had built an initial VoIP calling app MVP with a freelance developer, tested and validated primarily on office WiFi, and storing phone numbers as free-text entries without normalization. As real users began reporting inconsistent call quality complaints the founder had no way to diagnose, and a growing number of failed calls traced back to inconsistently formatted phone numbers in the app's contact data, the founder recognized both gaps needed addressing before further growth.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A non-technical founder at a Uppsala-based startup had built an initial VoIP calling app MVP with a freelance developer, tested and validated primarily on office WiFi, and storing phone numbers as free-text entries without normalization. As real users began reporting inconsistent call quality complaints the founder had no way to diagnose, and a growing number of failed calls traced back to inconsistently formatted phone numbers in the app's contact data, the founder recognized both gaps needed addressing before further growth.
 
 Manifera's Amsterdam team, engaged for the rebuild, implemented real-time network condition monitoring with adaptive call handling for degraded connections, added structured call quality logging surfaced through a simple diagnostic dashboard, and normalized all phone number storage and entry to E.164 format going forward, with a data cleanup pass correcting the existing inconsistent historical number data.
 
-> *"We thought call quality complaints just meant 'bad luck with someone's WiFi' and had no way to actually check. Once we had real diagnostic data, we found out a meaningful share of our 'quality complaints' were actually just failed calls from badly formatted phone numbers, a completely different and much more fixable problem than we'd assumed."*
-> - **Founder, Ringlinje**
-
-Ringlinje's failed call rate dropped substantially following the phone number normalization fix, and the founder now uses the diagnostic dashboard to genuinely distinguish real network-related quality issues from other addressable technical problems.
+The company's failed call rate dropped substantially following the phone number normalization fix, and the founder now uses the diagnostic dashboard to genuinely distinguish real network-related quality issues from other addressable technical problems.
 
 ## Favorable-Condition-Tested App vs. Real-World-Ready VoIP Architecture
 

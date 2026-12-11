@@ -43,16 +43,15 @@ The fourth mandate is a migration plan that consolidates existing diverged forks
 
 This is Dutch Management × Vietnamese Mastery: European architectural judgment that treats multi-brand expansion as a foundational design decision, not a copy-paste shortcut, paired with execution capacity that consolidates existing drift and builds for genuinely scalable brand growth. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proper multi-tenant architecture makes brand three cheaper than brand two, not more expensive.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Munich Consumer Platform's Diverging Twin Codebases
 
-Zweitmarke Digital GmbH, a Munich-based consumer platform, had forked its codebase to launch a second brand eighteen months earlier, and by the time a third brand was under serious consideration, the two existing codebases had diverged enough that a recent security patch had only been applied to one of them, an oversight discovered during an unrelated security review rather than through any deliberate process.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Munich-based consumer platform had forked its codebase to launch a second brand eighteen months earlier, and by the time a third brand was under serious consideration, the two existing codebases had diverged enough that a recent security patch had only been applied to one of them, an oversight discovered during an unrelated security review rather than through any deliberate process.
 
 Manifera migrated both brands onto a unified, configuration-driven multi-tenant architecture over four months, consolidating the drifted features and fixes back into a single shared codebase with brand-specific configuration layers for theming, copy, and select business rules. The subsequently launched third brand went live in five weeks, using the same core platform with only brand configuration and content work required, compared to the original six-week fork-and-diverge approach that had cost the company eighteen months of compounding maintenance debt.
-
-> *"The second brand taught us that copying the codebase is fast once and expensive forever after. The third brand, on the platform actually built for this, took five weeks and didn't create a single new thing anyone would have to maintain twice."*
-> - **CEO, Zweitmarke Digital GmbH, Germany**
 
 ## Forked-Codebase Multi-Brand vs. Manifera's Configuration-Driven Platform
 

@@ -45,16 +45,15 @@ A CTO evaluating cloud data warehouse platforms tends to spend most of the decis
 
 This is Dutch Management × Vietnamese Mastery: European rigor in getting the architecture decisions right before dozens of reports depend on them, paired with execution capacity that keeps the warehouse performant and cost-governed as usage scales. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how deliberate data warehouse architecture avoids the disruptive re-architecture projects that follow getting these decisions wrong.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Kraków Retailer's Warehouse That Outgrew Its Own Schema
 
-Magazyn Danych Kraków Sp. z o.o., a Kraków-based retail analytics company, had built its cloud data warehouse around a flat, wide-table structure that worked well for its first dozen reports, but eighteen months and sixty reports later, query costs had tripled and a growing share of engineering time went toward patching duplicated logic across near-identical wide tables serving slightly different report needs.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Kraków-based retail analytics company had built its cloud data warehouse around a flat, wide-table structure that worked well for its first dozen reports, but eighteen months and sixty reports later, query costs had tripled and a growing share of engineering time went toward patching duplicated logic across near-identical wide tables serving slightly different report needs.
 
 Manifera led a re-architecture to a proper dimensional model with partitioning aligned to the company's actual predominant query patterns, plus row-level security that had never existed under the original design. Query costs dropped substantially post-migration, and new reports could now be built by composing existing dimension and fact tables rather than duplicating wide-table logic each time.
-
-> *"The flat tables were fast to build early on, and by month eighteen they were the reason every new report took twice as long to build and cost more to run. We ended up doing the proper data model we should have started with, just eighteen months and sixty reports later than it would have cost us to do it right away."*
-> - **CTO, Magazyn Danych Kraków Sp. z o.o., Poland**
 
 ## Default-Structure Warehouses vs. Manifera's Deliberate Warehouse Architecture
 

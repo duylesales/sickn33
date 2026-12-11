@@ -45,16 +45,15 @@ A VP of Engineering who evaluates and directs software testing services against 
 
 This is Dutch Management × Vietnamese Mastery: European rigor in defining what genuine testing quality actually means, paired with execution capacity that builds testing depth proportional to real application risk. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how risk-weighted testing delivers genuine protection a raw coverage-percentage target misses.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Wrocław Payments Company's Coverage-Metric Blind Spot
 
-Systemy Płatnicze Wrocław Sp. z o.o., a Wrocław-based payments-technology company, had maintained a code coverage target of 85% for years, hitting that target consistently, only to discover a critical payment-reconciliation bug that had shipped despite the high coverage number, because the reconciliation logic's actual edge cases had never been thoroughly tested, while simple, low-risk utility functions elsewhere in the codebase had been tested extensively enough to keep the aggregate percentage comfortably above target.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Wrocław-based payments-technology company had maintained a code coverage target of 85% for years, hitting that target consistently, only to discover a critical payment-reconciliation bug that had shipped despite the high coverage number, because the reconciliation logic's actual edge cases had never been thoroughly tested, while simple, low-risk utility functions elsewhere in the codebase had been tested extensively enough to keep the aggregate percentage comfortably above target.
 
 Manifera helped the company implement explicit risk categorization across its codebase and rebuilt testing depth specifically around high-risk functionality like payment reconciliation, deliberately de-emphasizing exhaustive coverage of low-risk utility code. The company's aggregate coverage percentage actually dropped slightly, while critical-path defects caught before production, tracked through the company's existing defect log, increased noticeably over the following two quarters.
-
-> *"Our coverage number looked great for years right up until it didn't stop the bug that actually mattered. Once we stopped chasing the percentage and started making sure the riskiest code got the deepest testing, our actual number went down and our actual protection went up."*
-> - **VP of Engineering, Systemy Płatnicze Wrocław Sp. z o.o., Poland**
 
 ## Coverage-Percentage-Driven Testing vs. Manifera's Risk-Weighted Testing
 

@@ -45,16 +45,15 @@ A CTO who treats scaling a development team as requiring active, periodic struct
 
 This is Dutch Management × Vietnamese Mastery: European rigor in proactively restructuring for scale, paired with execution capacity organized to keep coordination overhead from outpacing growing output. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/dedicated-teams/) and how deliberate structural redesign preserves output-per-engineer as a team scales.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bucharest Marketplace's Coordination Overrun
 
-Piața Digitală București S.R.L., a Bucharest-based marketplace company, had scaled its engineering team from eight to twenty-two engineers over eighteen months by simply continuing to hire into the original flat structure, and watched output per engineer decline noticeably as an increasing share of time went into cross-cutting meetings and coordination that the original structure had never anticipated needing.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bucharest-based marketplace company had scaled its engineering team from eight to twenty-two engineers over eighteen months by simply continuing to hire into the original flat structure, and watched output per engineer decline noticeably as an increasing share of time went into cross-cutting meetings and coordination that the original structure had never anticipated needing.
 
 Manifera helped decompose the team into four clearly-bounded sub-teams with explicit ownership domains, along with dedicated connective ownership for the two initiatives that genuinely needed to span sub-team boundaries. Output per engineer, tracked through the company's existing delivery metrics, recovered to within 90% of its original smaller-team level within the following quarter.
-
-> *"We kept hiring good people and kept getting less out of each new hire than the last. It wasn't the people - it was that we never restructured while we grew, so everyone was still trying to coordinate with everyone. Breaking into real sub-teams fixed most of it almost immediately."*
-> - **CTO, Piața Digitală București S.R.L., Romania**
 
 ## Hire-Only Scaling vs. Manifera's Structural Restructuring Approach
 

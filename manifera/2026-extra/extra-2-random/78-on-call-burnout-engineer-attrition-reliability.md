@@ -43,16 +43,15 @@ The fourth mandate is a genuine post-incident action-item completion rate tracke
 
 This is Dutch Management × Vietnamese Mastery: European people-risk judgment that treats on-call sustainability as a retention issue, not just an operational one, paired with execution capacity dedicated to actually closing the recurring root causes rather than letting them page the same engineers indefinitely. Learn more about [Manifera's dedicated development teams](https://www.manifera.com/services/offshore-software-development/) and how a dedicated reliability pod protects your best engineers from a burnout pattern that's easy to miss until someone's already gone.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Copenhagen Logistics Platform's Quiet Attrition Pattern
 
-Fragtlogik ApS, a Copenhagen-based logistics-technology platform, lost two senior backend engineers within four months, both citing "new opportunities" in exit interviews. A retrospective analysis of on-call data, conducted after the second departure, revealed both engineers had personally resolved over 60% of a specific recurring database-timeout alert over the prior two quarters, an issue that had appeared in three separate incident retrospectives with the same recommended fix, never implemented.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Copenhagen-based logistics-technology platform lost two senior backend engineers within four months, both citing "new opportunities" in exit interviews. A retrospective analysis of on-call data, conducted after the second departure, revealed both engineers had personally resolved over 60% of a specific recurring database-timeout alert over the prior two quarters, an issue that had appeared in three separate incident retrospectives with the same recommended fix, never implemented.
 
 Manifera's pod prioritized and closed the root cause - a missing index and an unbounded query pattern - within the first two weeks of engagement, then implemented root-cause tracking and a hard escalation threshold for any issue paging on-call more than three times monthly. On-call page volume dropped 71% over the following quarter, and the VP of Engineering reported the team's next engagement survey showed the sharpest quarter-over-quarter improvement in burnout-related questions since the survey had been introduced.
-
-> *"We lost two of our best people to a bug we'd known about for over a year, because it never quite hurt enough in any single sprint planning meeting to get prioritized. It hurt them, every single week, at 2 AM."*
-> - **VP of Engineering, Fragtlogik ApS, Denmark**
 
 ## Untracked Recurring Pages vs. Manifera's Root-Cause Priority Model
 

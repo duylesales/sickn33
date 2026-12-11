@@ -58,16 +58,15 @@ A specific reason this architectural choice matters so much upfront is that it's
 
 This is Dutch Management × Vietnamese Mastery applied to logistics system architecture itself: governance that makes the underlying data model decision explicit and deliberate, paired with execution capable of building a genuinely reliable real-time state layer. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for logistics and supply chain platforms.
 
-## Case Study: A Antwerp Freight Company's Tracking Rebuild
+## Illustrative Scenario: A Antwerp Freight Company's Tracking Rebuild
 
-Scheldekaai Freight, an Antwerp-based freight forwarding company, had built an initial shipment tracking system around a pure event log, which performed adequately during a pilot with a few dozen shipments but began producing intermittent, hard-to-reproduce inconsistencies - a shipment shown as "delivered" on one screen and "in transit" on another - once real production volume across thousands of concurrent shipments made the underlying reconstruction logic's edge cases visible.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Antwerp-based freight forwarding company had built an initial shipment tracking system around a pure event log, which performed adequately during a pilot with a few dozen shipments but began producing intermittent, hard-to-reproduce inconsistencies - a shipment shown as "delivered" on one screen and "in transit" on another - once real production volume across thousands of concurrent shipments made the underlying reconstruction logic's edge cases visible.
 
 Manifera's Amsterdam team, engaged for the rebuild, introduced an explicit digital twin state layer sitting alongside the preserved event log, with atomic state updates and specific handling for the delayed-event problem that had been silently causing several of the original inconsistencies. Customer-facing tracking data became consistent across every screen and integration querying it, since all of them now read from the same maintained state object rather than independently reconstructing their own version of "current state."
 
-> *"We'd built a system that was technically logging everything correctly, and still showing customers different answers depending on which part of the app they checked. The event log wasn't wrong - we just never had one clear place that actually answered 'where is it right now.'"*
-> - **CTO, Scheldekaai Freight**
-
-Scheldekaai Freight now applies the same digital twin pattern to its warehouse equipment tracking and vehicle fleet management systems, treating explicit current-state modeling as a standard architectural decision for any system tracking physical assets in real time.
+The company now applies the same digital twin pattern to its warehouse equipment tracking and vehicle fleet management systems, treating explicit current-state modeling as a standard architectural decision for any system tracking physical assets in real time.
 
 ## Event Log vs. Digital Twin State Model
 

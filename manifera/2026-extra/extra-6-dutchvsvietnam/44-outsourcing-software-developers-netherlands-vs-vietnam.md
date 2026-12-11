@@ -45,16 +45,15 @@ Put together, the honest comparison isn't "Netherlands vs. Vietnam" as a binary 
 
 This is Dutch Management × Vietnamese Mastery in practice - the governance depth of a domestic Dutch vendor paired with the talent depth and cost efficiency of Vietnam's engineering market. See how the structure is priced on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Hamburg Industrial Software Firm's Side-by-Side Pilot
 
-Elbmatic GmbH, a Hamburg-based industrial automation software provider, ran parallel four-week pilots with a well-regarded Netherlands-based software company and a Manifera Vietnam pod before committing to a year-long platform rebuild. The Dutch vendor's proposal priced a five-person team at €72,000 for the pilot month, staffed with two senior and three mid-level engineers. Manifera's proposal priced an equivalent five-person, senior-weighted pod, with Amsterdam governance included, at €31,000 for the same period.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Hamburg-based industrial automation software provider ran parallel four-week pilots with a well-regarded Netherlands-based software company and a Manifera Vietnam pod before committing to a year-long platform rebuild. The Dutch vendor's proposal priced a five-person team at €72,000 for the pilot month, staffed with two senior and three mid-level engineers. Manifera's proposal priced an equivalent five-person, senior-weighted pod, with Amsterdam governance included, at €31,000 for the same period.
 
 Both pilots delivered comparable code quality on a scoped module, but the CTO's independent architecture review found the Manifera pod's senior-to-mid ratio held up better under the governance layer's review, while the Dutch vendor's proposal, at full scale, would have required either accepting a more junior-heavy team or a materially higher rate to maintain seniority. Elbmatic proceeded with the Vietnam pod for the full rebuild, retaining a small in-house Hamburg team for domain-specific hardware integration work.
-
-> *"The pilot let us stop guessing. Comparable quality, less than half the cost, and Amsterdam meant we weren't managing offshore engineers ourselves."*
-> - **CTO, Elbmatic GmbH, Hamburg**
 
 ## Netherlands-Based Software Company vs. Manifera Vietnam Pod
 

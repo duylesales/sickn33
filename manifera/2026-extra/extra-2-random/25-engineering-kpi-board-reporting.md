@@ -45,16 +45,15 @@ The fourth category is predictability: how accurate were last quarter's delivery
 
 This is Dutch Management × Vietnamese Mastery: governance that speaks the board's language, backed by a delivery team producing the underlying data with enough discipline to trust it. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) instrument delivery for governance-grade reporting.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brussels SaaS Platform's Board Confidence Turnaround
 
-Novantia Cloud, a Brussels-based vertical SaaS platform, had a director of software development whose quarterly board updates consisted entirely of sprint velocity charts. After two quarters of unexplained slowdown, the board proposed a 20% engineering budget cut on the assumption that spend had simply outpaced output, with no data to argue otherwise.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Brussels-based vertical SaaS platform had a director of software development whose quarterly board updates consisted entirely of sprint velocity charts. After two quarters of unexplained slowdown, the board proposed a 20% engineering budget cut on the assumption that spend had simply outpaced output, with no data to argue otherwise.
 
 Manifera rebuilt the reporting framework around the four board-legible categories, retagging six months of historical delivery data against roadmap initiatives to show that 70% of the "slowdown" was capacity absorbed by an unplanned security remediation the board had never been informed carried engineering cost. Armed with outcome-linked throughput and a risk trend line, the director presented a revised case at the next board meeting; the proposed cut was withdrawn, and a smaller, targeted reallocation was approved instead.
-
-> *"For the first time, the board and I were looking at the same numbers and drawing the same conclusion."*
-> - **Director of Software Development, Novantia Cloud**
 
 ## Legacy Agency vs. Manifera Pod
 

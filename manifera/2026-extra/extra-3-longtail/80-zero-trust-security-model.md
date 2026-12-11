@@ -56,16 +56,15 @@ The practical result, in a well-implemented zero trust system, is that a legitim
 
 This is Dutch Management × Vietnamese Mastery applied to enterprise security architecture itself: governance that connects security architecture directly to compliance requirements, paired with execution that implements genuinely granular, verified access control as standard practice. Explore Manifera's approach to secure [custom software development](https://www.manifera.com/services/custom-software-development/) for regulated industries.
 
-## Case Study: A Riga Insurer's Post-Incident Architecture Rebuild
+## Illustrative Scenario: A Riga Insurer's Post-Incident Architecture Rebuild
 
-Baltijas Apdrošināšana, a Riga-based insurer, experienced a limited data exposure incident when a compromised employee credential, operating within the company's traditional perimeter-based network, was able to access considerably more customer data than that employee's actual role required, simply because internal access hadn't been restricted beyond the network perimeter itself.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Riga-based insurer experienced a limited data exposure incident when a compromised employee credential, operating within the company's traditional perimeter-based network, was able to access considerably more customer data than that employee's actual role required, simply because internal access hadn't been restricted beyond the network perimeter itself.
 
 Manifera's Amsterdam team, engaged for the subsequent security architecture rebuild, implemented zero trust principles directly: granular, role-based access verified per request rather than inherited from network presence, network segmentation limiting what any single compromised credential could reach, and continuous monitoring flagging unusual access patterns even from properly authenticated sessions. A follow-up penetration test simulating a similar compromised-credential scenario found the new architecture contained the simulated breach to a small fraction of the data the original incident had exposed.
 
-> *"The old model assumed that if you were already inside, you'd earned the right to see everything. The new model asks the same question every single time, which turned out to be exactly the question we should have been asking all along."*
-> - **CISO, Baltijas Apdrošināšana**
-
-Baltijas Apdrošināšana now cites its zero trust architecture directly in GDPR compliance documentation and client security reviews, treating it as concrete, demonstrable evidence of data minimization and access control discipline rather than an abstract security posture claim that's hard for an outside auditor to actually verify.
+The company now cites its zero trust architecture directly in GDPR compliance documentation and client security reviews, treating it as concrete, demonstrable evidence of data minimization and access control discipline rather than an abstract security posture claim that's hard for an outside auditor to actually verify.
 
 ## Perimeter-Based Trust vs. Zero Trust
 

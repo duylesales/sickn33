@@ -45,16 +45,15 @@ Ede's position at the center of the Netherlands' Food Valley cluster, alongside 
 
 This is Amsterdam-headquartered oversight running on a Ho Chi Minh City engineering hub - the accountability of a Dutch point of contact with the depth of a dedicated Vietnamese engineering pool. VPs finalizing a shortlist can review Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page before making the final call.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm SaaS Scale-Up's Vendor Switch, Mid-Contract
 
-Nordvik Analytics, a Stockholm-based SaaS company, had selected an offshore vendor after a competitive shortlist process based largely on rate and portfolio. Within four months, the sales-cycle team they'd evaluated had been reshuffled twice, ramp-up velocity for each new engineer resembled a fresh onboarding rather than continuity, and a planned feature roadmap slipped an entire quarter behind investor-facing commitments.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Stockholm-based SaaS company had selected an offshore vendor after a competitive shortlist process based largely on rate and portfolio. Within four months, the sales-cycle team they'd evaluated had been reshuffled twice, ramp-up velocity for each new engineer resembled a fresh onboarding rather than continuity, and a planned feature roadmap slipped an entire quarter behind investor-facing commitments.
 
 Manifera was brought in mid-cycle specifically because the VP of Engineering had learned, the expensive way, to ask for a named and committed pod before signing anything. The Amsterdam team documented the exact engineers assigned, their tenure, and a concrete four-week ramp plan before the contract was finalized. The Vietnam pod hit full production velocity within three weeks, and eight months later remains the same team that started - a continuity Nordvik's previous vendor never delivered.
-
-> *"The second time around, I evaluated vendors completely differently. I asked to meet the actual people, not the sales team, and I asked what happens to this team after we sign. Manifera was the only one with a real answer."*
-> - **VP of Engineering, Nordvik Analytics**
 
 ## Vendor Shortlist: What "Best" Actually Means
 

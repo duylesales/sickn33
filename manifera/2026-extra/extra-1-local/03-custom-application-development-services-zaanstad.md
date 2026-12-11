@@ -24,7 +24,7 @@ It's the third quarter in a row the software vendor invoice has come in over bud
 
 **The Pain:** A CFO at a Zaanstad-based FMCG or logistics company - this region, anchored by the Zaanse food and consumer-goods industry around Zaandam, runs on operational efficiency - signed off on a custom application development services contract with a headline day rate that looked reasonable. Three months in, the actual burn rate is running 30-40% above the original estimate, and finance has no reliable way to forecast what the next invoice will look like.
 
-**The Agitation:** Budget unpredictability in software spend doesn't stay contained to IT. It shows up as a missed capex forecast to the board, a finance team scrambling to explain variance in the quarterly review, and - in the worst cases - a project killed mid-build because the CFO can no longer justify the spend trajectory. One Zaanstad manufacturing company we assessed had sunk €310,000 into a custom inventory application against an original €190,000 estimate, with no completed, production-ready deliverable to show for the overage.
+**The Agitation:** Budget unpredictability in software spend doesn't stay contained to IT. It shows up as a missed capex forecast to the board, a finance team scrambling to explain variance in the quarterly review, and - in the worst cases - a project killed mid-build because the CFO can no longer justify the spend trajectory. Picture a manufacturer that approved a custom inventory application at €190,000 and finds itself well past €300,000 with no production-ready deliverable to show for the overage: that is the pattern hourly-billed, loosely scoped builds tend to produce.
 
 ## The Architectural Mandate
 
@@ -45,16 +45,15 @@ The bottom line: budget predictability isn't a negotiating tactic you extract fr
 
 This is Dutch Management × Vietnamese Mastery in its most CFO-relevant form: European financial governance controlling the number, Southeast Asian engineering capacity controlling what that number buys. Explore our approach on the [custom software development page](https://www.manifera.com/services/custom-software-development/) or see engagement models on our [offshore development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Lyon Retail Chain That Couldn't Forecast Its Own IT Spend
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A mid-sized regional retail chain based in Lyon, France had commissioned a custom inventory and replenishment application from a local T&M vendor. After four months, the finance team had received five invoices, none matching the previous month's run rate, and the CFO had no reliable way to project the remaining project cost to the board - the vendor's own project manager admitted the estimate had been "a starting point," not a forecast.
 
 Manifera took over mid-build, converted the engagement to a fixed-capacity pod model (four engineers, defined two-week sprint cost), and delivered a sprint-by-sprint burndown report the CFO could hand directly to the board. The remaining scope, previously estimated at "four to six more months, cost uncertain," was completed in fourteen weeks at a total cost within 4% of the quoted figure.
-
-> *"For the first time in this project, I could tell my board exactly what we'd spend next quarter and what we'd have to show for it. That predictability was worth more to me than the day rate."*
-> - **CFO, Regional Retail Chain, France**
 
 ## T&M Vendor vs. Manifera Pod
 

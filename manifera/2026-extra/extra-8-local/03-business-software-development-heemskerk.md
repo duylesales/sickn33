@@ -52,16 +52,15 @@ Heemskerk sits in the IJmond region alongside Beverwijk and Velsen, an industria
 
 This reflects Scrum discipline from the Netherlands combined with Vietnam's deep technical talent pool - the arbitrage lever a Heemskerk CFO can pull without compromising scope or team quality. Full pricing structure is explained on our [custom software development services page](https://www.manifera.com/services/custom-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The French Healthtech Provider That Rebuilt Its Cost Model, Not Just Its Software
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A regional healthtech provider based near Lyon, France had received a quote from a local development agency for a patient-scheduling and records-sync platform: €92,000 for a fully-featured version one at a single blended day rate, with no team composition breakdown and no defined change-control process. Eight weeks in, the finance director discovered the invoiced "senior developers" were mostly engineers new to healthcare data workflows, the scope had grown to include three unrequested reporting modules, and the running total had already reached €131,000 with the project roughly two-thirds complete.
 
 Manifera restarted the engagement with an explicit phase-one scope limited to scheduling and core records sync, a disclosed senior-to-mid team ratio, and a fixed phase-one price of €58,000 on a mainstream .NET and React stack, with reporting and supplier-portal features scoped and separately priced as phase two. The finance director could finally present the board a number she could defend line by line.
-
-> *"We weren't comparing the same thing across vendors until Manifera broke down what was actually driving the cost. Once we saw the scope and team composition side by side, the original number made no sense anymore."*
-> - **Finance Director, Regional Healthtech Provider, France**
 
 ## Local Agency Quote vs. Manifera Pod Pricing
 

@@ -47,16 +47,15 @@ Run through these four variables rather than the rate alone, the comparison for 
 
 This is Dutch Management × Vietnamese Mastery in practice - the structure that makes the comparison favor Vietnam without asking the CTO to accept the accountability gap that usually makes offshore risky. Review it on Manifera's [offshore software development company](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Irish Data-Platform Company's Side-by-Side Pilot
 
-Liffey Data Systems, a Dublin-based data-analytics platform company, ran a genuine side-by-side comparison: a scoped four-week pilot module built in parallel by a local Irish-Dutch joint agency and by Manifera's Amsterdam-governed Vietnam pod, using the same specification. The local agency's pilot cost €22,000 and took five weeks against a four-week estimate. Manifera's pilot cost €9,500 and delivered on the four-week timeline, with an Amsterdam-based architecture review that caught a data-model issue the local agency's pilot had missed entirely.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Dublin-based data-analytics platform company ran a genuine side-by-side comparison: a scoped four-week pilot module built in parallel by a local Irish-Dutch joint agency and by Manifera's Amsterdam-governed Vietnam pod, using the same specification. The local agency's pilot cost €22,000 and took five weeks against a four-week estimate. Manifera's pilot cost €9,500 and delivered on the four-week timeline, with an Amsterdam-based architecture review that caught a data-model issue the local agency's pilot had missed entirely.
 
 The CTO extended the full engagement to Manifera based on the pilot results, not the rate alone - the governance review having demonstrably caught something the higher-priced local option hadn't. The full platform build proceeded on the Vietnam-executed track with continued Amsterdam sign-off at each major milestone.
-
-> *"We ran the pilot specifically because I didn't trust a rate comparison on its own. The Vietnam team wasn't just cheaper - the Amsterdam review actually caught a real problem the local agency's pilot missed."*
-> - **CTO, Liffey Data Systems**
 
 ## Local Dutch Agency vs. Amsterdam-Governed Vietnam Company
 

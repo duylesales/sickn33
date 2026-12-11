@@ -45,16 +45,15 @@ A CFO who requires this genuine process audit before approving AI automation inv
 
 This is Dutch Management × Vietnamese Mastery: European rigor in auditing a process before automating it, paired with execution capacity that builds automation around a genuinely sound foundation. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how a genuine process audit prevents AI automation from executing existing flaws faster and at scale.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Thessaloniki Distributor's Automated Flaw
 
-Ψηφιακή Διανομή Θεσσαλονίκη Α.Ε., a Thessaloniki-based distribution company, had automated its order-exception-handling process with AI without a prior audit, only to discover the automation had faithfully encoded an outdated exception rule from years earlier that no longer matched current supplier agreements, generating incorrect order adjustments at a volume and speed the previous manual process, where staff had informally been catching and correcting the outdated rule, had never actually produced.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Thessaloniki-based distribution company had automated its order-exception-handling process with AI without a prior audit, only to discover the automation had faithfully encoded an outdated exception rule from years earlier that no longer matched current supplier agreements, generating incorrect order adjustments at a volume and speed the previous manual process, where staff had informally been catching and correcting the outdated rule, had never actually produced.
 
 Manifera helped audit the process before rebuilding the automation, identifying and correcting the outdated rule along with two other accumulated inconsistencies, before automating the corrected version. The rebuilt automation eliminated the error pattern entirely while still delivering the intended efficiency gain.
-
-> *"We automated exactly what we had, assuming what we had was fine because it had always worked. It turned out 'worked' meant our staff were quietly fixing a mistake baked into the process for years. The automation didn't know to fix it, so it just did the mistake faster."*
-> - **CFO, Ψηφιακή Διανομή Θεσσαλονίκη Α.Ε., Greece**
 
 ## Automate-As-Is vs. Manifera's Audit-First Automation
 

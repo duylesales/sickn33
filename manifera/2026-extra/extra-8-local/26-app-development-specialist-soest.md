@@ -67,16 +67,15 @@ Soest sits inside a Utrecht-province corridor with unusually deep media, broadca
 
 This is a bridge between European business standards and APAC development velocity, applied specifically to the specialization problem: real domain-and-stack fit, governed by a team that stays accountable rather than a roster that rotates. See how the model works on our [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Polish Fintech's Third Attempt at a Compliant Mobile Onboarding Flow
+
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
 
 A fintech company based in Warsaw, Poland had gone through two prior agencies attempting to build a KYC-compliant mobile onboarding flow, both of which staffed the project with generalist mobile developers who had never handled biometric document verification or the specific state-machine logic regulated onboarding flows require. Both attempts shipped features that technically worked in a demo but failed under real-world lighting conditions and document types, requiring expensive post-launch rework each time.
 
 Manifera assigned a pod with prior fintech onboarding experience, including engineers who had implemented document-capture and liveness-detection flows in production before. The team identified the actual failure pattern - inadequate handling of edge-case document formats - within the first architecture review, before any code was rewritten unnecessarily. The rebuilt flow launched with a verification success rate the client's compliance team called the best they'd seen across three vendor attempts.
-
-> *"The first two agencies were confident and cheap, and both cost us more in rework than Manifera charged for the whole rebuild. Domain experience isn't a nice-to-have on a regulated product - it's the entire ballgame."*
-> - **Head of Product, Fintech Company, Poland**
 
 ## Generalist Agency vs. Manifera Specialist Pod
 
@@ -98,7 +97,7 @@ Stop testing "specialist" claims after the contract is signed. Tell us your prod
 
 ### (Scenario: Head of Product comparing two agencies that both claim specialization) How do I actually verify a vendor's "specialist" claim instead of taking their word for it?
 
-Ask for three or more comparable production apps in your exact stack and product category, with client references you can call directly, and ask specifically who on the proposed team worked on those apps - not just whose logo is on the case study.
+Ask for three or more comparable production apps in your exact stack and product category, with client references you can call directly, and ask specifically who on the proposed team worked on those apps - not just whose logo is on the scenario.
 
 ### (Scenario: Head of Product worried about mid-project team turnover) How does Manifera prevent the roster-rotation problem generalist agencies have?
 

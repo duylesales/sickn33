@@ -56,16 +56,15 @@ This invisibility problem is also why reference calls specifically focused on de
 
 This is Dutch Management × Vietnamese Mastery applied to cost comparison itself: governance that surfaces the real total-cost comparison a founder actually needs, paired with execution efficient enough to make a fair rate genuinely competitive on total project cost. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to transparent cost estimation.
 
-## Case Study: A Cluj-Napoca Founder's Total Cost Comparison
+## Illustrative Scenario: A Cluj-Napoca Founder's Total Cost Comparison
 
-A founder at Cluj-Napoca-based startup Feleacu Ventures had initially selected a vendor quoting $30 an hour over Manifera's $58 rate for a comparable mobile app build, expecting roughly half the total cost based on the headline number alone. Six months into what was estimated as a twelve-week project, the lower-rate vendor had logged nearly three times the originally estimated hours, driven by inexperience with the specific technical requirements and repeated rework on features that hadn't been built correctly the first time.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A founder at a Cluj-Napoca-based startup had initially selected a vendor quoting $30 an hour over Manifera's $58 rate for a comparable mobile app build, expecting roughly half the total cost based on the headline number alone. Six months into what was estimated as a twelve-week project, the lower-rate vendor had logged nearly three times the originally estimated hours, driven by inexperience with the specific technical requirements and repeated rework on features that hadn't been built correctly the first time.
 
 The founder switched to Manifera partway through, and a comparison of the two vendors' actual total costs at project completion found the higher hourly rate had produced a lower total cost, specifically because the hours required had tracked much closer to the original estimate.
 
-> *"I did the math on the hourly rate and felt smart about the savings. Nobody had shown me that the hours themselves were the number that actually mattered, and that the two vendors weren't remotely equal on that number."*
-> - **Founder, Feleacu Ventures**
-
-Feleacu Ventures' founder now asks every vendor for typical hours-to-completion data on comparably scoped past projects before comparing any hourly rates at all, treating the rate as meaningless without that context - and specifically asks past references whether actual hours matched original estimates, having learned that this single question would have surfaced the entire problem before a single dollar was spent.
+The company' founder now asks every vendor for typical hours-to-completion data on comparably scoped past projects before comparing any hourly rates at all, treating the rate as meaningless without that context - and specifically asks past references whether actual hours matched original estimates, having learned that this single question would have surfaced the entire problem before a single dollar was spent.
 
 ## Hourly Rate vs. Total Project Cost
 
@@ -84,7 +83,7 @@ Before choosing a vendor based on hourly rate alone, ask for realistic hours-to-
 
 Run the actual numbers on a typical scenario to see how quickly the headline rate stops mattering. Vendor A quotes $32/hour with an estimated 600 hours, for a headline mobile app development cost of $19,200. Vendor B quotes $58/hour with an estimated 350 hours, backed by three verifiable references confirming their estimates typically land within 10-15% of actual hours, for a headline cost of $20,300 - on paper, barely different, and Vendor A looks marginally cheaper.
 
-Now apply what efficiency wage theory predicts and what the Feleacu Ventures case confirmed empirically: a lower-rate vendor without a verified efficiency track record commonly runs 2-3x over its original hours estimate on unfamiliar technical scope, while a vendor with a demonstrated efficiency track record typically lands within 10-20% of its estimate. At 2.5x actual hours, Vendor A's real cost to build a mobile app becomes 600 × 2.5 × $32 = $48,000 - more than double Vendor B's realistic total of roughly $22,000-$23,000 even after a modest overrun. The entire gap between the two proposals' headline numbers is smaller than the noise in how reliably each vendor's hours estimate actually holds - which is exactly why hours-to-completion track record, not hourly rate, is the number worth interrogating before signing either quote.
+Now apply what efficiency wage theory predicts and what the company case confirmed empirically: a lower-rate vendor without a verified efficiency track record commonly runs 2-3x over its original hours estimate on unfamiliar technical scope, while a vendor with a demonstrated efficiency track record typically lands within 10-20% of its estimate. At 2.5x actual hours, Vendor A's real cost to build a mobile app becomes 600 × 2.5 × $32 = $48,000 - more than double Vendor B's realistic total of roughly $22,000-$23,000 even after a modest overrun. The entire gap between the two proposals' headline numbers is smaller than the noise in how reliably each vendor's hours estimate actually holds - which is exactly why hours-to-completion track record, not hourly rate, is the number worth interrogating before signing either quote.
 
 ## Frequently Asked Questions
 

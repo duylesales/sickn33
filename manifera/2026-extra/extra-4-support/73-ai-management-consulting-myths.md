@@ -58,16 +58,15 @@ This is a specific, practical reason a smaller consulting firm should weigh both
 
 This is Dutch Management × Vietnamese Mastery applied to consulting technology development itself: governance that scopes AI tool adoption around genuine professional value and long-term talent considerations, paired with execution capable of building transparent, appropriately-scoped research and analysis tools. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for consulting and professional services technology.
 
-## Case Study: A Alessandria Firm's Recalibrated AI Adoption
+## Illustrative Scenario: A Alessandria Firm's Recalibrated AI Adoption
 
-Consulenza Strategica Alessandria, an Alessandria-based consulting firm, had adopted AI-assisted research tools aggressively, reducing junior consultant research assignments substantially without redesigning training around the change, and without establishing a clear client disclosure practice around AI use in deliverables. Within a year, the firm noticed both declining client trust after a client discovered undisclosed AI use in a delivered analysis, and a concerning skill gap among its newest consultant cohort compared to previous years' training outcomes.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Alessandria-based consulting firm had adopted AI-assisted research tools aggressively, reducing junior consultant research assignments substantially without redesigning training around the change, and without establishing a clear client disclosure practice around AI use in deliverables. Within a year, the firm noticed both declining client trust after a client discovered undisclosed AI use in a delivered analysis, and a concerning skill gap among its newest consultant cohort compared to previous years' training outcomes.
 
 Manifera's Amsterdam team, engaged to rework the firm's AI tool integration alongside a consulting practice consultant, built explicit AI use provenance tracking supporting proactive client disclosure, and helped the firm redesign junior consultant onboarding to preserve deliberate judgment-building assignments even as AI handled more routine synthesis work.
 
-> *"We'd optimized hard for efficiency and genuinely didn't think through what we were trading away, both in client trust and in how our own future partners were supposed to actually learn their craft. Fixing both meant being honest with clients about our tools and being much more deliberate about what we still needed junior staff to do themselves."*
-> - **Managing Partner, Consulenza Strategica Alessandria**
-
-Consulenza Strategica Alessandria's client trust metrics recovered following the transparency changes, and the firm now treats junior consultant judgment development as an explicit design consideration for any new AI tool adoption, not an afterthought to efficiency gains.
+The company's client trust metrics recovered following the transparency changes, and the firm now treats junior consultant judgment development as an explicit design consideration for any new AI tool adoption, not an afterthought to efficiency gains.
 
 ## Common Assumption vs. What Genuine AI-Assisted Consulting Adoption Requires
 

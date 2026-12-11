@@ -70,16 +70,15 @@ Manifera structures SaaS MVP development around this exact speed-without-debt st
 
 This means a CMO racing toward a demo-day deadline gets genuine speed without gambling the company's next funding conversation on corners nobody documented. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Foodtech Startup's Funding-Ready MVP
 
-Nourrily SAS, an early-stage foodtech SaaS startup based in Lyon, France, needed an MVP ready for a seed-round demo day in eight weeks, after a previous freelance-built prototype had been abandoned when its founders realized it had no test coverage and an authentication system that had never been security-reviewed.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An early-stage foodtech SaaS startup based in Lyon, France needed an MVP ready for a seed-round demo day in eight weeks, after a previous freelance-built prototype had been abandoned when its founders realized it had no test coverage and an authentication system that had never been security-reviewed.
 
 Manifera scoped the MVP to the minimum feature set proving Nourrily's core matching algorithm, made deliberate data-model decisions anticipating real customer variety rather than demo-specific data, and used an established authentication library instead of custom-built login logic. A minimal test suite covered the core user flows, and three deliberately deferred features were documented as technical debt for the first post-raise sprint. The MVP demoed successfully, the seed round closed, and the engineering team resolved the documented debt list within the first six weeks of new funding without any surprises.
-
-> *"We'd already been burned once by a fast build we couldn't trust. This time, fast didn't mean fragile - we knew exactly what we'd deferred and fixed it in order, instead of discovering it during our first real customer's security review."*
-> - **CMO, Nourrily SAS, France**
 
 ## Cut-Every-Corner MVP vs. Manifera's Speed-Without-Debt Standard
 

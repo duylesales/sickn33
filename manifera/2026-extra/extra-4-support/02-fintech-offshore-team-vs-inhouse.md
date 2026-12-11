@@ -61,16 +61,15 @@ A fintech company that insists on keeping everything in-house pays a real cost i
 
 This is Dutch Management × Vietnamese Mastery applied to fintech team structuring itself: governance that helps a client draw the core-versus-supporting line explicitly, paired with execution focused precisely on the categories of work that line identifies as appropriate to delegate. Explore Manifera's [dedicated software development team](https://www.manifera.com/services/offshore-software-development/) model for regulated fintech products.
 
-## Case Study: A Rotterdam Fintech's Team Restructuring
+## Illustrative Scenario: A Rotterdam Fintech's Team Restructuring
 
-Maasstad Capital, a Rotterdam-based lending platform, had built its entire fifteen-person engineering team in-house, including infrastructure and integration roles that had nothing to do with the company's actual competitive differentiation - a proprietary alternative-credit-scoring model built from years of accumulated lending data. Hiring for infrastructure and integration roles was consuming as much recruiting time and budget as hiring for the core scoring model team, without delivering proportional competitive value.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Rotterdam-based lending platform had built its entire fifteen-person engineering team in-house, including infrastructure and integration roles that had nothing to do with the company's actual competitive differentiation - a proprietary alternative-credit-scoring model built from years of accumulated lending data. Hiring for infrastructure and integration roles was consuming as much recruiting time and budget as hiring for the core scoring model team, without delivering proportional competitive value.
 
 Manifera's Amsterdam team worked with Maasstad's CTO to apply a core-versus-supporting framework directly: the scoring model, regulatory architecture decisions, and banking partner relationships stayed in-house; CI/CD, cloud infrastructure, KYC vendor integration, and the customer-facing web application moved to a Manifera dedicated team. Maasstad's in-house hiring budget refocused entirely on scoring-model data science and compliance roles.
 
-> *"We were competing for the same senior engineers to build our proprietary model and to maintain our CI/CD pipeline, as though both required the same kind of scarce talent. They didn't, and once we saw the split clearly, the hiring plan actually made sense."*
-> - **CTO, Maasstad Capital**
-
-Maasstad Capital now applies the same core-versus-supporting review to every new engineering hire decision, asking explicitly whether a role touches the company's actual competitive differentiation before deciding whether it needs to be in-house.
+The company now applies the same core-versus-supporting review to every new engineering hire decision, asking explicitly whether a role touches the company's actual competitive differentiation before deciding whether it needs to be in-house.
 
 ## Core Competency vs. Supporting Capability in Fintech Engineering
 

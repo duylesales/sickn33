@@ -61,16 +61,15 @@ Eemsdelta sits at the center of one of the Netherlands' most concentrated indust
 
 This is Amsterdam-headquartered governance paired with a Ho Chi Minh City engineering hub built for exactly this kind of technically demanding, compliance-heavy work. See the model in practice on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A UK Agri-Tech Firm's Untraceable Yield-Prediction Model
 
-Fenland Harvest Analytics Ltd., an agri-tech company based in the East of England, had built an in-house crop-yield prediction model that performed well in testing but that nobody on the team could fully explain when a major agricultural buyer asked how a specific field's yield forecast had been generated. The underlying training data had never been versioned alongside the model, and reconstructing which data had actually trained the deployed version took the internal team the better part of three weeks, by which point the buyer relationship had already cooled.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An agri-tech company based in the East of England had built an in-house crop-yield prediction model that performed well in testing but that nobody on the team could fully explain when a major agricultural buyer asked how a specific field's yield forecast had been generated. The underlying training data had never been versioned alongside the model, and reconstructing which data had actually trained the deployed version took the internal team the better part of three weeks, by which point the buyer relationship had already cooled.
 
 Manifera rebuilt the pipeline with full data-and-model versioning, sensor-input validation for the company's IoT soil and weather sensors, and decision-level logging that let any prediction be traced back to its exact source data within minutes rather than weeks. The next time a major buyer asked for an explanation of a specific forecast, the answer came back the same afternoon.
-
-> *"We could build a model that worked. We couldn't explain it fast enough when it mattered, and in agriculture, trust with a buyer is the whole relationship. Now every prediction has a paper trail, and that paper trail closed a deal our old system would have lost."*
-> - **Head of Data, Fenland Harvest Analytics Ltd., United Kingdom**
 
 ## Generic AI Tooling vs. Manifera's Industrial-Grade AI Architecture
 

@@ -43,16 +43,15 @@ Once both sides are loaded consistently, the comparison a CFO ends up with is fr
 
 This is Dutch Management × Vietnamese Mastery: European rigor in an honest cost comparison, paired with execution capacity priced transparently against that honest standard. Learn more about [Manifera's software development outsourcing](https://www.manifera.com/services/custom-software-development/) and how a properly loaded comparison changes the build-versus-outsource math.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Tallinn Logistics Firm's Apples-to-Oranges Comparison
 
-Logistika Lahendused Tallinn OÜ, a Tallinn-based logistics-technology company, had compared an outsourcing provider's hourly rate against an internal candidate's base salary alone, concluding internal hiring was clearly cheaper, without accounting for benefits, recruiting cost, management overhead, or the company's historical 30% two-year turnover rate for similar technical roles.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Tallinn-based logistics-technology company had compared an outsourcing provider's hourly rate against an internal candidate's base salary alone, concluding internal hiring was clearly cheaper, without accounting for benefits, recruiting cost, management overhead, or the company's historical 30% two-year turnover rate for similar technical roles.
 
 Manifera helped the CFO rebuild the comparison with both sides fully loaded, revealing the internal hire's true fully-loaded cost, once turnover risk was weighted in, actually exceeded the outsourcing alternative's fully-loaded cost by approximately 15%. The company proceeded with outsourcing for the specific initiative under evaluation, redirecting internal hiring toward a role better suited to long-term, in-house ownership.
-
-> *"Our first comparison looked like an easy win for hiring internally. Once we loaded both sides honestly, including what it actually costs us when someone leaves within two years, the numbers were much closer than we thought, and outsourcing came out ahead."*
-> - **CFO, Logistika Lahendused Tallinn OÜ, Estonia**
 
 ## Base-Salary-Only Comparison vs. Manifera's Fully-Loaded Comparison
 

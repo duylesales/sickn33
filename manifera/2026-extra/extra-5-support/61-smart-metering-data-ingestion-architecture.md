@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale di
 
 This is Dutch Management × Vietnamese Mastery applied to smart metering platform development itself: governance that scopes ingestion architecture around genuine field-reliability requirements from the start, paired with execution capable of building sophisticated, replay-safe data pipelines. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for smart metering and utility technology platforms.
 
-## Case Study: A Turku Platform's Ingestion Architecture Correction
+## Illustrative Scenario: A Turku Platform's Ingestion Architecture Correction
 
-Älykäs Mittarointi Turku, a Turku-based smart metering technology provider, had built an initial ingestion pipeline around simple, append-only reading storage, sufficient to demonstrate accurate billing during early pilot testing across a small number of meters under stable, well-connected lab conditions. Once the platform expanded to its first full residential deployment across a wider service area with genuinely variable cellular connectivity, the billing team began receiving customer disputes over consumption readings that appeared inflated relative to expected usage patterns.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Turku-based smart metering technology provider had built an initial ingestion pipeline around simple, append-only reading storage, sufficient to demonstrate accurate billing during early pilot testing across a small number of meters under stable, well-connected lab conditions. Once the platform expanded to its first full residential deployment across a wider service area with genuinely variable cellular connectivity, the billing team began receiving customer disputes over consumption readings that appeared inflated relative to expected usage patterns.
 
 Manifera's Amsterdam team rebuilt the platform's core ingestion architecture around deterministic reading identity keys and idempotent processing, restructuring the consumption store and billing calculation layer to consume a genuinely deduplicated stream, alongside a one-time historical reconciliation pass correcting billing records affected by undetected retransmission before the fix was in place.
 
-> *"Our pilot never showed a problem because our test meters had rock-solid connectivity and almost never retransmitted anything. It wasn't until we had real meters dropping in and out of coverage across the actual service area that we understood the billing numbers weren't wrong because of a tariff bug, they were wrong because our ingestion pipeline was recording some readings twice."*
-> - **CTO, Älykäs Mittarointi Turku**
-
-Älykäs Mittarointi Turku's rebuilt platform processed its next full deployment cycle without a single duplication-driven billing dispute, and the platform now validates every new ingestion change against simulated intermittent-connectivity conditions before deployment, not just stable lab connectivity testing.
+The company's rebuilt platform processed its next full deployment cycle without a single duplication-driven billing dispute, and the platform now validates every new ingestion change against simulated intermittent-connectivity conditions before deployment, not just stable lab connectivity testing.
 
 ## Naive Append-Only Ingestion vs. Idempotent, Replay-Safe Architecture
 

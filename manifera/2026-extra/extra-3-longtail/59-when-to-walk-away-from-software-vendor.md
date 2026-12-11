@@ -54,14 +54,13 @@ Arkes and Blumer's follow-up work identified a specific psychological mechanism 
 
 This is Dutch Management × Vietnamese Mastery applied to vendor transitions themselves: governance that manages a difficult handoff professionally, paired with execution that quickly establishes ground truth about what actually exists. Talk to Manifera about a [technical assessment](https://www.manifera.com/contact-us/) of an existing project.
 
-## Case Study: A Poznań Founder's Overdue Exit
+## Illustrative Scenario: A Poznań Founder's Overdue Exit
 
-A founder at Poznań-based startup Wartogród had continued with a struggling vendor for five additional months past the point where missed milestones had become a clear pattern, reasoning that the €40,000 already spent made switching feel like an unacceptable loss.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Poznań-based startup had continued with a struggling vendor for five additional months past the point where missed milestones had become a clear pattern, reasoning that the €40,000 already spent made switching feel like an unacceptable loss.
 
 An independent assessment, ultimately commissioned by Manifera's Amsterdam team, found the existing codebase was in worse condition than the outgoing vendor's status reports had indicated, with several claimed "completed" features actually non-functional. The founder switched, and while the transition required a difficult month of rebuilding trust in the actual project state, the Vietnam pod delivered a working product within the timeline the outgoing vendor had originally promised but never met.
-
-> *"I kept thinking about the money I'd already spent instead of asking whether staying would actually get me to a working product faster than switching would. It wouldn't have - I just hadn't looked at it that way."*
-> - **Founder, Wartogród**
 
 Looking back, the founder identifies the emotional discomfort of admitting the original vendor choice was wrong as the more accurate description of what kept him staying five months too long, not the €40,000 itself - a distinction he only recognized clearly after reading about the mechanism Arkes and Blumer's research describes.
 
@@ -93,7 +92,7 @@ If you're weighing whether to continue with a struggling vendor, evaluate the pa
 
 Run this rough model before deciding, since it forces the forward-looking comparison the sunk cost bias otherwise obscures. Estimate cost-to-continue as: (average monthly burn with the current software development company) × (realistic months to actual completion, based on the observed pattern of missed milestones, not the vendor's latest promised date - typically 1.5-2x their stated estimate once a pattern of misses exists). Estimate cost-to-switch as: (independent technical assessment, typically €2,000-€5,000) + (incoming vendor's ramp-up period, usually 2-4 weeks of reduced velocity while they learn the codebase) + (incoming vendor's monthly burn) × (their realistic months to completion, which a competent custom software development company should estimate only after reviewing the actual codebase, not before).
 
-In the Wartogród case above, the numbers were stark once modeled this way: continuing at the existing burn rate against a "two more months" promise that had already been wrong twice implied a realistic 4-6 month tail, while switching cost one month of transition friction plus a Vietnam pod already quoting delivery inside the original promised window. Run this model with your own real numbers before the emotional weight of money already spent gets a vote in the decision - in most unsalvageable-pattern cases, the arithmetic favors switching by a wider margin than it feels like it should.
+In the company case above, the numbers were stark once modeled this way: continuing at the existing burn rate against a "two more months" promise that had already been wrong twice implied a realistic 4-6 month tail, while switching cost one month of transition friction plus a Vietnam pod already quoting delivery inside the original promised window. Run this model with your own real numbers before the emotional weight of money already spent gets a vote in the decision - in most unsalvageable-pattern cases, the arithmetic favors switching by a wider margin than it feels like it should.
 
 ## Frequently Asked Questions
 

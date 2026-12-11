@@ -58,16 +58,15 @@ This is a specific reason the technical and process rigor this article describes
 
 This is Dutch Management × Vietnamese Mastery applied to construction technology development itself: governance that scopes vision tools around genuine site condition complexity and fairness requirements, paired with execution capable of building robust, appropriately-verified detection systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for construction technology and site monitoring products.
 
-## Case Study: A Kalisz Startup's Recalibrated Vision Tool
+## Illustrative Scenario: A Kalisz Startup's Recalibrated Vision Tool
 
-Budowa Wizja Kalisz, a Kalisz-based construction technology startup, had built an initial safety monitoring product validated primarily against a curated, well-lit test image set, marketed with confident accuracy claims that didn't hold up under real site conditions once deployed with early pilot customers, where dust, variable lighting, and equipment occlusion produced meaningfully degraded real-world detection accuracy and a high enough false positive rate that site supervisors began ignoring alerts within weeks.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Kalisz-based construction technology startup had built an initial safety monitoring product validated primarily against a curated, well-lit test image set, marketed with confident accuracy claims that didn't hold up under real site conditions once deployed with early pilot customers, where dust, variable lighting, and equipment occlusion produced meaningfully degraded real-world detection accuracy and a high enough false positive rate that site supervisors began ignoring alerts within weeks.
 
 Manifera's Amsterdam team, engaged to rework the product, rebuilt the detection model's training and validation around genuinely representative real-site imagery collected across varied lighting and occlusion conditions, explicitly tuned the false positive rate based on real site supervisor feedback, and redesigned the product to require human verification before any detection could be used for disciplinary documentation.
 
-> *"Our lab numbers looked great and gave us real confidence going into pilots. Real dusty, poorly lit job sites showed us pretty quickly that lab accuracy and site accuracy were two very different things, and fixing the gap meant genuinely rebuilding around real conditions, not just tuning a few settings."*
-> - **Co-Founder, Budowa Wizja Kalisz**
-
-Budowa Wizja Kalisz's recalibrated system produced meaningfully improved real-site detection accuracy and a substantially lower false positive rate, restoring site supervisor trust in the alerts, and the company now validates all detection updates specifically against representative real-site conditions before any production deployment.
+The company's recalibrated system produced meaningfully improved real-site detection accuracy and a substantially lower false positive rate, restoring site supervisor trust in the alerts, and the company now validates all detection updates specifically against representative real-site conditions before any production deployment.
 
 ## Common Assumption vs. What Genuine Construction Vision Reliability Requires
 

@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to mobility-as-a-service platform development itself: governance that scopes trip-planning architecture around genuine feed reliability and rider trust requirements from the start, paired with execution capable of building sophisticated, resilient multi-agency trip-planning infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for mobility-as-a-service platforms.
 
-## Case Study: A Turku Platform's Trip-Planning Architecture Correction
+## Illustrative Scenario: A Turku Platform's Trip-Planning Architecture Correction
 
-Turun Liikkuvuuspalvelu, a Turku-based mobility-as-a-service platform, had built an initial trip-planning system around real-time-only data handling, sufficient to demonstrate reliable arrival predictions during internal testing against the region's single, well-resourced transit operator. Once the platform expanded to include several smaller regional bus operators with less consistently maintained feed infrastructure, rider complaints consistently cited confident arrival predictions that never materialized and route options that silently vanished mid-journey.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Turku-based mobility-as-a-service platform had built an initial trip-planning system around real-time-only data handling, sufficient to demonstrate reliable arrival predictions during internal testing against the region's single, well-resourced transit operator. Once the platform expanded to include several smaller regional bus operators with less consistently maintained feed infrastructure, rider complaints consistently cited confident arrival predictions that never materialized and route options that silently vanished mid-journey.
 
 Manifera's Amsterdam team rebuilt the platform's core trip-planning architecture around per-agency feed-health detection and scheduled-data fallback, restructuring route computation and the rider interface's prediction display to support clearly labeled confidence per prediction, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"Our original testing only ever used the one operator with genuinely solid infrastructure, so everything looked reliable. It wasn't until we added smaller operators with patchier feeds that we understood the problem wasn't our route computation, it was that our whole prediction system had never been built to handle a feed actually going bad."*
-> - **CTO, Turun Liikkuvuuspalvelu**
-
-Turun Liikkuvuuspalvelu's rebuilt platform now falls back gracefully to scheduled data whenever a specific agency's feed degrades, with clearly labeled prediction confidence shown to riders, and the platform now validates every new agency integration against simulated feed outages before going live, not just a well-behaved feed's normal operation.
+The company's rebuilt platform now falls back gracefully to scheduled data whenever a specific agency's feed degrades, with clearly labeled prediction confidence shown to riders, and the platform now validates every new agency integration against simulated feed outages before going live, not just a well-behaved feed's normal operation.
 
 ## Naive Real-Time-Only Trip Planning vs. Graceful-Degradation Architecture
 

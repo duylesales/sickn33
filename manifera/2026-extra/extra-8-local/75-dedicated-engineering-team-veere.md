@@ -72,16 +72,15 @@ Manifera structures dedicated engineering teams around uptime as an owned, measu
 
 This structure exists to turn uptime from a hopeful promise into a metric a CTO can defend with real data in front of a skeptical partner. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Riviera Booking Platform's Uptime Turnaround
 
-Côte Réservations SAS, a beach-resort and villa booking platform based in Nice, France, had experienced three consecutive summers of degraded performance during its highest-traffic weeks, with partner hotels increasingly vocal about booking-conversion drops during exactly the weeks that mattered most to their own revenue.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A beach-resort and villa booking platform based in Nice, France had experienced three consecutive summers of degraded performance during its highest-traffic weeks, with partner hotels increasingly vocal about booking-conversion drops during exactly the weeks that mattered most to their own revenue.
 
 Manifera defined a seasonal SLO validated against Côte Réservations' actual historical July-August traffic multiple, and the Ho Chi Minh City pod ran capacity testing in April that caught a database contention issue nearly identical to the one that had caused the previous summer's worst incident. The issue was remediated two months before peak season, and a standing incident-review process ensured any new degraded-performance event during the season received documented root-cause analysis rather than being absorbed as "expected slowness."
-
-> *"We used to warn our hotel partners in June to expect some slowness in July. This past season, for the first time in four years, we didn't have to send that email - and we could show them the uptime numbers proving why."*
-> - **CTO, Côte Réservations SAS, France**
 
 ## Ad Hoc Seasonal Support vs. Manifera Dedicated Team
 

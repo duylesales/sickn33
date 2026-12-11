@@ -54,20 +54,19 @@ Brooks's Law isn't a blanket claim that more people never help - it's a claim ab
 
 This is Dutch Management × Vietnamese Mastery applied to team sizing itself: phase-aware planning paired with execution flexibility that scales team composition appropriately rather than defaulting to a constant headcount. Explore Manifera's [dedicated team](https://www.manifera.com/services/offshore-software-development/) structuring approach.
 
-## Case Study: A Basel Company's Diagnosed Delay
+## Illustrative Scenario: A Basel Company's Diagnosed Delay
 
-Rheinformatik, a Basel-based logistics tech company, was six weeks behind schedule on an internal platform and requested doubling the development team to catch up, assuming more hands would proportionally increase speed.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Basel-based logistics tech company was six weeks behind schedule on an internal platform and requested doubling the development team to catch up, assuming more hands would proportionally increase speed.
 
 Manifera's Amsterdam team diagnosed the actual bottleneck first: a specific undocumented legacy integration that required sequential investigation by one or two people, not something more developers could parallelize. Rather than doubling headcount, the team added one senior integration specialist to that specific bottleneck while keeping the rest of the team stable, avoiding the onboarding drag a full team doubling would have introduced.
-
-> *"Our instinct was 'behind schedule means we need more people.' The actual fix was one specific person solving one specific problem, not a bigger team solving the wrong problem faster."*
-> - **CTO, Rheinformatik**
 
 The CTO now explicitly asks, before any headcount request, whether the remaining work is genuinely divisible among more people or fundamentally sequential - a direct, deliberate application of Brooks's original reasoning rather than a purely instinctive response to schedule pressure.
 
 ## Recognizing When More People Actually Would Help
 
-Brooks's Law is frequently invoked as a blanket argument against ever adding people to a project, which overstates what Brooks himself claimed. The genuinely useful diagnostic question is whether the remaining work can be divided into pieces with minimal interdependency - if a development phase has several genuinely independent features left to build, each ownable by a different person without constant coordination, additional developers can meaningfully increase throughput. The Rheinformatik case was different specifically because the bottleneck was one undocumented, sequential integration, not a divisible backlog of independent features, which is exactly why a specialist addressing that specific constraint outperformed a broader headcount increase that Brooks's framework would have predicted wouldn't help.
+Brooks's Law is frequently invoked as a blanket argument against ever adding people to a project, which overstates what Brooks himself claimed. The genuinely useful diagnostic question is whether the remaining work can be divided into pieces with minimal interdependency - if a development phase has several genuinely independent features left to build, each ownable by a different person without constant coordination, additional developers can meaningfully increase throughput. The company case was different specifically because the bottleneck was one undocumented, sequential integration, not a divisible backlog of independent features, which is exactly why a specialist addressing that specific constraint outperformed a broader headcount increase that Brooks's framework would have predicted wouldn't help.
 
 ## Optimal Team Composition by Phase
 

@@ -24,7 +24,7 @@ A CEO or founder at an ecommerce company evaluating AI-powered product recommend
 
 ## Myth 1: "A Sophisticated Recommendation Algorithm Will Perform Well Regardless of a Store's Actual Traffic and Catalog Size"
 
-Getting this specific evaluation right early avoids the exact costly detour Moda Dijital Uşak experienced, described in the case study below.
+Getting this specific evaluation right early avoids the exact costly detour the company experienced, described in the scenario below.
 
 A founder evaluating recommendation engine options reasonably focuses on algorithm sophistication - collaborative filtering, deep learning-based approaches - as the primary factor determining recommendation quality. What this underweights is that collaborative filtering and many other sophisticated recommendation approaches depend fundamentally on having sufficient interaction data (enough customers, enough purchase and browsing history) to identify genuinely meaningful patterns, and a smaller store with limited traffic and a modest catalog size simply doesn't generate enough interaction data for these approaches to perform well regardless of the underlying algorithm's technical sophistication. A recommendation engine genuinely well-suited to a smaller store's actual data volume often looks considerably simpler - rule-based or content-based approaches leveraging product attributes directly, for instance - than the sophisticated collaborative approaches that work well at major platforms with massive interaction data volume, and choosing a technically sophisticated approach mismatched to a smaller store's actual data reality tends to produce worse recommendations than a simpler, appropriately-matched approach would.
 
@@ -60,16 +60,15 @@ This is a specific reason a founder evaluating recommendation engine vendors sho
 
 This is Dutch Management × Vietnamese Mastery applied to ecommerce recommendation engine development itself: governance that scopes recommendation approach around genuine scale and business alignment realities, paired with execution capable of building appropriately-matched, holistically-optimized recommendation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for ecommerce and recommendation technology.
 
-## Case Study: A Uşak Retailer's Recalibrated Recommendation Approach
+## Illustrative Scenario: A Uşak Retailer's Recalibrated Recommendation Approach
 
-Moda Dijital Uşak, a Uşak-based online fashion retailer, had adopted a sophisticated collaborative filtering recommendation engine modeled after major platform approaches, despite the company's genuinely modest traffic and catalog size, which produced recommendations that performed poorly, particularly for new product launches and new customer traffic, exactly the scenarios the company's growth strategy depended on most.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Uşak-based online fashion retailer had adopted a sophisticated collaborative filtering recommendation engine modeled after major platform approaches, despite the company's genuinely modest traffic and catalog size, which produced recommendations that performed poorly, particularly for new product launches and new customer traffic, exactly the scenarios the company's growth strategy depended on most.
 
 Manifera's Amsterdam team, engaged to rework the recommendation approach, replaced the collaborative filtering system with a content-based approach better matched to the company's actual data volume, built explicit cold-start handling using product attribute similarity for new items, and redefined optimization objectives to incorporate inventory balance and margin alongside engagement metrics.
 
-> *"We'd copied what we assumed the big platforms were doing and just didn't have the data volume to make that approach actually work well. Once we matched our recommendation approach to our actual scale instead of an aspirational one, and specifically fixed how new products and new customers were handled, it started genuinely working."*
-> - **Co-Founder, Moda Dijital Uşak**
-
-Moda Dijital Uşak's recalibrated recommendation engine produced measurably improved conversion specifically for new product launches and new customer segments, directly supporting the company's core growth priorities in a way the original sophisticated but poorly-matched approach hadn't.
+The company's recalibrated recommendation engine produced measurably improved conversion specifically for new product launches and new customer segments, directly supporting the company's core growth priorities in a way the original sophisticated but poorly-matched approach hadn't.
 
 ## Common Assumption vs. What a Genuinely Effective Recommendation Engine Requires
 

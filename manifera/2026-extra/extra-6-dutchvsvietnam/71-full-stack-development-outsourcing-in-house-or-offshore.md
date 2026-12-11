@@ -45,16 +45,15 @@ The fourth variable, and the one that actually determines whether either path su
 
 This is Dutch Management × Vietnamese Mastery: the architectural accountability a strong in-house senior hire would provide, delivered without a six-month search. Full details on how pods are structured and staffed are on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
-### Havenlogica B.V., Rotterdam
+### An Illustrative Rotterdam Engagement
 
-Havenlogica, a Rotterdam-based logistics-tech company managing port scheduling software for regional freight operators, had a full stack rebuild of its scheduling engine sitting on the roadmap for eight months while the CTO's search for two senior engineers stalled - three offers made, two rejected for competing counteroffers, one candidate who ghosted mid-process. Meanwhile a legacy scheduling bug was costing operators real dispatch delays every week.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
-Manifera stood up a four-person pod - two full stack engineers, a tech lead, and a QA specialist - within three weeks of contract signature, with the Amsterdam team validating the rebuild architecture against Havenlogica's existing PostgreSQL and Node stack before a single line of new code shipped. The rebuild went live in eleven weeks, and the CTO closed the in-house search entirely, redirecting that budget toward the pod's second phase.
+A Rotterdam-based logistics-tech company managing port scheduling software for regional freight operators had a full stack rebuild of its scheduling engine sitting on the roadmap for eight months while the CTO's search for two senior engineers stalled - three offers made, two rejected for competing counteroffers, one candidate who ghosted mid-process. Meanwhile a legacy scheduling bug was costing operators real dispatch delays every week.
 
-> *"We spent eight months trying to hire our way out of the problem. The pod solved it in under three."*
-> - **CTO, Havenlogica B.V., Rotterdam**
+Manifera stood up a four-person pod - two full stack engineers, a tech lead, and a QA specialist - within three weeks of contract signature, with the Amsterdam team validating the rebuild architecture against the company's existing PostgreSQL and Node stack before a single line of new code shipped. The rebuild went live in eleven weeks, and the CTO closed the in-house search entirely, redirecting that budget toward the pod's second phase.
 
 ## In-House Hiring vs. Manifera Pod
 

@@ -58,16 +58,15 @@ The five software development stages in this article are a direct descendant of 
 
 This is Dutch Management × Vietnamese Mastery applied to process visibility itself: governance that explains the stages in plain language, paired with execution discipline that respects the gates between them. Learn about Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) process from discovery through launch.
 
-## Case Study: An Antwerp Founder's First Build
+## Illustrative Scenario: An Antwerp Founder's First Build
 
-A first-time founder at Antwerp-based startup Scheldewaar had no prior experience managing a software build and, with a previous freelancer, had no visibility into which of the five stages a recurring delay was actually coming from - only a vague sense that "development was taking longer than expected."
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A first-time founder at a Antwerp-based startup had no prior experience managing a software build and, with a previous freelancer, had no visibility into which of the five stages a recurring delay was actually coming from - only a vague sense that "development was taking longer than expected."
 
 Manifera's Amsterdam team walked her through the stage framework explicitly during onboarding, including what would be verified at each gate. When a delay did occur mid-project, she could ask a specific question - "was this a design-stage gap or a development-stage issue?" - rather than a general one, and received a specific, useful answer: an ambiguity in the original requirements had surfaced during development because a particular edge case hadn't been discussed during discovery.
 
-> *"I didn't even know there were distinct stages before this project. Once I did, I could ask questions that actually got me real answers instead of reassurance."*
-> - **Founder, Scheldewaar**
-
-Scheldewaar's founder now asks every vendor, at the start of any new engagement, to explain which of the five stages a given deliverable belongs to before evaluating whether it's on track.
+The company's founder now asks every vendor, at the start of any new engagement, to explain which of the five stages a given deliverable belongs to before evaluating whether it's on track.
 
 ## The Five Stages and Their Most Common Failure Point
 

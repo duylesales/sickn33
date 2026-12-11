@@ -45,16 +45,15 @@ Finally, a VP of Engineering should track contractor tenure as an operational me
 
 This is Dutch Management × Vietnamese Mastery: a commercial structure engineered around continuity, executed by a team with no incentive to rotate out from under you. See how [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) are structured for sustained delivery rather than placement turnover.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### An Eindhoven IoT Company's Revolving Door
 
-Sensoveld Technologies, an Eindhoven-based industrial IoT company, had run a six-person staff-augmentation engagement with a regional outsourcing vendor for two years. Contractor tenure across those two years averaged just over seven months, with the VP of Engineering estimating that roughly a quarter of the team's total sprint capacity over the life of the engagement had gone to re-onboarding replacements rather than shipping features. The firmware-integration module, in particular, had been rebuilt in three engineers' mental models with no shared documentation connecting them.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An Eindhoven-based industrial IoT company had run a six-person staff-augmentation engagement with a regional outsourcing vendor for two years. Contractor tenure across those two years averaged just over seven months, with the VP of Engineering estimating that roughly a quarter of the team's total sprint capacity over the life of the engagement had gone to re-onboarding replacements rather than shipping features. The firmware-integration module, in particular, had been rebuilt in three engineers' mental models with no shared documentation connecting them.
 
 Manifera replaced the arrangement with a dedicated pod under a minimum-tenure commitment. The Amsterdam team structured the contract around pod continuity rather than individual placements, with retention built into account economics rather than treated as the client's problem to monitor. The Vietnam pod ramped up over four weeks with full documentation ownership from day one, and eighteen months later, four of the original five pod members remain on the account. Sprint velocity, previously sawtoothed by rotation, has held a steady upward trend since month three.
-
-> *"We stopped budgeting for the next round of re-onboarding, because there hasn't been one."*
-> - **VP of Engineering, Sensoveld Technologies**
 
 ## Legacy Agency vs. Manifera Pod
 

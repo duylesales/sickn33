@@ -69,16 +69,15 @@ This is also why the specific failure mode described earlier - a vendor quoting 
 
 This is Dutch Management × Vietnamese Mastery applied to timeline honesty itself: European planning discipline paired with delivery speed that comes from genuine parallelization, not from quietly skipping stages. Explore [mobile app development](https://www.manifera.com/services/mobile-app-development/) timelines at Manifera.
 
-## Case Study: A Helsinki Marketplace's On-Time Launch
+## Illustrative Scenario: A Helsinki Marketplace's On-Time Launch
 
-Revonta, a Helsinki-based local-services marketplace, had been quoted eight weeks by a previous vendor for a comparable app - a timeline that stalled in week 10 with QA barely started and no app store assets prepared.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Helsinki-based local-services marketplace had been quoted eight weeks by a previous vendor for a comparable app - a timeline that stalled in week 10 with QA barely started and no app store assets prepared.
 
 Manifera's Amsterdam team scoped the full project at 17 weeks from the outset, including three weeks of discovery and QA running in parallel with the final four development sprints. The Vietnam pod delivered on that 17-week timeline, with the app approved on first App Store submission because store requirements had been addressed during design, not discovered during submission.
 
-> *"The honest 17-week number felt worse to hear than the dishonest 8-week number. It was the only one that turned out to be true."*
-> - **Founder, Revonta**
-
-Revonta's founder has since adopted the same range-with-confidence-level format for internal planning conversations with investors, presenting a realistic window rather than a single date, and reports that stakeholders have responded better to an honest range than they ever did to a confident but repeatedly missed single number.
+The company's founder has since adopted the same range-with-confidence-level format for internal planning conversations with investors, presenting a realistic window rather than a single date, and reports that stakeholders have responded better to an honest range than they ever did to a confident but repeatedly missed single number.
 
 ## Reading a Timeline's Confidence Level, Not Just Its Number
 

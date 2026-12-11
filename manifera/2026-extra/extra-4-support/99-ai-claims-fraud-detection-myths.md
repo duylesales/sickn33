@@ -47,7 +47,7 @@ These assumptions aren't unreasonable - fraud loss prevention is a genuine, legi
 
 ## Why Getting This Wrong Carries Reputational Risk That Compounds Beyond a Single Incident
 
-A specific, practical point worth naming directly: an insurer's reputation for treating legitimate claimants fairly is a genuinely durable asset that takes considerable time to build and can be damaged disproportionately quickly by even a single, well-publicized incident of a legitimate claimant being wrongly flagged and delayed without proper investigation. Insurance customers, and increasingly insurance regulators and consumer advocacy groups, pay real attention to exactly this kind of fairness failure, and a single incident like the one Asegurados Digitales Tarragona experienced can generate reputational damage and regulatory scrutiny that extends well beyond the specific affected policyholder, affecting broader customer trust and regulatory relationship in ways that are considerably harder to repair than the underlying technical fix itself.
+A specific, practical point worth naming directly: an insurer's reputation for treating legitimate claimants fairly is a genuinely durable asset that takes considerable time to build and can be damaged disproportionately quickly by even a single, well-publicized incident of a legitimate claimant being wrongly flagged and delayed without proper investigation. Insurance customers, and increasingly insurance regulators and consumer advocacy groups, pay real attention to exactly this kind of fairness failure, and a single incident like the one the company experienced can generate reputational damage and regulatory scrutiny that extends well beyond the specific affected policyholder, affecting broader customer trust and regulatory relationship in ways that are considerably harder to repair than the underlying technical fix itself.
 
 This is a specific reason insurer leadership should treat the fraud detection fairness considerations this article describes as a genuine brand and regulatory relationship priority, not solely a technical system design question delegated entirely to a data science or engineering team without senior leadership visibility into the actual fairness and regulatory stakes involved in how the system is tuned and operated day to day.
 
@@ -58,16 +58,15 @@ This is a specific reason insurer leadership should treat the fraud detection fa
 
 This is Dutch Management × Vietnamese Mastery applied to insurance fraud detection system development itself: governance with direct familiarity with insurance claims regulatory requirements and genuine fairness considerations, paired with execution capable of building adaptable, appropriately human-verified fraud detection infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for insurtech and claims technology.
 
-## Case Study: A Tarragona Insurer's Recalibrated Fraud Detection Approach
+## Illustrative Scenario: A Tarragona Insurer's Recalibrated Fraud Detection Approach
 
-Asegurados Digitales Tarragona, a Tarragona-based insurer, had deployed a fraud detection model tuned toward maximum sensitivity, with high-confidence flags triggering automated claim delays without a defined, consistent human investigation and justification process. A regulatory complaint from a legitimate policyholder whose urgent claim was delayed based solely on a model flag, without substantive claim-specific investigation, prompted a regulatory review that found the practice didn't meet the jurisdiction's claims handling standards.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Tarragona-based insurer had deployed a fraud detection model tuned toward maximum sensitivity, with high-confidence flags triggering automated claim delays without a defined, consistent human investigation and justification process. A regulatory complaint from a legitimate policyholder whose urgent claim was delayed based solely on a model flag, without substantive claim-specific investigation, prompted a regulatory review that found the practice didn't meet the jurisdiction's claims handling standards.
 
 Manifera's Amsterdam team, engaged to rework the fraud detection process alongside insurance regulatory counsel, rebalanced the model's sensitivity to weigh legitimate claimant false-positive cost explicitly, built a structured human investigation workflow requiring substantive, claim-specific justification before any claim action, and established ongoing model monitoring specifically tracking emerging fraud pattern evolution.
 
-> *"We'd optimized hard for catching fraud and genuinely didn't think enough about what a false flag actually meant for someone with a real, urgent claim. Rebuilding around proper human investigation and genuine fairness to legitimate claimants was what actually held up under regulatory scrutiny, and honestly what should have been the standard from the start."*
-> - **CEO, Asegurados Digitales Tarragona**
-
-Asegurados Digitales Tarragona passed subsequent regulatory review under its recalibrated process, and the company now treats legitimate claimant experience and substantive human investigation as core, non-negotiable fraud detection system requirements, not secondary considerations to pure detection accuracy.
+The company passed subsequent regulatory review under its recalibrated process, and the company now treats legitimate claimant experience and substantive human investigation as core, non-negotiable fraud detection system requirements, not secondary considerations to pure detection accuracy.
 
 ## Common Assumption vs. What Genuine Claims Fraud Detection Requires
 

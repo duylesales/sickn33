@@ -45,16 +45,15 @@ The fourth is what a real, verifiable reference says about the company's behavio
 
 This is Dutch Management × Vietnamese Mastery: European governance answering the questions a generic proposal never addresses, paired with execution capacity built for the moments that actually test a partnership. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how to evaluate a partner on what actually predicts a good outcome.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Barcelona Retailer's Second Vendor Attempt
 
-Comercio Digital Ibérico S.L., a Barcelona-based retail-technology company, had selected its first software development company based on a polished proposal and a confident sales call, only to discover, when the assigned senior architect left three months in, that no one else on the team understood the payment-integration logic he'd built - a gap that stalled the project for six weeks while the vendor scrambled to reconstruct the missing context.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Barcelona-based retail-technology company had selected its first software development company based on a polished proposal and a confident sales call, only to discover, when the assigned senior architect left three months in, that no one else on the team understood the payment-integration logic he'd built - a gap that stalled the project for six weeks while the vendor scrambled to reconstruct the missing context.
 
 Manifera took over the engagement with a continuity-structured pod and independent Amsterdam-based quality review, and when a comparable staffing change occurred eight months later, the transition was seamless - the documented architecture and cross-trained team absorbed it without any project delay.
-
-> *"The first vendor's proposal was better written than ours. What actually mattered was invisible until someone left, and that's exactly the moment the first vendor fell apart and the second one didn't even slow down."*
-> - **CEO, Comercio Digital Ibérico S.L., Spain**
 
 ## Generic Vendor Evaluation vs. Manifera's Real Predictors
 

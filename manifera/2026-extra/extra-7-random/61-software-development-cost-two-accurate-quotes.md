@@ -47,16 +47,15 @@ A CFO who explicitly asks each vendor to detail their assumptions on these four 
 
 This is Dutch Management × Vietnamese Mastery: European transparency in quoting explicit scope assumptions, paired with execution capacity that delivers precisely against those stated assumptions. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how transparent, explicitly-scoped quoting prevents a CFO from comparing genuinely different projects as if they were the same one.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Kaunas Retailer's Misleading Quote Comparison
 
-Skaitmeninė Prekyba Kaunas UAB, a Kaunas-based retail company, had selected a vendor based on a quote roughly 40% below a competing quote for what appeared to be the same e-commerce platform project, only to discover mid-project that the lower quote had assumed minimal edge-case handling and excluded post-launch support entirely, both of which the CFO had assumed were included, requiring costly change orders to add back.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Kaunas-based retail company had selected a vendor based on a quote roughly 40% below a competing quote for what appeared to be the same e-commerce platform project, only to discover mid-project that the lower quote had assumed minimal edge-case handling and excluded post-launch support entirely, both of which the CFO had assumed were included, requiring costly change orders to add back.
 
 Manifera's subsequent quote for the company's next project included an explicit scope breakdown across all four dimensions, allowing the CFO to directly compare it against a competing quote on genuinely equal terms for the first time. The company selected Manifera with full visibility into what was actually being purchased, avoiding the change-order surprises the earlier project had experienced.
-
-> *"We picked the cheaper quote and thought we were saving money. We were buying a smaller project and didn't know it. The second time, we made every vendor spell out exactly what was and wasn't included, and the real cost differences made a lot more sense once we could actually see them."*
-> - **CFO, Skaitmeninė Prekyba Kaunas UAB, Lithuania**
 
 ## Opaque Quote Comparison vs. Manifera's Explicitly-Scoped Quoting
 

@@ -43,16 +43,15 @@ The third is whether the vendor actually observed real field workers doing the j
 
 This is Dutch Management × Vietnamese Mastery - mobile development tested for field adoption, not just demo polish. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Romanian Manufacturing Firm's Abandoned Field App
 
-Tehnica Industrială Transilvania S.R.L., a manufacturing company based in Cluj-Napoca, Romania, had commissioned a polished field-service app that looked excellent in stakeholder demos, but field technician adoption collapsed within three weeks of launch because the app assumed constant connectivity and required cumbersome multi-screen data entry that slowed technicians down during time-pressured jobs.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A manufacturing company based in Cluj-Napoca, Romania had commissioned a polished field-service app that looked excellent in stakeholder demos, but field technician adoption collapsed within three weeks of launch because the app assumed constant connectivity and required cumbersome multi-screen data entry that slowed technicians down during time-pressured jobs.
 
 Manifera rebuilt the app around offline-first architecture with background sync and a streamlined, single-screen data-entry flow designed after directly observing technicians on actual job sites. Adoption reached 90% of active field technicians within the first month of the rebuilt app's launch, sustained over the following two quarters.
-
-> *"The first app photographed beautifully in every demo. Nobody in the field kept using it past the second week, because nobody who built it had actually watched a technician work a real job."*
-> - **CMO, Tehnica Industrială Transilvania S.R.L., Romania**
 
 ## Demo-Polished App vs. Manifera's Field-Adoption-Tested Build
 

@@ -45,16 +45,15 @@ A CTO who evaluates cloud migration services against this honest framework - und
 
 This is Dutch Management × Vietnamese Mastery: European honesty about what a migration approach actually delivers, paired with execution capacity that builds genuine cloud-native architecture where the economics justify it. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly scoped cloud migration services deliver on their actual cost and scalability promise.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Gothenburg Retailer's Costly Lift-and-Shift
 
-Digital Handel Göteborg AB, a Gothenburg-based retail company, had completed a lift-and-shift cloud migration expecting meaningful cost savings, only to find its monthly cloud bill running roughly 20% higher than its previous on-premise infrastructure cost, because the migrated infrastructure was provisioned to match on-premise capacity continuously rather than scaling with actual, highly variable retail traffic patterns.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Gothenburg-based retail company had completed a lift-and-shift cloud migration expecting meaningful cost savings, only to find its monthly cloud bill running roughly 20% higher than its previous on-premise infrastructure cost, because the migrated infrastructure was provisioned to match on-premise capacity continuously rather than scaling with actual, highly variable retail traffic patterns.
 
 Manifera helped redesign the company's highest-traffic-variance components around auto-scaling infrastructure, while leaving stable, low-variance components on their existing lift-and-shift configuration. The redesigned components' cost dropped by approximately 45%, bringing the overall cloud bill below the original on-premise cost while preserving the migration's other operational benefits.
-
-> *"We moved to the cloud expecting the bill to go down and watched it go up instead. Nobody had told us that just moving the same infrastructure doesn't actually save money - you have to redesign it to take advantage of what the cloud is actually good at."*
-> - **CTO, Digital Handel Göteborg AB, Sweden**
 
 ## Lift-and-Shift Migration vs. Manifera's Cloud-Native Redesign Approach
 

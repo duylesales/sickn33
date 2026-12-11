@@ -45,16 +45,15 @@ A CEO who applies these three practices - an honest pre-launch usage cost model,
 
 This is Dutch Management × Vietnamese Mastery: European rigor in forecasting and monitoring the genuinely hard-to-predict cost variable, paired with execution capacity that designs for cost efficiency from the first technical decision. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how proactive cost management prevents an AI application's ongoing costs from undermining its return on investment.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Split Travel Company's Underestimated Ongoing Costs
 
-Digitalna Putovanja Split d.o.o., a Split-based travel-technology company, had budgeted an AI-powered itinerary-planning application around a carefully scoped development cost, with a rough, unexamined placeholder for ongoing model usage costs, only to discover actual usage costs three months post-launch running nearly triple the placeholder estimate as adoption exceeded initial projections and typical requests proved more complex than anticipated.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Split-based travel-technology company had budgeted an AI-powered itinerary-planning application around a carefully scoped development cost, with a rough, unexamined placeholder for ongoing model usage costs, only to discover actual usage costs three months post-launch running nearly triple the placeholder estimate as adoption exceeded initial projections and typical requests proved more complex than anticipated.
 
 Manifera helped redesign the application's technical approach to route simpler requests to a lower-cost model tier, reserving the most expensive model specifically for genuinely complex requests, alongside a caching layer for common itinerary patterns. The combined changes reduced ongoing per-interaction cost by approximately 55% without a noticeable change in output quality.
-
-> *"We budgeted the build carefully and guessed at the running cost. The guess was wrong by a lot. Once we actually designed for cost, using cheaper models where they were good enough and only paying for the expensive one when we needed it, the ongoing bill became something we could actually plan around."*
-> - **CEO, Digitalna Putovanja Split d.o.o., Croatia**
 
 ## Placeholder-Cost Budgeting vs. Manifera's Managed Usage-Cost Approach
 

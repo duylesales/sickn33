@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision scale di
 
 This is Dutch Management × Vietnamese Mastery applied to creator payout platform development itself: governance that scopes ledger architecture around genuine accuracy and trust requirements from the start, paired with execution capable of building sophisticated, failure-resilient financial infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for creator payout platforms.
 
-## Case Study: An Espoo Platform's Ledger Architecture Correction
+## Illustrative Scenario: An Espoo Platform's Ledger Architecture Correction
 
-Sisällöntekijämaksut Espoo, an Espoo-based creator payout platform, had built an initial payout pipeline around direct, fire-and-forget submission to its payment rail, sufficient to demonstrate core functionality during development testing against a stable connection with a handful of internal test creators. Once the platform scaled to real creator volume aggregating ad revenue, tips, and brand-deal disbursements, a routine payment-rail timeout during a batch payout run produced a wave of duplicate payments to some creators and, in several cases, payouts that silently failed to reach creators at all.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An Espoo-based creator payout platform had built an initial payout pipeline around direct, fire-and-forget submission to its payment rail, sufficient to demonstrate core functionality during development testing against a stable connection with a handful of internal test creators. Once the platform scaled to real creator volume aggregating ad revenue, tips, and brand-deal disbursements, a routine payment-rail timeout during a batch payout run produced a wave of duplicate payments to some creators and, in several cases, payouts that silently failed to reach creators at all.
 
 Manifera's Amsterdam team rebuilt the platform's earnings-to-payout pipeline around an append-only ledger with idempotency keys on every payout attempt, alongside an ongoing reconciliation engine comparing ledger state against the payment rail's actual settlement records, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"We'd tested payouts dozens of times on our own accounts and everything always just worked. It wasn't until we hit real volume and a routine network timeout during a live batch run that we understood our system had no real way to know whether a payout it thought failed had actually gone through."*
-> - **CTO, Sisällöntekijämaksut Espoo**
-
-Sisällöntekijämaksut Espoo's rebuilt pipeline has processed its subsequent payout cycles without a single duplicate or lost payment, and the platform now runs simulated network-failure testing against every payout pipeline change before deployment, not just clean-network functional testing.
+The company's rebuilt pipeline has processed its subsequent payout cycles without a single duplicate or lost payment, and the platform now runs simulated network-failure testing against every payout pipeline change before deployment, not just clean-network functional testing.
 
 ## Naive Fire-and-Forget Submission vs. Idempotent Ledger Architecture
 

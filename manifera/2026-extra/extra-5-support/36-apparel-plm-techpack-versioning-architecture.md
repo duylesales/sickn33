@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to apparel PLM platform development itself: governance that scopes tech-pack architecture around genuine multi-team concurrency and revision-integrity requirements from the start, paired with execution capable of building sophisticated, versioned specification infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for apparel product lifecycle management platforms.
 
-## Case Study: A Brno Brand's Tech-Pack Architecture Correction
+## Illustrative Scenario: A Brno Brand's Tech-Pack Architecture Correction
 
-Módní Specifikace Brno, a Brno-based fashion brand, had built an initial PLM platform around a single mutable tech-pack record per style, sufficient to demonstrate core specification-management functionality during early internal testing where a small team edited tech-packs one at a time, deliberately avoiding simultaneous edits to the same style. Once the brand ran its first genuinely compressed multi-collection development season, a factory production run proceeded against a tech-pack that reflected a sourcing team's material substitution but not a subsequent design fit correction, producing a costly reworked production batch.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Brno-based fashion brand had built an initial PLM platform around a single mutable tech-pack record per style, sufficient to demonstrate core specification-management functionality during early internal testing where a small team edited tech-packs one at a time, deliberately avoiding simultaneous edits to the same style. Once the brand ran its first genuinely compressed multi-collection development season, a factory production run proceeded against a tech-pack that reflected a sourcing team's material substitution but not a subsequent design fit correction, producing a costly reworked production batch.
 
 Manifera's Amsterdam team rebuilt the platform's core tech-pack architecture around distinct, addressable versions and branch-and-merge logic supporting concurrent design, sourcing, and QA edits, restructuring factory-facing export handling to reference only the current, reconciled version explicitly, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we were never actually revising the same style at the same time. It wasn't until an entire season's worth of styles were moving through design, sourcing, and QA simultaneously that we understood the problem wasn't any single team's process, it was that our tech-pack system was never built to handle real concurrent revision in the first place."*
-> - **CTO, Módní Specifikace Brno**
-
-Módní Specifikace Brno completed its next compressed development season without a single factory production run against a stale or conflicting tech-pack version, and the brand now treats version reconciliation as a standard checkpoint before any tech-pack is released to a factory, not just an assumed outcome of careful individual editing.
+The company completed its next compressed development season without a single factory production run against a stale or conflicting tech-pack version, and the brand now treats version reconciliation as a standard checkpoint before any tech-pack is released to a factory, not just an assumed outcome of careful individual editing.
 
 ## Single Mutable Record vs. Versioned, Branching Tech-Pack Architecture
 

@@ -45,16 +45,15 @@ Most software vendor evaluation checklists a CTO finds online cover the obvious 
 
 This is Dutch Management × Vietnamese Mastery: European contractual clarity on IP and governance answering exactly the due diligence questions a real checklist should ask, paired with execution capacity whose practices hold up to direct technical scrutiny. Learn more about [Manifera's dedicated teams](https://www.manifera.com/services/dedicated-teams/) and how a rigorous vendor evaluation should look past the pitch to the operational specifics that actually matter.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Bologna Manufacturer's Ambiguous IP Discovery
 
-Bologna Tecnologie Srl, an Italian manufacturing software buyer, had worked with a previous vendor for over a year before discovering, during a fundraising due diligence process, that the contract's IP assignment language was ambiguous enough that the vendor could plausibly claim partial rights to reusable components built during the engagement - a gap that hadn't mattered until an investor's legal team flagged it as a material risk.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+An Italian manufacturing software buyer had worked with a previous vendor for over a year before discovering, during a fundraising due diligence process, that the contract's IP assignment language was ambiguous enough that the vendor could plausibly claim partial rights to reusable components built during the engagement - a gap that hadn't mattered until an investor's legal team flagged it as a material risk.
 
 Manifera was engaged for the company's next major project with explicit, unambiguous IP assignment terms reviewed by the CTO's own legal counsel before work began, along with documented evidence of code review practices and access control policies the CTO could independently verify. The fundraising process that followed cleared technical due diligence without a single IP-related flag.
-
-> *"We didn't find the IP problem until an investor's lawyer found it for us. That's the worst possible way to learn your vendor checklist had a gap. This time we asked the hard questions upfront, in writing, before any code got written."*
-> - **CTO, Bologna Tecnologie Srl, Italy**
 
 ## Standard Vendor Checklist vs. Manifera's Operational Due Diligence
 

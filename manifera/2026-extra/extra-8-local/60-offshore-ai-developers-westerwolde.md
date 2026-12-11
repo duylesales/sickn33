@@ -73,16 +73,15 @@ Westerwolde is a rural municipality in Groningen along the German border, charac
 
 This structure directly answers the core CFO objection to offshore engagement - governance and control stay Dutch-based, while the actual scarce capacity is sourced from where it's actually available. Review the model on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Rural-Region Manufacturer's Nine-Month Failed Search
 
-Heidefeld Antriebstechnik GmbH, a precision-components manufacturer based in a rural part of Lower Saxony near the Dutch border, had spent nine months and roughly €18,000 in recruiting fees trying to hire a single machine-learning engineer for a predictive-maintenance initiative, without a single candidate accepting an offer, as every strong candidate preferred an opportunity in Hamburg or Hannover over relocating to a rural manufacturing town. The CFO had begun to believe the initiative simply wasn't achievable given the company's location.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A precision-components manufacturer based in a rural part of Lower Saxony near the Dutch border had spent nine months and roughly €18,000 in recruiting fees trying to hire a single machine-learning engineer for a predictive-maintenance initiative, without a single candidate accepting an offer, as every strong candidate preferred an opportunity in Hamburg or Hannover over relocating to a rural manufacturing town. The CFO had begun to believe the initiative simply wasn't achievable given the company's location.
 
 Manifera proposed a governed offshore AI development pod, with a Dutch-based architectural lead owning the predictive-maintenance model's data governance and validation requirements while a Ho Chi Minh City pod supplied the machine learning engineering capacity itself. The pod began contributing within three weeks of contract signature, and the company's first predictive-maintenance model reached a production pilot within ten weeks - faster than the failed local search alone had already taken, with a working model to show for it.
-
-> *"We spent nine months and a recruiting fee we don't like to think about, and got nothing. The offshore pod had a working pilot running in ten weeks. That comparison isn't close, once you actually count everything the local search cost us."*
-> - **CFO, Heidefeld Antriebstechnik GmbH, Germany**
 
 ## Repeated Local Hiring Attempts vs. Manifera's Governed Offshore AI Pod
 

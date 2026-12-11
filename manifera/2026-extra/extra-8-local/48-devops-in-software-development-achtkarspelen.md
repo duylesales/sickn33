@@ -73,16 +73,15 @@ Achtkarspelen is a rural municipality in northeast Friesland whose name - meanin
 
 This pairing keeps the judgment about what matters most to monitor under Dutch-based architectural ownership while a dedicated offshore pod builds and maintains the observability stack itself. Read more on Manifera's [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A German Precision-Agriculture Software Vendor's Detection Gap
 
-Moorwiek Agrardigital GmbH, a small precision-agriculture software vendor based in Lower Saxony serving grain and dairy farms, had spent two growing seasons learning about failed soil-sensor data syncs almost exclusively through farmer phone calls, often a full day or more after the failure began. The CTO had invested in infrastructure dashboards that looked comprehensive but had never actually alerted on the one metric that mattered: sensor-data sync success rate per farm.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A small precision-agriculture software vendor based in Lower Saxony serving grain and dairy farms had spent two growing seasons learning about failed soil-sensor data syncs almost exclusively through farmer phone calls, often a full day or more after the failure began. The CTO had invested in infrastructure dashboards that looked comprehensive but had never actually alerted on the one metric that mattered: sensor-data sync success rate per farm.
 
 Manifera implemented structured logging with correlation IDs across the sensor-ingestion pipeline, built a dedicated sync-success-rate dashboard with context-rich alerting, and added synthetic monitoring that simulated a sensor sync every fifteen minutes regardless of real farm activity. Within the first full growing season under the new observability stack, the team detected and resolved every sync failure internally before a single farmer needed to call in.
-
-> *"We had dashboards for years. We just didn't have the one alert that actually mattered. Now we know about a problem before a farmer ever notices their data is stale."*
-> - **VP of Engineering, Moorwiek Agrardigital GmbH, Germany**
 
 ## Dashboard-Heavy Monitoring vs. Manifera's Transaction-Level Observability
 

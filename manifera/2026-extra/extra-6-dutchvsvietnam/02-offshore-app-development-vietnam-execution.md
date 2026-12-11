@@ -47,16 +47,15 @@ The fifth, and the one most sales decks obscure entirely, is what sits above the
 
 This is Dutch Management × Vietnamese Mastery in practice - European governance discipline layered over a Ho Chi Minh City team built specifically to serve EU-based product organizations. VPs of Engineering doing real vendor diligence can review the model on Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Lyon Insurtech's Vendor Reset
 
-Fontenay Assurance Digitale, a Lyon-based insurtech scaling its claims-processing app across three EU markets, had already run four months with a different Vietnam-based vendor before their VP of Engineering escalated internally: sprint velocity had never stabilized, code review discipline was inconsistent engineer to engineer, and two "senior" developers turned out to have under eighteen months of production experience each.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Lyon-based insurtech scaling its claims-processing app across three EU markets had already run four months with a different Vietnam-based vendor before their VP of Engineering escalated internally: sprint velocity had never stabilized, code review discipline was inconsistent engineer to engineer, and two "senior" developers turned out to have under eighteen months of production experience each.
 
 Manifera ran a technical audit of the existing codebase, restaffed with a verified-senior pod including a tech lead with prior EU fintech delivery experience, and put Amsterdam-based architecture review in place before further feature work shipped. Sprint velocity became predictable within four weeks, defect rates during UAT dropped by more than half compared to the prior vendor's output, and the claims-processing module that had stalled for two months shipped six weeks after the reset.
-
-> *"The previous vendor's engineers weren't bad people - they just weren't who the deck said they were. Someone finally checked."*
-> - **VP of Engineering, Fontenay Assurance Digitale, Lyon**
 
 ## Unvetted Vietnam Vendor vs. Manifera Pod
 

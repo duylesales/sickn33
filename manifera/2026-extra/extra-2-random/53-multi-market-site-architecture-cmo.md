@@ -43,16 +43,15 @@ The third mandate is a shared component library with strict brand governance bui
 
 This is Dutch Management × Vietnamese Mastery: European architectural rigor paired with execution capacity that can rebuild a market-launch pipeline in months instead of years. Learn more about [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) and how multi-market architecture pods are structured.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna-Based Insurtech's Expansion Bottleneck
 
-Alpenfeld Assurance, a Vienna-headquartered insurtech expanding across Central and Eastern Europe, had launched four markets on a monolithic WordPress instance with country-specific template forks. Each new market took the internal web team nearly three months, and by the time the fifth market was scoped, the CMO's expansion timeline had already slipped a full quarter, with the board asking pointed questions about why "just adding a country" took longer than building the original product.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Vienna-headquartered insurtech expanding across Central and Eastern Europe had launched four markets on a monolithic WordPress instance with country-specific template forks. Each new market took the internal web team nearly three months, and by the time the fifth market was scoped, the CMO's expansion timeline had already slipped a full quarter, with the board asking pointed questions about why "just adding a country" took longer than building the original product.
 
 Manifera re-architected the site on a headless CMS with a shared component library and market-specific content entries, integrated directly with Alpenfeld's translation-management and marketing-automation platforms. The next three markets launched in under three weeks each, entirely through content-team self-service, with the central engineering team involved only for the initial architecture and ongoing governance.
-
-> *"Market five took us three months. Markets six through eight took us three weeks each. That's the difference between an architecture problem and a resourcing problem."*
-> - **CMO, Alpenfeld Assurance**
 
 ## Legacy Agency vs. Manifera Pod
 

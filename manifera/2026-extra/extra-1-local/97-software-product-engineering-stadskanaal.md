@@ -43,16 +43,15 @@ The third is recognizing that the team building and maintaining a core product p
 
 This is Dutch Management × Vietnamese Mastery - software product engineering funded and structured like the core infrastructure it actually is. Review the model on Manifera's [offshore software development](https://www.manifera.com/services/offshore-software-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Finnish Renewable-Energy Firm's Underfunded Core Platform
 
-Uusiutuva Energia Suomi Oy, a renewable-energy technology company based in Oulu, Finland, had budgeted its core energy-management platform using internal-IT-style assumptions, with minimal ongoing investment after the initial build. Over two years, accumulated technical debt gradually degraded platform reliability and slowed feature delivery, and the CFO didn't recognize the pattern as a budget problem until customer churn data connected directly back to platform performance issues.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A renewable-energy technology company based in Oulu, Finland had budgeted its core energy-management platform using internal-IT-style assumptions, with minimal ongoing investment after the initial build. Over two years, accumulated technical debt gradually degraded platform reliability and slowed feature delivery, and the CFO didn't recognize the pattern as a budget problem until customer churn data connected directly back to platform performance issues.
 
 Manifera restructured the engagement around treating the platform as core product infrastructure, with an ongoing reliability and technical-debt budget explicitly built into the engagement, and a long-tenure team structure providing institutional continuity. Platform reliability metrics recovered over the following two quarters, and the CFO reported the revised budget model, while higher than the original IT-style allocation, was materially lower than the cost of the customer churn the underfunded platform had been quietly causing.
-
-> *"We budgeted it like an internal tool because that's the habit we brought from every other IT line item. It was never an internal tool. It was the product, and once we funded it like the product, the churn problem actually started reversing."*
-> - **CFO, Uusiutuva Energia Suomi Oy, Finland**
 
 ## Internal-IT-Style Budgeting vs. Manifera's Core-Product Investment Model
 

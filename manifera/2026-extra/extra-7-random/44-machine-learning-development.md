@@ -45,16 +45,15 @@ A CTO scoping machine learning development should explicitly plan for this distr
 
 This is Dutch Management × Vietnamese Mastery: European rigor in scoping where genuine machine learning effort belongs, paired with execution capacity that builds the data foundation a model's real-world performance depends on. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how properly scoped machine learning development avoids underestimating the data work that actually determines project success.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Brno Manufacturer's Data-Underestimated ML Project
 
-Výrobní Systémy Brno a.s., a Brno-based manufacturer, had scoped a predictive-maintenance machine learning project around model-selection and training effort, budgeting a small fraction of the timeline for data preparation, only to discover the sensor data feeding the model was scattered across incompatible legacy systems requiring several months of pipeline work before any model training could genuinely begin.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Brno-based manufacturer had scoped a predictive-maintenance machine learning project around model-selection and training effort, budgeting a small fraction of the timeline for data preparation, only to discover the sensor data feeding the model was scattered across incompatible legacy systems requiring several months of pipeline work before any model training could genuinely begin.
 
 Manifera's subsequent scoping for the company's next ML initiative allocated roughly 70% of the project timeline explicitly to data pipeline and feature engineering work upfront, with model training treated as a smaller, later phase. The project delivered within its revised estimate, with no mid-project data-related surprises.
-
-> *"We planned like the model was the project and the data was a preliminary step. It turned out the data was almost the whole project. Once we planned it that way from the start, we stopped being surprised by how long everything was taking."*
-> - **CTO, Výrobní Systémy Brno a.s., Czech Republic**
 
 ## Model-Focused Scoping vs. Manifera's Data-Weighted ML Scoping
 

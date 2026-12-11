@@ -54,14 +54,13 @@ Psychologists Amos Tversky and Daniel Kahneman, in research on judgment under un
 
 This is Dutch Management × Vietnamese Mastery applied to the proximity question itself: European-hours accessibility that delivers what "near me" is actually seeking, paired with execution excellence that doesn't depend on physical distance to be reliable. Learn about [Manifera's way of working](https://www.manifera.com/about-us/our-way-of-working/) across distance.
 
-## Case Study: A Rotterdam Founder's Search Reframe
+## Illustrative Scenario: A Rotterdam Founder's Search Reframe
 
-A founder at Rotterdam-based startup Havenkoers had initially searched exclusively for "software development company near me," shortlisting three local vendors whose portfolios and pricing didn't fit her project's specific complexity, before a colleague suggested broadening the search based on actual fit rather than geography.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A founder at a Rotterdam-based startup had initially searched exclusively for "software development company near me," shortlisting three local vendors whose portfolios and pricing didn't fit her project's specific complexity, before a colleague suggested broadening the search based on actual fit rather than geography.
 
 Manifera, despite being headquartered in Amsterdam rather than strictly "near" Rotterdam in the way a hyperlocal search implied, and executing primarily from Ho Chi Minh City, offered a technical fit and track record the three local options hadn't matched. The founder noted that daily communication with the Amsterdam-based project lead felt, practically, no different from working with a local vendor.
-
-> *"I'd assumed 'near me' meant 'easier to work with.' The actual determining factor turned out to be process and responsiveness, which had nothing to do with which city anyone was sitting in."*
-> - **Founder, Havenkoers**
 
 She now specifically flags "near me" as a phrase worth double-checking whenever she catches herself using it in any vendor search, business or otherwise, treating the ease of picturing a nearby option as a prompt to look harder rather than as a genuine point in that option's favor.
 

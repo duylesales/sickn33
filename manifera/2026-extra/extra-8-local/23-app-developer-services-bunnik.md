@@ -52,16 +52,15 @@ Bunnik's location next to Utrecht Science Park means a fair number of the founde
 
 This is a bridge between European product judgment and Vietnam's build velocity - a first version fast enough to fundraise on and solid enough to survive contact with a real investor's account-creation flow. See how Manifera approaches first builds on the [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Norwegian Aviation-Analytics Founder's Investor Demo
 
-Fjordwing Aviation Analytics AS, an early-stage flight-operations analytics startup based in Bergen, Norway, had built its first product using three different freelancers found through general marketplaces, none coordinating with each other and no single owner of the data model. The demo path worked well in rehearsal. During a live investor meeting, a data-import flow the founder hadn't personally tested crashed on a file format edge case none of the freelancers had accounted for.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+An early-stage flight-operations analytics startup based in Bergen, Norway had built its first product using three different freelancers found through general marketplaces, none coordinating with each other and no single owner of the data model. The demo path worked well in rehearsal. During a live investor meeting, a data-import flow the founder hadn't personally tested crashed on a file format edge case none of the freelancers had accounted for.
 
 Manifera rebuilt the core data-import and analytics pipeline as a properly owned, tested module with real error handling, while leaving the founder's original UI largely intact. The founder's next investor demo included the exact same import flow, deliberately, this time tested against a range of real airline data formats in advance.
-
-> *"The UI was never the problem. Nobody had actually owned the part of the product that mattered most, and we didn't find that out until it mattered most."*
-> - **Founder, Fjordwing Aviation Analytics AS, Norway**
 
 ## Freelance Patchwork vs. Manifera Autonomous Pod
 

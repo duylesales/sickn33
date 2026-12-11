@@ -45,16 +45,15 @@ A VP of Engineering running three outsourced development vendors typically manag
 
 This is Dutch Management × Vietnamese Mastery: European rigor in structuring a vendor portfolio by real risk, paired with execution discipline that keeps a client's knowledge continuity intact regardless of any one person's availability. Learn more about [Manifera's dedicated teams](https://www.manifera.com/services/dedicated-teams/) and how a well-governed vendor relationship reduces the operational risk of outsourced development capacity.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Vienna Fintech's Single-Vendor Blind Spot
 
-Alpine Systemtechnik GmbH, a Vienna-based fintech platform provider, had concentrated roughly half its engineering capacity with a single outsourced vendor managed through nothing more formal than a weekly call with one account manager, and discovered the exposure only when that account manager left the vendor and delivery quality quietly degraded for two months before anyone at Alpine noticed the pattern.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Vienna-based fintech platform provider had concentrated roughly half its engineering capacity with a single outsourced vendor managed through nothing more formal than a weekly call with one account manager, and discovered the exposure only when that account manager left the vendor and delivery quality quietly degraded for two months before anyone at Alpine noticed the pattern.
 
 Manifera was engaged to take over the core platform work and, critically, to structure the relationship with the continuity mechanisms the previous arrangement had lacked - named escalation contacts at two severity levels, documented architecture ownership accessible to Alpine independently of any single engineer, and a quarterly knowledge-continuity review. Alpine's VP of Engineering now has visibility into vendor health that doesn't depend on self-reported status updates.
-
-> *"We didn't have a vendor management problem until we had a vendor management crisis, and by then we'd lost two months without realizing it. What we needed wasn't a better relationship with the vendor - it was a structure that didn't depend on any one person at the vendor staying in their job."*
-> - **VP of Engineering, Alpine Systemtechnik GmbH, Austria**
 
 ## Uniform Vendor Oversight vs. Manifera's Tiered Vendor Governance
 

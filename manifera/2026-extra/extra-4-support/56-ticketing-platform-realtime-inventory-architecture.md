@@ -57,16 +57,15 @@ It's worth being specific that the stakes of this architecture decision vary mea
 
 This is Dutch Management × Vietnamese Mastery applied to ticketing platform development itself: governance that scopes reservation architecture around genuine fairness and reliability requirements from the start, paired with execution capable of building sophisticated, high-concurrency reservation infrastructure. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for high-demand ticketing platforms.
 
-## Case Study: A Tartu Platform's Inventory Architecture Correction
+## Illustrative Scenario: A Tartu Platform's Inventory Architecture Correction
 
-Digitaalne Piletimüük Tartu, a Tartu-based ticketing platform, had built an initial reservation system around naive, check-then-lock inventory handling, sufficient to demonstrate core checkout functionality during early internal testing with a handful of team members selecting different, pre-agreed seats. Once the platform launched its first genuinely high-demand on-sale for a well-known regional artist, buyer complaints consistently cited seats disappearing at checkout and, in a handful of visible cases, duplicate confirmation emails for the same seat.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Tartu-based ticketing platform had built an initial reservation system around naive, check-then-lock inventory handling, sufficient to demonstrate core checkout functionality during early internal testing with a handful of team members selecting different, pre-agreed seats. Once the platform launched its first genuinely high-demand on-sale for a well-known regional artist, buyer complaints consistently cited seats disappearing at checkout and, in a handful of visible cases, duplicate confirmation emails for the same seat.
 
 Manifera's Amsterdam team rebuilt the platform's core reservation architecture around atomic, short-lived seat locks and a virtual waiting room admitting buyers at a controlled rate, restructuring checkout handling and inventory reconciliation to support the lock-then-confirm pattern, a substantial rework of systems that had been built without this architecture in mind.
 
-> *"In our own testing everything worked because we were never actually competing with each other for the same seat. It wasn't until real fans were all refreshing for the same show that we understood the problem wasn't our checkout flow, it was that our inventory system was never built to handle real contention in the first place."*
-> - **CTO, Digitaalne Piletimüük Tartu**
-
-Digitaalne Piletimüük Tartu's rebuilt platform handled its next high-demand on-sale without a single double-sold seat, and the platform now load-tests every new on-sale configuration against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
+The company's rebuilt platform handled its next high-demand on-sale without a single double-sold seat, and the platform now load-tests every new on-sale configuration against genuinely simulated concurrent demand before going live, not just orderly internal walkthroughs.
 
 ## Naive Inventory Handling vs. Locked, Fair Reservation Architecture
 

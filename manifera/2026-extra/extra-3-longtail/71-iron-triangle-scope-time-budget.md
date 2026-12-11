@@ -54,16 +54,15 @@ Barnes's framework has been refined and extended considerably since 1969 - some 
 
 This is Dutch Management × Vietnamese Mastery applied to the fundamental project constraint itself: governance that makes the trade-off explicit and negotiated, paired with execution that reports impact transparently rather than quietly compensating for scope creep with unsustainable effort. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) scoping process.
 
-## Case Study: A Uppsala Founder's Prioritization Conversation
+## Illustrative Scenario: A Uppsala Founder's Prioritization Conversation
 
-A founder at Uppsala-based startup Fyrisdata approached Manifera with a feature list, an eight-week deadline tied to an investor demo, and a fixed budget, presenting all three as equally non-negotiable. Rather than accepting the brief as stated, Manifera's Amsterdam team walked through each constraint directly, asking which was genuinely fixed versus which had been assumed fixed without being explicitly tested.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A founder at a Uppsala-based startup approached Manifera with a feature list, an eight-week deadline tied to an investor demo, and a fixed budget, presenting all three as equally non-negotiable. Rather than accepting the brief as stated, Manifera's Amsterdam team walked through each constraint directly, asking which was genuinely fixed versus which had been assumed fixed without being explicitly tested.
 
 The deadline, tied to a real investor event, turned out to be genuinely immovable. The budget had modest flexibility the founder hadn't initially disclosed. Working from that clarified picture, the team scoped a reduced feature set that fit the true budget and timeline, deferring several lower-priority items to a second phase after the demo rather than attempting to compress all of them into the original eight weeks.
 
-> *"I'd presented all three as fixed because admitting any of them had flexibility felt like giving something up. Once we actually talked through it, giving up the illusion of 'everything, now, cheap' got me a demo that actually worked."*
-> - **Founder, Fyrisdata**
-
-Fyrisdata's founder now explicitly ranks scope, time, and budget by genuine flexibility before any vendor conversation, rather than presenting all three as equally fixed by default - describing the exercise, half-jokingly, as finally taking Barnes's fifty-year-old triangle seriously instead of hoping his specific project would somehow be the exception to it.
+The company's founder now explicitly ranks scope, time, and budget by genuine flexibility before any vendor conversation, rather than presenting all three as equally fixed by default - describing the exercise, half-jokingly, as finally taking Barnes's fifty-year-old triangle seriously instead of hoping his specific project would somehow be the exception to it.
 
 ## Fixing Two of Three: What Gets Determined
 

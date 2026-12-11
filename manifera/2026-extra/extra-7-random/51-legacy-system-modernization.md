@@ -45,16 +45,15 @@ A CTO should reserve a full rewrite specifically for cases where the legacy syst
 
 This is Dutch Management × Vietnamese Mastery: European rigor in choosing the lowest-risk modernization approach that genuinely fits the situation, paired with execution capacity that delivers incremental modernization without the all-or-nothing risk of a full rewrite. Learn more about [Manifera's custom software development](https://www.manifera.com/services/custom-software-development/) and how incremental legacy modernization delivers real value with considerably less project risk than a full rewrite.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Aarhus Manufacturer's Abandoned Rewrite
 
-Industrisystemer Aarhus A/S, a Aarhus-based manufacturer, had committed to a full rewrite of its production-scheduling legacy system, only to abandon the effort after fourteen months when the rewrite's true scope - rediscovering years of undocumented scheduling exceptions and edge cases - proved far larger than initially estimated, leaving the company having spent significant budget with nothing shippable to show for it.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Aarhus-based manufacturer had committed to a full rewrite of its production-scheduling legacy system, only to abandon the effort after fourteen months when the rewrite's true scope - rediscovering years of undocumented scheduling exceptions and edge cases - proved far larger than initially estimated, leaving the company having spent significant budget with nothing shippable to show for it.
 
 Manifera helped restart the modernization using a strangler-fig approach, incrementally replacing the legacy system's most fragile, frequently-problematic scheduling modules first while leaving stable components untouched, with each piece validated in production before the next was tackled. The company saw its first genuinely modernized, production-validated component within six weeks, with the full transition completing over the following year without ever leaving the business without a functioning system.
-
-> *"We tried to rewrite everything at once and got fourteen months in with nothing to show for it except a much smaller budget. The second approach gave us something working in weeks, not months, and we never had a moment where nothing actually worked."*
-> - **CTO, Industrisystemer Aarhus A/S, Denmark**
 
 ## Full Rewrite vs. Manifera's Incremental Modernization
 

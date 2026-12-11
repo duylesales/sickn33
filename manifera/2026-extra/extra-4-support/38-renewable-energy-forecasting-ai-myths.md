@@ -58,16 +58,15 @@ This distinction matters directly for how a founder should think about product c
 
 This is Dutch Management × Vietnamese Mastery applied to renewable energy forecasting product development itself: governance that scopes forecasting around genuine physical and meteorological complexity rather than a generic time-series framing, paired with execution capable of building technology-specific, honestly-calibrated forecasting systems. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for renewable energy technology products.
 
-## Case Study: A Kaunas Startup's Recalibrated Forecasting Approach
+## Illustrative Scenario: A Kaunas Startup's Recalibrated Forecasting Approach
 
-Vėjo Prognozė, a Kaunas-based energy technology startup, had built an initial forecasting product using a single generic model applied to both solar and wind customer sites, marketed with an impressive average accuracy statistic that masked meaningfully weaker performance during rapid, high-stakes generation drop events specifically - exactly the conditions its trading desk customers cared about most for real decision-making.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Kaunas-based energy technology startup had built an initial forecasting product using a single generic model applied to both solar and wind customer sites, marketed with an impressive average accuracy statistic that masked meaningfully weaker performance during rapid, high-stakes generation drop events specifically - exactly the conditions its trading desk customers cared about most for real decision-making.
 
 Manifera's Amsterdam team, engaged to rework the product alongside a meteorologist consultant, built genuinely separate solar and wind forecasting models reflecting each technology's specific physical relationships, and added explicit evaluation and reporting of model performance during high-stakes rapid-change conditions, rather than relying on a single average accuracy statistic.
 
-> *"Our average accuracy number looked great in every sales conversation. It took a customer's trading desk actually losing money on a forecast miss during a critical hour to show us that number was hiding exactly the weakness that mattered most to them."*
-> - **Co-Founder, Vėjo Prognozė**
-
-Vėjo Prognozė now reports high-stakes-condition accuracy alongside general accuracy metrics as a standard part of its customer reporting, and its technology-specific model rebuild measurably improved performance during the rapid-change conditions its trading customers weight most heavily in their own decision-making.
+The company now reports high-stakes-condition accuracy alongside general accuracy metrics as a standard part of its customer reporting, and its technology-specific model rebuild measurably improved performance during the rapid-change conditions its trading customers weight most heavily in their own decision-making.
 
 ## Common Assumption vs. What Reliable Renewable Forecasting Actually Requires
 

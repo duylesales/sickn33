@@ -1,17 +1,31 @@
-🚨 You spent 3 months perfecting your vacation rental app app UI. But on launch day, an operational bottleneck stalls your growth because the backend can't adapt. 📱⚡
+🏡 Vacation rental platform check. One point per yes.
 
-**The Pain Points:**
-❌ **Hardcoded App Binary Assumptions:** Hardcoding configurations and business logic in client apps locks operational updates behind multi-day App Store review cycles.
-❌ **Aggregate Metric Blindness:** Tracking only high-level totals hides the specific drop-off points where users abandon critical conversion funnels.
-❌ **Zero Live Experimentation:** Guessing product improvements instead of running data-driven A/B tests with real user segments.
+**1. Registration numbers**
+Since 20 May 2026, EU Regulation 2024/1028 requires platforms to let hosts display registration numbers where required, check them, share activity data with authorities and remove listings on request. Ready?
 
-**The Manifera Solution:**
-✅ **Server-Driven Remote Configuration:** Update pricing, workflows, and catalog items instantly in real time without shipping new app builds.
-✅ **Granular Funnel Event Telemetry:** Captures micro-actions across every user flow so you can diagnose and fix conversion leaks immediately.
-✅ **Native A/B Testing Infrastructure:** Experiment with layouts, pricing models, and onboarding steps backed by live cohort analytics.
+**2. Local rules in configuration**
+Night caps, guest limits, permits and tourist tax stored per location, not in code. Amsterdam alone combines a cap on rental nights per year, a registration number and a notification for each stay.
 
-Stop compromising on engineering rigor. Build software designed for production from day one! 🛡️
+**3. Nights counted across all channels**
+So a booking that would exceed a cap is blocked wherever it comes from.
 
-👉 Read the non-technical founder's guide to building a vacation rental app app: https://www.manifera.com/blog/vacation-rental-app-founder-guide
+**4. Real-time channel sync**
+API connections through a channel manager, not only calendar files that update at intervals. One source of truth for availability, and alerts when an update fails.
 
-#HospitalityTech #CustomSoftware #SoftwareArchitecture #CTO #SoftwareEngineering #TechLeadership #Manifera
+**5. Full price early**
+Cleaning fees and taxes shown before checkout, not as a surprise at the end.
+
+**6. Balances that do not fail**
+Cards saved at booking for later merchant-initiated charges, so balance payments and damage charges go through.
+
+**7. DAC7 data**
+Host details, property address and income collected for annual reporting if you are a platform in scope.
+
+**8. Tight turnovers flagged**
+Check-out at 11:00, check-in at 15:00, cleaner availability confirmed in advance.
+
+**Score:** 7 or 8, ready to scale. 4 to 6, fix the gaps. Below 4, expect double bookings and fines.
+
+👉 Read the guide: https://www.manifera.com/blog/vacation-rental-app-founder-guide
+
+#VacationRental #ShortTermRental #HospitalityTech #PropTech #Manifera

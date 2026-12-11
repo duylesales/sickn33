@@ -43,16 +43,15 @@ The third mandate is a recurring tag-audit pipeline, not a one-time compliance p
 
 This is Dutch Management × Vietnamese Mastery: European regulatory judgment paired with execution capacity that can work through a 20-30 tag audit in weeks instead of quarters. See [Manifera's offshore software development teams](https://www.manifera.com/services/offshore-software-development/) for how compliance-critical integration pods are staffed.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Ghent B2B SaaS Company's Quiet Exposure
 
-Voorhoede Analytics, a Ghent-based B2B SaaS provider selling into regulated European industries, discovered during a routine enterprise-prospect security questionnaire that its consent-management platform was displaying a fully GDPR-compliant banner while eleven of its nineteen marketing tags fired unconditionally on page load, entirely ignoring the visitor's consent choice. The gap had been invisible for over a year because the banner itself tested clean in every manual QA pass - nobody had checked what the network tab actually showed.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Ghent-based B2B SaaS provider selling into regulated European industries discovered during a routine enterprise-prospect security questionnaire that its consent-management platform was displaying a fully GDPR-compliant banner while eleven of its nineteen marketing tags fired unconditionally on page load, entirely ignoring the visitor's consent choice. The gap had been invisible for over a year because the banner itself tested clean in every manual QA pass - nobody had checked what the network tab actually showed.
 
 Manifera ran a full tag audit, rebuilt the consent-gating layer at the tag-manager level so every script execution now checks consent state server-side before firing, and instrumented an audit-trail pipeline linking consent records to tag-firing logs for compliance reporting. The rebuild was completed in five weeks, in time for the enterprise prospect's security review, and Voorhoede closed the deal it had been at risk of losing over the exact gap the audit uncovered.
-
-> *"We thought we were compliant because the banner looked right. We were one enterprise security questionnaire away from finding out we weren't."*
-> - **CMO, Voorhoede Analytics**
 
 ## Legacy Agency vs. Manifera Pod
 

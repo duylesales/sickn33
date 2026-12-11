@@ -55,16 +55,15 @@ A well-designed routing layer, by contrast, treats the decision of "old system o
 
 This is Dutch Management × Vietnamese Mastery applied to legacy modernization itself: governance that sequences migration for early, real value delivery, paired with execution that manages the incremental cutover carefully at each step. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach to legacy modernization.
 
-## Case Study: A Coimbra Insurer's Incremental Rebuild
+## Illustrative Scenario: A Coimbra Insurer's Incremental Rebuild
 
-Mondego Seguros, a Coimbra-based insurer, had a fifteen-year-old claims processing system considered too risky to touch directly but too central to the business to leave unmaintained indefinitely. A previous vendor had proposed a full rewrite, estimated at fourteen months, which internal leadership ultimately rejected after reviewing the risk of running both systems in parallel for over a year with no incremental value delivered until the very end.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Coimbra-based insurer had a fifteen-year-old claims processing system considered too risky to touch directly but too central to the business to leave unmaintained indefinitely. A previous vendor had proposed a full rewrite, estimated at fourteen months, which internal leadership ultimately rejected after reviewing the risk of running both systems in parallel for over a year with no incremental value delivered until the very end.
 
 Manifera's Amsterdam team proposed a strangler fig approach instead, starting with the claims intake module - the system's highest-friction component, generating the most support tickets and blocking a specific business priority around faster initial claims processing. The Vietnam pod built and routed the new intake module within ten weeks, delivering a real, immediate improvement while the rest of the legacy system continued operating unchanged.
 
-> *"The full rewrite proposal asked us to bet everything on a fourteen-month finish line. This let us bank a real win in ten weeks and decide about the next module with actual evidence in hand, not just a plan."*
-> - **CTO, Mondego Seguros**
-
-Mondego Seguros has since migrated three additional modules using the same incremental pattern, each decision informed by the real, delivered results of the module before it, rather than a single upfront commitment made before any part of the new system existed. The CTO specifically credits the routing layer built during the first migration - designed deliberately before any new module code was written - with making each subsequent migration progressively easier rather than harder.
+The company has since migrated three additional modules using the same incremental pattern, each decision informed by the real, delivered results of the module before it, rather than a single upfront commitment made before any part of the new system existed. The CTO specifically credits the routing layer built during the first migration - designed deliberately before any new module code was written - with making each subsequent migration progressively easier rather than harder.
 
 ## Full Rewrite vs. Strangler Fig Pattern
 

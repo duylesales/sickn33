@@ -58,16 +58,15 @@ This is a specific reason a mission-driven fintech founder should treat the fair
 
 This is Dutch Management × Vietnamese Mastery applied to alternative credit scoring product development itself: governance with direct familiarity with consumer credit regulatory requirements, paired with execution capable of building genuinely fair, explainable, appropriately-validated credit models. Explore Manifera's [custom software development](https://www.manifera.com/services/custom-software-development/) approach for fintech and alternative credit technology.
 
-## Case Study: A Foça Fintech's Recalibrated Credit Model
+## Illustrative Scenario: A Foça Fintech's Recalibrated Credit Model
 
-Alternatif Kredi Foça, a Foça-based fintech building alternative credit scoring for underbanked small business owners, had built an initial model evaluated primarily on aggregate approval rate improvement and overall predictive accuracy, without disaggregated fairness testing or meaningful adverse action explanation capability. During a regulatory review ahead of a planned market expansion, the company discovered its model exhibited meaningful disparate approval patterns across specific demographic subgroups within its target population, despite genuinely improved aggregate approval rates.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Foça-based fintech building alternative credit scoring for underbanked small business owners had built an initial model evaluated primarily on aggregate approval rate improvement and overall predictive accuracy, without disaggregated fairness testing or meaningful adverse action explanation capability. During a regulatory review ahead of a planned market expansion, the company discovered its model exhibited meaningful disparate approval patterns across specific demographic subgroups within its target population, despite genuinely improved aggregate approval rates.
 
 Manifera's Amsterdam team, engaged to rework the model alongside a fair lending compliance consultant, rebuilt the feature evaluation process to explicitly test both predictive power and credit relevance for each alternative data signal, added disaggregated fairness testing across relevant subgroups, and built genuine, specific adverse action explanation capability directly supporting applicants' understanding of their own creditworthiness factors.
 
-> *"Our aggregate numbers looked genuinely good and we felt confident going into that review. It took someone actually looking at our subgroup-level data to show us that 'better on average' and 'genuinely fair' were not the same claim, and we'd only ever really validated the first one."*
-> - **Co-Founder, Alternatif Kredi Foça**
-
-Alternatif Kredi Foça's recalibrated model passed subsequent regulatory review, and the company now treats disaggregated fairness testing and meaningful explainability as core product requirements evaluated from initial model design, not discovered during a later regulatory review.
+The company's recalibrated model passed subsequent regulatory review, and the company now treats disaggregated fairness testing and meaningful explainability as core product requirements evaluated from initial model design, not discovered during a later regulatory review.
 
 ## Common Assumption vs. What Genuine Alternative Credit Scoring Requires
 

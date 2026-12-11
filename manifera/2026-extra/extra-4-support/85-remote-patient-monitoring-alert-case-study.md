@@ -58,16 +58,15 @@ This is a specific, practical argument against relying on staff experience and i
 
 This is Dutch Management × Vietnamese Mastery applied to remote patient monitoring platform development itself: governance that scopes alert architecture around genuine clinical safety and alert fatigue prevention, paired with execution capable of building patient-specific, appropriately-tiered monitoring infrastructure. Explore Manifera's [software outsourcing](https://www.manifera.com/services/offshore-software-development/) approach for remote patient monitoring and health technology platforms.
 
-## Case Study: A Katowice Health System's Alert Architecture Correction
+## Illustrative Scenario: A Katowice Health System's Alert Architecture Correction
 
-System Opieki Zdalnej Katowice, a Katowice-based health system's remote monitoring program, had deployed a monitoring platform using generic population reference range thresholds uniformly across its chronic condition patient population. Monitoring staff, overwhelmed by a high volume of alerts for patients whose individually stable baselines simply sat outside generic reference ranges, had measurably slowed their alert response times across the board, a pattern the program's clinical leadership identified as a genuine emerging safety concern before it contributed to an actual missed-response incident.
+*This is an illustrative, composite scenario, not an account of a specific named client.*
+
+A Katowice-based health system's remote monitoring program had deployed a monitoring platform using generic population reference range thresholds uniformly across its chronic condition patient population. Monitoring staff, overwhelmed by a high volume of alerts for patients whose individually stable baselines simply sat outside generic reference ranges, had measurably slowed their alert response times across the board, a pattern the program's clinical leadership identified as a genuine emerging safety concern before it contributed to an actual missed-response incident.
 
 Manifera's Amsterdam team rebuilt the platform's alert architecture around patient-specific baseline calibration, working with the health system's clinical staff to establish appropriate individual thresholds for chronic monitoring patients, and implemented tiered alert severity with ongoing tracking of alert-to-clinical-significance patterns to catch future miscalibration proactively.
 
-> *"Our staff genuinely weren't being careless, they were responding rationally to a system that had trained them, through sheer volume, that most alerts didn't need urgent attention. Fixing that meant genuinely rebuilding the thresholds around real patients, not generic reference ranges, before that rational adaptation cost us something we couldn't take back."*
-> - **IT Manager, System Opieki Zdalnej Katowice**
-
-System Opieki Zdalnej Katowice's rebuilt alert system produced a substantially lower alert volume with measurably improved staff response times to genuinely urgent alerts, and the health system now treats ongoing alert pattern monitoring as a standing clinical safety responsibility, not a one-time threshold-setting exercise completed at platform launch.
+The company's rebuilt alert system produced a substantially lower alert volume with measurably improved staff response times to genuinely urgent alerts, and the health system now treats ongoing alert pattern monitoring as a standing clinical safety responsibility, not a one-time threshold-setting exercise completed at platform launch.
 
 ## Generic Threshold Architecture vs. Patient-Baseline-Aware Architecture
 

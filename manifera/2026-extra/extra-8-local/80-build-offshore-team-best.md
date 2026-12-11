@@ -72,16 +72,15 @@ Manifera structures its offshore team-building engagements around exactly this k
 
 This structure exists so a VP of Engineering under executive scrutiny has a real, milestone-based plan to point to from day one, not a hopeful promise that things will improve with time. Learn more on our [offshore software development page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A French Industrial-Automation Company's First Offshore Quarter
 
-Automatismes Fabre SAS, an industrial-automation software provider based in Grenoble, France, had executive approval for a single quarter to prove an offshore engineering initiative could work, after a year of unsuccessful local hiring in a competitive regional tech labor market.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+An industrial-automation software provider based in Grenoble, France had executive approval for a single quarter to prove an offshore engineering initiative could work, after a year of unsuccessful local hiring in a competitive regional tech labor market.
 
 Manifera structured the engagement around a 90-day plan with access and tooling resolved in the first week, a small real project assigned within the first ten days, and a structured autonomy increase through days 30 to 60. By day 90, the Ho Chi Minh City pod had taken primary ownership of a customer-facing reporting feature that shipped on schedule, giving Automatismes Fabre's VP of Engineering a concrete deliverable to present in the quarterly leadership review that secured continued funding for the initiative.
-
-> *"We had one quarter to prove this could work or the budget went back to local recruiting, which had already failed us for a year. Having a real plan with real milestones for each 30-day block, instead of an open-ended ramp-up, was what actually got us something to show by day 90."*
-> - **VP of Engineering, Automatismes Fabre SAS, France**
 
 ## Undefined Ramp-Up vs. Manifera's Phased 90-Day Plan
 

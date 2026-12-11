@@ -47,7 +47,7 @@ Italian economist Vilfredo Pareto's observation, originally made about land owne
 
 This 80/20 framing is a more precise decision tool than "is this process unusual" as a standalone question, because almost every process feels unusual to the people running it - everyone believes their specific accounting workflow has quirks worth preserving. The more useful question Pareto's framing suggests is comparative: of everything this business does, is this specific process actually in the small minority that meaningfully differentiates the company from its competitors, or is it in the much larger majority that merely feels distinctive from the inside while functioning, to an outside observer, close to identically to how every other company in the sector handles it?
 
-Karpath Precision's subcontracting workflow, in the case study below, sits squarely in the differentiating minority - a genuinely unusual multi-stage process reflecting how that specific manufacturer actually competes, not a generic manufacturing function dressed up to feel special. Recognizing which processes belong in which category, honestly and specifically rather than by default assuming everything is special, is most of the actual work in deciding where bespoke development earns its cost and where it's an expensive way to rebuild something a mature off-the-shelf product already does perfectly well.
+The company's subcontracting workflow, in the scenario below, sits squarely in the differentiating minority - a genuinely unusual multi-stage process reflecting how that specific manufacturer actually competes, not a generic manufacturing function dressed up to feel special. Recognizing which processes belong in which category, honestly and specifically rather than by default assuming everything is special, is most of the actual work in deciding where bespoke development earns its cost and where it's an expensive way to rebuild something a mature off-the-shelf product already does perfectly well.
 
 ## Manifera's Approach: Bespoke Where It Counts, Honest Where It Doesn't
 
@@ -56,14 +56,13 @@ Karpath Precision's subcontracting workflow, in the case study below, sits squar
 
 This is Dutch Management × Vietnamese Mastery applied to the build decision itself: strategic honesty about what actually needs to be custom, paired with execution precision on the parts that do. Where a hybrid approach applies, the integration between the bespoke module and the remaining off-the-shelf system is scoped explicitly during discovery - API-based, database-level, or file-based - so the two systems stay reliably in sync rather than drifting apart as each is updated independently over time. Explore [bespoke software development services](https://www.manifera.com/services/custom-software-development/) at Manifera.
 
-## Case Study: A Bratislava Manufacturer's Hybrid Solution
+## Illustrative Scenario: A Bratislava Manufacturer's Hybrid Solution
 
-Karpath Precision, a Bratislava-based manufacturer, had spent two years forcing a generic ERP's production-scheduling module to accommodate an unusual multi-stage subcontracting workflow, resulting in a spreadsheet-based shadow system three employees maintained manually alongside the ERP.
+*Illustrative scenario: a composite of the situations this article describes, not a specific named client.*
+
+A Bratislava-based manufacturer had spent two years forcing a generic ERP's production-scheduling module to accommodate an unusual multi-stage subcontracting workflow, resulting in a spreadsheet-based shadow system three employees maintained manually alongside the ERP.
 
 Manifera's Amsterdam team recommended keeping the generic ERP for standard accounting and inventory functions, while building a bespoke scheduling module specifically for the subcontracting workflow, integrated with the ERP via API rather than replacing it entirely. The Vietnam pod delivered the module in eleven weeks, eliminating the manual spreadsheet process.
-
-> *"We assumed the choice was 'keep the ERP' or 'replace the ERP.' Nobody had suggested building the one piece that actually didn't fit and leaving the rest alone."*
-> - **Operations Manager, Karpath Precision**
 
 Karpath has since run the same 80/20 exercise across the rest of its operational software stack, formally categorizing each process as either close to industry-standard (kept on generic tools) or genuinely differentiating (flagged as a bespoke development candidate), rather than defaulting to either extreme for the whole business at once.
 

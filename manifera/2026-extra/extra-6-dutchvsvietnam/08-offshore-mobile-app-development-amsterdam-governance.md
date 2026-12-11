@@ -47,16 +47,15 @@ The fifth mechanic is financial predictability specific to app-store economics. 
 
 This is Dutch Management × Vietnamese Mastery in practice - a Netherlands-headquartered accountability structure addressing mobile's specific compliance and continuity risks, wrapped around Southeast Asian execution capacity. The full structure is outlined on Manifera's [mobile app development](https://www.manifera.com/services/mobile-app-development/) page.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Milan Retail Group's App-Store Account Problem
 
-Brera Retail Group, a Milan-based retail chain, discovered during a vendor transition that its customer loyalty app had been published under the previous offshore vendor's own Apple Developer account - not Brera's. When the vendor relationship ended abruptly, the app's listing, review history, and ability to respond to an active App Store compliance flag were all tied up in an account Brera didn't control.
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
+
+A Milan-based retail chain discovered during a vendor transition that its customer loyalty app had been published under the previous offshore vendor's own Apple Developer account - not Brera's. When the vendor relationship ended abruptly, the app's listing, review history, and ability to respond to an active App Store compliance flag were all tied up in an account Brera didn't control.
 
 Manifera resolved the transfer, re-published the app under a Brera-owned developer account with the Amsterdam team reviewing the resubmission for compliance, and formalized IP assignment covering the app's custom native modules that hadn't been explicitly addressed in the original contract. The app was back under full client control within four weeks, with the compliance flag resolved as part of the same resubmission.
-
-> *"We didn't even know we didn't own our own App Store account until we tried to switch vendors. That should never be a surprise."*
-> - **CFO, Brera Retail Group, Milan**
 
 ## Execution-Only Mobile Vendor vs. Manifera Governed Structure
 

@@ -64,16 +64,15 @@ Leidschendam-Voorburg itself sits inside a denser regional cluster than its size
 
 This is European project governance paired with Southeast Asian engineering talent, structured specifically so a Leidschendam-Voorburg CTO never again has to explain a missed board milestone with "we're still hiring." Read more about how we structure dedicated pods on our [offshore dedicated teams page](https://www.manifera.com/services/offshore-software-development/).
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### The Helsinki Aviation-Software Firm That Stopped Losing Engineers to Bidding Wars
+
+*The scenario below is illustrative and composite; it does not describe a specific named client.*
 
 A Helsinki-based aviation software company supplying flight-operations planning tools to regional carriers across the Nordics was losing senior engineers to larger Finnish aerospace and defense employers who could simply outbid them on salary. Two open backend seats sat unfilled for four months, stalling a client-requested integration with a new crew-scheduling standard.
 
 Manifera stood up a four-engineer Autonomous Pod in Ho Chi Minh City within three weeks of contract signature, with a two-week structured handoff period where our architects and the client's remaining Helsinki team jointly documented the existing service boundaries before any new code shipped. The pod took ownership of the crew-scheduling integration module end-to-end, including its own QA and DevOps coverage, rather than being handed a scattered backlog - which meant the Helsinki team's two remaining senior engineers stayed focused on flight-planning core logic instead of splitting attention across both workstreams. The crew-scheduling integration, originally quoted at five months with a full local hire, shipped in eleven weeks, and the client's next two feature releases held the same velocity without additional ramp-up cost.
-
-> *"We stopped trying to win a bidding war we were never going to win against defense contractors. Manifera's pod hit our velocity target inside two months, and we redirected the local hiring budget toward the two senior architects we actually needed in Helsinki."*
-> - **CTO, Aviation Software Firm, Finland**
 
 ## Local Recruitment vs. Manifera Offshore Pod
 

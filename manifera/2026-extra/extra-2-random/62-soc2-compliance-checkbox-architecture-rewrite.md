@@ -43,16 +43,15 @@ The fourth mandate is continuous compliance monitoring - automated checks that v
 
 This is Dutch Management × Vietnamese Mastery: European compliance governance that maps every SOC 2 control to a verifiable technical implementation, paired with execution capacity that can compress a twelve-month remediation roadmap into a three-to-six-month sprint when the enterprise deal demands it. Learn more about [Manifera's custom software development services](https://www.manifera.com/services/custom-software-development/) and how compliance readiness is built into every architecture engagement.
 
-## Case Study & Testimonial
+## Illustrative Scenario
 
 ### A Stockholm SaaS Platform's Compliance Surprise
 
-Streamline Analytics, a Stockholm-based B2B analytics platform, committed to SOC 2 Type II certification after their largest prospect - a Fortune 500 financial services company - made it a contractual prerequisite. The CTO estimated four to six weeks of documentation work. The readiness assessment revealed thirty-one control gaps, including shared database credentials used by all microservices (no individual service identity), application logs that recorded user actions but not data-access patterns, customer data stored unencrypted in an ElasticSearch cluster used for search indexing, and a CI/CD pipeline that allowed direct pushes to the production branch without review.
+*Illustrative example: a composite built from common engagement patterns, not a named client project.*
+
+A Stockholm-based B2B analytics platform committed to SOC 2 Type II certification after their largest prospect - a Fortune 500 financial services company - made it a contractual prerequisite. The CTO estimated four to six weeks of documentation work. The readiness assessment revealed thirty-one control gaps, including shared database credentials used by all microservices (no individual service identity), application logs that recorded user actions but not data-access patterns, customer data stored unencrypted in an ElasticSearch cluster used for search indexing, and a CI/CD pipeline that allowed direct pushes to the production branch without review.
 
 Manifera was brought in to execute the remediation under a four-month deadline. The team replaced shared credentials with service-specific identities and secrets management, implemented database-level audit logging, encrypted the ElasticSearch cluster and all secondary data stores, enforced branch protection and mandatory code review in the deployment pipeline, and built a continuous compliance dashboard that monitored control status in real time. Streamline achieved SOC 2 Type II certification five months after the engagement began and closed the enterprise deal that had motivated the effort.
-
-> *"I told the board it was a paperwork exercise. The auditor told me it was an architecture exercise. The difference cost us six months and would have cost us the deal if we hadn't brought in the right team."*
-> - **CTO, Streamline Analytics**
 
 ## Bolt-On Compliance vs. Built-In Compliance
 
