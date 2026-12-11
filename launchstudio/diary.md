@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 11
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 12 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/12-everything-nobody-tells-you-before-you-build-an.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/12-everything-nobody-tells-you-before-you-build-an.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/12-everything-nobody-tells-you-before-you-build-an-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/12-everything-nobody-tells-you-before-you-build-an-dutch.md)
+  - **Tiêu đề EN**: *Everything Nobody Tells You Before You Build an App With AI*
+  - **Tiêu đề NL**: *Alles wat niemand u vertelt voordat u een app met AI bouwt*
+  - **Slug Full Title EN / NL**: `everything-nobody-tells-you-before-you-build-an-app-with-ai` / `alles-wat-niemand-u-vertelt-voordat-u-een-app-met-ai-bouwt`
+  - **Yoast SEO Focus Keyphrase**: EN: `build an app with ai` / NL: `build an app with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `12-everything-nobody-tells-you-before-you-build-an_pic.png` và tải lên thư viện media (Attachment ID: `2789`).
+    - **Đăng tải bản EN (Post ID: 2790)**: Trạng thái `publish`, danh mục `[28, 26]` (*Comparison*, *Strategy*), banner ID `2789`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2791)**: Trạng thái `publish`, danh mục `[59, 43]` (*Vergelijking*, *Strategie*), kế thừa banner ID `2789`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 12 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/everything-nobody-tells-you-before-you-build-an-app-with-ai/](https://launchstudio.eu/en/everything-nobody-tells-you-before-you-build-an-app-with-ai/) (Post ID: `2790`)
+    - NL: [https://launchstudio.eu/alles-wat-niemand-u-vertelt-voordat-u-een-app-met-ai-bouwt/](https://launchstudio.eu/alles-wat-niemand-u-vertelt-voordat-u-een-app-met-ai-bouwt/) (Post ID: `2791`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 11 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/11-how-to-build-an-app-with-ai-and-dutch.md)
