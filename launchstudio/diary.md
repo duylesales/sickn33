@@ -3,6 +3,25 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 11
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 10 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/10-ai-software-engineering-vs-prompting-where-the-line-dutch.md)
+  - **Tiêu đề EN**: *AI Software Engineering vs. Prompting: Where the Line Actually Is*
+  - **Tiêu đề NL**: *AI-softwareengineering versus prompten: waar de grens daadwerkelijk ligt*
+  - **Slug Full Title EN / NL**: `ai-software-engineering-vs-prompting-where-the-line-actually-is` / `ai-softwareengineering-versus-prompten-waar-de-grens-daadwerkelijk-ligt`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai software engineering` / NL: `ai software engineering` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `10-ai-software-engineering-vs-prompting-where-the-line_pic.png` và tải lên thư viện media (Attachment ID: `2778`).
+    - **Đăng tải bản EN (Post ID: 2779)**: Trạng thái `publish`, danh mục `[4, 28]` (*Technical*, *Comparison*), banner ID `2778`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2780)**: Trạng thái `publish`, danh mục `[41, 59]` (*Technisch*, *Vergelijking*), kế thừa banner ID `2778`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 10 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/ai-software-engineering-vs-prompting-where-the-line-actually-is/](https://launchstudio.eu/en/ai-software-engineering-vs-prompting-where-the-line-actually-is/) (Post ID: `2779`)
+    - NL: [https://launchstudio.eu/ai-softwareengineering-versus-prompten-waar-de-grens-daadwerkelijk-ligt/](https://launchstudio.eu/ai-softwareengineering-versus-prompten-waar-de-grens-daadwerkelijk-ligt/) (Post ID: `2780`)
+
 #### Ngày 10
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 09 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
