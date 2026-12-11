@@ -1,5 +1,6 @@
 ---
 Titel: "De echte rol van AI in software-engineeringteams vandaag"
+Beschrijving: "AI in software-engineeringteams is groter dan autocomplete maar kleiner dan de hype. Dit doet AI echt goed en hier grijpt een menselijk team nog in."
 Trefwoorden: ai in software engineering, ai software engineering, software ai, ai and software development, saas ai
 Koperfase: Overweging
 Doelgroep: AI-Native Oprichter (Niet-Technisch)
@@ -12,11 +13,12 @@ Doelgroep: AI-Native Oprichter (Niet-Technisch)
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "De echte rol van AI in software-engineeringteams vandaag",
-  "description": "De rol van AI in software-engineeringteams is groter dan autocomplete maar kleiner dan de marketing suggereert. Dit is wat AI daadwerkelijk goed doet, en waar een menselijk team nog steeds moet ingrijpen.",
-  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/nl/" },
+  "description": "AI in software-engineeringteams is groter dan autocomplete maar kleiner dan de hype. Dit doet AI echt goed en hier grijpt een menselijk team nog in.",
+  "inLanguage": "nl",
+  "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-10",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/nl/blog/the-real-role-of-ai-in-software-engineering-teams-today" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/de-echte-rol-van-ai-in-software-engineeringteams-vandaag/" }
 }
 </script>
 
@@ -46,7 +48,7 @@ Dit is ook waarom de uitdrukking "AI in software-engineering" doorgaans twee zee
 
 Het is de moeite waard om specifiek te zijn over hoe stap twee er in de praktijk daadwerkelijk uitziet, want "bedrijfslogica" klinkt abstract totdat u het toegepast ziet. Een abonnement-app moet expliciet beslissen wat er gebeurt met de gegevens van een gebruiker op het moment dat een kaart wordt geweigerd - verliezen ze onmiddellijk toegang, krijgen ze een respijtperiode, worden ze automatisch gedowngraded naar een gratis niveau? Geen van die keuzes is fout, maar geen ervan wordt beslist door een prompt als "voeg abonnementen toe". Iemand moet de beslissing nemen en ervoor zorgen dat de code het daadwerkelijk elke keer afdwingt, niet alleen in het ene scenario dat werd getest.
 
-Dit is precies de vorm van team die Manifera rond LaunchStudio heeft gebouwd: geen developers die uw app vanaf een leeg blad schrijven, maar engineers wier baan specifiek begint waar de baan van de AI-tool eindigt. Manifera heeft meer dan elf jaar besteed aan productiegerede stappen twee tot en met vijf voor klanten variërend van scale-ups tot organisaties zoals Vodafone en TNO, en diezelfde discipline wordt toegepast op het door AI gebouwde prototype van een oprichter in plaats van op een zakelijke codebase. U kunt meer lezen over [het engineeringteam achter dat trackrecord](https://www.manifera.com/about-us/) rechtstreeks. Als u een concreet gevoel wilt van hoe dat eruitziet voor een project van uw omvang, [beschrijf wat u hebt gebouwd](https://launchstudio.eu/nl/#process) en krijg een direct antwoord over wat ontbreekt.
+Dit is precies de vorm van team die Manifera rond LaunchStudio heeft gebouwd: geen developers die uw app vanaf een leeg blad schrijven, maar engineers wier baan specifiek begint waar de baan van de AI-tool eindigt. Manifera heeft meer dan elf jaar besteed aan productiegerede stappen twee tot en met vijf voor klanten variërend van scale-ups tot organisaties zoals Vodafone en TNO, en diezelfde discipline wordt toegepast op het door AI gebouwde prototype van een oprichter in plaats van op een zakelijke codebase. U kunt meer lezen over [het engineeringteam achter dat trackrecord](https://www.manifera.com/about-us/) rechtstreeks. Als u een concreet gevoel wilt van hoe dat eruitziet voor een project van uw omvang, [beschrijf wat u hebt gebouwd](https://launchstudio.eu/#process) en krijg een direct antwoord over wat ontbreekt.
 
 ## Een eenvoudige test voor waar uw project daadwerkelijk staat
 
@@ -69,9 +71,9 @@ Tijdens het beoordelen van de facturatiestroom bracht dezelfde audit een gerelat
 > *"Ik dacht dat ik het hele ding had gebouwd. Ik had er niet eens bij stilgestaan wat er gebeurt als iemand een invoer bewerkt nadat ik de factuur ervoor al heb verstuurd - want waarom zou ik dat zelf hebben getest?"*
 > - **Thijs Overkamp, oprichter, Uurlijst (Nijmegen)**
 
-**Kosten en tijdlijn:** €2.400 (herbouw facturatielogica, bewerkingsvergrendeling, geautomatiseerde testdekking) - voltooid in 8 werkdagen.
+**Kosten en tijdlijn:** €2.400 [herbouw facturatielogica, bewerkingsvergrendeling, geautomatiseerde testdekking] - voltooid in 8 werkdagen.
 
-## Veelgestelde vragen
+## FAQs
 
 ### Betekent AI in software-engineering dat oprichters helemaal geen developers meer nodig hebben?
 
@@ -97,6 +99,7 @@ De meeste afgebakende fixes - zoals het corrigeren van een specifieke bedrijfslo
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "nl",
   "mainEntity": [
     { "@type": "Question", "name": "Betekent AI in software-engineering dat oprichters helemaal geen developers meer nodig hebben?", "acceptedAnswer": { "@type": "Answer", "text": "Nee. AI handelt de eerste implementatie goed af, maar bedrijfslogica, beveiliging, het testen van randgevallen en hosting vereisen nog steeds menselijk engineeringinzicht." } },
     { "@type": "Question", "name": "Wat is de grootste blinde vlek die AI heeft in een typische engineeringworkflow?", "acceptedAnswer": { "@type": "Answer", "text": "Ongeteste randgevallen. Door AI gegenereerde code wordt in de praktijk alleen gevalideerd tegen de reeks acties die de oprichter probeerde tijdens het bouwen." } },
