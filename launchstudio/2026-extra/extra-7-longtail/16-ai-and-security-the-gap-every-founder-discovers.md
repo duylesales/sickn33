@@ -1,5 +1,6 @@
 ---
 Title: "AI and Security: The Gap Every Founder Discovers Too Late"
+Description: "AI coding tools rarely add server-side input validation by default. A technical look at AI and security gaps founders only discover too late."
 Keywords: ai and security, security ai, ai secure, ai security vulnerabilities, ai data security
 Buyer Stage: Consideration
 Target Persona: AI-Native Founder (Non-Technical)
@@ -12,11 +13,12 @@ Target Persona: AI-Native Founder (Non-Technical)
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "AI and Security: The Gap Every Founder Discovers Too Late",
-  "description": "Everyone talks about AI and security like the tools handle it automatically. A technical look at exactly what AI coding tools leave unvalidated, and why input validation is the gap founders find last.",
+  "description": "AI coding tools rarely add server-side input validation by default. A technical look at AI and security gaps founders only discover too late.",
+  "inLanguage": "en",
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-13",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/ai-and-security-the-gap-every-founder-discovers-too-late" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/ai-and-security-the-gap-every-founder-discovers-too-late/" }
 }
 </script>
 
@@ -46,7 +48,7 @@ Importantly, this isn't a payments-only concern, even though the price example i
 
 ## AI and Security in Practice: Where to Look in Your Own App
 
-If you want a concrete way to spot this in your own AI-built product without reading code, look at any form involving money, dates, or quantities, and ask: does the value that determines the outcome (the price charged, the slot reserved, the discount applied) get recalculated on the server, or is it simply accepted from what the browser sent? If you genuinely don't know the answer, that's the honest state most AI-built prototypes are in before a dedicated review - not because the founder did anything wrong, but because this specific question was never part of the original prompt.
+If you want a concrete way to spot this in your own AI-built product without reading code, look at any form involving money, dates, or quantities, and ask: does the value that determines the outcome [the price charged, the slot reserved, the discount applied] get recalculated on the server, or is it simply accepted from what the browser sent? If you genuinely don't know the answer, that's the honest state most AI-built prototypes are in before a dedicated review - not because the founder did anything wrong, but because this specific question was never part of the original prompt.
 
 Manifera's engineers - the same team that has delivered production-grade software for eleven-plus years, out of a development center on Pho Quang Street in Ho Chi Minh City among other locations - treat this exact validation gap as a standard item on every AI-generated codebase review, precisely because it shows up so consistently across different tools and different products. If you want your specific booking, checkout, or form-heavy flow checked for this, [talk to an engineer who reviews AI-generated code regularly](https://launchstudio.eu/en/#contact) rather than guessing whether your app has the gap.
 
@@ -65,11 +67,11 @@ Esmée's reaction, once it was explained plainly, was less about the specific bu
 > *"I had no idea the price customers saw was basically just a suggestion the server was trusting blindly. Once it was explained to me, it seemed obvious. Before that, I would never have known to ask."*
 > - **Esmée Kuiper, Founder, Boekingsbuddy (Haarlem)**
 
-**Cost & Timeline:** €1,250 (server-side price recalculation, availability validation, add-on quantity bounding, mismatch logging) - completed in 5 business days.
+**Cost & Timeline:** €1,250 [server-side price recalculation, availability validation, add-on quantity bounding, mismatch logging] - completed in 5 business days.
 
-## Frequently Asked Questions
+## FAQs
 
-### What's the difference between client-side and server-side validation?
+### What is the difference between client-side and server-side validation?
 
 Client-side validation checks data in the browser before it's sent, mainly for user experience. Server-side validation checks the same data again on the server, on every request, and is the part that actually prevents manipulation since browser checks can be bypassed entirely.
 
@@ -93,8 +95,9 @@ Yes. Server-side validation and recalculation happen behind the scenes and don't
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "en",
   "mainEntity": [
-    { "@type": "Question", "name": "What's the difference between client-side and server-side validation?", "acceptedAnswer": { "@type": "Answer", "text": "Client-side validation checks data in the browser for user experience. Server-side validation checks the same data again on the server and is what actually prevents manipulation." } },
+    { "@type": "Question", "name": "What is the difference between client-side and server-side validation?", "acceptedAnswer": { "@type": "Answer", "text": "Client-side validation checks data in the browser for user experience. Server-side validation checks the same data again on the server and is what actually prevents manipulation." } },
     { "@type": "Question", "name": "Why don't AI coding tools add server-side validation automatically?", "acceptedAnswer": { "@type": "Answer", "text": "A typical prompt describes the desired outcome without specifying that values affecting price or access must be re-verified server-side, so it has to be explicitly requested." } },
     { "@type": "Question", "name": "How can I check if my app has this specific gap without reading code?", "acceptedAnswer": { "@type": "Answer", "text": "Look at any form involving money, dates, or quantities and ask whether the outcome would be recalculated server-side if the request were sent directly, bypassing the frontend." } },
     { "@type": "Question", "name": "Is this the same issue as the authorization gap other AI security articles mention?", "acceptedAnswer": { "@type": "Answer", "text": "It's related but distinct. Authorization is about who can access which data. Input validation is about whether submitted values are verified before being trusted." } },
