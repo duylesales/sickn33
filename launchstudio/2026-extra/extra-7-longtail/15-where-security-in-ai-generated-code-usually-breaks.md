@@ -1,5 +1,6 @@
 ---
 Title: "Where Security in AI-Generated Code Usually Breaks Down First"
+Description: "For agencies inheriting AI-built client prototypes, security breaks in the same five places every time. Here is what to audit before launch."
 Keywords: security in ai, ai secure, security ai, ai and security, ai security issues
 Buyer Stage: Consideration
 Target Persona: Agency / Freelancer (White-Label Partner)
@@ -12,11 +13,12 @@ Target Persona: Agency / Freelancer (White-Label Partner)
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Where Security in AI-Generated Code Usually Breaks Down First",
-  "description": "For agencies inheriting client prototypes, security in AI-generated code tends to break in the same handful of places every time. Here's what to check before you put your name on someone else's build.",
+  "description": "For agencies inheriting AI-built client prototypes, security breaks in the same five places every time. Here is what to audit before launch.",
+  "inLanguage": "en",
   "author": { "@type": "Organization", "name": "LaunchStudio", "url": "https://launchstudio.eu/en/" },
   "publisher": { "@type": "Organization", "name": "Manifera", "url": "https://www.manifera.com" },
   "datePublished": "2026-08-12",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/blog/where-security-in-ai-generated-code-usually-breaks-down-first" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://launchstudio.eu/en/where-security-in-ai-generated-code-usually-breaks-down-first/" }
 }
 </script>
 
@@ -44,7 +46,7 @@ Across the projects LaunchStudio has reviewed, security in AI-generated code bre
 
 It would be convenient if this were a Bolt problem, or a Lovable problem, specific to one tool's training data. It isn't. The pattern repeats because it isn't really a tool problem - it's a prompt problem. None of these five gaps get closed unless someone explicitly asks for them in specific, security-literate language, and most founders describing their app don't know to ask. The AI tool did its job. The prompt simply never contained the requirement.
 
-For an agency, this is actually good news once you internalize it: it means a security review of an AI-built prototype is a checklist you can run consistently, not a mystery that changes with every new client and every new tool. Check these five categories first, every time, and you'll catch the overwhelming majority of what's actually wrong before it becomes your liability.
+For an agency, this is actually good news once you internalize it: it means a security review of an AI-built prototype is a checklist you can run consistently, not a mystery that changes with every new client and every new tool. Check these five categories first, every time, and you'll catch the overwhelming majority of what is actually wrong before it becomes your liability.
 
 ## How to Run a Basic Version of This Check Yourself
 
@@ -71,9 +73,9 @@ The review also flagged something Lukas's own functional test had no way of catc
 > *"If I'd launched that as-is under my own name, and a patient's health data leaked, that's not a bug report - that's a legal problem with my agency's name on it. Now I run every AI-built client project through this review before I touch it."*
 > - **Lukas Reindl, Agency Owner (Vienna)**
 
-**Cost & Timeline:** €3,900 (role-based authorization, API response filtering, rate limiting) - completed in 10 business days, white-label under the agency's brand.
+**Cost & Timeline:** €3,900 [role-based authorization, API response filtering, rate limiting] - completed in 10 business days, white-label under the agency's brand.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Why does security in AI-generated code fail in the same places across different tools?
 
@@ -99,6 +101,7 @@ You inherit the client's risk without having verified it. If a data exposure sur
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "en",
   "mainEntity": [
     { "@type": "Question", "name": "Why does security in AI-generated code fail in the same places across different tools?", "acceptedAnswer": { "@type": "Answer", "text": "These gaps aren't caused by a specific AI tool's limitations. They're caused by prompts that never explicitly request security-literate requirements, regardless of which tool is used." } },
     { "@type": "Question", "name": "As an agency, how do I know if a client's AI-built prototype is actually safe to launch?", "acceptedAnswer": { "@type": "Answer", "text": "Check authorization on every data endpoint, whether APIs return more data than the frontend displays, exposed credentials, rate limiting, and server-side input validation." } },
