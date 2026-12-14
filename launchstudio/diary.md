@@ -3,6 +3,27 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 14
+
+- **Tạo 13 hình ảnh siêu thực (`1024x576` PNG) cho cụm Extra 7 Longtail (Bài 17 - 29) kèm Geotag Amsterdam HQ & Metadata EXIF/PNG**:
+  - **Thư mục**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/) (`17-..._pic.png` đến `29-..._pic.png`).
+  - **Tiêu chuẩn hình ảnh**: Phong cách nhiếp ảnh biên tập siêu thực tự nhiên (nhìn như đời thực), hiển thị code thật, bảng viết tay và checklist có chữ/mô hình rõ ràng thay vì khối vuông giả AI; tuyệt đối không có phần cứng/USB/gadget; luân phiên tương phản góc máy và bối cảnh liên tiếp giữa từng bài liền kề; nhúng GPS trụ sở Amsterdam (`52.366841 N, 4.887593 E`) cùng EXIF (`XPTitle`, `XPKeywords`, `ImageDescription`) và PNG text chunks.
+  - **Danh sách 13 ảnh đã hoàn thành**:
+    - **17 (`17-do-you-still-need-ai-software-developers-if_pic.png`)**: *Over-the-Shoulder / Human in Active Collaboration* - Hai kỹ sư phần mềm trao đổi bên màn hình diff code VS Code tại văn phòng bên kênh đào Amsterdam.
+    - **18 (`18-best-websites-for-ai-founders-who-need-to_pic.png`)**: *Outdoor / Architectural Courtyard Walk* - Hai founder đi bộ qua sân gạch cổ nhìn ra kênh đào Amsterdam, cầm sổ tay phác thảo quy trình ra mắt sản phẩm.
+    - **19 (`19-what-happens-after-you-use-ai-to-generate_pic.png`)**: *Candid / Tactile Close-Up* - Cận cảnh tay kỹ sư đánh dấu bút trên bảng in "Production Readiness Audit Checklist" cạnh tách espresso.
+    - **20 (`20-building-software-with-ai-where-founders-get-stuck_pic.png`)**: *High-Angle Mezzanine* - Góc chụp từ gác lửng gỗ-thép nhìn xuống 3 kỹ sư thảo luận quanh bảng kính viết tay `Prototype -> 1. Auth & RLS -> 2. Payment Webhooks -> 3. Prod Deploy`.
+    - **21 (`21-choosing-software-for-ai-prototypes-that-actually-survives_pic.png`)**: *First-Person POV / Walking Perspective* - Góc nhìn bước dọc hành lang studio qua vách kính vẽ bảng `Prototype vs Production | Keep UI | Patch Auth & RLS | Replace Sandbox DB`.
+    - **22 (`22-why-software-engineering-for-ai-built-apps-looks_pic.png`)**: *Low-Angle Upward Architectural* - Góc thấp hướng lên trần dầm gỗ-thép studio cùng bảng trắng kế hoạch 3 sprint (`RLS & Auth`, `Stripe Webhooks`, `Monitoring & SLA`).
+    - **23 (`23-handling-security-with-ai-generated-code-before-your_pic.png`)**: *Over-the-Shoulder / Security Review* - Chụp qua vai nữ kỹ sư bảo mật chỉ vào đoạn code kiểm tra Zod + `orgId` và terminal `0 exposed secrets | RLS enabled`.
+    - **24 (`24-how-to-judge-the-security-of-ai-code_pic.png`)**: *Non-Desk / Architectural Lounge* - Hai trưởng nhóm kỹ thuật ngồi ghế bành bên cửa sổ lớn nhìn ra mái nhà Amsterdam trao đổi sổ đánh giá rủi ro bảo mật.
+    - **25 (`25-the-most-common-security-issues-with-ai-built_pic.png`)**: *Architectural Wide-Angle* - Góc rộng phòng họp gạch cổ ánh sáng tự nhiên với kỹ sư trình bày danh sách `Top 5 AI App Gaps` trên bảng trắng.
+    - **26 (`26-what-security-for-ai-prototypes-actually-requires-before_pic.png`)**: *Candid / Tactile Close-Up* - Cận cảnh đôi tay gõ bàn phím bên tách trà gốm với màn hình hiển thị hàm `requireTenantAccess` trả về `403 Forbidden`.
+    - **27 (`27-the-privacy-issues-with-ai-apps-that-gdpr_pic.png`)**: *Outdoor / Architectural Rooftop Terrace* - Hai chuyên gia kỹ thuật & quyền riêng tư trên sân thượng gạch nhìn ra mái nhà Amsterdam trao đổi sơ đồ GDPR trên bảng kẹp giấy.
+    - **28 (`28-privacy-and-ai-what-eu-founders-need-before_pic.png`)**: *High-Angle Mezzanine* - Góc cao từ lối đi tầng lửng nhìn xuống 3 kỹ sư bên bảng sơ đồ `User Consent -> EU-Central DB -> Encrypted PII -> Audit Log`.
+    - **29 (`29-what-a-no-code-ai-tool-cant-do_pic.png`)**: *Over-the-Shoulder / Load-Testing Session* - Chụp qua vai 2 kỹ sư đứng tại quầy gỗ cao kiểm tra câu lệnh PostgreSQL `SELECT * FROM slots WHERE id = $1 FOR UPDATE;` và log tải đồng thời `0 race conditions`.
+  - **Trạng thái hàng đợi**: Đã xong 29/60 bài (bài 01 - 29). Tạm dừng từ bài **30 - 60** (31 ảnh còn lại) do quota công cụ tạo ảnh đạt giới hạn (`HTTP 429 RESOURCE_EXHAUSTED`, mở lại sau ~4 giờ 54 phút, khoảng `14:05 GMT+7` ngày 14/12/2026).
+
 #### Ngày 11
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 13 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
