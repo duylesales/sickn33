@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 15 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks-dutch.md)
+  - **Tiêu đề EN**: *Where Security in AI-Generated Code Usually Breaks Down First*
+  - **Tiêu đề NL**: *Waar beveiliging in door AI gegenereerde code meestal als eerste breekt*
+  - **Slug Full Title EN / NL**: `where-security-in-ai-generated-code-usually-breaks-down-first` / `waar-beveiliging-in-door-ai-gegenereerde-code-meestal-als-eerste-breekt`
+  - **Yoast SEO Focus Keyphrase**: EN: `security in ai` / NL: `security in ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `15-where-security-in-ai-generated-code-usually-breaks_pic.png` và tải lên thư viện media (Attachment ID: `2799`).
+    - **Đăng tải bản EN (Post ID: 2800)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2799`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2801)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2799`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 15 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/where-security-in-ai-generated-code-usually-breaks-down-first/](https://launchstudio.eu/en/where-security-in-ai-generated-code-usually-breaks-down-first/) (Post ID: `2800`)
+    - NL: [https://launchstudio.eu/waar-beveiliging-in-door-ai-gegenereerde-code-meestal-als-eerste-breekt/](https://launchstudio.eu/waar-beveiliging-in-door-ai-gegenereerde-code-meestal-als-eerste-breekt/) (Post ID: `2801`)
 - **Tạo 13 hình ảnh siêu thực (`1024x576` PNG) cho cụm Extra 7 Longtail (Bài 17 - 29) kèm Geotag Amsterdam HQ & Metadata EXIF/PNG**:
   - **Thư mục**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/) (`17-..._pic.png` đến `29-..._pic.png`).
   - **Tiêu chuẩn hình ảnh**: Phong cách nhiếp ảnh biên tập siêu thực tự nhiên (nhìn như đời thực), hiển thị code thật, bảng viết tay và checklist có chữ/mô hình rõ ràng thay vì khối vuông giả AI; tuyệt đối không có phần cứng/USB/gadget; luân phiên tương phản góc máy và bối cảnh liên tiếp giữa từng bài liền kề; nhúng GPS trụ sở Amsterdam (`52.366841 N, 4.887593 E`) cùng EXIF (`XPTitle`, `XPKeywords`, `ImageDescription`) và PNG text chunks.
