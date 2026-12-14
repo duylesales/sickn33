@@ -5,6 +5,25 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Tạo hàng loạt 13 hình ảnh minh họa siêu thực phong cách đời thực (Bài 30 - 41 & Bài 45 - Cụm Extra 7 Longtail) kèm chuẩn hóa 1024x576 PNG & Geotagging Amsterdam HQ**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/)
+  - **Tiêu chuẩn thực thi**: Ảnh tư liệu châu Âu tự nhiên (ánh sáng thực, hiển thị văn bản, đoạn code và sơ đồ kỹ thuật đọc được rõ ràng trên bảng trắng, màn hình, sổ tay và bảng kẹp giấy - không dùng khối vuông AI giả tạo, không vẽ phần cứng/USB/gadget, xen kẽ chặt chẽ góc máy và bố cục giữa các bài liền kề). Toàn bộ 13 ảnh đã chuẩn hóa `1024x576` PNG, gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF (`XPTitle`, `XPKeywords`, `ImageDescription`) và PNG text chunks.
+  - **Danh sách 13 banner đã hoàn tất (tối ưu 1-pass/ảnh)**:
+    - **30 (`30-the-hidden-cost-of-every-free-no-code_pic.png`)**: *Non-Desk Architectural Lounge* - Hai trưởng nhóm kỹ thuật ngồi ghế bành bên cửa sổ nhìn ra kênh đào Amsterdam trao đổi bảng so sánh chi phí in sẵn (`Free Tier vs Launch Cost`, `Pricing Cliff`, `Vendor Lock-In`, `Migration Scope`).
+    - **31 (`31-how-to-make-your-own-ai-app-production_pic.png`)**: *Low-Angle Upward Studio Loft* - Góc thấp hướng lên dầm gỗ và giàn thép trần cao, 2 kỹ sư đứng bên bảng trắng vẽ quy trình `Keep Frontend UI -> Add RLS & Auth -> Harden Billing -> Prod Hosting`.
+    - **32 (`32-why-free-ai-software-gets-expensive-the-moment_pic.png`)**: *Candid / Tactile Close-Up* - Cận cảnh đôi tay gõ bàn phím bên cốc gốm, màn hình dark-mode hiển thị rõ thông số giới hạn `DB Connections: 60/60 (LIMIT HIT)`, `Bandwidth Egress: 48GB / 50GB`, `Serverless Cold Start: 2.4s`.
+    - **33 (`33-how-to-develop-an-ai-app-that-doesnt_pic.png`)**: *High-Angle Mezzanine* - Góc cao từ lan can tầng lửng nhìn xuống nhóm kỹ sư bên bảng kính đứng ghi sơ đồ `100+ Concurrent Users -> PgBouncer Pool -> Redis Cache -> Rate Limit`.
+    - **34 (`34-the-deployment-of-ai-built-apps-a-founders_pic.png`)**: *Outdoor Architectural Courtyard* - Hai kỹ sư vừa đi vừa trao đổi danh sách kiểm tra triển khai trên bảng kẹp gỗ giữa sân gạch đỏ Amsterdam có xe đạp Hà Lan.
+    - **35 (`35-data-security-using-ai-tools-what-they-handle_pic.png`)**: *Over-the-Shoulder Code Review* - Chụp qua vai 2 kỹ sư kiểm tra đoạn mã SQL/TypeScript Row-Level Security trên màn hình VS Code bên cửa sổ sáng tự nhiên.
+    - **36 (`36-ai-data-security-basics-every-non-technical-founder_pic.png`)**: *First-Person POV Corridor* - Góc nhìn bước dọc hành lang studio qua vách kính phòng họp ghi danh sách `5 Founder Security Checks` (Auth vs AuthZ, Server Validation, Backups, Secret Keys, Audit Logs).
+    - **37 (`37-how-to-build-your-ai-prototype-into-a_pic.png`)**: *Architectural Wide-Angle* - Góc rộng phòng họp gạch cổ và cửa vòm công nghiệp, kỹ sư trình bày 3 bước (`Audit Prototype`, `Stripe & Mollie Webhooks`, `Server-Side User Roles`) trên bảng trắng di động.
+    - **38 (`38-build-app-ai-style-where-prototype-speed-meets_pic.png`)**: *Candid / Tactile Close-Up* - Cận cảnh bàn tay vẽ biểu đồ đường cong chi phí `Ad-Hoc Downtime Cost` so với `Managed Production Infra` bằng bút kim trên sổ kẻ ô bên tách espresso.
+    - **39 (`39-what-it-costs-to-build-an-ai-app_pic.png`)**: *High-Angle Mezzanine* - Góc cao từ tầng lửng nhìn xuống 2 kỹ sư bên bảng trắng phân tách chi phí (`Prototype (AI): €200`, `Security & Auth: €1,200`, `Billing & DB: €1,400`, `Hosting: €49/mo`).
+    - **40 (`40-why-building-ai-software-alone-rarely-gets-you_pic.png`)**: *Outdoor Rooftop Terrace* - Hai nhà sáng lập trao đổi bản kế hoạch sprint cuối trên sân thượng gạch nhìn ra dãy nhà kênh đào Amsterdam.
+    - **41 (`41-how-to-build-an-ai-app-in-weeks_pic.png`)**: *Over-the-Shoulder IDE Review* - Chụp qua vai 2 lập trình viên đối chiếu song song React `DashboardLayout` và TypeScript `stripe.webhooks.constructEvent` trên màn hình chia đôi.
+    - **45 (`45-launching-an-app-with-ai-the-last-mile_pic.png`)**: *Outdoor Architectural Courtyard* - Hai kỹ sư bước ra khỏi cửa kính khung thép đen vào sân gạch đỏ studio cùng bảng kẹp giấy kiểm tra chặng cuối trước khi ra mắt.
+  - **Trạng thái hàng đợi**: Đã xong 42/60 bài (bài 01 - 41 và bài 45). Tạm dừng 18 bài còn lại (**42 - 44** và **46 - 60**) do quota công cụ tạo ảnh gốc đạt giới hạn (`HTTP 429 RESOURCE_EXHAUSTED`, mở lại sau ~4 giờ 41 phút, khoảng `19:05 GMT+7` ngày 14/12/2026).
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 19 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/19-what-happens-after-you-use-ai-to-generate.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/19-what-happens-after-you-use-ai-to-generate.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/19-what-happens-after-you-use-ai-to-generate-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/19-what-happens-after-you-use-ai-to-generate-dutch.md)
