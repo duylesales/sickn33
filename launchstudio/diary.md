@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 21 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/21-choosing-software-for-ai-prototypes-that-actually-survives.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/21-choosing-software-for-ai-prototypes-that-actually-survives.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/21-choosing-software-for-ai-prototypes-that-actually-survives-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/21-choosing-software-for-ai-prototypes-that-actually-survives-dutch.md)
+  - **Tiêu đề EN**: *Choosing Software for AI Prototypes That Actually Survives Launch*
+  - **Tiêu đề NL**: *Software voor AI-prototypes kiezen die de lancering daadwerkelijk overleeft*
+  - **Slug Full Title EN / NL**: `choosing-software-for-ai-prototypes-that-actually-survives-launch` / `software-voor-ai-prototypes-kiezen-die-de-lancering-daadwerkelijk-overleeft`
+  - **Yoast SEO Focus Keyphrase**: EN: `software for ai` / NL: `software for ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `21-choosing-software-for-ai-prototypes-that-actually-survives_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2829`).
+    - **Đăng tải bản EN (Post ID: 2830)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2829`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2831)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2829`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 21 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/choosing-software-for-ai-prototypes-that-actually-survives-launch/](https://launchstudio.eu/en/choosing-software-for-ai-prototypes-that-actually-survives-launch/) (Post ID: `2830`)
+    - NL: [https://launchstudio.eu/software-voor-ai-prototypes-kiezen-die-de-lancering-daadwerkelijk-overleeft/](https://launchstudio.eu/software-voor-ai-prototypes-kiezen-die-de-lancering-daadwerkelijk-overleeft/) (Post ID: `2831`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 20 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck-dutch.md)
