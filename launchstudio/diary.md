@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 16 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers-dutch.md)
+  - **Tiêu đề EN**: *AI and Security: The Gap Every Founder Discovers Too Late*
+  - **Tiêu đề NL**: *AI en beveiliging: het hiaat dat elke oprichter te laat ontdekt*
+  - **Slug Full Title EN / NL**: `ai-and-security-the-gap-every-founder-discovers-too-late` / `ai-en-beveiliging-het-hiaat-dat-elke-oprichter-te-laat-ontdekt`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai and security` / NL: `ai and security` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Nhúng metadata GPS Amsterdam HQ (`52.366841 N, 4.887593 E`), Title, Description và Keywords vào EXIF/PNG của ảnh `16-ai-and-security-the-gap-every-founder-discovers_pic.png` và tải lên thư viện media (Attachment ID: `2805`).
+    - **Đăng tải bản EN (Post ID: 2806)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2805`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2807)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2805`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 16 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/ai-and-security-the-gap-every-founder-discovers-too-late/](https://launchstudio.eu/en/ai-and-security-the-gap-every-founder-discovers-too-late/) (Post ID: `2806`)
+    - NL: [https://launchstudio.eu/ai-en-beveiliging-het-hiaat-dat-elke-oprichter-te-laat-ontdekt/](https://launchstudio.eu/ai-en-beveiliging-het-hiaat-dat-elke-oprichter-te-laat-ontdekt/) (Post ID: `2807`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 15 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/15-where-security-in-ai-generated-code-usually-breaks-dutch.md)
