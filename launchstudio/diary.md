@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 17 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/17-do-you-still-need-ai-software-developers-if.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/17-do-you-still-need-ai-software-developers-if.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/17-do-you-still-need-ai-software-developers-if-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/17-do-you-still-need-ai-software-developers-if-dutch.md)
+  - **Tiêu đề EN**: *Do You Still Need AI Software Developers If a Prompt Built Your App?*
+  - **Tiêu đề NL**: *Heeft u nog AI-softwareontwikkelaars nodig als een prompt uw app heeft gebouwd?*
+  - **Slug Full Title EN / NL**: `do-you-still-need-ai-software-developers-if-a-prompt-built-your-app` / `heeft-u-nog-ai-softwareontwikkelaars-nodig-als-een-prompt-uw-app-heeft-gebouwd`
+  - **Yoast SEO Focus Keyphrase**: EN: `ai software developers` / NL: `ai software developers` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `17-do-you-still-need-ai-software-developers-if_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2810`).
+    - **Đăng tải bản EN (Post ID: 2811)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2810`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2812)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2810`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 17 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/do-you-still-need-ai-software-developers-if-a-prompt-built-your-app/](https://launchstudio.eu/en/do-you-still-need-ai-software-developers-if-a-prompt-built-your-app/) (Post ID: `2811`)
+    - NL: [https://launchstudio.eu/heeft-u-nog-ai-softwareontwikkelaars-nodig-als-een-prompt-uw-app-heeft-gebouwd/](https://launchstudio.eu/heeft-u-nog-ai-softwareontwikkelaars-nodig-als-een-prompt-uw-app-heeft-gebouwd/) (Post ID: `2812`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 16 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/16-ai-and-security-the-gap-every-founder-discovers-dutch.md)
