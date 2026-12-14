@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 14
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 20 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/20-building-software-with-ai-where-founders-get-stuck-dutch.md)
+  - **Tiêu đề EN**: *Building Software With AI: Where Founders Get Stuck After the Prototype*
+  - **Tiêu đề NL**: *Software bouwen met AI: waar oprichters vastlopen na het prototype*
+  - **Slug Full Title EN / NL**: `building-software-with-ai-where-founders-get-stuck-after-the-prototype` / `software-bouwen-met-ai-waar-oprichters-vastlopen-na-het-prototype`
+  - **Yoast SEO Focus Keyphrase**: EN: `software with ai` / NL: `software with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `20-building-software-with-ai-where-founders-get-stuck_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2824`).
+    - **Đăng tải bản EN (Post ID: 2825)**: Trạng thái `publish`, danh mục `[28, 26]` (*Comparison*, *Strategy*), banner ID `2824`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2826)**: Trạng thái `publish`, danh mục `[59, 43]` (*Vergelijking*, *Strategie*), kế thừa banner ID `2824`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 20 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/building-software-with-ai-where-founders-get-stuck-after-the-prototype/](https://launchstudio.eu/en/building-software-with-ai-where-founders-get-stuck-after-the-prototype/) (Post ID: `2825`)
+    - NL: [https://launchstudio.eu/software-bouwen-met-ai-waar-oprichters-vastlopen-na-het-prototype/](https://launchstudio.eu/software-bouwen-met-ai-waar-oprichters-vastlopen-na-het-prototype/) (Post ID: `2826`)
 - **Tạo hàng loạt 13 hình ảnh minh họa siêu thực phong cách đời thực (Bài 30 - 41 & Bài 45 - Cụm Extra 7 Longtail) kèm chuẩn hóa 1024x576 PNG & Geotagging Amsterdam HQ**:
   - **Thư mục đích**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/)
   - **Tiêu chuẩn thực thi**: Ảnh tư liệu châu Âu tự nhiên (ánh sáng thực, hiển thị văn bản, đoạn code và sơ đồ kỹ thuật đọc được rõ ràng trên bảng trắng, màn hình, sổ tay và bảng kẹp giấy - không dùng khối vuông AI giả tạo, không vẽ phần cứng/USB/gadget, xen kẽ chặt chẽ góc máy và bố cục giữa các bài liền kề). Toàn bộ 13 ảnh đã chuẩn hóa `1024x576` PNG, gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF (`XPTitle`, `XPKeywords`, `ImageDescription`) và PNG text chunks.
