@@ -73,7 +73,7 @@ Kasper brought FactuFlow to LaunchStudio to get an honest cost comparison agains
 
 **Cost & Timeline:** €3,200 (deployment pipeline fix, payment webhook hardening, and CI/CD setup) - completed in 9 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Is software engineering for AI-built apps really that different from normal development?
 

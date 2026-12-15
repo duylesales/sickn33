@@ -73,7 +73,7 @@ Aurelie specifically chose the Launch & Grow structure over a one-time fix becau
 
 **Cost & Timeline:** €3,400 plus €49/month managed hosting (race-condition fix for sync logic, completed Stripe subscription integration) - completed in 9 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Why do 80% of AI-built projects never reach production?
 

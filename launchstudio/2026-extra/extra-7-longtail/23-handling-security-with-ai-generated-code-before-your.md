@@ -71,7 +71,7 @@ Our engineers moved every API key into secure server-side environment variables,
 
 **Cost & Timeline:** €1,100 (API key remediation, rate limiting, and authorization audit) - completed in 5 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### When should I actually deal with security in my AI-built app?
 

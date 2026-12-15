@@ -1,5 +1,50 @@
 # Diary
 
+## 2026-12-15
+
+- Viết [`marketing_research_strategy_2026-12-15.md`](./marketing_research_strategy_2026-12-15.md): nghiên cứu marketing toàn diện và đề xuất marketing/digital marketing chuyên sâu. Tài liệu bổ sung cho kế hoạch 01/12, không thay thế.
+  - **Kiểm tra site 15/12**:
+    - 1.418 tin, 444 công ty (161 ở NL);
+    - tin Mỹ tăng từ 105 lên 511, tin châu Âu chỉ còn 54%;
+    - 84% tin mẫu có `JobPosting`, 0% có `baseSalary`;
+    - blog vẫn nằm trong `iframe srcdoc`;
+    - About chưa có pháp nhân và `sameAs`;
+    - aggregator Jobgether và Actcareers xuất hiện như nhà tuyển dụng.
+  - **Mẫu 89 tin NL**: 25% có ô Salary, thêm 20% ghi lương trong mô tả.
+  - **Nghiên cứu ngoài**, URL đã kiểm tra:
+    - Indeed: tỷ lệ tin có AI ở NL 1,7% → 2,5%; 48% tin NL có lương; 63% người tìm việc ưu tiên tin có khung lương;
+    - CBS/UWV: thị trường ICT hạ nhiệt;
+    - luật loontransparantie: nhắm 01/01/2027, nhiều khả năng lùi;
+    - AI Act Phụ lục III 4(a), Digital Omnibus: hạn 02/12/2027;
+    - Google: Indexing API cho JobPosting;
+    - OpenAI: hành vi tìm việc qua ChatGPT;
+    - aijobs.net trả 301 sang foorilla.com.
+  - **Không dùng** số liệu PwC (403) và giá aijobs.net (chỉ có từ bên thứ ba).
+  - **Đề xuất chính**:
+    - định vị "châu Âu trước" đưa vào sản phẩm;
+    - 4 cú đặt cược: minh bạch lương, AI Jobs Index, bản đồ AI theo vùng, vòng lặp sản phẩm;
+    - ma trận trang tự sinh; bộ 20 câu hỏi GEO;
+    - bán hàng B2B theo 3 tầng;
+    - gói giá thử nghiệm;
+    - KPI với nền mới; ngân sách Standard phân bổ lại.
+  - Chưa commit.
+- **Vòng 2 (cùng ngày), theo yêu cầu "tìm thêm đối thủ và phân tích thị trường sâu hơn":** bổ sung §1.3, §3.7-3.9 và §4.4-4.9 vào cùng tài liệu.
+  - **Thị trường:**
+    - Techleap: AI nhận 27% vốn mạo hiểm ở NL (EU 32%);
+    - Dealroom: top 50 startup AI NL đã gọi US$4,7 tỷ;
+    - Indeed: 58% chức danh AI nằm ngoài ngành tech; lượt tìm việc tháng 1 tăng 27%;
+    - Intelligence Group: tỷ lệ người đang tìm việc dùng AI để tìm việc tăng từ 5,6% lên 15,7%; tin cho người mới vào nghề còn 10,3%;
+    - ESB: việc làm của người trẻ trong nghề dễ bị GenAI thay thế giảm 13%;
+    - Robert Half: 37% nhà tuyển dụng trả thêm cho kỹ năng GenAI.
+  - **20 đối thủ mới.** Hai đối thủ gần nhất:
+    - NLPPeople: 243 tin NL, €249-499/tin;
+    - EuroTopTech: ước tính lương; chỉ 10% tin software NL có khung lương.
+  - **Phân tích độ phủ:** chỉ 4/50 startup AI hàng đầu NL có tin trên site; ASML, Adyen, Optiver có 0 tin; 0/11 nhà tuyển dụng NL mới nhất của NLPPeople có tin trên site. Đề xuất danh sách "NL AI Employers 100" và KPI độ phủ.
+  - **Đề xuất giá:** thử tin nổi bật €49/€99.
+  - Thêm 2 câu hỏi cho chủ site (tổng 11).
+  - Chưa xác minh: giá Jobgether, Jooble, EuroTechJobs; bảng xếp hạng job board của Intelligence Group (Emerce chặn truy cập).
+  - Chưa commit.
+
 ## 2026-12-08
 
 - Hoàn tất cụm mới [`onlyaijobs/extra-2026/extra-7-random/`](./extra-2026/extra-7-random/) với **100 bài tiếng Anh** về nhiều chủ đề khác nhau.
