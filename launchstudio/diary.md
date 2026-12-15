@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 15
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 24 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code-dutch.md)
+  - **Tiêu đề EN**: *How to Judge the Security of AI Code You Didn't Write Yourself*
+  - **Tiêu đề NL**: *Hoe u de beveiliging beoordeelt van AI-code die u niet zelf geschreven heeft*
+  - **Slug Full Title EN / NL**: `how-to-judge-the-security-of-ai-code-you-didnt-write-yourself` / `hoe-u-de-beveiliging-beoordeelt-van-ai-code-die-u-niet-zelf-geschreven-heeft`
+  - **Yoast SEO Focus Keyphrase**: EN: `security of ai` / NL: `security of ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `24-how-to-judge-the-security-of-ai-code_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2846`).
+    - **Đăng tải bản EN (Post ID: 2847)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2846`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2848)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2846`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 24 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-to-judge-the-security-of-ai-code-you-didnt-write-yourself/](https://launchstudio.eu/en/how-to-judge-the-security-of-ai-code-you-didnt-write-yourself/) (Post ID: `2847`)
+    - NL: [https://launchstudio.eu/hoe-u-de-beveiliging-beoordeelt-van-ai-code-die-u-niet-zelf-geschreven-heeft/](https://launchstudio.eu/hoe-u-de-beveiliging-beoordeelt-van-ai-code-die-u-niet-zelf-geschreven-heeft/) (Post ID: `2848`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 23 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your-dutch.md)
@@ -4161,3 +4177,11 @@
   - `2026-extra/extra-1-from vibe coding to production/57-server-side-rendering-api-routes-where-secrets-belong-nextjs` (nói biến env không có `NEXT_PUBLIC_` làm build lỗi; thực tế là `undefined` khi chạy).
   - `2026/november-2026/53-software-for-ai` (nói LLM Gateway "đảm bảo uptime 99,999%").
 - Cả hai chưa đăng WP. Inventory đánh dấu [ĐÃ XOÁ]. Chưa commit.
+
+## 15/12/2026 - LaunchStudio: Viết 60 bài EN cho mar-2027
+- **Viết 60 bài viết tiếng Anh mới cho thư mục [`launchstudio/2027/mar-2027/`](file:///Users/duyle/sickn33/launchstudio/2027/mar-2027/)** (chuẩn SEO/GEO theo mẫu feb-2027, chưa có bản Dutch/social):
+  - **Nhóm bài**: tích hợp Lovable/Supabase/Next.js (01-13), bảo mật ứng dụng & LLM (14-30), thanh toán & giá (31-37), pháp lý EU/NL (38-46: sub-processor list, GPSR, nút rút lại hợp đồng 2023/2673, legitimate interest assessment, review rules Omnibus, dark patterns DSA Art. 25, đăng ký nhãn hiệu Benelux, bản quyền code do AI tạo, session replay & GDPR), hạ tầng & công cụ dev (47-57: GitHub Actions security, pgvector, Meilisearch vs Typesense, Vitest, Supabase CLI, custom SMTP, Vercel Spend Management, Coolify, Cloudflare vs Vercel, DDoS, Database Webhooks), thuê developer (58-60: React, Bolt, TypeScript).
+  - **Chuẩn**: thân bài 2.002-2.482 từ (không tính FAQ/JSON-LD); keyword chính có trong Title, H1 và câu đầu; Key Takeaways, ít nhất 1 bảng, 5 FAQ dạng `(Scenario: ...)` + JSON-LD Article (citation) + FAQPage; 0 em dash/en dash; nhắc Manifera + Herengracht 420 / Pho Quang / Tras Street; link LaunchStudio + Manifera. Ngày đăng 01/03/2027 đến 31/03/2027.
+  - **Thay đổi so với feb-2027**: bỏ `## Real example` có nhân vật giả; thay bằng `## Example Scenario` có ghi rõ *Illustrative scenario* (tình huống tổng hợp, không phải khách hàng thật), không dùng số liệu "80% dự án AI không lên production", gói giá chỉ dùng Launch Ready / Launch & Grow.
+  - **Xác minh nguồn**: dữ kiện lấy từ tài liệu gốc đã tải về (Supabase, Vercel, Cloudflare, OWASP, Stripe, React, TypeScript...); mọi URL trích dẫn đều kiểm tra 200. EUR-Lex không tải được tự động (trả 202 rỗng) nên các bài pháp lý (39, 40, 42, 43) dùng diễn đạt chung, thận trọng; không trích số liệu từ trang Commission presscorner và AP.
+  - **Cập nhật**: thêm mục `## Tháng: March 2027` (60 dòng) vào [`content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/content_inventory.md). Chưa commit, chưa đăng WP.

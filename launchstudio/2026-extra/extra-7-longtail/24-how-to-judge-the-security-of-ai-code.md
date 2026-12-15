@@ -73,7 +73,7 @@ Our engineers rewrote the search feature using parameterized queries, ran the sa
 
 **Cost & Timeline:** €2,750 (full technical security review, injection fix, and dependency audit) - completed in 8 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### How is reviewing AI-generated code for security different from reviewing my own code?
 
