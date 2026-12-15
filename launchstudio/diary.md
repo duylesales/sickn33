@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 15
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 22 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks-dutch.md)
+  - **Tiêu đề EN**: *Why Software Engineering for AI-Built Apps Looks Nothing Like the Tutorials*
+  - **Tiêu đề NL**: *Waarom software-engineering voor door AI gebouwde apps totaal niet lijkt op de tutorials*
+  - **Slug Full Title EN / NL**: `why-software-engineering-for-ai-built-apps-looks-nothing-like-the-tutorials` / `waarom-software-engineering-voor-door-ai-gebouwde-apps-totaal-niet-lijkt-op-de-tutorials`
+  - **Yoast SEO Focus Keyphrase**: EN: `software engineering for ai` / NL: `software engineering for ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `22-why-software-engineering-for-ai-built-apps-looks_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2834`).
+    - **Đăng tải bản EN (Post ID: 2835)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2834`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2836)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2834`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 22 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/why-software-engineering-for-ai-built-apps-looks-nothing-like-the-tutorials/](https://launchstudio.eu/en/why-software-engineering-for-ai-built-apps-looks-nothing-like-the-tutorials/) (Post ID: `2835`)
+    - NL: [https://launchstudio.eu/waarom-software-engineering-voor-door-ai-gebouwde-apps-totaal-niet-lijkt-op-de-tutorials/](https://launchstudio.eu/waarom-software-engineering-voor-door-ai-gebouwde-apps-totaal-niet-lijkt-op-de-tutorials/) (Post ID: `2836`)
 - **Tạo hàng loạt 14 hình ảnh minh họa siêu thực theo bộ quy chuẩn đa dạng bối cảnh mới (Bài 42 - 44, 46 - 55 & 58 - Cụm Extra 7 Longtail) kèm chuẩn hóa 1024x576 PNG & Geotagging Amsterdam HQ**:
   - **Thư mục đích**: [`launchstudio/2026-extra/extra-7-longtail/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/)
   - **Đổi mới thị giác (Visual Diversity Reset)**: Loại bỏ hoàn toàn công thức cũ (gạch đỏ Amsterdam, bảng trắng, bảng kẹp gỗ, bàn gỗ sồi + cốc gốm, cặp đôi mặc áo len xanh navy - xanh rêu). Mỗi bài dùng một không gian, ánh sáng/thời điểm, đạo cụ kỹ thuật và quy mô nhân sự riêng biệt; giữ văn bản/code/sơ đồ đọc được tự nhiên, không phần cứng/USB/gadget. Toàn bộ 14 ảnh đã chuẩn hóa `1024x576` PNG, gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF (`XPTitle`, `XPKeywords`, `ImageDescription`) và PNG text chunks.
