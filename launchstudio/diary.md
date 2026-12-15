@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 15
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 23 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/23-handling-security-with-ai-generated-code-before-your-dutch.md)
+  - **Tiêu đề EN**: *Handling Security With AI-Generated Code Before Your First Real User*
+  - **Tiêu đề NL**: *Omgaan met beveiliging bij door AI gegenereerde code vóór uw eerste echte gebruiker*
+  - **Slug Full Title EN / NL**: `handling-security-with-ai-generated-code-before-your-first-real-user` / `omgaan-met-beveiliging-bij-door-ai-gegenereerde-code-voor-uw-eerste-echte-gebruiker`
+  - **Yoast SEO Focus Keyphrase**: EN: `security with ai` / NL: `security with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `23-handling-security-with-ai-generated-code-before-your_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2840`).
+    - **Đăng tải bản EN (Post ID: 2841)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2840`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2842)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2840`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 23 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/handling-security-with-ai-generated-code-before-your-first-real-user/](https://launchstudio.eu/en/handling-security-with-ai-generated-code-before-your-first-real-user/) (Post ID: `2841`)
+    - NL: [https://launchstudio.eu/omgaan-met-beveiliging-bij-door-ai-gegenereerde-code-voor-uw-eerste-echte-gebruiker/](https://launchstudio.eu/omgaan-met-beveiliging-bij-door-ai-gegenereerde-code-voor-uw-eerste-echte-gebruiker/) (Post ID: `2842`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 22 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/22-why-software-engineering-for-ai-built-apps-looks-dutch.md)
