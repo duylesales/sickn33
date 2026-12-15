@@ -4,6 +4,23 @@
 
 ### Tháng 12
 
+#### Ngày 15
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 9 hình ảnh minh họa siêu thực đa dạng bối cảnh (Bài `42` - `50` - Cụm `manifera/2026/november-2026/`) chuẩn `1376x768` JPEG**:
+  - **Thư mục đích**: [`manifera/2026/november-2026/`](file:///Users/duyle/sickn33/manifera/2026/november-2026/)
+  - **Tiêu chuẩn thực thi**: Áp dụng bộ quy chuẩn đa dạng bối cảnh doanh nghiệp mới (Visual Diversity Reset - mỗi bài một không gian kiến trúc, ánh sáng, trang phục và đạo cụ kỹ thuật khác nhau, hiển thị rõ đoạn code, sơ đồ kiến trúc và chỉ số benchmark đọc được tự nhiên, không phần cứng/USB/server rack/cáp, không công thức laptop trên bàn). Toàn bộ 9 ảnh đã chuẩn hóa `1376x768` JPEG, gắn EXIF GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng `XPTitle`, `XPKeywords`, `ImageDescription`.
+  - **Danh sách 9 banner vừa hoàn tất**:
+    - **42 (`42-it-software-development_pic.jpg`)**: *Golden-Hour Fintech Studio / Vertical Monitor* - Nữ kiến trúc sư backend bên màn hình dọc hiển thị mã xử lý `POST /v1/charges` với `Idempotency-Key` và `0 double-charges`.
+    - **43 (`43-mobile-app-development_pic.jpg`)**: *European High-Speed Train Window Seat* - Trưởng nhóm mobile xem sơ đồ in `Local-First Sync Engine` (`Local SQLite (0ms UI) <-> CRDT Delta Queue <-> Background Cloud Sync`) trên toa tàu.
+    - **44 (`44-mobile-application-development_pic.jpg`)**: *Overhead Slate-Blue Studio Table* - Góc từ trên cao hai đôi tay đánh dấu bảng `Mobile Runtime Benchmark` so sánh `Standard JSC (JIT): TTI 3.8s | RAM 240MB` với `Hermes AOT Bytecode: TTI 1.1s | RAM 98MB`.
+    - **45 (`45-mobile-phone-application-development_pic.jpg`)**: *Glass-and-Limestone Corporate Atrium Bridge* - Hai giám đốc kỹ thuật cạnh bảng kiến trúc `Mobile Sync Efficiency` (`HTTP Polling` vs `Event-Driven WebSockets -85% Power`).
+    - **46 (`46-enterprise-software-development-company_pic.jpg`)**: *Nordic Concrete Conference Room / 75" Display* - Nhóm 3 kiến trúc sư thảo luận quanh màn hình hiển thị `Bounded Contexts (DDD)` (`Orders`, `Billing`, `Inventory` qua `Domain Events`).
+    - **47 (`47-software-development-outsourcing_pic.jpg`)**: *Twilight Blue-Hour Engineering Desk* - Kỹ sư hệ thống dưới đèn đồng ấm kiểm tra dashboard `Outbound API Queue & Token Bucket` (`1,420 jobs`, `50 req/sec`, `0` lỗi 429).
+    - **48 (`48-custom-software-engineering_pic.jpg`)**: *Glass High-Rise Executive Security Boardroom* - Nhóm 4 người (CISO & kiến trúc sư mật mã) quanh bàn gỗ óc chó với bản vẽ `Confidential Computing Enclave` (`Encrypted RAM (TEE) -> Attested Execution -> Zero Plaintext in Memory`).
+    - **49 (`49-b2b-software-development_pic.jpg`)**: *Scandinavian Curved Birch Acoustic Pod* - Hai kỹ sư database so sánh truy vấn PostgreSQL `Slow OFFSET 100000: 1,840 ms` với `Keyset O(1) Scan: 1.4 ms`.
+    - **50 (`50-agile-software-development-services_pic.jpg`)**: *Morning Glass-and-Stone Business Plaza* - Hai lãnh đạo DevSecOps đi bộ trao đổi giữa khu cao ốc kính hiện đại cầm hồ sơ `DevSecOps: SAST + SCA + DAST`.
+  - **Trạng thái hàng đợi**: Đã xong **50/60 bài** (`01 - 50`). Tạm dừng 10 bài còn lại (**`51` - `60`**) do quota công cụ tạo ảnh chạm giới hạn (`HTTP 429 RESOURCE_EXHAUSTED`, mở lại sau ~2 giờ 31 phút, khoảng `19:38 GMT+7` ngày 15/12/2026).
+
 #### Ngày 09
 
 - **Viết đủ 60 bài chuyên sâu chuẩn SEO/GEO cho tháng 03/2027** trong [`manifera/2027/mar-2027/`](./2027/mar-2027/) (folder có sẵn 29 bài, viết thêm 31 bài `30` - `60`):
