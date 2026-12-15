@@ -75,7 +75,7 @@ She brought the project to LaunchStudio under a white-label engagement. Our engi
 
 **Cost & Timeline:** €1,850 (white-label authorization and credential remediation) - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What's the single most common security issue in AI-built apps?
 

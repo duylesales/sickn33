@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 15
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 25 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/25-the-most-common-security-issues-with-ai-built.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/25-the-most-common-security-issues-with-ai-built.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/25-the-most-common-security-issues-with-ai-built-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/25-the-most-common-security-issues-with-ai-built-dutch.md)
+  - **Tiêu đề EN**: *The Most Common Security Issues With AI-Built Apps We See at LaunchStudio*
+  - **Tiêu đề NL**: *De meest voorkomende beveiligingsproblemen bij door AI gebouwde apps die we bij LaunchStudio zien*
+  - **Slug Full Title EN / NL**: `the-most-common-security-issues-with-ai-built-apps-we-see-at-launchstudio` / `de-meest-voorkomende-beveiligingsproblemen-bij-door-ai-gebouwde-apps-die-we-bij-launchstudio-zien`
+  - **Yoast SEO Focus Keyphrase**: EN: `security issues with ai` / NL: `security issues with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `25-the-most-common-security-issues-with-ai-built_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2852`).
+    - **Đăng tải bản EN (Post ID: 2853)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2852`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2854)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2852`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 25 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/the-most-common-security-issues-with-ai-built-apps-we-see-at-launchstudio/](https://launchstudio.eu/en/the-most-common-security-issues-with-ai-built-apps-we-see-at-launchstudio/) (Post ID: `2853`)
+    - NL: [https://launchstudio.eu/de-meest-voorkomende-beveiligingsproblemen-bij-door-ai-gebouwde-apps-die-we-bij-launchstudio-zien/](https://launchstudio.eu/de-meest-voorkomende-beveiligingsproblemen-bij-door-ai-gebouwde-apps-die-we-bij-launchstudio-zien/) (Post ID: `2854`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 24 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/24-how-to-judge-the-security-of-ai-code-dutch.md)
