@@ -67,7 +67,7 @@ He brought ClientSphere to LaunchStudio with the deal's timeline as the hard con
 
 **Cost & Timeline:** €4,500 fixed plus €49/month ongoing monitoring (subprocessor documentation, data residency, and account-level data rights) - completed in 10 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can privacy and AI compliance really be handled without a full platform rebuild?
 

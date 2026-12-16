@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 16
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 28 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/28-privacy-and-ai-what-eu-founders-need-before.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/28-privacy-and-ai-what-eu-founders-need-before.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/28-privacy-and-ai-what-eu-founders-need-before-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/28-privacy-and-ai-what-eu-founders-need-before-dutch.md)
+  - **Tiêu đề EN**: *Privacy and AI: What EU Founders Need Before They Launch*
+  - **Tiêu đề NL**: *Privacy en AI: wat EU-oprichters nodig hebben vóór ze lanceren*
+  - **Slug Full Title EN / NL**: `privacy-and-ai-what-eu-founders-need-before-they-launch` / `privacy-en-ai-wat-eu-oprichters-nodig-hebben-voor-ze-lanceren`
+  - **Yoast SEO Focus Keyphrase**: EN: `privacy and ai` / NL: `privacy and ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `28-privacy-and-ai-what-eu-founders-need-before_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2866`).
+    - **Đăng tải bản EN (Post ID: 2867)**: Trạng thái `publish`, danh mục `[34, 28]` (*Security*, *Comparison*), banner ID `2866`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2868)**: Trạng thái `publish`, danh mục `[45, 59]` (*Beveiliging*, *Vergelijking*), kế thừa banner ID `2866`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 28 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/privacy-and-ai-what-eu-founders-need-before-they-launch/](https://launchstudio.eu/en/privacy-and-ai-what-eu-founders-need-before-they-launch/) (Post ID: `2867`)
+    - NL: [https://launchstudio.eu/privacy-en-ai-wat-eu-oprichters-nodig-hebben-voor-ze-lanceren/](https://launchstudio.eu/privacy-en-ai-wat-eu-oprichters-nodig-hebben-voor-ze-lanceren/) (Post ID: `2868`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 27 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/27-the-privacy-issues-with-ai-apps-that-gdpr.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/27-the-privacy-issues-with-ai-apps-that-gdpr.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/27-the-privacy-issues-with-ai-apps-that-gdpr-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/27-the-privacy-issues-with-ai-apps-that-gdpr-dutch.md)
