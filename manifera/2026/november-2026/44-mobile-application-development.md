@@ -97,21 +97,20 @@ Stop blaming your users' hardware for your agency's architectural negligence. If
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO planning tech stack) If Hermes is so much better, why doesn't every agency use it by default?
+## FAQs
+### [Scenario: CTO planning tech stack] If Hermes is so much better, why doesn't every agency use it by default?
 Because upgrading a legacy app to Hermes breaks things. Hermes is an incredibly strict engine. Many average developers rely on poorly written, outdated JavaScript NPM libraries that use complex hacks or `eval()` statements. Hermes outright bans these hacks in order to guarantee speed and memory efficiency. Cheap agencies avoid it because it requires them to actually fix their broken dependencies.
 
-### (Scenario: Lead Mobile Developer debugging) How exactly does JIT compilation cause 'Out of Memory' crashes?
+### [Scenario: Lead Mobile Developer debugging] How exactly does JIT compilation cause 'Out of Memory' crashes?
 When an app uses a JIT compiler (like JSC), it first loads the text of your code into RAM. Then it parses it into an Abstract Syntax Tree (AST) in RAM. Then it compiles it to machine code in RAM. For a massive enterprise app, this process creates a massive spike in memory usage during the first 3 seconds of the app booting. The Android OS detects this sudden massive memory grab and violently kills the app process to protect the phone.
 
-### (Scenario: VP of Engineering assessing performance) Does Hermes make the app faster after it's already booted up?
+### [Scenario: VP of Engineering assessing performance] Does Hermes make the app faster after it's already booted up?
 Its primary benefit is TTI (Time-To-Interactive), meaning the app boots significantly faster. However, it also features a highly advanced, concurrent Garbage Collector. In older engines, when the system cleans up unused memory, the UI would visually "stutter" or drop frames. Hermes runs garbage collection on a background thread, ensuring your animations and scrolling remain locked at a buttery smooth 60fps.
 
-### (Scenario: QA Manager evaluating testing) Do we have to test the app differently if we use the Hermes engine?
+### [Scenario: QA Manager evaluating testing] Do we have to test the app differently if we use the Hermes engine?
 Yes. Because Hermes is a completely different JavaScript engine than the V8 engine running inside Google Chrome, you can no longer debug your React Native app by just opening the Chrome Developer Tools (which uses V8). You must mandate the use of Flipper, a native mobile debugging tool built by Meta, which interfaces directly with the Hermes engine to provide byte-level memory profiling.
 
-### (Scenario: IT Director managing iOS vs Android) Is Hermes only useful for cheap Android phones, or does it help iOS too?
+### [Scenario: IT Director managing iOS vs Android] Is Hermes only useful for cheap Android phones, or does it help iOS too?
 Historically, Apple forced all browsers and web-views to use their proprietary JavaScriptCore (JSC) engine, meaning Hermes was Android-only. However, React Native has recently achieved full Hermes support on iOS as well. While high-end iPhones have the raw CPU power to mask the inefficiency of JIT, enabling Hermes on iOS still drastically reduces the memory footprint and shrinks the total App Store download size.
 
 <script type="application/ld+json">
@@ -121,7 +120,7 @@ Historically, Apple forced all browsers and web-views to use their proprietary J
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning tech stack) If Hermes is so much better, why doesn't every agency use it by default?",
+      "name": "[Scenario: CTO planning tech stack] If Hermes is so much better, why doesn't every agency use it by default?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because upgrading a legacy app to Hermes breaks things. Hermes is an incredibly strict engine. Many average developers rely on poorly written, outdated JavaScript NPM libraries that use complex hacks or `eval()` statements. Hermes outright bans these hacks in order to guarantee speed and memory efficiency. Cheap agencies avoid it because it requires them to actually fix their broken dependencies."
@@ -129,7 +128,7 @@ Historically, Apple forced all browsers and web-views to use their proprietary J
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Mobile Developer debugging) How exactly does JIT compilation cause 'Out of Memory' crashes?",
+      "name": "[Scenario: Lead Mobile Developer debugging] How exactly does JIT compilation cause 'Out of Memory' crashes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When an app uses a JIT compiler (like JSC), it first loads the text of your code into RAM. Then it parses it into an Abstract Syntax Tree (AST) in RAM. Then it compiles it to machine code in RAM. For a massive enterprise app, this process creates a massive spike in memory usage during the first 3 seconds of the app booting. The Android OS detects this sudden massive memory grab and violently kills the app process to protect the phone."
@@ -137,7 +136,7 @@ Historically, Apple forced all browsers and web-views to use their proprietary J
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering assessing performance) Does Hermes make the app faster after it's already booted up?",
+      "name": "[Scenario: VP of Engineering assessing performance] Does Hermes make the app faster after it's already booted up?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Its primary benefit is TTI (Time-To-Interactive), meaning the app boots significantly faster. However, it also features a highly advanced, concurrent Garbage Collector. In older engines, when the system cleans up unused memory, the UI would visually \"stutter\" or drop frames. Hermes runs garbage collection on a background thread, ensuring your animations and scrolling remain locked at a buttery smooth 60fps."
@@ -145,7 +144,7 @@ Historically, Apple forced all browsers and web-views to use their proprietary J
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating testing) Do we have to test the app differently if we use the Hermes engine?",
+      "name": "[Scenario: QA Manager evaluating testing] Do we have to test the app differently if we use the Hermes engine?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Because Hermes is a completely different JavaScript engine than the V8 engine running inside Google Chrome, you can no longer debug your React Native app by just opening the Chrome Developer Tools (which uses V8). You must mandate the use of Flipper, a native mobile debugging tool built by Meta, which interfaces directly with the Hermes engine to provide byte-level memory profiling."
@@ -153,7 +152,7 @@ Historically, Apple forced all browsers and web-views to use their proprietary J
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing iOS vs Android) Is Hermes only useful for cheap Android phones, or does it help iOS too?",
+      "name": "[Scenario: IT Director managing iOS vs Android] Is Hermes only useful for cheap Android phones, or does it help iOS too?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Historically, Apple forced all browsers and web-views to use their proprietary JavaScriptCore (JSC) engine, meaning Hermes was Android-only. However, React Native has recently achieved full Hermes support on iOS as well. While high-end iPhones have the raw CPU power to mask the inefficiency of JIT, enabling Hermes on iOS still drastically reduces the memory footprint and shrinks the total App Store download size."

@@ -86,8 +86,8 @@ Consider a hypothetical B2B SaaS platform with 5 Enterprise clients paying $8,00
 
 *   **Year 1, Shared Table:** The agency's quote was $15,000 lower than the isolated-schema alternative. The platform ships on time and looks identical in the demo.
 *   **Month 14, First Incident:** A batch export job from a Pro-tier user locks the shared table during business hours. One Enterprise client experiences a 90-minute outage. Using ITIC's mid-market benchmark of roughly $2,400/minute in downtime cost as a proxy for the client's own lost productivity, that single incident represents over $200,000 in disruption to the client's business - more than enough to trigger a "your platform isn't ready for us" conversation at renewal.
-*   **Month 18, Churn:** The Enterprise client does not renew, citing reliability. At $96,000/year, and assuming (per common SaaS benchmarks) that each lost logo also costs roughly 5x its ARR in replacement sales and marketing spend to backfill, the realistic cost of that one churn event is closer to $250,000–$450,000 once pipeline cost is included.
-*   **Isolated-Schema Path:** The same platform, built with Schema-per-Tenant from day one, costs roughly $15,000–$40,000 more in initial engineering (provisioning automation, connection pooling, per-tenant migration tooling). That one-time premium is smaller than the cost of a single averted incident, and it compounds: every subsequent Enterprise deal closes faster because the platform can truthfully answer "yes" on the security questionnaire's data isolation question.
+*   **Month 18, Churn:** The Enterprise client does not renew, citing reliability. At $96,000/year, and assuming (per common SaaS benchmarks) that each lost logo also costs roughly 5x its ARR in replacement sales and marketing spend to backfill, the realistic cost of that one churn event is closer to $250,000-$450,000 once pipeline cost is included.
+*   **Isolated-Schema Path:** The same platform, built with Schema-per-Tenant from day one, costs roughly $15,000-$40,000 more in initial engineering (provisioning automation, connection pooling, per-tenant migration tooling). That one-time premium is smaller than the cost of a single averted incident, and it compounds: every subsequent Enterprise deal closes faster because the platform can truthfully answer "yes" on the security questionnaire's data isolation question.
 
 This is illustrative, not a specific client's numbers - but the ratio holds directionally across most B2B SaaS businesses we've architected: the isolation premium is a rounding error next to the cost of a single enterprise churn event.
 
@@ -99,21 +99,20 @@ Stop letting cheap database architecture jeopardize your enterprise contracts. I
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO planning SaaS scaling) Is it better to use Row-Level Security (RLS) or a separate Schema per tenant?
+## FAQs
+### [Scenario: CTO planning SaaS scaling] Is it better to use Row-Level Security (RLS) or a separate Schema per tenant?
 It depends entirely on your unit economics. RLS (the "Pool" model) is incredibly cost-efficient because everyone shares one database, making it perfect for B2C or low-cost B2B SaaS with millions of users. A separate Schema or Database (the "Silo" model) is expensive because it requires dedicated compute, making it perfect for high-ticket Enterprise B2B SaaS where a client pays $5,000+ a month and demands absolute isolation. We often architect a hybrid: RLS for the Free tier, and isolated Schemas for the Enterprise tier.
 
-### (Scenario: Lead Database Engineer managing updates) If I have 1,000 separate schemas, how do I run database migrations without it taking all day?
+### [Scenario: Lead Database Engineer managing updates] If I have 1,000 separate schemas, how do I run database migrations without it taking all day?
 This is the primary challenge of the Silo model. You cannot run `ALTER TABLE` manually 1,000 times. We engineer automated migration orchestration pipelines. When you deploy a new feature, a background worker uses a multi-threaded script to connect to all 1,000 schemas and apply the migration in parallel chunks. If one tenant's migration fails, the script rolls back that specific tenant and alerts the DevOps team, ensuring the other 999 tenants remain operational.
 
-### (Scenario: VP of Engineering managing security) How does RLS actually stop a developer from accidentally exposing data?
+### [Scenario: VP of Engineering managing security] How does RLS actually stop a developer from accidentally exposing data?
 In standard ORMs (like Prisma or TypeORM), a developer writes `User.find()`. If they forget `where: { tenantId }`, it returns everyone. With PostgreSQL RLS, we configure the database connection so that the very first query executed is `SET app.current_tenant = X`. From that microsecond forward, the database engine enforces a policy: `USING (tenant_id = current_setting('app.current_tenant'))`. Even if the developer writes a raw `SELECT * FROM users`, the database itself acts as a firewall and only returns that specific tenant's data.
 
-### (Scenario: CISO auditing backups) If an enterprise client accidentally deletes their own data, how do we restore it?
+### [Scenario: CISO auditing backups] If an enterprise client accidentally deletes their own data, how do we restore it?
 In a Shared Table architecture, this is a nightmare. You have to restore the massive database backup to a temporary server, write a complex script to extract just that client's rows, and re-insert them, hoping you don't overwrite new data. In a Schema-per-Tenant architecture, backup and restore is isolated. We simply drop the client's broken schema and restore their specific schema backup from 1 hour ago. It takes minutes, and zero other clients are affected.
 
-### (Scenario: IT Director evaluating cloud costs) Doesn't spinning up a new database for every new client get incredibly expensive?
+### [Scenario: IT Director evaluating cloud costs] Doesn't spinning up a new database for every new client get incredibly expensive?
 If you spin up a dedicated AWS RDS instance for every $50/month client, you will go bankrupt. This is why we utilize Schema-per-Tenant (creating isolated tables within the *same* RDS instance) for mid-tier clients, or utilize AWS Aurora Serverless, which scales down to zero compute cost when a tenant is not actively using the system. You achieve logical isolation without paying for idle hardware.
 
 <script type="application/ld+json">
@@ -123,7 +122,7 @@ If you spin up a dedicated AWS RDS instance for every $50/month client, you will
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning SaaS scaling) Is it better to use Row-Level Security (RLS) or a separate Schema per tenant?",
+      "name": "[Scenario: CTO planning SaaS scaling] Is it better to use Row-Level Security (RLS) or a separate Schema per tenant?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It depends entirely on your unit economics. RLS (the \"Pool\" model) is incredibly cost-efficient because everyone shares one database, making it perfect for B2C or low-cost B2B SaaS with millions of users. A separate Schema or Database (the \"Silo\" model) is expensive because it requires dedicated compute, making it perfect for high-ticket Enterprise B2B SaaS where a client pays $5,000+ a month and demands absolute isolation. We often architect a hybrid: RLS for the Free tier, and isolated Schemas for the Enterprise tier."
@@ -131,7 +130,7 @@ If you spin up a dedicated AWS RDS instance for every $50/month client, you will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Database Engineer managing updates) If I have 1,000 separate schemas, how do I run database migrations without it taking all day?",
+      "name": "[Scenario: Lead Database Engineer managing updates] If I have 1,000 separate schemas, how do I run database migrations without it taking all day?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the primary challenge of the Silo model. You cannot run `ALTER TABLE` manually 1,000 times. We engineer automated migration orchestration pipelines. When you deploy a new feature, a background worker uses a multi-threaded script to connect to all 1,000 schemas and apply the migration in parallel chunks. If one tenant's migration fails, the script rolls back that specific tenant and alerts the DevOps team, ensuring the other 999 tenants remain operational."
@@ -139,7 +138,7 @@ If you spin up a dedicated AWS RDS instance for every $50/month client, you will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing security) How does RLS actually stop a developer from accidentally exposing data?",
+      "name": "[Scenario: VP of Engineering managing security] How does RLS actually stop a developer from accidentally exposing data?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In standard ORMs (like Prisma or TypeORM), a developer writes `User.find()`. If they forget `where: { tenantId }`, it returns everyone. With PostgreSQL RLS, we configure the database connection so that the very first query executed is `SET app.current_tenant = X`. From that microsecond forward, the database engine enforces a policy: `USING (tenant_id = current_setting('app.current_tenant'))`. Even if the developer writes a raw `SELECT * FROM users`, the database itself acts as a firewall and only returns that specific tenant's data."
@@ -147,7 +146,7 @@ If you spin up a dedicated AWS RDS instance for every $50/month client, you will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO auditing backups) If an enterprise client accidentally deletes their own data, how do we restore it?",
+      "name": "[Scenario: CISO auditing backups] If an enterprise client accidentally deletes their own data, how do we restore it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a Shared Table architecture, this is a nightmare. You have to restore the massive database backup to a temporary server, write a complex script to extract just that client's rows, and re-insert them, hoping you don't overwrite new data. In a Schema-per-Tenant architecture, backup and restore is isolated. We simply drop the client's broken schema and restore their specific schema backup from 1 hour ago. It takes minutes, and zero other clients are affected."
@@ -155,7 +154,7 @@ If you spin up a dedicated AWS RDS instance for every $50/month client, you will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating cloud costs) Doesn't spinning up a new database for every new client get incredibly expensive?",
+      "name": "[Scenario: IT Director evaluating cloud costs] Doesn't spinning up a new database for every new client get incredibly expensive?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you spin up a dedicated AWS RDS instance for every $50/month client, you will go bankrupt. This is why we utilize Schema-per-Tenant (creating isolated tables within the *same* RDS instance) for mid-tier clients, or utilize AWS Aurora Serverless, which scales down to zero compute cost when a tenant is not actively using the system. You achieve logical isolation without paying for idle hardware."

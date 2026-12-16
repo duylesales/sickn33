@@ -99,21 +99,20 @@ Stop allowing lazy code to trigger third-party API blacklists. If you are a VP o
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO reviewing architecture) What exactly is a 'Token Bucket' algorithm?
+## FAQs
+### [Scenario: CTO reviewing architecture] What exactly is a 'Token Bucket' algorithm?
 Imagine a bucket that holds exactly 100 digital 'tokens'. The bucket refills at a rate of 10 tokens per second. Every time your system makes an API call to Salesforce, it must take one token out of the bucket. If the bucket is empty, the system physically pauses and waits for a new token to generate. This mathematical model guarantees that you can handle sudden, small bursts of traffic (up to 100), but over the long term, you will never exceed the sustained rate limit of 10 per second.
 
-### (Scenario: Lead Backend Developer handling errors) What is 'Exponential Backoff and Jitter' and why is it necessary?
+### [Scenario: Lead Backend Developer handling errors] What is 'Exponential Backoff and Jitter' and why is it necessary?
 If Stripe's server temporarily crashes, and your worker immediately retries the request every 1 second, it will just crash again and spam their server. Exponential Backoff means the first retry happens after 2 seconds, the next after 4s, 8s, 16s, etc. 'Jitter' adds a random mathematical variance (e.g., 2.3s, 4.1s) to prevent a "Thundering Herd" scenario where thousands of your queued requests all decide to retry at the exact same millisecond and accidentally DDoS the API.
 
-### (Scenario: VP of Engineering managing data loss) What happens if the third-party API goes down permanently or rejects a specific payload?
+### [Scenario: VP of Engineering managing data loss] What happens if the third-party API goes down permanently or rejects a specific payload?
 If a payload is malformed (e.g., missing an email address), Salesforce will return a `400 Bad Request`. Retrying will never fix this. After a predetermined number of retries (e.g., 5 attempts), our system automatically moves that specific payload out of the main queue and into a 'Dead Letter Queue' (DLQ). The DLQ triggers a Slack alert to your engineering team. A developer can investigate the bad payload, fix the data, and manually replay it, ensuring absolutely zero data is lost.
 
-### (Scenario: IT Director evaluating infrastructure) Do we need to host our own complex RabbitMQ servers to do this?
+### [Scenario: IT Director evaluating infrastructure] Do we need to host our own complex RabbitMQ servers to do this?
 Not necessarily. While we can architect self-hosted RabbitMQ/Kafka for extreme scale, most modern enterprises utilize managed cloud services to minimize DevOps overhead. If you are on AWS, we engineer the architecture using AWS SQS (Simple Queue Service) for the queue, paired with AWS EventBridge for scheduling, which provides infinite scalability with zero server maintenance. 
 
-### (Scenario: Product Manager tracking user experience) If everything goes into a queue, does the user have to wait to see the result?
+### [Scenario: Product Manager tracking user experience] If everything goes into a queue, does the user have to wait to see the result?
 This requires asynchronous UI design. If a user uploads 5,000 contacts to sync to the CRM, the UI shouldn't freeze. The UI instantly says "Upload Accepted, Processing..." (because dumping to the queue is instant). Then, the frontend uses WebSockets (or polling) to listen for progress updates from the background worker. This provides a vastly superior user experience compared to staring at a frozen browser window that eventually times out.
 
 <script type="application/ld+json">
@@ -123,7 +122,7 @@ This requires asynchronous UI design. If a user uploads 5,000 contacts to sync t
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO reviewing architecture) What exactly is a 'Token Bucket' algorithm?",
+      "name": "[Scenario: CTO reviewing architecture] What exactly is a 'Token Bucket' algorithm?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Imagine a bucket that holds exactly 100 digital 'tokens'. The bucket refills at a rate of 10 tokens per second. Every time your system makes an API call to Salesforce, it must take one token out of the bucket. If the bucket is empty, the system physically pauses and waits for a new token to generate. This mathematical model guarantees that you can handle sudden, small bursts of traffic (up to 100), but over the long term, you will never exceed the sustained rate limit of 10 per second."
@@ -131,7 +130,7 @@ This requires asynchronous UI design. If a user uploads 5,000 contacts to sync t
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer handling errors) What is 'Exponential Backoff and Jitter' and why is it necessary?",
+      "name": "[Scenario: Lead Backend Developer handling errors] What is 'Exponential Backoff and Jitter' and why is it necessary?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If Stripe's server temporarily crashes, and your worker immediately retries the request every 1 second, it will just crash again and spam their server. Exponential Backoff means the first retry happens after 2 seconds, the next after 4s, 8s, 16s, etc. 'Jitter' adds a random mathematical variance (e.g., 2.3s, 4.1s) to prevent a \"Thundering Herd\" scenario where thousands of your queued requests all decide to retry at the exact same millisecond and accidentally DDoS the API."
@@ -139,7 +138,7 @@ This requires asynchronous UI design. If a user uploads 5,000 contacts to sync t
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing data loss) What happens if the third-party API goes down permanently or rejects a specific payload?",
+      "name": "[Scenario: VP of Engineering managing data loss] What happens if the third-party API goes down permanently or rejects a specific payload?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If a payload is malformed (e.g., missing an email address), Salesforce will return a `400 Bad Request`. Retrying will never fix this. After a predetermined number of retries (e.g., 5 attempts), our system automatically moves that specific payload out of the main queue and into a 'Dead Letter Queue' (DLQ). The DLQ triggers a Slack alert to your engineering team. A developer can investigate the bad payload, fix the data, and manually replay it, ensuring absolutely zero data is lost."
@@ -147,7 +146,7 @@ This requires asynchronous UI design. If a user uploads 5,000 contacts to sync t
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating infrastructure) Do we need to host our own complex RabbitMQ servers to do this?",
+      "name": "[Scenario: IT Director evaluating infrastructure] Do we need to host our own complex RabbitMQ servers to do this?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Not necessarily. While we can architect self-hosted RabbitMQ/Kafka for extreme scale, most modern enterprises utilize managed cloud services to minimize DevOps overhead. If you are on AWS, we engineer the architecture using AWS SQS (Simple Queue Service) for the queue, paired with AWS EventBridge for scheduling, which provides infinite scalability with zero server maintenance."
@@ -155,7 +154,7 @@ This requires asynchronous UI design. If a user uploads 5,000 contacts to sync t
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager tracking user experience) If everything goes into a queue, does the user have to wait to see the result?",
+      "name": "[Scenario: Product Manager tracking user experience] If everything goes into a queue, does the user have to wait to see the result?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This requires asynchronous UI design. If a user uploads 5,000 contacts to sync to the CRM, the UI shouldn't freeze. The UI instantly says \"Upload Accepted, Processing...\" (because dumping to the queue is instant). Then, the frontend uses WebSockets (or polling) to listen for progress updates from the background worker. This provides a vastly superior user experience compared to staring at a frozen browser window that eventually times out."

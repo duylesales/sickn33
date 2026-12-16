@@ -6,6 +6,30 @@
 
 #### Ngày 16
 
+- **Đăng tải hàng loạt 17 bài viết `november-2026` (Bài `42` - `54` và `57` - `60`) lên website Manifera (`www.manifera.com`) ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`) & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Pre-Flight Duplicate Check**: Kiểm tra toàn bộ 19 bài (`42` - `60`) với `status="any"`, xác nhận 0/19 bài trùng lặp trên `www.manifera.com`.
+  - **Chuẩn hóa toàn bộ 19 file Markdown (`42` - `60`)**: Đổi heading thành `## FAQs`, cắt gọn đúng **5 FAQs** đồng bộ giữa Markdown và `FAQPage` JSON-LD (cho các bài `57` - `60`), đổi `(Scenario: ...)` thành `[Scenario: ...]`, xóa sạch en-dash / em-dash, và sửa lỗi escape `\"Hero\"` trong frontmatter bài `60`.
+  - **Kết quả Upload (17/17 bài đủ banner thành công, 0 lỗi)**:
+    - `#42` (*The Double Charge Disaster...*): Post ID `26766` (Media `26765`, Categories `[12, 25]`) - https://www.manifera.com/?p=26766
+    - `#43` (*The Loading Spinner Anti-Pattern...*): Post ID `26768` (Media `26767`, Categories `[7, 12]`) - https://www.manifera.com/?p=26768
+    - `#44` (*The JIT Compiler Illusion...*): Post ID `26770` (Media `26769`, Categories `[7, 12]`) - https://www.manifera.com/?p=26770
+    - `#45` (*The Silent Battery Drain...*): Post ID `26772` (Media `26771`, Categories `[7, 12]`) - https://www.manifera.com/?p=26772
+    - `#46` (*The God Class Collapse...*): Post ID `26774` (Media `26773`, Categories `[12, 25]`) - https://www.manifera.com/?p=26774
+    - `#47` (*The Third-Party Blackout...*): Post ID `26776` (Media `26775`, Categories `[12, 25]`) - https://www.manifera.com/?p=26776
+    - `#48` (*The Ultimate Data Breach...*): Post ID `26778` (Media `26777`, Categories `[12, 25]`) - https://www.manifera.com/?p=26778
+    - `#49` (*The Pagination Nightmare...*): Post ID `26780` (Media `26779`, Categories `[12, 25]`) - https://www.manifera.com/?p=26780
+    - `#50` (*The Agile Security Vulnerability...*): Post ID `26782` (Media `26781`, Categories `[12, 25]`) - https://www.manifera.com/?p=26782
+    - `#51` (*The Noisy Neighbor Catastrophe...*): Post ID `26784` (Media `26783`, Categories `[12, 25]`) - https://www.manifera.com/?p=26784
+    - `#52` (*The Serverless Trap: Why Cloud Software Development...*): Post ID `26786` (Media `26785`, Categories `[12, 25]`) - https://www.manifera.com/?p=26786
+    - `#53` (*The Timezone Divergence...*): Post ID `26788` (Media `26787`, Categories `[12, 25]`) - https://www.manifera.com/?p=26788
+    - `#54` (*The Hardcoded Permissions Nightmare...*): Post ID `26790` (Media `26789`, Categories `[12, 25]`) - https://www.manifera.com/?p=26790
+    - `#57` (*The State Management Spaghetti...*): Post ID `26792` (Media `26791`, Categories `[7, 12]`) - https://www.manifera.com/?p=26792
+    - `#58` (*The CLS Penalty...*): Post ID `26794` (Media `26793`, Categories `[12, 25]`) - https://www.manifera.com/?p=26794
+    - `#59` (*The ORM Silent Killer...*): Post ID `26796` (Media `26795`, Categories `[12, 25]`) - https://www.manifera.com/?p=26796
+    - `#60` (*The Bus Factor Catastrophe...*): Post ID `26798` (Media `26797`, Categories `[12, 25]`) - https://www.manifera.com/?p=26798
+  - **Tạm giữ 2 bài chưa có banner (`55`, `56`)**: `55-software-development-agency.md` và `56-app-development-company.md` chưa đăng vì đang chờ mở lại quota tạo ảnh tuần (`21/12/2026 ~09:08 GMT+7`).
+  - **Content Inventory**: Đánh dấu `✅` vào cột `"Đã Post lên"` cho 17 dòng (`42` - `54` và `57` - `60`) trong [`manifera/content_inventory.md`](file:///Users/duyle/sickn33/manifera/content_inventory.md) (giữ trống dòng `55` và `56`).
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 8 hình ảnh minh họa siêu thực bản sắc riêng Manifera Hybrid Hub (Bài `51` - `54` & `57` - `60` - Cụm `manifera/2026/november-2026/`) chuẩn `1376x768` JPEG**:
   - **Thư mục đích**: [`manifera/2026/november-2026/`](file:///Users/duyle/sickn33/manifera/2026/november-2026/)
   - **Quy trình thực thi**: Trình bảng kế hoạch 10 bối cảnh hoàn toàn mới (không trùng bất kỳ bối cảnh nào của LaunchStudio hay các bài Manifera cũ) để người dùng duyệt trước khi sinh ảnh. Tất cả 8 ảnh hoàn tất đều được kiểm tra trực quan, chuẩn hóa `1376x768` JPEG, gắn EXIF GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng `XPTitle`, `XPKeywords`, `ImageDescription`.

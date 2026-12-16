@@ -101,21 +101,20 @@ Stop pretending that "Encryption at Rest" protects your data from sophisticated 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CISO auditing cloud security) What is the fundamental difference between a Docker Container and an AWS Nitro Enclave?
+## FAQs
+### [Scenario: CISO auditing cloud security] What is the fundamental difference between a Docker Container and an AWS Nitro Enclave?
 A Docker container shares the same underlying Operating System kernel as the host machine. If a hacker gets root access to the host machine, they have absolute control over every Docker container running on it, including memory access. An AWS Nitro Enclave is a hardware-isolated Virtual Machine. It runs on a completely separate, physically isolated micro-hypervisor. Even with root access to the main EC2 host, it is physically impossible to access the Enclave's memory or CPU registers. 
 
-### (Scenario: CTO planning migrations) Does moving our code into an Enclave mean rewriting the whole application?
+### [Scenario: CTO planning migrations] Does moving our code into an Enclave mean rewriting the whole application?
 No, we use an architectural pattern called "Data Quarantine". You do not put your entire web application (like your React rendering engine or API router) into the Enclave. You extract only the microscopic, highly sensitive functions (e.g., `DecryptCreditCardAndProcess()` or `AnalyzePatientSSN()`) and build them as tiny, ultra-secure microservices that run inside the Enclave. The main monolith stays where it is and delegates the sensitive work via a secure socket.
 
-### (Scenario: VP of Engineering managing performance) How does the main server talk to the Enclave if there is no networking allowed?
+### [Scenario: VP of Engineering managing performance] How does the main server talk to the Enclave if there is no networking allowed?
 The Enclave is intentionally disconnected from the internet and the VPC (Virtual Private Cloud) to prevent remote hacking. The only way in or out is through a specialized local channel called a VSOCK (Virtual Socket). It functions similarly to a high-speed local UNIX socket. The main EC2 instance passes the encrypted data payload over the VSOCK to the Enclave, and the Enclave passes the safe result back.
 
-### (Scenario: Lead Security Engineer managing keys) How does the AWS Key Management Service (KMS) know to trust the Enclave?
+### [Scenario: Lead Security Engineer managing keys] How does the AWS Key Management Service (KMS) know to trust the Enclave?
 This relies on "Cryptographic Attestation." When the Enclave boots up, the underlying Nitro hardware generates a mathematically signed "Attestation Document" that proves the exact hash of the code running inside it. The Enclave sends this document to AWS KMS. We configure KMS with a strict policy: "Only release the decryption keys if the Attestation Document perfectly matches the hash of our approved code." If a hacker tries to modify the code inside the Enclave, the hash changes, and AWS KMS instantly denies access to the keys.
 
-### (Scenario: IT Director evaluating costs) Is Confidential Computing only for massive tech giants, or can mid-market enterprises afford it?
+### [Scenario: IT Director evaluating costs] Is Confidential Computing only for massive tech giants, or can mid-market enterprises afford it?
 Previously, this level of security required millions of dollars of custom on-premise hardware (HSMs). With the release of AWS Nitro Enclaves and Google Cloud Confidential Space, the hardware capability is now heavily commoditized. You only pay standard AWS EC2 compute rates. The investment lies entirely in the elite systems engineering required to architect and write the isolated code, a capability that Manifera's Hybrid Hub is specifically built to deliver efficiently.
 
 <script type="application/ld+json">
@@ -125,7 +124,7 @@ Previously, this level of security required millions of dollars of custom on-pre
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CISO auditing cloud security) What is the fundamental difference between a Docker Container and an AWS Nitro Enclave?",
+      "name": "[Scenario: CISO auditing cloud security] What is the fundamental difference between a Docker Container and an AWS Nitro Enclave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A Docker container shares the same underlying Operating System kernel as the host machine. If a hacker gets root access to the host machine, they have absolute control over every Docker container running on it, including memory access. An AWS Nitro Enclave is a hardware-isolated Virtual Machine. It runs on a completely separate, physically isolated micro-hypervisor. Even with root access to the main EC2 host, it is physically impossible to access the Enclave's memory or CPU registers."
@@ -133,7 +132,7 @@ Previously, this level of security required millions of dollars of custom on-pre
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning migrations) Does moving our code into an Enclave mean rewriting the whole application?",
+      "name": "[Scenario: CTO planning migrations] Does moving our code into an Enclave mean rewriting the whole application?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No, we use an architectural pattern called \"Data Quarantine\". You do not put your entire web application (like your React rendering engine or API router) into the Enclave. You extract only the microscopic, highly sensitive functions (e.g., `DecryptCreditCardAndProcess()` or `AnalyzePatientSSN()`) and build them as tiny, ultra-secure microservices that run inside the Enclave. The main monolith stays where it is and delegates the sensitive work via a secure socket."
@@ -141,7 +140,7 @@ Previously, this level of security required millions of dollars of custom on-pre
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing performance) How does the main server talk to the Enclave if there is no networking allowed?",
+      "name": "[Scenario: VP of Engineering managing performance] How does the main server talk to the Enclave if there is no networking allowed?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Enclave is intentionally disconnected from the internet and the VPC (Virtual Private Cloud) to prevent remote hacking. The only way in or out is through a specialized local channel called a VSOCK (Virtual Socket). It functions similarly to a high-speed local UNIX socket. The main EC2 instance passes the encrypted data payload over the VSOCK to the Enclave, and the Enclave passes the safe result back."
@@ -149,7 +148,7 @@ Previously, this level of security required millions of dollars of custom on-pre
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Security Engineer managing keys) How does the AWS Key Management Service (KMS) know to trust the Enclave?",
+      "name": "[Scenario: Lead Security Engineer managing keys] How does the AWS Key Management Service (KMS) know to trust the Enclave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This relies on \"Cryptographic Attestation.\" When the Enclave boots up, the underlying Nitro hardware generates a mathematically signed \"Attestation Document\" that proves the exact hash of the code running inside it. The Enclave sends this document to AWS KMS. We configure KMS with a strict policy: \"Only release the decryption keys if the Attestation Document perfectly matches the hash of our approved code.\" If a hacker tries to modify the code inside the Enclave, the hash changes, and AWS KMS instantly denies access to the keys."
@@ -157,7 +156,7 @@ Previously, this level of security required millions of dollars of custom on-pre
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating costs) Is Confidential Computing only for massive tech giants, or can mid-market enterprises afford it?",
+      "name": "[Scenario: IT Director evaluating costs] Is Confidential Computing only for massive tech giants, or can mid-market enterprises afford it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Previously, this level of security required millions of dollars of custom on-premise hardware (HSMs). With the release of AWS Nitro Enclaves and Google Cloud Confidential Space, the hardware capability is now heavily commoditized. You only pay standard AWS EC2 compute rates. The investment lies entirely in the elite systems engineering required to architect and write the isolated code, a capability that Manifera's Hybrid Hub is specifically built to deliver efficiently."

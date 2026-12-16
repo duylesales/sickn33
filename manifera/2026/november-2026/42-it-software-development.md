@@ -78,7 +78,7 @@ The Vietnamese Pod re-architects the billing microservice accordingly: UUIDs gen
 
 The financial penalty of a naive API architecture extends far beyond the immediate refund, and the industry-wide numbers make clear why payment processors treat idempotency as non-negotiable rather than a nice-to-have.
 
-Mastercard's research with Datos Insights, published in its "State of Chargebacks" analysis, projects the value of chargebacks globally will rise from $33.79 billion in 2025 to $41.69 billion by 2028 - a 23% increase in three years - driven partly by growing transaction volume and partly by rising dispute rates (Mastercard / Datos Insights, "State of Chargebacks" report). The same research puts the average all-in cost of a single chargeback to a merchant at roughly $128 once processing fees, administrative labor, and lost goods are accounted for, and finds that every $1 of value actually disputed costs the merchant $3.75–$4.61 in total, a ratio that has grown roughly 37% since 2021. A double-charge caused by a naive retry is not merely an accounting error to reverse - if the customer disputes it as fraud rather than contacting support first, it becomes a chargeback, with all of the above costs attached, plus the reputational damage of a disputed transaction on the client's own bank statement.
+Mastercard's research with Datos Insights, published in its "State of Chargebacks" analysis, projects the value of chargebacks globally will rise from $33.79 billion in 2025 to $41.69 billion by 2028 - a 23% increase in three years - driven partly by growing transaction volume and partly by rising dispute rates (Mastercard / Datos Insights, "State of Chargebacks" report). The same research puts the average all-in cost of a single chargeback to a merchant at roughly $128 once processing fees, administrative labor, and lost goods are accounted for, and finds that every $1 of value actually disputed costs the merchant $3.75-$4.61 in total, a ratio that has grown roughly 37% since 2021. A double-charge caused by a naive retry is not merely an accounting error to reverse - if the customer disputes it as fraud rather than contacting support first, it becomes a chargeback, with all of the above costs attached, plus the reputational damage of a disputed transaction on the client's own bank statement.
 
 ### A Worked Illustration: The Cost of a Retry Bug at Scale
 
@@ -101,21 +101,20 @@ Stop trusting financial integrations to developers who do not understand distrib
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing architecture) What is the difference between Idempotency and standard database transactions?
+## FAQs
+### [Scenario: CTO auditing architecture] What is the difference between Idempotency and standard database transactions?
 Standard database transactions (ACID) protect the database *internally* (ensuring an update and a delete happen together or not at all). Idempotency protects the system *externally* from network failures. If the user's phone loses 4G connection right after sending the payment request, ACID ensures the database is clean, but Idempotency is what ensures the inevitable automatic retry from the phone doesn't accidentally trigger a second ACID transaction. 
 
-### (Scenario: Lead Backend Developer managing state) Where should the Idempotency Key be generated?
+### [Scenario: Lead Backend Developer managing state] Where should the Idempotency Key be generated?
 It must be generated at the absolute origin of the request, which is the Frontend (the mobile app or the browser), usually as a UUID v4. If the backend generates the key, a dropped packet between the frontend and backend will cause the frontend to retry, hitting the backend again, which will generate a *new* key, resulting in a double-charge. The key must travel with the exact user action.
 
-### (Scenario: VP of Engineering scaling systems) How do you handle race conditions if two identical requests arrive at the exact same millisecond?
+### [Scenario: VP of Engineering scaling systems] How do you handle race conditions if two identical requests arrive at the exact same millisecond?
 This requires extreme architectural precision. If you just check the database (`SELECT * FROM payments WHERE id = X`) and then insert, a race condition will bypass the check. We engineer Atomic Locks using Redis (Redlock) or Postgres (`INSERT ... ON CONFLICT DO NOTHING`). The system attempts to acquire a lock using the Idempotency Key. The second request is forced to wait or is immediately rejected, guaranteeing mathematical safety.
 
-### (Scenario: QA Manager testing edge cases) What happens if the first request fails due to a genuine error (like insufficient funds)? Should the second request return that same error?
+### [Scenario: QA Manager testing edge cases] What happens if the first request fails due to a genuine error (like insufficient funds)? Should the second request return that same error?
 Yes. Idempotency guarantees the *same result*. If the first attempt resulted in a `402 Payment Required` (insufficient funds), the backend caches that specific failure against the Idempotency Key. When the retry comes in, the backend immediately returns the cached `402` error without hitting Stripe again. This prevents you from being rate-limited by the payment gateway for repeated failures.
 
-### (Scenario: IT Director managing data storage) Do we have to store these Idempotency Keys forever?
+### [Scenario: IT Director managing data storage] Do we have to store these Idempotency Keys forever?
 No. An Idempotency Key only needs to survive the window of reasonable network retries (usually 24 hours). We architect the Redis cache or database table with a Time-To-Live (TTL) index. After 24 hours, the keys are automatically deleted from memory. If a user tries to submit the exact same payment 3 days later, it is treated as a brand new, intentional transaction.
 
 <script type="application/ld+json">
@@ -125,7 +124,7 @@ No. An Idempotency Key only needs to survive the window of reasonable network re
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing architecture) What is the difference between Idempotency and standard database transactions?",
+      "name": "[Scenario: CTO auditing architecture] What is the difference between Idempotency and standard database transactions?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standard database transactions (ACID) protect the database *internally* (ensuring an update and a delete happen together or not at all). Idempotency protects the system *externally* from network failures. If the user's phone loses 4G connection right after sending the payment request, ACID ensures the database is clean, but Idempotency is what ensures the inevitable automatic retry from the phone doesn't accidentally trigger a second ACID transaction."
@@ -133,7 +132,7 @@ No. An Idempotency Key only needs to survive the window of reasonable network re
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer managing state) Where should the Idempotency Key be generated?",
+      "name": "[Scenario: Lead Backend Developer managing state] Where should the Idempotency Key be generated?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It must be generated at the absolute origin of the request, which is the Frontend (the mobile app or the browser), usually as a UUID v4. If the backend generates the key, a dropped packet between the frontend and backend will cause the frontend to retry, hitting the backend again, which will generate a *new* key, resulting in a double-charge. The key must travel with the exact user action."
@@ -141,7 +140,7 @@ No. An Idempotency Key only needs to survive the window of reasonable network re
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering scaling systems) How do you handle race conditions if two identical requests arrive at the exact same millisecond?",
+      "name": "[Scenario: VP of Engineering scaling systems] How do you handle race conditions if two identical requests arrive at the exact same millisecond?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This requires extreme architectural precision. If you just check the database (`SELECT * FROM payments WHERE id = X`) and then insert, a race condition will bypass the check. We engineer Atomic Locks using Redis (Redlock) or Postgres (`INSERT ... ON CONFLICT DO NOTHING`). The system attempts to acquire a lock using the Idempotency Key. The second request is forced to wait or is immediately rejected, guaranteeing mathematical safety."
@@ -149,7 +148,7 @@ No. An Idempotency Key only needs to survive the window of reasonable network re
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager testing edge cases) What happens if the first request fails due to a genuine error (like insufficient funds)? Should the second request return that same error?",
+      "name": "[Scenario: QA Manager testing edge cases] What happens if the first request fails due to a genuine error (like insufficient funds)? Should the second request return that same error?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Idempotency guarantees the *same result*. If the first attempt resulted in a `402 Payment Required` (insufficient funds), the backend caches that specific failure against the Idempotency Key. When the retry comes in, the backend immediately returns the cached `402` error without hitting Stripe again. This prevents you from being rate-limited by the payment gateway for repeated failures."
@@ -157,7 +156,7 @@ No. An Idempotency Key only needs to survive the window of reasonable network re
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing data storage) Do we have to store these Idempotency Keys forever?",
+      "name": "[Scenario: IT Director managing data storage] Do we have to store these Idempotency Keys forever?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. An Idempotency Key only needs to survive the window of reasonable network retries (usually 24 hours). We architect the Redis cache or database table with a Time-To-Live (TTL) index. After 24 hours, the keys are automatically deleted from memory. If a user tries to submit the exact same payment 3 days later, it is treated as a brand new, intentional transaction."

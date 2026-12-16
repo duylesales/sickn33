@@ -104,21 +104,20 @@ Stop letting bloated, unmaintainable code hold your product roadmap hostage. If 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO planning migrations) Does Domain-Driven Design require us to switch to Microservices?
+## FAQs
+### [Scenario: CTO planning migrations] Does Domain-Driven Design require us to switch to Microservices?
 No, and this is a common misconception. You can absolutely implement DDD inside a single Monolith (known as a "Modular Monolith"). In fact, we often mandate starting with a Modular Monolith. The key is enforcing logical isolation (using namespaces, modules, and strict dependency rules). Once the boundaries are proven to be mathematically sound, you can then easily split them into physical Microservices later if traffic demands it.
 
-### (Scenario: VP of Engineering managing teams) How does DDD actually prevent merge conflicts?
+### [Scenario: VP of Engineering managing teams] How does DDD actually prevent merge conflicts?
 Merge conflicts happen when two developers edit the same file simultaneously. In a God Class, everyone edits `User.cs`. In DDD, the Security Team only ever edits `IdentityContext/Credential.cs`, and the Billing Team only edits `BillingContext/Payer.cs`. Because they are physically separated files mapping to different business concepts, the developers never cross paths in the codebase, eliminating the conflict at the source.
 
-### (Scenario: Lead Developer enforcing rules) How do you stop developers from being lazy and coupling the domains back together?
+### [Scenario: Lead Developer enforcing rules] How do you stop developers from being lazy and coupling the domains back together?
 Human discipline fails at scale; you must use automation. We mandate architectural linting in the CI/CD pipeline (e.g., using ArchUnit). We write unit tests that explicitly assert: `Domain.Billing must not depend on Domain.Security`. If a developer writes an import statement that violates this rule, the CI/CD pipeline turns red and blocks the merge. The architecture is mathematically enforced.
 
-### (Scenario: Enterprise Architect designing databases) If the domains are isolated, how do they share the same database?
+### [Scenario: Enterprise Architect designing databases] If the domains are isolated, how do they share the same database?
 They shouldn't. The ultimate form of DDD mandates that each Bounded Context has its own database (or at least its own isolated schema). The Billing code cannot do a SQL `JOIN` on the Security tables. If Billing needs to know when a new user registers, the Security domain publishes an Asynchronous Event (via Kafka/RabbitMQ) saying "UserRegistered". The Billing domain listens for that event and creates the corresponding Payer record. 
 
-### (Scenario: IT Director evaluating agencies) Why don't offshore agencies just build it this way from the start?
+### [Scenario: IT Director evaluating agencies] Why don't offshore agencies just build it this way from the start?
 Because DDD is slow at the beginning. It requires intense abstract thinking, domain mapping, and setup. Cheap offshore agencies are incentivized to show you quick visual progress to secure the contract. Building a God Class is the fastest way to get a prototype on the screen. They sell you the illusion of speed on Day 1, leaving you to pay the catastrophic technical debt bill on Day 300.
 
 <script type="application/ld+json">
@@ -128,7 +127,7 @@ Because DDD is slow at the beginning. It requires intense abstract thinking, dom
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning migrations) Does Domain-Driven Design require us to switch to Microservices?",
+      "name": "[Scenario: CTO planning migrations] Does Domain-Driven Design require us to switch to Microservices?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No, and this is a common misconception. You can absolutely implement DDD inside a single Monolith (known as a \"Modular Monolith\"). In fact, we often mandate starting with a Modular Monolith. The key is enforcing logical isolation (using namespaces, modules, and strict dependency rules). Once the boundaries are proven to be mathematically sound, you can then easily split them into physical Microservices later if traffic demands it."
@@ -136,7 +135,7 @@ Because DDD is slow at the beginning. It requires intense abstract thinking, dom
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing teams) How does DDD actually prevent merge conflicts?",
+      "name": "[Scenario: VP of Engineering managing teams] How does DDD actually prevent merge conflicts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Merge conflicts happen when two developers edit the same file simultaneously. In a God Class, everyone edits `User.cs`. In DDD, the Security Team only ever edits `IdentityContext/Credential.cs`, and the Billing Team only edits `BillingContext/Payer.cs`. Because they are physically separated files mapping to different business concepts, the developers never cross paths in the codebase, eliminating the conflict at the source."
@@ -144,7 +143,7 @@ Because DDD is slow at the beginning. It requires intense abstract thinking, dom
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer enforcing rules) How do you stop developers from being lazy and coupling the domains back together?",
+      "name": "[Scenario: Lead Developer enforcing rules] How do you stop developers from being lazy and coupling the domains back together?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Human discipline fails at scale; you must use automation. We mandate architectural linting in the CI/CD pipeline (e.g., using ArchUnit). We write unit tests that explicitly assert: `Domain.Billing must not depend on Domain.Security`. If a developer writes an import statement that violates this rule, the CI/CD pipeline turns red and blocks the merge. The architecture is mathematically enforced."
@@ -152,7 +151,7 @@ Because DDD is slow at the beginning. It requires intense abstract thinking, dom
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Enterprise Architect designing databases) If the domains are isolated, how do they share the same database?",
+      "name": "[Scenario: Enterprise Architect designing databases] If the domains are isolated, how do they share the same database?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "They shouldn't. The ultimate form of DDD mandates that each Bounded Context has its own database (or at least its own isolated schema). The Billing code cannot do a SQL `JOIN` on the Security tables. If Billing needs to know when a new user registers, the Security domain publishes an Asynchronous Event (via Kafka/RabbitMQ) saying \"UserRegistered\". The Billing domain listens for that event and creates the corresponding Payer record."
@@ -160,7 +159,7 @@ Because DDD is slow at the beginning. It requires intense abstract thinking, dom
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating agencies) Why don't offshore agencies just build it this way from the start?",
+      "name": "[Scenario: IT Director evaluating agencies] Why don't offshore agencies just build it this way from the start?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because DDD is slow at the beginning. It requires intense abstract thinking, domain mapping, and setup. Cheap offshore agencies are incentivized to show you quick visual progress to secure the contract. Building a God Class is the fastest way to get a prototype on the screen. They sell you the illusion of speed on Day 1, leaving you to pay the catastrophic technical debt bill on Day 300."

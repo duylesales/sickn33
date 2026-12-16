@@ -102,21 +102,20 @@ Stop forcing your mobile users to download your entire database. If you are a VP
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing API standards) What is the difference between Over-fetching and Under-fetching?
+## FAQs
+### [Scenario: CTO auditing API standards] What is the difference between Over-fetching and Under-fetching?
 REST APIs suffer from both. Over-fetching is getting too much data (getting a full user profile when you only need an avatar). Under-fetching is getting too little data from a single endpoint, forcing you to make multiple requests. For example, to load a Blog Post screen in REST, you might have to call `/api/posts/1`, then `/api/authors/5`, then `/api/comments?postId=1`. This requires 3 separate network round-trips, destroying mobile performance. GraphQL solves both: you send one single query to get the post, author, and comments, and you get exactly the fields you requested.
 
-### (Scenario: Lead Backend Developer managing performance) If the client can ask for anything, won't GraphQL crash my database with a massive query?
+### [Scenario: Lead Backend Developer managing performance] If the client can ask for anything, won't GraphQL crash my database with a massive query?
 This is the primary danger of GraphQL if engineered poorly. A malicious user could write a query asking for `Users -> Posts -> Comments -> Author -> Posts` in an infinite loop. We engineer strict defenses. We mandate "Query Depth Limiting" (rejecting any query deeper than 4 levels) and "Query Cost Analysis" (assigning a mathematical weight to every field). If the total compute cost of a query exceeds the limit, the GraphQL server instantly rejects it before it ever touches your PostgreSQL database.
 
-### (Scenario: VP of Engineering scaling teams) Does GraphQL mean I have to rewrite my entire existing REST backend?
+### [Scenario: VP of Engineering scaling teams] Does GraphQL mean I have to rewrite my entire existing REST backend?
 No. GraphQL is phenomenal as a "BFF" (Backend-For-Frontend) aggregation layer. We do not throw away your existing microservices. We build a GraphQL server that sits *in front* of your REST APIs. The mobile app queries the GraphQL server. The GraphQL server (acting as an ultra-fast orchestrator within the AWS data center) makes the necessary REST calls, extracts only the requested fields, and sends the tiny, optimized JSON payload back to the mobile app.
 
-### (Scenario: Mobile Tech Lead handling caching) Isn't caching much harder with GraphQL since the URL doesn't change?
+### [Scenario: Mobile Tech Lead handling caching] Isn't caching much harder with GraphQL since the URL doesn't change?
 In REST, caching is easy because every URL is unique (`/api/users/1`). In GraphQL, every request hits the same `/graphql` endpoint via POST. Traditional CDN caching (like Cloudflare) doesn't work out of the box. However, we engineer elite Client-Side caching using Apollo Client. Apollo automatically inspects the GraphQL response, identifies the unique `__typename` and `id`, and normalizes the data into a flat, highly optimized local cache on the phone, making the UI incredibly snappy.
 
-### (Scenario: IT Director evaluating implementation cost) Is the extra engineering effort of GraphQL worth it for a B2B Desktop SaaS app?
+### [Scenario: IT Director evaluating implementation cost] Is the extra engineering effort of GraphQL worth it for a B2B Desktop SaaS app?
 Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a desktop web browser, the network payload size is largely irrelevant. The browser can parse a 3MB REST payload in milliseconds. GraphQL's massive ROI is strictly in the Mobile Ecosystem (where networks are terrible and latency is king) or in massive organizations with hundreds of frontend developers who need to iterate rapidly without constantly begging backend engineers to change API endpoints.
 
 <script type="application/ld+json">
@@ -126,7 +125,7 @@ Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing API standards) What is the difference between Over-fetching and Under-fetching?",
+      "name": "[Scenario: CTO auditing API standards] What is the difference between Over-fetching and Under-fetching?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "REST APIs suffer from both. Over-fetching is getting too much data (getting a full user profile when you only need an avatar). Under-fetching is getting too little data from a single endpoint, forcing you to make multiple requests. For example, to load a Blog Post screen in REST, you might have to call `/api/posts/1`, then `/api/authors/5`, then `/api/comments?postId=1`. This requires 3 separate network round-trips, destroying mobile performance. GraphQL solves both: you send one single query to get the post, author, and comments, and you get exactly the fields you requested."
@@ -134,7 +133,7 @@ Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer managing performance) If the client can ask for anything, won't GraphQL crash my database with a massive query?",
+      "name": "[Scenario: Lead Backend Developer managing performance] If the client can ask for anything, won't GraphQL crash my database with a massive query?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is the primary danger of GraphQL if engineered poorly. A malicious user could write a query asking for `Users -> Posts -> Comments -> Author -> Posts` in an infinite loop. We engineer strict defenses. We mandate \"Query Depth Limiting\" (rejecting any query deeper than 4 levels) and \"Query Cost Analysis\" (assigning a mathematical weight to every field). If the total compute cost of a query exceeds the limit, the GraphQL server instantly rejects it before it ever touches your PostgreSQL database."
@@ -142,7 +141,7 @@ Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering scaling teams) Does GraphQL mean I have to rewrite my entire existing REST backend?",
+      "name": "[Scenario: VP of Engineering scaling teams] Does GraphQL mean I have to rewrite my entire existing REST backend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. GraphQL is phenomenal as a \"BFF\" (Backend-For-Frontend) aggregation layer. We do not throw away your existing microservices. We build a GraphQL server that sits *in front* of your REST APIs. The mobile app queries the GraphQL server. The GraphQL server (acting as an ultra-fast orchestrator within the AWS data center) makes the necessary REST calls, extracts only the requested fields, and sends the tiny, optimized JSON payload back to the mobile app."
@@ -150,7 +149,7 @@ Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Mobile Tech Lead handling caching) Isn't caching much harder with GraphQL since the URL doesn't change?",
+      "name": "[Scenario: Mobile Tech Lead handling caching] Isn't caching much harder with GraphQL since the URL doesn't change?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In REST, caching is easy because every URL is unique (`/api/users/1`). In GraphQL, every request hits the same `/graphql` endpoint via POST. Traditional CDN caching (like Cloudflare) doesn't work out of the box. However, we engineer elite Client-Side caching using Apollo Client. Apollo automatically inspects the GraphQL response, identifies the unique `__typename` and `id`, and normalizes the data into a flat, highly optimized local cache on the phone, making the UI incredibly snappy."
@@ -158,7 +157,7 @@ Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating implementation cost) Is the extra engineering effort of GraphQL worth it for a B2B Desktop SaaS app?",
+      "name": "[Scenario: IT Director evaluating implementation cost] Is the extra engineering effort of GraphQL worth it for a B2B Desktop SaaS app?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Usually, no. If your users are sitting in an office on gigabit Wi-Fi accessing a desktop web browser, the network payload size is largely irrelevant. The browser can parse a 3MB REST payload in milliseconds. GraphQL's massive ROI is strictly in the Mobile Ecosystem (where networks are terrible and latency is king) or in massive organizations with hundreds of frontend developers who need to iterate rapidly without constantly begging backend engineers to change API endpoints."

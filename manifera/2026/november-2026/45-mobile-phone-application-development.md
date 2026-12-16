@@ -97,21 +97,20 @@ Stop allowing lazy engineering to ruin your product's reputation. If you are a V
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: Mobile Tech Lead optimizing network) Why exactly does HTTP Polling drain the battery so fast?
+## FAQs
+### [Scenario: Mobile Tech Lead optimizing network] Why exactly does HTTP Polling drain the battery so fast?
 It is due to the physics of the cellular radio antenna. When an app sends an HTTP request over 4G/5G, the OS has to power up the radio to its highest power state. After the request finishes, the radio stays in a 'tail state' (consuming moderate power) for 10-15 seconds just in case another request comes. If you poll every 5 seconds, the radio is literally *never* allowed to power down. It burns electricity continuously.
 
-### (Scenario: VP of Engineering scaling backends) Don't WebSockets require massive server resources to hold thousands of open connections?
+### [Scenario: VP of Engineering scaling backends] Don't WebSockets require massive server resources to hold thousands of open connections?
 Holding open TCP connections does consume server memory, but it consumes vastly less CPU than parsing thousands of individual HTTP requests per second. To scale WebSockets to millions of users, our Pods utilize highly optimized, asynchronous connection managers (like Redis Pub/Sub, Socket.io, or Go-based architectures) that can effortlessly maintain hundreds of thousands of concurrent connections on a single server node.
 
-### (Scenario: QA Manager testing push notifications) What is the difference between a standard Push Notification and a 'Silent' Push Notification?
+### [Scenario: QA Manager testing push notifications] What is the difference between a standard Push Notification and a 'Silent' Push Notification?
 A standard push notification triggers the visual banner on the user's screen (e.g., "You have a new message") and makes a sound. A 'Silent' Push Notification (often called a 'Background Fetch' payload) is completely invisible to the user. It is a system-level command that tells the iOS/Android kernel to wake up your specific app's background thread for a few seconds to sync data silently, allowing the app to be fully updated the next time the user opens it.
 
-### (Scenario: Lead Developer managing background tasks) Will Apple and Google guarantee that my app wakes up when it receives a Silent Push?
+### [Scenario: Lead Developer managing background tasks] Will Apple and Google guarantee that my app wakes up when it receives a Silent Push?
 Absolutely not. Both iOS and Android use highly aggressive, machine-learning-driven power management algorithms. If a user rarely opens your app, or if their battery is critically low, the OS will intentionally drop or delay your Silent Push Notifications to save power. We must engineer the app to be resilient to this. The app must assume it has missed data and perform a rapid 'catch-up' sync the exact millisecond the user brings the app back to the foreground.
 
-### (Scenario: Product Manager focusing on UX) If we use WebSockets, what happens when a user drives through a tunnel and loses signal?
+### [Scenario: Product Manager focusing on UX] If we use WebSockets, what happens when a user drives through a tunnel and loses signal?
 The WebSocket connection will sever abruptly. If poorly engineered, the app will just sit there frozen, thinking it's still connected. Our Vietnamese Pods engineer robust 'Heartbeat' pings and automatic reconnection loops. The app constantly verifies the connection. If it detects a drop, it pauses, waits for the OS to report network availability, and then initiates an Exponential Backoff retry to silently re-establish the connection without annoying the user.
 
 <script type="application/ld+json">
@@ -121,7 +120,7 @@ The WebSocket connection will sever abruptly. If poorly engineered, the app will
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: Mobile Tech Lead optimizing network) Why exactly does HTTP Polling drain the battery so fast?",
+      "name": "[Scenario: Mobile Tech Lead optimizing network] Why exactly does HTTP Polling drain the battery so fast?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It is due to the physics of the cellular radio antenna. When an app sends an HTTP request over 4G/5G, the OS has to power up the radio to its highest power state. After the request finishes, the radio stays in a 'tail state' (consuming moderate power) for 10-15 seconds just in case another request comes. If you poll every 5 seconds, the radio is literally *never* allowed to power down. It burns electricity continuously."
@@ -129,7 +128,7 @@ The WebSocket connection will sever abruptly. If poorly engineered, the app will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering scaling backends) Don't WebSockets require massive server resources to hold thousands of open connections?",
+      "name": "[Scenario: VP of Engineering scaling backends] Don't WebSockets require massive server resources to hold thousands of open connections?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Holding open TCP connections does consume server memory, but it consumes vastly less CPU than parsing thousands of individual HTTP requests per second. To scale WebSockets to millions of users, our Pods utilize highly optimized, asynchronous connection managers (like Redis Pub/Sub, Socket.io, or Go-based architectures) that can effortlessly maintain hundreds of thousands of concurrent connections on a single server node."
@@ -137,7 +136,7 @@ The WebSocket connection will sever abruptly. If poorly engineered, the app will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager testing push notifications) What is the difference between a standard Push Notification and a 'Silent' Push Notification?",
+      "name": "[Scenario: QA Manager testing push notifications] What is the difference between a standard Push Notification and a 'Silent' Push Notification?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A standard push notification triggers the visual banner on the user's screen (e.g., \"You have a new message\") and makes a sound. A 'Silent' Push Notification (often called a 'Background Fetch' payload) is completely invisible to the user. It is a system-level command that tells the iOS/Android kernel to wake up your specific app's background thread for a few seconds to sync data silently, allowing the app to be fully updated the next time the user opens it."
@@ -145,7 +144,7 @@ The WebSocket connection will sever abruptly. If poorly engineered, the app will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer managing background tasks) Will Apple and Google guarantee that my app wakes up when it receives a Silent Push?",
+      "name": "[Scenario: Lead Developer managing background tasks] Will Apple and Google guarantee that my app wakes up when it receives a Silent Push?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Absolutely not. Both iOS and Android use highly aggressive, machine-learning-driven power management algorithms. If a user rarely opens your app, or if their battery is critically low, the OS will intentionally drop or delay your Silent Push Notifications to save power. We must engineer the app to be resilient to this. The app must assume it has missed data and perform a rapid 'catch-up' sync the exact millisecond the user brings the app back to the foreground."
@@ -153,7 +152,7 @@ The WebSocket connection will sever abruptly. If poorly engineered, the app will
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager focusing on UX) If we use WebSockets, what happens when a user drives through a tunnel and loses signal?",
+      "name": "[Scenario: Product Manager focusing on UX] If we use WebSockets, what happens when a user drives through a tunnel and loses signal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The WebSocket connection will sever abruptly. If poorly engineered, the app will just sit there frozen, thinking it's still connected. Our Vietnamese Pods engineer robust 'Heartbeat' pings and automatic reconnection loops. The app constantly verifies the connection. If it detects a drop, it pauses, waits for the OS to report network availability, and then initiates an Exponential Backoff retry to silently re-establish the connection without annoying the user."

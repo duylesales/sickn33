@@ -102,21 +102,20 @@ Stop hacking together fragile `if/else` statements to secure your critical data.
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing architecture) What is the fundamental difference between Authentication and Authorization?
+## FAQs
+### [Scenario: CTO auditing architecture] What is the fundamental difference between Authentication and Authorization?
 Authentication (AuthN) verifies *who* you are (e.g., checking an email and password, or using Okta/Auth0 to generate a JWT token). Authorization (AuthZ) verifies *what* you are allowed to do (e.g., can this specific user delete this specific file). Many agencies confuse the two. They rely heavily on Auth0 to log the user in, but write terrible, hardcoded logic for AuthZ. OPA (Open Policy Agent) is explicitly designed to handle the complex AuthZ part flawlessly.
 
-### (Scenario: Lead Backend Developer managing latency) If every API request has to ask OPA for permission, won't that make the app incredibly slow?
+### [Scenario: Lead Backend Developer managing latency] If every API request has to ask OPA for permission, won't that make the app incredibly slow?
 If OPA was a distant cloud server, yes, the network latency would destroy performance. This is why OPA is architected as a "Sidecar." We deploy the OPA engine on the exact same physical server (or Kubernetes pod) as your backend microservice. When your Node.js API asks OPA for permission, the request travels over `localhost` in less than 1 millisecond. You get the benefit of centralized policy management with the brutal speed of local execution.
 
-### (Scenario: CISO managing compliance audits) How does OPA help us pass SOC2 or ISO 27001 audits?
+### [Scenario: CISO managing compliance audits] How does OPA help us pass SOC2 or ISO 27001 audits?
 In a hardcoded system, if an auditor asks, "Prove to me that Junior Managers cannot access financial records," you have to show them thousands of lines of tangled backend code, which they cannot easily verify. With OPA, policies are written in Rego (a declarative language). You simply hand the auditor the specific Rego file that mathematically proves the access rules. The security policy is treated as code (Policy-as-Code), making audits wildly faster and demonstrably precise.
 
-### (Scenario: Product Manager focusing on UX) Can we use OPA to hide buttons on the frontend interface so users don't click things they can't access?
+### [Scenario: Product Manager focusing on UX] Can we use OPA to hide buttons on the frontend interface so users don't click things they can't access?
 Yes, absolutely. OPA is not just for backend APIs. Our Pods engineer the architecture so the frontend React/Vue application can also query the OPA engine (or consume a JWT token enriched by OPA). If OPA dictates that the user does not have permission to `delete_user`, the frontend uses that exact same centralized policy to physically hide the "Delete" button from the UI, ensuring a seamless user experience.
 
-### (Scenario: IT Director evaluating implementation cost) Is migrating from RBAC to ABAC a massive, multi-month rewrite?
+### [Scenario: IT Director evaluating implementation cost] Is migrating from RBAC to ABAC a massive, multi-month rewrite?
 It requires surgical precision, but it can be done incrementally using the "Strangler Fig" pattern. We do not rewrite the whole app on Day 1. We integrate OPA and route only the most critical, highly complex API endpoints through the new policy engine first. The legacy endpoints continue using the old RBAC system. Over time, the Vietnamese Pods systematically migrate the remaining endpoints to OPA, ensuring your business continues to operate without disruption during the upgrade.
 
 <script type="application/ld+json">
@@ -126,7 +125,7 @@ It requires surgical precision, but it can be done incrementally using the "Stra
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing architecture) What is the fundamental difference between Authentication and Authorization?",
+      "name": "[Scenario: CTO auditing architecture] What is the fundamental difference between Authentication and Authorization?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Authentication (AuthN) verifies *who* you are (e.g., checking an email and password, or using Okta/Auth0 to generate a JWT token). Authorization (AuthZ) verifies *what* you are allowed to do (e.g., can this specific user delete this specific file). Many agencies confuse the two. They rely heavily on Auth0 to log the user in, but write terrible, hardcoded logic for AuthZ. OPA (Open Policy Agent) is explicitly designed to handle the complex AuthZ part flawlessly."
@@ -134,7 +133,7 @@ It requires surgical precision, but it can be done incrementally using the "Stra
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer managing latency) If every API request has to ask OPA for permission, won't that make the app incredibly slow?",
+      "name": "[Scenario: Lead Backend Developer managing latency] If every API request has to ask OPA for permission, won't that make the app incredibly slow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If OPA was a distant cloud server, yes, the network latency would destroy performance. This is why OPA is architected as a \"Sidecar.\" We deploy the OPA engine on the exact same physical server (or Kubernetes pod) as your backend microservice. When your Node.js API asks OPA for permission, the request travels over `localhost` in less than 1 millisecond. You get the benefit of centralized policy management with the brutal speed of local execution."
@@ -142,7 +141,7 @@ It requires surgical precision, but it can be done incrementally using the "Stra
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO managing compliance audits) How does OPA help us pass SOC2 or ISO 27001 audits?",
+      "name": "[Scenario: CISO managing compliance audits] How does OPA help us pass SOC2 or ISO 27001 audits?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a hardcoded system, if an auditor asks, \"Prove to me that Junior Managers cannot access financial records,\" you have to show them thousands of lines of tangled backend code, which they cannot easily verify. With OPA, policies are written in Rego (a declarative language). You simply hand the auditor the specific Rego file that mathematically proves the access rules. The security policy is treated as code (Policy-as-Code), making audits wildly faster and demonstrably precise."
@@ -150,7 +149,7 @@ It requires surgical precision, but it can be done incrementally using the "Stra
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager focusing on UX) Can we use OPA to hide buttons on the frontend interface so users don't click things they can't access?",
+      "name": "[Scenario: Product Manager focusing on UX] Can we use OPA to hide buttons on the frontend interface so users don't click things they can't access?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, absolutely. OPA is not just for backend APIs. Our Pods engineer the architecture so the frontend React/Vue application can also query the OPA engine (or consume a JWT token enriched by OPA). If OPA dictates that the user does not have permission to `delete_user`, the frontend uses that exact same centralized policy to physically hide the \"Delete\" button from the UI, ensuring a seamless user experience."
@@ -158,7 +157,7 @@ It requires surgical precision, but it can be done incrementally using the "Stra
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating implementation cost) Is migrating from RBAC to ABAC a massive, multi-month rewrite?",
+      "name": "[Scenario: IT Director evaluating implementation cost] Is migrating from RBAC to ABAC a massive, multi-month rewrite?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It requires surgical precision, but it can be done incrementally using the \"Strangler Fig\" pattern. We do not rewrite the whole app on Day 1. We integrate OPA and route only the most critical, highly complex API endpoints through the new policy engine first. The legacy endpoints continue using the old RBAC system. Over time, the Vietnamese Pods systematically migrate the remaining endpoints to OPA, ensuring your business continues to operate without disruption during the upgrade."

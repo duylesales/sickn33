@@ -92,25 +92,21 @@ Stop letting outdated frontend architecture ruin the feel of your application. I
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing tech stacks) Are you saying Redux is dead and we should never use it?
+## FAQs
+### [Scenario: CTO auditing tech stacks] Are you saying Redux is dead and we should never use it?
 Redux was revolutionary in 2015, but it has become an anti-pattern for 95% of modern React applications. It requires massive amounts of "boilerplate" code (Actions, Reducers, Dispatchers) just to update a simple boolean. More importantly, it blurs the line between API data and UI state. Today, specialized tools (React Query for APIs, Zustand/Jotai for UI) do the job with 10x less code and vastly superior performance. Redux is only justified in extremely complex, client-heavy applications (like building a web-based Photoshop clone).
 
-### (Scenario: Lead Frontend Developer managing APIs) What exactly makes React Query better at handling APIs than just using `useEffect` and Redux?
+### [Scenario: Lead Frontend Developer managing APIs] What exactly makes React Query better at handling APIs than just using `useEffect` and Redux?
 If you manually fetch data with `useEffect` and store it in Redux, you have to write the logic for loading states, error handling, caching, and retries yourself. React Query handles all of this invisibly. If a user clicks away from a page and comes back, React Query instantly shows the cached data, and silently fetches the newest data in the background, updating the UI if it changed. It provides a world-class "Optimistic UI" experience with zero manual boilerplate.
 
-### (Scenario: VP of Engineering managing codebases) What is the difference between Jotai (Atomic State) and Zustand?
+### [Scenario: VP of Engineering managing codebases] What is the difference between Jotai (Atomic State) and Zustand?
 Both are modern, highly performant state managers (often replacing Redux), but they approach problems differently. Zustand is a "Top-Down" store (like a much lighter, faster Redux) great for global app settings like Dark Mode or User Auth. Jotai is "Bottom-Up" (Atomic). You create tiny, isolated "Atoms" of state right next to the components that need them. Jotai is superior for highly complex, interactive UIs (like a massive data grid or a drawing canvas) where you need microscopic control over exactly which pixel re-renders.
 
-### (Scenario: QA Manager evaluating UI tests) Does changing the state management framework break all our End-to-End tests?
+### [Scenario: QA Manager evaluating UI tests] Does changing the state management framework break all our End-to-End tests?
 No. End-to-End (E2E) tests written in Playwright or Cypress interact with the actual DOM (clicking physical buttons on the screen). They do not care whether the backend state is managed by Redux, Context API, or Jotai. However, your *Unit Tests* (which test specific Redux reducers) will be deprecated and must be rewritten to test the custom React Hooks that interact with React Query.
 
-### (Scenario: IT Director evaluating migration costs) How do we migrate a massive legacy Redux app without stopping all feature development?
+### [Scenario: IT Director evaluating migration costs] How do we migrate a massive legacy Redux app without stopping all feature development?
 We execute a "Strangler Fig" migration at the component level. We do not rewrite the app overnight. We introduce React Query into the codebase alongside Redux. When building a new feature, the Vietnamese Pod builds it using React Query and local state. When touching an old feature, they surgically extract that specific API call out of Redux and into React Query. Over a few months, the Redux store naturally drains of data until it can be safely deleted, ensuring zero disruption to your business roadmap.
-
-### (Scenario: CTO evaluating industry trends) Is the move away from Redux actually an industry-wide trend, or is this just Manifera's opinion?
-It is a measurable, industry-wide shift, not a stylistic preference. In the State of React 2025 developer survey, Zustand's reported usage crossed the 50% mark among respondents, up from roughly 28% two years earlier, while Jotai's atomic-state approach grew from 13% to 19% usage over the same period. Plain Redux usage has been declining steadily since its 2023 peak, and 34% of developers surveyed now report using no dedicated global state library at all, relying on first-party React hooks plus a server-state cache instead. The architecture described in this article reflects where the broader React ecosystem has already moved.
 
 <script type="application/ld+json">
 {
@@ -119,7 +115,7 @@ It is a measurable, industry-wide shift, not a stylistic preference. In the Stat
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing tech stacks) Are you saying Redux is dead and we should never use it?",
+      "name": "[Scenario: CTO auditing tech stacks] Are you saying Redux is dead and we should never use it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Redux was revolutionary in 2015, but it has become an anti-pattern for 95% of modern React applications. It requires massive amounts of \"boilerplate\" code (Actions, Reducers, Dispatchers) just to update a simple boolean. More importantly, it blurs the line between API data and UI state. Today, specialized tools (React Query for APIs, Zustand/Jotai for UI) do the job with 10x less code and vastly superior performance. Redux is only justified in extremely complex, client-heavy applications (like building a web-based Photoshop clone)."
@@ -127,7 +123,7 @@ It is a measurable, industry-wide shift, not a stylistic preference. In the Stat
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Frontend Developer managing APIs) What exactly makes React Query better at handling APIs than just using `useEffect` and Redux?",
+      "name": "[Scenario: Lead Frontend Developer managing APIs] What exactly makes React Query better at handling APIs than just using `useEffect` and Redux?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you manually fetch data with `useEffect` and store it in Redux, you have to write the logic for loading states, error handling, caching, and retries yourself. React Query handles all of this invisibly. If a user clicks away from a page and comes back, React Query instantly shows the cached data, and silently fetches the newest data in the background, updating the UI if it changed. It provides a world-class \"Optimistic UI\" experience with zero manual boilerplate."
@@ -135,7 +131,7 @@ It is a measurable, industry-wide shift, not a stylistic preference. In the Stat
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing codebases) What is the difference between Jotai (Atomic State) and Zustand?",
+      "name": "[Scenario: VP of Engineering managing codebases] What is the difference between Jotai (Atomic State) and Zustand?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Both are modern, highly performant state managers (often replacing Redux), but they approach problems differently. Zustand is a \"Top-Down\" store (like a much lighter, faster Redux) great for global app settings like Dark Mode or User Auth. Jotai is \"Bottom-Up\" (Atomic). You create tiny, isolated \"Atoms\" of state right next to the components that need them. Jotai is superior for highly complex, interactive UIs (like a massive data grid or a drawing canvas) where you need microscopic control over exactly which pixel re-renders."
@@ -143,7 +139,7 @@ It is a measurable, industry-wide shift, not a stylistic preference. In the Stat
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating UI tests) Does changing the state management framework break all our End-to-End tests?",
+      "name": "[Scenario: QA Manager evaluating UI tests] Does changing the state management framework break all our End-to-End tests?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. End-to-End (E2E) tests written in Playwright or Cypress interact with the actual DOM (clicking physical buttons on the screen). They do not care whether the backend state is managed by Redux, Context API, or Jotai. However, your *Unit Tests* (which test specific Redux reducers) will be deprecated and must be rewritten to test the custom React Hooks that interact with React Query."
@@ -151,18 +147,10 @@ It is a measurable, industry-wide shift, not a stylistic preference. In the Stat
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating migration costs) How do we migrate a massive legacy Redux app without stopping all feature development?",
+      "name": "[Scenario: IT Director evaluating migration costs] How do we migrate a massive legacy Redux app without stopping all feature development?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We execute a \"Strangler Fig\" migration at the component level. We do not rewrite the app overnight. We introduce React Query into the codebase alongside Redux. When building a new feature, the Vietnamese Pod builds it using React Query and local state. When touching an old feature, they surgically extract that specific API call out of Redux and into React Query. Over a few months, the Redux store naturally drains of data until it can be safely deleted, ensuring zero disruption to your business roadmap."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CTO evaluating industry trends) Is the move away from Redux actually an industry-wide trend, or is this just Manifera's opinion?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is a measurable, industry-wide shift, not a stylistic preference. In the State of React 2025 developer survey, Zustand's reported usage crossed the 50% mark among respondents, up from roughly 28% two years earlier, while Jotai's atomic-state approach grew from 13% to 19% usage over the same period. Plain Redux usage has been declining steadily since its 2023 peak, and 34% of developers surveyed now report using no dedicated global state library at all, relying on first-party React hooks plus a server-state cache instead. The architecture described in this article reflects where the broader React ecosystem has already moved."
       }
     }
   ]

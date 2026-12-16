@@ -90,25 +90,21 @@ Stop allowing your developers to treat the database like an infinite resource. I
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing API standards) What exactly is an ORM and why is it dangerous?
+## FAQs
+### [Scenario: CTO auditing API standards] What exactly is an ORM and why is it dangerous?
 An ORM (Object-Relational Mapper) is a tool like Prisma (Node.js), Entity Framework (C#), or ActiveRecord (Ruby). It allows developers to write database queries using standard code (e.g., `user.getOrders()`) instead of writing raw SQL (`SELECT * FROM orders WHERE user_id = X`). It speeds up development massively. The danger is that the developer becomes blind to the SQL. If they put `user.getOrders()` inside a loop of 100 users, the ORM silently fires 100 raw SQL queries to the database, causing the N+1 crash.
 
-### (Scenario: Lead Backend Developer optimizing APIs) Can't we just use SQL 'JOIN' statements instead of DataLoader?
+### [Scenario: Lead Backend Developer optimizing APIs] Can't we just use SQL 'JOIN' statements instead of DataLoader?
 Yes, and for simple one-to-one relationships, a SQL `JOIN` is often the superior, most performant solution. However, when building complex, deeply nested GraphQL APIs (where a user might request a Post, its Author, the Author's recent Comments, and the Tags on those Comments), writing a massive, 5-level deep SQL `JOIN` becomes incredibly difficult to maintain and can cause memory issues. DataLoader dynamically batches exactly what the API requests at runtime, providing perfect efficiency without writing complex, monolithic SQL queries.
 
-### (Scenario: VP of Engineering scaling teams) If DataLoader pauses the code for 2 milliseconds to aggregate IDs, doesn't that make the app slower?
+### [Scenario: VP of Engineering scaling teams] If DataLoader pauses the code for 2 milliseconds to aggregate IDs, doesn't that make the app slower?
 Mathematically, the opposite is true. The 2-millisecond delay in the Node.js Event Loop allows DataLoader to collect 50 IDs. It then sends 1 query to the database. The physical network round-trip time to talk to the AWS RDS database is usually 1-2 milliseconds. So, firing 50 individual queries takes at least 50-100 milliseconds of network latency. Firing 1 batched query takes 2 milliseconds. The tiny pause on the server saves a massive amount of time on the network.
 
-### (Scenario: QA Manager evaluating testing) How can QA detect an N+1 query problem before it reaches production?
+### [Scenario: QA Manager evaluating testing] How can QA detect an N+1 query problem before it reaches production?
 QA testers clicking the UI usually cannot detect an N+1 problem on a staging server because the staging database is tiny (the 50 queries execute too fast to notice). This is an architectural issue that must be caught by automated backend tooling. We integrate APM (Application Performance Monitoring) tools like Datadog or New Relic into the staging environment. More importantly, we configure the ORM logging in the CI/CD pipeline to automatically fail the build if any single API endpoint triggers more than 10 SQL queries.
 
-### (Scenario: IT Director evaluating cloud costs) We just upgraded to a massive AWS Aurora database to fix performance. Was that a mistake?
+### [Scenario: IT Director evaluating cloud costs] We just upgraded to a massive AWS Aurora database to fix performance. Was that a mistake?
 Throwing hardware at bad code (Vertical Scaling) is the most expensive mistake in enterprise IT. If an N+1 query is firing 1,000 times a second, a bigger database will process it faster, but it will still eventually choke. By implementing DataLoader and query batching, we reduce the total volume of queries by 90-95%. Most enterprises that implement strict query batching discover they can immediately cut their AWS RDS instance size in half, saving tens of thousands of dollars annually.
-
-### (Scenario: CFO questioning whether this is a widespread problem) Is "paying for bad code with a bigger cloud bill" actually common, or is this a rare edge case?
-It is common enough to show up clearly in industry-wide data. Flexera's 2026 State of the Cloud Report, surveying 753 IT professionals worldwide, found organizations still waste an estimated 29% of total cloud spend - a number that had been falling for five consecutive years before ticking back up as AI and expanding cloud services added complexity. Unoptimized query patterns like N+1 loops are a textbook contributor to that waste, because upgrading a database instance is a one-click purchase order while diagnosing the underlying SQL requires someone to actually read the query log. Separately, the Consortium for Information & Software Quality estimated the total cost of poor software quality in the United States at $2.41 trillion in 2022, with roughly $1.52 trillion of that tied to accumulated technical debt - the unaddressed architectural shortcuts, including unbatched database access, that this article describes.
 
 <script type="application/ld+json">
 {
@@ -117,7 +113,7 @@ It is common enough to show up clearly in industry-wide data. Flexera's 2026 Sta
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing API standards) What exactly is an ORM and why is it dangerous?",
+      "name": "[Scenario: CTO auditing API standards] What exactly is an ORM and why is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "An ORM (Object-Relational Mapper) is a tool like Prisma (Node.js), Entity Framework (C#), or ActiveRecord (Ruby). It allows developers to write database queries using standard code (e.g., `user.getOrders()`) instead of writing raw SQL (`SELECT * FROM orders WHERE user_id = X`). It speeds up development massively. The danger is that the developer becomes blind to the SQL. If they put `user.getOrders()` inside a loop of 100 users, the ORM silently fires 100 raw SQL queries to the database, causing the N+1 crash."
@@ -125,7 +121,7 @@ It is common enough to show up clearly in industry-wide data. Flexera's 2026 Sta
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer optimizing APIs) Can't we just use SQL 'JOIN' statements instead of DataLoader?",
+      "name": "[Scenario: Lead Backend Developer optimizing APIs] Can't we just use SQL 'JOIN' statements instead of DataLoader?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, and for simple one-to-one relationships, a SQL `JOIN` is often the superior, most performant solution. However, when building complex, deeply nested GraphQL APIs (where a user might request a Post, its Author, the Author's recent Comments, and the Tags on those Comments), writing a massive, 5-level deep SQL `JOIN` becomes incredibly difficult to maintain and can cause memory issues. DataLoader dynamically batches exactly what the API requests at runtime, providing perfect efficiency without writing complex, monolithic SQL queries."
@@ -133,7 +129,7 @@ It is common enough to show up clearly in industry-wide data. Flexera's 2026 Sta
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering scaling teams) If DataLoader pauses the code for 2 milliseconds to aggregate IDs, doesn't that make the app slower?",
+      "name": "[Scenario: VP of Engineering scaling teams] If DataLoader pauses the code for 2 milliseconds to aggregate IDs, doesn't that make the app slower?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Mathematically, the opposite is true. The 2-millisecond delay in the Node.js Event Loop allows DataLoader to collect 50 IDs. It then sends 1 query to the database. The physical network round-trip time to talk to the AWS RDS database is usually 1-2 milliseconds. So, firing 50 individual queries takes at least 50-100 milliseconds of network latency. Firing 1 batched query takes 2 milliseconds. The tiny pause on the server saves a massive amount of time on the network."
@@ -141,7 +137,7 @@ It is common enough to show up clearly in industry-wide data. Flexera's 2026 Sta
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating testing) How can QA detect an N+1 query problem before it reaches production?",
+      "name": "[Scenario: QA Manager evaluating testing] How can QA detect an N+1 query problem before it reaches production?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "QA testers clicking the UI usually cannot detect an N+1 problem on a staging server because the staging database is tiny (the 50 queries execute too fast to notice). This is an architectural issue that must be caught by automated backend tooling. We integrate APM (Application Performance Monitoring) tools like Datadog or New Relic into the staging environment. More importantly, we configure the ORM logging in the CI/CD pipeline to automatically fail the build if any single API endpoint triggers more than 10 SQL queries."
@@ -149,18 +145,10 @@ It is common enough to show up clearly in industry-wide data. Flexera's 2026 Sta
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating cloud costs) We just upgraded to a massive AWS Aurora database to fix performance. Was that a mistake?",
+      "name": "[Scenario: IT Director evaluating cloud costs] We just upgraded to a massive AWS Aurora database to fix performance. Was that a mistake?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Throwing hardware at bad code (Vertical Scaling) is the most expensive mistake in enterprise IT. If an N+1 query is firing 1,000 times a second, a bigger database will process it faster, but it will still eventually choke. By implementing DataLoader and query batching, we reduce the total volume of queries by 90-95%. Most enterprises that implement strict query batching discover they can immediately cut their AWS RDS instance size in half, saving tens of thousands of dollars annually."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CFO questioning whether this is a widespread problem) Is \"paying for bad code with a bigger cloud bill\" actually common, or is this a rare edge case?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is common enough to show up clearly in industry-wide data. Flexera's 2026 State of the Cloud Report, surveying 753 IT professionals worldwide, found organizations still waste an estimated 29% of total cloud spend, a number that had been falling for five consecutive years before ticking back up as AI and expanding cloud services added complexity. Unoptimized query patterns like N+1 loops are a textbook contributor to that waste, because upgrading a database instance is a one-click purchase order while diagnosing the underlying SQL requires someone to actually read the query log. Separately, the Consortium for Information & Software Quality estimated the total cost of poor software quality in the United States at $2.41 trillion in 2022, with roughly $1.52 trillion of that tied to accumulated technical debt."
       }
     }
   ]

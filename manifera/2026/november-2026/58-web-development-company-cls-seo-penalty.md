@@ -92,25 +92,21 @@ Stop allowing sloppy frontend code to destroy your marketing budget. If you are 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CMO evaluating SEO drops) Is Google really punishing sites just because the layout moves a little bit?
+## FAQs
+### [Scenario: CMO evaluating SEO drops] Is Google really punishing sites just because the layout moves a little bit?
 Yes, heavily. In 2021, Google introduced the "Page Experience" algorithm update, making Core Web Vitals a direct, heavily weighted ranking factor. Google recognizes that Layout Shift (CLS) is incredibly frustrating for users (especially on mobile devices where a shift causes accidental ad clicks). If your CLS score is above 0.25, Google categorizes your site as "Poor" and will actively suppress your rankings in favor of competitors with stable layouts, regardless of how good your content is.
 
-### (Scenario: VP of Engineering managing codebases) Why is CLS such a big problem specifically in React and Vue (SPAs)?
+### [Scenario: VP of Engineering managing codebases] Why is CLS such a big problem specifically in React and Vue (SPAs)?
 In the old days of HTML (Server-Side Rendering), the browser received a complete, finished document from the server. The layout was instantly stable. In modern SPAs (React/Vue), the browser downloads a tiny, empty HTML shell, and then JavaScript has to manually build the UI piece by piece, fetching images and API data asynchronously. If the developers don't explicitly tell the browser *exactly* how much space to reserve for that data before it arrives, the layout will aggressively jump as each piece finishes loading.
 
-### (Scenario: Lead Frontend Developer optimizing assets) How do we fix CLS for custom web fonts that take a second to load?
+### [Scenario: Lead Frontend Developer optimizing assets] How do we fix CLS for custom web fonts that take a second to load?
 This is a notorious CLS trigger known as FOIT (Flash of Invisible Text) or FOUT (Flash of Unstyled Text). When the custom font finally loads, its character spacing is different than the fallback system font, causing the text block to expand and shift the page layout. We engineer this by using CSS `font-display: optional` combined with modern font-metrics overrides (`size-adjust`) to force the fallback system font to occupy the exact same mathematical dimensions as the custom web font, eliminating the shift.
 
-### (Scenario: IT Director managing advertising) Our programmatic Ads (Google AdSense) are causing massive layout shifts. How do we stop this?
+### [Scenario: IT Director managing advertising] Our programmatic Ads (Google AdSense) are causing massive layout shifts. How do we stop this?
 Programmatic ads are the #1 cause of catastrophic CLS because you cannot predict what size ad the network will serve (it might be a small banner or a massive video). We solve this by architecting strict "Ad Slots" in the CSS layout. We reserve a fixed, maximum-sized `div` (e.g., 300x250) for the ad. If the network serves a smaller ad, the extra space remains blank. The layout is mathematically locked, preventing the ad from pushing your critical business content down the screen.
 
-### (Scenario: QA Manager evaluating CI/CD) How do we stop developers from accidentally adding new features that cause layout shifts?
+### [Scenario: QA Manager evaluating CI/CD] How do we stop developers from accidentally adding new features that cause layout shifts?
 We eliminate human error by automating the QA process. We integrate Lighthouse CI (Continuous Integration) directly into your GitHub Actions pipeline. When a developer submits a Pull Request, Lighthouse boots up a headless browser, runs a simulated throttle test on their specific code changes, and calculates the exact CLS score. If the new feature pushes the CLS above 0.1, the pipeline automatically rejects the Pull Request and forces the developer to fix the CSS dimensionality before merging.
-
-### (Scenario: CMO comparing industry benchmarks) Is CLS really still a widespread problem, or have most companies already fixed it?
-Most companies have partially fixed it, which is precisely the danger. The HTTP Archive's 2025 Web Almanac, analyzing millions of live pages, found that only 48% of mobile pages and 56% of desktop pages pass all three Core Web Vitals thresholds at once, even though CLS in isolation is the best-performing of the three metrics (81% of mobile pages score "good" on it alone). The gap is explained by specific, recurring defects: 62% of mobile pages still ship at least one image without explicit dimensions, and 39% carry non-composited animations that destabilize the layout. A site can look mostly fine in a spot check while still failing Core Web Vitals on the specific high-traffic templates that carry the most SEO and conversion risk.
 
 <script type="application/ld+json">
 {
@@ -119,7 +115,7 @@ Most companies have partially fixed it, which is precisely the danger. The HTTP 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CMO evaluating SEO drops) Is Google really punishing sites just because the layout moves a little bit?",
+      "name": "[Scenario: CMO evaluating SEO drops] Is Google really punishing sites just because the layout moves a little bit?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, heavily. In 2021, Google introduced the \"Page Experience\" algorithm update, making Core Web Vitals a direct, heavily weighted ranking factor. Google recognizes that Layout Shift (CLS) is incredibly frustrating for users (especially on mobile devices where a shift causes accidental ad clicks). If your CLS score is above 0.25, Google categorizes your site as \"Poor\" and will actively suppress your rankings in favor of competitors with stable layouts, regardless of how good your content is."
@@ -127,7 +123,7 @@ Most companies have partially fixed it, which is precisely the danger. The HTTP 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing codebases) Why is CLS such a big problem specifically in React and Vue (SPAs)?",
+      "name": "[Scenario: VP of Engineering managing codebases] Why is CLS such a big problem specifically in React and Vue (SPAs)?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In the old days of HTML (Server-Side Rendering), the browser received a complete, finished document from the server. The layout was instantly stable. In modern SPAs (React/Vue), the browser downloads a tiny, empty HTML shell, and then JavaScript has to manually build the UI piece by piece, fetching images and API data asynchronously. If the developers don't explicitly tell the browser *exactly* how much space to reserve for that data before it arrives, the layout will aggressively jump as each piece finishes loading."
@@ -135,7 +131,7 @@ Most companies have partially fixed it, which is precisely the danger. The HTTP 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Frontend Developer optimizing assets) How do we fix CLS for custom web fonts that take a second to load?",
+      "name": "[Scenario: Lead Frontend Developer optimizing assets] How do we fix CLS for custom web fonts that take a second to load?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a notorious CLS trigger known as FOIT (Flash of Invisible Text) or FOUT (Flash of Unstyled Text). When the custom font finally loads, its character spacing is different than the fallback system font, causing the text block to expand and shift the page layout. We engineer this by using CSS `font-display: optional` combined with modern font-metrics overrides (`size-adjust`) to force the fallback system font to occupy the exact same mathematical dimensions as the custom web font, eliminating the shift."
@@ -143,7 +139,7 @@ Most companies have partially fixed it, which is precisely the danger. The HTTP 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director managing advertising) Our programmatic Ads (Google AdSense) are causing massive layout shifts. How do we stop this?",
+      "name": "[Scenario: IT Director managing advertising] Our programmatic Ads (Google AdSense) are causing massive layout shifts. How do we stop this?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Programmatic ads are the #1 cause of catastrophic CLS because you cannot predict what size ad the network will serve (it might be a small banner or a massive video). We solve this by architecting strict \"Ad Slots\" in the CSS layout. We reserve a fixed, maximum-sized `div` (e.g., 300x250) for the ad. If the network serves a smaller ad, the extra space remains blank. The layout is mathematically locked, preventing the ad from pushing your critical business content down the screen."
@@ -151,18 +147,10 @@ Most companies have partially fixed it, which is precisely the danger. The HTTP 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating CI/CD) How do we stop developers from accidentally adding new features that cause layout shifts?",
+      "name": "[Scenario: QA Manager evaluating CI/CD] How do we stop developers from accidentally adding new features that cause layout shifts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We eliminate human error by automating the QA process. We integrate Lighthouse CI (Continuous Integration) directly into your GitHub Actions pipeline. When a developer submits a Pull Request, Lighthouse boots up a headless browser, runs a simulated throttle test on their specific code changes, and calculates the exact CLS score. If the new feature pushes the CLS above 0.1, the pipeline automatically rejects the Pull Request and forces the developer to fix the CSS dimensionality before merging."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "(Scenario: CMO comparing industry benchmarks) Is CLS really still a widespread problem, or have most companies already fixed it?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most companies have partially fixed it, which is precisely the danger. The HTTP Archive's 2025 Web Almanac, analyzing millions of live pages, found that only 48% of mobile pages and 56% of desktop pages pass all three Core Web Vitals thresholds at once, even though CLS in isolation is the best-performing of the three metrics (81% of mobile pages score \"good\" on it alone). The gap is explained by specific, recurring defects: 62% of mobile pages still ship at least one image without explicit dimensions, and 39% carry non-composited animations that destabilize the layout. A site can look mostly fine in a spot check while still failing Core Web Vitals on the specific high-traffic templates that carry the most SEO and conversion risk."
       }
     }
   ]

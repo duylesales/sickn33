@@ -76,7 +76,7 @@ The architectural approach underpinning this scenario is not proprietary to Mani
 
 The financial impact of a Local-First architecture is measured in user retention for consumer apps and extreme productivity for B2B apps.
 
-In the consumer space, the relationship between latency and revenue is one of the most widely cited findings in web and mobile performance engineering: former Amazon engineer Greg Linden has described internal Amazon experiments from the mid-2000s showing that every additional 100 milliseconds of page load latency measurably reduced sales by roughly 1%. That figure is now two decades old and specific to Amazon's own traffic and margins, so it should not be read as a universal constant - but the direction of the effect (latency suppresses conversion, and the relationship is closer to linear than most teams assume) has been replicated in various forms across the performance engineering literature ever since. A Local-First architecture that responds in single-digit milliseconds, rather than the 200–3000ms typical of a network round trip, is architecturally positioned at the favorable end of that curve by default, rather than needing continuous latency-optimization work to get there.
+In the consumer space, the relationship between latency and revenue is one of the most widely cited findings in web and mobile performance engineering: former Amazon engineer Greg Linden has described internal Amazon experiments from the mid-2000s showing that every additional 100 milliseconds of page load latency measurably reduced sales by roughly 1%. That figure is now two decades old and specific to Amazon's own traffic and margins, so it should not be read as a universal constant - but the direction of the effect (latency suppresses conversion, and the relationship is closer to linear than most teams assume) has been replicated in various forms across the performance engineering literature ever since. A Local-First architecture that responds in single-digit milliseconds, rather than the 200-3000ms typical of a network round trip, is architecturally positioned at the favorable end of that curve by default, rather than needing continuous latency-optimization work to get there.
 
 In the B2B space, the scale of the mobile workforce affected by this decision is larger than most engineering leaders assume. IDC projected that the number of mobile workers in the United States would reach approximately 93.5 million by 2024 - nearly 60% of the total US workforce - growing at roughly 4% annually, faster than overall workforce growth (IDC, "Mobile Workers Will Be 60% of the Total U.S. Workforce by 2024," 2020). Field service, inspection, logistics, and delivery workers make up a large share of that population, and for these roles, the cost of a Cloud-First app is not lost conversion revenue - it is idle labor.
 
@@ -105,21 +105,20 @@ Stop forcing your users to wait on the speed of light and cellular networks. If 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO planning architectures) What exactly is a CRDT and why is it better than standard database syncing?
+## FAQs
+### [Scenario: CTO planning architectures] What exactly is a CRDT and why is it better than standard database syncing?
 CRDT stands for Conflict-free Replicated Data Type. In standard syncing, if User A (offline) changes a title to "X" and User B (offline) changes it to "Y", the server crashes trying to merge them. It requires complex conflict-resolution code. CRDTs use advanced mathematical properties (like vector clocks) to ensure that no matter what order the updates hit the server, every device mathematically converges on the exact same final state, completely automatically.
 
-### (Scenario: Lead Mobile Developer optimizing storage) We have a 50GB cloud database. We can't sync that to an iPhone. How does this work?
+### [Scenario: Lead Mobile Developer optimizing storage] We have a 50GB cloud database. We can't sync that to an iPhone. How does this work?
 Correct. You never sync the entire database. We engineer 'Partial Replication' schemas. When the user logs in, the sync engine (like PowerSync) uses SQL views to strictly define the user's 'Shape of Data'. It only syncs down the specific projects, tasks, and permissions assigned to that specific user (perhaps 50MB of data). The local SQLite database remains incredibly small and blazingly fast.
 
-### (Scenario: VP of Engineering managing security) Is it safe to store enterprise data locally on a user's phone?
+### [Scenario: VP of Engineering managing security] Is it safe to store enterprise data locally on a user's phone?
 It requires strict security protocols. We utilize SQLCipher to mandate AES-256 military-grade encryption on the local SQLite file. The data is entirely unreadable even if the physical device is stolen and jailbroken. Furthermore, we implement remote-wipe capabilities and strict TTL (Time-To-Live) cache invalidation, ensuring that if an employee is terminated, the local data is instantly purged upon their next connection.
 
-### (Scenario: Product Manager focusing on UX) Does this mean we never show a loading spinner again?
+### [Scenario: Product Manager focusing on UX] Does this mean we never show a loading spinner again?
 Essentially, yes for mutative actions (like saving a form, liking a post, or updating a task). The UI updates instantly (Optimistic UI). However, for things like processing a complex credit card payment or fetching a live stock price, you still require a synchronous network call. Local-First is a strategy for user state and core data, not for external 3rd-party transactional APIs.
 
-### (Scenario: IT Director evaluating frameworks) Can this be built in React Native, or does it require Swift/Kotlin?
+### [Scenario: IT Director evaluating frameworks] Can this be built in React Native, or does it require Swift/Kotlin?
 It is phenomenally effective in React Native, but you cannot use the old React Native bridge (it is too slow to pass massive JSON payloads back and forth). Our Pods utilize the new JSI (JavaScript Interface) in React Native, which allows the JavaScript code to hold a synchronous, direct memory reference to the C++ SQLite engine. You get native-level database speed with the cross-platform development velocity of React.
 
 <script type="application/ld+json">
@@ -129,7 +128,7 @@ It is phenomenally effective in React Native, but you cannot use the old React N
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning architectures) What exactly is a CRDT and why is it better than standard database syncing?",
+      "name": "[Scenario: CTO planning architectures] What exactly is a CRDT and why is it better than standard database syncing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "CRDT stands for Conflict-free Replicated Data Type. In standard syncing, if User A (offline) changes a title to \"X\" and User B (offline) changes it to \"Y\", the server crashes trying to merge them. It requires complex conflict-resolution code. CRDTs use advanced mathematical properties (like vector clocks) to ensure that no matter what order the updates hit the server, every device mathematically converges on the exact same final state, completely automatically."
@@ -137,7 +136,7 @@ It is phenomenally effective in React Native, but you cannot use the old React N
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Mobile Developer optimizing storage) We have a 50GB cloud database. We can't sync that to an iPhone. How does this work?",
+      "name": "[Scenario: Lead Mobile Developer optimizing storage] We have a 50GB cloud database. We can't sync that to an iPhone. How does this work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Correct. You never sync the entire database. We engineer 'Partial Replication' schemas. When the user logs in, the sync engine (like PowerSync) uses SQL views to strictly define the user's 'Shape of Data'. It only syncs down the specific projects, tasks, and permissions assigned to that specific user (perhaps 50MB of data). The local SQLite database remains incredibly small and blazingly fast."
@@ -145,7 +144,7 @@ It is phenomenally effective in React Native, but you cannot use the old React N
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing security) Is it safe to store enterprise data locally on a user's phone?",
+      "name": "[Scenario: VP of Engineering managing security] Is it safe to store enterprise data locally on a user's phone?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It requires strict security protocols. We utilize SQLCipher to mandate AES-256 military-grade encryption on the local SQLite file. The data is entirely unreadable even if the physical device is stolen and jailbroken. Furthermore, we implement remote-wipe capabilities and strict TTL (Time-To-Live) cache invalidation, ensuring that if an employee is terminated, the local data is instantly purged upon their next connection."
@@ -153,7 +152,7 @@ It is phenomenally effective in React Native, but you cannot use the old React N
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager focusing on UX) Does this mean we never show a loading spinner again?",
+      "name": "[Scenario: Product Manager focusing on UX] Does this mean we never show a loading spinner again?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Essentially, yes for mutative actions (like saving a form, liking a post, or updating a task). The UI updates instantly (Optimistic UI). However, for things like processing a complex credit card payment or fetching a live stock price, you still require a synchronous network call. Local-First is a strategy for user state and core data, not for external 3rd-party transactional APIs."
@@ -161,7 +160,7 @@ It is phenomenally effective in React Native, but you cannot use the old React N
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating frameworks) Can this be built in React Native, or does it require Swift/Kotlin?",
+      "name": "[Scenario: IT Director evaluating frameworks] Can this be built in React Native, or does it require Swift/Kotlin?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It is phenomenally effective in React Native, but you cannot use the old React Native bridge (it is too slow to pass massive JSON payloads back and forth). Our Pods utilize the new JSI (JavaScript Interface) in React Native, which allows the JavaScript code to hold a synchronous, direct memory reference to the C++ SQLite engine. You get native-level database speed with the cross-platform development velocity of React."

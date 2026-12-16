@@ -103,21 +103,20 @@ Stop throwing expensive cloud compute at lazy SQL queries. If you are a VP of En
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO auditing API standards) What is wrong with standard 'Page 1, 2, 3' navigation UI?
+## FAQs
+### [Scenario: CTO auditing API standards] What is wrong with standard 'Page 1, 2, 3' navigation UI?
 Besides the catastrophic database performance of `OFFSET`, page numbers are logically flawed for real-time B2B data. If a user is on Page 1 looking at the top 10 newest orders, and a new order is suddenly inserted into the database, everything shifts down. When the user clicks "Page 2", they will see the 10th order *again* because it was pushed onto the next page. Keyset pagination anchors the query to a specific record (the cursor), so data shifting is mathematically impossible, ensuring perfect UI consistency.
 
-### (Scenario: Lead Database Engineer optimizing indexes) Does Keyset pagination work if I need to sort by something other than ID?
+### [Scenario: Lead Database Engineer optimizing indexes] Does Keyset pagination work if I need to sort by something other than ID?
 Yes, but it requires significantly more engineering discipline. If you want to sort by `created_at`, the cursor must include both the timestamp AND the unique ID (to act as a tie-breaker if two records have the exact same timestamp). The backend engineers must create a "Composite Index" in PostgreSQL specifically covering `(created_at, id)`. If the index is missing, the Keyset query will degrade into a table scan, defeating the purpose.
 
-### (Scenario: VP of Engineering managing UX) If we use Cursors, how do we let the user jump directly to 'Page 50'?
+### [Scenario: VP of Engineering managing UX] If we use Cursors, how do we let the user jump directly to 'Page 50'?
 You can't, and you shouldn't. Cursor pagination relies on knowing the exact ID of the last item on the *previous* page. Therefore, you can only implement "Next Page", "Previous Page", or "Infinite Scroll" UI patterns. However, in massive enterprise datasets (like Google Search or Slack), jumping blindly to "Page 50" is an anti-pattern. Users should be using advanced search filters and date ranges to narrow down the data, not clicking "Next" 50 times.
 
-### (Scenario: Frontend Lead integrating APIs) How exactly is the 'Cursor' sent to the frontend?
+### [Scenario: Frontend Lead integrating APIs] How exactly is the 'Cursor' sent to the frontend?
 To prevent the frontend from having to understand complex backend sorting logic, the backend encrypts or Base64 encodes the necessary data into an opaque string (e.g., `Cursor: "eyJpZCI6ODk0NTEyLCJzb3J0IjoiZGF0ZSJ9"`). The frontend simply treats it as a random string and passes it back to the API on the next request. This follows the Relay GraphQL specification and beautifully decouples the UI from the database logic.
 
-### (Scenario: IT Director evaluating cloud costs) Will changing from OFFSET to Keyset really lower our AWS bill?
+### [Scenario: IT Director evaluating cloud costs] Will changing from OFFSET to Keyset really lower our AWS bill?
 Drastically. A single `OFFSET 500,000` query forces the database to load massive amounts of data into RAM just to discard it. This causes "Cache Thrashing," pushing out useful data and forcing the database to read from the slow physical disk (consuming expensive I/O operations). Keyset queries bypass this entirely, allowing you to downgrade your AWS RDS instance size while actually gaining faster performance.
 
 <script type="application/ld+json">
@@ -127,7 +126,7 @@ Drastically. A single `OFFSET 500,000` query forces the database to load massive
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO auditing API standards) What is wrong with standard 'Page 1, 2, 3' navigation UI?",
+      "name": "[Scenario: CTO auditing API standards] What is wrong with standard 'Page 1, 2, 3' navigation UI?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Besides the catastrophic database performance of `OFFSET`, page numbers are logically flawed for real-time B2B data. If a user is on Page 1 looking at the top 10 newest orders, and a new order is suddenly inserted into the database, everything shifts down. When the user clicks \"Page 2\", they will see the 10th order *again* because it was pushed onto the next page. Keyset pagination anchors the query to a specific record (the cursor), so data shifting is mathematically impossible, ensuring perfect UI consistency."
@@ -135,7 +134,7 @@ Drastically. A single `OFFSET 500,000` query forces the database to load massive
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Database Engineer optimizing indexes) Does Keyset pagination work if I need to sort by something other than ID?",
+      "name": "[Scenario: Lead Database Engineer optimizing indexes] Does Keyset pagination work if I need to sort by something other than ID?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, but it requires significantly more engineering discipline. If you want to sort by `created_at`, the cursor must include both the timestamp AND the unique ID (to act as a tie-breaker if two records have the exact same timestamp). The backend engineers must create a \"Composite Index\" in PostgreSQL specifically covering `(created_at, id)`. If the index is missing, the Keyset query will degrade into a table scan, defeating the purpose."
@@ -143,7 +142,7 @@ Drastically. A single `OFFSET 500,000` query forces the database to load massive
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing UX) If we use Cursors, how do we let the user jump directly to 'Page 50'?",
+      "name": "[Scenario: VP of Engineering managing UX] If we use Cursors, how do we let the user jump directly to 'Page 50'?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You can't, and you shouldn't. Cursor pagination relies on knowing the exact ID of the last item on the *previous* page. Therefore, you can only implement \"Next Page\", \"Previous Page\", or \"Infinite Scroll\" UI patterns. However, in massive enterprise datasets (like Google Search or Slack), jumping blindly to \"Page 50\" is an anti-pattern. Users should be using advanced search filters and date ranges to narrow down the data, not clicking \"Next\" 50 times."
@@ -151,7 +150,7 @@ Drastically. A single `OFFSET 500,000` query forces the database to load massive
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Frontend Lead integrating APIs) How exactly is the 'Cursor' sent to the frontend?",
+      "name": "[Scenario: Frontend Lead integrating APIs] How exactly is the 'Cursor' sent to the frontend?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "To prevent the frontend from having to understand complex backend sorting logic, the backend encrypts or Base64 encodes the necessary data into an opaque string (e.g., `Cursor: \"eyJpZCI6ODk0NTEyLCJzb3J0IjoiZGF0ZSJ9\"`). The frontend simply treats it as a random string and passes it back to the API on the next request. This follows the Relay GraphQL specification and beautifully decouples the UI from the database logic."
@@ -159,7 +158,7 @@ Drastically. A single `OFFSET 500,000` query forces the database to load massive
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating cloud costs) Will changing from OFFSET to Keyset really lower our AWS bill?",
+      "name": "[Scenario: IT Director evaluating cloud costs] Will changing from OFFSET to Keyset really lower our AWS bill?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Drastically. A single `OFFSET 500,000` query forces the database to load massive amounts of data into RAM just to discard it. This causes \"Cache Thrashing,\" pushing out useful data and forcing the database to read from the slow physical disk (consuming expensive I/O operations). Keyset queries bypass this entirely, allowing you to downgrade your AWS RDS instance size while actually gaining faster performance."

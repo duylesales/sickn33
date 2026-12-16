@@ -84,10 +84,10 @@ The financial trap of Serverless is that it shifts CapEx to OpEx in a way you ca
 
 Consider a hypothetical Series B SaaS company spending $80,000/month on AWS, built almost entirely on Lambda, DynamoDB, and Cognito.
 
-*   **Year 1–2, Locked In:** The proprietary-serverless build was roughly $30,000 cheaper to ship than an equivalent Kubernetes build, and it scaled effortlessly for the first two years. Nobody questions the architecture because nothing is on fire.
-*   **Renewal Negotiation, Year 3:** The AWS account team, aware from usage telemetry that the account is architecturally captive, declines to offer the discount the company expected and instead proposes a Reserved-Capacity plan that raises effective spend by roughly 15–20%. Applied to an $80,000/month bill, that is an incremental $12,000–$16,000/month, or $144,000–$192,000/year, with no realistic ability to threaten a switch - because at 100% Lambda/DynamoDB, migrating would mean rewriting the majority of the backend, not "moving" it.
+*   **Year 1-2, Locked In:** The proprietary-serverless build was roughly $30,000 cheaper to ship than an equivalent Kubernetes build, and it scaled effortlessly for the first two years. Nobody questions the architecture because nothing is on fire.
+*   **Renewal Negotiation, Year 3:** The AWS account team, aware from usage telemetry that the account is architecturally captive, declines to offer the discount the company expected and instead proposes a Reserved-Capacity plan that raises effective spend by roughly 15-20%. Applied to an $80,000/month bill, that is an incremental $12,000-$16,000/month, or $144,000-$192,000/year, with no realistic ability to threaten a switch - because at 100% Lambda/DynamoDB, migrating would mean rewriting the majority of the backend, not "moving" it.
 *   **Containerized Counterfactual:** The same company, built on Docker and Kubernetes from the start, pays the $30,000 architectural premium upfront but walks into the Year 3 renewal with GCP and Azure quotes for an equivalent K8s workload already in hand. Even if they never actually migrate, the credible threat alone is typically enough to hold the renewal at flat pricing or negotiate a competing-cloud credit package, as happened in the FinTech case above.
-*   **Three-Year Net Position:** Locked-in: roughly $150,000–$200,000 in avoidable renewal-year overspend, recurring annually. Portable: a one-time $30,000 premium, offset the very first time it's used as negotiating leverage.
+*   **Three-Year Net Position:** Locked-in: roughly $150,000-$200,000 in avoidable renewal-year overspend, recurring annually. Portable: a one-time $30,000 premium, offset the very first time it's used as negotiating leverage.
 
 This is a hypothetical composite, not a specific client's figures, but the shape of the trade is consistent with what Flexera's own FinOps data shows: the money at stake in cloud architecture isn't in the initial build estimate, it's in every renewal after the vendor knows you can't leave.
 
@@ -99,21 +99,20 @@ Stop writing code that only runs on one billionaire's hardware. If you are a CTO
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO optimizing cloud costs) Isn't Kubernetes incredibly expensive to run for small applications?
+## FAQs
+### [Scenario: CTO optimizing cloud costs] Isn't Kubernetes incredibly expensive to run for small applications?
 Yes, for a very small application, Kubernetes is overkill. The "Control Plane" alone (the master nodes managing the cluster) costs around $70/month on AWS (EKS) before you even run any code. For startups, we recommend deploying Docker containers to simpler managed services (like AWS App Runner or Google Cloud Run). The critical architectural rule is: *Containerize the code*. As long as the code lives in a Docker container, you can effortlessly move it from cheap Cloud Run to massive Kubernetes clusters when you scale, maintaining your portability.
 
-### (Scenario: VP of Engineering managing vendor relations) Are all AWS managed services bad for lock-in?
+### [Scenario: VP of Engineering managing vendor relations] Are all AWS managed services bad for lock-in?
 No, you must distinguish between "Commodity" services and "Proprietary" services. Using AWS RDS for PostgreSQL is fine, because PostgreSQL is an open-source standard; you can easily dump the data and move to Google Cloud SQL. However, AWS DynamoDB is heavily proprietary. There is no DynamoDB on Azure. If your application logic depends on DynamoDB's specific query language, you are locked in. We architect around commodity, open-source standards.
 
-### (Scenario: Lead Developer handling local testing) Why is local development better with Docker than Serverless?
+### [Scenario: Lead Developer handling local testing] Why is local development better with Docker than Serverless?
 If you build heavily on AWS Lambda, DynamoDB, and API Gateway, your developers cannot easily run the application on their local MacBooks. They have to rely on clunky emulators (like LocalStack) or deploy to a "Dev Cloud" just to test a single line of code, slowing down velocity massively. With Docker, the developer runs `docker-compose up`. The exact exact same container environment that runs in production boots up perfectly on their laptop in seconds.
 
-### (Scenario: DevOps Manager scaling infrastructure) Doesn't Kubernetes require a massive team of DevOps engineers to maintain?
+### [Scenario: DevOps Manager scaling infrastructure] Doesn't Kubernetes require a massive team of DevOps engineers to maintain?
 Managing "Bare Metal" Kubernetes is intensely difficult. This is why we exclusively architect on Managed Kubernetes services (AWS EKS, Google GKE, Azure AKS). The cloud provider handles the brutal complexity of the Control Plane (upgrading the K8s version, managing etcd backups). Our DevOps engineers focus strictly on writing the Helm charts and deployment manifests, vastly reducing the operational overhead while retaining 100% portability.
 
-### (Scenario: CISO evaluating cloud security) Is Kubernetes inherently more secure than Serverless?
+### [Scenario: CISO evaluating cloud security] Is Kubernetes inherently more secure than Serverless?
 Not inherently; they have different threat vectors. Serverless is highly secure because the cloud provider manages the OS patching. In Kubernetes, you are responsible for the Docker Image. If you build your container using an outdated Linux base image, you introduce vulnerabilities. We mitigate this through DevSecOps: our CI/CD pipelines automatically scan every Docker image for CVEs (using tools like Trivy) and physically block the deployment if a vulnerable image layer is detected.
 
 <script type="application/ld+json">
@@ -123,7 +122,7 @@ Not inherently; they have different threat vectors. Serverless is highly secure 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO optimizing cloud costs) Isn't Kubernetes incredibly expensive to run for small applications?",
+      "name": "[Scenario: CTO optimizing cloud costs] Isn't Kubernetes incredibly expensive to run for small applications?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, for a very small application, Kubernetes is overkill. The \"Control Plane\" alone (the master nodes managing the cluster) costs around $70/month on AWS (EKS) before you even run any code. For startups, we recommend deploying Docker containers to simpler managed services (like AWS App Runner or Google Cloud Run). The critical architectural rule is: *Containerize the code*. As long as the code lives in a Docker container, you can effortlessly move it from cheap Cloud Run to massive Kubernetes clusters when you scale, maintaining your portability."
@@ -131,7 +130,7 @@ Not inherently; they have different threat vectors. Serverless is highly secure 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing vendor relations) Are all AWS managed services bad for lock-in?",
+      "name": "[Scenario: VP of Engineering managing vendor relations] Are all AWS managed services bad for lock-in?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No, you must distinguish between \"Commodity\" services and \"Proprietary\" services. Using AWS RDS for PostgreSQL is fine, because PostgreSQL is an open-source standard; you can easily dump the data and move to Google Cloud SQL. However, AWS DynamoDB is heavily proprietary. There is no DynamoDB on Azure. If your application logic depends on DynamoDB's specific query language, you are locked in. We architect around commodity, open-source standards."
@@ -139,7 +138,7 @@ Not inherently; they have different threat vectors. Serverless is highly secure 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer handling local testing) Why is local development better with Docker than Serverless?",
+      "name": "[Scenario: Lead Developer handling local testing] Why is local development better with Docker than Serverless?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If you build heavily on AWS Lambda, DynamoDB, and API Gateway, your developers cannot easily run the application on their local MacBooks. They have to rely on clunky emulators (like LocalStack) or deploy to a \"Dev Cloud\" just to test a single line of code, slowing down velocity massively. With Docker, the developer runs `docker-compose up`. The exact exact same container environment that runs in production boots up perfectly on their laptop in seconds."
@@ -147,7 +146,7 @@ Not inherently; they have different threat vectors. Serverless is highly secure 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: DevOps Manager scaling infrastructure) Doesn't Kubernetes require a massive team of DevOps engineers to maintain?",
+      "name": "[Scenario: DevOps Manager scaling infrastructure] Doesn't Kubernetes require a massive team of DevOps engineers to maintain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Managing \"Bare Metal\" Kubernetes is intensely difficult. This is why we exclusively architect on Managed Kubernetes services (AWS EKS, Google GKE, Azure AKS). The cloud provider handles the brutal complexity of the Control Plane (upgrading the K8s version, managing etcd backups). Our DevOps engineers focus strictly on writing the Helm charts and deployment manifests, vastly reducing the operational overhead while retaining 100% portability."
@@ -155,7 +154,7 @@ Not inherently; they have different threat vectors. Serverless is highly secure 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO evaluating cloud security) Is Kubernetes inherently more secure than Serverless?",
+      "name": "[Scenario: CISO evaluating cloud security] Is Kubernetes inherently more secure than Serverless?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Not inherently; they have different threat vectors. Serverless is highly secure because the cloud provider manages the OS patching. In Kubernetes, you are responsible for the Docker Image. If you build your container using an outdated Linux base image, you introduce vulnerabilities. We mitigate this through DevSecOps: our CI/CD pipelines automatically scan every Docker image for CVEs (using tools like Trivy) and physically block the deployment if a vulnerable image layer is detected."
