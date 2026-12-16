@@ -73,7 +73,7 @@ Sofie brought RentEasy to LaunchStudio rather than starting from zero. Our engin
 
 **Cost & Timeline:** €1,600 (database migration, authentication, and production hosting) - completed in 8 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Do I have to rebuild my whole app to make it production-ready?
 
