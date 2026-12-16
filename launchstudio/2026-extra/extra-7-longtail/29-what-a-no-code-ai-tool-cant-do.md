@@ -75,7 +75,7 @@ Our engineers added proper slot-locking logic at the database level, so a time s
 
 **Cost & Timeline:** €1,600 (concurrency fix, slot-locking logic, and waitlist fallback) - completed in 6 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### What's the most common thing a no-code AI tool misses that only shows up with real users?
 

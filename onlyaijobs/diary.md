@@ -44,6 +44,7 @@
   - Thêm 2 câu hỏi cho chủ site (tổng 11).
   - Chưa xác minh: giá Jobgether, Jooble, EuroTechJobs; bảng xếp hạng job board của Intelligence Group (Emerce chặn truy cập).
   - Chưa commit.
+- **Bản tiếng Anh (16/12):** [`marketing_research_strategy_2026-12-15_en.md`](./marketing_research_strategy_2026-12-15_en.md), dịch toàn bộ, cùng cấu trúc với bản tiếng Việt (64 tiêu đề, 328 dòng bảng). Từ khóa và copy tiếng Hà Lan giữ nguyên. Chưa commit.
 
 ## 2026-12-08
 

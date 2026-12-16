@@ -83,7 +83,7 @@ Our engineers added a proper consent flow specific to health data, built working
 
 **Cost & Timeline:** €2,400 (GDPR compliance review, data rights functions, and EU hosting migration) - completed in 7 business days.
 
-## FAQs
+## Frequently Asked Questions
 
 ### Does my AI-built app need to comply with GDPR even if I'm a solo founder?
 
