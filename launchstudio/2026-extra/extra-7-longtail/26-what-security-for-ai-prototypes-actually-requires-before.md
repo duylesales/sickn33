@@ -77,7 +77,7 @@ Our engineers encrypted sensitive fields at rest, added rate limiting across eve
 
 **Cost & Timeline:** €990 (encryption at rest, rate limiting, and authorization fixes) - completed in 4 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Is HTTPS enough to make my AI-built app secure?
 

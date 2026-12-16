@@ -3,6 +3,25 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 16
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 26 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/26-what-security-for-ai-prototypes-actually-requires-before.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/26-what-security-for-ai-prototypes-actually-requires-before.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/26-what-security-for-ai-prototypes-actually-requires-before-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/26-what-security-for-ai-prototypes-actually-requires-before-dutch.md)
+  - **Tiêu đề EN**: *What Security for AI Prototypes Actually Requires Before Launch*
+  - **Tiêu đề NL**: *Wat beveiliging voor AI-prototypes daadwerkelijk vereist vóór lancering*
+  - **Slug Full Title EN / NL**: `what-security-for-ai-prototypes-actually-requires-before-launch` / `wat-beveiliging-voor-ai-prototypes-daadwerkelijk-vereist-voor-lancering`
+  - **Yoast SEO Focus Keyphrase**: EN: `security for ai` / NL: `security for ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `26-what-security-for-ai-prototypes-actually-requires-before_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2858`).
+    - **Đăng tải bản EN (Post ID: 2859)**: Trạng thái `publish`, danh mục `[34, 4]` (*Security*, *Technical*), banner ID `2858`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2860)**: Trạng thái `publish`, danh mục `[45, 41]` (*Beveiliging*, *Technisch*), kế thừa banner ID `2858`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 26 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/what-security-for-ai-prototypes-actually-requires-before-launch/](https://launchstudio.eu/en/what-security-for-ai-prototypes-actually-requires-before-launch/) (Post ID: `2859`)
+    - NL: [https://launchstudio.eu/wat-beveiliging-voor-ai-prototypes-daadwerkelijk-vereist-voor-lancering/](https://launchstudio.eu/wat-beveiliging-voor-ai-prototypes-daadwerkelijk-vereist-voor-lancering/) (Post ID: `2860`)
+
 #### Ngày 15
 
 - **Hoàn tất 4 hình ảnh minh họa siêu thực cuối cùng (Bài 56, 57, 59, 60 - Cụm Extra 7 Longtail) - Đạt mốc 60/60 (100%) kèm chuẩn hóa 1024x576 PNG & Geotagging Amsterdam HQ**:
