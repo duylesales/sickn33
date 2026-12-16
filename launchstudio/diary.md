@@ -5,6 +5,22 @@
 ### Tháng 12
 #### Ngày 16
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 30 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/30-the-hidden-cost-of-every-free-no-code.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/30-the-hidden-cost-of-every-free-no-code.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/30-the-hidden-cost-of-every-free-no-code-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/30-the-hidden-cost-of-every-free-no-code-dutch.md)
+  - **Tiêu đề EN**: *The Hidden Cost of Every Free No-Code AI Tool at Launch*
+  - **Tiêu đề NL**: *De verborgen kosten van elke gratis no-code AI-tool bij lancering*
+  - **Slug Full Title EN / NL**: `the-hidden-cost-of-every-free-no-code-ai-tool-at-launch` / `de-verborgen-kosten-van-elke-gratis-no-code-ai-tool-bij-lancering`
+  - **Yoast SEO Focus Keyphrase**: EN: `no code ai free` / NL: `no code ai free` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Geotagging & Metadata**: Sử dụng ảnh `30-the-hidden-cost-of-every-free-no-code_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2878`).
+    - **Đăng tải bản EN (Post ID: 2879)**: Trạng thái `publish`, danh mục `[26, 28]` (*Strategy*, *Comparison*), banner ID `2878`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2880)**: Trạng thái `publish`, danh mục `[43, 59]` (*Strategie*, *Vergelijking*), kế thừa banner ID `2878`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 30 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/the-hidden-cost-of-every-free-no-code-ai-tool-at-launch/](https://launchstudio.eu/en/the-hidden-cost-of-every-free-no-code-ai-tool-at-launch/) (Post ID: `2879`)
+    - NL: [https://launchstudio.eu/de-verborgen-kosten-van-elke-gratis-no-code-ai-tool-bij-lancering/](https://launchstudio.eu/de-verborgen-kosten-van-elke-gratis-no-code-ai-tool-bij-lancering/) (Post ID: `2880`)
 - **Đăng tải bài viết song ngữ EN & NL (Bài 29 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/29-what-a-no-code-ai-tool-cant-do.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/29-what-a-no-code-ai-tool-cant-do.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/29-what-a-no-code-ai-tool-cant-do-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/29-what-a-no-code-ai-tool-cant-do-dutch.md)

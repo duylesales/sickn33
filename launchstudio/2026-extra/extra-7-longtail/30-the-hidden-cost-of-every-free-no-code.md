@@ -73,7 +73,7 @@ Our engineers completed the migration to a standard Postgres database with a com
 
 **Cost & Timeline:** €3,900 (full platform migration, auth rebuild, and data integrity verification) - completed in 9 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### When does a free no-code AI tool typically start costing real money?
 
