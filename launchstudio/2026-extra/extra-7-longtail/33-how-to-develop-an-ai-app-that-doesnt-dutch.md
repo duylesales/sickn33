@@ -65,8 +65,7 @@ Niklas bracht ShiftSwap naar LaunchStudio zodra de klant lastige vragen begon te
 
 **Kosten en tijdlijn:** €2.800 (backend-prestatieaudit, connection pooling en query-optimalisatie) - voltooid in 10 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Waarom werkt mijn door AI gebouwde app prima tijdens het testen, maar faalt hij bij echte gebruikers?
 
 Kleinschalig testen belast zelden de gelijktijdigheid, aangezien één of enkele mensen zelden dezelfde databaseverbindingen en query's op precies hetzelfde moment raken zoals honderd echte gebruikers die rond hetzelfde tijdstip inloggen dat wel doen.

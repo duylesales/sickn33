@@ -65,8 +65,7 @@ Niklas brought ShiftSwap to LaunchStudio once the client started asking hard que
 
 **Cost & Timeline:** €2,800 (backend performance audit, connection pooling, and query optimization) - completed in 10 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Why does my AI-built app work fine in testing but fail with real users?
 
 Small-scale testing rarely exercises concurrent load, since one or a few people rarely hit the same database connections and queries at the exact same moment the way a hundred real users logging in around the same time does.
