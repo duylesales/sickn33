@@ -48,7 +48,7 @@ The practical move, for a technical solo founder who wants to avoid Mattias's ex
 
 ## The real cost comparison
 
-It helps to put actual numbers next to "free." A founder who launches on free-tier everything and hits a wall during a traffic spike loses more than infrastructure - they lose the goodwill of exactly the users who showed up at the moment that mattered most, plus the days spent firefighting instead of building. If even a modest fraction of the visitors who hit an error page never come back, and those visitors were the highest-intent traffic you'll see all quarter, the actual cost of staying on free-tier infrastructure a week too long can easily exceed what fixing it properly would have cost upfront - it's just paid in lost customers instead of an invoice, which makes it easy to underestimate until you add it up afterward. Compare that to LaunchStudio's [Launch Ready package](https://launchstudio.eu/#packages), priced €800–€3,500 with a fixed quote, which includes moving your app onto infrastructure sized for real usage, with connection pooling, monitoring, and a database that won't cap out at twenty connections. [Manifera brings 11+ years of production engineering experience](https://www.manifera.com/services/custom-software-development/), coordinated in part through its Southeast Asia hub on Tras Street in Singapore, to that migration, so it's sized correctly the first time instead of guessed at under pressure during an outage. If your app is still running on free-tier infrastructure and you're not sure where the ceiling actually is, [talk to an engineer who understands AI-generated code](https://launchstudio.eu/#contact) before a traffic spike finds it for you.
+It helps to put actual numbers next to "free." A founder who launches on free-tier everything and hits a wall during a traffic spike loses more than infrastructure - they lose the goodwill of exactly the users who showed up at the moment that mattered most, plus the days spent firefighting instead of building. If even a modest fraction of the visitors who hit an error page never come back, and those visitors were the highest-intent traffic you'll see all quarter, the actual cost of staying on free-tier infrastructure a week too long can easily exceed what fixing it properly would have cost upfront - it's just paid in lost customers instead of an invoice, which makes it easy to underestimate until you add it up afterward. Compare that to LaunchStudio's [Launch Ready package](https://launchstudio.eu/#packages), priced €800-€3,500 with a fixed quote, which includes moving your app onto infrastructure sized for real usage, with connection pooling, monitoring, and a database that won't cap out at twenty connections. [Manifera brings 11+ years of production engineering experience](https://www.manifera.com/services/custom-software-development/), coordinated in part through its Southeast Asia hub on Tras Street in Singapore, to that migration, so it's sized correctly the first time instead of guessed at under pressure during an outage. If your app is still running on free-tier infrastructure and you're not sure where the ceiling actually is, [talk to an engineer who understands AI-generated code](https://launchstudio.eu/#contact) before a traffic spike finds it for you.
 
 ## Real example
 
@@ -63,8 +63,7 @@ The database connection limit on his free plan was 60. InvoiceFlow started throw
 
 **Cost & Timeline:** €2,100 (database migration, connection pooling, and production hosting setup) - completed in 9 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is free AI software actually risky, or just limited?
 
 Both. Free tiers impose hard limits on database connections, function execution, and email sending that can cause real outages under normal traffic spikes, and the underlying code often lacks the security hardening a production app needs regardless of hosting tier.
@@ -79,7 +78,7 @@ No. Migrating to production-grade infrastructure typically means changing the da
 
 ### How much does it cost to move from free-tier to production infrastructure?
 
-LaunchStudio's Launch Ready package runs €800–€3,500 with a fixed quote, which usually covers database migration, connection pooling, and hosting sized for real traffic rather than casual testing. The exact figure within that range depends mainly on how many of the four failure patterns above are present and how much data needs migrating without downtime.
+LaunchStudio's Launch Ready package runs €800-€3,500 with a fixed quote, which usually covers database migration, connection pooling, and hosting sized for real traffic rather than casual testing. The exact figure within that range depends mainly on how many of the four failure patterns above are present and how much data needs migrating without downtime.
 
 ### Can I predict my free-tier limits before I hit them?
 

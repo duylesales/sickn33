@@ -3,6 +3,26 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 17
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 32 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/32-why-free-ai-software-gets-expensive-the-moment.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/32-why-free-ai-software-gets-expensive-the-moment.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/32-why-free-ai-software-gets-expensive-the-moment-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/32-why-free-ai-software-gets-expensive-the-moment-dutch.md)
+  - **Tiêu đề EN**: *Why 'Free' AI Software Gets Expensive the Moment You Need to Launch*
+  - **Tiêu đề NL**: *Waarom 'gratis' AI-software duur wordt op het moment dat u wilt lanceren*
+  - **Slug Full Title EN / NL**: `why-free-ai-software-gets-expensive-the-moment-you-need-to-launch` / `waarom-gratis-ai-software-duur-wordt-op-het-moment-dat-u-wilt-lanceren`
+  - **Yoast SEO Focus Keyphrase**: EN: `free software ai` / NL: `free software ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), xóa en-dash, giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `32-why-free-ai-software-gets-expensive-the-moment_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2889`).
+    - **Đăng tải bản EN (Post ID: 2890)**: Trạng thái `publish`, danh mục `[26, 28]` (*Strategy*, *Comparison*), banner ID `2889`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2891)**: Trạng thái `publish`, danh mục `[43, 59]` (*Strategie*, *Vergelijking*), kế thừa banner ID `2889`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 32 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/why-free-ai-software-gets-expensive-the-moment-you-need-to-launch/](https://launchstudio.eu/en/why-free-ai-software-gets-expensive-the-moment-you-need-to-launch/) (Post ID: `2890`)
+    - NL: [https://launchstudio.eu/waarom-gratis-ai-software-duur-wordt-op-het-moment-dat-u-wilt-lanceren/](https://launchstudio.eu/waarom-gratis-ai-software-duur-wordt-op-het-moment-dat-u-wilt-lanceren/) (Post ID: `2891`)
+
 #### Ngày 16
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 31 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
