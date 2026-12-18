@@ -63,8 +63,7 @@ Studio Nine bracht het project als white-label-partner naar LaunchStudio vóór 
 
 **Kosten en tijdlijn:** €3.200 (versleuteling op veldniveau, auditlogging en autorisatiebeoordeling) - voltooid in 12 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Dekt gegevensbeveiliging met AI-tools versleuteling automatisch?
 
 Zelden voor gevoelige velden in rust. AI-codeertools handelen wachtwoordhashing en transportversleuteling via HTTPS meestal goed af, maar het versleutelen van specifieke databasevelden zoals persoonlijke of medische gegevens vereist bijna altijd een expliciet, apart verzoek.

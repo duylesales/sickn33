@@ -63,8 +63,7 @@ Studio Nine brought the project to LaunchStudio as a white-label partner before 
 
 **Cost & Timeline:** €3,200 (field-level encryption, audit logging, and authorization review) - completed in 12 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Does data security using AI tools cover encryption automatically?
 
 Rarely for sensitive fields at rest. AI coding tools typically handle password hashing and transit encryption via HTTPS well, but encrypting specific database fields like personal or medical data almost always requires an explicit, separate request.
