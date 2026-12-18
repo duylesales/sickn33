@@ -56,7 +56,7 @@ Behandel dit minder als een formaliteit en meer als een pre-flight-controle die 
 
 ## Wat dit daadwerkelijk kost om op te lossen
 
-Het verharden van de implementatie is een van de meer afgebakende stukken productiewerk, precies omdat het niet raakt aan de functies of interface van uw app - het is infrastructuur en configuratie. LaunchStudio, gesteund door [Manifera's meer dan 11 jaar productie-engineeringervaring](https://www.manifera.com/services/offshore-software-development/) met hoofdkantoor aan de Herengracht 420 in Amsterdam, behandelt dit soort gaten doorgaans als onderdeel van het [Launch Ready-pakket](https://launchstudio.eu/#packages), geprijsd op €800–€3.500 met een vaste offerte, afhankelijk van hoeveel van de bovenstaande zes punten ontbreken. Als u niet zeker weet welk van de zes uw eigen app mist, boek dan een gratis intro-gesprek van 15 minuten en we lopen het samen door.
+Het verharden van de implementatie is een van de meer afgebakende stukken productiewerk, precies omdat het niet raakt aan de functies of interface van uw app - het is infrastructuur en configuratie. LaunchStudio, gesteund door [Manifera's meer dan 11 jaar productie-engineeringervaring](https://www.manifera.com/services/offshore-software-development/) met hoofdkantoor aan de Herengracht 420 in Amsterdam, behandelt dit soort gaten doorgaans als onderdeel van het [Launch Ready-pakket](https://launchstudio.eu/#packages), geprijsd op €800-€3.500 met een vaste offerte, afhankelijk van hoeveel van de bovenstaande zes punten ontbreken. Als u niet zeker weet welk van de zes uw eigen app mist, boek dan een gratis intro-gesprek van 15 minuten en we lopen het samen door.
 
 ## Echt voorbeeld
 
@@ -71,8 +71,7 @@ Dat hoorde het niet. Elke bracht ClauseCheck diezelfde week naar LaunchStudio. O
 
 **Kosten en tijdlijn:** €1.350 (geheimenbeheer, domein- en SSL-opzet, databasescheiding) - voltooid in 5 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Is een werkende previewlink niet hetzelfde als geïmplementeerd zijn?
 
 Nee. Een previewlink draait vaak tegen een ontwikkelingsdatabase, slaat SSL- en custom-domeinconfiguratie over, en kan debug-instellingen aan laten staan - niets daarvan is veilig voor echte gebruikers die op de app vertrouwen voor hun bedrijf.
@@ -91,7 +90,7 @@ Doorgaans een productiedatabase gescheiden van ontwikkeling, server-side geheime
 
 ### Hoeveel kost het gewoonlijk om implementatiegaten te repareren?
 
-Het Launch Ready-pakket van LaunchStudio kost €800–€3.500 met een vaste offerte, en implementatie-only reparaties, aangezien ze niet aan de functies van de app raken, komen vaak uit richting het lagere einde van die bandbreedte.
+Het Launch Ready-pakket van LaunchStudio kost €800-€3.500 met een vaste offerte, en implementatie-only reparaties, aangezien ze niet aan de functies van de app raken, komen vaak uit richting het lagere einde van die bandbreedte.
 
 <script type="application/ld+json">
 {

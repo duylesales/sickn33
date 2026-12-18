@@ -56,7 +56,7 @@ Treat this less like a formality and more like a pre-flight check that takes an 
 
 ## What this actually costs to fix
 
-Deployment hardening is one of the more contained pieces of production work, precisely because it doesn't touch your app's features or interface - it's infrastructure and configuration. LaunchStudio, backed by [Manifera's 11+ years of production engineering experience](https://www.manifera.com/services/offshore-software-development/) headquartered at Herengracht 420 in Amsterdam, typically handles this kind of gap as part of the [Launch Ready package](https://launchstudio.eu/#packages), priced €800–€3,500 with a fixed quote depending on how many of the six items above are missing. If you're not sure which of the six your own app is missing, book a free 15-minute intro call and we'll walk through it together.
+Deployment hardening is one of the more contained pieces of production work, precisely because it doesn't touch your app's features or interface - it's infrastructure and configuration. LaunchStudio, backed by [Manifera's 11+ years of production engineering experience](https://www.manifera.com/services/offshore-software-development/) headquartered at Herengracht 420 in Amsterdam, typically handles this kind of gap as part of the [Launch Ready package](https://launchstudio.eu/#packages), priced €800-€3,500 with a fixed quote depending on how many of the six items above are missing. If you're not sure which of the six your own app is missing, book a free 15-minute intro call and we'll walk through it together.
 
 ## Real example
 
@@ -71,8 +71,7 @@ It wasn't. Elke brought ClauseCheck to LaunchStudio that week. Our engineers mov
 
 **Cost & Timeline:** €1,350 (secret management, domain and SSL setup, database separation) - completed in 5 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Isn't a working preview URL the same as being deployed?
 
 No. A preview URL often runs against a development database, skips SSL and custom domain configuration, and can leave debug settings switched on - none of which is safe for real users relying on the app for their business.
@@ -91,7 +90,7 @@ Typically a production database separate from development, server-side secret ma
 
 ### How much does fixing deployment gaps usually cost?
 
-LaunchStudio's Launch Ready package runs €800–€3,500 with a fixed quote, and deployment-only fixes, since they don't touch the app's features, often land toward the lower end of that range.
+LaunchStudio's Launch Ready package runs €800-€3,500 with a fixed quote, and deployment-only fixes, since they don't touch the app's features, often land toward the lower end of that range.
 
 <script type="application/ld+json">
 {

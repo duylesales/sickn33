@@ -3,6 +3,26 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 18
+
+- **Đăng tải bài viết song ngữ EN & NL (Bài 34 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/34-the-deployment-of-ai-built-apps-a-founders.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/34-the-deployment-of-ai-built-apps-a-founders.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/34-the-deployment-of-ai-built-apps-a-founders-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/34-the-deployment-of-ai-built-apps-a-founders-dutch.md)
+  - **Tiêu đề EN**: *The Deployment of AI-Built Apps: A Founder's Launch Checklist*
+  - **Tiêu đề NL**: *De implementatie van door AI gebouwde apps: een lanceringschecklist voor oprichters*
+  - **Slug Full Title EN / NL**: `the-deployment-of-ai-built-apps-a-founders-launch-checklist` / `de-implementatie-van-door-ai-gebouwde-apps-een-lanceringschecklist-voor-oprichters`
+  - **Yoast SEO Focus Keyphrase**: EN: `deployment of ai` / NL: `deployment of ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), xóa en-dash, giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `34-the-deployment-of-ai-built-apps-a-founders_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2900`).
+    - **Đăng tải bản EN (Post ID: 2901)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2900`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2902)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2900`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 34 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/the-deployment-of-ai-built-apps-a-founders-launch-checklist/](https://launchstudio.eu/en/the-deployment-of-ai-built-apps-a-founders-launch-checklist/) (Post ID: `2901`)
+    - NL: [https://launchstudio.eu/de-implementatie-van-door-ai-gebouwde-apps-een-lanceringschecklist-voor-oprichters/](https://launchstudio.eu/de-implementatie-van-door-ai-gebouwde-apps-een-lanceringschecklist-voor-oprichters/) (Post ID: `2902`)
+
 #### Ngày 17
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 33 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
