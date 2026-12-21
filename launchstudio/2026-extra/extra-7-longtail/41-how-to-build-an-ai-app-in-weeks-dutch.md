@@ -46,7 +46,7 @@ Dit is de meest te voorkomen uitgave in het hele "een AI-app bouwen"-traject, en
 
 LaunchStudio bestaat specifiek voor dit overdrachtsmoment. De aanpak is om de frontend die u al met AI heeft gebouwd te behouden en alleen te repareren wat daaronder daadwerkelijk ontbreekt: authenticatie die correct is afgebakend, een echte database met back-up en toegangsregels, betalingsintegratie, en hosting die niet omvalt op de dag dat een blogpost u vijftig nieuwe aanmeldingen tegelijk oplevert. Herre Roelevink, CEO van LaunchStudio, heeft de verschuiving duidelijk beschreven: oprichters hebben geen moeite meer om ideeën om te zetten in software - AI regelt dat gedeelte - ze worstelen met de architectuur en beveiliging die nodig zijn om die software veilig live te brengen. Dat is de specifieke elf jaar ervaring die LaunchStudio, mogelijk gemaakt door Manifera, meebrengt naar precies dit overdrachtsmoment.
 
-Het engineeringteam van Manifera, gevestigd aan de Herengracht 420 in Amsterdam met ontwikkelhubs in Singapore en Ho Chi Minh-stad, beoordeelt beroepsmatig door AI gegenereerde codebases. Wat dat praktisch betekent: in plaats van een offerte die begint met "we bouwen alles opnieuw", krijgt u een afgebakende lijst van wat daadwerkelijk ontbreekt, geprijsd via de [LaunchStudio-calculator](https://launchstudio.eu/#calculator), meestal binnen het Launch Ready-pakket van €800–€3.500 voor één werkend prototype. U kunt zien hoe die prijsstelling zich verhoudt tot de schatting van een traditioneel bureau op de [pagina over maatwerksoftwareontwikkeling van Manifera](https://www.manifera.com/services/custom-software-development/) - het verschil blijkt vaak de doorslaggevende factor voor oprichters die kiezen tussen een volledige herbouw en een gerichte reparatie.
+Het engineeringteam van Manifera, gevestigd aan de Herengracht 420 in Amsterdam met ontwikkelhubs in Singapore en Ho Chi Minh-stad, beoordeelt beroepsmatig door AI gegenereerde codebases. Wat dat praktisch betekent: in plaats van een offerte die begint met "we bouwen alles opnieuw", krijgt u een afgebakende lijst van wat daadwerkelijk ontbreekt, geprijsd via de [LaunchStudio-calculator](https://launchstudio.eu/#calculator), meestal binnen het Launch Ready-pakket van €800-€3.500 voor één werkend prototype. U kunt zien hoe die prijsstelling zich verhoudt tot de schatting van een traditioneel bureau op de [pagina over maatwerksoftwareontwikkeling van Manifera](https://www.manifera.com/services/custom-software-development/) - het verschil blijkt vaak de doorslaggevende factor voor oprichters die kiezen tussen een volledige herbouw en een gerichte reparatie.
 
 ## Een realistisch tijdpad om daar te komen
 
@@ -75,8 +75,7 @@ In plaats daarvan bracht Élise het project naar LaunchStudio. Engineers beoorde
 
 **Kosten en tijdlijn:** €2.100 (Launch Ready-pakket: reparatie betalingswebhooks, server-side validatie, geautomatiseerde databaseback-ups) - voltooid in 9 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Moet ik kunnen programmeren om een AI-app te bouwen en productieklaar te maken?
 
 Nee. Tools zoals Lovable en Bolt zijn ontworpen zodat niet-technische oprichters de interface en basale logica kunnen bouwen, en het productieklaar maken - beveiliging, betalingen, hosting - is een aparte opdracht die u in gewone taal kunt beschrijven zonder zelf code aan te raken.

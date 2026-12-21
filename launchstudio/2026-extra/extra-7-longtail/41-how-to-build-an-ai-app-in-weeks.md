@@ -46,7 +46,7 @@ This is the single most preventable expense in the entire "build an AI app" jour
 
 LaunchStudio exists specifically for this handoff point. The approach is to keep the frontend you already built with AI and fix only what's actually missing underneath it: authentication that's properly scoped, a real database with backup and access rules, payment integration, and hosting that won't fall over the day a blog post sends you fifty new signups at once. Herre Roelevink, LaunchStudio's CEO, has described the shift plainly: founders don't struggle to turn ideas into software anymore - AI handles that part - they struggle with the architecture and security needed to take that software live safely. That's the specific eleven years of experience LaunchStudio, powered by Manifera, brings to this exact handoff.
 
-Manifera's engineering team, headquartered at Herengracht 420 in Amsterdam with development hubs in Singapore and Ho Chi Minh City, reviews AI-generated codebases for a living. What that means practically: instead of a quote that starts with "we'll rebuild everything," you get a scoped list of what's actually missing, priced against the [LaunchStudio calculator](https://launchstudio.eu/#calculator), usually landing inside the €800–€3,500 Launch Ready package for a single working prototype. You can see how that pricing compares to a traditional agency's estimate on the [custom software development page at Manifera](https://www.manifera.com/services/custom-software-development/) - the difference tends to be the deciding factor for founders choosing between a full rebuild and a targeted fix.
+Manifera's engineering team, headquartered at Herengracht 420 in Amsterdam with development hubs in Singapore and Ho Chi Minh City, reviews AI-generated codebases for a living. What that means practically: instead of a quote that starts with "we'll rebuild everything," you get a scoped list of what's actually missing, priced against the [LaunchStudio calculator](https://launchstudio.eu/#calculator), usually landing inside the €800-€3,500 Launch Ready package for a single working prototype. You can see how that pricing compares to a traditional agency's estimate on the [custom software development page at Manifera](https://www.manifera.com/services/custom-software-development/) - the difference tends to be the deciding factor for founders choosing between a full rebuild and a targeted fix.
 
 ## A Realistic Timeline for Getting There
 
@@ -75,8 +75,7 @@ Instead, Élise brought the project to LaunchStudio. Engineers reviewed the exis
 
 **Cost & Timeline:** €2,100 (Launch Ready package: payment webhook fixes, server-side validation, automated database backups) - completed in 9 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Do I need to know how to code to build an AI app and get it production-ready?
 
 No. Tools like Lovable and Bolt are designed for non-technical founders to build the interface and basic logic, and the production-hardening work - security, payments, hosting - is a separate engagement you can describe in plain language without touching code yourself.
