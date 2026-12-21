@@ -30,15 +30,15 @@ Sebastian's starting point matters for the cost breakdown, because it wasn't a w
 
 ## The actual cost components, one by one
 
-Security review and fixes typically run in the €500–€1,200 range depending on how many gaps exist, covering things like authorization checks, encrypted sensitive fields, and secrets management. Payment integration, wiring up Stripe or Mollie with proper subscription or ticket-purchase handling, usually adds €400–€800. User accounts and authentication, done properly with role-based access for organizers versus ticket buyers, adds another €250–€500. Hosting, deployment, and a custom domain with SSL typically run €200–€500. Database setup, including a real persistent store replacing whatever the prototype was using, adds €350–€700. None of these line items are fixed in isolation - a project needing several of them together, like TicketFlow did, is priced as one fixed quote rather than a sum of separate invoices, but breaking it down this way shows founders where the money actually goes instead of leaving it as one opaque number.
+Security review and fixes typically run in the €500-€1,200 range depending on how many gaps exist, covering things like authorization checks, encrypted sensitive fields, and secrets management. Payment integration, wiring up Stripe or Mollie with proper subscription or ticket-purchase handling, usually adds €400-€800. User accounts and authentication, done properly with role-based access for organizers versus ticket buyers, adds another €250-€500. Hosting, deployment, and a custom domain with SSL typically run €200-€500. Database setup, including a real persistent store replacing whatever the prototype was using, adds €350-€700. None of these line items are fixed in isolation - a project needing several of them together, like TicketFlow did, is priced as one fixed quote rather than a sum of separate invoices, but breaking it down this way shows founders where the money actually goes instead of leaving it as one opaque number.
 
 ## Why is the freelancer market so much more expensive for the same scope?
 
-Freelancers and small toolshops typically charge €5,000–€20,000 for comparable scope - roughly 1.5 to 3 times what a specialized production studio charges for the same work - and the reason isn't that they're doing more. It's usually that they don't specialize in AI-generated code specifically, so they spend billable hours understanding a codebase they didn't write and didn't expect, time a founder ends up paying for without getting extra value from it. A traditional agency goes further in the other direction, often insisting on a full rebuild priced at €20,000 and up, because they don't trust code they didn't originate, regardless of whether it actually needs replacing.
+Freelancers and small toolshops typically charge €5,000-€20,000 for comparable scope - roughly 1.5 to 3 times what a specialized production studio charges for the same work - and the reason isn't that they're doing more. It's usually that they don't specialize in AI-generated code specifically, so they spend billable hours understanding a codebase they didn't write and didn't expect, time a founder ends up paying for without getting extra value from it. A traditional agency goes further in the other direction, often insisting on a full rebuild priced at €20,000 and up, because they don't trust code they didn't originate, regardless of whether it actually needs replacing.
 
 ## What it actually cost to build TicketFlow into a real product
 
-For Sebastian's specific case, starting from an idea plus a partial prototype, the full path to production - finishing the core booking logic, adding secure payments for both organizers and attendees, building proper role-based accounts, and deploying to production infrastructure - came in as one fixed quote under LaunchStudio's [Launch Ready package](https://launchstudio.eu/#packages), which covers exactly this range of scope at €800–€3,500. You can run your own numbers first with the [price calculator](https://launchstudio.eu/#calculator) before requesting a fixed quote.
+For Sebastian's specific case, starting from an idea plus a partial prototype, the full path to production - finishing the core booking logic, adding secure payments for both organizers and attendees, building proper role-based accounts, and deploying to production infrastructure - came in as one fixed quote under LaunchStudio's [Launch Ready package](https://launchstudio.eu/#packages), which covers exactly this range of scope at €800-€3,500. You can run your own numbers first with the [price calculator](https://launchstudio.eu/#calculator) before requesting a fixed quote.
 
 ## Real example
 
@@ -53,8 +53,7 @@ LaunchStudio's engineers, backed by [Manifera's 11+ years building production so
 
 **Cost & Timeline:** €3,100 (booking backend, payments, role-based accounts, production deployment) - completed in 11 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Does it cost more to build an AI app starting from just an idea versus a working prototype?
 
 Yes, generally. Starting from an idea alone means more core logic needs to be built from scratch, while a working prototype mainly needs security, payments, and infrastructure added around what already exists.
