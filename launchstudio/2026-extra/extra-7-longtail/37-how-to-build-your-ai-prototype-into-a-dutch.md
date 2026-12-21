@@ -52,7 +52,7 @@ Deze stap is belangrijk omdat het achteraf aanpassen van een prijsmodel nadat de
 
 ## Hoe dit eruitziet met de juiste hulp
 
-Het [Launch & Grow-pakket](https://launchstudio.eu/#packages) van LaunchStudio, geprijsd op €2.500–€7.500 met een vaste offerte plus €49 per maand voor doorlopende hosting en ondersteuning, is specifiek gebouwd voor deze overgang - het leidt een werkend prototype door betalingen, echte toegangscontrole en beheerde infrastructuur zonder de frontend aan te raken die de oprichter al met echte gebruikers heeft gevalideerd. LaunchStudio brengt [Manifera's enterprise-waardige engineering](https://www.manifera.com/services/web-app-develop/), gevormd door meer dan 160 opgeleverde projecten en gerund vanuit zijn Europese basis aan de Herengracht 420 in Amsterdam, naar precies dit soort last-mile-werk. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) om vooraf een ruw idee te krijgen van wat uw eigen betalingsintegratie zou kosten, voordat u met iemand praat.
+Het [Launch & Grow-pakket](https://launchstudio.eu/#packages) van LaunchStudio, geprijsd op €2.500-€7.500 met een vaste offerte plus €49 per maand voor doorlopende hosting en ondersteuning, is specifiek gebouwd voor deze overgang - het leidt een werkend prototype door betalingen, echte toegangscontrole en beheerde infrastructuur zonder de frontend aan te raken die de oprichter al met echte gebruikers heeft gevalideerd. LaunchStudio brengt [Manifera's enterprise-waardige engineering](https://www.manifera.com/services/web-app-develop/), gevormd door meer dan 160 opgeleverde projecten en gerund vanuit zijn Europese basis aan de Herengracht 420 in Amsterdam, naar precies dit soort last-mile-werk. Gebruik de [prijscalculator](https://launchstudio.eu/#calculator) om vooraf een ruw idee te krijgen van wat uw eigen betalingsintegratie zou kosten, voordat u met iemand praat.
 
 ## Echt voorbeeld
 
@@ -67,8 +67,7 @@ Julius bracht CrewSync naar LaunchStudio om het goed te repareren voordat hij op
 
 **Kosten en tijdlijn:** €2.600 (Stripe-integratie, server-side toegangscontrole, factureringslevenscyclus) - voltooid in 9 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Hoe weet ik of mijn "Abonneer"-knop daadwerkelijk werkt?
 
 Test hem zelf met een echte of sandbox-betaling. Als erop klikken geen daadwerkelijke betaling activeert via een verwerker zoals Stripe of Mollie, is het een visueel element in plaats van een functionerende betaalflow.
@@ -87,7 +86,7 @@ Ja. Wijzigingen aan betalingsintegratie en toegangscontrole vinden voornamelijk 
 
 ### Hoeveel kost het om echte betalingsverwerking toe te voegen aan een door AI gebouwd prototype?
 
-Het Launch & Grow-pakket van LaunchStudio kost €2.500–€7.500 met een vaste offerte plus €49 per maand voor doorlopende ondersteuning, en dekt samen betalingsintegratie, toegangscontrole en beheerde hosting.
+Het Launch & Grow-pakket van LaunchStudio kost €2.500-€7.500 met een vaste offerte plus €49 per maand voor doorlopende ondersteuning, en dekt samen betalingsintegratie, toegangscontrole en beheerde hosting.
 
 <script type="application/ld+json">
 {

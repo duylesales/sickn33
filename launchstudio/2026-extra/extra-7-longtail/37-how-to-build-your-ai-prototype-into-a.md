@@ -52,7 +52,7 @@ This step matters because retrofitting a pricing model change after the payment 
 
 ## What this looks like with the right help
 
-LaunchStudio's [Launch & Grow package](https://launchstudio.eu/#packages), priced €2,500–€7,500 with a fixed quote plus €49 a month for ongoing hosting and support, is built specifically for this transition - taking a working prototype through payments, proper access control, and managed infrastructure without touching the frontend the founder already validated with real users. LaunchStudio brings [Manifera's enterprise-grade engineering](https://www.manifera.com/services/web-app-develop/), shaped by 160+ delivered projects and run from its European base at Herengracht 420 in Amsterdam, to exactly this kind of last-mile work. Use the [price calculator](https://launchstudio.eu/#calculator) to get a rough sense of what your own payment integration would cost before you talk to anyone.
+LaunchStudio's [Launch & Grow package](https://launchstudio.eu/#packages), priced €2,500-€7,500 with a fixed quote plus €49 a month for ongoing hosting and support, is built specifically for this transition - taking a working prototype through payments, proper access control, and managed infrastructure without touching the frontend the founder already validated with real users. LaunchStudio brings [Manifera's enterprise-grade engineering](https://www.manifera.com/services/web-app-develop/), shaped by 160+ delivered projects and run from its European base at Herengracht 420 in Amsterdam, to exactly this kind of last-mile work. Use the [price calculator](https://launchstudio.eu/#calculator) to get a rough sense of what your own payment integration would cost before you talk to anyone.
 
 ## Real example
 
@@ -67,8 +67,7 @@ Julius brought CrewSync to LaunchStudio to fix it properly before opening up to 
 
 **Cost & Timeline:** €2,600 (Stripe integration, server-side access control, billing lifecycle) - completed in 9 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How do I know if my "Subscribe" button actually works?
 
 Test it yourself with a real or sandbox payment. If clicking it doesn't trigger an actual charge through a processor like Stripe or Mollie, it's a visual element rather than a functioning payment flow.
@@ -87,7 +86,7 @@ Yes. Payment integration and access control changes happen primarily in the back
 
 ### How much does it cost to add real payment processing to an AI-built prototype?
 
-LaunchStudio's Launch & Grow package runs €2,500–€7,500 with a fixed quote plus €49 a month for ongoing support, covering payment integration, access control, and managed hosting together.
+LaunchStudio's Launch & Grow package runs €2,500-€7,500 with a fixed quote plus €49 a month for ongoing support, covering payment integration, access control, and managed hosting together.
 
 <script type="application/ld+json">
 {

@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 21
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 37 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/37-how-to-build-your-ai-prototype-into-a.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/37-how-to-build-your-ai-prototype-into-a.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/37-how-to-build-your-ai-prototype-into-a-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/37-how-to-build-your-ai-prototype-into-a-dutch.md)
+  - **Tiêu đề EN**: *How to Build Your AI Prototype Into a Product People Can Pay For*
+  - **Tiêu đề NL**: *Hoe u uw AI-prototype omvormt tot een product waarvoor mensen kunnen betalen*
+  - **Slug Full Title EN / NL**: `how-to-build-your-ai-prototype-into-a-product-people-can-pay-for` / `hoe-u-uw-ai-prototype-omvormt-tot-een-product-waarvoor-mensen-kunnen-betalen`
+  - **Yoast SEO Focus Keyphrase**: EN: `build your ai` / NL: `build your ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), xóa en-dash, giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `37-how-to-build-your-ai-prototype-into-a_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2915`).
+    - **Đăng tải bản EN (Post ID: 2916)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2915`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2917)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2915`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 37 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-to-build-your-ai-prototype-into-a-product-people-can-pay-for/](https://launchstudio.eu/en/how-to-build-your-ai-prototype-into-a-product-people-can-pay-for/) (Post ID: `2916`)
+    - NL: [https://launchstudio.eu/hoe-u-uw-ai-prototype-omvormt-tot-een-product-waarvoor-mensen-kunnen-betalen/](https://launchstudio.eu/hoe-u-uw-ai-prototype-omvormt-tot-een-product-waarvoor-mensen-kunnen-betalen/) (Post ID: `2917`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 36 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder-dutch.md)
