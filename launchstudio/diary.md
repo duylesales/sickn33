@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 21
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 40 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/40-why-building-ai-software-alone-rarely-gets-you.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/40-why-building-ai-software-alone-rarely-gets-you.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/40-why-building-ai-software-alone-rarely-gets-you-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/40-why-building-ai-software-alone-rarely-gets-you-dutch.md)
+  - **Tiêu đề EN**: *Why Building AI Software Alone Rarely Gets You to Launch Day*
+  - **Tiêu đề NL**: *Waarom AI-software alleen bouwen u zelden tot lanceringsdag brengt*
+  - **Slug Full Title EN / NL**: `why-building-ai-software-alone-rarely-gets-you-to-launch-day` / `waarom-ai-software-alleen-bouwen-u-zelden-tot-lanceringsdag-brengt`
+  - **Yoast SEO Focus Keyphrase**: EN: `build ai software` / NL: `build ai software` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `40-why-building-ai-software-alone-rarely-gets-you_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2933`).
+    - **Đăng tải bản EN (Post ID: 2934)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2933`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2935)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2933`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 40 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/why-building-ai-software-alone-rarely-gets-you-to-launch-day/](https://launchstudio.eu/en/why-building-ai-software-alone-rarely-gets-you-to-launch-day/) (Post ID: `2934`)
+    - NL: [https://launchstudio.eu/waarom-ai-software-alleen-bouwen-u-zelden-tot-lanceringsdag-brengt/](https://launchstudio.eu/waarom-ai-software-alleen-bouwen-u-zelden-tot-lanceringsdag-brengt/) (Post ID: `2935`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 39 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/39-what-it-costs-to-build-an-ai-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/39-what-it-costs-to-build-an-ai-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/39-what-it-costs-to-build-an-ai-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/39-what-it-costs-to-build-an-ai-app-dutch.md)

@@ -53,8 +53,7 @@ Henrik brought RouteOptix to LaunchStudio once it became clear the security and 
 
 **Cost & Timeline:** €3,400 (security review, authorization audit, deployment pipeline hardening) - completed in 14 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is it actually possible to build AI software entirely alone?
 
 For the feature-building portion, often yes, especially for technical founders using tools like Cursor. The production-readiness portion - security review, authorization, deployment hardening - is where solo timelines tend to stall.

@@ -53,8 +53,7 @@ Henrik bracht RouteOptix naar LaunchStudio zodra duidelijk werd dat het beveilig
 
 **Kosten en tijdlijn:** €3.400 (beveiligingsbeoordeling, autorisatieaudit, verharding implementatiepijplijn) - voltooid in 14 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Is het daadwerkelijk mogelijk om AI-software volledig alleen te bouwen?
 
 Voor het functiebouwende deel, vaak wel, vooral voor technische oprichters die tools zoals Cursor gebruiken. Het productiegereedheidsdeel - beveiligingsbeoordeling, autorisatie, implementatieverharding - is waar solo-tijdlijnen vaak vastlopen.
