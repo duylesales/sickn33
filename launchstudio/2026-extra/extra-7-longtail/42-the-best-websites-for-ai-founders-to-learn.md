@@ -75,8 +75,7 @@ Tomás only found LaunchStudio because a fellow founder in a Slack community men
 
 **Cost & Timeline:** €1,850 (API resilience and monitoring fixes) - completed in 8 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What should I actually look for in a "best websites for AI" resource?
 
 Look for resources that go beyond comparing tool features and pricing, and that address what happens after your prototype works - security review, deployment, and cost of production-hardening. Most lists stop at the tool comparison and skip the harder, more expensive part.
