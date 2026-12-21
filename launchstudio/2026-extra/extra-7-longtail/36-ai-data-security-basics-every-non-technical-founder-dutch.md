@@ -58,7 +58,7 @@ Het helpt om deze drie te zien als aparte sloten op aparte deuren, in plaats van
 
 ## Waar LaunchStudio hierin past
 
-LaunchStudio wordt mogelijk gemaakt door Manifera, een softwareontwikkelingsbedrijf met meer dan 11 jaar ervaring in het bouwen van productiesystemen voor klanten waaronder Vodafone en TNO, met zijn belangrijkste ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh-stad, en zijn technici beoordelen door AI gegenereerde code routinematig precies op dit soort gaten - de dingen die niet in een demo verschijnen maar enorm belangrijk worden zodra er echte klantgegevens bij betrokken zijn. Dit soort beoordeling maakt doorgaans deel uit van het [Launch Ready-pakket](https://launchstudio.eu/#packages), geprijsd op €800–€3.500 met een vaste offerte, ruim voordat het een incident wordt in plaats van een reparatie. U bent van harte welkom om [ons uw prototypelink te sturen voor gratis advies](https://launchstudio.eu/#contact) over waar uw eigen gaten zouden kunnen zitten, en te zien hoe [Manifera custom softwareontwikkeling benadert](https://www.manifera.com/services/custom-software-development/) in bredere zin.
+LaunchStudio wordt mogelijk gemaakt door Manifera, een softwareontwikkelingsbedrijf met meer dan 11 jaar ervaring in het bouwen van productiesystemen voor klanten waaronder Vodafone en TNO, met zijn belangrijkste ontwikkelcentrum aan Pho Quang Street in Ho Chi Minh-stad, en zijn technici beoordelen door AI gegenereerde code routinematig precies op dit soort gaten - de dingen die niet in een demo verschijnen maar enorm belangrijk worden zodra er echte klantgegevens bij betrokken zijn. Dit soort beoordeling maakt doorgaans deel uit van het [Launch Ready-pakket](https://launchstudio.eu/#packages), geprijsd op €800-€3.500 met een vaste offerte, ruim voordat het een incident wordt in plaats van een reparatie. U bent van harte welkom om [ons uw prototypelink te sturen voor gratis advies](https://launchstudio.eu/#contact) over waar uw eigen gaten zouden kunnen zitten, en te zien hoe [Manifera custom softwareontwikkeling benadert](https://www.manifera.com/services/custom-software-development/) in bredere zin.
 
 ## Echt voorbeeld
 
@@ -73,8 +73,7 @@ Een betatester met wat technische nieuwsgierigheid vond het blootgestelde token 
 
 **Kosten en tijdlijn:** €1.450 (tokenversleuteling, geheimenbeheer en beveiligingsaudit) - voltooid in 6 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Wat is het verschil tussen AI-gegevensbeveiliging en algemene app-beveiliging?
 
 Ze overlappen sterk, maar AI-gegevensbeveiliging verwijst specifiek naar gaten die ontstaan omdat een AI-codeertool niet expliciet is verteld om een gegevensbeschermingsvereiste af te handelen, aangezien het gevoeligheid niet alleen uit een prompt kan afleiden.

@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 21
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 36 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/36-ai-data-security-basics-every-non-technical-founder-dutch.md)
+  - **Tiêu đề EN**: *AI Data Security Basics Every Non-Technical Founder Should Know*
+  - **Tiêu đề NL**: *AI-gegevensbeveiligingsbasis die elke niet-technische oprichter moet kennen*
+  - **Slug Full Title EN / NL**: `ai-data-security-basics-every-non-technical-founder-should-know` / `ai-gegevensbeveiligingsbasis-die-elke-niet-technische-oprichter-moet-kennen`
+  - **Yoast SEO Focus Keyphrase**: EN: `data security ai` / NL: `data security ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), xóa en-dash, giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `36-ai-data-security-basics-every-non-technical-founder_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2909`).
+    - **Đăng tải bản EN (Post ID: 2910)**: Trạng thái `publish`, danh mục `[34, 28]` (*Security*, *Comparison*), banner ID `2909`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2911)**: Trạng thái `publish`, danh mục `[45, 59]` (*Beveiliging*, *Vergelijking*), kế thừa banner ID `2909`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 36 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/ai-data-security-basics-every-non-technical-founder-should-know/](https://launchstudio.eu/en/ai-data-security-basics-every-non-technical-founder-should-know/) (Post ID: `2910`)
+    - NL: [https://launchstudio.eu/ai-gegevensbeveiligingsbasis-die-elke-niet-technische-oprichter-moet-kennen/](https://launchstudio.eu/ai-gegevensbeveiligingsbasis-die-elke-niet-technische-oprichter-moet-kennen/) (Post ID: `2911`)
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 4 hình ảnh minh họa siêu thực chuẩn `1024x576` PNG - Cụm `extra-15-addation` (Bài `34`, `38`, `98`, `99`)**:
   - **Thư mục đích**: [`launchstudio/2026-extra/extra-15-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/)
   - **Danh sách 4 banner hoàn tất (100% kiểm tra trực quan, không phần cứng/USB/server rack, không bố cục laptop trên bàn)**:

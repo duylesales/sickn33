@@ -58,7 +58,7 @@ It helps to think of these three as separate locks on separate doors, rather tha
 
 ## Where LaunchStudio fits into this
 
-LaunchStudio is powered by Manifera, a software development company with 11+ years of experience building production systems for clients that include Vodafone and TNO, with its main development center on Pho Quang Street in Ho Chi Minh City, and its engineers review AI-generated code for exactly this category of gap as a matter of routine - the things that don't show up in a demo but matter enormously once real customer data is involved. This kind of review is typically part of the [Launch Ready package](https://launchstudio.eu/#packages), priced €800–€3,500 with a fixed quote, well before it becomes an incident instead of a fix. You're welcome to [send us your prototype link for free advice](https://launchstudio.eu/#contact) on where your own gaps might be, and see how [Manifera approaches custom software development](https://www.manifera.com/services/custom-software-development/) more broadly.
+LaunchStudio is powered by Manifera, a software development company with 11+ years of experience building production systems for clients that include Vodafone and TNO, with its main development center on Pho Quang Street in Ho Chi Minh City, and its engineers review AI-generated code for exactly this category of gap as a matter of routine - the things that don't show up in a demo but matter enormously once real customer data is involved. This kind of review is typically part of the [Launch Ready package](https://launchstudio.eu/#packages), priced €800-€3,500 with a fixed quote, well before it becomes an incident instead of a fix. You're welcome to [send us your prototype link for free advice](https://launchstudio.eu/#contact) on where your own gaps might be, and see how [Manifera approaches custom software development](https://www.manifera.com/services/custom-software-development/) more broadly.
 
 ## Real example
 
@@ -73,8 +73,7 @@ A beta tester with some technical curiosity found the exposed token and flagged 
 
 **Cost & Timeline:** €1,450 (token encryption, secrets management, and security audit) - completed in 6 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's the difference between AI data security and general app security?
 
 They overlap heavily, but AI data security specifically refers to gaps that show up because an AI coding tool wasn't explicitly told to handle a data-protection requirement, since it can't infer sensitivity from a prompt alone.
