@@ -3,6 +3,17 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 21
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 4 hình ảnh minh họa siêu thực chuẩn `1024x576` PNG - Cụm `extra-15-addation` (Bài `34`, `38`, `98`, `99`)**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-15-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/)
+  - **Danh sách 4 banner hoàn tất (100% kiểm tra trực quan, không phần cứng/USB/server rack, không bố cục laptop trên bàn)**:
+    - **34 (`34-structured-logging-for-small-saas_pic.png`)**: *Scandinavian-Dutch Timber-and-Glass Lounge* - Góc thấp hướng trần gỗ, 2 kỹ sư trao đổi bên màn hình dọc hiển thị `Structured JSON Logs` (`payment_failed`, `request_id`, `mollie`, `PII Redacted | Audit vs App Logs`).
+    - **38 (`38-multilingual-saas-dutch-and-english-i18n-for-ai-built-apps_pic.png`)**: *UX Localization Studio Corridor POV* - Góc hành lang nhìn qua cửa kính trượt, 2 chuyên gia ghim wireframe song ngữ `i18n: /nl/ & /en/ (react-i18next)` (`EN: €49.00 | Checkout` vs `NL: € 49,00 | Afrekenen`, `hreflang="nl-NL" / "en"`).
+    - **98 (`98-why-does-my-ai-feature-give-inconsistent-answers_pic.png`)**: *Sunlit Dutch Studio Frosted Glass Wall* - Chụp qua vai ngang tầm mắt trước màn hình treo tường `LLM Reliability Eval Set (50 cases)` đối chiếu `Free-Text Prompt: 62% valid` với `Pinned Model + JSON Schema: 100% valid`.
+    - **99 (`99-why-does-my-app-show-another-users-data-after-logout_pic.png`)**: *Minimalist Atelier High-Angle Mezzanine* - Góc cao nhìn từ gác lửng thép trắng xuống nhóm 3 kỹ sư quanh bảng sơ đồ `Logout Cleanup Routine` (`0 Cross-User Cache Leaks`).
+  - **Trạng thái hàng đợi `extra-15-addation`**: Đã đạt **97/100 bài** có banner. Còn **3 bài cuối (`51`, `60`, `100`)** tạm dừng chờ hồi quota chu kỳ 5 giờ (`HTTP 429 RESOURCE_EXHAUSTED`, dự kiến mở lại ~`15:24 GMT+7` ngày `21/12/2026`; riêng bản nháp đầu của bài `100` bị lỗi chính tả trên tờ checklist nên không lưu mà giữ lại để tạo bản sạch).
+
 #### Ngày 18
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 35 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
