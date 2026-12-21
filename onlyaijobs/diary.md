@@ -1,5 +1,78 @@
 # Diary
 
+## 2026-12-21
+
+- Viết 2 kế hoạch marketing riêng, thay cho phần chung trong file 01/12 và 15/12 (bỏ phần quảng cáo trả tiền):
+  - [`marketing_plan_employer_2026-12-21.md`](./marketing_plan_employer_2026-12-21.md): nhà tuyển dụng, 16 mục, 4 nhóm khách (agency, công ty AI, công ty vừa và nhỏ, doanh nghiệp lớn), 4 danh sách liên hệ, 8 trang Google, giá, lịch 12 tháng, KPI, mẫu tin nhắn NL/EN;
+  - [`marketing_plan_jobseeker_2026-12-21.md`](./marketing_plan_jobseeker_2026-12-21.md): người tìm việc, 16 mục, 5 nhóm (có kinh nghiệm, chuyển từ IT, sinh viên, người nước ngoài, ngoài Randstad), 12 loại trang Google, job alert, trường và hội sinh viên, 17 câu hỏi thử trợ lý AI, 20 tên bài.
+  - **Kiểm tra site 21/12**:
+    - 3.618 tin, 741 công ty; tin Mỹ 1.948 (54%), NL 698 (19%), châu Âu 37%;
+    - 264 công ty có tin ở NL; 53 tin Starapple đều ghi Voorburg (địa chỉ agency);
+    - 40 tin NL mở thử: 3 tin đã hết hạn vẫn trong danh sách, 2 tin bị đăng 2 lần, 6 tin không có `JobPosting`, 0 tin có `baseSalary`;
+    - 1 tin KPN còn chép câu của NLPPeople;
+    - `/en/job-alerts` trả về 410; trang loại việc: internship 18, part-time 13, remote 8 tin;
+    - 6 lời khen trên site trông như tên mẫu.
+  - **Thay đổi quan trọng**: bỏ 50 email chào hàng mỗi tuần. Email quảng cáo ở NL cần đồng ý trước (art. 11.7 Tw, ACM). Liên hệ công ty mới bằng LinkedIn và điện thoại (được gọi BV/NV, không gọi zzp'er chưa đồng ý, theo Ondernemersplein). Cần hỏi luật sư.
+  - **Nguồn mới đã kiểm tra**: SRA 9/12 (loontransparantie dự kiến 1/7/2027, báo cáo 2028), Stand van Werven 2026, phí agency, Binnenlands Bestuur, UWV 2026, CBS AI-monitor, IND (zoekjaar, mức lương), Everaert 2027, business.gov.nl 27%, Indeed parttime, Holland Expat Center South, meetup (PyData, Eindhoven Data Community, AI Tinkerers, ML Netherlands, The AI Meetup), Cover, Incognito.
+  - **Không dùng**: con số 300-400 người của buổi ASML (trang Meetup ghi 72); điều khoản LinkedIn và EUR-Lex không mở được.
+  - Chưa commit.
+- **Cập nhật cùng ngày**, theo yêu cầu "thêm digital marketing chi tiết: SEO/GEO, nền tảng quảng cáo trả phí; không telemarketing, chỉ email marketing": viết lại mục 7 của cả 2 file thành "Digital marketing", sửa mục 0, 1, 6, 8-15 cho khớp. Bản nhà tuyển dụng 1.706 dòng, bản người tìm việc 1.502 dòng.
+  - **Quyết định mới**: có chạy quảng cáo trả tiền (thay quyết định "không quảng cáo" ngày 16/12):
+    - mức Standard đề xuất €1.500 mỗi tháng; cả năm khoảng €15.000 (€8.850 + €6.150), vì tháng 7, 8, 12 chi một nửa;
+    - nhà tuyển dụng €900: Google €500, LinkedIn €400; Microsoft Ads thử từ tháng 3, lấy €50 từ phần Google;
+    - người tìm việc €600: Google €250, Meta €250, Reddit €100 (thử tháng 3-4);
+    - mức Lean €500;
+    - bật 18/1/2027 nếu xong việc sửa site và đo lường T1-T5; quyết định giữ, sửa hay giảm vào 15/3.
+  - **Bỏ hẳn gọi điện**:
+    - nhà tuyển dụng: email marketing có đồng ý (6 nguồn danh sách, 4 tài liệu miễn phí, 5 chuỗi email, bản tin) và tin nhắn LinkedIn;
+    - email chào hàng cho công ty bv/nv chỉ khi luật sư cho phép (8 câu hỏi cho luật sư);
+    - người tìm việc: xác nhận 2 bước, 3 email chào mừng, hỏi lại sau 90 ngày không bấm.
+  - **Giới hạn giá**:
+    - nhà tuyển dụng: €15 mỗi tin miễn phí (€25 trong 8 tuần đầu), €60 mỗi khách trả tiền;
+    - người tìm việc: €4 mỗi người đăng ký đã xác nhận (€6 trong 8 tuần đầu, dừng nếu trên €8 trong 3 tuần liền).
+  - **SEO, GEO**:
+    - 12 việc kỹ thuật S1-S12 (JobPosting, tin hết hạn, Indexing API, sitemap, hreflang, mô tả trang, Bing);
+    - mẫu tiêu đề và mô tả trang;
+    - 8 trang cho nhà tuyển dụng, 12 loại trang cho người tìm việc;
+    - bảng việc cho GEO.
+  - **Mẫu mới**:
+    - quảng cáo Google NL, EN và tên site (đã đếm ký tự bằng máy), LinkedIn, Meta, Reddit;
+    - chuỗi email, email xác nhận, ô đồng ý, email hỏi lại.
+  - **Nguồn mới kiểm tra 21/12**:
+    - Google: JobPosting, Indexing API, Ads consent, hướng dẫn cho người gửi email;
+    - Meta: nhóm quảng cáo đặc biệt Employment;
+    - luật và quy định: Ondernemersplein (cookie), ACM (spam), KvK (cập nhật 11/11/2026);
+    - Microsoft LinkedIn targeting, giá MailerLite, robots.txt của site.
+    - Chỉ theo kết quả tìm kiếm: Reddit nhắm theo cộng đồng, LinkedIn Message Ads ở EU.
+  - **Chủ site cần quyết trước 24/12**:
+    - mức ngân sách, ai chạy quảng cáo;
+    - banner cookie có gửi tín hiệu đồng ý cho Google (Consent Mode v2) không;
+    - công cụ email;
+    - trang Facebook và tài khoản Meta Business.
+  - Chưa commit.
+- **Cắt gọn cùng ngày** (theo yêu cầu, vì file quá dài), ở cả 2 file:
+  - bỏ Microsoft Ads (Bing), Reddit (cả quảng cáo lẫn trả lời trong cộng đồng), sự kiện offline (meetup, career day, tài trợ sự kiện) và mục 15 "Nguồn";
+  - ngân sách giữ nguyên: tiền Reddit (€100 mỗi tháng, tháng 3-4) chuyển sang Meta; €50 mỗi tháng của Microsoft trả về Google EN;
+  - giữ Bing Webmaster Tools (việc SEO, không phải quảng cáo), webinar (online) và tên nguồn ngắn trong câu;
+  - đánh số lại mục 7.3.x ở cả 2 file, mục 7.7-7.8 và mẫu 14.8-14.14 ở bản người tìm việc;
+  - bản nhà tuyển dụng còn 1.606 dòng, bản người tìm việc còn 1.375 dòng. Chưa commit.
+- **Gom mục 3 bản nhà tuyển dụng** (theo yêu cầu): 4 bảng dọc của 4 nhóm khách và bảng "Tóm tắt" gộp thành 1 bảng ngang (mỗi nhóm 1 dòng, 7 cột). Giữ số nhóm 1-4 và các con số cũ; số công ty có thể liên hệ và % thời gian chuyển vào bảng. File còn 1.552 dòng. Chưa commit.
+- **Bỏ mục 14 "Phụ lục: mẫu..." ở cả 2 file** (theo yêu cầu): bỏ hết mẫu tin nhắn, email, bài đăng, quảng cáo, 17 câu hỏi thử và 20 tên bài viết. Sửa mọi chỗ từng trỏ tới "mẫu 14.x":
+  - bỏ cột "Mẫu" trong bảng chuỗi email (nhà tuyển dụng, mục 7.4.3) và bảng email (người tìm việc, mục 7.4.2);
+  - 17 câu hỏi thử giờ lấy thẳng từ file từ khóa (mục 5.1), bỏ câu 7, 8 và 15;
+  - ô "Mẫu quảng cáo" ghi giới hạn RSA (15 tiêu đề tối đa 30 ký tự, 4 mô tả tối đa 90 ký tự);
+  - quy tắc "mỗi tin nhắn viết riêng cho từng người" chuyển vào mục 7.5.5 bản nhà tuyển dụng;
+  - bản nhà tuyển dụng còn 1.108 dòng, bản người tìm việc còn 924 dòng. Chưa commit.
+- **Gom mục 3 bản người tìm việc** (theo yêu cầu): 5 bảng dọc của nhóm A-E, bảng lương kennismigrant và bảng "Tóm tắt" gộp thành 1 bảng (mỗi nhóm 1 dòng, 6 cột). Giữ chữ nhóm A-E và các con số. Bảng lương chỉ giữ mức 2027 (Everaert), bỏ cột 2026, vì kế hoạch áp dụng cho năm 2027. File còn 852 dòng. Chưa commit.
+- **Bỏ mục 11, 12, 13 ở cả 2 file** (theo yêu cầu): "Theo dõi số liệu", "Rủi ro và cách tránh", "Câu hỏi cần chủ site trả lời". 2 file giờ kết thúc ở mục 10. Sửa mọi chỗ từng trỏ tới các mục này:
+  - "(câu hỏi N, mục 13)" đổi thành "(hỏi chủ site)" hoặc "(hỏi dev)", hoặc bỏ khi câu đã tự nói rõ;
+  - lịch ngày 22-24/12 ở cả 2 file ghi thẳng các câu chủ site cần trả lời trước: tin ở Mỹ, ngân sách quảng cáo, người chạy quảng cáo, nơi đăng ký alert, trang Facebook;
+  - cách tạo nhóm kênh "Trợ lý AI" trong GA4 chuyển vào mục 7.2 bản người tìm việc;
+  - câu hỏi luật sư về AI Act trỏ sang mục 4 thay cho mục 12; họp thứ 2 so số với đích ở mục 10;
+  - bản nhà tuyển dụng còn 1.018 dòng, bản người tìm việc còn 767 dòng. Chưa commit.
+- **Tạo 2 bản rút gọn** (theo yêu cầu): `marketing_plan_employer_2026-12-21-shorten.md` (765 dòng, khoảng 80% độ dài bản đầy đủ) và `marketing_plan_jobseeker_2026-12-21-shorten.md` (634 dòng, khoảng 86%). Giữ đủ mục 0-10 và số mục con, mọi con số, việc, hạn chót, tên nguồn; chỉ viết gọn câu, gộp ô và dòng bảng trùng ý, đổi vài bảng thành gạch đầu dòng. Bản nhà tuyển dụng bỏ cột số ngày 15/12 ở mục 2.1 (giữ số 21/12). 2 bản rút gọn trỏ link tới nhau. 2 bản đầy đủ giữ nguyên. Chưa commit.
+- **Sửa 2 bản rút gọn cho dễ hiểu** (theo yêu cầu: chỗ nào rút gọn làm khó hiểu thì viết đủ ý). Bắt đầu từ câu email chào hàng ở mục 0, có 3 chữ "chưa" (sửa ở cả bản đầy đủ). Đã viết lại câu cụt, danh sách chỉ có danh từ, dòng bảng gộp nhiều ý, bảng "Từ cần biết" gộp 2-3 từ một ô; khi cần thì lấy lại câu của bản đầy đủ. Bản nhà tuyển dụng còn 823 dòng (khoảng 84%), bản người tìm việc 692 dòng (khoảng 92%); mọi con số giống bản đầy đủ. Sửa thêm 1 chỗ mâu thuẫn ở cả 2 bản nhà tuyển dụng: nhóm E4 ghi "150 (100 từ tháng 3)", nay ghi "150" cho khớp bảng ngân sách mục 7.3.5. Chưa commit.
+
 ## 2026-12-15
 
 - Viết [`marketing_research_strategy_2026-12-15.md`](./marketing_research_strategy_2026-12-15.md): nghiên cứu marketing toàn diện và đề xuất marketing/digital marketing chuyên sâu. Tài liệu bổ sung cho kế hoạch 01/12, không thay thế.
