@@ -34,7 +34,7 @@ Het is de moeite waard om hier echte cijfers op te plakken in plaats van "betrou
 
 ## Wat productiewaardige infrastructuur daadwerkelijk kost
 
-Tegen die achtergrond ziet de kost om de onderliggende infrastructuur te repareren er anders uit. Beheerde hosting met monitoring en alerting, automatische back-ups en infrastructuur afgestemd op echt gelijktijdig verkeer is wat het [Launch & Grow-pakket](https://launchstudio.eu/#packages) van LaunchStudio dekt, geprijsd op €2.500–€7.500 met een vaste offerte plus €49 per maand voor doorlopend beheer. Dat maandelijkse bedrag dekt uptime-monitoring, beveiligingsupdates en back-ups op doorlopende basis - precies de dingen die de problemen van StockPilot zouden hebben opgevangen voordat ze storingen werden in plaats van erna. Technici wier [portfolio](https://www.manifera.com/portfolio/) meer dan 160 opgeleverde projecten omvat, dimensioneren die infrastructuur op het verkeer dat u daadwerkelijk heeft, niet het verkeer dat u had tijdens de bètafase.
+Tegen die achtergrond ziet de kost om de onderliggende infrastructuur te repareren er anders uit. Beheerde hosting met monitoring en alerting, automatische back-ups en infrastructuur afgestemd op echt gelijktijdig verkeer is wat het [Launch & Grow-pakket](https://launchstudio.eu/#packages) van LaunchStudio dekt, geprijsd op €2.500-€7.500 met een vaste offerte plus €49 per maand voor doorlopend beheer. Dat maandelijkse bedrag dekt uptime-monitoring, beveiligingsupdates en back-ups op doorlopende basis - precies de dingen die de problemen van StockPilot zouden hebben opgevangen voordat ze storingen werden in plaats van erna. Technici wier [portfolio](https://www.manifera.com/portfolio/) meer dan 160 opgeleverde projecten omvat, dimensioneren die infrastructuur op het verkeer dat u daadwerkelijk heeft, niet het verkeer dat u had tijdens de bètafase.
 
 ## Waarom dit specifiek een scale-up-probleem is
 
@@ -53,8 +53,7 @@ Camilla bracht StockPilot naar LaunchStudio nadat de tweede opzegging de kost co
 
 **Kosten en tijdlijn:** €4.900 plus €49/maand (migratie naar beheerde hosting, monitoring, connection pooling, doorlopende ondersteuning) - voltooid in 3 weken.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Is het een fout om in de eerste plaats een app op z'n AI's te bouwen?
 
 Nee. Het is meestal de juiste aanpak om een idee snel en goedkoop te valideren. De fout is het niet apart budgetteren voor betrouwbaarheidsinfrastructuur zodra echte, betalende klanten dagelijks van het product afhankelijk beginnen te worden.

@@ -34,7 +34,7 @@ It's worth putting real numbers on this rather than treating "reliability matter
 
 ## What production-grade infrastructure actually costs
 
-Against that backdrop, the cost of fixing the underlying infrastructure looks different. Managed hosting with monitoring and alerting, automatic backups, and infrastructure sized for real concurrent traffic is what LaunchStudio's [Launch & Grow package](https://launchstudio.eu/#packages) covers, priced €2,500–€7,500 with a fixed quote plus €49 a month for ongoing management. That monthly fee covers uptime monitoring, security updates, and backups on an ongoing basis - the exact things that would have caught StockPilot's issues before they became outages rather than after. Engineers whose [portfolio](https://www.manifera.com/portfolio/) spans 160+ delivered projects size that infrastructure to the traffic you actually have, not the traffic you had during beta.
+Against that backdrop, the cost of fixing the underlying infrastructure looks different. Managed hosting with monitoring and alerting, automatic backups, and infrastructure sized for real concurrent traffic is what LaunchStudio's [Launch & Grow package](https://launchstudio.eu/#packages) covers, priced €2,500-€7,500 with a fixed quote plus €49 a month for ongoing management. That monthly fee covers uptime monitoring, security updates, and backups on an ongoing basis - the exact things that would have caught StockPilot's issues before they became outages rather than after. Engineers whose [portfolio](https://www.manifera.com/portfolio/) spans 160+ delivered projects size that infrastructure to the traffic you actually have, not the traffic you had during beta.
 
 ## Why this is a scale-up problem specifically
 
@@ -53,8 +53,7 @@ Camilla brought StockPilot to LaunchStudio after the second cancellation made th
 
 **Cost & Timeline:** €4,900 plus €49/month (managed hosting migration, monitoring, connection pooling, ongoing support) - completed in 3 weeks.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is it a mistake to build an app AI style in the first place?
 
 No. It's usually the right approach for validating an idea quickly and cheaply. The mistake is not budgeting separately for reliability infrastructure once real, paying customers start depending on the product daily.
