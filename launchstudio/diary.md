@@ -3,6 +3,13 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 22
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho ảnh đại diện siêu thực chuẩn `1024x576` PNG - Bài `100` Cụm `extra-15-addation`**:
+  - **File ảnh**: [`launchstudio/2026-extra/extra-15-addation/100-why-did-my-app-stop-working-overnight_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/100-why-did-my-app-stop-working-overnight_pic.png)
+  - **Bối cảnh**: *European Architectural Courtyard Morning Review* - Hai founder châu Âu đứng cạnh lan can đá vôi ngoài sân trong tòa nhà công nghệ buổi sáng nắng sớm, rà soát bảng kẹp `EXPIRY CHECKLIST` với 5 mục kiểm tra rõ nét 100% đúng chính tả (`Domain Auto-Renew`, `SSL Certificate`, `API Keys & Tokens`, `Billing Card Active`, `Model Version Pinned`), không phần cứng/laptop.
+  - **Trạng thái cụm `extra-15-addation`**: Đã đạt **98/100 bài** có banner (chỉ còn 2 bài sót giữa cụm là `51` và `60`).
+
 #### Ngày 21
 
 - **Đăng tải bài viết song ngữ EN & NL (Bài 42 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
