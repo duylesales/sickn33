@@ -5,6 +5,16 @@
 ### Tháng 12
 #### Ngày 22
 
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 5 ảnh đại diện siêu thực chuẩn `1024x576` PNG - Đợt 1 Cụm `extra-16-addation` (Bài `01`, `04`, `05`, `06`, `07`)**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 5 banner hoàn tất (100% đã duyệt trực quan, đúng 100% chính tả, không phần cứng/laptop trên bàn)**:
+    - **01 (`01-how-do-i-know-if-my-ai-written-code-is-good_pic.png`)**: *Concrete & Birch Dutch Studio OTS* - Chụp qua vai 2 kỹ sư trước màn hình treo tường `CODE QUALITY AUDIT` (`Edge Cases: PASS`, `Auth & RLS: PASS`, `Error Handling: CHECK`, `Repo Signals: Clean PRs`).
+    - **04 (`04-how-do-i-write-a-technical-brief-for-my-ai-built-app_pic.png`)**: *Scandinavian Ash Counter Overhead Close-Up* - Góc từ trên xuống đôi tay kẻ nhấn bản `TECHNICAL BRIEF` (`1. Current State`, `2. Known Issues`, `3. Must-Have Scope`, `4. Acceptance Criteria`) bằng bút máy & thước đồng cạnh cốc cà phê gốm.
+    - **05 (`05-how-do-i-hire-my-first-developer-after-vibe-coding_pic.png`)**: *Amsterdam Canal-Side Outdoor Bistro Terrace* - Founder và ứng viên senior trao đổi ngoài trời bên kênh đào về bản in `FIRST HIRE ROADMAP` (`Freelancer vs Partner vs CTO`, `Evaluate: Security, Tests, Git Workflow`).
+    - **06 (`06-what-does-app-maintenance-cost-per-year_pic.png`)**: *Scandinavian Concrete-and-Oak Stairwell Gallery* - Góc thấp kiến trúc dưới nắng chéo cạnh bảng tường `ANNUAL MAINTENANCE BUDGET` (`Hosting & Services`, `Security & Deps`, `Monitoring & Backups`, `Fixed Monthly Hours`).
+    - **07 (`07-how-do-i-recover-deleted-data-in-supabase_pic.png`)**: *Blue-Hour Glass Engineering Room* - Góc nghiêng ánh đèn thả ấm đối lập nền thành phố chạng vạng bên màn tường `SUPABASE RECOVERY STEPS` (`1. Stop Writes`, `2. Note Timestamp`, `3. Point-in-Time Restore (PITR)`, `4. Verify Staging First`).
+  - **Trạng thái cụm `extra-16-addation`**: Đạt **5/100 bài**. Bốn bài còn lại của Đợt 1 (`02`, `03`, `08`, `09`) tạm dừng do máy chủ model ảnh báo nghẽn tạm thời `HTTP 503 UNAVAILABLE` (chưa hết quota, sẵn sàng chạy tiếp ngay khi máy chủ hết nghẽn).
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho ảnh đại diện siêu thực chuẩn `1024x576` PNG - Bài `100` Cụm `extra-15-addation`**:
   - **File ảnh**: [`launchstudio/2026-extra/extra-15-addation/100-why-did-my-app-stop-working-overnight_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-15-addation/100-why-did-my-app-stop-working-overnight_pic.png)
   - **Bối cảnh**: *European Architectural Courtyard Morning Review* - Hai founder châu Âu đứng cạnh lan can đá vôi ngoài sân trong tòa nhà công nghệ buổi sáng nắng sớm, rà soát bảng kẹp `EXPIRY CHECKLIST` với 5 mục kiểm tra rõ nét 100% đúng chính tả (`Domain Auto-Renew`, `SSL Certificate`, `API Keys & Tokens`, `Billing Card Active`, `Model Version Pinned`), không phần cứng/laptop.
