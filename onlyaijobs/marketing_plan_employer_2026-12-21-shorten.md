@@ -1,6 +1,6 @@
 # Kế hoạch marketing cho nhà tuyển dụng - OnlyAIJobs 2027 (bản rút gọn)
 
-> **Bản rút gọn** của [`marketing_plan_employer_2026-12-21.md`](./marketing_plan_employer_2026-12-21.md): giữ đủ ý, con số, việc và hạn chót; bỏ phần giải thích dài. **Ngày lập:** 21/12/2026 · **Áp dụng:** 22/12/2026 → 31/12/2027 · **Site:** onlyaijobs.eu
+> **Bản rút gọn** của [`marketing_plan_employer_2026-12-21.md`](./marketing_plan_employer_2026-12-21.md): giữ đủ ý, con số, việc và hạn chót, trừ các việc kỹ thuật SEO giao cho dev (các việc này vẫn có trong bản đầy đủ); bỏ phần giải thích dài. **Ngày lập:** 21/12/2026 · **Áp dụng:** 22/12/2026 → 31/12/2027 · **Site:** onlyaijobs.eu
 > **Đối tượng:** công ty cần tuyển người làm AI, machine learning, data (**nhà tuyển dụng**). Kế hoạch cho người tìm việc: [`marketing_plan_jobseeker_2026-12-21-shorten.md`](./marketing_plan_jobseeker_2026-12-21-shorten.md).
 > **Kênh:** quảng cáo Google, LinkedIn (quyết định 21/12/2026, thay cho "không quảng cáo" ngày 16/12; đề xuất €900 mỗi tháng). **Không gọi điện chào hàng:** thay bằng email (chỉ gửi cho người đã đồng ý nhận) và tin nhắn LinkedIn. Thêm SEO, GEO, LinkedIn tự đăng, đối tác, báo chí.
 > **Dựa trên:** số đo trên site ngày 21/12/2026, bản nghiên cứu 15/12 ([`marketing_research_strategy_2026-12-15.md`](./marketing_research_strategy_2026-12-15.md)). Khác kế hoạch 01/12 và 15/12 thì theo file này. Quảng cáo dùng lại chiến dịch, từ khóa của [`google_ads_keywords_onlyaijobs.md`](./google_ads_keywords_onlyaijobs.md) và ngân sách của kế hoạch 01/12; giới hạn giá và lịch theo file này. Chưa có số từ admin và Google Analytics: mọi mục tiêu là đề xuất.
@@ -52,7 +52,7 @@
    - email chào hàng chỉ gửi cho công ty đã đồng ý nhận. Muốn gửi cho công ty chưa đồng ý thì phải đợi luật sư trả lời bằng văn bản là được phép, vì luật Hà Lan chưa rõ chỗ này (mục 7.4.1);
    - mỗi tuần nhắn tin LinkedIn cho 30 người.
 5. **SEO, GEO và LinkedIn** (mục 7.1, 7.2, 7.6, 7.7):
-   - viết 8 trang cho nhà tuyển dụng tìm trên Google. Blog còn nằm trong khung iframe nên Google khó đọc, vì vậy đăng 8 trang này dưới dạng trang thường;
+   - viết 8 trang giúp nhà tuyển dụng tìm thấy site trên Google;
    - mỗi tháng hỏi 3 câu trên ChatGPT, Gemini, Perplexity, Google AI Overviews để xem site có được nhắc tên không;
    - mỗi tuần 3 bài LinkedIn; mỗi tháng 1 báo cáo số liệu ("AI Jobs Index") gửi báo ngành.
 
@@ -75,7 +75,6 @@
 | Nhận trang (claim) | Công ty xác nhận trang đó là của mình, rồi tự sửa trang và tự đăng tin |
 | SEO | Làm trang hiện lên khi người ta tìm trên Google |
 | Google for Jobs | Khung việc làm trên trang kết quả Google |
-| `baseSalary` | Dòng mã giúp Google hiện lương của tin |
 | AI Jobs Index | Báo cáo số liệu hằng tháng từ tin trên site |
 | "NL AI Employers 100" | 100 công ty AI quan trọng ở NL mà site cần có tin |
 | UTM | Phần gắn cuối link để biết khách đến từ đâu |
@@ -145,10 +144,8 @@ Chưa kiểm tra các công ty này có đang tuyển AI không (kiểm tra khi 
 | 4 | Câu "Join the official AI job platform" | "Official" (chính thức) là lời hứa không có căn cứ |
 | 5 | Người tìm việc phải đăng nhập mới bấm Apply được | Ít người bấm Apply → công ty nhận ít ứng viên → không mua tiếp |
 | 6 | Không có báo cáo kết quả cho công ty | Công ty không biết tin miễn phí có hiệu quả không |
-| 7 | Tin có ô lương, nhưng mã trang không có `baseSalary` (0 tin) | Google for Jobs không hiện lương |
-| 8 | Trang chủ ghi "Create your profile once and let AI teams find you" | Nếu công ty không xem được hồ sơ ứng viên, câu này hứa sai. Nếu xem được, đây là sản phẩm bán được: NLPPeople bán quyền xem CV €199/tháng |
-| 9 | Blog vẫn nằm trong khung iframe | Bài viết không mang khách từ Google cho tới khi sửa |
-| 10 | Mở thử 40 tin Hà Lan: 3 tin đã hết hạn, 2 tin bị đăng 2 lần (CLEVR, Randstad Professional), 6 tin không có mã cho Google for Jobs. Ngoài ra, 1 tin của KPN chép nguyên câu giới thiệu của NLPPeople | Con số "698 tin ở Hà Lan" có thể cao hơn thực tế. Công ty thấy tin của mình bị chép kèm tên đối thủ thì mất lòng tin |
+| 7 | Trang chủ ghi "Create your profile once and let AI teams find you" | Nếu công ty không xem được hồ sơ ứng viên, câu này hứa sai. Nếu xem được, đây là sản phẩm bán được: NLPPeople bán quyền xem CV €199/tháng |
+| 8 | Mở thử 40 tin Hà Lan: 3 tin đã hết hạn, 2 tin bị đăng 2 lần (CLEVR, Randstad Professional). Ngoài ra, 1 tin của KPN chép nguyên câu giới thiệu của NLPPeople | Con số "698 tin ở Hà Lan" có thể cao hơn thực tế. Công ty thấy tin của mình bị chép kèm tên đối thủ thì mất lòng tin |
 
 Cách sửa: mục 6.
 
@@ -217,18 +214,17 @@ Số của toàn thị trường Hà Lan, không phải của OnlyAIJobs.
 
 ## 6. Việc phải sửa trên site trước khi bán mạnh
 
-Làm theo thứ tự dưới đây. Thời gian của dev là ước tính, cần dev xác nhận.
+Làm theo thứ tự dưới đây. Thời gian của dev là ước tính, cần dev xác nhận. Số thứ tự việc giữ giống bản đầy đủ để dễ đối chiếu. Bản rút gọn bỏ việc kỹ thuật cho dev (việc 6), nên số nhảy từ 5 sang 7.
 
 ### Ưu tiên 1: xong trước 15/1/2027
 
 | # | Việc | Ai làm | Vì sao |
 |---|---|---|---|
 | 1 | Gỡ 6 lời khen nếu không phải người thật. Chỉ dùng lời khen thật: tên người, tên công ty, đồng ý bằng văn bản | Chủ site + dev | Lòng tin; lời khen không thật có rủi ro pháp lý |
-| 2 | Gỡ Jobgether khỏi "Companies hiring AI talent". Ẩn tin của trang gom tin (Jobgether, Actcareers). Bỏ tin hết hạn khỏi danh sách tin đang mở và `llms-full.txt`. Gộp tin trùng. Sửa tin chép chữ của NLPPeople | Dev | Không quảng bá đối thủ; số "tin đang mở" phải đúng |
+| 2 | Gỡ Jobgether khỏi "Companies hiring AI talent". Ẩn tin của trang gom tin (Jobgether, Actcareers). Bỏ tin hết hạn khỏi danh sách tin đang mở. Gộp tin trùng. Sửa tin chép chữ của NLPPeople | Dev | Không quảng bá đối thủ; số "tin đang mở" phải đúng |
 | 3 | Bỏ chữ "official", thay bằng số đo được: số tin ở NL, số công ty, số thành phố | Marketing | Không hứa điều không chứng minh được |
 | 4 | About: tên pháp nhân, số KvK, địa chỉ, người sáng lập, link LinkedIn | Chủ site + dev | Công ty lớn kiểm tra nhà cung cấp trước khi mua |
 | 5 | Lưu lượt xem và lượt bấm Apply của từng tin (nếu chưa có) | Dev | Cần cho email báo kết quả |
-| 6 | Thêm `baseSalary` cho mọi tin có ô lương | Dev | Google for Jobs hiện lương |
 
 ### Việc đo lường: xong trước 15/1/2027, trước khi bật quảng cáo
 
@@ -301,7 +297,7 @@ Thêm khoảng 25-30 giờ làm một lần trong 3 tuần đầu tháng 1 để
 
 ### 7.1 SEO: trang cho nhà tuyển dụng trên Google
 
-Việc kỹ thuật SEO cho trang tin (S1-S12: mã Google for Jobs, tin hết hạn, sitemap, hreflang...) nằm ở kế hoạch người tìm việc, mục 7.1.1. Mục này chỉ nói về trang nhà tuyển dụng tìm.
+Mục này chỉ nói về các trang mà nhà tuyển dụng tìm. Trang cho người tìm việc (trang thành phố, trang loại việc...) nằm ở kế hoạch người tìm việc, mục 7.1.
 
 #### 7.1.1 Tám trang
 
@@ -320,8 +316,7 @@ Việc kỹ thuật SEO cho trang tin (S1-S12: mã Google for Jobs, tin hết h�
 - Đầu trang có 2-3 câu trả lời ngắn và dòng "Bijgewerkt op [ngày]".
 - Luật chưa có hiệu lực thì ghi "naar verwachting" (dự kiến), ngày kiểm tra và link nguồn chính thức. Trang 4, 7, 8 nhờ luật sư đọc trước khi đăng.
 - Cuối trang có nút "Plaats je eerste AI-vacature gratis".
-- Nếu blog vẫn nằm trong iframe: đăng 8 trang này dưới dạng trang thường của site, không đăng trong blog.
-- File từ khóa chỉ có gợi ý của Google (gõ chữ thì Google gợi ý), chưa có số lượt tìm. Lấy số lượt tìm bằng Keyword Planner (mục 7.1.5).
+- File từ khóa chỉ có gợi ý của Google (gõ chữ thì Google gợi ý), chưa có số lượt tìm. Lấy số lượt tìm bằng Keyword Planner (mục 7.1.4).
 
 #### 7.1.2 Mẫu cho mỗi trang
 
@@ -331,23 +326,14 @@ Việc kỹ thuật SEO cho trang tin (S1-S12: mã Google for Jobs, tin hết h�
 - **Nội dung:** bảng giá, 3 bước đăng tin, 1 tin mẫu (trang 2 và 3 thì có bảng so sánh, ghi nguồn và ngày); 4-6 câu hỏi thường gặp, mỗi câu trả lời 1-3 câu; 1 nút chính giống nhau ở mọi trang.
 - **Link nội bộ:** 8 trang dẫn link cho nhau và về "Voor werkgevers". Cuối mỗi trang tin: "Werkgever? Plaats je eerste AI-vacature gratis".
 
-#### 7.1.3 Việc kỹ thuật cho trang nhà tuyển dụng
-
-1. Bản tiếng Hà Lan của "Voor werkgevers" (việc 11, mục 6). Địa chỉ cũ `/nl/vacature-plaatsen` đang lỗi 410: chuyển hướng 301 về trang mới.
-2. Hreflang giữa bản NL và EN.
-3. Giá ghi bằng chữ, không để trong hình, để Google và trợ lý AI đọc được.
-4. Mã `Organization` trên trang chủ và About: tên, logo, link LinkedIn (`sameAs`) (file từ khóa, mục 5.3).
-5. About có tên pháp nhân, số KvK, địa chỉ (việc 4, mục 6).
-6. 8 trang ở mục 7.1.1 là trang thường, không trong iframe.
-
-#### 7.1.4 Link từ site khác
+#### 7.1.3 Link từ site khác
 
 - AI Jobs Index gửi báo (mục 7.7).
 - Đối tác đặt link tới trang "AI-vacatures in Brabant" hoặc trang cho nhà tuyển dụng (mục 7.8).
 - Trang 2 và 4 là loại trang hay được site khác dẫn link, nếu số đúng và có ngày.
 - Không mua link, không trao đổi link hàng loạt.
 
-#### 7.1.5 Dùng số liệu quảng cáo cho SEO
+#### 7.1.4 Dùng số liệu quảng cáo cho SEO
 
 - Báo cáo cụm từ tìm kiếm của Google Ads cho biết người ta gõ chữ gì. Cụm nào mang nhiều tin miễn phí thì viết trang SEO cho cụm đó.
 - Khi đã chạy quảng cáo, Keyword Planner hiện số lượt tìm rõ hơn. Khi không chạy, công cụ thường chỉ hiện khoảng rộng (ví dụ 100-1.000 lượt mỗi tháng). Điền số thật vào file từ khóa.
@@ -365,11 +351,10 @@ Việc kỹ thuật SEO cho trang tin (S1-S12: mã Google for Jobs, tin hết h�
 Hỏi trên ChatGPT, Perplexity, Gemini, Google AI Overviews. Ghi: có nhắc OnlyAIJobs không, có link không, giá đúng không, đối thủ nào được nhắc.
 
 **Việc làm để được nhắc tên:**
-- Giá và cách đăng tin ghi rõ bằng chữ, có ngày, trên "Voor werkgevers" (để trả lời câu 7).
+- Giá và cách đăng tin ghi rõ bằng chữ (không để trong hình), có ngày, trên "Voor werkgevers" (để trả lời câu 7).
 - Trang 2 và 3 có bảng so sánh, nguồn chính thức, ngày kiểm tra (câu 8, 15).
 - Câu hỏi thường gặp ngắn trên trang cho nhà tuyển dụng: trợ lý AI hay lấy đoạn hỏi-đáp ngắn.
-- Cùng một câu mô tả ở mọi nơi (site, LinkedIn, `llms.txt`): "OnlyAIJobs: vacaturesite met alleen AI-banen. Eerste vacature gratis, daarna €20."
-- `llms.txt` thêm phần cho nhà tuyển dụng: giá, link "Voor werkgevers" và 8 trang. Rẻ, làm 1 lần; chưa chắc trợ lý AI nào đọc.
+- Cùng một câu mô tả ở mọi nơi (site, LinkedIn): "OnlyAIJobs: vacaturesite met alleen AI-banen. Eerste vacature gratis, daarna €20."
 - Xin vào các bài "best AI job boards", "where to post AI jobs" (file từ khóa, mục 5.3: 365 Data Science, 100hires, Recruiterslineup, startup.jobs), liên hệ người viết qua form hoặc LinkedIn. Các bài này chưa nhắc OnlyAIJobs.
 - AI Jobs Index được báo nhắc (mục 7.7).
 
@@ -561,7 +546,7 @@ Email quảng cáo ở Hà Lan theo điều 11.7 Luật Viễn thông (Telecommu
 4. 7 ngày trước khi tin hết hạn: "Tin của bạn hết hạn ngày [X]. Gia hạn bằng 1 credit (€20)". Lời mời gia hạn cũng chỉ gửi khi được phép theo bảng ở mục 7.4.1. Dev xác nhận site có cho gia hạn tin không.
 5. Mỗi tháng: bản tin (AI Jobs Index, 1 mẹo, điểm mới), chỉ cho người đã đồng ý.
 
-Cần biết tin hiện bao nhiêu ngày và credit có hết hạn không (hỏi chủ site); trang giá chưa ghi. Trong mã các tin mẫu, `validThrough` thường là 2 tháng sau ngày đăng.
+Cần biết tin hiện bao nhiêu ngày và credit có hết hạn không (hỏi chủ site); trang giá chưa ghi. Trong các tin mẫu, ngày hết hạn thường là 2 tháng sau ngày đăng.
 
 #### 7.4.4 Công cụ email
 
@@ -605,7 +590,7 @@ Thay cho "liên hệ trực tiếp" cũ. **Không gọi điện.** Liên hệ l�
 | Danh sách | Gồm ai | Lấy ở đâu | Số lượng | Nói gì |
 |---|---|---|---|---|
 | **A. Khách cũ** | Công ty đã có tài khoản hoặc đã đăng tin | Admin | Chưa biết (hỏi chủ site) | Hỏi kết quả tin trước, mời đăng tin mới. Email theo bảng mục 7.4.1 |
-| **B. Có tin trên site, chưa có tài khoản** | Công ty có tin do site tự thu thập | Phần "Companies" trong `llms-full.txt`, đối chiếu admin | Tối đa 264 | "Tin của bạn đã có trên site. Nhận trang công ty để tự sửa và đăng tin tiếp" |
+| **B. Có tin trên site, chưa có tài khoản** | Công ty có tin do site tự thu thập | Danh sách công ty trên site, đối chiếu với admin | Tối đa 264 | "Tin của bạn đã có trên site. Nhận trang công ty để tự sửa và đăng tin tiếp" |
 | **C. "NL AI Employers 100"** | 100 công ty quan trọng ở NL đang tuyển AI | Tự lập (bên dưới) | 100 | "Ở thành phố của bạn có [số] tin AI trên site, nhưng chưa có tin của bạn" |
 | **D. Agency** | Agency có tin trên site, và agency lớn chưa có | Danh sách công ty trên site | Khoảng 11 | Gói nhiều tin; từ quý 2 hóa đơn tháng |
 
@@ -691,19 +676,19 @@ Mỗi tháng 1 trang (và 1 bài LinkedIn) đếm tin AI đang mở trên OnlyAI
 
 ### 7.9 Trang cho nhà tuyển dụng (trang đích)
 
-Mọi kênh, kể cả quảng cáo, dẫn về `/en/for-employers`. Bản NL chưa có (`/nl/vacature-plaatsen` lỗi 410, việc 11 mục 6). Phần đầu trang phải trả lời 5 câu:
+Mọi kênh, kể cả quảng cáo, dẫn về `/en/for-employers`. Bản NL chưa có (việc 11, mục 6). Phần đầu trang phải trả lời 5 câu:
 
 | Câu hỏi | Trả lời trên trang | Trạng thái |
 |---|---|---|
 | Giá bao nhiêu? | Tin đầu €0; 1 credit €20; 2 credit €35; 5 credit €85 (chưa VAT) | Đã có |
-| Tin hiện ở đâu? | Danh sách việc, bản đồ tại địa chỉ công ty, job alert; trang tin có mã cho Google for Jobs (Google quyết định có hiện không) | Có trong FAQ, cần đưa lên đầu trang |
+| Tin hiện ở đâu? | Danh sách việc, bản đồ tại địa chỉ công ty, job alert; có thể hiện trên Google for Jobs (Google quyết định có hiện không) | Có trong FAQ, cần đưa lên đầu trang |
 | Bao lâu thì tin lên? | Số giờ thật | Cần đội duyệt tin cho biết |
 | Ai đứng sau site? | Tên pháp nhân, số KvK, người sáng lập | Cần làm (việc 4, mục 6) |
 | Có hợp đồng hay tự gia hạn không? | "Geen contract, geen abonnement" | Chỉ ghi khi chủ site xác nhận |
 
 - **Thêm vào trang:** 1 tin mẫu đẹp, 3 bước đăng tin, logo công ty (chỉ công ty tự đăng tin hoặc đã đồng ý), lời khen thật nếu có.
 - **Nút chính** giống nhau ở mọi nơi: "Plaats je eerste AI-vacature gratis" (EN: "Post your first AI job free").
-- **Cho quảng cáo:** tiêu đề trang cùng ý với tiêu đề quảng cáo ("Gratis AI-vacature plaatsen"); banner cookie không che nút chính trên điện thoại; form tạo tài khoản ngắn (email, mật khẩu, tên công ty); trang mở nhanh trên điện thoại (PageSpeed Insights, miễn phí). Chưa thử nhiều phiên bản trang khi lượt truy cập còn ít; chỉ thử khi mỗi phiên bản có ít nhất khoảng 100 lần tạo tài khoản (đề xuất).
+- **Cho quảng cáo:** tiêu đề trang cùng ý với tiêu đề quảng cáo ("Gratis AI-vacature plaatsen"); banner cookie không che nút chính trên điện thoại; form tạo tài khoản ngắn (email, mật khẩu, tên công ty); trang mở nhanh trên điện thoại. Chưa thử nhiều phiên bản trang khi lượt truy cập còn ít; chỉ thử khi mỗi phiên bản có ít nhất khoảng 100 lần tạo tài khoản (đề xuất).
 
 ---
 
@@ -736,7 +721,7 @@ Mọi kênh, kể cả quảng cáo, dẫn về `/en/for-employers`. Bản NL ch
 | Thời gian | Việc | Ai |
 |---|---|---|
 | 22-24/12 | Lấy số từ admin: số tài khoản, khách đã trả tiền, tin tự đăng và tin do site thu thập. Trả lời: tin ở Mỹ tăng là chủ ý hay lỗi. Chọn mức ngân sách quảng cáo (Standard, Lean hay chưa chạy) và người chạy quảng cáo. Đặt lịch với luật sư | Chủ site |
-| 28-31/12 | Dev bắt đầu 6 việc ưu tiên 1 và T1-T4 (mục 6). Chọn công cụ email. Tạo tài khoản Google Ads, LinkedIn Campaign Manager (chưa chạy). Tạo Google Sheet (mục 7.5.4). Xuất danh sách 264 công ty có tin ở NL | Dev, marketing |
+| 28-31/12 | Dev bắt đầu 5 việc ưu tiên 1 và T1-T4 (mục 6). Chọn công cụ email. Tạo tài khoản Google Ads, LinkedIn Campaign Manager (chưa chạy). Tạo Google Sheet (mục 7.5.4). Xuất danh sách 264 công ty có tin ở NL | Dev, marketing |
 | 4-8/1 | Lập "NL AI Employers 100", đếm độ phủ lần đầu. Viết trang 1, 4, 6, 7 (mục 7.1.1) và checklist luật minh bạch lương. Dev cài SPF, DKIM, DMARC. Dựng chiến dịch Google và LinkedIn (chưa bật): từ khóa, từ phủ định, mẫu quảng cáo. Viết chuỗi "Lead mới" (mục 7.4.3). Hỏi 20 câu trên trợ lý AI lần đầu (mục 7.2). Tạo hoặc cập nhật trang LinkedIn | Marketing |
 | 11-15/1 | Bắt đầu nhắn tin LinkedIn (11/1). Gặp luật sư. Kiểm tra đo lường: đăng thử 1 tin, mua thử 1 credit, thấy cả hai trong GA4 và Google Ads. Làm báo cáo Looker Studio (T5) | Marketing, dev |
 
@@ -748,7 +733,7 @@ Cuối tháng 1/2026, lượt tìm việc cao hơn đầu tháng 12 là 27%, cò
 
 | Tháng | Việc chính | Đích cộng dồn, kênh tự làm (đề xuất) | Thêm từ quảng cáo (đề xuất) |
 |---|---|---|---|
-| Tháng 1 | Xong 6 việc ưu tiên 1 và T1-T5 trước 15/1. Nhắn LinkedIn từ 11/1 (30 người/tuần). **18/1 bật quảng cáo:** Google EN, tên site, LinkedIn LI-1 (checklist). 3 bài LinkedIn/tuần. Trang 1, 4, 6, 7 lên site. Mở form tài liệu miễn phí và chuỗi "Lead mới" | 20 tin miễn phí, 5 khách trả tiền | 10 tin miễn phí |
+| Tháng 1 | Xong 5 việc ưu tiên 1 và T1-T5 trước 15/1. Nhắn LinkedIn từ 11/1 (30 người/tuần). **18/1 bật quảng cáo:** Google EN, tên site, LinkedIn LI-1 (checklist). 3 bài LinkedIn/tuần. Trang 1, 4, 6, 7 lên site. Mở form tài liệu miễn phí và chuỗi "Lead mới" | 20 tin miễn phí, 5 khách trả tiền | 10 tin miễn phí |
 | Tháng 2 | Xong 6 việc ưu tiên 2 trước 28/2 (có email ngày thứ 7, nút "Nhận trang công ty"). Google NL khi có trang NL (đích 31/1). LinkedIn LI-2. AI Jobs Index số 1 (cũng là tài liệu cho LI-1). Liên hệ Holland Expat Center South, Brainport | 35 tin miễn phí, 10 khách trả tiền | 45 tin miễn phí, 10 khách trả tiền |
 | Tháng 3 | AI Jobs Index số 2. Trang 2, 3, 5. Webinar số 1 (luật minh bạch lương). **15/3: quyết định sau 8 tuần quảng cáo** (mục 7.3.6). Cuối tháng: chuyển giờ sang kênh mang khách về | 50 tin miễn phí, 15 khách trả tiền, độ phủ 20/100 | 80 tin miễn phí, 20 khách trả tiền |
 

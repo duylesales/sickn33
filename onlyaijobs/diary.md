@@ -1,5 +1,23 @@
 # Diary
 
+## 2026-12-22
+
+- **Bỏ phần kỹ thuật SEO khỏi 2 bản rút gọn** (theo yêu cầu: bỏ phần kỹ thuật liên quan tới `baseSalary`, iframe và những thứ tương tự). Đã bỏ: mã trang cho Google for Jobs (`baseSalary` và các mã khác), blog trong iframe, sitemap, hreflang, Indexing API, canonical/noindex, Core Web Vitals, PageSpeed, Bing Webmaster Tools, `llms.txt`, `robots.txt`, mã lỗi và chuyển hướng 301/410.
+  - Bản nhà tuyển dụng: bỏ việc 6 và mục 7.1.3 cũ; 7.1.4-7.1.5 đổi thành 7.1.3-7.1.4.
+  - Bản người tìm việc: bỏ việc 5, 6, bảng S1-S12 (mục 7.1.1 cũ); 7.1.2-7.1.6 đổi thành 7.1.1-7.1.5.
+  - Số việc ở mục 6 giữ như bản đầy đủ (có ghi chú vì sao nhảy số).
+  - Giữ lại: đo lường T1-T5, SPF/DKIM/DMARC, mẫu tiêu đề và mô tả trang, Search Console để đo SEO.
+  - Bản nhà tuyển dụng còn 808 dòng (khoảng 83% bản đầy đủ), bản người tìm việc 657 dòng (khoảng 85%). Chỉ mất các mã lỗi (301, 410, 404), mọi con số khác giữ nguyên.
+  - 2 bản đầy đủ không đổi. Chưa commit.
+- **Dịch 2 bản rút gọn sang tiếng Anh** (theo yêu cầu: từ ngữ dễ hiểu, thực tế, tên file thêm `-en`):
+  - [`marketing_plan_employer_2026-12-21-shorten-en.md`](./marketing_plan_employer_2026-12-21-shorten-en.md) (807 dòng) và [`marketing_plan_jobseeker_2026-12-21-shorten-en.md`](./marketing_plan_jobseeker_2026-12-21-shorten-en.md) (656 dòng).
+  - Giữ đủ mục 0-10, mọi bảng, bảng "Words to know", nhãn "Proposal" (đề xuất) và "based on search results only" (chỉ theo kết quả tìm kiếm). Số việc ở mục 6 vẫn nhảy số như bản tiếng Việt (có ghi chú).
+  - Ngày viết kiểu "15 Jan 2027", số viết kiểu tiếng Anh (3,618; €8,850; 5.3%).
+  - Câu tiếng Hà Lan (tên trang, mẫu quảng cáo, câu trong email, từ khóa) giữ nguyên; các câu chính có thêm nghĩa tiếng Anh trong ngoặc ở lần đầu xuất hiện.
+  - Bỏ dòng khẩu hiệu "**VN:**" (đã có dòng EN), nên mỗi file ít hơn bản tiếng Việt 1 dòng. Đầu file ghi rõ đây là bản tiếng Anh của bản rút gọn, có link tới bản đầy đủ tiếng Việt; link giữa 2 kế hoạch trỏ tới bản `-en`.
+  - Kiểm tra: bảng đủ cột, không có dấu "—", mọi số mục trỏ đúng tiêu đề, số mục tham chiếu và con số khớp bản tiếng Việt, không còn chữ tiếng Việt.
+  - Chưa commit.
+
 ## 2026-12-21
 
 - Viết 2 kế hoạch marketing riêng, thay cho phần chung trong file 01/12 và 15/12 (bỏ phần quảng cáo trả tiền):

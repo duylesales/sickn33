@@ -1,9 +1,9 @@
 # Kế hoạch marketing cho người tìm việc - OnlyAIJobs 2027 (bản rút gọn)
 
-> **Bản rút gọn** của [`marketing_plan_jobseeker_2026-12-21.md`](./marketing_plan_jobseeker_2026-12-21.md): giữ đủ ý, con số, việc và hạn chót; bỏ phần giải thích dài. **Ngày lập:** 21/12/2026 · **Áp dụng:** 22/12/2026 → 31/12/2027 · **Site:** onlyaijobs.eu
+> **Bản rút gọn** của [`marketing_plan_jobseeker_2026-12-21.md`](./marketing_plan_jobseeker_2026-12-21.md): giữ đủ ý, con số, việc và hạn chót, trừ các việc kỹ thuật SEO giao cho dev (các việc này vẫn có trong bản đầy đủ); bỏ phần giải thích dài. **Ngày lập:** 21/12/2026 · **Áp dụng:** 22/12/2026 → 31/12/2027 · **Site:** onlyaijobs.eu
 > **Đối tượng:** người đang tìm hoặc sẵn sàng đổi việc AI, machine learning, data (**người tìm việc**). Kế hoạch cho nhà tuyển dụng: [`marketing_plan_employer_2026-12-21-shorten.md`](./marketing_plan_employer_2026-12-21-shorten.md); phần dùng chung (ngân sách tổng, đo lường, công cụ) nằm bên đó.
 > **Kênh:** quảng cáo Google, Meta (quyết định 21/12/2026, thay cho "không quảng cáo" ngày 16/12; đề xuất €600 mỗi tháng). Không gọi điện; email chỉ gửi người đã đăng ký và xác nhận. Thêm SEO, GEO, LinkedIn tự đăng, trường đại học, hội sinh viên.
-> **Dựa trên:** số đo trên site ngày 21/12/2026 (`llms-full.txt`, trang cho người tìm việc, trang loại việc và thành phố, 40 tin NL mở thử), bản nghiên cứu 15/12 ([`marketing_research_strategy_2026-12-15.md`](./marketing_research_strategy_2026-12-15.md)), file từ khóa tháng 12 ([`keyword_research_seo_geo_2026-12.md`](./keyword_research_seo_geo_2026-12.md)). Khác kế hoạch 01/12, 15/12 thì theo file này. Quảng cáo dùng lại tên nhóm J1-J4 và từ phủ định của [`google_ads_keywords_onlyaijobs.md`](./google_ads_keywords_onlyaijobs.md) và file từ khóa; giới hạn giá và lịch theo file này. Chưa có số từ Google Analytics, Search Console, admin: mọi mục tiêu là đề xuất.
+> **Dựa trên:** số đo trên site ngày 21/12/2026 (danh sách toàn bộ tin, trang cho người tìm việc, trang loại việc và thành phố, 40 tin NL mở thử), bản nghiên cứu 15/12 ([`marketing_research_strategy_2026-12-15.md`](./marketing_research_strategy_2026-12-15.md)), file từ khóa tháng 12 ([`keyword_research_seo_geo_2026-12.md`](./keyword_research_seo_geo_2026-12.md)). Khác kế hoạch 01/12, 15/12 thì theo file này. Quảng cáo dùng lại tên nhóm J1-J4 và từ phủ định của [`google_ads_keywords_onlyaijobs.md`](./google_ads_keywords_onlyaijobs.md) và file từ khóa; giới hạn giá và lịch theo file này. Chưa có số từ Google Analytics, Search Console, admin: mọi mục tiêu là đề xuất.
 
 ---
 
@@ -45,7 +45,7 @@ Trong cả hai trường hợp, đích còn có:
 1. **Trước 15/1/2027, sửa 4 chỗ làm người tìm việc bỏ đi, và cài đo lường** (mục 6). Tháng 1 là lúc nhiều người tìm việc nhất trong năm.
    - Hơn nửa số tin là ở Mỹ, và trang chủ tiếng Hà Lan hiện tin ở Washington, Paris, Trier ở phía trên.
    - Tin đã hết hạn vẫn nằm trong danh sách tin đang mở.
-   - Trang đăng ký job alert (`/en/job-alerts`) trả về lỗi 410 (trang không còn).
+   - Trang đăng ký job alert (`/en/job-alerts`) không còn: mở ra chỉ thấy báo lỗi.
    - 6 lời khen trên site trông như tên mẫu.
    - Đo lường (việc T1-T5, kế hoạch nhà tuyển dụng, mục 6): chưa đo được người đã xác nhận đăng ký alert thì chưa bật quảng cáo.
 2. **Job alert và email** (mục 7.4): đăng ký thật dễ (chỉ cần email, thành phố hoặc khoảng cách, loại việc), có xác nhận 2 bước, alert gửi sáng thứ 2, người mới nhận 3 email chào mừng. Đây là cách chính để người tìm việc quay lại site. Email chỉ gửi cho người đã đăng ký.
@@ -55,7 +55,7 @@ Trong cả hai trường hợp, đích còn có:
    - ngày 15/3 quyết định tăng, giữ hay giảm.
 4. **Thêm 3 nhãn trên mỗi tin:** "Có lương" (công ty ghi lương), "IND erkend referent" (công ty được IND công nhận, được bảo lãnh người nước ngoài), "English" (tin viết bằng tiếng Anh). Nhóm quảng cáo về visa chỉ chạy khi đã có nhãn IND.
 5. **SEO, GEO và các kênh không trả tiền:**
-   - 12 việc kỹ thuật cho Google for Jobs (S1-S12, mục 7.1.1), 12 loại trang trên Google, đưa kho bài viết ra khỏi iframe;
+   - làm 12 loại trang để người tìm việc thấy site trên Google, và đăng dần kho bài viết đã có (mục 7.1);
    - mỗi tháng hỏi 17 câu trên trợ lý AI, xem site có được nhắc tên không (mục 7.2);
    - LinkedIn mỗi thứ 2: "AI-vacatures deze week". Tháng 1 và tháng 9: gửi danh sách tin stage cho trường đại học và hội sinh viên.
 
@@ -88,12 +88,6 @@ Trong cả hai trường hợp, đích còn có:
 | SEO | Làm cho trang của mình hiện lên khi người ta tìm trên Google |
 | GEO | Làm cho trợ lý AI (ChatGPT, Gemini, Perplexity...) nhắc tên và đặt link tới site khi người dùng hỏi |
 | Google for Jobs | Khung việc làm Google hiện ngay trên trang kết quả tìm kiếm |
-| Mã JobPosting | Đoạn mã trong trang tin, giúp tin hiện trên Google for Jobs |
-| `baseSalary` | Một dòng mã trong trang tin, giúp Google hiện mức lương |
-| iframe | Một khung nhúng trong trang. Bài blog nằm trong khung này thì Google và trợ lý AI khó đọc |
-| Indexing API | Cách site báo ngay cho Google khi có tin mới, tin sửa, tin đã đóng |
-| Sitemap | Danh sách các trang của site, gửi cho Google và Bing |
-| hreflang | Dòng mã báo cho Google: trang này có bản bằng tiếng khác (NL, EN...) |
 | Mô tả trang (meta description) | 1-2 câu hiện dưới tên trang trên kết quả Google |
 | UTM | Phần gắn thêm vào cuối link để biết người vào site từ đâu |
 | Quảng cáo Search | Quảng cáo hiện trên trang kết quả của Google khi người ta gõ một từ khóa. Trả tiền khi có người bấm |
@@ -107,7 +101,6 @@ Trong cả hai trường hợp, đích còn có:
 | Mã đo (tag, pixel) | Đoạn mã của Google, Meta đặt trên site để biết ai bấm quảng cáo rồi đăng ký. Chỉ chạy khi người dùng đồng ý cookie |
 | SPF, DKIM, DMARC | 3 cài đặt trên tên miền, chứng minh email đúng là do OnlyAIJobs gửi. Thiếu thì email dễ vào thư rác |
 | Search Console | Công cụ miễn phí của Google: trang nào hiện trên Google, bao nhiêu người bấm, trang nào bị lỗi |
-| Bing Webmaster Tools | Công cụ giống Search Console, của Bing |
 | Looker Studio | Công cụ miễn phí của Google để gom số từ GA4, Google Ads... vào 1 trang |
 | NL | Hà Lan |
 
@@ -125,14 +118,14 @@ Trong cả hai trường hợp, đích còn có:
 | Junior, stage, trainee ở NL (lọc theo chức danh) | Khoảng 37 (5,3% tin NL), gần đúng | Rất ít cho sinh viên, người mới |
 | Trang loại việc (mọi nước) | Internship 18, Part-time 13, Remote 8 | Nhãn chưa đủ: 62 tin có chữ "remote" trong chức danh (0 ở NL), 0 tin ghi "remote" ở ô địa điểm, trong khi site hứa "100% remote AI careers" |
 | Tin NL có thông tin lương (mẫu 89 tin, 15/12) | 45%: 25% có ô "Salary", 20% ghi trong mô tả | Gần mức 48% của toàn NL (Indeed) |
-| 40 tin mẫu (21/12) | 0 có `baseSalary`; 3 tin hết hạn ("This job has expired..."); 2 tin trùng (CLEVR, Randstad Professional); 6 không có mã cho Google for Jobs | Google for Jobs không hiện lương; bấm vào gặp tin đã đóng |
+| 40 tin mẫu (21/12) | 3 tin hết hạn ("This job has expired..."); 2 tin trùng (CLEVR, Randstad Professional) | Người tìm việc bấm vào gặp tin đã đóng |
 
 ### 2.2 Site đang làm được gì (theo trang của site)
 
 - Lọc theo địa điểm, ngành, loại việc, khoảng cách đi làm, hoặc 100% remote; tin hiện tới mức địa chỉ trên bản đồ.
 - Apply dẫn thẳng sang trang tuyển dụng của công ty; theo FAQ trang chủ, phải đăng nhập trước.
 - Tạo hồ sơ, tải CV (PDF, DOC, DOCX, tối đa 3 MB); hồ sơ đầy đủ thì site gửi đơn và CV qua email cho công ty khi bấm Apply.
-- Job alert: FAQ cho nhà tuyển dụng nói tin hiện "in alerts to matching job seekers", nhưng `/en/job-alerts` lỗi 410. **Chưa rõ người tìm việc đăng ký alert ở đâu** (hỏi chủ site).
+- Job alert: FAQ cho nhà tuyển dụng nói tin hiện "in alerts to matching job seekers", nhưng trang `/en/job-alerts` không còn (mở ra báo lỗi). **Chưa rõ người tìm việc đăng ký alert ở đâu** (hỏi chủ site).
 - Có trang theo thành phố, loại việc (full-time, part-time, internship, freelance, remote) và nhóm việc (Machine Learning, Generative AI, Computer Vision...), hiện chỉ bằng tiếng Anh.
 
 ### 2.3 Những điểm làm người tìm việc mất lòng tin hoặc bỏ đi
@@ -144,12 +137,10 @@ Trong cả hai trường hợp, đích còn có:
 | 3 | Tin hết hạn và tin trùng trong danh sách | Mất thời gian, mất lòng tin |
 | 4 | 6 lời khen như "I found a job close enough to bike to work", tên như "Emma de Vries", có cả "UX Designer" (không phải nghề AI) | Nếu là tên mẫu, người đọc tinh ý sẽ nhận ra |
 | 5 | Trang chủ ghi "Create your profile once and let AI teams find you" | Nếu công ty không tìm được hồ sơ người tìm việc, câu này hứa sai |
-| 6 | Không có `baseSalary` | Tin trên Google for Jobs không có lương |
-| 7 | Nhãn remote, internship, part-time chưa đủ | Lọc theo nhãn thấy rất ít tin |
-| 8 | Thiếu tên lớn: ASML, Adyen, Philips, Optiver 0 tin; Booking.com 1 | Người làm AI quen tìm các tên này; không thấy thì về LinkedIn |
-| 9 | Blog vẫn nằm trong iframe | Bài viết không mang người đọc từ Google, trợ lý AI |
-| 10 | Trang job alert lỗi 410 | Không có chỗ đăng ký, người tìm việc không quay lại |
-| 11 | Voorburg là "thành phố AI thứ 3" vì tin agency ghi địa chỉ văn phòng | Bản đồ là lời hứa quan trọng nhất của site, nhưng lại hiện sai chỗ làm việc |
+| 6 | Nhãn remote, internship, part-time chưa đủ | Lọc theo nhãn thấy rất ít tin |
+| 7 | Thiếu tên lớn: ASML, Adyen, Philips, Optiver 0 tin; Booking.com 1 | Người làm AI quen tìm các tên này; không thấy thì về LinkedIn |
+| 8 | Trang đăng ký job alert không còn (báo lỗi) | Không có chỗ đăng ký, người tìm việc không quay lại |
+| 9 | Voorburg là "thành phố AI thứ 3" vì tin agency ghi địa chỉ văn phòng | Bản đồ là lời hứa quan trọng nhất của site, nhưng lại hiện sai chỗ làm việc |
 
 Cách sửa: mục 6.
 
@@ -200,7 +191,7 @@ Số của toàn thị trường Hà Lan, không phải của OnlyAIJobs.
 |---|---|---|
 | **LinkedIn** | Ai cũng có tài khoản, có tìm việc bằng AI (chưa có nguồn xác nhận có tiếng Hà Lan). Tin AI lẫn giữa mọi loại tin | "Chỉ có việc AI, trên bản đồ, có khoảng cách từ nhà" |
 | **Indeed và Career Scout** | Nhiều tin nhất. Career Scout (ra mắt 10/9/2025, có trợ giúp tiếng Hà Lan): tìm việc bằng lời nói, xem lương, đánh giá công ty, viết CV, luyện phỏng vấn. Mọi ngành nghề | "Ít tin hơn, nhưng toàn việc AI" |
-| **Google for Jobs** | Hiện ngay trên Google | Là kênh, không phải đối thủ: làm tin của site hiện trong đó, có lương (`baseSalary`) |
+| **Google for Jobs** | Hiện ngay trên Google | Là kênh, không phải đối thủ: làm cho tin của site hiện trong đó, có cả lương |
 | **ChatGPT, Gemini, Claude, Perplexity** | Hỏi bằng lời, trả lời ngay; có thể dẫn tin cũ hoặc sai | Làm site thành nguồn được nhắc (mục 7.2) |
 | **NLPPeople** | Trang việc AI từ 2013, hơn 11.000 tin ở 50 nước, 243 tin ở NL (15/12); có email việc mới. Không có địa chỉ chi tiết, bản đồ; chỉ tiếng Anh. Tin gần như không trùng (0/11 công ty mới nhất của họ ở NL có tin trên OnlyAIJobs, 15/12) | "Có tiếng Hà Lan, có bản đồ theo địa chỉ" |
 | **EuroTopTech** | Ước tính tổng thu nhập và số "giữ lại mỗi năm" cho tin công nghệ châu Âu. Lương là ước tính của họ; chỉ 10% tin phần mềm ở NL có khung lương | "Lương do công ty ghi" |
@@ -212,18 +203,16 @@ Số của toàn thị trường Hà Lan, không phải của OnlyAIJobs.
 
 ## 6. Việc phải sửa trên site
 
-Nhiều việc trùng với kế hoạch nhà tuyển dụng; số trong ngoặc là số việc bên đó, để dev không làm 2 lần. Đo lường T1-T5 nằm ở kế hoạch nhà tuyển dụng, mục 6 (xong trước khi bật quảng cáo, mục 7.3.1). SEO kỹ thuật S1-S12 nằm ở mục 7.1.1 file này.
+Nhiều việc trùng với kế hoạch nhà tuyển dụng; số trong ngoặc là số việc bên đó, để dev không làm 2 lần. Đo lường T1-T5 nằm ở kế hoạch nhà tuyển dụng, mục 6 (xong trước khi bật quảng cáo, mục 7.3.1). Số thứ tự việc giữ giống bản đầy đủ để dễ đối chiếu. Bản rút gọn bỏ 2 việc kỹ thuật cho dev (việc 5, 6), nên số nhảy từ 4 sang 7.
 
 ### Ưu tiên 1: xong trước 15/1/2027 (đỉnh tìm việc tháng 1)
 
 | # | Việc | Ai làm | Vì sao |
 |---|---|---|---|
 | 1 | Người vào từ châu Âu thấy tin châu Âu trước; trang chủ NL hiện tin NL trước; tin ngoài châu Âu ghi tên nước (việc 10) | Dev | Không phải lướt qua tin Mỹ |
-| 2 | Đăng ký job alert chỉ bằng email (không cần tài khoản đầy đủ): thành phố hoặc khoảng cách, loại việc, tần suất; xác nhận 2 bước. Sửa hoặc thay `/en/job-alerts` (lỗi 410) | Dev | Nhận việc mới không phải vào site mỗi ngày |
-| 3 | Bỏ tin hết hạn khỏi danh sách và `llms-full.txt`; gộp tin trùng (việc 2) | Dev | Không bấm vào tin đã đóng |
+| 2 | Đăng ký job alert chỉ bằng email (không cần tài khoản đầy đủ): thành phố hoặc khoảng cách, loại việc, tần suất; xác nhận 2 bước. Sửa hoặc thay trang `/en/job-alerts` (hiện báo lỗi) | Dev | Nhận việc mới không phải vào site mỗi ngày |
+| 3 | Bỏ tin hết hạn khỏi danh sách; gộp tin trùng (việc 2) | Dev | Không bấm vào tin đã đóng |
 | 4 | Gỡ 6 lời khen nếu không phải người thật (việc 1) | Chủ site, dev | Lòng tin |
-| 5 | Đưa blog ra khỏi iframe: mỗi bài là một trang HTML thường | Dev | Bài tìm thấy được trên Google, trợ lý AI |
-| 6 | `baseSalary` cho mọi tin có lương (việc 6) | Dev | Google for Jobs hiện lương |
 
 ### Ưu tiên 2: xong trước 28/2/2027
 
@@ -235,7 +224,7 @@ Nhiều việc trùng với kế hoạch nhà tuyển dụng; số trong ngoặc
 | 10 | Nhãn "English" cho tin tiếng Anh; tin cần tiếng Hà Lan thì hiện "Nederlands vereist" | Nhóm D |
 | 11 | Sửa nhãn loại việc: đọc cả chức danh và mô tả để gắn stage, afstudeeropdracht, werkstudent, traineeship, junior, remote, hybrid | Bộ lọc ra đúng và đủ tin |
 | 12 | Tin agency ghi nơi làm việc thật (việc 12) | Bản đồ đúng |
-| 13 | Bản tiếng Hà Lan cho trang thành phố, trang loại việc, có 2-3 câu trả lời ngắn ở đầu (mục 7.1.2). **Trang thành phố nên xong trước 31/1** | Người NL tìm bằng tiếng Hà Lan; quảng cáo Google NL dẫn về đây |
+| 13 | Bản tiếng Hà Lan cho trang thành phố, trang loại việc, có 2-3 câu trả lời ngắn ở đầu (mục 7.1.1). **Trang thành phố nên xong trước 31/1** | Người NL tìm bằng tiếng Hà Lan; quảng cáo Google NL dẫn về đây |
 
 ### Ưu tiên 3: quý 2-3/2027
 
@@ -261,7 +250,7 @@ Nhiều việc trùng với kế hoạch nhà tuyển dụng; số trong ngoặc
 | Kênh | Giờ/tuần | Mục | Mang lại gì |
 |---|---|---|---|
 | SEO: trang và bài viết | 2,5 | 7.1 | Người tìm việc từ Google, lâu dài, không trả tiền mỗi lượt bấm |
-| SEO kỹ thuật, làm cùng dev | 0,5 | 7.1.1 | Tin hiện đúng trên Google for Jobs |
+| Đo SEO trong Search Console | 0,5 | 7.1.5 | Biết trang nào đã lên Google, từ khóa nào mang người tìm việc tới |
 | GEO: 17 câu hỏi mỗi tháng (khoảng 2 giờ) | 0,5 | 7.2 | Được ChatGPT, Gemini... nhắc tên |
 | Quảng cáo trả phí | 1,5 | 7.3 | Người đăng ký alert ngay từ tháng 1, biết giá mỗi người |
 | Job alert và email | 1 | 7.4 | Người dùng quay lại mỗi tuần |
@@ -280,28 +269,9 @@ Cuối tháng 3/2027: kênh nào mang lại người đăng ký alert và lượ
 
 ### 7.1 SEO: Google và Google for Jobs
 
-#### 7.1.1 Việc kỹ thuật cho dev (S1-S12)
-
-S1 gộp với việc 6, S2 gộp với việc 3 ở mục 6. Còn lại là việc mới.
-
-| # | Việc | Vì sao | Hạn |
-|---|---|---|---|
-| S1 | Mọi tin có mã JobPosting đủ: chức danh, mô tả, `datePosted`, `validThrough`, `hiringOrganization` (có logo), nơi làm việc thật (`jobLocation`), `employmentType`, `baseSalary` khi công ty ghi lương. Trong 40 tin mẫu, 6 tin chưa có mã | Không có mã thì không vào Google for Jobs. Google xếp `baseSalary` vào nhóm nên có | 15/1 |
-| S2 | Tin hết hạn: gỡ mã JobPosting ngay khi tin đóng (Google cho 3 cách: gỡ mã, đặt `validThrough` về ngày đã qua, hoặc trả lỗi 404/410). Vẫn giữ trang, có dòng "Deze vacature is gesloten", tin tương tự và ô đăng ký alert. Bỏ tin đóng khỏi sitemap và `llms-full.txt` | Google không hiện tin đóng; người bấm link cũ vẫn thấy việc khác | 15/1 |
-| S3 | Google Indexing API báo tin mới, tin sửa, tin đóng. Google khuyên dùng thay sitemap cho trang tin; chỉ dùng cho trang có mã JobPosting; dev xem hạn mức mỗi ngày. Vẫn giữ sitemap toàn site | Tin lên Google nhanh hơn, tin đóng biến mất nhanh hơn | 28/2 |
-| S4 | Sitemap tách theo loại (tin, thành phố, loại việc, công ty, bài viết), `lastmod` đúng ngày sửa, bỏ tin đóng. Đang có `index-sitemap.xml`. Gửi trong Search Console và Bing Webmaster Tools | Google, Bing biết trang nào mới, trang nào đã sửa | 28/2 |
-| S5 | Mô tả trang (meta description) theo mẫu ở mục 7.1.3, có số và ngày. Hiện nay trang tin dùng đoạn chữ lấy nguyên từ tin gốc; trang thành phố dùng câu chung ("Explore the latest AI jobs in Eindhoven, Netherlands...") | Thấy ngay trên Google: bao nhiêu tin, ở đâu, có lương không | 28/2 |
-| S6 | hreflang: trang tin đang khai báo bản nl, en, de, fr và x-default. Kiểm tra bản de, fr có được dịch thật không; nếu chỉ là bản sao thì bỏ khỏi hreflang và đặt noindex (không cho Google đưa vào kết quả) | Tránh hàng nghìn trang gần giống nhau | 28/2 |
-| S7 | Link nội bộ: trang tin dẫn tới trang thành phố, trang loại việc, trang công ty; trang thành phố dẫn tới các thành phố gần. Có đường dẫn kiểu "Home > Vacatures > Utrecht" (breadcrumb), kèm mã `BreadcrumbList` | Google hiểu cấu trúc site; người dùng xem thêm tin | 28/2 |
-| S8 | Trang lọc: mỗi tổ hợp bộ lọc (thành phố + loại việc + khoảng cách...) không nên thành một trang riêng trên Google. Dùng canonical hoặc noindex cho trang lọc, chỉ để Google đọc trang thành phố và trang loại việc chính. Dev kiểm tra bộ lọc đang tạo địa chỉ trang thế nào | Google không mất thời gian đọc hàng nghìn trang lọc | Quý 2 |
-| S9 | Việc remote thật: `jobLocationType: TELECOMMUTE` và `applicantLocationRequirements`. Làm sau khi sửa nhãn remote (việc 11) | Google for Jobs hiện đúng việc remote | Quý 2 |
-| S10 | `directApply` chỉ đặt `true` khi nộp đơn được ngay trên OnlyAIJobs (hiện bấm Apply là sang trang công ty) | Khai đúng sự thật | Quý 2 |
-| S11 | Xem Core Web Vitals trong Search Console; sửa trang tin và trang thành phố trước | Trang chậm thì người dùng bỏ đi, nhất là trên điện thoại | Quý 2 |
-| S12 | Bing Webmaster Tools: thêm site, gửi sitemap. Bing có IndexNow để báo trang mới hoặc đã xóa: dev đọc tài liệu của Bing trước khi làm (chưa kiểm tra) | Copilot và một số công cụ dùng kết quả Bing (chưa kiểm tra từng công cụ). Việc nhỏ, làm 1 lần | 31/1 |
-
 **Quy tắc cho mọi trang tin:** có phần riêng của site (bản đồ, khoảng cách, nhãn, thông tin công ty, tin tương tự), để trang không chỉ là bản sao tin gốc trên trang tuyển dụng của công ty.
 
-#### 7.1.2 12 loại trang
+#### 7.1.1 12 loại trang
 
 Trang thường của site, không nằm trong blog. Từ khóa lấy từ file từ khóa tháng 12.
 
@@ -326,7 +296,7 @@ Trang thường của site, không nằm trong blog. Từ khóa lấy từ file 
 - Trang lương chỉ dùng lương do công ty ghi trên site, ghi rõ: "gebaseerd op [aantal] vacatures met salaris op OnlyAIJobs, [datum]".
 - Chưa đủ tin thì chưa làm trang, vì trang ít tin làm người tìm việc thất vọng. Áp dụng cả cho trang đích của quảng cáo (mục 7.3).
 
-#### 7.1.3 Mẫu tiêu đề và mô tả trang
+#### 7.1.2 Mẫu tiêu đề và mô tả trang
 
 | Loại trang | Tiêu đề trang (title) | Mô tả trang (meta description) | H1 |
 |---|---|---|---|
@@ -336,31 +306,28 @@ Trang thường của site, không nằm trong blog. Từ khóa lấy từ file 
 | Stage (NL) | AI-stages en afstudeeropdrachten in Nederland \| OnlyAIJobs | [aantal] AI-stages, afstudeeropdrachten en werkstudentbanen in Nederland, op de kaart. Bijgewerkt [datum]. | AI-stages en afstudeeropdrachten |
 | Visa (EN) | AI jobs with visa sponsorship in the Netherlands \| OnlyAIJobs | [number] AI jobs at employers on the IND list of recognised sponsors. In English, on a map. Updated [date]. | AI jobs at IND-recognised sponsors |
 
+- Hiện nay mô tả trang tin là đoạn chữ lấy nguyên từ tin gốc, còn trang thành phố dùng một câu chung ("Explore the latest AI jobs in Eindhoven, Netherlands..."). Đổi sang mẫu trên, có số và ngày, trước 28/2.
 - Tiêu đề khoảng 50-60 ký tự, mô tả khoảng 140-155 ký tự. Google có thể tự cắt hoặc viết lại.
 - Trang visa: tiêu đề dùng từ người ta tìm ("visa sponsorship"), nhưng H1 và nội dung nói đúng: công ty nằm trong danh sách erkend referent của IND, không có nghĩa là tin chắc chắn bảo lãnh visa (việc 9).
 
-#### 7.1.4 Kho bài viết
+#### 7.1.3 Kho bài viết
 
-- Repo đã có rất nhiều bài (thư mục `2026/` và `extra-2026/`), nhưng chỉ mang lại người đọc khi blog ra khỏi iframe (việc 5).
-- Sau khi sửa iframe: 2 tuần đầu đăng 1 bài mỗi ngày. Nếu Search Console cho thấy ít nhất 60% bài đã được Google đưa vào kết quả (indexed) thì đăng tiếp; ít hơn thì tìm lý do trước.
+- Repo đã có rất nhiều bài viết (thư mục `2026/` và `extra-2026/`).
+- Bắt đầu đăng từ tháng 2 (mục 9.2): 2 tuần đầu đăng 1 bài mỗi ngày. Nếu Search Console cho thấy ít nhất 60% bài đã được Google đưa vào kết quả (indexed) thì đăng tiếp; ít hơn thì tìm lý do trước.
 - Mỗi bài có link tới trang thành phố hoặc loại việc liên quan, và ô alert. Bài đã ở trang 1 Google: đưa ô alert lên đầu bài.
 - Bài mới: mỗi bài trả lời 1 câu hỏi thử (mục 7.2) hoặc 1 từ khóa trong file từ khóa.
 
-#### 7.1.5 Link từ site khác
+#### 7.1.4 Link từ site khác
 
 - Trang tìm việc của trường (mục 7.6), expat center (mục 7.7), AI Jobs Index trên báo (mục 7.8).
 - Các bài "best AI job boards" (file từ khóa, mục 5.3): xin được thêm vào, liên hệ người viết qua form hoặc LinkedIn.
 - Không mua link. Không trao đổi link hàng loạt.
 
-#### 7.1.6 Đo SEO
+#### 7.1.5 Đo SEO
 
 Mỗi tháng 1 lần, trong Search Console:
 - **Hiệu suất:** từ khóa và trang có nhiều lượt hiện, lượt bấm.
 - **Trang:** bao nhiêu trang tin, trang thành phố, bài viết đã được Google đưa vào kết quả tìm kiếm.
-- **Tin việc làm (Job postings):** nếu Search Console có báo cáo này, xem bao nhiêu tin hợp lệ, bao nhiêu tin có lỗi. Đích: 0 lỗi nặng.
-- **Core Web Vitals:** trang chậm trên điện thoại.
-
-Trong Bing Webmaster Tools: trang đã vào chỉ mục của Bing, lỗi.
 
 **Dùng số của quảng cáo:** báo cáo cụm từ tìm kiếm của Google Ads cho biết người tìm việc gõ chữ gì. Cụm nào có nhiều người đăng ký alert thì làm trang SEO cho cụm đó.
 
@@ -375,10 +342,8 @@ Người đang tìm việc dùng ChatGPT, Gemini hoặc Claude để tìm tin t�
 
 **Việc làm để được nhắc tên** (không có gì chắc chắn, nên phải đo):
 
-- Trang có câu trả lời ngắn, có số và ngày (mục 7.1.2, 7.1.3), vì trợ lý AI hay lấy đoạn ngắn có số. Con số giống nhau ở site, LinkedIn, `llms.txt`: nhiều nguồn nói giống nhau thì dễ được tin.
-- `llms.txt`, `llms-full.txt` (đã có, tự tạo lại mỗi ngày): thêm mô tả tiếng Hà Lan, bỏ tin hết hạn (việc 3). Rẻ, nhưng `llms.txt` là đề xuất mới, chưa chắc trợ lý nào đọc.
-- Không chặn bot trợ lý AI (bot không đọc được thì trợ lý không dẫn được trang): `robots.txt` hiện chỉ chặn /portal, /employee/, /api/, /livewire, /auth/ và trang apply (kiểm tra 21/12), giữ như vậy. Đăng ký Bing Webmaster Tools (S12), vì một số trợ lý dùng kết quả Bing (chưa kiểm tra từng trợ lý).
-- Mã `Organization` có `sameAs` (link LinkedIn) và một câu mô tả dùng ở mọi nơi, để trợ lý hiểu site là gì: "OnlyAIJobs: vacaturesite met alleen AI-banen, elke vacature op de kaart" (file từ khóa, mục 5.3).
+- Trang có câu trả lời ngắn, có số và ngày (mục 7.1.1, 7.1.2), vì trợ lý AI hay lấy đoạn ngắn có số. Con số giống nhau ở site và LinkedIn: nhiều nguồn nói giống nhau thì dễ được tin.
+- Một câu mô tả dùng ở mọi nơi (site, LinkedIn), để trợ lý hiểu site là gì: "OnlyAIJobs: vacaturesite met alleen AI-banen, elke vacature op de kaart" (file từ khóa, mục 5.3).
 - Được nhắc trên các nguồn trợ lý AI hay dẫn: báo (AI Jobs Index), trường, các bài "best AI job boards".
 
 **Không làm chatbot riêng** (như file 15/12 đã khuyên: rủi ro AI Act, tốn công).
@@ -417,7 +382,7 @@ Người đang tìm việc dùng ChatGPT, Gemini hoặc Claude để tìm tin t�
 | Chiến dịch | Nhóm quảng cáo | Từ khóa ví dụ | Trang đích | €/tháng |
 |---|---|---|---|---|
 | OAJ-Seeker-Search-EN | J4 AI jobs Netherlands | "ai jobs netherlands", "machine learning jobs amsterdam", "data engineer jobs netherlands" | Trang thành phố EN, `/en/jobs` | 100 |
-| | J6 Visa (từ tháng 3) | "data engineer jobs in netherlands with visa sponsorship", "ai jobs netherlands visa sponsorship" | Trang 6 (mục 7.1.2) | |
+| | J6 Visa (từ tháng 3) | "data engineer jobs in netherlands with visa sponsorship", "ai jobs netherlands visa sponsorship" | Trang 6 (mục 7.1.1) | |
 | OAJ-Seeker-Search-NL | J1 Vai trò | "machine learning engineer vacature", "data engineer vacatures", "ai engineer vacature" | Trang loại việc NL | 150 |
 | | J2 Vai trò + thành phố | "ai vacatures amsterdam", "data engineer vacature utrecht" | Trang thành phố NL (từ 10 tin) | |
 | | J3 Stage và junior | "ai stage amsterdam", "afstudeeropdracht ai", "junior data engineer vacature" | Trang stage, trang junior | |
@@ -506,7 +471,7 @@ Người tìm việc là người tiêu dùng, nên **luôn cần đồng ý tr�
 **Mời đăng ký ở 7 chỗ:**
 1. Sau khi bấm Apply: "Nhận việc tương tự qua email?"
 2. Cuối mỗi trang thành phố và trang loại việc.
-3. Trang tin đã hết hạn: "Tin này đã đóng. Nhận tin tương tự qua email", thay vì một trang cụt (S2).
+3. Trang tin đã hết hạn: "Tin này đã đóng. Nhận tin tương tự qua email", thay vì một trang cụt.
 4. Cuối mỗi bài viết, và đầu những bài đã đứng ở trang 1 Google.
 5. Trang chủ: 1 ô đăng ký, không dùng cửa sổ bật lên.
 6. Form Meta (mục 7.3.4).
@@ -610,8 +575,8 @@ Cùng báo cáo hằng tháng với kế hoạch nhà tuyển dụng (mục 7.7 
 | Thời gian | Việc | Ai |
 |---|---|---|
 | 22-24/12 | Trả lời: người tìm việc đăng ký alert ở đâu, bao nhiêu người đang nhận alert, chọn mức ngân sách quảng cáo, đã có trang Facebook và tài khoản Meta Business chưa. Lấy số Google Analytics tháng 12: lượt bấm Apply, lượt vào từ Google, tỷ lệ người quay lại | Chủ site |
-| 28-31/12 | Dev bắt đầu 6 việc ưu tiên 1 (mục 6), đo lường T1-T4 (kế hoạch nhà tuyển dụng, mục 6), S1, S2 (mục 7.1.1). Tạo tài khoản Meta Business và trang Facebook nếu chưa có (chưa chạy quảng cáo) | Dev, marketing |
-| 4-8/1 | Hỏi 17 câu trên trợ lý AI lấy số gốc. Câu trả lời ngắn cho 5 trang thành phố NL. Viết email xác nhận, alert, 3 email chào mừng (mục 7.4.2). Dev cài SPF, DKIM, DMARC (chung với phía nhà tuyển dụng). Thêm site vào Bing Webmaster Tools (S12). Lập danh sách trường, hội sinh viên | Marketing, dev |
+| 28-31/12 | Dev bắt đầu 4 việc ưu tiên 1 (mục 6) và đo lường T1-T4 (kế hoạch nhà tuyển dụng, mục 6). Tạo tài khoản Meta Business và trang Facebook nếu chưa có (chưa chạy quảng cáo) | Dev, marketing |
+| 4-8/1 | Hỏi 17 câu trên trợ lý AI lấy số gốc. Câu trả lời ngắn cho 5 trang thành phố NL. Viết email xác nhận, alert, 3 email chào mừng (mục 7.4.2). Dev cài SPF, DKIM, DMARC (chung với phía nhà tuyển dụng). Lập danh sách trường, hội sinh viên | Marketing, dev |
 | 11-15/1 | Dựng chiến dịch Google J4 và Meta, chưa bật: từ khóa, từ phủ định, mẫu quảng cáo, form Meta. Nối form Meta với công cụ email. Thử cả đường đi: bấm quảng cáo → đăng ký → xác nhận → thấy `alert_confirmed` trong GA4 và Google Ads | Marketing, dev |
 
 ### 9.2 Quý 1 (tháng 1-3): đỉnh tìm việc tháng 1
@@ -620,13 +585,13 @@ Cùng báo cáo hằng tháng với kế hoạch nhà tuyển dụng (mục 7.7 
 
 | Tháng | Việc chính | Kênh tự làm | Thêm từ quảng cáo |
 |---|---|---|---|
-| Tháng 1 | Trước 15/1: xong 6 việc ưu tiên 1, đo lường T1-T5, S1, S2. Mở đăng ký alert. Trang thành phố NL, trang stage, trang junior. Gửi trường danh sách stage (tuần 2). LinkedIn thứ 2, 4, 6. **18/1: bật quảng cáo** Google EN và Meta nếu đủ điều kiện (mục 7.3.1). S12 trước 31/1 | 100 | 60 |
-| Tháng 2 | Trước 28/2: xong ưu tiên 2 (các nhãn, thử bỏ đăng nhập trước Apply) và S3-S7. Google NL khi có trang thành phố NL. Thử 2 cách chạy Meta (form, trang đích). Trang Brabant, trang "AI jobs in English". AI Jobs Index số 1 có phần cho người tìm việc. Blog hết iframe thì đăng kho bài (1 bài mỗi ngày trong 2 tuần) | 150 | 145 |
+| Tháng 1 | Trước 15/1: xong 4 việc ưu tiên 1 và đo lường T1-T5. Mở đăng ký alert. Trang thành phố NL, trang stage, trang junior. Gửi trường danh sách stage (tuần 2). LinkedIn thứ 2, 4, 6. **18/1: bật quảng cáo** Google EN và Meta nếu đủ điều kiện (mục 7.3.1) | 100 | 60 |
+| Tháng 2 | Trước 28/2: xong ưu tiên 2 (các nhãn, thử bỏ đăng nhập trước Apply). Google NL khi có trang thành phố NL. Thử 2 cách chạy Meta (form, trang đích). Trang Brabant, trang "AI jobs in English". AI Jobs Index số 1 có phần cho người tìm việc. Bắt đầu đăng kho bài viết (1 bài mỗi ngày trong 2 tuần, mục 7.1.3) | 150 | 145 |
 | Tháng 3 | Trang visa và nhóm J6. Trang lương nếu đủ 10 tin có lương. Kiểm tra bài đã vào Google (đích 60%). **15/3: quyết định sau 8 tuần quảng cáo** (mục 7.3.6). Xem lại quý 1 | 200 | 250 |
 
 ### 9.3 Quý 2 (tháng 4-6)
 
-- **Tháng 4:** trang remote, hybrid (sau khi sửa nhãn); trang part-time nếu có từ 10 tin; S8-S11.
+- **Tháng 4:** trang remote, hybrid (sau khi sửa nhãn); trang part-time nếu có từ 10 tin.
 - **Tháng 5:** ô "Gặp chúng tôi" trên trang công ty; chuẩn bị bài cho mùa tốt nghiệp. Quảng cáo tháng 5-6: dùng lại chữ và hình của bài LinkedIn nhiều tương tác cho Meta.
 - **Tháng 6:** cập nhật trang zoekjaar, trang junior; trang "Bedrijven die AI-talent zoeken" cho các thành phố lớn.
 - **Đích cuối quý 2:** 500 người đăng ký từ kênh tự làm, thêm khoảng 650 từ quảng cáo (tổng khoảng 1.150).
@@ -648,7 +613,7 @@ Cùng báo cáo hằng tháng với kế hoạch nhà tuyển dụng (mục 7.7 
 | Ngày | Việc | Giờ |
 |---|---|---|
 | Thứ 2 | Kiểm tra alert đã gửi đúng (15 phút). Quảng cáo: xem giá mỗi người đăng ký, xem cụm từ tìm kiếm, thêm từ phủ định (45 phút). Họp chung: thêm số của phía người tìm việc, so với đích ở mục 10 (30 phút họp và bài LinkedIn thứ 2 đã tính trong kế hoạch nhà tuyển dụng) | 1 |
-| Thứ 3 | Viết trang hoặc bài (1,5 giờ). Làm SEO kỹ thuật với dev, xem Search Console (30 phút) | 2 |
+| Thứ 3 | Viết trang hoặc bài (1,5 giờ). Xem Search Console (30 phút) | 2 |
 | Thứ 4 | Đăng bài "Bedrijven bij jou in de buurt" (xen kẽ), trả lời câu hỏi trên LinkedIn (30 phút). Quảng cáo Meta: thay thẻ tin của tuần, trả lời bình luận (30 phút) | 1 |
 | Thứ 5 | Liên hệ trường, hội sinh viên, expat center (1 giờ). Email: xem số của chuỗi chào mừng, tỷ lệ hủy, sửa email yếu (30 phút) | 1,5 |
 | Thứ 6 | Bài hướng nghiệp và lương (30 phút). Viết trang hoặc bài (1 giờ). Quảng cáo: đổi mẫu yếu, kiểm tra ngân sách (15 phút). Email: kiểm tra bản tin và alert (15 phút) | 2 |
