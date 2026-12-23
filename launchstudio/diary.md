@@ -3,6 +3,18 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 23
+
+- **Hoàn thành Đợt 1 (`01` - `09`) Cụm `extra-16-addation` & bổ sung Bài `51` Cụm `extra-15-addation` (5 ảnh đại diện siêu thực chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
+  - **Cụm `extra-16-addation` (Hoàn tất 9/100 bài - trọn Đợt 1 `01` - `09`)**:
+    - **02 (`02-how-many-users-can-a-supabase-app-handle_pic.png`)**: *Rotterdam Glass Conservatory Atrium* - Góc rộng kiến trúc nhà kính ngập cây xanh, bảng đứng `SUPABASE CAPACITY` (`10,000 Registered Users -> ~300 Concurrent Peak`, `Indexed Queries + Pagination = 10x Scale`).
+    - **03 (`03-can-i-raise-money-with-an-ai-built-app_pic.png`)**: *Amsterdam Heritage VC Lounge* - Ghế nhung đất nung bên cửa sổ vòm, trao đổi bản in A3 `SEED INVESTOR SCORECARD` (`Paying Customers: 42`, `Monthly Retention: 88%`, `AI Build Cost: Low -> Real Traction`).
+    - **08 (`08-can-i-move-my-app-from-bolt-to-lovable_pic.png`)**: *Minimalist White Linen Studio Corridor POV* - Góc bước qua cửa vào studio ánh sáng dịu bên bảng kính `BOLT -> GITHUB -> LOVABLE` (`Code Export: Portable`, `Own Supabase DB: Stays Intact`, `Secrets & Env: Re-Verify`).
+    - **09 (`09-how-do-i-clean-up-duplicate-code-in-a-lovable-project_pic.png`)**: *Dutch Timber Rooftop Terrace* - Sân thượng nắng sáng nhìn ra mái nhà châu Âu bên bảng kẹp gỗ `CODE CLEANUP PLAN` (`1. Sync to GitHub`, `2. Merge Duplicate Hooks`, `3. Shared Components`, `Zero Recurring Bugs`).
+  - **Cụm `extra-15-addation` (Đạt 99/100 bài - chỉ còn duy nhất bài `60`)**:
+    - **51 (`51-plan-limits-and-entitlements-in-saas_pic.png`)**: *European Architectural Library Mezzanine* - Hai founder ngồi ghế sofa xanh xô thơm bên bản vẽ `SAAS PLAN ENTITLEMENTS` (`plans -> plan_entitlements -> subscriptions`, `Starter: projects_max = 5`, `Pro: pdf_export = true`, `Enforced Server-Side + RLS`).
+  - *(Ghi chú: Bài `60` của `extra-15-addation` tạm gặp `HTTP 503 UNAVAILABLE` của máy chủ model ảnh, sẽ chạy ghép cùng đợt kế tiếp.)*
+
 #### Ngày 22
 
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 5 ảnh đại diện siêu thực chuẩn `1024x576` PNG - Đợt 1 Cụm `extra-16-addation` (Bài `01`, `04`, `05`, `06`, `07`)**:
