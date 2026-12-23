@@ -5,6 +5,14 @@
 ### Tháng 12
 #### Ngày 23
 
+- **Chốt hoàn thành 100/100 Cụm `extra-15-addation` (Bài `60`) & bổ sung Bài `12`, `13` Cụm `extra-16-addation` (3 ảnh đại diện siêu thực chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
+  - **Cụm `extra-15-addation` (ĐẠT 100/100 BÀI - HOÀN TẤT TOÀN BỘ)**:
+    - **60 (`60-open-source-licence-compliance-for-ai-generated-code_pic.png`)**: *Travertine Counter Tactile Close-Up* - Cận cảnh đôi tay cầm bút đồng rà soát báo cáo `OPEN-SOURCE LICENCE AUDIT` (`MIT / Apache 2.0 | Permissive | Low Risk`, `MPL 2.0 | Weak Copyleft | Moderate`, `AGPL v3 | Network Copyleft | Flagged`) cạnh tách espresso gốm dưới nắng sớm.
+  - **Cụm `extra-16-addation` (Đạt 11/100 bài)**:
+    - **12 (`12-how-do-i-handle-refunds-and-chargebacks-in-my-saas_pic.png`)**: *Scandinavian Curved Pale-Oak Pod OTS* - Chụp qua vai trong phòng họp vách gỗ sồi cong bên bảng kính `SAAS REFUND FLOW` (`Stripe / Mollie Refund -> Revoke Entitlements`, `Update Credit Note -> Zero Chargebacks`).
+    - **13 (`13-how-do-i-add-a-status-page-to-my-saas_pic.png`)**: *Arched-Window Studio Corridor POV* - Góc hành lang cửa sổ vòm khung thép nhìn ra sân vườn xanh, màn tường `STATUS PAGE ARCHITECTURE` (`status.yourapp.eu (Separate Host)`, `API / Auth / Payments: Operational`).
+  - *(Ghi chú: 7 bài còn lại đã duyệt của Đợt 2 `extra-16` gồm `10`, `11`, `14`, `15`, `16`, `17`, `18` tạm dừng do máy chủ model ảnh `gemini-nano-banana-3` trả về lỗi nghẽn capacity tạm thời `HTTP 503 UNAVAILABLE` - không phải hết quota, sẵn sàng chạy tiếp ngay khi máy chủ hết nghẽn.)*
+
 - **Hoàn thành Đợt 1 (`01` - `09`) Cụm `extra-16-addation` & bổ sung Bài `51` Cụm `extra-15-addation` (5 ảnh đại diện siêu thực chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
   - **Cụm `extra-16-addation` (Hoàn tất 9/100 bài - trọn Đợt 1 `01` - `09`)**:
     - **02 (`02-how-many-users-can-a-supabase-app-handle_pic.png`)**: *Rotterdam Glass Conservatory Atrium* - Góc rộng kiến trúc nhà kính ngập cây xanh, bảng đứng `SUPABASE CAPACITY` (`10,000 Registered Users -> ~300 Concurrent Peak`, `Indexed Queries + Pagination = 10x Scale`).
