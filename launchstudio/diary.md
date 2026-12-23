@@ -5,6 +5,11 @@
 ### Tháng 12
 #### Ngày 23
 
+- **Bổ sung Bài `10` Cụm `extra-16-addation` (`1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
+  - **File ảnh**: [`launchstudio/2026-extra/extra-16-addation/10-how-do-i-survive-a-traffic-spike-at-launch_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/10-how-do-i-survive-a-traffic-spike-at-launch_pic.png)
+  - **Bối cảnh**: *Black-Steel & Light-Brick Dutch Tech Hub Mezzanine* - Góc rộng kiến trúc từ tầng lửng nhìn chéo xuống 2 kỹ sư trước bảng `LAUNCH SPIKE READINESS` (`Static Landing Cache`, `Auth Email Limits`, `Indexed Onboarding`, `Async AI Queue`), đúng 100% chính tả, không phần cứng/laptop.
+  - **Trạng thái cụm `extra-16-addation`**: Đạt **12/100 bài** (`01` - `10`, `12`, `13`). Còn **6 bài đã duyệt của Đợt 2 (`11`, `14`, `15`, `16`, `17`, `18`)** tạm dừng do máy chủ model ảnh `gemini-nano-banana-3` trả về `HTTP 503 UNAVAILABLE` (nghẽn capacity máy chủ, không phải hết quota).
+
 - **Chốt hoàn thành 100/100 Cụm `extra-15-addation` (Bài `60`) & bổ sung Bài `12`, `13` Cụm `extra-16-addation` (3 ảnh đại diện siêu thực chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
   - **Cụm `extra-15-addation` (ĐẠT 100/100 BÀI - HOÀN TẤT TOÀN BỘ)**:
     - **60 (`60-open-source-licence-compliance-for-ai-generated-code_pic.png`)**: *Travertine Counter Tactile Close-Up* - Cận cảnh đôi tay cầm bút đồng rà soát báo cáo `OPEN-SOURCE LICENCE AUDIT` (`MIT / Apache 2.0 | Permissive | Low Risk`, `MPL 2.0 | Weak Copyleft | Moderate`, `AGPL v3 | Network Copyleft | Flagged`) cạnh tách espresso gốm dưới nắng sớm.
