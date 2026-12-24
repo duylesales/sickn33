@@ -3,6 +3,13 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 24
+
+- **Bổ sung Bài `11` Cụm `extra-16-addation` (`1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
+  - **File ảnh**: [`launchstudio/2026-extra/extra-16-addation/11-do-i-need-a-kvk-registration-before-launching-my-app_pic.png`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/11-do-i-need-a-kvk-registration-before-launching-my-app_pic.png)
+  - **Bối cảnh**: *Dutch Glass-and-Limestone Civic Walkway* - Hai founder Hà Lan đi bộ ngoài trời nắng sáng rà soát bảng kẹp `DUTCH KVK LAUNCH CHECK` (`Eenmanszaak vs BV`, `Register Before First Invoice`, `BTW & Privacy Policy`), đúng 100% chính tả, không phần cứng/laptop.
+  - **Trạng thái cụm `extra-16-addation`**: Đạt **13/100 bài** (liền mạch `01` - `13` không sót bài nào). Còn **5 bài đã duyệt của Đợt 2 (`14`, `15`, `16`, `17`, `18`)** tạm dừng ngay khi sang bài `14` do máy chủ model ảnh `gemini-nano-banana-3` trả về `HTTP 503 UNAVAILABLE` (nghẽn capacity máy chủ, không phải hết quota).
+
 #### Ngày 23
 
 - **Bổ sung Bài `10` Cụm `extra-16-addation` (`1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
