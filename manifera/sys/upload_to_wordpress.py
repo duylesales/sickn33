@@ -897,8 +897,20 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
     if featured_media_id:
         payload["featured_media"] = featured_media_id
 
+    def _parse_id_list(val):
+        if isinstance(val, (list, tuple, set)):
+            out = []
+            for item in val:
+                s = str(item).strip()
+                if s.isdigit():
+                    out.append(int(s))
+            return out
+        return [int(c.strip()) for c in str(val).split(",") if c.strip().isdigit()]
+
     if categories:
-        payload["categories"] = [int(c.strip()) for c in str(categories).split(",") if c.strip().isdigit()]
+        cat_ids = _parse_id_list(categories)
+        if cat_ids:
+            payload["categories"] = cat_ids
     elif site == "manifera":
         # Smart category auto-detection for Manifera to avoid falling into Uncategorized (ID: 1)
         text_check = f"{slug} {title} {raw_keywords}".lower()
@@ -914,7 +926,9 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
 
     # Assign tags (explicit IDs or auto-extracted from keywords)
     if tags:
-        payload["tags"] = [int(t.strip()) for t in str(tags).split(",") if t.strip().isdigit()]
+        tag_ids = _parse_id_list(tags)
+        if tag_ids:
+            payload["tags"] = tag_ids
     elif raw_keywords:
         kw_tags = [k.strip() for k in raw_keywords.split(",") if k.strip()]
         if kw_tags:
@@ -960,7 +974,7 @@ def upload_post(article_path, image_path=None, media_id=None, post_id=None, site
             }, site_key=site)
             print(f"[+] Assigned Polylang language '{target_lang}' (append=False) to post ID {final_id}")
             if categories:
-                cat_ids = [int(c.strip()) for c in str(categories).split(",") if c.strip().isdigit()]
+                cat_ids = _parse_id_list(categories)
                 if cat_ids:
                     call_mcp(endpoint, token, "wp_update_post", {"post_id": final_id, "categories": cat_ids}, site_key=site)
                     print(f"[+] Re-assigned explicit categories {cat_ids} after language assignment to post ID {final_id}")
