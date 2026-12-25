@@ -66,8 +66,7 @@ Score each finalist vendor 0-2 on the six signals covered above - eval harness d
 
 A useful threshold: a vendor scoring below 6 of 16 weighted points is very likely describing an ad hoc testing practice regardless of how confident the pitch sounds, and should not be trusted with a customer-facing or high-stakes AI feature without a significant scope-of-work addition to build evaluation infrastructure first. A vendor scoring 12+ has a genuine, demonstrable practice worth paying a premium for. In the 22 vendor evaluations referenced above, the score gap between the vendor ultimately selected and the runner-up averaged 4-5 points on this scale - a wide enough margin that the choice was rarely close once the scorecard was filled in, even when the sales pitches themselves had sounded comparably polished.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is an AI model evaluation harness?
 
 An evaluation harness is a repeatable, often automated system that runs a defined set of test cases against an AI model and reports metrics like pass rate, hallucination rate, and latency. A vendor with a genuine evaluation practice can demonstrate this running live, rather than only showing curated demo outputs.
@@ -88,19 +87,19 @@ There's no universal number, but high-stakes outputs - anything touching pricing
 
 Yes, particularly for any customer-facing AI feature, since prompt injection and jailbreak attempts are realistic threats rather than theoretical ones. A vendor with a mature practice will describe a specific red-teaming cadence and a process for turning newly discovered vulnerabilities into regression tests.
 
-### (Scenario: A CTO scored two finalist vendors on the six-signal scorecard and got 5 points and 13 points respectively) How big a scorecard gap between finalist vendors is actually meaningful, versus noise?
+### [Scenario: A CTO scored two finalist vendors on the six-signal scorecard and got 5 points and 13 points respectively] How big a scorecard gap between finalist vendors is actually meaningful, versus noise?
 
 A gap of 4-5 points or more out of 16 weighted points is meaningful and tends to correlate with a real difference in production reliability, not evaluation noise. Smaller gaps of 1-2 points are more likely to reflect how well a specific vendor representative articulated their process on that particular call rather than a true capability difference.
 
-### (Scenario: A vendor demonstrates a live eval harness convincingly but goes vague when asked for a hallucination rate number) Can a vendor have a genuinely good eval harness but still be weak on hallucination benchmarking specifically?
+### [Scenario: A vendor demonstrates a live eval harness convincingly but goes vague when asked for a hallucination rate number] Can a vendor have a genuinely good eval harness but still be weak on hallucination benchmarking specifically?
 
 Yes, and it's a common pattern worth scoring separately rather than assuming one strong signal implies the others. A vendor can have solid infrastructure for running test cases and measuring latency while never having built the specific factuality-checking methodology that hallucination benchmarking requires - which is exactly why the scorecard weights these as two distinct signals rather than one combined "testing quality" score.
 
-### (Scenario: A vendor claims their evaluation practice is "mature" but has only ever worked on internal tools, not customer-facing AI features) Does an AI vendor's evaluation maturity for internal tools transfer to customer-facing feature work?
+### [Scenario: A vendor claims their evaluation practice is "mature" but has only ever worked on internal tools, not customer-facing AI features] Does an AI vendor's evaluation maturity for internal tools transfer to customer-facing feature work?
 
 Not automatically. Internal-tool evaluation often skips red-teaming and tight hallucination thresholds because the consequences of a bad output are lower-stakes and contained to employees. Ask specifically for evaluation examples from customer-facing or public-facing engagements before assuming an internal-tools track record transfers directly.
 
-### (Scenario: A CTO wants to keep using this scorecard after signing, not just during vendor selection) How often should the six-signal evaluation scorecard be re-run after a vendor is selected and the contract signed?
+### [Scenario: A CTO wants to keep using this scorecard after signing, not just during vendor selection] How often should the six-signal evaluation scorecard be re-run after a vendor is selected and the contract signed?
 
 Re-run it at least quarterly, or before any major model version upgrade, using the same weighted criteria as the original vendor selection. Evaluation rigor that was genuine at contract signing can erode under delivery pressure, and the scorecard is the same tool for catching that drift as it was for the initial vendor comparison.
 

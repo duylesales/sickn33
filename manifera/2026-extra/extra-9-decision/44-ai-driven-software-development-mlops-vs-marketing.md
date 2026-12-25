@@ -95,8 +95,7 @@ Board-level decisions need figures, not just architecture diagrams. A retraining
 
 A few concrete thresholds worth writing into your vendor evaluation: a population stability index above 0.15-0.25 on prediction confidence distribution is the industry-standard trigger for a retraining review, not an arbitrary number a vendor should be inventing on the spot. Serving infrastructure with a canary rollout should hold new model versions at 5-10% of live traffic for at least 48-72 hours before full cutover - shorter windows don't surface drift that only appears under real traffic patterns. And any vendor unable to name their model's rollback time - how fast they can revert to the previous production version if a canary shows a regression - doesn't have a serving layer mature enough to trust with customer-facing decisions.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is the difference between AI driven software development and simply using AI tools during coding?
 
 AI driven software development refers to building software products whose core functionality depends on a deployed, operated machine learning model - including the ongoing monitoring and retraining infrastructure that keeps it working. Using AI coding assistants during development is a separate concept entirely, referring to tools that help write code faster, regardless of whether the resulting product itself uses machine learning at all.
@@ -117,19 +116,19 @@ For any AI feature that will run in production for more than a few months and af
 
 Include the vendor's answer to how they detect model drift, a performance trend line from an existing production client, their retraining trigger and cadence, and how their monitoring infrastructure separates from a purely manual review process. Framing the conversation around a repeating operational loop rather than a single deployment event gives the board a clearer picture of ongoing risk.
 
-### (Scenario: A COO is deciding whether to approve a 20% higher quote from a vendor citing "full MLOps infrastructure") Is a 15-25% cost premium for a retraining pipeline actually justified compared to a bare model deployment?
+### [Scenario: A COO is deciding whether to approve a 20% higher quote from a vendor citing "full MLOps infrastructure"] Is a 15-25% cost premium for a retraining pipeline actually justified compared to a bare model deployment?
 
 Yes, for any feature that will stay in production past a pilot phase. That premium buys automated drift detection that typically catches a degrading model within days, versus the three-to-five-times-higher remediation cost of finding the same failure months later through a customer complaint or a revenue miss.
 
-### (Scenario: A vendor's technical lead can't name a specific population stability index threshold when asked how they detect drift) What does it mean if a vendor can't state a specific numeric threshold for triggering model retraining?
+### [Scenario: A vendor's technical lead can't name a specific population stability index threshold when asked how they detect drift] What does it mean if a vendor can't state a specific numeric threshold for triggering model retraining?
 
 It usually means drift detection is informal or nonexistent rather than an automated, scheduled check. A vendor with real MLOps capability treats a threshold like a population stability index of 0.15-0.25 as a standard operational parameter, not a number they need to look up or estimate live on a call.
 
-### (Scenario: An AI feature is about to go through its first version upgrade in production) How long should a new model version run in a canary rollout before full cutover to all live traffic?
+### [Scenario: An AI feature is about to go through its first version upgrade in production] How long should a new model version run in a canary rollout before full cutover to all live traffic?
 
 At minimum 48-72 hours at 5-10% of live traffic, long enough to capture at least one full daily usage cycle and, ideally, a weekend pattern shift. Shorter windows frequently miss drift or regressions that only surface under real, varied production traffic rather than a controlled test.
 
-### (Scenario: A canary deployment shows a regression in production) What should a COO ask about a vendor's rollback process before an AI feature goes live?
+### [Scenario: A canary deployment shows a regression in production] What should a COO ask about a vendor's rollback process before an AI feature goes live?
 
 Ask for their specific rollback time - how many minutes it takes to revert a serving layer to the previous production model version once a canary shows a regression. A vendor without a fast, named rollback time is likely deploying model updates without the safety net that a mature serving architecture requires.
 

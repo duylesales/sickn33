@@ -71,8 +71,7 @@ An abstraction layer isn't a single library swap - it's three separate concerns 
 
 The eval harness is the piece most vendors skip, and it's the one that actually determines whether a migration is safe. Without it, "the abstraction layer works" only means requests succeed - not that output quality holds. Budget for the harness to run against at minimum 200-500 representative production prompts before trusting a provider switch on a revenue-driving feature; fewer than that and edge-case regressions in tone, format compliance, or reasoning quality can slip through undetected until customers notice. Ask a vendor finalist whether their abstraction proposal includes this eval harness as a named deliverable, or only the request/response translation layer - the translation layer alone tells you a migration is technically possible, not that it's safe to execute under a deprecation deadline.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How much extra does building a model-agnostic abstraction layer cost?
 Typically 10-20% more initial development time for the AI feature layer, since prompts and output parsing need to be structured for portability rather than fully optimized for one provider's specific strengths. Whether that investment is worth it depends on how central the AI feature is to your core product.
 
@@ -88,19 +87,19 @@ Faster than typical infrastructure decisions - model deprecations happen on cycl
 ### What should I ask a vendor before they build an AI feature on a single model provider?
 Ask directly how many engineering days a migration would take if your chosen model version were deprecated tomorrow, based on how they plan to architect the integration. A vendor who has genuinely considered lock-in risk will have a real estimate ready.
 
-### (Scenario: A vendor's abstraction layer proposal only covers request/response translation, with no evaluation testing before cutover) Is a request-response translation layer alone enough to safely migrate LLM providers?
+### [Scenario: A vendor's abstraction layer proposal only covers request/response translation, with no evaluation testing before cutover] Is a request-response translation layer alone enough to safely migrate LLM providers?
 
 No. Translation alone tells you a migration is technically possible - requests succeed against the new provider - but says nothing about whether output quality holds. An eval harness run against at least 200-500 representative production prompts before cutover is what actually confirms a migration is safe, not just functional.
 
-### (Scenario: A CTO is scoping a revenue-driving AI feature and weighing a smaller, cheaper vendor proposal against a more thorough one) How do I know if a vendor's lock-in mitigation proposal is genuinely thorough or just a checkbox?
+### [Scenario: A CTO is scoping a revenue-driving AI feature and weighing a smaller, cheaper vendor proposal against a more thorough one] How do I know if a vendor's lock-in mitigation proposal is genuinely thorough or just a checkbox?
 
 Ask them to name the eval harness as a specific line item with a prompt-count target, separate from the request/response translation work. A vendor who bundles "abstraction" as one vague deliverable without naming an evaluation step is very likely proposing the cheaper, incomplete version without saying so.
 
-### (Scenario: A product team's core AI feature depends on a provider's especially strong structured-output mode that competitors don't match) What if the AI feature depends on a capability only one provider offers well, making full abstraction impossible?
+### [Scenario: A product team's core AI feature depends on a provider's especially strong structured-output mode that competitors don't match] What if the AI feature depends on a capability only one provider offers well, making full abstraction impossible?
 
 In that case, full provider-agnostic abstraction may not be achievable, and a vendor should say so directly rather than force a leaky abstraction. The realistic mitigation is documenting the specific dependency, monitoring that provider's roadmap for that capability, and building the rest of the pipeline (data handling, evals, fine-tuning pipelines) as portable as possible so only the narrow dependent piece requires a rewrite if forced to migrate.
 
-### (Scenario: A startup's AI feature was built two years ago against a model version that's now been deprecated with 90 days notice) What's the realistic timeline to migrate an AI feature that was never architected for portability once a deprecation notice arrives?
+### [Scenario: A startup's AI feature was built two years ago against a model version that's now been deprecated with 90 days notice] What's the realistic timeline to migrate an AI feature that was never architected for portability once a deprecation notice arrives?
 
 Without prior abstraction work, expect a full rewrite of prompt logic, output parsing, and any fine-tuning or embedding pipelines, which for a moderately complex feature typically takes several weeks to a few months depending on team size - often close to, or exceeding, the deprecation notice window itself. This is precisely the scenario the upfront 10-20% abstraction investment is meant to prevent.
 

@@ -104,41 +104,40 @@ When an AI tooling invoice actually lands, run it against six checks before appr
 5. **Model tier matches what was scoped.** Confirm the LLM tier billed matches the tier named in your contract, not a quietly downgraded cheaper model.
 6. **Quarter-over-quarter trend is flat or explained.** An unexplained month-over-month increase above 10% with no corresponding usage or scope change warrants a direct question before payment.
 
-## FAQ
-
-### (Scenario: VP of Engineering checking a proposed AI tooling line item) How much should AI coding assistant tools cost per developer per month?
+## FAQs
+### [Scenario: VP of Engineering checking a proposed AI tooling line item] How much should AI coding assistant tools cost per developer per month?
 
 Seat-based AI coding assistant subscriptions typically cost €15-€35 per developer per month at current market pricing, with additional usage-based API costs for heavier LLM use ranging from €30-€80 depending on model tier and call volume. Any vendor charging significantly above this without an itemized explanation is worth questioning directly.
 
-### (Scenario: vendor adds a management fee on top of tool costs) What markup is reasonable for a vendor to charge on AI development tools?
+### [Scenario: vendor adds a management fee on top of tool costs] What markup is reasonable for a vendor to charge on AI development tools?
 
 A markup in the 10-25% range is generally reasonable when it corresponds to real managed activity, such as usage monitoring, license administration, or security review of AI-generated output. A markup applied as a flat fee with no corresponding service or itemized justification is harder to defend and worth raising in contract negotiations.
 
-### (Scenario: leadership asks whether the AI tooling spend is paying off) How do I know if AI coding tools are actually improving my team's productivity?
+### [Scenario: leadership asks whether the AI tooling spend is paying off] How do I know if AI coding tools are actually improving my team's productivity?
 
 Ask your vendor for sprint velocity or cycle-time data from before and after AI tool adoption on a comparable project, and compare it against the commonly used planning range of 15-35% on boilerplate-heavy tasks, with smaller gains on complex architectural work. If your project skews toward complex, novel work, expect more modest returns than the headline figures suggest.
 
-### (Scenario: mid-sized engineering team weighing internal tool management) Is it cheaper to manage AI development tools in-house or through a vendor?
+### [Scenario: mid-sized engineering team weighing internal tool management] Is it cheaper to manage AI development tools in-house or through a vendor?
 
 For most mid-sized engineering organizations, vendor-managed AI tooling is more cost-efficient once you account for the internal platform engineering effort required to monitor usage, manage security review, and keep pace with a fast-changing tool landscape. Very large engineering organizations with sufficient scale may find internal management more cost-effective.
 
-### (Scenario: final contract review before signing) What should be included in a vendor contract to ensure AI tooling billing transparency?
+### [Scenario: final contract review before signing] What should be included in a vendor contract to ensure AI tooling billing transparency?
 
 The contract should itemize AI tooling costs by category - seat licenses, API usage, and shared infrastructure - separately from day rates, name the specific activities any markup covers, and include a right to periodic billing review. Without this itemization, a bundled AI tooling fee is difficult to verify or renegotiate later.
 
-### (Scenario: A VP of Engineering notices the AI tooling line item rose 18% month-over-month with no team size change) What should I do if an AI tooling invoice increases without a corresponding change in team size or scope?
+### [Scenario: A VP of Engineering notices the AI tooling line item rose 18% month-over-month with no team size change] What should I do if an AI tooling invoice increases without a corresponding change in team size or scope?
 
 Request the category breakdown for that specific month before approving payment - an unexplained increase above roughly 10% with no scope change usually traces to either a model tier upgrade, a usage spike worth investigating, or a billing error. A transparent vendor will produce this breakdown within a single conversation rather than a multi-week back-and-forth.
 
-### (Scenario: A vendor proposes billing AI coding assistant seats for the full team even though only half actively use the tools) Should every developer on a project be provisioned an AI coding assistant seat, or only the ones actively using it?
+### [Scenario: A vendor proposes billing AI coding assistant seats for the full team even though only half actively use the tools] Should every developer on a project be provisioned an AI coding assistant seat, or only the ones actively using it?
 
 Only provision seats for developers actually using the tool regularly, and request a quarterly utilization report as a standard contract term. Paying full seat price for licenses assigned to developers who rarely touch the tool is one of the most common and easiest-to-eliminate sources of AI tooling waste.
 
-### (Scenario: A vendor's shared vector database cost is split evenly across five clients regardless of usage) Is an even per-client split fair for shared AI infrastructure costs like a vector database?
+### [Scenario: A vendor's shared vector database cost is split evenly across five clients regardless of usage] Is an even per-client split fair for shared AI infrastructure costs like a vector database?
 
 Not necessarily - an even split disadvantages a client whose project is a lighter user of that shared infrastructure than others on the vendor's roster. Ask specifically whether your allocation is usage-proportional or an even split, and request usage-proportional billing if your project's actual load is below the roster average.
 
-### (Scenario: A team's AI coding assistant productivity gains look strong on paper but the monthly tooling line item is climbing) How do I calculate whether AI tooling costs are actually paying for themselves on my project?
+### [Scenario: A team's AI coding assistant productivity gains look strong on paper but the monthly tooling line item is climbing] How do I calculate whether AI tooling costs are actually paying for themselves on my project?
 
 Take your team's current average cost per delivered story point, apply your vendor's claimed productivity gain at the conservative low end of the typical 15-35% range, and compare the resulting savings against the actual monthly tooling line item including markup. If the tooling cost consumes most of the calculated savings, it isn't paying for itself yet regardless of how the technology is marketed.
 

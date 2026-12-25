@@ -100,8 +100,7 @@ Ask a vendor to show you their AI-specific review checklist, not just describe i
 
 Fewer than five of these, in writing, in a statement of work, is a gap worth negotiating before signing - not after the first production incident traces back to one of them.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is the biggest risk of unreviewed AI-generated code in a production application?
 
 The biggest risk is code that looks correct and passes basic tests but contains a hallucinated library reference, a subtle security flaw, or duplicated business logic that only surfaces once the application is under real usage. These issues are often harder to spot visually than typical human coding mistakes because AI output tends to look more polished and idiomatic even when it's wrong.
@@ -122,19 +121,19 @@ Not on their own. If the same process generates both the implementation and its 
 
 A contract should specify that AI-assisted pull requests receive human review from someone other than the person who generated the draft, that reviewers explicitly check for hallucinated dependencies and license issues, and that test coverage is validated independently of the AI-generated tests themselves. Getting this in writing avoids relying on a verbal assurance that may not survive changing project pressure.
 
-### (Scenario: A vendor says their AI tools "self-check" for hallucinated dependencies) Is an automated dependency scanner enough to replace human code review?
+### [Scenario: A vendor says their AI tools "self-check" for hallucinated dependencies] Is an automated dependency scanner enough to replace human code review?
 
 No. An automated scanner catches known bad packages, but it can't catch a duplicated business rule, a security pattern that looks correct but has a subtle flaw, or a test written to match a flawed implementation. Automated scanning should be one layer of a checklist, not a substitute for a named human reviewer on every AI-assisted pull request.
 
-### (Scenario: A founder is comparing two dev vendors, one of whom mentions "AI pair programming" in their pitch deck) What specific question exposes whether a vendor's AI code review standard is real or just marketing language?
+### [Scenario: A founder is comparing two dev vendors, one of whom mentions "AI pair programming" in their pitch deck] What specific question exposes whether a vendor's AI code review standard is real or just marketing language?
 
 Ask them to produce the actual written checklist item that flags hallucinated library references, and ask who signs off on each AI-assisted pull request by name. A vendor with a real standard answers with a document or process artifact within seconds; a vendor using "AI pair programming" as a marketing phrase will describe it in vague, generic terms with no named accountability.
 
-### (Scenario: A startup's AI-assisted codebase has grown from one contributor to a five-person team over six months) How should an AI code review standard change as an AI-assisted engineering team scales up?
+### [Scenario: A startup's AI-assisted codebase has grown from one contributor to a five-person team over six months] How should an AI code review standard change as an AI-assisted engineering team scales up?
 
 The checklist itself shouldn't loosen, but the volume of enforcement needs to scale with headcount - more pull requests mean more reviewer capacity is needed to keep every AI-assisted merge individually signed off, not batch-approved. A partner who can add reviewers within two to four weeks as your roadmap grows keeps the standard constant instead of letting it erode under review-queue pressure.
 
-### (Scenario: A vendor's AI-generated pull request references a third-party library with a copyleft license) What happens if a vendor's AI assistant introduces a license-incompatible dependency without anyone catching it?
+### [Scenario: A vendor's AI-generated pull request references a third-party library with a copyleft license] What happens if a vendor's AI assistant introduces a license-incompatible dependency without anyone catching it?
 
 Left unaddressed, a copyleft or non-commercial license buried in a dependency tree can create real legal exposure for your product, sometimes forcing a rewrite of the affected module before you can ship or sell. This is exactly why a license audit needs to be a named, written checklist item - not an assumption that "the AI wouldn't pick something risky."
 

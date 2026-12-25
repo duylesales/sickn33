@@ -71,8 +71,7 @@ Manifera has built multi-country platforms for European clients navigating exact
 
 If you are planning a multi-country web build and want a vendor who treats compliance as an architecture decision rather than a checklist item, [talk to our Amsterdam team](https://www.manifera.com/contact-us/) about how we scope cross-market technical requirements before development begins.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is GDPR compliance the same across all EU countries?
 The overarching legal framework is consistent, but implementation guidance from national data protection authorities varies. France's CNIL, for example, has published specific technical guidance on consent banner design that a generic, single-market consent implementation frequently fails to meet.
 
@@ -88,16 +87,16 @@ Generally no, unless explicitly scoped with appropriate legal expertise. The ven
 ### How do I test whether a vendor has real multi-country compliance experience?
 Ask how their standard consent implementation differs across markets they've previously built for, and request an accessibility audit report from a past multi-country project that includes manual testing results, not just automated scan output.
 
-### (Scenario: launching in Germany, where competitors issue Abmahnung warnings over compliance gaps) What is the "Abmahnung" risk in Germany, and does it change how we should prioritize compliance work?
+### [Scenario: launching in Germany, where competitors issue Abmahnung warnings over compliance gaps] What is the "Abmahnung" risk in Germany, and does it change how we should prioritize compliance work?
 An Abmahnung is a competitor-issued cease-and-desist letter, often with an attached legal fee demand, that targets non-compliant cookie banners or missing accessibility features before any regulator gets involved, making it a commercial risk distinct from GDPR enforcement itself. Prioritize thorough cookie consent and accessibility QA specifically for the German launch given this dynamic.
 
-### (Scenario: UK operations post-Brexit, assuming UK compliance equals EU compliance) Is UK GDPR the same as EU GDPR for our website?
+### [Scenario: UK operations post-Brexit, assuming UK compliance equals EU compliance] Is UK GDPR the same as EU GDPR for our website?
 UK GDPR mirrors EU GDPR closely today but is enforced independently by the ICO and can diverge over time, so treating UK compliance as automatically identical to EU compliance is an assumption that may not hold indefinitely. Confirm with your vendor which specific UK divergences, if any, currently affect your consent and data-handling implementation.
 
-### (Scenario: multi-country invoicing and e-invoicing format requirements, such as France's Factur-X mandate) Do invoice and billing page requirements also vary by country in a multi-country web build?
+### [Scenario: multi-country invoicing and e-invoicing format requirements, such as France's Factur-X mandate] Do invoice and billing page requirements also vary by country in a multi-country web build?
 Yes - several EU countries are phasing in mandatory structured e-invoicing formats, such as France's Factur-X requirement for B2B transactions, which affects how your platform generates and stores invoices, not just how it displays prices. Confirm with your vendor whether structured e-invoicing compliance is in scope for each specific market's rollout timeline.
 
-### (Scenario: France's Loi Toubon or similar local-language legal mandates) Are we legally required to display certain content in the local language, beyond good UX practice?
+### [Scenario: France's Loi Toubon or similar local-language legal mandates] Are we legally required to display certain content in the local language, beyond good UX practice?
 In some markets, yes - France's Loi Toubon, for example, legally mandates French-language use for consumer-facing commercial information, which is a legal requirement distinct from a general localization or UX decision. Confirm with local legal counsel per market which specific content categories carry a language mandate rather than treating all localization as a discretionary UX choice.
 
 <script type="application/ld+json">

@@ -89,8 +89,7 @@ When more than one interviewer is involved in a team augmentation hire, a shared
 
 This turns seven subjective questions into a comparable number across your whole shortlist, which matters most exactly when two interviewers disagree.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How do I tell if an AI software developer's portfolio project was a genuine individual contribution?
 
 Ask which specific components, modules, or decisions were theirs personally versus the broader team's, and listen for whether they shift naturally into first-person specifics or stay in vague collective language throughout. Genuine individual contributors typically remember granular details unprompted; someone presenting a team credit as an individual accomplishment tends to stay general.
@@ -111,19 +110,19 @@ A thorough conversation covering all seven questions in this list typically take
 
 Yes, in many cases, provided the technical skills are verified through a working session or technical interview rather than relying on the portfolio alone. A thin portfolio often reflects limited opportunity rather than limited ability, especially for candidates earlier in their career, and shouldn't automatically be weighted the same as a portfolio that raises the specific red flags described in this guide.
 
-### (Scenario: Two interviewers on a hiring panel walk away with opposite impressions of the same AI developer candidate) How do I reconcile disagreement between panel interviewers who scored the same candidate differently?
+### [Scenario: Two interviewers on a hiring panel walk away with opposite impressions of the same AI developer candidate] How do I reconcile disagreement between panel interviewers who scored the same candidate differently?
 
 Compare the per-question scores rather than just the totals - disagreement usually traces to one or two specific questions where interviewers weighted vague answers differently, not a wholesale difference in impression. Revisit those specific questions together against the recorded notes before defaulting to a tie-breaker vote.
 
-### (Scenario: A candidate for a team augmentation role scores well on technical questions but only 6 out of 16 on the portfolio rubric) Should a strong technical interview score override a weak portfolio vetting score for a team augmentation hire?
+### [Scenario: A candidate for a team augmentation role scores well on technical questions but only 6 out of 16 on the portfolio rubric] Should a strong technical interview score override a weak portfolio vetting score for a team augmentation hire?
 
 No, not for a role expected to contribute independently within weeks. A strong technical interview verifies raw skill, but a weak portfolio score specifically signals unverified ownership claims and untested production judgment - the exact gap that surfaces expensively after start date on a fast-ramp augmentation role.
 
-### (Scenario: A candidate's only portfolio project was a six-person team effort with no individually attributable component) How should I score a candidate whose entire portfolio consists of team-credited projects with no individual attribution?
+### [Scenario: A candidate's only portfolio project was a six-person team effort with no individually attributable component] How should I score a candidate whose entire portfolio consists of team-credited projects with no individual attribution?
 
 Shift the emphasis to Questions 3 and 6 - the decision-you'd-change and unglamorous-work questions - since a genuine team contributor can still answer those with specific, first-hand detail even without a solo project to point to. A candidate who can't produce specificity on those two either, despite claiming team involvement, is a weaker signal regardless of the team credit.
 
-### (Scenario: A candidate specialized in AI model research rather than production deployment) How does the seven-question rubric change for a candidate who specializes in AI research rather than production engineering?
+### [Scenario: A candidate specialized in AI model research rather than production deployment] How does the seven-question rubric change for a candidate who specializes in AI research rather than production engineering?
 
 Reweight Questions 2 and 4, which assume production traffic and post-launch ownership, toward experimental rigor and result validation instead, and keep Questions 1, 3, 6, and 7 as originally scored since ownership, judgment, tedious work, and verifiability apply equally to research work. Forcing a research specialist through unmodified production-focused scoring produces a false negative on an otherwise strong candidate.
 

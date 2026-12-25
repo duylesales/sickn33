@@ -77,8 +77,7 @@ Manifera scopes website redesign projects against a documented discovery-phase o
 
 If you are evaluating redesign vendors and want a proposal built on a real, detailed scope document rather than a quick estimate that leaves room to expand later, [talk to our Amsterdam team](https://www.manifera.com/contact-us/) about how we structure discovery and change orders before your next contract signature.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Why do website redesign projects so often go over budget?
 Overruns typically happen through a sequence of individually small, reasonable-sounding additions - an extra integration, additional design rounds, a late-discovered requirement - rather than one dramatic scope change. By the time the pattern is visible, a significant share of the original budget is often already spent, making a vendor switch financially unattractive.
 
@@ -94,16 +93,16 @@ Not automatically. A fixed-price contract with a vague scope document is arguabl
 ### What's the single most effective defense against scope creep during a project?
 A visible, cumulative change-order process - every request outside the locked scope gets a written estimate and requires explicit sign-off before work begins, with a running total visible throughout the project rather than surfacing only at final invoicing.
 
-### (Scenario: a vendor markets "unlimited revisions" as a proposal highlight) Is a vendor offering "unlimited revisions" actually a good sign?
+### [Scenario: a vendor markets "unlimited revisions" as a proposal highlight] Is a vendor offering "unlimited revisions" actually a good sign?
 No, it's usually a warning sign rather than a benefit, because it almost always means the vendor reserves unstated discretion over what counts as a covered revision versus a new billable request, and that discretion tends to resolve in the vendor's favor during a dispute. Prefer a proposal that names an exact revision-round count per deliverable instead.
 
-### (Scenario: founder wants to structure milestone payments to preserve leverage) How should milestone payments be structured to protect against scope creep?
+### [Scenario: founder wants to structure milestone payments to preserve leverage] How should milestone payments be structured to protect against scope creep?
 Avoid front-loading more than roughly 30-40% of total payment before the first real deliverable is produced, since a heavily front-loaded schedule removes your main point of leverage - withholding payment - for enforcing the scope document once work is underway. Tie each payment milestone to a specific, inspectable deliverable rather than a calendar date.
 
-### (Scenario: a scope change gets agreed verbally or over Slack mid-project) Does a scope change agreed to verbally or in a Slack message actually bind the contract?
+### [Scenario: a scope change gets agreed verbally or over Slack mid-project] Does a scope change agreed to verbally or in a Slack message actually bind the contract?
 Only if your contract explicitly says informal communication counts as a change order, which most well-drafted contracts don't allow - treat any scope addition discussed informally as provisional until it's captured in the same written, estimated, sign-off-required change order process as every other addition. Relying on a Slack thread as your only record of what was agreed is a common source of disputes at final invoicing.
 
-### (Scenario: one bid comes in far below competing quotes with no discovery phase) How do I tell if an unusually low bid is a red flag rather than good value?
+### [Scenario: one bid comes in far below competing quotes with no discovery phase] How do I tell if an unusually low bid is a red flag rather than good value?
 A bid significantly below competing quotes that skips a paid discovery phase is frequently a deliberate strategy to win the contract cheaply and recover margin later through change orders once you're financially committed. Ask the low bidder to produce the same detailed, page-by-page scope document a higher bidder would provide before assuming the lower number reflects genuine efficiency rather than a pricing trap.
 
 <script type="application/ld+json">
