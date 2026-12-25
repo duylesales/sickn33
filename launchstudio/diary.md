@@ -5,6 +5,14 @@
 ### Tháng 12
 #### Ngày 25
 
+- **Bổ sung 3 ảnh đầu Đợt 3 (`19`, `20`, `21`) Cụm `extra-16-addation` chuẩn `1024x576` PNG, Geotag HQ Amsterdam (`52.366841, 4.887593`)**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 3 banner vừa hoàn tất (100% kiểm tra trực quan, đúng 100% chính tả, không phần cứng/laptop)**:
+    - **19 (`19-firebase-to-supabase-migration-service_pic.png`)**: *Circular-Skylight Light-Concrete Hall* - Sảnh triển lãm bê tông sáng giếng trời tròn bên bảng đứng `FIREBASE -> SUPABASE` (`Nested JSON Docs -> Clean SQL Tables`, `EU Hosting + RLS`, `Zero Data Loss`).
+    - **20 (`20-production-deployment-service-for-ai-built-apps_pic.png`)**: *Terrazzo Espresso Counter Overhead Close-Up* - Cận cảnh góc cao đôi tay đánh dấu bản in `PRODUCTION OWNERSHIP` (`Your GitHub + Domain`, `Separate Staging & Prod`, `Zero Vendor Lock-In`) bằng bút chì gỗ cạnh tách espresso.
+    - **21 (`21-managed-hosting-for-ai-built-apps-what-49-per-month-includes_pic.png`)**: *Glass-Canopied European Plaza Balcony* - Ban công mái kính nhìn xuống quảng trường xanh châu Âu, 2 founder xem bảng kẹp `MANAGED CARE (€49/MO)` (`24/7 Uptime Alerts`, `Daily Backups Verified`, `Security Patch Triage`, `Your Own Accounts`).
+  - **Trạng thái cụm `extra-16-addation`**: Đạt **21/100 bài** (liền mạch `01` - `21`, 0 bài sót). Còn **6 bài đã duyệt của Đợt 3 (`22` - `27`)** tạm dừng tại bài `22` do máy chủ model ảnh `gemini-nano-banana-3` trả về `HTTP 503 UNAVAILABLE` (nghẽn capacity tạm thời, không phải hết quota).
+
 - **Hoàn thành trọn Đợt 2 (`10` - `18`) Cụm `extra-16-addation` (5 bài cuối `14`, `15`, `16`, `17`, `18` chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
   - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
   - **Danh sách 5 banner vừa hoàn tất (100% kiểm tra trực quan, đúng 100% chính tả, không phần cứng/laptop)**:
