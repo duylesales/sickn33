@@ -239,7 +239,7 @@ Met de briefing vroeg ze nieuwe voorstellen aan, ook bij LaunchStudio. De voorst
 
 **Kosten & Doorlooptijd:** €3.400 (Launch Ready-pakket: toegang per rol, privéopslag, hosting in de EU, fixes in rapporten, deployment en monitoring) - afgerond in 10 werkdagen.
 
-## Veelgestelde Vragen
+## FAQs
 
 ### Wat hoort er in een technische briefing voor een app gebouwd met AI?
 

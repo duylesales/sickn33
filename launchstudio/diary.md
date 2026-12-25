@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 25
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 04 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/04-how-do-i-write-a-technical-brief-for-my-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/04-how-do-i-write-a-technical-brief-for-my-ai-built-app.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/04-how-do-i-write-a-technical-brief-for-my-ai-built-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/04-how-do-i-write-a-technical-brief-for-my-ai-built-app-dutch.md)
+  - **Tiêu đề EN**: *How Do I Write a Technical Brief for My AI-Built App?*
+  - **Tiêu đề NL**: *Hoe Schrijf Ik een Technische Briefing voor Mijn App Gebouwd met AI?*
+  - **Slug Full Title EN / NL**: `how-do-i-write-a-technical-brief-for-my-ai-built-app` / `hoe-schrijf-ik-een-technische-briefing-voor-mijn-app-gebouwd-met-ai`
+  - **Yoast SEO Focus Keyphrase**: EN: `technical brief app developer` / NL: `technische briefing app developer` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `04-how-do-i-write-a-technical-brief-for-my-ai-built-app_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2964`).
+    - **Đăng tải bản EN (Post ID: 2965)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2964`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2966)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2964`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 04 (extra-16-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-do-i-write-a-technical-brief-for-my-ai-built-app/](https://launchstudio.eu/en/how-do-i-write-a-technical-brief-for-my-ai-built-app/) (Post ID: `2965`)
+    - NL: [https://launchstudio.eu/hoe-schrijf-ik-een-technische-briefing-voor-mijn-app-gebouwd-met-ai/](https://launchstudio.eu/hoe-schrijf-ik-een-technische-briefing-voor-mijn-app-gebouwd-met-ai/) (Post ID: `2966`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 03 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app-dutch.md)

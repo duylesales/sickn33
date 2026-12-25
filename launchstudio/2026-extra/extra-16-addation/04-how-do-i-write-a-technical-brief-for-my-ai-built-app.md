@@ -239,7 +239,7 @@ With the brief, she requested new proposals, including from LaunchStudio. The pr
 
 **Cost & Timeline:** €3,400 (Launch Ready package: role-based access, private storage, EU hosting, report fixes, deployment and monitoring) - completed in 10 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### What should a technical brief for an AI-built app include?
 
