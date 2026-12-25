@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 25
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 02 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle-dutch.md)
+  - **Tiêu đề EN**: *How Many Users Can a Supabase App Handle?*
+  - **Tiêu đề NL**: *Hoeveel Gebruikers Kan een Supabase-App Aan?*
+  - **Slug Full Title EN / NL**: `how-many-users-can-a-supabase-app-handle` / `hoeveel-gebruikers-kan-een-supabase-app-aan`
+  - **Yoast SEO Focus Keyphrase**: EN: `how many users can supabase handle` / NL: `hoeveel gebruikers kan supabase aan` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Xóa ký tự thừa `đưa` ở đầu dòng 1 file EN (`đưa---` -> `---`), đổi heading FAQ thành `## FAQs` (EN & NL), giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `02-how-many-users-can-a-supabase-app-handle_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2954`).
+    - **Đăng tải bản EN (Post ID: 2955)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2954`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2956)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2954`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 02 (extra-16-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/how-many-users-can-a-supabase-app-handle/](https://launchstudio.eu/en/how-many-users-can-a-supabase-app-handle/) (Post ID: `2955`)
+    - NL: [https://launchstudio.eu/hoeveel-gebruikers-kan-een-supabase-app-aan/](https://launchstudio.eu/hoeveel-gebruikers-kan-een-supabase-app-aan/) (Post ID: `2956`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 01 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/01-how-do-i-know-if-my-ai-written-code-is-good.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/01-how-do-i-know-if-my-ai-written-code-is-good.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/01-how-do-i-know-if-my-ai-written-code-is-good-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/01-how-do-i-know-if-my-ai-written-code-is-good-dutch.md)

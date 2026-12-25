@@ -185,8 +185,7 @@ Engineers added composite indexes for school, class and due date, rewrote the po
 
 **Cost & Timeline:** €4,600 (Launch & Grow package: load testing, query and policy optimisation, views and indexes, realtime redesign, media caching and compute sizing) - completed in 11 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How many users can Supabase handle?
 
 It depends on how many users are active at once and how efficient your app is. Well-optimised Supabase apps serve large user bases, while apps with unindexed queries, expensive policies and many requests per page can struggle with a few hundred concurrent users. Load testing your own app gives the real answer.

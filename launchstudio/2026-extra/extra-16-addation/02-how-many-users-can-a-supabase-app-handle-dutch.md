@@ -185,8 +185,7 @@ Engineers voegden samengestelde indexen toe voor school, klas en inleverdatum, h
 
 **Kosten & Doorlooptijd:** €4.600 (Launch & Grow-pakket: loadtests, optimalisatie van queries en policies, views en indexen, herontwerp van realtime, caching van media en advies over computegrootte) - afgerond in 11 werkdagen.
 
-## Veelgestelde Vragen
-
+## FAQs
 ### Hoeveel gebruikers kan Supabase aan?
 
 Dat hangt af van hoeveel gebruikers tegelijk actief zijn en hoe efficiënt uw app is. Goed geoptimaliseerde Supabase-apps bedienen grote gebruikersbases, terwijl apps met niet-geïndexeerde queries, dure policies en veel requests per pagina al moeite kunnen hebben met een paar honderd gelijktijdige gebruikers. Een loadtest van uw eigen app geeft het echte antwoord.
