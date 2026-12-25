@@ -102,21 +102,20 @@ Stop punishing your developers with slow, bloated local environments. If you are
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO managing cloud budgets) Does Remote Caching cost a lot of money in cloud storage?
+## FAQs
+### [Scenario: CTO managing cloud budgets] Does Remote Caching cost a lot of money in cloud storage?
 No. The cost of Remote Caching (storing the compiled artifacts in an AWS S3 bucket or Vercel Cache) is microscopic, usually pennies per gigabyte. Compare that to the cost of paying a $100/hour engineer to sit idle for 30 minutes a day while their Macbook fans spin at maximum speed. Remote Caching is one of the highest ROI infrastructure investments a company can make; the storage costs are practically irrelevant compared to the salary savings.
 
-### (Scenario: VP of Engineering managing code architecture) We have 10 separate GitHub repositories. Can we use Turborepo?
+### [Scenario: VP of Engineering managing code architecture] We have 10 separate GitHub repositories. Can we use Turborepo?
 Turborepo (and Nx) are specifically designed for "Monorepos" (putting all your code in one giant repository). If you have 10 separate repos ("Polyrepo"), you are likely suffering from versioning hell (e.g., trying to keep the Frontend API types perfectly synced with the Backend API types). We highly recommend combining those 10 repos into a single Monorepo governed by Turborepo. It drastically simplifies dependency management and allows the build system to instantly analyze the entire ecosystem in one pass.
 
-### (Scenario: Lead Developer evaluating build tools) We already use Webpack. Isn't that fast enough?
+### [Scenario: Lead Developer evaluating build tools] We already use Webpack. Isn't that fast enough?
 Webpack is a bundler, not a build system orchestrator. Webpack is notoriously slow on massive enterprise codebases. Turborepo sits *above* your bundler. Furthermore, within the Monorepo, we often replace Webpack entirely with modern, Rust-based bundlers like SWC, Vite, or Rspack. Because these tools are written in native code (Rust/Go) instead of JavaScript, they compile code 10x to 100x faster than Webpack, physically transforming the developer experience.
 
-### (Scenario: QA Manager evaluating testing) How does build caching help our automated testing pipeline?
+### [Scenario: QA Manager evaluating testing] How does build caching help our automated testing pipeline?
 It is revolutionary for CI/CD. In a traditional pipeline, if you change a CSS color on a button, the CI server will stubbornly run 5,000 backend database tests, taking 45 minutes. With Turborepo, the CI server analyzes the dependency graph. It mathematically proves that changing a CSS file cannot possibly affect the backend database. It instantly skips the 5,000 backend tests, retrieves their passing result from the cache, and only runs the 5 frontend tests. Your CI pipeline finishes in 2 minutes instead of 45.
 
-### (Scenario: IT Director evaluating implementation cost) How long does it take to migrate a legacy app to a Monorepo?
+### [Scenario: IT Director evaluating implementation cost] How long does it take to migrate a legacy app to a Monorepo?
 It depends on the complexity of the legacy code, but we do not halt feature development to do it. We use an iterative approach. We set up the Turborepo shell in week 1. Then, piece by piece, we move the frontend app into the monorepo, followed by the shared UI components, followed by the backend. Usually, within 4 to 6 weeks, the core architecture is centralized and cached, and the engineering team instantly feels the velocity upgrade without suffering massive downtime.
 
 <script type="application/ld+json">
@@ -126,7 +125,7 @@ It depends on the complexity of the legacy code, but we do not halt feature deve
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO managing cloud budgets) Does Remote Caching cost a lot of money in cloud storage?",
+      "name": "[Scenario: CTO managing cloud budgets] Does Remote Caching cost a lot of money in cloud storage?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. The cost of Remote Caching (storing the compiled artifacts in an AWS S3 bucket or Vercel Cache) is microscopic, usually pennies per gigabyte. Compare that to the cost of paying a $100/hour engineer to sit idle for 30 minutes a day while their Macbook fans spin at maximum speed. Remote Caching is one of the highest ROI infrastructure investments a company can make; the storage costs are practically irrelevant compared to the salary savings."
@@ -134,7 +133,7 @@ It depends on the complexity of the legacy code, but we do not halt feature deve
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing code architecture) We have 10 separate GitHub repositories. Can we use Turborepo?",
+      "name": "[Scenario: VP of Engineering managing code architecture] We have 10 separate GitHub repositories. Can we use Turborepo?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Turborepo (and Nx) are specifically designed for \"Monorepos\" (putting all your code in one giant repository). If you have 10 separate repos (\"Polyrepo\"), you are likely suffering from versioning hell (e.g., trying to keep the Frontend API types perfectly synced with the Backend API types). We highly recommend combining those 10 repos into a single Monorepo governed by Turborepo. It drastically simplifies dependency management and allows the build system to instantly analyze the entire ecosystem in one pass."
@@ -142,7 +141,7 @@ It depends on the complexity of the legacy code, but we do not halt feature deve
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer evaluating build tools) We already use Webpack. Isn't that fast enough?",
+      "name": "[Scenario: Lead Developer evaluating build tools] We already use Webpack. Isn't that fast enough?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Webpack is a bundler, not a build system orchestrator. Webpack is notoriously slow on massive enterprise codebases. Turborepo sits *above* your bundler. Furthermore, within the Monorepo, we often replace Webpack entirely with modern, Rust-based bundlers like SWC, Vite, or Rspack. Because these tools are written in native code (Rust/Go) instead of JavaScript, they compile code 10x to 100x faster than Webpack, physically transforming the developer experience."
@@ -150,7 +149,7 @@ It depends on the complexity of the legacy code, but we do not halt feature deve
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating testing) How does build caching help our automated testing pipeline?",
+      "name": "[Scenario: QA Manager evaluating testing] How does build caching help our automated testing pipeline?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It is revolutionary for CI/CD. In a traditional pipeline, if you change a CSS color on a button, the CI server will stubbornly run 5,000 backend database tests, taking 45 minutes. With Turborepo, the CI server analyzes the dependency graph. It mathematically proves that changing a CSS file cannot possibly affect the backend database. It instantly skips the 5,000 backend tests, retrieves their passing result from the cache, and only runs the 5 frontend tests. Your CI pipeline finishes in 2 minutes instead of 45."
@@ -158,7 +157,7 @@ It depends on the complexity of the legacy code, but we do not halt feature deve
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating implementation cost) How long does it take to migrate a legacy app to a Monorepo?",
+      "name": "[Scenario: IT Director evaluating implementation cost] How long does it take to migrate a legacy app to a Monorepo?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It depends on the complexity of the legacy code, but we do not halt feature development to do it. We use an iterative approach. We set up the Turborepo shell in week 1. Then, piece by piece, we move the frontend app into the monorepo, followed by the shared UI components, followed by the backend. Usually, within 4 to 6 weeks, the core architecture is centralized and cached, and the engineering team instantly feels the velocity upgrade without suffering massive downtime."

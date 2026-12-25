@@ -88,21 +88,20 @@ Stop letting legacy agencies weaponize technical debt against your balance sheet
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CEO evaluating vendor lock-in) How do I know if my current agency is building 'Spaghetti Code'?
+## FAQs
+### [Scenario: CEO evaluating vendor lock-in] How do I know if my current agency is building 'Spaghetti Code'?
 Ask them to perform a simple test: Have them assign a brand new developer (who has never seen the code before) to fix a minor bug. Measure exactly how many hours it takes that new developer to set up the local environment and find the file. If it takes them 3 days just to get the app running on their laptop, your agency has built undocumented spaghetti. If it takes them 30 minutes, your agency has good documentation.
 
-### (Scenario: CTO planning architecture) What is the C4 Model and why is it better than standard flowcharts?
+### [Scenario: CTO planning architecture] What is the C4 Model and why is it better than standard flowcharts?
 Standard flowcharts (like Visio diagrams) are often vague and become outdated the minute code is written. The C4 Model (created by Simon Brown) acts like Google Maps. Level 1 (Context) shows the whole globe. Level 2 (Containers) shows the country (the microservices). Level 3 (Components) shows the city (the classes/controllers). Level 4 (Code) shows the street view. It provides a standardized, hierarchical language that allows both the CEO and the Junior Developer to understand exactly how the system is built.
 
-### (Scenario: Lead Developer managing code quality) Can we automate documentation so developers don't have to write it manually?
+### [Scenario: Lead Developer managing code quality] Can we automate documentation so developers don't have to write it manually?
 Yes, and you must. Manual documentation is always forgotten. We implement tools like Swagger (OpenAPI) for APIs. The developer writes the code, and the CI/CD pipeline automatically reads the code structure and generates a beautiful, interactive web page documenting every single API endpoint, payload, and error code. We also enforce AST linting, which physically prevents a developer from committing code if the function lacks a standardized summary comment.
 
-### (Scenario: VP of Engineering managing transitions) If we want to transition from Manifera to an in-house team later, how does that work?
+### [Scenario: VP of Engineering managing transitions] If we want to transition from Manifera to an in-house team later, how does that work?
 We actively design our software for this exact scenario. Because we enforce the C4 model, exhaustive CI/CD testing, and Dockerized environments, the handover is frictionless. We do not use proprietary internal Manifera libraries; we use 100% open-source standards. When you are ready, we hand over the GitHub repository, and your new internal team simply types `docker-compose up`. The entire enterprise application boots on their local machine, fully documented and ready to be modified.
 
-### (Scenario: IT Director evaluating costs) Doesn't writing exhaustive documentation and automated tests slow down the initial development?
+### [Scenario: IT Director evaluating costs] Doesn't writing exhaustive documentation and automated tests slow down the initial development?
 Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3 to Month 36 by 500%. If you skip documentation to "move fast," you hit a complexity wall around Month 3 where every new feature breaks an old feature. By investing that 15% upfront in architectural rigor, we guarantee that the development velocity remains constantly high for the entire multi-year lifecycle of the application. 
 
 <script type="application/ld+json">
@@ -112,7 +111,7 @@ Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CEO evaluating vendor lock-in) How do I know if my current agency is building 'Spaghetti Code'?",
+      "name": "[Scenario: CEO evaluating vendor lock-in] How do I know if my current agency is building 'Spaghetti Code'?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Ask them to perform a simple test: Have them assign a brand new developer (who has never seen the code before) to fix a minor bug. Measure exactly how many hours it takes that new developer to set up the local environment and find the file. If it takes them 3 days just to get the app running on their laptop, your agency has built undocumented spaghetti. If it takes them 30 minutes, your agency has good documentation."
@@ -120,7 +119,7 @@ Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning architecture) What is the C4 Model and why is it better than standard flowcharts?",
+      "name": "[Scenario: CTO planning architecture] What is the C4 Model and why is it better than standard flowcharts?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Standard flowcharts (like Visio diagrams) are often vague and become outdated the minute code is written. The C4 Model (created by Simon Brown) acts like Google Maps. Level 1 (Context) shows the whole globe. Level 2 (Containers) shows the country (the microservices). Level 3 (Components) shows the city (the classes/controllers). Level 4 (Code) shows the street view. It provides a standardized, hierarchical language that allows both the CEO and the Junior Developer to understand exactly how the system is built."
@@ -128,7 +127,7 @@ Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer managing code quality) Can we automate documentation so developers don't have to write it manually?",
+      "name": "[Scenario: Lead Developer managing code quality] Can we automate documentation so developers don't have to write it manually?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, and you must. Manual documentation is always forgotten. We implement tools like Swagger (OpenAPI) for APIs. The developer writes the code, and the CI/CD pipeline automatically reads the code structure and generates a beautiful, interactive web page documenting every single API endpoint, payload, and error code. We also enforce AST linting, which physically prevents a developer from committing code if the function lacks a standardized summary comment."
@@ -136,7 +135,7 @@ Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing transitions) If we want to transition from Manifera to an in-house team later, how does that work?",
+      "name": "[Scenario: VP of Engineering managing transitions] If we want to transition from Manifera to an in-house team later, how does that work?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We actively design our software for this exact scenario. Because we enforce the C4 model, exhaustive CI/CD testing, and Dockerized environments, the handover is frictionless. We do not use proprietary internal Manifera libraries; we use 100% open-source standards. When you are ready, we hand over the GitHub repository, and your new internal team simply types `docker-compose up`. The entire enterprise application boots on their local machine, fully documented and ready to be modified."
@@ -144,7 +143,7 @@ Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating costs) Doesn't writing exhaustive documentation and automated tests slow down the initial development?",
+      "name": "[Scenario: IT Director evaluating costs] Doesn't writing exhaustive documentation and automated tests slow down the initial development?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, it slows down the first 3 weeks by about 15%. However, it speeds up Month 3 to Month 36 by 500%. If you skip documentation to \"move fast,\" you hit a complexity wall around Month 3 where every new feature breaks an old feature. By investing that 15% upfront in architectural rigor, we guarantee that the development velocity remains constantly high for the entire multi-year lifecycle of the application."

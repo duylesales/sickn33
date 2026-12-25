@@ -94,21 +94,20 @@ Stop paying OpenAI to generate the exact same text a thousand times a day. If yo
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO optimizing budgets) How much does a Semantic Cache actually cost to run compared to the API savings?
+## FAQs
+### [Scenario: CTO optimizing budgets] How much does a Semantic Cache actually cost to run compared to the API savings?
 The ROI is massive. Generating an embedding (the vector) using OpenAI's `text-embedding-3-small` is roughly 100x cheaper than generating text with GPT-4. Running a managed Redis instance or Pinecone index costs a few hundred dollars a month. If your application processes high volumes of redundant queries (like customer support or FAQ chatbots), spending $500/month on caching infrastructure can easily save you $10,000/month in GPT-4 text generation fees.
 
-### (Scenario: Product Manager ensuring accuracy) If we serve cached answers, what happens if the AI's cached answer was originally a hallucination?
+### [Scenario: Product Manager ensuring accuracy] If we serve cached answers, what happens if the AI's cached answer was originally a hallucination?
 This is a critical architectural risk. If you cache a hallucination, you amplify it to thousands of users. We mitigate this through "Confidence Thresholding." We architect the system so that the Semantic Cache only stores answers that were generated under a strict, low-temperature setting (highly factual), or answers that have received explicit positive feedback (e.g., a user clicked "thumbs up"). If a prompt triggers a low-confidence or highly creative generation path, we deliberately bypass the cache to force a fresh generation.
 
-### (Scenario: VP of Engineering managing models) What is "Model Routing" and how does it save money?
+### [Scenario: VP of Engineering managing models] What is "Model Routing" and how does it save money?
 Model Routing is a dynamic gateway. Not every prompt requires a genius-level model. If a user asks a highly complex coding question, the router sends it to GPT-4 (expensive). If a user asks the AI to simply "Check this sentence for spelling errors," sending that to GPT-4 is a massive waste of money. The router intercepts the simple prompt and sends it to `gpt-3.5-turbo` or a locally hosted open-source model (like Llama 3 8B), which is 50x cheaper and 3x faster, perfectly optimizing cost to complexity.
 
-### (Scenario: Security Director evaluating PII) Is it safe to store user prompts in a Vector Database cache?
+### [Scenario: Security Director evaluating PII] Is it safe to store user prompts in a Vector Database cache?
 It is not safe if the prompts contain Personally Identifiable Information (PII) like names or social security numbers. Before a prompt is converted to a vector or cached, we engineer a PII Redaction layer (using tools like Microsoft Presidio or specialized NLP models). The redaction layer mathematically scrubs the PII (e.g., replacing "My name is John Doe" with "My name is [PERSON]"). Only the anonymized prompt is vectorized and cached, ensuring absolute GDPR compliance.
 
-### (Scenario: Lead AI Engineer building the architecture) How do we handle "Cache Invalidation" if the underlying data changes?
+### [Scenario: Lead AI Engineer building the architecture] How do we handle "Cache Invalidation" if the underlying data changes?
 In AI, cache invalidation is complex because the cache is based on semantic meaning, not explicit keys. If your company updates its return policy from 30 days to 15 days, any cached AI answers mentioning "30 days" are now toxic. We engineer event-driven invalidation. When your CMS updates the return policy document in your RAG (Retrieval-Augmented Generation) system, an event is fired that forces the Vector Database to purge all cached answers whose embedding vectors are mathematically clustered near the topic of "returns and refunds," guaranteeing the AI fetches fresh data on the next prompt.
 
 <script type="application/ld+json">
@@ -118,7 +117,7 @@ In AI, cache invalidation is complex because the cache is based on semantic mean
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO optimizing budgets) How much does a Semantic Cache actually cost to run compared to the API savings?",
+      "name": "[Scenario: CTO optimizing budgets] How much does a Semantic Cache actually cost to run compared to the API savings?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The ROI is massive. Generating an embedding (the vector) using OpenAI's `text-embedding-3-small` is roughly 100x cheaper than generating text with GPT-4. Running a managed Redis instance or Pinecone index costs a few hundred dollars a month. If your application processes high volumes of redundant queries (like customer support or FAQ chatbots), spending $500/month on caching infrastructure can easily save you $10,000/month in GPT-4 text generation fees."
@@ -126,7 +125,7 @@ In AI, cache invalidation is complex because the cache is based on semantic mean
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Product Manager ensuring accuracy) If we serve cached answers, what happens if the AI's cached answer was originally a hallucination?",
+      "name": "[Scenario: Product Manager ensuring accuracy] If we serve cached answers, what happens if the AI's cached answer was originally a hallucination?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "This is a critical architectural risk. If you cache a hallucination, you amplify it to thousands of users. We mitigate this through \"Confidence Thresholding.\" We architect the system so that the Semantic Cache only stores answers that were generated under a strict, low-temperature setting (highly factual), or answers that have received explicit positive feedback (e.g., a user clicked \"thumbs up\"). If a prompt triggers a low-confidence or highly creative generation path, we deliberately bypass the cache to force a fresh generation."
@@ -134,7 +133,7 @@ In AI, cache invalidation is complex because the cache is based on semantic mean
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing models) What is \"Model Routing\" and how does it save money?",
+      "name": "[Scenario: VP of Engineering managing models] What is \"Model Routing\" and how does it save money?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Model Routing is a dynamic gateway. Not every prompt requires a genius-level model. If a user asks a highly complex coding question, the router sends it to GPT-4 (expensive). If a user asks the AI to simply \"Check this sentence for spelling errors,\" sending that to GPT-4 is a massive waste of money. The router intercepts the simple prompt and sends it to `gpt-3.5-turbo` or a locally hosted open-source model (like Llama 3 8B), which is 50x cheaper and 3x faster, perfectly optimizing cost to complexity."
@@ -142,7 +141,7 @@ In AI, cache invalidation is complex because the cache is based on semantic mean
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Security Director evaluating PII) Is it safe to store user prompts in a Vector Database cache?",
+      "name": "[Scenario: Security Director evaluating PII] Is it safe to store user prompts in a Vector Database cache?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It is not safe if the prompts contain Personally Identifiable Information (PII) like names or social security numbers. Before a prompt is converted to a vector or cached, we engineer a PII Redaction layer (using tools like Microsoft Presidio or specialized NLP models). The redaction layer mathematically scrubs the PII (e.g., replacing \"My name is John Doe\" with \"My name is [PERSON]\"). Only the anonymized prompt is vectorized and cached, ensuring absolute GDPR compliance."
@@ -150,7 +149,7 @@ In AI, cache invalidation is complex because the cache is based on semantic mean
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead AI Engineer building the architecture) How do we handle \"Cache Invalidation\" if the underlying data changes?",
+      "name": "[Scenario: Lead AI Engineer building the architecture] How do we handle \"Cache Invalidation\" if the underlying data changes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In AI, cache invalidation is complex because the cache is based on semantic meaning, not explicit keys. If your company updates its return policy from 30 days to 15 days, any cached AI answers mentioning \"30 days\" are now toxic. We engineer event-driven invalidation. When your CMS updates the return policy document in your RAG (Retrieval-Augmented Generation) system, an event is fired that forces the Vector Database to purge all cached answers whose embedding vectors are mathematically clustered near the topic of \"returns and refunds,\" guaranteeing the AI fetches fresh data on the next prompt."
