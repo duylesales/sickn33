@@ -189,8 +189,7 @@ LaunchStudio bevestigde en breidde de bevindingen uit in een gestructureerde rev
 
 **Kosten & Doorlooptijd:** €3.300 (Launch Ready-pakket: gestructureerde review, fixes in toegangscontrole, foutafhandeling, rotatie van geheimen, refactoring, README, CI-controles en AI-instructies) - afgerond in 9 werkdagen.
 
-## Veelgestelde Vragen
-
+## FAQs
 ### Kan een niet-technische oprichter door AI geschreven code beoordelen?
 
 Gedeeltelijk. Gedragstests, zoals testen met twee accounts, ongebruikelijke invoer, offline opslaan en mobiel gebruik, onthullen veel ernstige problemen zonder code te lezen. Signalen in de repository en geautomatiseerde tools voegen meer toe. Voor beveiliging en architectuur blijft een onafhankelijke expertreview vóór de lancering aan te raden.

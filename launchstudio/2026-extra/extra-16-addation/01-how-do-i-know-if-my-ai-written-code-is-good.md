@@ -189,8 +189,7 @@ LaunchStudio confirmed and expanded the findings in a structured review, then fi
 
 **Cost & Timeline:** €3,300 (Launch Ready package: structured review, access control fixes, error handling, secret rotation, refactoring, README, CI checks and AI instructions) - completed in 9 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Can a non-technical founder judge AI-written code?
 
 Partly. Behaviour tests, such as testing with two accounts, unusual input, offline saves and mobile use, reveal many serious problems without reading code. Repository signals and automated tools add more. For security and architecture, an independent expert review is still recommended before launch.
