@@ -3,6 +3,18 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 25
+
+- **Hoàn thành trọn Đợt 2 (`10` - `18`) Cụm `extra-16-addation` (5 bài cuối `14`, `15`, `16`, `17`, `18` chuẩn `1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 5 banner vừa hoàn tất (100% kiểm tra trực quan, đúng 100% chính tả, không phần cứng/laptop)**:
+    - **14 (`14-supabase-rls-fix-service-fixed-price_pic.png`)**: *Smoked-Oak Security Audit Room* - Phòng kiểm toán sàn gỗ sồi tối nắng chiều vàng nhạt bên bảng tường `SUPABASE RLS AUDIT` (`Tables + Views + Buckets`, `Role Matrix Verified`, `Cross-Tenant Leak: 0`).
+    - **15 (`15-stripe-integration-service-for-ai-built-apps_pic.png`)**: *Moss-Green Architectural Lounge Banquette* - Hai founder ngồi ghế nỉ dưới nắng rèm gỗ xem sơ đồ `STRIPE PRODUCTION FLOW` (`Checkout -> Signed Webhook -> Idempotent DB Update -> Active Plan`).
+    - **16 (`16-payment-webhook-fix-service-for-ai-built-apps_pic.png`)**: *Dappled Limestone Office Courtyard* - Góc cao 3/4 ngoài trời sân vườn đá sáng bên bảng di động `WEBHOOK FIX CHECKLIST` (`Verify Signature`, `Deduplicate Event ID`, `Ignore Redirect Trust`, `100% Synced Orders`).
+    - **17 (`17-ai-app-security-hardening-service-before-launch_pic.png`)**: *High-Floor Golden-Hour Glass Studio* - Góc thấp hướng lên trong phòng kính tầng cao giờ hoàng hôn bên bảng tường `PRE-LAUNCH HARDENING` (`Access Control & RLS`, `Secrets Rotation`, `Upload Validation`, `Rate Limits Active`).
+    - **18 (`18-ai-app-performance-optimisation-service_pic.png`)**: *White Limewash Pitched-Skylight Loft* - Xưởng kiến trúc tường trắng mái kính trời xanh bên bảng đối chiếu `PERFORMANCE AUDIT` (`Before: 3.4s Load (No Index)` -> `After: 280ms Load (Indexed + Lean Queries)`).
+  - **Trạng thái cụm `extra-16-addation`**: Đạt **18/100 bài** (liền mạch `01` - `18`, 0 bài sót).
+
 #### Ngày 24
 
 - **Bổ sung Bài `11` Cụm `extra-16-addation` (`1024x576` PNG, Geotag HQ Amsterdam `52.366841, 4.887593`)**:
