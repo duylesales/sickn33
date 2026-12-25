@@ -204,8 +204,7 @@ LaunchStudio bracht Rittenbord naar productie op een eigen domein met Row Level 
 
 **Kosten & Doorlooptijd:** €3.600 (Launch Ready-pakket: productielancering, isolatie per tenant, accounts en MFA, opschonen van eigendom, monitoring en documentatie voor investeerders) - afgerond in 10 werkdagen.
 
-## Veelgestelde Vragen
-
+## FAQs
 ### Financieren investeerders een product dat met Lovable of andere AI-tools is gebouwd?
 
 Veel investeerders wel. Investeerders financieren bedrijven met sterke teams, markten en tractie. Bouwen met AI-tools signaleert snelheid en kapitaalefficiëntie. Waar het om gaat, is of het product wordt gebruikt, verdedigbaar is en vrij is van ernstige technische risico's.

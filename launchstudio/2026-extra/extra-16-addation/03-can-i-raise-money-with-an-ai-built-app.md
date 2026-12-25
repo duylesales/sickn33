@@ -204,8 +204,7 @@ LaunchStudio took Rittenbord to production on its own domain with Row Level Secu
 
 **Cost & Timeline:** €3,600 (Launch Ready package: production launch, tenant isolation, accounts and MFA, ownership clean-up, monitoring and investor documentation) - completed in 10 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Will investors fund a product built with Lovable or other AI tools?
 
 Many will. Investors fund businesses with strong teams, markets and traction. Building with AI tools signals speed and capital efficiency. What matters is whether the product is used, defensible and free of serious technical risks.

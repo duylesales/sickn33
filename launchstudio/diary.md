@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 25
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 03 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/03-can-i-raise-money-with-an-ai-built-app-dutch.md)
+  - **Tiêu đề EN**: *Can I Raise Money With an AI-Built App?*
+  - **Tiêu đề NL**: *Kan Ik Geld Ophalen met een App Gebouwd met AI?*
+  - **Slug Full Title EN / NL**: `can-i-raise-money-with-an-ai-built-app` / `kan-ik-geld-ophalen-met-een-app-gebouwd-met-ai`
+  - **Yoast SEO Focus Keyphrase**: EN: `raise money ai built app` / NL: `geld ophalen ai-app` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), giữ đúng 5 FAQs đồng bộ JSON-LD.
+    - **Geotagging & Metadata**: Sử dụng ảnh `03-can-i-raise-money-with-an-ai-built-app_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2959`).
+    - **Đăng tải bản EN (Post ID: 2960)**: Trạng thái `publish`, danh mục `[26, 4]` (*Strategy*, *Technical*), banner ID `2959`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2961)**: Trạng thái `publish`, danh mục `[43, 41]` (*Strategie*, *Technisch*), kế thừa banner ID `2959`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 03 (extra-16-addation) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/can-i-raise-money-with-an-ai-built-app/](https://launchstudio.eu/en/can-i-raise-money-with-an-ai-built-app/) (Post ID: `2960`)
+    - NL: [https://launchstudio.eu/kan-ik-geld-ophalen-met-een-app-gebouwd-met-ai/](https://launchstudio.eu/kan-ik-geld-ophalen-met-een-app-gebouwd-met-ai/) (Post ID: `2961`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 02 - Cụm Extra 16 Addation) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/02-how-many-users-can-a-supabase-app-handle-dutch.md)
