@@ -103,21 +103,20 @@ Stop letting legacy IT firms chop your codebase into fragile pieces. If you are 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO planning a migration) Why can't microservices just share the same database tables? It seems so much easier.
+## FAQs
+### [Scenario: CTO planning a migration] Why can't microservices just share the same database tables? It seems so much easier.
 Database sharing is the original sin of microservices. If Service A and Service B both write to the `Users` table, you have completely destroyed their autonomy. If Team A wants to add a column to `Users`, they have to schedule a meeting with Team B to make sure the change doesn't break Team B's code. You are locked in a deployment monolith. By enforcing "Database-per-Service," Team A can completely rewrite their database schema without ever talking to Team B, unlocking massive engineering velocity.
 
-### (Scenario: Lead Backend Developer managing data) If services have separate databases, how do I do a simple SQL 'JOIN' across different domains?
+### [Scenario: Lead Backend Developer managing data] If services have separate databases, how do I do a simple SQL 'JOIN' across different domains?
 You don't. You cannot write a SQL `JOIN` across two separate physical databases. This is where eventual consistency and API composition come in. Instead of a database join, your "Backend-For-Frontend" (or an API Gateway/GraphQL layer) makes two rapid, parallel calls to Service A and Service B, and joins the JSON data in memory before sending it to the client. Alternatively, using CQRS (Command Query Responsibility Segregation), a read-replica database subscribes to Kafka events from both services and builds a pre-joined, highly optimized read view.
 
-### (Scenario: VP of Engineering managing distributed teams) What is Eventual Consistency and why do business stakeholders hate it?
+### [Scenario: VP of Engineering managing distributed teams] What is Eventual Consistency and why do business stakeholders hate it?
 Eventual Consistency means that if a user updates their email in the `Users` service, the `Billing` service might not know about it for 50 milliseconds (until the Kafka event arrives). Stakeholders panic because they are used to the immediate, locked consistency of a monolith database. We solve this through architectural education. We prove that a 50ms delay in an email update is a mathematically irrelevant tradeoff for achieving 99.99% overall system uptime and preventing cascading outages.
 
-### (Scenario: QA Manager evaluating testing) How do you test a system where 50 microservices are all talking via asynchronous events?
+### [Scenario: QA Manager evaluating testing] How do you test a system where 50 microservices are all talking via asynchronous events?
 Testing microservices requires abandoning End-to-End monolithic testing and embracing "Contract Testing" (using tools like Pact). Instead of spinning up all 50 services, we write mathematical contracts that define exactly what JSON payload the `Orders` service expects to receive from the `Billing` service. The CI/CD pipeline tests the services in isolation against these contracts. If a developer in `Billing` changes the JSON structure in a way that breaks the contract, the pipeline fails instantly, preventing the bug from ever reaching production.
 
-### (Scenario: IT Director evaluating implementation cost) Do we have to use Kafka for everything? It seems incredibly complex to manage.
+### [Scenario: IT Director evaluating implementation cost] Do we have to use Kafka for everything? It seems incredibly complex to manage.
 Kafka is the gold standard for enterprise event streaming, but it requires significant DevOps expertise to manage (which is why we recommend Managed Kafka like Confluent Cloud or AWS MSK). For smaller bounded contexts or less critical asynchronous tasks, we architect simpler, highly robust message queues using RabbitMQ or AWS SQS/SNS. The architectural principle - asynchronous decoupling - remains the same, but we right-size the infrastructure tool to your specific budget and scale requirements.
 
 <script type="application/ld+json">
@@ -127,7 +126,7 @@ Kafka is the gold standard for enterprise event streaming, but it requires signi
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO planning a migration) Why can't microservices just share the same database tables? It seems so much easier.",
+      "name": "[Scenario: CTO planning a migration] Why can't microservices just share the same database tables? It seems so much easier.",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Database sharing is the original sin of microservices. If Service A and Service B both write to the `Users` table, you have completely destroyed their autonomy. If Team A wants to add a column to `Users`, they have to schedule a meeting with Team B to make sure the change doesn't break Team B's code. You are locked in a deployment monolith. By enforcing \"Database-per-Service,\" Team A can completely rewrite their database schema without ever talking to Team B, unlocking massive engineering velocity."
@@ -135,7 +134,7 @@ Kafka is the gold standard for enterprise event streaming, but it requires signi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer managing data) If services have separate databases, how do I do a simple SQL 'JOIN' across different domains?",
+      "name": "[Scenario: Lead Backend Developer managing data] If services have separate databases, how do I do a simple SQL 'JOIN' across different domains?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You don't. You cannot write a SQL `JOIN` across two separate physical databases. This is where eventual consistency and API composition come in. Instead of a database join, your \"Backend-For-Frontend\" (or an API Gateway/GraphQL layer) makes two rapid, parallel calls to Service A and Service B, and joins the JSON data in memory before sending it to the client. Alternatively, using CQRS (Command Query Responsibility Segregation), a read-replica database subscribes to Kafka events from both services and builds a pre-joined, highly optimized read view."
@@ -143,7 +142,7 @@ Kafka is the gold standard for enterprise event streaming, but it requires signi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing distributed teams) What is Eventual Consistency and why do business stakeholders hate it?",
+      "name": "[Scenario: VP of Engineering managing distributed teams] What is Eventual Consistency and why do business stakeholders hate it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Eventual Consistency means that if a user updates their email in the `Users` service, the `Billing` service might not know about it for 50 milliseconds (until the Kafka event arrives). Stakeholders panic because they are used to the immediate, locked consistency of a monolith database. We solve this through architectural education. We prove that a 50ms delay in an email update is a mathematically irrelevant tradeoff for achieving 99.99% overall system uptime and preventing cascading outages."
@@ -151,7 +150,7 @@ Kafka is the gold standard for enterprise event streaming, but it requires signi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: QA Manager evaluating testing) How do you test a system where 50 microservices are all talking via asynchronous events?",
+      "name": "[Scenario: QA Manager evaluating testing] How do you test a system where 50 microservices are all talking via asynchronous events?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Testing microservices requires abandoning End-to-End monolithic testing and embracing \"Contract Testing\" (using tools like Pact). Instead of spinning up all 50 services, we write mathematical contracts that define exactly what JSON payload the `Orders` service expects to receive from the `Billing` service. The CI/CD pipeline tests the services in isolation against these contracts. If a developer in `Billing` changes the JSON structure in a way that breaks the contract, the pipeline fails instantly, preventing the bug from ever reaching production."
@@ -159,7 +158,7 @@ Kafka is the gold standard for enterprise event streaming, but it requires signi
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating implementation cost) Do we have to use Kafka for everything? It seems incredibly complex to manage.",
+      "name": "[Scenario: IT Director evaluating implementation cost] Do we have to use Kafka for everything? It seems incredibly complex to manage.",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Kafka is the gold standard for enterprise event streaming, but it requires significant DevOps expertise to manage (which is why we recommend Managed Kafka like Confluent Cloud or AWS MSK). For smaller bounded contexts or less critical asynchronous tasks, we architect simpler, highly robust message queues using RabbitMQ or AWS SQS/SNS. The architectural principle - asynchronous decoupling - remains the same, but we right-size the infrastructure tool to your specific budget and scale requirements."

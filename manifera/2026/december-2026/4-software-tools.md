@@ -101,21 +101,20 @@ Stop trying to debug distributed systems with fragmented dashboards. If you are 
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO managing cloud budgets) Is OpenTelemetry a free replacement for Datadog or New Relic?
+## FAQs
+### [Scenario: CTO managing cloud budgets] Is OpenTelemetry a free replacement for Datadog or New Relic?
 No. OpenTelemetry is a standard for *generating* and *collecting* data, not for visualizing it. You still need a backend tool (like Datadog, New Relic, or open-source Grafana/Jaeger) to display the charts and send the alerts. The massive advantage of OTel is that it decouples you from the vendor. You generate the data via free OTel libraries, and you point that data at Datadog. If Datadog doubles their pricing next year, you simply change one line of config to point your OTel data at a cheaper alternative, without rewriting any application code.
 
-### (Scenario: Lead Backend Developer managing APIs) What is the hardest part of implementing Distributed Tracing?
+### [Scenario: Lead Backend Developer managing APIs] What is the hardest part of implementing Distributed Tracing?
 The hardest part is "Context Propagation" across asynchronous boundaries. If Service A makes a simple HTTP call to Service B, passing the `TraceID` in the header is easy. But if Service A publishes a message to a Kafka queue, and Service B reads it 5 minutes later, ensuring that `TraceID` survives the trip through the message broker requires deep instrumentation expertise. If you lose the context at the queue, the trace breaks into two disconnected pieces, and your observability is destroyed.
 
-### (Scenario: SRE Manager configuring alerts) How does OpenTelemetry actually reduce Alert Fatigue?
+### [Scenario: SRE Manager configuring alerts] How does OpenTelemetry actually reduce Alert Fatigue?
 In a fragmented system, if the Database dies, the Database triggers an alert, the API (which can't reach the DB) triggers an alert, and the Frontend (which receives a 500 error) triggers an alert. You get 3 alarms for 1 root cause. With unified tracing, modern APM tools analyze the distributed trace mathematically. They recognize that the API and Frontend errors are downstream symptoms of the Database timeout. The system intelligently suppresses the symptom alerts and fires a single, actionable alert: "Database Timeout."
 
-### (Scenario: VP of Engineering managing code quality) Does adding tracing instrumentation to our code make the application slower?
+### [Scenario: VP of Engineering managing code quality] Does adding tracing instrumentation to our code make the application slower?
 Yes, there is a minor performance overhead (usually around 1-3% CPU impact). However, we engineer "Sampling Strategies" to mitigate this. In a high-traffic enterprise system, you do not need to trace 100% of successful HTTP requests. We configure the OTel Collector at the edge of the network to dynamically sample 100% of *errors* or *slow* requests, but only 5% of normal, healthy requests. This gives you perfect statistical visibility into your system's health while keeping compute overhead practically at zero.
 
-### (Scenario: IT Director evaluating logs) We already have Centralized Logging (ELK Stack). Why do we need Tracing?
+### [Scenario: IT Director evaluating logs] We already have Centralized Logging (ELK Stack). Why do we need Tracing?
 Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot connect to Stripe"). Tracing tells you *why* and *how* the user got there across the entire network. In a microservices architecture, searching through millions of log lines across 10 different servers to manually piece together a single user's failed checkout is excruciatingly slow. Tracing stitches the narrative together automatically. We map the `TraceID` into the ELK logs, allowing you to instantly jump from the high-level trace timeline directly into the specific log error.
 
 <script type="application/ld+json">
@@ -125,7 +124,7 @@ Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO managing cloud budgets) Is OpenTelemetry a free replacement for Datadog or New Relic?",
+      "name": "[Scenario: CTO managing cloud budgets] Is OpenTelemetry a free replacement for Datadog or New Relic?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. OpenTelemetry is a standard for *generating* and *collecting* data, not for visualizing it. You still need a backend tool (like Datadog, New Relic, or open-source Grafana/Jaeger) to display the charts and send the alerts. The massive advantage of OTel is that it decouples you from the vendor. You generate the data via free OTel libraries, and you point that data at Datadog. If Datadog doubles their pricing next year, you simply change one line of config to point your OTel data at a cheaper alternative, without rewriting any application code."
@@ -133,7 +132,7 @@ Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Backend Developer managing APIs) What is the hardest part of implementing Distributed Tracing?",
+      "name": "[Scenario: Lead Backend Developer managing APIs] What is the hardest part of implementing Distributed Tracing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The hardest part is \"Context Propagation\" across asynchronous boundaries. If Service A makes a simple HTTP call to Service B, passing the `TraceID` in the header is easy. But if Service A publishes a message to a Kafka queue, and Service B reads it 5 minutes later, ensuring that `TraceID` survives the trip through the message broker requires deep instrumentation expertise. If you lose the context at the queue, the trace breaks into two disconnected pieces, and your observability is destroyed."
@@ -141,7 +140,7 @@ Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot
     },
     {
       "@type": "Question",
-      "name": "(Scenario: SRE Manager configuring alerts) How does OpenTelemetry actually reduce Alert Fatigue?",
+      "name": "[Scenario: SRE Manager configuring alerts] How does OpenTelemetry actually reduce Alert Fatigue?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a fragmented system, if the Database dies, the Database triggers an alert, the API (which can't reach the DB) triggers an alert, and the Frontend (which receives a 500 error) triggers an alert. You get 3 alarms for 1 root cause. With unified tracing, modern APM tools analyze the distributed trace mathematically. They recognize that the API and Frontend errors are downstream symptoms of the Database timeout. The system intelligently suppresses the symptom alerts and fires a single, actionable alert: \"Database Timeout.\""
@@ -149,7 +148,7 @@ Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing code quality) Does adding tracing instrumentation to our code make the application slower?",
+      "name": "[Scenario: VP of Engineering managing code quality] Does adding tracing instrumentation to our code make the application slower?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, there is a minor performance overhead (usually around 1-3% CPU impact). However, we engineer \"Sampling Strategies\" to mitigate this. In a high-traffic enterprise system, you do not need to trace 100% of successful HTTP requests. We configure the OTel Collector at the edge of the network to dynamically sample 100% of *errors* or *slow* requests, but only 5% of normal, healthy requests. This gives you perfect statistical visibility into your system's health while keeping compute overhead practically at zero."
@@ -157,7 +156,7 @@ Logs tell you *what* happened in a single isolated service (e.g., "Error: Cannot
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating logs) We already have Centralized Logging (ELK Stack). Why do we need Tracing?",
+      "name": "[Scenario: IT Director evaluating logs] We already have Centralized Logging (ELK Stack). Why do we need Tracing?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Logs tell you *what* happened in a single isolated service (e.g., \"Error: Cannot connect to Stripe\"). Tracing tells you *why* and *how* the user got there across the entire network. In a microservices architecture, searching through millions of log lines across 10 different servers to manually piece together a single user's failed checkout is excruciatingly slow. Tracing stitches the narrative together automatically. We map the `TraceID` into the ELK logs, allowing you to instantly jump from the high-level trace timeline directly into the specific log error."

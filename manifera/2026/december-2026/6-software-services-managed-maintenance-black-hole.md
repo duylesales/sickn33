@@ -105,21 +105,20 @@ Stop paying expensive hourly rates for engineers to restart broken servers. If y
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO optimizing OpEx) Does self-healing mean we don't need DevOps engineers anymore?
+## FAQs
+### [Scenario: CTO optimizing OpEx] Does self-healing mean we don't need DevOps engineers anymore?
 You still need DevOps engineers, but their role fundamentally changes. In a legacy system, DevOps is reactive ("The server is down, go fix it"). In a Kubernetes system, DevOps is proactive ("How do we write a better Helm chart to make deployments faster?"). You eliminate the low-level, soul-crushing toil of server restarts. Your highly paid DevOps talent focuses entirely on automating deployments and optimizing cloud costs, which actually drives business value.
 
-### (Scenario: VP of Engineering managing legacy code) Our legacy monolithic app has terrible memory leaks. Will Kubernetes fix the memory leak?
+### [Scenario: VP of Engineering managing legacy code] Our legacy monolithic app has terrible memory leaks. Will Kubernetes fix the memory leak?
 No. Kubernetes is an orchestrator, not a magic code fixer. The memory leak in your Node.js or Java application will still exist. However, Kubernetes *mitigates the symptom* flawlessly. We set a hard memory limit on the Docker container (e.g., 500MB). When the leaky app hits 501MB, Kubernetes ruthlessly kills it and starts a fresh one. The leak is still there, but your system never goes down. It buys your development team months of breathing room to actually find and fix the root cause of the leak without suffering production outages.
 
-### (Scenario: IT Director evaluating cloud platforms) Do we need to build our own Kubernetes cluster from scratch? I hear that's incredibly difficult.
+### [Scenario: IT Director evaluating cloud platforms] Do we need to build our own Kubernetes cluster from scratch? I hear that's incredibly difficult.
 Building "Bare Metal" Kubernetes is intensely difficult and usually a mistake for 99% of companies. We exclusively use Managed Kubernetes services provided by the cloud vendors (AWS EKS, Google GKE, Azure AKS). The cloud provider handles the brutal complexity of the Control Plane (the master nodes). Our team focuses entirely on the "Worker Nodes" and the deployment manifests. This gives you all the self-healing power of Kubernetes with a fraction of the maintenance headache.
 
-### (Scenario: Lead Developer managing APIs) What is the difference between a Liveness Probe and a Readiness Probe?
+### [Scenario: Lead Developer managing APIs] What is the difference between a Liveness Probe and a Readiness Probe?
 They serve two critical, distinct functions. A **Liveness Probe** checks if the app is dead. If it fails, Kubernetes kills the container and restarts it. A **Readiness Probe** checks if the app is currently too busy to handle *more* traffic (e.g., it is running a heavy database query). If the Readiness Probe fails, Kubernetes doesn't kill the container; it simply stops sending new web traffic to it until it recovers, preventing the app from being overwhelmed and crashing.
 
-### (Scenario: CISO auditing security) If containers are constantly being killed and recreated by Kubernetes, doesn't that make forensic security audits impossible?
+### [Scenario: CISO auditing security] If containers are constantly being killed and recreated by Kubernetes, doesn't that make forensic security audits impossible?
 If architected poorly, yes, because the logs disappear when the container dies. This is why Self-Healing infrastructure *must* be paired with Centralized Logging. We architect a DaemonSet (like FluentBit or Datadog Agent) that runs on every Kubernetes node. The millisecond your application writes a log line, the agent streams it to a secure, centralized vault (like Elasticsearch or AWS CloudWatch) *before* the container has a chance to crash. Your forensic trail is perfectly preserved, even if the container is destroyed.
 
 <script type="application/ld+json">
@@ -129,7 +128,7 @@ If architected poorly, yes, because the logs disappear when the container dies. 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO optimizing OpEx) Does self-healing mean we don't need DevOps engineers anymore?",
+      "name": "[Scenario: CTO optimizing OpEx] Does self-healing mean we don't need DevOps engineers anymore?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You still need DevOps engineers, but their role fundamentally changes. In a legacy system, DevOps is reactive (\"The server is down, go fix it\"). In a Kubernetes system, DevOps is proactive (\"How do we write a better Helm chart to make deployments faster?\"). You eliminate the low-level, soul-crushing toil of server restarts. Your highly paid DevOps talent focuses entirely on automating deployments and optimizing cloud costs, which actually drives business value."
@@ -137,7 +136,7 @@ If architected poorly, yes, because the logs disappear when the container dies. 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing legacy code) Our legacy monolithic app has terrible memory leaks. Will Kubernetes fix the memory leak?",
+      "name": "[Scenario: VP of Engineering managing legacy code] Our legacy monolithic app has terrible memory leaks. Will Kubernetes fix the memory leak?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Kubernetes is an orchestrator, not a magic code fixer. The memory leak in your Node.js or Java application will still exist. However, Kubernetes *mitigates the symptom* flawlessly. We set a hard memory limit on the Docker container (e.g., 500MB). When the leaky app hits 501MB, Kubernetes ruthlessly kills it and starts a fresh one. The leak is still there, but your system never goes down. It buys your development team months of breathing room to actually find and fix the root cause of the leak without suffering production outages."
@@ -145,7 +144,7 @@ If architected poorly, yes, because the logs disappear when the container dies. 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating cloud platforms) Do we need to build our own Kubernetes cluster from scratch? I hear that's incredibly difficult.",
+      "name": "[Scenario: IT Director evaluating cloud platforms] Do we need to build our own Kubernetes cluster from scratch? I hear that's incredibly difficult.",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Building \"Bare Metal\" Kubernetes is intensely difficult and usually a mistake for 99% of companies. We exclusively use Managed Kubernetes services provided by the cloud vendors (AWS EKS, Google GKE, Azure AKS). The cloud provider handles the brutal complexity of the Control Plane (the master nodes). Our team focuses entirely on the \"Worker Nodes\" and the deployment manifests. This gives you all the self-healing power of Kubernetes with a fraction of the maintenance headache."
@@ -153,7 +152,7 @@ If architected poorly, yes, because the logs disappear when the container dies. 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead Developer managing APIs) What is the difference between a Liveness Probe and a Readiness Probe?",
+      "name": "[Scenario: Lead Developer managing APIs] What is the difference between a Liveness Probe and a Readiness Probe?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "They serve two critical, distinct functions. A **Liveness Probe** checks if the app is dead. If it fails, Kubernetes kills the container and restarts it. A **Readiness Probe** checks if the app is currently too busy to handle *more* traffic (e.g., it is running a heavy database query). If the Readiness Probe fails, Kubernetes doesn't kill the container; it simply stops sending new web traffic to it until it recovers, preventing the app from being overwhelmed and crashing."
@@ -161,7 +160,7 @@ If architected poorly, yes, because the logs disappear when the container dies. 
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO auditing security) If containers are constantly being killed and recreated by Kubernetes, doesn't that make forensic security audits impossible?",
+      "name": "[Scenario: CISO auditing security] If containers are constantly being killed and recreated by Kubernetes, doesn't that make forensic security audits impossible?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If architected poorly, yes, because the logs disappear when the container dies. This is why Self-Healing infrastructure *must* be paired with Centralized Logging. We architect a DaemonSet (like FluentBit or Datadog Agent) that runs on every Kubernetes node. The millisecond your application writes a log line, the agent streams it to a secure, centralized vault (like Elasticsearch or AWS CloudWatch) *before* the container has a chance to crash. Your forensic trail is perfectly preserved, even if the container is destroyed."

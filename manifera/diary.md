@@ -4,6 +4,24 @@
 
 ### Tháng 12
 
+#### Ngày 25
+
+- **Đăng tải hàng loạt 10 bài viết Manifera (`november-2026` Bài `55`, `56` và `december-2026` Bài `1` - `8`) lên website Manifera (`www.manifera.com`) ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`) & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Pre-Flight Duplicate Check**: Kiểm tra trực tiếp cả 10/10 bài trên `www.manifera.com` (`status="any"`), xác nhận 0/10 bài trùng lặp trước khi đăng.
+  - **Chuẩn hóa Markdown (`december-2026` #1 - #8)**: Đổi heading `## Frequently Asked Questions (FAQ)` thành `## FAQs`, chuẩn hóa `(Scenario: ...)` thành `[Scenario: ...]` trên cả nội dung và JSON-LD (đủ 5 FAQs đồng bộ, 0 em dash / en dash).
+  - **Kết quả Upload (10/10 thành công, 0 lỗi)**:
+    - `november-2026` `#55` ([55-software-development-agency.md](file:///Users/duyle/sickn33/manifera/2026/november-2026/55-software-development-agency.md)): Post ID `26820` (Media `26819`, Categories `[12, 25]`) - https://www.manifera.com/?p=26820
+    - `november-2026` `#56` ([56-app-development-company.md](file:///Users/duyle/sickn33/manifera/2026/november-2026/56-app-development-company.md)): Post ID `26822` (Media `26821`, Categories `[7, 12]`) - https://www.manifera.com/?p=26822
+    - `december-2026` `#1` ([1-development-tools.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/1-development-tools.md)): Post ID `26824` (Media `26823`, Categories `[12, 25]`) - https://www.manifera.com/?p=26824
+    - `december-2026` `#2` ([2-it-companies-software-development.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/2-it-companies-software-development.md)): Post ID `26826` (Media `26825`, Categories `[12, 25]`) - https://www.manifera.com/?p=26826
+    - `december-2026` `#3` ([3-software-developer-stages.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/3-software-developer-stages.md)): Post ID `26828` (Media `26827`, Categories `[12, 25]`) - https://www.manifera.com/?p=26828
+    - `december-2026` `#4` ([4-software-tools.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/4-software-tools.md)): Post ID `26830` (Media `26829`, Categories `[12, 25]`) - https://www.manifera.com/?p=26830
+    - `december-2026` `#5` ([5-developer-tooling.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/5-developer-tooling.md)): Post ID `26832` (Media `26831`, Categories `[12, 25]`) - https://www.manifera.com/?p=26832
+    - `december-2026` `#6` ([6-software-services-managed-maintenance-black-hole.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/6-software-services-managed-maintenance-black-hole.md)): Post ID `26834` (Media `26833`, Categories `[12, 25]`) - https://www.manifera.com/?p=26834
+    - `december-2026` `#7` ([7-application-software.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/7-application-software.md)): Post ID `26836` (Media `26835`, Categories `[12, 25]`) - https://www.manifera.com/?p=26836
+    - `december-2026` `#8` ([8-software-stack-hype-driven-recruitment-risk.md](file:///Users/duyle/sickn33/manifera/2026/december-2026/8-software-stack-hype-driven-recruitment-risk.md)): Post ID `26838` (Media `26837`, Categories `[12, 25]`) - https://www.manifera.com/?p=26838
+  - **Content Inventory**: Đánh dấu `✅` vào cột `"Đã Post lên"` cho 10 bài trên trong [`manifera/content_inventory.md`](file:///Users/duyle/sickn33/manifera/content_inventory.md). Cụm `november-2026` đạt **60/60 (100% hoàn tất)**; cụm `december-2026` đã đăng **8/12 bài có hình** (còn `#9` - `#12`).
+
 #### Ngày 21
 
 - **Hoàn thành 100% (60/60 bài) bộ ảnh minh họa siêu thực bản sắc riêng Manifera Hybrid Hub cho cụm `manifera/2026/november-2026/` - 2 bài cuối (`55`, `56`) chuẩn `1376x768` JPEG kèm Geotag HQ Amsterdam (`52.366841, 4.887593`)**:

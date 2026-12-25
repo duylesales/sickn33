@@ -94,21 +94,20 @@ Stop assuming your internal network is safe from attack. If you are a CISO, Ente
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### (Scenario: CTO managing cloud architecture) What exactly is a "Sidecar Proxy" and why does Istio need it?
+## FAQs
+### [Scenario: CTO managing cloud architecture] What exactly is a "Sidecar Proxy" and why does Istio need it?
 In a traditional architecture, if Service A wants to talk to Service B, it requires custom code (retry logic, encryption) written by a developer. In a Service Mesh, we inject a tiny, invisible proxy server (the "Sidecar," typically Envoy) physically alongside the microservice container. The microservice simply sends a plain HTTP request to `localhost`. The Sidecar intercepts it, encrypts it (mTLS), routes it securely to Service B's Sidecar, which decrypts it and hands it to Service B. The developers write zero security code; the infrastructure handles it all.
 
-### (Scenario: VP of Engineering managing performance) If every internal request has to be encrypted and decrypted by proxies, doesn't that make the app incredibly slow?
+### [Scenario: VP of Engineering managing performance] If every internal request has to be encrypted and decrypted by proxies, doesn't that make the app incredibly slow?
 There is a minor latency overhead, usually between 1-3 milliseconds per request due to the cryptographic handshake. However, modern proxies (like Envoy) are written in highly optimized C++ and handle this encryption at extreme speed. In an enterprise context, a 2ms delay on a backend API call is mathematically irrelevant compared to the massive, existential security benefit of having 100% of your internal data traffic encrypted and audited.
 
-### (Scenario: CISO evaluating compliance) How does mTLS help us with GDPR or HIPAA compliance?
+### [Scenario: CISO evaluating compliance] How does mTLS help us with GDPR or HIPAA compliance?
 Data privacy laws mandate that sensitive data must be encrypted "in transit." Historically, companies only encrypted data from the user's browser to the load balancer (HTTPS), but left the internal traffic unencrypted. Modern auditors recognize this flaw. By enforcing mTLS via a Service Mesh, you can mathematically prove to an auditor that patient data (HIPAA) or user data (GDPR) is fully encrypted not just on the public internet, but as it travels between your internal servers, satisfying the strictest compliance mandates.
 
-### (Scenario: Lead DevOps Engineer scaling teams) Isn't managing thousands of mTLS certificates a total nightmare?
+### [Scenario: Lead DevOps Engineer scaling teams] Isn't managing thousands of mTLS certificates a total nightmare?
 If done manually, it is impossible. Certificates expire, and rotating them manually causes massive outages. This is the primary value of a Service Mesh like Istio. The "Control Plane" of the mesh acts as an automated Certificate Authority (CA). It automatically generates, distributes, and rotates the cryptographic certificates for every single microservice every few hours, completely invisibly. You achieve military-grade security with zero operational overhead for the DevOps team.
 
-### (Scenario: IT Director evaluating migration costs) Can we implement a Service Mesh on our old VM-based legacy software, or do we need Kubernetes?
+### [Scenario: IT Director evaluating migration costs] Can we implement a Service Mesh on our old VM-based legacy software, or do we need Kubernetes?
 Technically, you can run Istio on Virtual Machines, but it is exceptionally painful to manage. The true power of a Service Mesh is unlocked when paired with Kubernetes, because K8s handles the automated injection of the Sidecar proxies. Our standard modernization path is to first containerize your legacy application (Docker), deploy it to Kubernetes, and *then* wrap it in the Service Mesh. This provides a clean, predictable path to Zero-Trust without rewriting the legacy business logic.
 
 <script type="application/ld+json">
@@ -118,7 +117,7 @@ Technically, you can run Istio on Virtual Machines, but it is exceptionally pain
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "(Scenario: CTO managing cloud architecture) What exactly is a \"Sidecar Proxy\" and why does Istio need it?",
+      "name": "[Scenario: CTO managing cloud architecture] What exactly is a \"Sidecar Proxy\" and why does Istio need it?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "In a traditional architecture, if Service A wants to talk to Service B, it requires custom code (retry logic, encryption) written by a developer. In a Service Mesh, we inject a tiny, invisible proxy server (the \"Sidecar,\" typically Envoy) physically alongside the microservice container. The microservice simply sends a plain HTTP request to `localhost`. The Sidecar intercepts it, encrypts it (mTLS), routes it securely to Service B's Sidecar, which decrypts it and hands it to Service B. The developers write zero security code; the infrastructure handles it all."
@@ -126,7 +125,7 @@ Technically, you can run Istio on Virtual Machines, but it is exceptionally pain
     },
     {
       "@type": "Question",
-      "name": "(Scenario: VP of Engineering managing performance) If every internal request has to be encrypted and decrypted by proxies, doesn't that make the app incredibly slow?",
+      "name": "[Scenario: VP of Engineering managing performance] If every internal request has to be encrypted and decrypted by proxies, doesn't that make the app incredibly slow?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "There is a minor latency overhead, usually between 1-3 milliseconds per request due to the cryptographic handshake. However, modern proxies (like Envoy) are written in highly optimized C++ and handle this encryption at extreme speed. In an enterprise context, a 2ms delay on a backend API call is mathematically irrelevant compared to the massive, existential security benefit of having 100% of your internal data traffic encrypted and audited."
@@ -134,7 +133,7 @@ Technically, you can run Istio on Virtual Machines, but it is exceptionally pain
     },
     {
       "@type": "Question",
-      "name": "(Scenario: CISO evaluating compliance) How does mTLS help us with GDPR or HIPAA compliance?",
+      "name": "[Scenario: CISO evaluating compliance] How does mTLS help us with GDPR or HIPAA compliance?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Data privacy laws mandate that sensitive data must be encrypted \"in transit.\" Historically, companies only encrypted data from the user's browser to the load balancer (HTTPS), but left the internal traffic unencrypted. Modern auditors recognize this flaw. By enforcing mTLS via a Service Mesh, you can mathematically prove to an auditor that patient data (HIPAA) or user data (GDPR) is fully encrypted not just on the public internet, but as it travels between your internal servers, satisfying the strictest compliance mandates."
@@ -142,7 +141,7 @@ Technically, you can run Istio on Virtual Machines, but it is exceptionally pain
     },
     {
       "@type": "Question",
-      "name": "(Scenario: Lead DevOps Engineer scaling teams) Isn't managing thousands of mTLS certificates a total nightmare?",
+      "name": "[Scenario: Lead DevOps Engineer scaling teams] Isn't managing thousands of mTLS certificates a total nightmare?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "If done manually, it is impossible. Certificates expire, and rotating them manually causes massive outages. This is the primary value of a Service Mesh like Istio. The \"Control Plane\" of the mesh acts as an automated Certificate Authority (CA). It automatically generates, distributes, and rotates the cryptographic certificates for every single microservice every few hours, completely invisibly. You achieve military-grade security with zero operational overhead for the DevOps team."
@@ -150,7 +149,7 @@ Technically, you can run Istio on Virtual Machines, but it is exceptionally pain
     },
     {
       "@type": "Question",
-      "name": "(Scenario: IT Director evaluating migration costs) Can we implement a Service Mesh on our old VM-based legacy software, or do we need Kubernetes?",
+      "name": "[Scenario: IT Director evaluating migration costs] Can we implement a Service Mesh on our old VM-based legacy software, or do we need Kubernetes?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Technically, you can run Istio on Virtual Machines, but it is exceptionally painful to manage. The true power of a Service Mesh is unlocked when paired with Kubernetes, because K8s handles the automated injection of the Sidecar proxies. Our standard modernization path is to first containerize your legacy application (Docker), deploy it to Kubernetes, and *then* wrap it in the Service Mesh. This provides a clean, predictable path to Zero-Trust without rewriting the legacy business logic."
