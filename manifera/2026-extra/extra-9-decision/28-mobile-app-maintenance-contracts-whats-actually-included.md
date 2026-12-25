@@ -73,8 +73,7 @@ One clause determines how trapped you are if a maintenance relationship sours, a
 
 Without this clause explicit and in writing, switching maintenance vendors becomes a multi-week discovery project even when the underlying code is fine, simply because institutional knowledge about which OS quirks were already patched, which SDK versions are pinned for a reason, and which API keys belong to which service lives only in the outgoing vendor's head. Ask directly: "If we terminated this maintenance contract next month, what exactly would we receive, and how many days' notice does your side require to hand it over cleanly?" A vendor with a real answer, including a stated handover timeline (commonly 2-3 weeks for a clean transition), is protecting your long-term flexibility; a vendor who has never been asked this question before is revealing that their maintenance relationships are not designed to end gracefully.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What should a mobile app maintenance contract typically cost?
 Industry-standard retainers run 15-20% of the original build cost annually for standard coverage, scaling toward 20-25% for apps with heavier integrations or faster release cadences. A quote significantly below 10% usually signals underscoped coverage that surfaces later as expensive change orders.
 

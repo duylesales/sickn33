@@ -73,8 +73,7 @@ Not all headless CMS platforms carry the same cost or lock-in profile, and this 
 
 For a WordPress-heavy content team not ready for a full rebuild, a decoupled approach - keeping WordPress as the content backend and exposing it via WPGraphQL or the REST API to a modern frontend framework - is a middle path worth demanding your vendor evaluate before defaulting to a full headless platform migration. This preserves your editorial team's familiar WYSIWYG interface while gaining a faster, more secure frontend, typically at 40-60% of the cost of migrating to an entirely new headless platform, since you're not re-training editors or rebuilding your content model from scratch.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is a headless CMS always cheaper than a traditional CMS?
 No. Headless architecture typically shifts cost from CMS licensing toward custom frontend engineering, often running 20-35% higher upfront for a mid-size content site. The cost advantage of headless comes later, through omnichannel content reuse, not from a lower initial build cost.
 
@@ -90,16 +89,16 @@ Likely yes. Headless platforms typically decouple content entry from visual prev
 ### How can I tell if a vendor's CMS recommendation is based on my needs or their staffing?
 A vendor should walk through your channel count, editorial team's technical comfort, and content velocity before recommending an architecture. A recommendation offered within the first pitch call, before those questions are asked, likely reflects the vendor's staffing convenience rather than your actual fit.
 
-### (Scenario: WordPress team wants headless benefits without a full rebuild) Can we get headless-style flexibility without abandoning WordPress entirely?
+### [Scenario: WordPress team wants headless benefits without a full rebuild] Can we get headless-style flexibility without abandoning WordPress entirely?
 Yes, through a decoupled approach that keeps WordPress as the content backend while exposing it via WPGraphQL or the REST API to a modern frontend framework. This preserves your editorial team's familiar WYSIWYG interface while gaining faster, more secure delivery, typically at 40-60% of the cost of a full headless platform migration.
 
-### (Scenario: comparing named headless vendors like Contentful, Sanity, and Strapi) How do we choose between specific headless CMS vendors like Contentful, Sanity, and Strapi?
+### [Scenario: comparing named headless vendors like Contentful, Sanity, and Strapi] How do we choose between specific headless CMS vendors like Contentful, Sanity, and Strapi?
 Contentful's usage-based pricing can grow expensive for high-traffic sites and needs modeling before signing; Sanity offers real-time collaborative editing but uses a proprietary query language; Strapi is open-source and self-hostable, avoiding per-call fees but shifting hosting responsibility to your team. Match the vendor's pricing model and editorial tooling to your actual traffic volume and team's technical comfort, not brand recognition.
 
-### (Scenario: partner API consuming the same content feed as the public website) Will exposing our content via a headless API to a partner create rate-limit or reliability risk for our own website?
+### [Scenario: partner API consuming the same content feed as the public website] Will exposing our content via a headless API to a partner create rate-limit or reliability risk for our own website?
 It can if the partner-facing API and your website's frontend share the same content API tier without separate rate limiting, since a partner's traffic spike could degrade response times for your own site. Ask your vendor to architect separate API keys or caching layers per consumer so a third party's usage pattern can't affect your website's performance.
 
-### (Scenario: concern about vendor lock-in with a proprietary headless platform) How do we avoid getting locked into a proprietary headless CMS vendor?
+### [Scenario: concern about vendor lock-in with a proprietary headless platform] How do we avoid getting locked into a proprietary headless CMS vendor?
 Favor platforms with standard content export capabilities and avoid deeply coupling your frontend to a vendor's proprietary query language or SDK without an abstraction layer in between. Ask any vendor finalist what a migration off their recommended platform would actually involve two years from now, and treat a vague answer as a signal worth weighing against the platform's other advantages.
 
 <script type="application/ld+json">

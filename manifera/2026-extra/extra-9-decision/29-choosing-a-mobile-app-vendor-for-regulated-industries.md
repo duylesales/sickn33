@@ -65,8 +65,7 @@ Manifera has delivered mobile and web applications for healthcare and fintech cl
 
 If you are building a health or fintech app and need a vendor who can answer these questions with specifics rather than reassurance, [schedule a compliance-focused consultation with our Amsterdam team](https://www.manifera.com/contact-us/) before you commit to a finalist.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's the difference between a vendor claiming GDPR compliance and actually being able to build a compliant regulated app?
 A generic GDPR claim usually reflects standard website-level practices like cookie consent. A vendor genuinely capable of regulated app development can describe, specifically, how they implement data minimization at the schema level and handle data subject access or erasure requests programmatically across a full data pipeline, not just in policy documents.
 

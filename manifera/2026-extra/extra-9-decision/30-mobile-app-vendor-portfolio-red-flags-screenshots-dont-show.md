@@ -69,8 +69,7 @@ Manifera's portfolio reflects real, currently-maintained apps with live store pr
 
 If you are finalizing a vendor shortlist and want a due-diligence call with our actual delivery team rather than an account manager, [reach out to Manifera's Amsterdam office](https://www.manifera.com/contact-us/) - we'll connect you directly with the engineers who would work on your project.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How can I verify a mobile app vendor's portfolio is genuine?
 Look up the live App Store or Google Play listing for portfolio apps directly rather than relying on screenshots, and check the current star rating, review volume, and last update date. Also confirm the store's listed developer name matches the client company, which tells you whether the agency actually delivered full product ownership.
 

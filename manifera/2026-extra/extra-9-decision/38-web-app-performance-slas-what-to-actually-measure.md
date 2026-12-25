@@ -77,8 +77,7 @@ Manifera structures performance SLAs around real user monitoring data and specif
 
 If your current vendor contract's performance language would not survive the scrutiny above, [talk to our Amsterdam team](https://www.manifera.com/contact-us/) about what a measurable, enforceable SLA should look like for your specific traffic patterns and business criticality.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What uptime percentage should a web app SLA guarantee?
 99.9% allows roughly 43 minutes of downtime monthly, 99.95% allows roughly 22 minutes, and 99.99% allows roughly 4 minutes. The specific percentage matters less than how it is measured - insist on a named, independent monitoring tool and a clear definition of what counts as downtime, including partial outages.
 
@@ -94,16 +93,16 @@ A reasonable SLA requires vendor acknowledgment within 15-30 minutes of a full o
 ### What happens if a vendor misses the SLA?
 A real SLA includes an automatic service credit schedule - a percentage of the monthly fee credited back per breach tier - applied upon a documented breach without requiring renewed negotiation each time. An SLA with no defined consequence is not an enforceable commitment.
 
-### (Scenario: checkout fails because a third-party payment gateway went down, not the vendor's own servers) Does our web app SLA cover downtime caused by a third-party payment gateway or CDN outage?
+### [Scenario: checkout fails because a third-party payment gateway went down, not the vendor's own servers] Does our web app SLA cover downtime caused by a third-party payment gateway or CDN outage?
 Only if the contract explicitly says so - most SLAs cover only the vendor's own infrastructure by default. Require a defined fallback behavior for known third-party dependencies on your critical paths, plus a mandatory incident postmortem for any customer-facing failure regardless of whether the root cause was the vendor's own code or a third-party service.
 
-### (Scenario: multi-region web app serving EU and US customers from different data centers) Should our SLA define separate load-time targets per geographic region?
+### [Scenario: multi-region web app serving EU and US customers from different data centers] Should our SLA define separate load-time targets per geographic region?
 Yes, if you serve customers from more than one region off different infrastructure, since a single blended p95 load-time target can hide a region performing well below acceptable while another compensates in the average. Require region-specific RUM data and separate SLA targets for each major market you serve.
 
-### (Scenario: significant share of traffic on mobile devices over throttled or unreliable connections) Should the SLA set different performance targets for mobile versus desktop users?
+### [Scenario: significant share of traffic on mobile devices over throttled or unreliable connections] Should the SLA set different performance targets for mobile versus desktop users?
 Yes - mobile sessions, particularly on throttled 4G or spotty connections, routinely show p95 load times 1.5-2x higher than desktop on the same page, and a blended target lets mobile performance degrade unnoticed. Ask for mobile and desktop RUM data segmented separately in SLA reporting, not a single combined figure.
 
-### (Scenario: vendor wants to cap total service credits at a low ceiling) How much should we let a vendor cap total SLA credit liability?
+### [Scenario: vendor wants to cap total service credits at a low ceiling] How much should we let a vendor cap total SLA credit liability?
 A common vendor-favorable structure caps total monthly credits at 100% of that month's fee, which is reasonable as a ceiling but should never be set lower without strong justification, since a lower cap removes the vendor's financial incentive to prioritize fixing chronic, lower-severity issues. Push back on any cap under 100% of monthly fees for a business-critical web application.
 
 <script type="application/ld+json">

@@ -63,8 +63,7 @@ It also helps to write these five requests down and send them to every finalist 
 
 Get a custom team proposal within 48 hours - no obligation, no jargon, just a clear answer about scope, team, and cost for your specific project.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is the biggest red flag when choosing a web development company as a non-technical founder?
 The biggest red flag is a vendor who agrees with everything in your discovery call without asking clarifying or challenging questions, since it usually signals they're optimizing for closing the sale rather than understanding your actual problem. A partner worth hiring will push back gently on scope or requirements before you've even signed.
 
