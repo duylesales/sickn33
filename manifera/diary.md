@@ -4,6 +4,24 @@
 
 ### Tháng 12
 
+#### Ngày 29
+
+- **Đăng tải tiếp lô 5 gồm 10 bài viết Manifera (`extra-9-decision` Bài `51` - `60`) lên `www.manifera.com` ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`), Category xác minh trực tiếp & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Pre-Flight Duplicate Check**: Kiểm tra trực tiếp 10/10 bài trên `www.manifera.com`, xác nhận 0/10 bài trùng lặp.
+  - **Chuẩn hóa & Geotag**: Chuẩn hóa `## FAQs` và `[Scenario: ...]` cho cả 10 bài; gắn GPS Amsterdam HQ (`52.366841, 4.887593`) + EXIF metadata cho toàn bộ 10 banner (`0117b3a2`).
+  - **Kết quả Upload (10/10 thành công, đã xác minh trực tiếp Category `[12, 25]` trên WordPress)**:
+    - `extra-9-decision` `#51` ([51-choosing-a-devops-software-partner-pipeline-audit.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/51-choosing-a-devops-software-partner-pipeline-audit.md)): Post ID `26924` (Media `26923`, Categories `[12, 25]`) - https://www.manifera.com/?p=26924
+    - `extra-9-decision` `#52` ([52-deployment-in-software-contracts-sla-downtime.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/52-deployment-in-software-contracts-sla-downtime.md)): Post ID `26926` (Media `26925`, Categories `[12, 25]`) - https://www.manifera.com/?p=26926
+    - `extra-9-decision` `#53` ([53-development-in-the-cloud-migration-partner-gdpr.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/53-development-in-the-cloud-migration-partner-gdpr.md)): Post ID `26929` (Media `26928`, Categories `[12, 25]`) - https://www.manifera.com/?p=26929
+    - `extra-9-decision` `#54` ([54-software-stack-lock-in-vendor-decision.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/54-software-stack-lock-in-vendor-decision.md)): Post ID `26931` (Media `26930`, Categories `[12, 25]`) - https://www.manifera.com/?p=26931
+    - `extra-9-decision` `#55` ([55-hiring-a-cloud-software-developer-vs-migration-partner.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/55-hiring-a-cloud-software-developer-vs-migration-partner.md)): Post ID `26933` (Media `26932`, Categories `[12, 25]`) - https://www.manifera.com/?p=26933
+    - `extra-9-decision` `#56` ([56-multi-cloud-vs-single-cloud-the-vendor-decision-behind-architecture.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/56-multi-cloud-vs-single-cloud-the-vendor-decision-behind-architecture.md)): Post ID `26935` (Media `26934`, Categories `[12, 25]`) - https://www.manifera.com/?p=26935
+    - `extra-9-decision` `#57` ([57-incident-response-slas-what-devops-vendors-promise-vs-deliver.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/57-incident-response-slas-what-devops-vendors-promise-vs-deliver.md)): Post ID `26937` (Media `26936`, Categories `[12, 25]`) - https://www.manifera.com/?p=26937
+    - `extra-9-decision` `#58` ([58-cloud-cost-optimization-audits-vendor-questions-that-save-money.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/58-cloud-cost-optimization-audits-vendor-questions-that-save-money.md)): Post ID `26939` (Media `26938`, Categories `[12, 25]`) - https://www.manifera.com/?p=26939
+    - `extra-9-decision` `#59` ([59-choosing-a-devops-partner-for-a-kubernetes-migration.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/59-choosing-a-devops-partner-for-a-kubernetes-migration.md)): Post ID `26942` (Media `26941`, Categories `[12, 25]`) - https://www.manifera.com/?p=26942
+    - `extra-9-decision` `#60` ([60-vendor-access-controls-before-handing-over-cloud-credentials.md](file:///Users/duyle/sickn33/manifera/2026-extra/extra-9-decision/60-vendor-access-controls-before-handing-over-cloud-credentials.md)): Post ID `26944` (Media `26943`, Categories `[12, 25]`) - https://www.manifera.com/?p=26944
+  - **Content Inventory**: Đánh dấu `✅` cho 10 bài trên trong [`manifera/extra-content_inventory.md`](file:///Users/duyle/sickn33/manifera/extra-content_inventory.md). Cụm `extra-9-decision` đạt **60/100 bài (`#01 - #60` liền mạch 100%)**; tổng cộng còn **175 bài có hình chưa đăng** (`extra-9-decision`: 40, `extra-10-decision`: 96, `extra-11-decision`: 39).
+
 #### Ngày 25
 
 - **Đăng tải tiếp lô 4 gồm 10 bài viết Manifera (`extra-9-decision` Bài `39 - 40, 43 - 50`) lên `www.manifera.com` ở trạng thái `draft` kèm Pre-Flight Check, Geotag HQ Amsterdam (`52.366841, 4.887593`), Category xác minh trực tiếp & Yoast SEO (`upload_to_wordpress.py`)**:
