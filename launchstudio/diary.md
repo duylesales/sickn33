@@ -11,7 +11,8 @@
     - **22 (`22-post-launch-support-plan-for-ai-built-apps_pic.png`)**: *Warm Pine-Timber Studio OTS* - Góc qua vai hai thành viên bên bảng treo tường `POST-LAUNCH SUPPORT` (`First 48h Included` | `Fixed-Price Ad-Hoc` | `Monthly Care Retainer`).
     - **23 (`23-gdpr-compliance-implementation-service-for-saas_pic.png`)**: *European Walnut Legal-Tech Reading Room 3/4* - Góc rộng phòng gỗ óc chó nhìn ra nhà kênh Amsterdam, chuyên gia pháp lý & kiến trúc sư đứng cạnh giá vẽ gỗ trình bày bảng `GDPR TECHNICAL SCOPE` (`Personal Data Inventory` / `EU Storage & Retention` / `Export & Delete Flows`).
     - **24 (`24-enterprise-readiness-package-sso-audit-logs-and-security-review_pic.png`)**: *Amsterdam Zuidas Glass Atrium Low-Angle* - Góc thấp hướng lên đại sảnh kính-thép Zuidas, 3 lãnh đạo công nghệ trao đổi cạnh bảng kính mờ `ENTERPRISE READINESS` (`SAML / OIDC SSO` / `Immutable Audit Logs` / `Security Evidence Pack`).
-  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **24/100 banner (`01` - `24`, 0 khoảng trống)**. Tạm dừng ở `#25` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` của máy chủ `gemini-nano-banana-3` (3 bối cảnh cuối Lô 3 `#25 - #27` đã được duyệt sẵn, sẵn sàng chạy tiếp ngay khi người dùng yêu cầu).
+    - **25 (`25-security-questionnaire-support-service-for-startups_pic.png`)**: *Dusty Blue-Grey Linen Sofa Lounge* - Góc ngang tầm mắt tự nhiên trên sofa vải lanh trong phòng tiếp khách Amsterdam (không bàn/laptop), tập hồ sơ in `SECURITY QUESTIONNAIRE` (`Factual Architecture Answers` / `Hosting + DB + Encryption` / `Contract-Safe Evidence`).
+  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **25/100 banner (`01` - `25`, 0 khoảng trống)**. Tạm dừng ở `#26` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` của máy chủ `gemini-nano-banana-3` (2 bối cảnh cuối Lô 3 `#26 - #27` đã duyệt sẵn, sẵn sàng chạy tiếp ngay khi người dùng yêu cầu).
 
 #### Ngày 25
 
