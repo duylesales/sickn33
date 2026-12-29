@@ -71,8 +71,7 @@ This split gives Finance two numbers to track instead of one ambiguous blended r
 }
 </script>
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is a retainer cheaper than fixed bid pricing over the long term?
 Often, yes, when modeled across a multi-year relationship, primarily because it eliminates the repeated scoping overhead and uncertainty buffer vendors price into each new fixed-bid negotiation. This isn't guaranteed for every engagement, which is why utilization reporting is essential to verify the retainer is actually delivering value.
 
@@ -88,16 +87,16 @@ In several long-running client relationships, converting from sequential fixed-b
 ### What should a CFO ask for before agreeing to a retainer renewal?
 Ask for quarterly capacity utilization reporting that shows specifically what the retained hours produced, comparable in rigor to how a fixed-bid milestone would be reviewed. A vendor confident in the retainer's value should readily provide this without resistance.
 
-### (Scenario: negotiating a three-year retainer contract) How should a CFO handle annual rate escalation clauses in a multi-year retainer?
+### [Scenario: negotiating a three-year retainer contract] How should a CFO handle annual rate escalation clauses in a multi-year retainer?
 Cap the escalation to a named index, such as Dutch CPI, or a fixed 3-5% annual ceiling, rather than accepting an open "market rate adjustment" clause that lets the vendor reset pricing unilaterally at renewal. Multi-year retainers without a capped escalation clause routinely see 8-12% single-year increases once a vendor decides the relationship has become too valuable to price competitively.
 
-### (Scenario: ending a retainer contract mid-billing-cycle) What happens to unused retainer hours if the contract ends mid-cycle?
+### [Scenario: ending a retainer contract mid-billing-cycle] What happens to unused retainer hours if the contract ends mid-cycle?
 This should be defined explicitly in the contract rather than left to interpretation. Most well-drafted retainers either roll unused hours into the next month, capped at 10-20% of monthly capacity, or treat them as non-refundable - confirm which rule applies before signing, not during an exit negotiation.
 
-### (Scenario: budgeting an offshore retainer priced in a foreign currency) How should a CFO account for currency risk in an offshore retainer contract?
+### [Scenario: budgeting an offshore retainer priced in a foreign currency] How should a CFO account for currency risk in an offshore retainer contract?
 Insist on invoicing in your home currency, EUR for most Manifera clients, which shifts FX risk onto the vendor rather than your budget forecast. If a vendor insists on invoicing in USD or another currency, build a 5-8% FX buffer into the annual budget rather than assuming the rate at signing holds for the full contract term.
 
-### (Scenario: comparing retainer quotes from multiple vendors) How do you know if a retainer's blended hourly rate is competitive?
+### [Scenario: comparing retainer quotes from multiple vendors] How do you know if a retainer's blended hourly rate is competitive?
 Break the blended rate down by seniority mix, since a retainer quoting a single blended number can hide a team weighted toward junior engineers billed at senior rates. Ask for the specific seniority composition behind the blended figure, such as one senior, two mid-level, and one junior, and compare that composition against competing proposals.
 
 <script type="application/ld+json">

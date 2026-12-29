@@ -77,8 +77,7 @@ Without an explicit survival clause, some jurisdictions default to treating the 
 }
 </script>
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's the difference between termination for cause and termination for convenience?
 Termination for cause allows immediate or fast exit when the vendor materially breaches the contract, such as missed deliverables or a security incident. Termination for convenience allows exit for any reason, typically with a longer notice period, and protects against a relationship that simply isn't working even without a specific breach.
 
@@ -94,16 +93,16 @@ A transition assistance clause obligates the outgoing vendor to provide a define
 ### Can I hire a vendor's engineers directly after ending the contract?
 It depends on the non-solicitation clause's scope and duration. A narrow clause limited to active poaching during the engagement preserves this option after a defined cooling-off period, while broad, long-duration non-solicitation language can foreclose it entirely - this is worth negotiating explicitly rather than accepting standard vendor boilerplate.
 
-### (Scenario: your vendor's company files for insolvency mid-contract) What happens to my termination rights if the vendor becomes insolvent?
+### [Scenario: your vendor's company files for insolvency mid-contract] What happens to my termination rights if the vendor becomes insolvent?
 Most contracts already list insolvency as a for-cause termination trigger, letting you exit immediately rather than waiting out a notice period, but insolvency also complicates handover since a bankruptcy trustee may control the vendor's assets, including your code repositories, until a court releases them. This is the strongest argument for a source code escrow arrangement, released to you automatically on an insolvency trigger rather than negotiated after the fact.
 
-### (Scenario: the vendor missed deadlines but the delivered code is solid) Can I terminate for cause over missed deadlines alone?
+### [Scenario: the vendor missed deadlines but the delivered code is solid] Can I terminate for cause over missed deadlines alone?
 Only if the contract defines a specific threshold for what counts as material breach - for example, missing more than two consecutive milestone deadlines by more than 10 business days. Without a defined threshold, a single late sprint rarely qualifies as material breach on its own, which is why founders should rely on the termination-for-convenience path instead of forcing a for-cause argument a vendor's lawyers will contest.
 
-### (Scenario: your vendor's development team is based outside your home jurisdiction) Is a termination clause still enforceable if the vendor operates overseas?
+### [Scenario: your vendor's development team is based outside your home jurisdiction] Is a termination clause still enforceable if the vendor operates overseas?
 Yes, provided the contract specifies a governing law and dispute forum you can actually use. A clause governed by Dutch law with a Netherlands-based contracting entity is enforceable even when the delivery team sits in Vietnam, because the entity you're contracting with, not the location of the engineers, determines jurisdiction. Confirm the contracting entity's registered address before signing, not just the marketing address on the vendor's website.
 
-### (Scenario: you want extra protection beyond the handover clause) Should the termination clause reference a source code escrow account?
+### [Scenario: you want extra protection beyond the handover clause] Should the termination clause reference a source code escrow account?
 For engagements longer than six months or above roughly €100,000 in total contract value, yes. An escrow arrangement with a neutral third party releases source code and documentation automatically on defined trigger events, including insolvency, uncured breach, or missed handover deadlines, without requiring you to prove a dispute in court first.
 
 <script type="application/ld+json">

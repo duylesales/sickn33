@@ -56,8 +56,7 @@ Manifera builds change request pricing and approval governance into every fixed-
 
 If your finance team is reviewing a fixed-price software vendor contract and wants change request pricing and caps negotiated into the agreement before signing, talk to Manifera's team about how we structure this governance from the outset.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Why do fixed-price software contracts so often end up over budget?
 
 The overrun typically doesn't come from a single failure but from an accumulation of individually approved change requests, each priced above the base contract's effective rate, that aren't tracked cumulatively against the original budget until the project is well underway or complete.

@@ -94,8 +94,7 @@ As Gartner has observed about IT outsourcing risk, the majority of vendor disput
 
 Schedule a free consultation with our Amsterdam team to walk through your specification before you sign anything with anyone.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How do I know if the app to build in my head matches what a vendor is actually quoting?
 Ask for a written scope document that defines data entities, user flows, and acceptance criteria for each feature, not just a feature list. If a vendor cannot produce this before quoting, the number you receive is an estimate against their assumptions, not yours.
 

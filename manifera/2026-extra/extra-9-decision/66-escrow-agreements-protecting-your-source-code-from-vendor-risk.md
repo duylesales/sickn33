@@ -60,8 +60,7 @@ Manifera includes source code escrow as a standard option for clients whose syst
 
 If you're negotiating a vendor contract for an operationally critical system and want to discuss how escrow, or an alternative continuity safeguard, should be structured, get in touch with Manifera's team before you finalize the agreement.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is source code escrow and when is it necessary?
 
 Source code escrow is an arrangement where a neutral third party holds a deposited copy of a vendor's source code, releasing it to the client if defined conditions like vendor insolvency or cessation of business occur. It's most valuable for systems that are operationally critical and sourced from smaller or less established vendors.

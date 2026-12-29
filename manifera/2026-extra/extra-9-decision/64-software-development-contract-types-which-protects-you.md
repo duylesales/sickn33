@@ -86,8 +86,7 @@ Communication protocols matter as much as pricing structure in any of these mode
 
 See how we've structured contracts for enterprise clients in our portfolio, and get a recommendation tailored to your project's risk profile before your procurement cycle locks in a template that may not fit.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Which software development contract type protects the buyer the most?
 No single type is universally the most protective - a milestone-based contract typically offers the best balance, since it caps cost like a fixed-price agreement while giving the buyer visible proof of progress and the right to pause after any phase before releasing further payment.
 

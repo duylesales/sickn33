@@ -60,8 +60,7 @@ Manifera structures milestone schedules jointly with each client's finance funct
 
 If you're finalizing a vendor contract and want a milestone schedule built around your specific project's risk profile rather than a generic template, get a proposal from our Amsterdam team with the payment structure specified upfront.
 
-## Frequently Asked Questions
-
+## FAQs
 ### How many milestones should a software development contract have?
 There's no fixed number, but a project running longer than roughly two months typically benefits from four to six milestones rather than a simple deposit-and-final split. The right count is driven by how many genuinely verifiable checkpoints exist in the build, not by dividing the timeline evenly.
 

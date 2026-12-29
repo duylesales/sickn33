@@ -73,8 +73,7 @@ If you're evaluating a vendor for a build that will eventually sit in front of i
 }
 </script>
 
-## Frequently Asked Questions
-
+## FAQs
 ### Does paying a vendor automatically mean I own the code they write?
 No. Ownership depends on a specific written IP assignment clause in the contract, not on payment alone. Without explicit assignment language, many jurisdictions default to the creator retaining ownership and merely licensing the work to the paying party.
 
