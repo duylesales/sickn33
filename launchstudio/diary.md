@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 29
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 46 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right-dutch.md)
+  - **Tiêu đề EN**: *Why Your App AI Free Trial Ends Right Before the Hard Part*
+  - **Tiêu đề NL**: *Waarom uw app-AI-gratis-proefperiode eindigt vlak vóór het moeilijke deel*
+  - **Slug Full Title EN / NL**: `why-your-app-ai-free-trial-ends-right-before-the-hard-part` / `waarom-uw-app-ai-gratis-proefperiode-eindigt-vlak-voor-het-moeilijke-deel`
+  - **Yoast SEO Focus Keyphrase**: EN: `app ai free` / NL: `app ai free` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), thay 5 dấu en-dash (`–` -> `-`), giữ đúng 5 FAQs đồng bộ JSON-LD, 0 em dash.
+    - **Geotagging & Metadata**: Sử dụng ảnh `46-why-your-app-ai-free-trial-ends-right_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2975`).
+    - **Đăng tải bản EN (Post ID: 2976)**: Trạng thái `publish`, danh mục `[26, 28]` (*Strategy*, *Comparison*), banner ID `2975`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2977)**: Trạng thái `publish`, danh mục `[43, 59]` (*Strategie*, *Vergelijking*), kế thừa banner ID `2975`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 46 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/why-your-app-ai-free-trial-ends-right-before-the-hard-part/](https://launchstudio.eu/en/why-your-app-ai-free-trial-ends-right-before-the-hard-part/) (Post ID: `2976`)
+    - NL: [https://launchstudio.eu/waarom-uw-app-ai-gratis-proefperiode-eindigt-vlak-voor-het-moeilijke-deel/](https://launchstudio.eu/waarom-uw-app-ai-gratis-proefperiode-eindigt-vlak-voor-het-moeilijke-deel/) (Post ID: `2977`)
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 45 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile-dutch.md)

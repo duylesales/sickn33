@@ -34,7 +34,7 @@ Upgraden naar een betaald plan bij uw AI-codeertool ontgrendelt doorgaans meer g
 
 ## Wat lanceergereedheid daadwerkelijk kost
 
-Dit is het getal dat gratis-proefperiode-prijspagina's u nooit tonen, omdat het niet de zaak van de AI-tool is om dat te offreren. Een enkel door AI gebouwd prototype productieklaar maken - goed beveiligd, verbonden met echte betalingen, betrouwbaar gehost - kost doorgaans tussen de €800 en €3.500 als vaste, eenmalige opdracht via een dienst zoals het Launch Ready-pakket van LaunchStudio. Als u ook doorlopende beheerde hosting, monitoring en voortdurende ondersteuning wilt in plaats van het zelf te regelen, kost het Launch & Grow-pakket €2.500 tot €7.500 vooraf plus €49 per maand. Vergeleken met de €5.000–€20.000 die een freelancer doorgaans rekent voor een vergelijkbare scope, of de tientallen duizenden die een traditioneel bureau zou offreren voor een volledige herbouw, is dit een aanzienlijk kleiner bedrag - maar het is nog steeds een echte kostenpost waar "gratis" u nooit op voorbereidde.
+Dit is het getal dat gratis-proefperiode-prijspagina's u nooit tonen, omdat het niet de zaak van de AI-tool is om dat te offreren. Een enkel door AI gebouwd prototype productieklaar maken - goed beveiligd, verbonden met echte betalingen, betrouwbaar gehost - kost doorgaans tussen de €800 en €3.500 als vaste, eenmalige opdracht via een dienst zoals het Launch Ready-pakket van LaunchStudio. Als u ook doorlopende beheerde hosting, monitoring en voortdurende ondersteuning wilt in plaats van het zelf te regelen, kost het Launch & Grow-pakket €2.500 tot €7.500 vooraf plus €49 per maand. Vergeleken met de €5.000-€20.000 die een freelancer doorgaans rekent voor een vergelijkbare scope, of de tientallen duizenden die een traditioneel bureau zou offreren voor een volledige herbouw, is dit een aanzienlijk kleiner bedrag - maar het is nog steeds een echte kostenpost waar "gratis" u nooit op voorbereidde.
 
 ## Waarom de kloof tussen gratis en betaald aanvoelt als een omgekeerde wisseltruc (en dat niet is)
 
@@ -46,7 +46,7 @@ Een eerlijker budget voor het lanceren van een app met AI ziet er als volgt uit:
 
 ## Een gedetailleerder overzicht van waar de kosten eigenlijk naartoe gaan
 
-Het helpt om het getal opgesplitst te zien in de daadwerkelijke onderdelen in plaats van als één totaalcijfer. Wat u bouwt telt als eerste: een eenvoudige website kost doorgaans €800–€2.000 om productieklaar te maken, een webshop €1.500–€3.500, een SaaS-product €2.833–€7.167, en een mobiele app €3.000–€7.500, wat de oprecht verschillende hoeveelheid productieoppervlak van elk type project weerspiegelt. Wat u al heeft, verandert de vermenigvuldigingsfactor - een werkend prototype houdt de prijsstelling op het basistarief, terwijl een uitgangspunt met alleen ontwerp ongeveer 30% toevoegt en een idee zonder enige build nog geen 50% toevoegt, aangezien er nog meer daadwerkelijk bouwwerk moet gebeuren. Vervolgens stapelen specifieke behoeften zich op: betalingsintegratie voegt doorgaans ongeveer €400 toe, gebruikersaccounts ongeveer €250, hosting en implementatie ongeveer €200, een specifieke beveiligingsronde ongeveer €500, en database- of backend-werk ongeveer €350. Niets hiervan is een raadsel zodra u het gespecificeerd ziet - het is precies waarom een op een calculator gebaseerde schatting betrouwbaarder aanvoelt dan een plat, onverklaard getal.
+Het helpt om het getal opgesplitst te zien in de daadwerkelijke onderdelen in plaats van als één totaalcijfer. Wat u bouwt telt als eerste: een eenvoudige website kost doorgaans €800-€2.000 om productieklaar te maken, een webshop €1.500-€3.500, een SaaS-product €2.833-€7.167, en een mobiele app €3.000-€7.500, wat de oprecht verschillende hoeveelheid productieoppervlak van elk type project weerspiegelt. Wat u al heeft, verandert de vermenigvuldigingsfactor - een werkend prototype houdt de prijsstelling op het basistarief, terwijl een uitgangspunt met alleen ontwerp ongeveer 30% toevoegt en een idee zonder enige build nog geen 50% toevoegt, aangezien er nog meer daadwerkelijk bouwwerk moet gebeuren. Vervolgens stapelen specifieke behoeften zich op: betalingsintegratie voegt doorgaans ongeveer €400 toe, gebruikersaccounts ongeveer €250, hosting en implementatie ongeveer €200, een specifieke beveiligingsronde ongeveer €500, en database- of backend-werk ongeveer €350. Niets hiervan is een raadsel zodra u het gespecificeerd ziet - het is precies waarom een op een calculator gebaseerde schatting betrouwbaarder aanvoelt dan een plat, onverklaard getal.
 
 ## Waarom dit overzicht meer telt dan de kop-prijs
 
@@ -75,8 +75,7 @@ Antoine bracht het project naar LaunchStudio zodra hij besefte dat de kloof niet
 
 **Kosten en tijdlijn:** €1.750 (herbouw webhook abonnementsfacturering en synchronisatiereparatie fulfillment) - voltooid in 7 werkdagen.
 
-## Veelgestelde vragen
-
+## FAQs
 ### Maakt het upgraden van het betaalde plan van mijn AI-tool mijn app productieklaar?
 
 Nee. Betaalde niveaus van tools zoals Lovable en Bolt voegen doorgaans meer generatiecredits toe en soms een aangepast domein, maar ze omvatten geen server-side beveiligingsaudits, productiebetalingsafhandeling of databaseback-ups.

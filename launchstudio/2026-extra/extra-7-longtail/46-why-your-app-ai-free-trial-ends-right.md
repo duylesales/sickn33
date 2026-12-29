@@ -34,7 +34,7 @@ Upgrading to a paid plan on your AI coding tool typically unlocks more generatio
 
 ## What Launch-Readiness Actually Costs
 
-This is the number that free trial pricing pages never show you, because it's not the AI tool's business to quote it. Getting a single AI-built prototype production-ready - properly secured, connected to real payments, hosted reliably - typically costs between €800 and €3,500 as a fixed, one-time engagement through a service like LaunchStudio's Launch Ready package. If you also want ongoing managed hosting, monitoring, and ongoing support instead of handling it yourself, the Launch & Grow package runs €2,500 to €7,500 up front plus €49 a month. Compared to the €5,000–€20,000 a freelancer typically charges for similar scope, or the tens of thousands a traditional agency would quote for a full rebuild, this is a meaningfully smaller number - but it's still a real cost that "free" never prepared you for.
+This is the number that free trial pricing pages never show you, because it's not the AI tool's business to quote it. Getting a single AI-built prototype production-ready - properly secured, connected to real payments, hosted reliably - typically costs between €800 and €3,500 as a fixed, one-time engagement through a service like LaunchStudio's Launch Ready package. If you also want ongoing managed hosting, monitoring, and ongoing support instead of handling it yourself, the Launch & Grow package runs €2,500 to €7,500 up front plus €49 a month. Compared to the €5,000-€20,000 a freelancer typically charges for similar scope, or the tens of thousands a traditional agency would quote for a full rebuild, this is a meaningfully smaller number - but it's still a real cost that "free" never prepared you for.
 
 ## Why the Free-to-Paid Gap Feels Like a Bait and Switch (and Isn't)
 
@@ -46,7 +46,7 @@ A more honest budget for launching an app with AI looks like this: your time (or
 
 ## A More Detailed Breakdown of Where the Cost Actually Goes
 
-It helps to see the number broken into its actual components rather than as one lump figure. What you're building matters first: a simple website typically runs €800–€2,000 to harden for production, a webshop €1,500–€3,500, a SaaS product €2,833–€7,167, and a mobile app €3,000–€7,500, reflecting the genuinely different amount of production surface area each type of project has. What you already have changes the multiplier - a working prototype keeps pricing at its base rate, while a design-only starting point adds roughly 30% and an idea with no build yet adds around 50%, since more of the actual construction work still needs to happen. Then specific needs stack on top: payment integration typically adds around €400, user accounts around €250, hosting and deployment around €200, a dedicated security pass around €500, and database or backend work around €350. None of this is a mystery once you see it itemized - it's exactly why a calculator-based estimate tends to feel more trustworthy than a flat, unexplained number.
+It helps to see the number broken into its actual components rather than as one lump figure. What you're building matters first: a simple website typically runs €800-€2,000 to harden for production, a webshop €1,500-€3,500, a SaaS product €2,833-€7,167, and a mobile app €3,000-€7,500, reflecting the genuinely different amount of production surface area each type of project has. What you already have changes the multiplier - a working prototype keeps pricing at its base rate, while a design-only starting point adds roughly 30% and an idea with no build yet adds around 50%, since more of the actual construction work still needs to happen. Then specific needs stack on top: payment integration typically adds around €400, user accounts around €250, hosting and deployment around €200, a dedicated security pass around €500, and database or backend work around €350. None of this is a mystery once you see it itemized - it's exactly why a calculator-based estimate tends to feel more trustworthy than a flat, unexplained number.
 
 ## Why This Breakdown Matters More Than the Headline Price
 
@@ -75,8 +75,7 @@ Antoine brought the project to LaunchStudio once he realized the gap wasn't some
 
 **Cost & Timeline:** €1,750 (subscription billing webhook rebuild and fulfillment sync fix) - completed in 7 business days.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Does upgrading my AI tool's paid plan make my app production-ready?
 
 No. Paid tiers of tools like Lovable and Bolt typically add more generation credits and sometimes a custom domain, but they don't include server-side security audits, production payment handling, or database backups.
