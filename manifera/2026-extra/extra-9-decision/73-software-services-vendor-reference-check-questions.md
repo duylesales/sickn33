@@ -84,8 +84,7 @@ A reference call that meanders produces vague answers; a reference call with a t
 
 Record your notes against a fixed template immediately after each call, not from memory a day later - comparing five reference calls two weeks apart from memory reliably blurs which vendor said what. A simple structure works: one line per question, verbatim or near-verbatim quotes where possible, and a 1-5 confidence rating on whether the answer felt specific and credible versus rehearsed. This template becomes the raw material for the comparative scorecard described in the final section above.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What questions should I ask a software services vendor's reference client?
 Ask about the hardest moment in the project and how it was handled, whether the relationship is still active or why it ended, how scope changes were priced and communicated, and whether actual communication matched what the sales team promised. Avoid generic questions like "how was your experience," which tend to produce generic, unhelpful answers.
 
@@ -101,16 +100,16 @@ Speak with at least two references per shortlisted vendor, and run the same refe
 ### What is a red flag during a software services vendor reference call?
 Vague, uniformly positive answers with no specific examples, an inability or refusal to provide a second reference beyond the vendor's chosen one, and a noticeable gap between what the reference describes and what the sales team promised during your own conversations are all significant warning signs.
 
-### (Scenario: a vendor offers only written testimonials instead of live calls) What if a vendor will only provide written testimonials, not live reference calls?
+### [Scenario: a vendor offers only written testimonials instead of live calls] What if a vendor will only provide written testimonials, not live reference calls?
 Push back specifically - a written testimonial cannot answer a follow-up question, which is precisely where the most useful information in a reference check surfaces. If a vendor genuinely cannot arrange even a 15-minute call due to a client's own scheduling constraints, ask for an email introduction so you can request a short call directly.
 
-### (Scenario: a reference seems unusually enthusiastic or vague about specifics) How do I tell if a reference is genuinely independent and not connected to the vendor?
+### [Scenario: a reference seems unusually enthusiastic or vague about specifics] How do I tell if a reference is genuinely independent and not connected to the vendor?
 Ask the reference directly what company they work for, their role, and how to verify their identity via LinkedIn, then cross-check that yourself before or immediately after the call. A genuine reference describes specific project details without hesitation; a coached or fabricated reference tends to speak in generalities and struggles with follow-up questions about specific dates or deliverables.
 
-### (Scenario: your shortlisted vendor's references are based in different time zones) How do I schedule reference calls efficiently with a vendor's international clients?
+### [Scenario: your shortlisted vendor's references are based in different time zones] How do I schedule reference calls efficiently with a vendor's international clients?
 Ask the vendor for reference contacts' time zones upfront and batch your calls within a single week rather than stringing them out, since memory and comparability degrade the longer the gap between calls. For a vendor with clients concentrated in Europe, most reference contacts are reachable within CET business hours, which simplifies scheduling considerably.
 
-### (Scenario: comparing a newer, smaller vendor against established competitors) Should I still consider a vendor that can only provide one or two references because they're newer?
+### [Scenario: comparing a newer, smaller vendor against established competitors] Should I still consider a vendor that can only provide one or two references because they're newer?
 A thinner reference pool isn't automatically disqualifying, but it shifts more of your due diligence weight onto other verifiable signals - a detailed technical due diligence call, a paid trial sprint, and direct verification of the named engineers' backgrounds matter more when you can't triangulate across five or six past clients.
 
 <script type="application/ld+json">

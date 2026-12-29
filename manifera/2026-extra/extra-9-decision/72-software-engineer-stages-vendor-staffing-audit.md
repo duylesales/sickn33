@@ -84,8 +84,7 @@ Staffing verification should carry real weight in your vendor scorecard, not sit
 
 Build the interview outcome scoring around specific, comparable criteria across all shortlisted vendors: did the named engineer answer the ownership-example question with a specific incident or a generality, could they describe technical disagreement escalation concretely, and did their described allocation match what the proposal stated. Score each criterion 1-5 per candidate rather than a single pass/fail, since a 3 on ownership specificity combined with a 5 on allocation transparency is a materially different risk profile than the reverse, and averaging obscures exactly the distinction this audit exists to surface.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is the difference between a junior, mid-level, and senior software engineer stage?
 Junior engineers typically execute well-scoped tasks under supervision, mid-level engineers independently deliver features and participate in design discussions, and senior engineers are trusted to make architectural decisions and own production outcomes. Years of experience is a weak signal on its own - the more reliable indicator is demonstrated decision ownership on past projects.
 
@@ -101,16 +100,16 @@ Not necessarily. A well-supervised mix of senior, mid-level, and junior engineer
 ### Can I request to interview the actual engineers a vendor plans to staff on my project?
 Yes, and you should. Reputable vendors expect this request and can arrange a short technical conversation with the specific named individuals proposed for your account, rather than a generic "meet the team" session with whoever happens to be available.
 
-### (Scenario: building a weighted vendor scorecard across several shortlisted vendors) How much weight should staffing verification carry in an overall vendor scorecard?
+### [Scenario: building a weighted vendor scorecard across several shortlisted vendors] How much weight should staffing verification carry in an overall vendor scorecard?
 A workable model allocates 15-20% of total scorecard weight specifically to staffing verification, covering named-engineer interview outcomes, documented allocation percentage, continuity commitments, and historical attrition rate. Vendors scoring below roughly 60% on this sub-score correlate with staffing-related delivery problems in the first two quarters more reliably than most other single scorecard categories.
 
-### (Scenario: comparing an offshore vendor's team structure to a nearshore alternative) Do offshore teams typically have a different seniority mix than nearshore teams?
+### [Scenario: comparing an offshore vendor's team structure to a nearshore alternative] Do offshore teams typically have a different seniority mix than nearshore teams?
 Not inherently - seniority mix is a function of the vendor's staffing model and internal career structure, not geography. What differs more often is cost per seniority level: an offshore senior engineer's fully-loaded rate frequently sits below a nearshore mid-level engineer's rate, which is why verifying actual demonstrated seniority matters more than the sourcing region.
 
-### (Scenario: drafting the statement of work with legal or procurement) What contract language actually enforces a named-engineer staffing commitment?
+### [Scenario: drafting the statement of work with legal or procurement] What contract language actually enforces a named-engineer staffing commitment?
 Language naming the specific individual, their allocation percentage to your account, and a defined replacement-notice period, such as five business days' written notice before any named senior rotates off, converts a verbal staffing promise into an enforceable term. A clause listing only roles and seniority levels gives the vendor unrestricted discretion to substitute staff without recourse.
 
-### (Scenario: a vendor pushes back on sharing candidate details before signing) What if a vendor refuses to share resumes or LinkedIn profiles for proposed engineers?
+### [Scenario: a vendor pushes back on sharing candidate details before signing] What if a vendor refuses to share resumes or LinkedIn profiles for proposed engineers?
 Treat this as a significant red flag rather than minor friction - a vendor confident in its staffing has no operational reason to withhold basic professional background on the people who will hold commit access to your codebase. The common legitimate concern, poaching risk, is addressed by an NDA covering candidate information, not by refusing disclosure entirely.
 
 <script type="application/ld+json">
