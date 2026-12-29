@@ -5,6 +5,24 @@
 ### Tháng 12
 #### Ngày 29
 
+- **Đăng tải bài viết song ngữ EN & NL (Bài 45 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
+  - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile.md)
+  - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/45-launching-an-app-with-ai-the-last-mile-dutch.md)
+  - **Tiêu đề EN**: *Launching an App With AI: The Last-Mile Checklist Founders Miss*
+  - **Tiêu đề NL**: *Een app lanceren met AI: de laatste-mijl-checklist die oprichters missen*
+  - **Slug Full Title EN / NL**: `launching-an-app-with-ai-the-last-mile-checklist-founders-miss` / `een-app-lanceren-met-ai-de-laatste-mijl-checklist-die-oprichters-missen`
+  - **Yoast SEO Focus Keyphrase**: EN: `app with ai` / NL: `app with ai` (kèm Meta Description).
+  - **Thao tác kỹ thuật**:
+    - **Pre-Flight Duplicate Check**: Kiểm tra tự động trên website `launchstudio.eu` (slug EN/NL + tìm kiếm từ khóa), xác nhận không có bài viết trùng lặp trước khi khởi tạo.
+    - **Chuẩn hóa Markdown**: Đổi heading FAQ thành `## FAQs` (EN & NL), giữ đúng 5 FAQs đồng bộ JSON-LD, 0 em dash.
+    - **Geotagging & Metadata**: Sử dụng ảnh `45-launching-an-app-with-ai-the-last-mile_pic.png` đã gắn GPS Amsterdam HQ (`52.366841 N, 4.887593 E`) cùng EXIF/PNG metadata và tải lên thư viện media (Attachment ID: `2969`).
+    - **Đăng tải bản EN (Post ID: 2970)**: Trạng thái `publish`, danh mục `[4, 26]` (*Technical*, *Strategy*), banner ID `2969`, gán ngôn ngữ Polylang `en`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5 `<details><summary>` kèm heading chuẩn `<h3>FAQs</h3>`.
+    - **Đồng bộ bản NL (Post ID: 2971)**: Trạng thái `publish`, danh mục `[41, 43]` (*Technisch*, *Strategie*), kế thừa banner ID `2969`, gán ngôn ngữ Polylang `nl`, Yoast SEO Focus Keyphrase + Meta Description, và 5 câu hỏi FAQs accordion semantic HTML5.
+    - **Content Inventory**: Đánh dấu `✅` hoàn thành cho Bài 45 (extra-7-longtail) trong [`launchstudio/extra_content_inventory.md`](file:///Users/duyle/sickn33/launchstudio/extra_content_inventory.md).
+  - **Trạng thái xuất bản**:
+    - EN: [https://launchstudio.eu/en/launching-an-app-with-ai-the-last-mile-checklist-founders-miss/](https://launchstudio.eu/en/launching-an-app-with-ai-the-last-mile-checklist-founders-miss/) (Post ID: `2970`)
+    - NL: [https://launchstudio.eu/een-app-lanceren-met-ai-de-laatste-mijl-checklist-die-oprichters-missen/](https://launchstudio.eu/een-app-lanceren-met-ai-de-laatste-mijl-checklist-die-oprichters-missen/) (Post ID: `2971`)
+
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 3 hình ảnh minh họa siêu thực tiếp theo của Lô 3 (`22`, `23`, `24` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG**:
   - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
   - **Danh sách 3 banner hoàn tất (100% kiểm tra trực quan, đúng chính tả, gắn đầy đủ EXIF GPS + Title + Description + Keywords & PNG text chunks)**:

@@ -81,7 +81,7 @@ The agency, working white-label with LaunchStudio, had the payment webhook logic
 
 **Cost & Timeline:** €1,400 (white-label payment webhook fix, delivered through agency partner) - completed in 6 business days.
 
-## Frequently Asked Questions
+## FAQs
 
 ### Can my agency offer AI app launch services without hiring backend engineers?
 

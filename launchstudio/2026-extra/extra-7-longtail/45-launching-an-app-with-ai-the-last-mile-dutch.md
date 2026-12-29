@@ -81,7 +81,7 @@ Het bureau, dat white-label met LaunchStudio werkte, liet de logica van de betal
 
 **Kosten en tijdlijn:** €1.400 (white-label reparatie betalingswebhook, geleverd via bureaupartner) - voltooid in 6 werkdagen.
 
-## Veelgestelde vragen
+## FAQs
 
 ### Kan mijn bureau AI-app-lanceerdiensten aanbieden zonder backend-engineers in dienst te nemen?
 
