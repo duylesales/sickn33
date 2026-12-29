@@ -73,8 +73,7 @@ Run your own numbers against four weighted factors before accepting a vendor's a
 
 A total score of 0-2 out of 8 means multi-cloud is very likely the wrong call regardless of how the vendor pitch frames it - the operational tax will exceed any theoretical benefit. A score of 5-8 is where genuine multi-cloud starts to make sense. Anything in between deserves the three vendor questions above before a decision either way, since the matrix narrows the debate but doesn't replace vendor-specific due diligence.
 
-## Frequently Asked Questions
-
+## FAQs
 ### Is multi-cloud always more resilient than single-cloud?
 
 Not necessarily in a way that matters for most companies. A well-architected single-cloud, multi-region deployment can realistically deliver 99.95% or higher availability, covering the vast majority of business continuity needs, while multi-cloud's main resilience advantage applies to the narrower risk of an entire provider going down globally.
@@ -95,19 +94,19 @@ Ask them to name a specific client where multi-cloud prevented a measurable outa
 
 Multi-cloud makes strong sense for companies at significant scale with active FinOps capability, regulated industries with data residency requirements a single provider's regions can't meet, or businesses where a full-provider outage represents existential risk rather than inconvenience.
 
-### (Scenario: A CTO's company scores 3 out of 8 on the decision matrix - below the mid-range but not clearly a zero) What should I do if my company's multi-cloud decision matrix score lands in the ambiguous middle range?
+### [Scenario: A CTO's company scores 3 out of 8 on the decision matrix - below the mid-range but not clearly a zero] What should I do if my company's multi-cloud decision matrix score lands in the ambiguous middle range?
 
 Ask the three vendor-specific questions before deciding either way - a named client reference, the cross-provider incident response process, and the explicit added engineering cost. A middle-range score means the general case doesn't decide it for you, so the vendor's specific track record on your exact risk profile becomes the deciding factor.
 
-### (Scenario: A company's monthly cloud spend just crossed €80,000 for the first time after a growth quarter) Does crossing the €80,000 monthly cloud spend threshold mean I should switch to multi-cloud immediately?
+### [Scenario: A company's monthly cloud spend just crossed €80,000 for the first time after a growth quarter] Does crossing the €80,000 monthly cloud spend threshold mean I should switch to multi-cloud immediately?
 
 No, crossing the spend threshold is necessary but not sufficient on its own - it only means cross-provider price arbitrage becomes theoretically plausible. Without an active FinOps function capable of managing workload placement in near-real time, the savings won't materialize even at higher spend levels, so check that factor too before acting on spend alone.
 
-### (Scenario: A regulated fintech's auditor asked about the company's cloud provider exit plan during a compliance review) Does a regulator asking about a cloud exit plan always mean the company must run genuine multi-cloud infrastructure?
+### [Scenario: A regulated fintech's auditor asked about the company's cloud provider exit plan during a compliance review] Does a regulator asking about a cloud exit plan always mean the company must run genuine multi-cloud infrastructure?
 
 Not necessarily. A well-documented, tested single-cloud architecture built with portable, standard tooling can sometimes satisfy the same regulatory intent as genuine multi-cloud, provided it demonstrates a credible exit path. Ask a vendor specifically whether their proposed approach has been reviewed and accepted by a regulator or auditor for a comparable client, not just designed to their own interpretation of sufficiency.
 
-### (Scenario: A vendor pitching multi-cloud can name a client reference but the incident described was actually a routine maintenance window, not a real outage) How do I tell if a vendor's cited multi-cloud success story is a genuine case or a stretched example?
+### [Scenario: A vendor pitching multi-cloud can name a client reference but the incident described was actually a routine maintenance window, not a real outage] How do I tell if a vendor's cited multi-cloud success story is a genuine case or a stretched example?
 
 Push for specifics: what exactly failed, how the failure was detected, how long the cutover to the second provider took, and what the measured business impact was compared to a modeled single-cloud outage. A vendor describing a routine maintenance event or a hypothetical scenario as their proof point is signaling they don't have a genuine example, regardless of how confidently the story is told.
 

@@ -69,8 +69,7 @@ Certain phrases recur across DevOps vendor SLA templates specifically because th
 
 Redlining these six phrases before signature costs you one negotiation round. Discovering them during a live outage costs considerably more.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's the difference between response time and resolution time in an incident SLA?
 
 Response time typically refers to acknowledgment that an incident has been logged, which can be as fast as an automated confirmation email. Resolution time refers to when service is actually restored, and the two figures should be specified separately by severity tier in any SLA you sign.
@@ -91,19 +90,19 @@ They're usually enforceable but not always meaningful, since many penalty clause
 
 Yes. Maintaining your own log of report time, actual engagement time, and resolution time from day one gives you objective grounds to raise concerns early and essential documentation if you ever need to invoke a penalty clause or renegotiate at contract renewal.
 
-### (Scenario: A vendor's draft SLA states resolution targets will be met using "best efforts" rather than a hard commitment) Why does a "best efforts" qualifier on a resolution time target matter so much in an SLA?
+### [Scenario: A vendor's draft SLA states resolution targets will be met using "best efforts" rather than a hard commitment] Why does a "best efforts" qualifier on a resolution time target matter so much in an SLA?
 
 Because it converts what reads like a commitment into a non-binding aspiration with no enforceable consequence if missed. A resolution time worth including in a contract at all needs either a hard number tied to a penalty clause, or it should be labeled honestly as a target rather than dressed up as an SLA commitment.
 
-### (Scenario: An IT Manager's company operates across European time zones but the vendor's SLA defines "business hours" without specifying which time zone) What happens if a vendor's SLA references "business hours" without specifying a time zone?
+### [Scenario: An IT Manager's company operates across European time zones but the vendor's SLA defines "business hours" without specifying which time zone] What happens if a vendor's SLA references "business hours" without specifying a time zone?
 
 The vendor's own time zone typically governs by default, which can mean a genuine after-hours incident for your team waits far longer than expected if the vendor operates on a different clock. Specify the time zone and exact hours explicitly in the contract rather than assuming a shared understanding of "business hours."
 
-### (Scenario: A vendor's proposed penalty clause caps service credits at 3% of the monthly contract value) Is a penalty clause capped at a low percentage of monthly fees actually worth negotiating higher?
+### [Scenario: A vendor's proposed penalty clause caps service credits at 3% of the monthly contract value] Is a penalty clause capped at a low percentage of monthly fees actually worth negotiating higher?
 
 Yes. A cap around 3% of monthly fees rarely creates meaningful financial pressure relative to the cost of adequate on-call staffing, so the vendor has little incentive beyond reputation to invest in hitting the SLA reliably. Push for a cap in the 10-15% range or higher for a Sev-1 miss specifically, since that's the incident category where the gap matters most.
 
-### (Scenario: A vendor's sales rep says historical performance data is "available upon request" but nothing is included in the written proposal) What does it mean if a vendor says historical SLA performance data is "available upon request" but doesn't include it in the proposal?
+### [Scenario: A vendor's sales rep says historical performance data is "available upon request" but nothing is included in the written proposal] What does it mean if a vendor says historical SLA performance data is "available upon request" but doesn't include it in the proposal?
 
 It's worth testing directly rather than accepting at face value - ask for it before signing, not after. A vendor genuinely confident in their numbers typically includes them proactively as a competitive advantage; a vendor who stalls or never quite produces the data after being asked is telling you the numbers likely don't support the pitch.
 

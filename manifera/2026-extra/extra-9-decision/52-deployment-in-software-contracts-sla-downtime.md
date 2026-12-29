@@ -95,8 +95,7 @@ Generic advice to "get it in writing" is less useful than actual language to red
 
 Two details matter more than the prose itself: tying the rollback clock to an automated alert timestamp (not "when the vendor noticed"), and naming a specific notification channel rather than "reasonable notice." Both are common places vendors soften language during redlines - watch for a "best efforts" qualifier quietly inserted into either clause during the second draft, since that single phrase converts an enforceable commitment back into the vague promise this whole audit exists to eliminate.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What should a deployment SLA cover that a general uptime SLA doesn't?
 A deployment-specific clause should separately define permitted release windows, advance notice requirements, maximum rollback time, and a remedy structure tied to actual downtime cost - none of which a general monthly uptime percentage addresses on its own. Without this separation, a vendor can absorb a bad deployment into an otherwise healthy uptime average and never trigger any penalty.
 
@@ -112,19 +111,19 @@ Third-party monitoring tools are preferable to vendor self-reporting, since they
 ### How much advance notice should a vendor give before a production deployment?
 Forty-eight hours is a common standard for routine, non-emergency releases, giving your internal team time to prepare support staff and monitor for issues. Emergency deployments - typically security patches - should still require notification, just on a compressed timeline defined separately in the contract.
 
-### (Scenario: A vendor's redlined contract quietly changes "shall restore within 30 minutes" to "shall use best efforts to restore promptly") What does it mean if a vendor inserts a "best efforts" qualifier into a rollback clause during redlining?
+### [Scenario: A vendor's redlined contract quietly changes "shall restore within 30 minutes" to "shall use best efforts to restore promptly"] What does it mean if a vendor inserts a "best efforts" qualifier into a rollback clause during redlining?
 
 It converts an enforceable, measurable commitment back into an unenforceable promise, and it's one of the most common ways a strong verbal SLA conversation gets quietly softened in the written contract. Reject "best efforts" language on the rollback and notice clauses specifically - those two clauses are the ones this entire negotiation exists to make measurable.
 
-### (Scenario: A VP of Engineering wants the rollback clock to start when the vendor's team first notices an issue, but the vendor prefers a different start point) Should the rollback time window start from automated alert detection or from when the vendor's team manually notices the issue?
+### [Scenario: A VP of Engineering wants the rollback clock to start when the vendor's team first notices an issue, but the vendor prefers a different start point] Should the rollback time window start from automated alert detection or from when the vendor's team manually notices the issue?
 
 Automated alert detection, always. Tying the clock to manual notice gives a vendor an incentive to be slow to look, since a delayed acknowledgment effectively extends their compliance window. An automated alert timestamp is objective, vendor-independent, and closes that loophole entirely.
 
-### (Scenario: A vendor proposes sending deployment notices only via a general project email thread rather than a dedicated system) Why does the specific notification channel matter more than just requiring "advance notice" in general?
+### [Scenario: A vendor proposes sending deployment notices only via a general project email thread rather than a dedicated system] Why does the specific notification channel matter more than just requiring "advance notice" in general?
 
 A vague "advance notice" requirement lets a vendor claim compliance by burying a deployment mention in an email thread nobody on your side reads closely. Naming a specific channel - a shared incident-management tool with read receipts or acknowledgment tracking - creates a verifiable record of when notice was actually given and received, which matters enormously if a dispute over compliance ever arises.
 
-### (Scenario: A team inherited a vendor contract mid-term that has no deployment-specific language at all) Can I add deployment SLA language to an existing contract that's silent on the topic, or do I have to wait for renewal?
+### [Scenario: A team inherited a vendor contract mid-term that has no deployment-specific language at all] Can I add deployment SLA language to an existing contract that's silent on the topic, or do I have to wait for renewal?
 
 Most vendor relationships worth keeping are open to a contract amendment mid-term, particularly after an incident has already demonstrated the gap concretely. Bring the specific cost breakdown and sample clause language to that conversation rather than a general complaint - a concrete proposed amendment is far easier for a vendor to agree to than an abstract renegotiation request.
 

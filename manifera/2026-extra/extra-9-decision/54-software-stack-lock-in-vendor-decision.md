@@ -84,8 +84,7 @@ You don't need to be a developer to run this check - you need fifteen minutes wi
 
 Score a candidate vendor 0-5 on this list using one of their own past projects as the sample. A score below 3 is a strong predictor of the exact welded-in dependency this article is about - and it's checkable before you sign, not after a modernization budget request three years from now.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What is software stack lock-in and why does it matter during vendor selection?
 Software stack lock-in happens when a codebase becomes so dependent on one vendor's specific tools, conventions, or undocumented decisions that switching providers becomes prohibitively expensive or disruptive. It matters during vendor selection because the architectural choices that create or prevent lock-in are made in the earliest sprints of a project, long before anyone is thinking about a future migration.
 
@@ -101,19 +100,19 @@ Ask for a documentation sample from a comparable past project, confirm in writin
 ### Is vendor lock-in only a risk for large enterprise software systems?
 No, lock-in risk scales with how central a system becomes to daily operations rather than with its original budget or company size. A smaller internal tool built with poor documentation and non-standard conventions can become just as difficult to replace as an expensive enterprise platform once it becomes embedded in daily workflows.
 
-### (Scenario: An IT Manager reviews a candidate vendor's sample repository and finds a README last updated at project kickoff two years ago) What does a stale README from a past project actually tell me about a vendor's lock-in risk?
+### [Scenario: An IT Manager reviews a candidate vendor's sample repository and finds a README last updated at project kickoff two years ago] What does a stale README from a past project actually tell me about a vendor's lock-in risk?
 
 It's one of the most reliable single signals available, because a README that stopped being updated after kickoff means documentation was treated as a one-time deliverable rather than an ongoing practice. A vendor who keeps documentation current as a codebase evolves is far more likely to hand you a portable system than one who wrote it once to satisfy an early client request.
 
-### (Scenario: A candidate vendor's sample project scores 4 out of 5 on the portability checklist but has hardcoded configuration values) Should hardcoded configuration alone disqualify a vendor even if the rest of the codebase looks portable?
+### [Scenario: A candidate vendor's sample project scores 4 out of 5 on the portability checklist but has hardcoded configuration values] Should hardcoded configuration alone disqualify a vendor even if the rest of the codebase looks portable?
 
 Not automatically, but it's worth a direct follow-up question rather than dismissal, since hardcoded secrets and configuration are one of the more common and fixable portability gaps. Ask specifically how they'd propose externalizing configuration during onboarding, and treat a vague or defensive answer as more concerning than the finding itself.
 
-### (Scenario: An IT Manager only has access to redacted code samples, not full repositories, when evaluating vendor finalists) Can I run the five-signal portability check on a redacted code sample instead of the full repository?
+### [Scenario: An IT Manager only has access to redacted code samples, not full repositories, when evaluating vendor finalists] Can I run the five-signal portability check on a redacted code sample instead of the full repository?
 
 Yes, all five signals - dependency pinning, folder structure, README currency, configuration externalization, and documented abstractions - are visible in a redacted sample as long as the vendor doesn't strip out the structural and documentation elements along with the sensitive business logic. Ask specifically for a sample that preserves structure and comments even where the business logic itself is redacted.
 
-### (Scenario: A vendor's sample repository scores well on the checklist, but the IT Manager wants a second opinion before committing) How much weight should the five-signal code review carry relative to the four myths and the "what to verify" checklist earlier in this article?
+### [Scenario: A vendor's sample repository scores well on the checklist, but the IT Manager wants a second opinion before committing] How much weight should the five-signal code review carry relative to the four myths and the "what to verify" checklist earlier in this article?
 
 Treat it as complementary, not a replacement - the myths and verification checklist test what a vendor says and commits to in writing, while the five-signal review tests what they've actually done on a past project. A vendor who talks well but scores poorly on the code review, or vice versa, is exactly the mismatch this two-part evaluation is designed to catch.
 

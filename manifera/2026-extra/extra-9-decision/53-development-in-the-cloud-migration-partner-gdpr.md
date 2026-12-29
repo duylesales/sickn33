@@ -113,8 +113,7 @@ Founders often stop their diligence at "did they mention GDPR," but the actual p
 
 A DPA missing three or more of these is a document written to satisfy a checkbox, not to survive a real due diligence review. Ask for a redline before signing, not after your first enterprise prospect asks to see it.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What does "development in the cloud" mean for a non-technical founder?
 It means your application's code runs on infrastructure provided by a cloud vendor like AWS or Azure rather than physical servers you own, and for a founder with EU customers, it also means the choice of which cloud region hosts that infrastructure becomes a GDPR compliance decision, not just a technical one. Founders don't need to manage this infrastructure themselves, but they do need to know their chosen partner is making these decisions deliberately.
 
@@ -130,19 +129,19 @@ The upfront proposal difference is typically modest, often in the 10-20% range, 
 ### What happens if my company gets GDPR compliance wrong after choosing the wrong cloud partner?
 Consequences range from failed due diligence during fundraising, to lost enterprise deals when a prospective customer's legal team can't get a clear answer about data hosting, to formal fines that can reach up to 4% of global annual turnover in serious cases. Most founders encounter the business consequences - lost deals and stalled fundraising - well before any regulatory action, which is often the more immediate risk.
 
-### (Scenario: A founder's vendor sent a Data Processing Agreement that just says "data will be hosted in the EU" without naming a specific region or subprocessor list) What should I do if a vendor's Data Processing Agreement only vaguely references "EU hosting" without naming a specific region?
+### [Scenario: A founder's vendor sent a Data Processing Agreement that just says "data will be hosted in the EU" without naming a specific region or subprocessor list] What should I do if a vendor's Data Processing Agreement only vaguely references "EU hosting" without naming a specific region?
 
 Push back and request the exact region name, the full subprocessor list, and the retention period in writing before signing - a vague DPA is a document written to satisfy a checkbox rather than survive real due diligence. If the vendor can't produce these specifics on request, treat that difficulty itself as a signal about how the underlying infrastructure was actually built.
 
-### (Scenario: A startup uses a third-party email delivery tool and an analytics platform, both hosted outside the EU, alongside an EU-based primary cloud host) Does using a non-EU tool for something small like email delivery or analytics break GDPR compliance even if the main application is EU-hosted?
+### [Scenario: A startup uses a third-party email delivery tool and an analytics platform, both hosted outside the EU, alongside an EU-based primary cloud host] Does using a non-EU tool for something small like email delivery or analytics break GDPR compliance even if the main application is EU-hosted?
 
 It doesn't automatically break compliance, but it does require its own legal basis for the transfer, typically Standard Contractual Clauses, and it needs to be listed as a subprocessor in your DPA regardless of how minor the tool's role seems. Founders frequently overlook these secondary tools because the primary hosting decision gets all the attention.
 
-### (Scenario: A founder is preparing for their first enterprise sales call where procurement will ask about data hosting) What should I have ready if an enterprise prospect's procurement team asks for proof of GDPR-compliant hosting?
+### [Scenario: A founder is preparing for their first enterprise sales call where procurement will ask about data hosting] What should I have ready if an enterprise prospect's procurement team asks for proof of GDPR-compliant hosting?
 
 Have your DPA's six line items ready to reference directly - exact region, subprocessor list, retention period, deletion mechanism, transfer safeguards, and breach notification timeline - along with a simple data flow diagram. Procurement teams are testing for specificity and readiness, not perfection, and a founder who can produce these documents in the meeting clears this hurdle far faster than one who promises to "follow up."
 
-### (Scenario: A founder is deciding whether GDPR-specialized cloud migration matters for a product with mostly US customers today but EU expansion planned next year) Is it worth paying for GDPR-specialized cloud architecture before I have any EU customers yet?
+### [Scenario: A founder is deciding whether GDPR-specialized cloud migration matters for a product with mostly US customers today but EU expansion planned next year] Is it worth paying for GDPR-specialized cloud architecture before I have any EU customers yet?
 
 Yes, if EU expansion is on your roadmap within the next year or two, since retrofitting data residency into a live application typically costs three to five times more than building it correctly from the start. Building the architecture correctly now, even before your first EU customer, avoids the far more expensive re-architecture later.
 

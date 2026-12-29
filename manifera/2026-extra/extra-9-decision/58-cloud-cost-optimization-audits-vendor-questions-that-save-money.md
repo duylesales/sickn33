@@ -62,8 +62,7 @@ If you take one structural change from this article into a contract, make it thi
 
 Without these four elements written down, an audit with an impressive headline number and no contractual teeth behind it defaults to exactly the outcome described in this article's opening: a report that sits in a shared drive while less than half its findings ever reach your actual invoice.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's a realistic amount of cloud waste to expect from an audit?
 
 Industry benchmarks consistently show 25% to 35% of enterprise cloud spend going to waste in the form of idle resources, oversized instances, and unused reservations. A vendor's preliminary estimate should be evaluated against that range before committing to a full audit engagement.
@@ -84,19 +83,19 @@ Ask the vendor for exclusions in writing before the audit begins. Common gaps in
 
 Request actual before-and-after billing data, not a case study summary, from a client of comparable size and cloud maturity. A vendor with a genuine track record will typically have this evidence readily available with client permission to share it.
 
-### (Scenario: A CFO's finance team is drafting a follow-through clause and debating who owns implementing a reserved-instance recommendation) Who should own implementing a reserved-instance commitment recommendation - the vendor or the internal team?
+### [Scenario: A CFO's finance team is drafting a follow-through clause and debating who owns implementing a reserved-instance recommendation] Who should own implementing a reserved-instance commitment recommendation - the vendor or the internal team?
 
 Typically the internal team, since committing to a reserved instance or savings plan usually requires budget authority and forecast sign-off that sits with finance and engineering leadership, not the audit vendor. Name that ownership explicitly in the contract rather than leaving it ambiguous, since ambiguous ownership is exactly how this category of recommendation goes unimplemented.
 
-### (Scenario: A vendor's 90-day checkpoint shows actual invoiced savings well below the audit's projected figure) What should happen if the 90-day checkpoint shows realized savings falling short of the audit's projection?
+### [Scenario: A vendor's 90-day checkpoint shows actual invoiced savings well below the audit's projected figure] What should happen if the 90-day checkpoint shows realized savings falling short of the audit's projection?
 
 The contract's reconciliation requirement should trigger here: the vendor is obligated to explain the gap and propose a remediation path, not simply let the original projected number stand as the reported outcome. This is exactly why the baseline snapshot and checkpoint reviews need to be specified upfront, before the audit begins, rather than negotiated after a shortfall is already visible.
 
-### (Scenario: A CFO is comparing an ongoing FinOps engagement against a cheaper one-time audit for a fast-scaling infrastructure footprint) How do I decide between a one-time audit and an ongoing FinOps engagement for a company that's growing quickly?
+### [Scenario: A CFO is comparing an ongoing FinOps engagement against a cheaper one-time audit for a fast-scaling infrastructure footprint] How do I decide between a one-time audit and an ongoing FinOps engagement for a company that's growing quickly?
 
 Weigh the ongoing engagement's higher cumulative cost against how fast new waste accumulates after a single audit's snapshot goes stale - for infrastructure growing quickly, a one-time audit typically starts decaying within a couple of quarters as new resources are provisioned outside the original review. Ask a vendor proposing only a one-time audit to make the case for why it fits your specific growth trajectory rather than accepting it as the default.
 
-### (Scenario: A vendor's contract includes a percentage-of-savings fee but the definition of "savings" isn't spelled out) What exactly should count as "realized savings" in a percentage-of-savings fee agreement?
+### [Scenario: A vendor's contract includes a percentage-of-savings fee but the definition of "savings" isn't spelled out] What exactly should count as "realized savings" in a percentage-of-savings fee agreement?
 
 Define it as spend reduction verified against actual invoiced amounts compared to the agreed baseline snapshot, not the vendor's own projected figure restated as achieved. Without this precise definition, a vendor could claim fee-triggering savings based on their own optimistic projection rather than what your actual monthly bill shows.
 

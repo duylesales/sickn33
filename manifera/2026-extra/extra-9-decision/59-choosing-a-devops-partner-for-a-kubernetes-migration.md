@@ -71,8 +71,7 @@ Stateless services get migrated first for a reason, but the harder engineering p
 
 A vendor who can walk through these four points fluently, unprompted, has done this before. A vendor who pivots back to the stateless-migration story when pushed on stateful specifics is showing you exactly where their real experience ends.
 
-## Frequently Asked Questions
-
+## FAQs
 ### What's the difference between Kubernetes deployment experience and Kubernetes migration experience?
 
 Deployment experience covers standing up new, greenfield workloads on Kubernetes, while migration experience covers moving existing production workloads with their attendant state, traffic patterns, and operational history. The two require overlapping but distinct skill sets, and migration carries materially higher risk.
@@ -93,19 +92,19 @@ Accurately scoping a Kubernetes migration requires understanding the actual work
 
 It should include structured training sessions for your internal engineers, operational runbooks specific to your actual cluster configuration, and a defined post-migration support window, rather than a single wrap-up call and a link to generic documentation.
 
-### (Scenario: A vendor's migration proposal describes a stateless-first order but goes vague when asked how the database tier will actually cut over) What specific question exposes whether a vendor has real experience migrating stateful workloads, not just stateless ones?
+### [Scenario: A vendor's migration proposal describes a stateless-first order but goes vague when asked how the database tier will actually cut over] What specific question exposes whether a vendor has real experience migrating stateful workloads, not just stateless ones?
 
 Ask how they handle writes that land in the old system in the seconds between the last data sync and the traffic cutover. A vendor with real experience names a specific mechanism - a brief write-freeze window or a replay log - while a vendor without it tends to assert "no data loss" without describing how that's actually guaranteed.
 
-### (Scenario: A CTO is reviewing a proposal where persistent volume migration is mentioned in one sentence with no detail on the mechanism) Why does it matter which persistent volume migration mechanism a vendor plans to use?
+### [Scenario: A CTO is reviewing a proposal where persistent volume migration is mentioned in one sentence with no detail on the mechanism] Why does it matter which persistent volume migration mechanism a vendor plans to use?
 
 Because the three common approaches - snapshot-and-restore, live replication, or application-level dual-write - carry very different downtime and consistency tradeoffs, and the right choice depends on your specific data store and tolerance for a brief write-freeze. A vendor who hasn't named which mechanism applies to which of your systems likely hasn't done the workload-specific planning this phase actually requires.
 
-### (Scenario: A service comes up after migration reading from what appears to be an empty or wrong persistent volume) What does it mean if a migrated stateful service starts up connected to the wrong data after cutover?
+### [Scenario: A service comes up after migration reading from what appears to be an empty or wrong persistent volume] What does it mean if a migrated stateful service starts up connected to the wrong data after cutover?
 
 This is a classic symptom of a StatefulSet ordinal or storage-class mapping error, where the persistent volume claim didn't bind correctly to the same logical identity it had before migration. It's specifically why a vendor's runbook should describe how they verify this mapping as an explicit, tested step, not an assumption that Kubernetes handles it automatically.
 
-### (Scenario: A vendor's rollback plan describes reverting a stateless deployment in detail but says almost nothing about reverting a database migration mid-cutover) Is a general rollback plan sufficient, or does the stateful tier need its own separate rollback procedure?
+### [Scenario: A vendor's rollback plan describes reverting a stateless deployment in detail but says almost nothing about reverting a database migration mid-cutover] Is a general rollback plan sufficient, or does the stateful tier need its own separate rollback procedure?
 
 The stateful tier needs its own separately tested rollback procedure. Rolling back a stateless service is comparatively simple since it holds no persistent state, but reverting a database or message queue mid-cutover risks data loss or corruption if the procedure hasn't been specifically designed and tested for that tier.
 
