@@ -5,6 +5,13 @@
 ### Tháng 12
 #### Ngày 29
 
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 2 hình ảnh siêu thực đầu tiên của Lô 4 (`28`, `29` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 2 banner hoàn tất (100% kiểm tra trực quan, đúng chính tả, gắn đầy đủ EXIF GPS + Title + Description + Keywords & PNG text chunks)**:
+    - **28 (`28-app-store-submission-service-for-ai-built-apps_pic.png`)**: *Warm Terracotta Acoustic Studio Alcove* - Trung cận cảnh hai kỹ sư mobile trong hốc tường đất nung ấm bên bảng dọc `APP STORE SUBMISSION` (`Signing & Build Setup` / `Review Guidelines Check` / `App Store & Google Play`).
+    - **29 (`29-multi-tenant-saas-conversion-service_pic.png`)**: *Sunlit Botanical Glass Conservatory Pavilion* - Góc rộng 3/4 nhà kính thực vật sàn đá vôi & cây ô-liu (không bàn), kiến trúc sư & founder bên bảng khung thép `MULTI-TENANT SAAS` (`Org & Team Hierarchy` / `Strict Tenant Isolation` / `Role-Based Permissions`).
+  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **29/100 banner (`01` - `29`, 0 khoảng trống)**. Tạm dừng tại `#30` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` trên server `gemini-nano-banana-3` (7 bối cảnh còn lại của Lô 4 `#30 - #36` đã duyệt sẵn).
+
 - **Đăng tải bài viết song ngữ EN & NL (Bài 46 - Cụm Extra 7 Longtail) lên website LaunchStudio kèm Pre-Flight Duplicate Check, Geotagging, Metadata & Yoast SEO (`upload_to_wordpress.py`)**:
   - **Bài viết EN**: [`launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right.md)
   - **Bài viết NL**: [`launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right-dutch.md`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-7-longtail/46-why-your-app-ai-free-trial-ends-right-dutch.md)
