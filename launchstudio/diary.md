@@ -12,7 +12,8 @@
     - **32 (`32-integration-development-service-accounting-crm-and-erp_pic.png`)**: *Modern Concrete-and-Oak Staircase Landing Low-Angle* - Góc thấp hướng lên chiếu nghỉ cầu thang bê tông-gỗ sồi, hai kiến trúc sư tích hợp cạnh bảng tường `SYSTEM INTEGRATIONS` (`Exact Online & Moneybird` / `HubSpot & Pipedrive CRM` / `Idempotent Sync & Retries`).
     - **33 (`33-email-deliverability-setup-service-for-saas_pic.png`)**: *Golden-Hour Acoustic Felt Booth OTS Tight* - Góc qua vai cận cảnh dưới nắng chiều vàng trong buồng nỉ đứng, kỹ sư rà soát bảng kẹp thanh nhôm `EMAIL DELIVERABILITY` (`Custom Sending Domain` / `SPF + DKIM + DMARC` / `Inbox Placement Verified`).
     - **34 (`34-launch-ready-package-explained-what-800-to-3500-buys_pic.png`)**: *Amsterdam Rooftop Gravel Terrace Wide* - Góc rộng sân thượng lát sỏi nhìn ra khu mái gạch đỏ Amsterdam, ba thành viên cạnh bảng khung chữ A `LAUNCH READY PACKAGE` (`EUR 800 - EUR 3,500 Fixed` / `Security + Payments + Deploy` / `Production Handover`).
-  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **34/100 banner (`01` - `34`, 0 khoảng trống)**. Tạm dừng ở `#35` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` trên server `gemini-nano-banana-3` (chỉ còn 2 bối cảnh cuối Lô 4 `#35`, `#36` đã duyệt sẵn).
+    - **35 (`35-launch-and-grow-package-explained_pic.png`)**: *Curved Pale-Birch Library Corridor POV* - Góc nhìn bước đi dọc hành lang thư viện gỗ bạch dương uốn cong sàn terrazzo, bảng khung thép kính `LAUNCH & GROW PACKAGE` (`EUR 2,500 - EUR 7,500 Build` / `EUR 49/mo Ongoing Care` / `Monitoring & Updates`).
+  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **35/100 banner (`01` - `35`, 0 khoảng trống)**. Tạm dừng ở `#36` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` trên server `gemini-nano-banana-3` (chỉ còn đúng 1 ảnh cuối Lô 4 `#36` đã duyệt sẵn).
 
 #### Ngày 29
 
