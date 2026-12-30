@@ -3,6 +3,17 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 30
+
+- **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 4 hình ảnh siêu thực tiếp theo của Lô 4 (`31`, `32`, `33`, `34` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 4 banner hoàn tất (100% kiểm tra trực quan, đúng chính tả, gắn đầy đủ EXIF GPS + Title + Description + Keywords & PNG text chunks)**:
+    - **31 (`31-spreadsheet-to-app-data-migration-service_pic.png`)**: *Amsterdam Canal-Side Cafe Window Banquette* - Góc ngang tầm mắt trên ghế băng da xanh ô-liu nhìn ra kênh đào Amsterdam (không bàn/laptop), hai thành viên cầm bảng quy trình A3 `SPREADSHEET TO APP` (`1. Clean & Deduplicate` / `2. Schema Mapping` / `3. Verified Dry-Run Import`).
+    - **32 (`32-integration-development-service-accounting-crm-and-erp_pic.png`)**: *Modern Concrete-and-Oak Staircase Landing Low-Angle* - Góc thấp hướng lên chiếu nghỉ cầu thang bê tông-gỗ sồi, hai kiến trúc sư tích hợp cạnh bảng tường `SYSTEM INTEGRATIONS` (`Exact Online & Moneybird` / `HubSpot & Pipedrive CRM` / `Idempotent Sync & Retries`).
+    - **33 (`33-email-deliverability-setup-service-for-saas_pic.png`)**: *Golden-Hour Acoustic Felt Booth OTS Tight* - Góc qua vai cận cảnh dưới nắng chiều vàng trong buồng nỉ đứng, kỹ sư rà soát bảng kẹp thanh nhôm `EMAIL DELIVERABILITY` (`Custom Sending Domain` / `SPF + DKIM + DMARC` / `Inbox Placement Verified`).
+    - **34 (`34-launch-ready-package-explained-what-800-to-3500-buys_pic.png`)**: *Amsterdam Rooftop Gravel Terrace Wide* - Góc rộng sân thượng lát sỏi nhìn ra khu mái gạch đỏ Amsterdam, ba thành viên cạnh bảng khung chữ A `LAUNCH READY PACKAGE` (`EUR 800 - EUR 3,500 Fixed` / `Security + Payments + Deploy` / `Production Handover`).
+  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **34/100 banner (`01` - `34`, 0 khoảng trống)**. Tạm dừng ở `#35` do lỗi nghẽn tải tạm thời `HTTP 503 UNAVAILABLE` trên server `gemini-nano-banana-3` (chỉ còn 2 bối cảnh cuối Lô 4 `#35`, `#36` đã duyệt sẵn).
+
 #### Ngày 29
 
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 2 hình ảnh siêu thực đầu tiên của Lô 4 (`28`, `29` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG**:
