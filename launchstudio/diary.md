@@ -3,6 +3,23 @@
 ## 2026
 
 ### Tháng 12
+#### Ngày 31
+
+- **Hoàn tất 10 hình ảnh siêu thực liền mạch (`36` khép lại Lô 4 và trọn bộ Lô 5 `37` - `45` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG kèm Geotag HQ Amsterdam (`52.366841, 4.887593`)**:
+  - **Thư mục đích**: [`launchstudio/2026-extra/extra-16-addation/`](file:///Users/duyle/sickn33/launchstudio/2026-extra/extra-16-addation/)
+  - **Danh sách 10 banner hoàn tất (100% kiểm tra trực quan, đúng chính tả, gắn đầy đủ EXIF GPS + Title + Description + Keywords & PNG text chunks)**:
+    - **36 (`36-what-a-fixed-price-quote-includes-and-excludes_pic.png`)**: *Minimalist Limestone & Linen Gallery* - Góc rộng đối xứng phòng đá vôi sáng & rèm vải lanh, bảng phạm vi `FIXED-PRICE QUOTE` (`Clear Scope & Deliverables` / `Documented Assumptions` / `Zero Surprise Billing`).
+    - **37 (`37-what-48-hours-of-post-launch-support-covers_pic.png`)**: *Red-Brick Courtyard Coffee Bar* - Trung cận cảnh ngoài trời sân gạch Amsterdam, bảng đứng `48H POST-LAUNCH SUPPORT` (`Live Go-Live Monitoring` / `Immediate Bug Triage` / `Direct Engineer Access`).
+    - **38 (`38-cost-to-add-payments-to-an-ai-built-app_pic.png`)**: *Dark Slate-Blue Brass Workshop* - Góc rộng 3/4 phòng tường xanh navy đậm & đèn đồng, bảng tường `PAYMENT INTEGRATION COST` (`One-Time & Subscriptions` / `Stripe + iDEAL + Webhooks` / `Fixed-Scope Pricing`).
+    - **39 (`39-cost-to-add-sso-and-enterprise-features_pic.png`)**: *Panoramic Amsterdam IJ Harbor Glass Corner* - Góc thấp rộng tầng cao nhìn ra cảng Amsterdam, trụ kính mờ `SSO & ENTERPRISE COST` (`SAML / OIDC & SCIM` / `Org Roles & Audit Logs` / `Tiered Enterprise Scope`).
+    - **40 (`40-cost-of-a-security-review-for-an-ai-built-app_pic.png`)**: *Honey-Oak Reading Niche OTS* - Góc qua vai cận cảnh bên hốc gỗ sồi, bìa kẹp `SECURITY REVIEW COST` (`Focused Audit vs Pentest` / `RLS, Auth & Key Checks` / `Prioritized Fix Report`).
+    - **41 (`41-cost-to-migrate-off-bolt-cloud-or-base44_pic.png`)**: *Whitewashed Warehouse Loft POV* - Góc nhìn bước đi dọc nhà xưởng sơn trắng, bảng trụ gạch `PLATFORM MIGRATION COST` (`Off Bolt Cloud / Base44` / `To Own Supabase + Vercel` / `Zero-Downtime Cutover`).
+    - **42 (`42-cost-to-make-a-bolt-app-production-ready_pic.png`)**: *Botanical Canal-Garden Stone Bench* - Trung cảnh ngoài trời ghế đá bên tường gạch cổ Hà Lan, bảng A3 `BOLT TO PRODUCTION` (`Fix RLS & Exposed Keys` / `Stable Deploy & Payments` / `Fixed-Price Hardening`).
+    - **43 (`43-cost-to-make-a-cursor-or-claude-code-app-production-ready_pic.png`)**: *White Timber Gallery Mezzanine High-Angle* - Góc cao 3/4 từ ban công gỗ trắng xuống sảnh bê tông, giá vẽ gỗ sồi `CURSOR / CLAUDE CODE` (`Clean Up Architecture` / `Auth, Tests & Error Flows` / `Production Code Review`).
+    - **44 (`44-cost-to-make-a-v0-app-production-ready_pic.png`)**: *Mustard-Ochre Velvet Studio Lounge* - Góc ngang tầm mắt trên sofa nhung vàng mù tạt, tập hồ sơ mở `V0 APP TO PRODUCTION` (`Replace Mock Data` / `Real Auth, DB & APIs` / `Keep the Polished UI`).
+    - **45 (`45-first-year-budget-for-an-ai-built-saas_pic.png`)**: *Double-Height Oak-and-Glass Skybridge Atrium* - Góc rộng hướng nhẹ lên cầu đi bộ kính-gỗ sồi hai tầng, bảng kính tường `YEAR-ONE SAAS BUDGET` (`Hosting, DB & AI Usage` / `Production Hardening` / `Care, Legal & Operations`).
+  - **Tiến độ cụm `extra-16-addation`**: Đã hoàn tất liền mạch **45/100 banner (`01` - `45`, 0 khoảng trống)**. Sẵn sàng trình bảng kế hoạch bối cảnh Lô 6 (`46` - `54`) để người dùng duyệt trước khi sinh tiếp.
+
 #### Ngày 30
 
 - **Tạo và gắn Geotag HQ Amsterdam (`52.366841, 4.887593`) cho 4 hình ảnh siêu thực tiếp theo của Lô 4 (`31`, `32`, `33`, `34` - Cụm `launchstudio/2026-extra/extra-16-addation/`) chuẩn `1024x576` PNG**:
